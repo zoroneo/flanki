@@ -8,6 +8,7 @@ class FlankiSortButton<T> extends StatelessWidget {
   final String label;
   final String modalTitle;
   final IconData icon;
+  final bool iconOnly;
   final T currentValue;
   final List<({T value, String label})> options;
   final ValueChanged<T> onSelected;
@@ -17,6 +18,7 @@ class FlankiSortButton<T> extends StatelessWidget {
     required this.label,
     required this.modalTitle,
     this.icon = LucideIcons.arrowUpDown,
+    this.iconOnly = false,
     required this.currentValue,
     required this.options,
     required this.onSelected,
@@ -25,6 +27,29 @@ class FlankiSortButton<T> extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+
+    if (iconOnly) {
+      return Semantics(
+        button: true,
+        label: label,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(
+            minWidth: AppDimensions.touchTargetMin,
+            minHeight: AppDimensions.touchTargetMin,
+          ),
+          child: Center(
+            child: IconButton.ghost(
+              onPressed: () => _openPicker(context),
+              icon: Icon(
+                icon,
+                size: AppIconSize.md,
+                color: theme.colorScheme.foreground,
+              ),
+            ),
+          ),
+        ),
+      );
+    }
 
     return GestureDetector(
       behavior: HitTestBehavior.opaque,
@@ -69,14 +94,25 @@ class FlankiSortButton<T> extends StatelessWidget {
         final theme = Theme.of(modalContext);
         return AdaptiveModalFrame(
           isDesktop: isDesktop,
+          padding: const EdgeInsets.fromLTRB(
+            AppSpacing.md,
+            AppSpacing.xs,
+            AppSpacing.md,
+            AppSpacing.md,
+          ),
           child: Column(
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text(
-                modalTitle,
-                style: theme.typography.base.copyWith(
-                  fontWeight: FontWeight.w700,
+              Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.smPlus,
+                ),
+                child: Text(
+                  modalTitle,
+                  style: theme.typography.base.copyWith(
+                    fontWeight: FontWeight.w700,
+                  ),
                 ),
               ),
               AppGaps.v12,

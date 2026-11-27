@@ -2248,4 +2248,62 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get flagPurpleLabel => 'Cờ tím';
+
+  @override
+  String get browserScreenTitle => 'Trình duyệt thẻ';
+
+  @override
+  String browserCardCountPill(int count) {
+    return '$count thẻ';
+  }
+
+  @override
+  String get cardStateDue => 'Cần ôn';
+
+  @override
+  String get cardStateLearning => 'Đang học';
+
+  @override
+  String get cardStateNew => 'Thẻ mới';
+
+  @override
+  String get cardStateMature => 'Thuộc vững';
+
+  @override
+  String get cardStateSuspended => 'Tạm dừng';
+
+  @override
+  String get dueTodayLabel => 'Hôm nay';
+
+  @override
+  String dueInDaysLabel(int days) {
+    return 'Sau $days ngày';
+  }
+
+  @override
+  String get notStudiedYetLabel => 'Chưa học';
+
+  @override
+  String get sortNewest => 'Mới nhất';
+
+  @override
+  String get sortDueSoonest => 'Cần ôn sớm nhất';
+
+  @override
+  String get sortStabilityDesc => 'Độ bền cao nhất';
+
+  @override
+  String get sortDifficultyDesc => 'Độ khó cao nhất';
+
+  @override
+  String get sortAlphabetical => 'Mặt trước (A-Z)';
+
+  @override
+  String get browserSortTooltip => 'Sắp xếp thẻ';
+
+  @override
+  String get browserBackTooltip => 'Quay lại';
+
+  @override
+  String get browserAddCardTooltip => 'Thêm thẻ mới';
 }

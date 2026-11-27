@@ -2250,4 +2250,62 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get flagPurpleLabel => 'Purple flag';
+
+  @override
+  String get browserScreenTitle => 'Card browser';
+
+  @override
+  String browserCardCountPill(int count) {
+    return '$count cards';
+  }
+
+  @override
+  String get cardStateDue => 'Due';
+
+  @override
+  String get cardStateLearning => 'Learning';
+
+  @override
+  String get cardStateNew => 'New';
+
+  @override
+  String get cardStateMature => 'Mature';
+
+  @override
+  String get cardStateSuspended => 'Suspended';
+
+  @override
+  String get dueTodayLabel => 'Today';
+
+  @override
+  String dueInDaysLabel(int days) {
+    return 'In ${days}d';
+  }
+
+  @override
+  String get notStudiedYetLabel => 'Not studied';
+
+  @override
+  String get sortNewest => 'Newest first';
+
+  @override
+  String get sortDueSoonest => 'Due soonest';
+
+  @override
+  String get sortStabilityDesc => 'Highest stability';
+
+  @override
+  String get sortDifficultyDesc => 'Highest difficulty';
+
+  @override
+  String get sortAlphabetical => 'Front (A-Z)';
+
+  @override
+  String get browserSortTooltip => 'Sort cards';
+
+  @override
+  String get browserBackTooltip => 'Back';
+
+  @override
+  String get browserAddCardTooltip => 'Add new card';
 }

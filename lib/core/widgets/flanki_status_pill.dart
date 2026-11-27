@@ -62,17 +62,19 @@ class FlankiStatusPill extends StatelessWidget {
             Icon(icon, size: AppIconSize.xsPlus, color: fg),
             AppGaps.h4,
           ],
-          Text(
-            label,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: TextStyle(
-              fontFamily: AppTypography.fontFamilySans,
-              fontSize: fontSize,
-              fontWeight: fontWeight,
-              height: AppTypography.lineHeightTight,
-              color: fg,
-              fontFeatures: const [FontFeature.tabularFigures()],
+          Flexible(
+            child: Text(
+              label,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                fontFamily: AppTypography.fontFamilySans,
+                fontSize: fontSize,
+                fontWeight: fontWeight,
+                height: AppTypography.lineHeightTight,
+                color: fg,
+                fontFeatures: const [FontFeature.tabularFigures()],
+              ),
             ),
           ),
         ],

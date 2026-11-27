@@ -5,6 +5,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 import '../../../../core/models/card.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/flanki_animated_emoji.dart';
+import '../../../../core/widgets/flanki_sort_button.dart';
 import '../../../../router/app_router.dart';
 import '../../providers/card_browser_notifier.dart';
 import 'card_browser_filter_bar.dart';
@@ -15,6 +16,12 @@ class BrowserDesktopLayout extends StatelessWidget {
   final ThemeData theme;
   final AppLocalizations l10n;
   final CardFilterType filterType;
+  final CardSortOption sortOption;
+  final int allCount;
+  final int dueCount;
+  final int newCount;
+  final int flaggedCount;
+  final int suspendedCount;
   final CardBrowserNotifier browserNotifier;
   final List<dynamic> decks;
   final Map<String, String> deckMap;
@@ -27,6 +34,12 @@ class BrowserDesktopLayout extends StatelessWidget {
     required this.theme,
     required this.l10n,
     required this.filterType,
+    required this.sortOption,
+    required this.allCount,
+    required this.dueCount,
+    required this.newCount,
+    required this.flaggedCount,
+    required this.suspendedCount,
     required this.browserNotifier,
     required this.decks,
     required this.deckMap,
@@ -127,48 +140,16 @@ class BrowserDesktopLayout extends StatelessWidget {
 
   Widget _buildFilterBar() {
     return Padding(
-      padding: const EdgeInsets.symmetric(
-        horizontal: AppSpacing.md,
-        vertical: AppSpacing.s6,
-      ),
-      child: SingleChildScrollView(
-        scrollDirection: Axis.horizontal,
-        child: Row(
-          children: [
-            FilterChip(
-              label: l10n.filterAll,
-              isSelected: filterType == CardFilterType.all,
-              onTap: () => browserNotifier.setFilterType(CardFilterType.all),
-            ),
-            AppGaps.h8,
-            FilterChip(
-              label: l10n.filterDue,
-              isSelected: filterType == CardFilterType.due,
-              onTap: () => browserNotifier.setFilterType(CardFilterType.due),
-            ),
-            AppGaps.h8,
-            FilterChip(
-              label: l10n.filterNew,
-              isSelected: filterType == CardFilterType.newCard,
-              onTap: () =>
-                  browserNotifier.setFilterType(CardFilterType.newCard),
-            ),
-            AppGaps.h8,
-            FilterChip(
-              label: l10n.filterFlagged,
-              isSelected: filterType == CardFilterType.flagged,
-              onTap: () =>
-                  browserNotifier.setFilterType(CardFilterType.flagged),
-            ),
-            AppGaps.h8,
-            FilterChip(
-              label: l10n.filterSuspended,
-              isSelected: filterType == CardFilterType.suspended,
-              onTap: () =>
-                  browserNotifier.setFilterType(CardFilterType.suspended),
-            ),
-          ],
-        ),
+      padding: const EdgeInsets.symmetric(vertical: AppSpacing.s6),
+      child: CardBrowserFilterChipsRow(
+        l10n: l10n,
+        filterType: filterType,
+        onFilterChanged: browserNotifier.setFilterType,
+        allCount: allCount,
+        dueCount: dueCount,
+        newCount: newCount,
+        flaggedCount: flaggedCount,
+        suspendedCount: suspendedCount,
       ),
     );
   }
@@ -180,10 +161,19 @@ class BrowserDesktopLayout extends StatelessWidget {
       child: Row(
         children: [
           Text(
-            l10n.cardsCount(filteredCards.length),
+            l10n.browserCardCountPill(filteredCards.length),
             style: context.textStyles.subSemiBold.copyWith(
               color: theme.colorScheme.mutedForeground,
+              fontFeatures: const [FontFeature.tabularFigures()],
             ),
+          ),
+          const Spacer(),
+          FlankiSortButton<CardSortOption>(
+            label: l10n.sortLabel,
+            modalTitle: l10n.sortLabel,
+            currentValue: sortOption,
+            options: buildBrowserSortOptions(l10n),
+            onSelected: browserNotifier.setSortOption,
           ),
         ],
       ),

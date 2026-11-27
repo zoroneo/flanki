@@ -28,6 +28,18 @@ class CardBrowserScreen extends HookConsumerWidget {
     final filterType = ref.watch(
       cardBrowserProvider.select((s) => s.filterType),
     );
+    final sortOption = ref.watch(
+      cardBrowserProvider.select((s) => s.sortOption),
+    );
+    final allCount = ref.watch(cardBrowserProvider.select((s) => s.allCount));
+    final dueCount = ref.watch(cardBrowserProvider.select((s) => s.dueCount));
+    final newCount = ref.watch(cardBrowserProvider.select((s) => s.newCount));
+    final flaggedCount = ref.watch(
+      cardBrowserProvider.select((s) => s.flaggedCount),
+    );
+    final suspendedCount = ref.watch(
+      cardBrowserProvider.select((s) => s.suspendedCount),
+    );
     final searchQuery = ref.watch(
       cardBrowserProvider.select((s) => s.searchQuery),
     );
@@ -61,7 +73,7 @@ class CardBrowserScreen extends HookConsumerWidget {
     useEffect(() {
       displayedCount.value = pageSize;
       return null;
-    }, [searchQuery, filterType, selectedDeckId]);
+    }, [searchQuery, filterType, sortOption, selectedDeckId]);
 
     final visibleCount = math.min(displayedCount.value, filteredCards.length);
     final hasMore = visibleCount < filteredCards.length;
@@ -87,6 +99,12 @@ class CardBrowserScreen extends HookConsumerWidget {
         theme: theme,
         l10n: l10n,
         filterType: filterType,
+        sortOption: sortOption,
+        allCount: allCount,
+        dueCount: dueCount,
+        newCount: newCount,
+        flaggedCount: flaggedCount,
+        suspendedCount: suspendedCount,
         browserNotifier: browserNotifier,
         decks: decks,
         deckMap: deckMap,
@@ -98,6 +116,12 @@ class CardBrowserScreen extends HookConsumerWidget {
         theme: theme,
         l10n: l10n,
         filterType: filterType,
+        sortOption: sortOption,
+        allCount: allCount,
+        dueCount: dueCount,
+        newCount: newCount,
+        flaggedCount: flaggedCount,
+        suspendedCount: suspendedCount,
         browserNotifier: browserNotifier,
         decks: decks,
         deckMap: deckMap,

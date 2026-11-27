@@ -210,6 +210,36 @@
       "height": "2048",
       "htmlFileName": "projects/10119445048147469496/files/7488161974815341465",
       "localHtml": ".stitch/designs/desktop-grammar-practice.html"
+    },
+    "desktop-exam-hub": {
+      "id": "5bce74c039ac4622893e1145ccaf1977",
+      "name": "projects/10119445048147469496/screens/5bce74c039ac4622893e1145ccaf1977",
+      "title": "Flanki - Đề thi (Desktop Workspace)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "2334",
+      "htmlFileName": "projects/10119445048147469496/files/3548118019492252097",
+      "localHtml": ".stitch/designs/desktop-exam-hub.html"
+    },
+    "desktop-exam-taking": {
+      "id": "e5bb86b0cabd42f3b089ac117f25ab2a",
+      "name": "projects/10119445048147469496/screens/e5bb86b0cabd42f3b089ac117f25ab2a",
+      "title": "Flanki - Làm bài thi (Desktop Workspace)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "2048",
+      "htmlFileName": "projects/10119445048147469496/files/4512338510764794628",
+      "localHtml": ".stitch/designs/desktop-exam-taking.html"
+    },
+    "desktop-exam-result": {
+      "id": "7f5fe774fe76462081b681e597f39e83",
+      "name": "projects/10119445048147469496/screens/7f5fe774fe76462081b681e597f39e83",
+      "title": "Flanki - Kết quả bài thi (Desktop Workspace)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "4644",
+      "htmlFileName": "projects/10119445048147469496/files/8636948462471233159",
+      "localHtml": ".stitch/designs/desktop-exam-result.html"
     }
   }
 }

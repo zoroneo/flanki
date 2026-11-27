@@ -1,9 +1,13 @@
+import 'dart:math' as math;
+
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/models/card.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/card_content_parser.dart';
 import '../../../../core/widgets/cards/card_action_sheet.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_status_pill.dart';
 
 String stripHtml(String text) => CardContentParser.stripHtml(text);
 
@@ -22,20 +26,19 @@ class DesktopCardRowItem extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
 
     return Container(
       margin: const EdgeInsets.only(bottom: AppSpacing.s6),
       decoration: BoxDecoration(
         color: isSelected
-            ? theme.colorScheme.primary.withValues(alpha: 0.1)
+            ? theme.colorScheme.primary.withValues(alpha: 0.08)
             : theme.colorScheme.card,
         borderRadius: AppRadius.borderMd,
         border: Border.all(
-          color: isSelected
-              ? theme.colorScheme.primary
-              : theme.colorScheme.border,
-          width: isSelected ? 1.5 : 1.0,
+          color: isSelected ? theme.colorScheme.primary : colors.borderHairline,
+          width: isSelected ? 1.5 : AppDimensions.hairline,
         ),
       ),
       child: MouseRegion(
@@ -84,18 +87,12 @@ class DesktopCardRowItem extends StatelessWidget {
                       ),
                     ),
                     if (card.isSuspended)
-                      Container(
+                      FlankiStatusPill(
+                        label: l10n.filterSuspended,
+                        tone: FlankiPillTone.warning,
                         padding: AppEdgeInsets.badgeSm,
-                        decoration: BoxDecoration(
-                          color: context.colors.warning.withValues(alpha: 0.15),
-                          borderRadius: AppRadius.borderSm,
-                        ),
-                        child: Text(
-                          l10n.filterSuspended,
-                          style: context.textStyles.badge.copyWith(
-                            color: context.colors.warning,
-                          ),
-                        ),
+                        borderRadius: AppRadius.borderSm,
+                        fontSize: AppTypography.badge,
                       ),
                   ],
                 ),
@@ -127,56 +124,41 @@ class MobileCardRowItem extends StatelessWidget {
     required this.onTap,
   });
 
+  static const int _matureThresholdDays = 21;
+
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
+    final now = DateTime.now();
 
     return Padding(
-      padding: const EdgeInsets.only(bottom: AppSpacing.sm),
-      child: Card(
+      padding: const EdgeInsets.only(bottom: AppSpacing.s10),
+      child: FlankiHairlineCard(
         key: AppWidgetKeys.card(card.id),
-        filled: true,
-        padding: EdgeInsets.zero,
-        child: MouseRegion(
-          cursor: SystemMouseCursors.click,
-          child: GestureDetector(
-            behavior: HitTestBehavior.opaque,
-            onTap: onTap,
-            child: Padding(
-              padding: AppEdgeInsets.all16,
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  if (card.hasFlag)
-                    Container(
-                      width: AppSpacing.sm,
-                      height: AppSpacing.sm,
-                      margin: const EdgeInsets.only(
-                        top: AppSpacing.xs,
-                        right: AppSpacing.sm,
-                      ),
-                      decoration: BoxDecoration(
-                        color: CardActionSheet.getFlagColor(context, card.flag),
-                        shape: BoxShape.circle,
-                      ),
-                    ),
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        _buildFrontText(context, theme),
-                        AppGaps.v4,
-                        _buildBackText(context, theme),
-                        AppGaps.v8,
-                        _buildMetaRow(context, theme, l10n),
-                      ],
-                    ),
-                  ),
-                ],
-              ),
+        backgroundColor: card.isSuspended ? colors.surfaceSubtle : null,
+        padding: const EdgeInsets.symmetric(
+          horizontal: AppSpacing.smPlus + 2,
+          vertical: AppSpacing.smPlus + 2,
+        ),
+        onTap: onTap,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(child: _buildFrontText(context, theme)),
+                AppGaps.h8,
+                _buildTrailingIcon(context, theme, colors),
+              ],
             ),
-          ),
+            AppGaps.v4,
+            _buildBackText(context, theme),
+            AppGaps.v10,
+            _buildMetaRow(context, theme, colors, l10n, now),
+          ],
         ),
       ),
     );
@@ -188,8 +170,11 @@ class MobileCardRowItem extends StatelessWidget {
       maxLines: 2,
       overflow: TextOverflow.ellipsis,
       style: context.textStyles.smallSemiBold.copyWith(
-        color: theme.colorScheme.foreground,
-        decoration: card.isSuspended ? TextDecoration.lineThrough : null,
+        fontSize: AppTypography.small + 1,
+        fontWeight: card.isSuspended ? FontWeight.w500 : FontWeight.w600,
+        color: card.isSuspended
+            ? theme.colorScheme.mutedForeground
+            : theme.colorScheme.foreground,
       ),
     );
   }
@@ -199,29 +184,233 @@ class MobileCardRowItem extends StatelessWidget {
       stripHtml(card.back),
       maxLines: 2,
       overflow: TextOverflow.ellipsis,
-      style: context.textStyles.xSmallMuted,
+      style: context.textStyles.xSmallMuted.copyWith(
+        fontSize: AppTypography.small - 1,
+        color: card.isSuspended
+            ? theme.colorScheme.mutedForeground.withValues(alpha: 0.75)
+            : theme.colorScheme.mutedForeground,
+      ),
     );
   }
 
-  Widget _buildMetaRow(BuildContext context, ThemeData theme, dynamic l10n) {
+  Widget _buildTrailingIcon(
+    BuildContext context,
+    ThemeData theme,
+    AppColorsExtension colors,
+  ) {
+    if (card.isSuspended) {
+      return Icon(
+        LucideIcons.circlePause,
+        size: AppIconSize.md,
+        color: theme.colorScheme.mutedForeground,
+      );
+    }
+    if (card.hasFlag) {
+      return Icon(
+        LucideIcons.flag,
+        size: AppIconSize.md,
+        color: CardActionSheet.getFlagColor(context, card.flag),
+      );
+    }
+    if (card.intervalDays >= _matureThresholdDays) {
+      return Icon(
+        LucideIcons.badgeCheck,
+        size: AppIconSize.md,
+        color: colors.ratingEasyInk,
+      );
+    }
+    return Icon(
+      LucideIcons.chevronRight,
+      size: AppIconSize.md,
+      color: theme.colorScheme.mutedForeground,
+    );
+  }
+
+  Widget _buildMetaRow(
+    BuildContext context,
+    ThemeData theme,
+    AppColorsExtension colors,
+    AppLocalizations l10n,
+    DateTime now,
+  ) {
+    const pillPadding = EdgeInsets.symmetric(
+      horizontal: AppSpacing.sm,
+      vertical: AppSpacing.xxs + 1,
+    );
+    final rawDeckLabel = deckTitle ?? card.deckId;
+    final compactDeckLabel = _formatCompactDeckLabel(rawDeckLabel);
+    final fsrsMetric = _buildFsrsMetric();
+    final dueWidget = _buildDueText(context, theme, colors, l10n, now);
+
     return Row(
+      crossAxisAlignment: CrossAxisAlignment.center,
       children: [
-        Text(
-          l10n.deckPrefix(deckTitle ?? card.deckId),
-          style: context.textStyles.captionMuted,
-        ),
-        const Spacer(),
-        Text(
-          card.intervalDays > 0
-              ? l10n.intervalBadge(card.intervalDays)
-              : l10n.newBadge,
-          style: context.textStyles.captionSemiBold.copyWith(
-            color: card.intervalDays > 0
-                ? theme.colorScheme.primary
-                : context.colors.success,
+        Expanded(
+          child: Row(
+            children: [
+              if (compactDeckLabel.isNotEmpty) ...[
+                Flexible(
+                  child: FlankiStatusPill(
+                    label: compactDeckLabel,
+                    backgroundColor: card.isSuspended
+                        ? theme.colorScheme.card
+                        : colors.surfaceSubtle,
+                    foregroundColor: theme.colorScheme.mutedForeground,
+                    padding: pillPadding,
+                    borderRadius: AppRadius.borderFull,
+                    fontWeight: FontWeight.w500,
+                    fontSize: AppTypography.sub,
+                  ),
+                ),
+                AppGaps.h8,
+              ],
+              _buildStatePill(theme, l10n, now, pillPadding),
+            ],
           ),
         ),
+        if (dueWidget != null || fsrsMetric != null) ...[
+          AppGaps.h8,
+          Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              ?dueWidget,
+              if (dueWidget != null && fsrsMetric != null) AppGaps.h8,
+              if (fsrsMetric != null)
+                Text(
+                  fsrsMetric,
+                  style: context.textStyles.codeSmall.copyWith(
+                    color: theme.colorScheme.mutedForeground,
+                  ),
+                ),
+            ],
+          ),
+        ],
       ],
     );
+  }
+
+  String _formatCompactDeckLabel(String raw) {
+    final trimmed = raw.trim();
+    if (!trimmed.contains('::') || trimmed.length <= 22) return trimmed;
+    final parts = trimmed
+        .split('::')
+        .map((p) => p.trim())
+        .where((p) => p.isNotEmpty)
+        .toList();
+    return parts.isNotEmpty ? parts.last : trimmed;
+  }
+
+  FlankiStatusPill _buildStatePill(
+    ThemeData theme,
+    AppLocalizations l10n,
+    DateTime now,
+    EdgeInsetsGeometry pillPadding,
+  ) {
+    if (card.isSuspended) {
+      return FlankiStatusPill(
+        label: l10n.cardStateSuspended,
+        backgroundColor: theme.colorScheme.card,
+        foregroundColor: theme.colorScheme.mutedForeground,
+        padding: pillPadding,
+        borderRadius: AppRadius.borderFull,
+        fontWeight: FontWeight.w500,
+        fontSize: AppTypography.sub,
+      );
+    }
+    if (card.reps == 0) {
+      return FlankiStatusPill(
+        label: l10n.cardStateNew,
+        tone: FlankiPillTone.neutral,
+        padding: pillPadding,
+        borderRadius: AppRadius.borderFull,
+        fontWeight: FontWeight.w500,
+        fontSize: AppTypography.sub,
+      );
+    }
+    if (card.intervalDays >= _matureThresholdDays) {
+      return FlankiStatusPill(
+        label: l10n.cardStateMature,
+        tone: FlankiPillTone.success,
+        padding: pillPadding,
+        borderRadius: AppRadius.borderFull,
+        fontWeight: FontWeight.w500,
+        fontSize: AppTypography.sub,
+      );
+    }
+    if (card.due != null && !card.due!.isAfter(now)) {
+      return FlankiStatusPill(
+        label: l10n.cardStateDue,
+        tone: FlankiPillTone.due,
+        padding: pillPadding,
+        borderRadius: AppRadius.borderFull,
+        fontWeight: FontWeight.w500,
+        fontSize: AppTypography.sub,
+      );
+    }
+    return FlankiStatusPill(
+      label: l10n.cardStateLearning,
+      tone: FlankiPillTone.info,
+      padding: pillPadding,
+      borderRadius: AppRadius.borderFull,
+      fontWeight: FontWeight.w500,
+      fontSize: AppTypography.sub,
+    );
+  }
+
+  Widget? _buildDueText(
+    BuildContext context,
+    ThemeData theme,
+    AppColorsExtension colors,
+    AppLocalizations l10n,
+    DateTime now,
+  ) {
+    if (card.isSuspended) return null;
+
+    if (card.reps == 0 && card.due == null) {
+      return Text(
+        l10n.notStudiedYetLabel,
+        style: context.textStyles.subMuted.copyWith(
+          fontFeatures: const [FontFeature.tabularFigures()],
+        ),
+      );
+    }
+    if (card.due != null && !card.due!.isAfter(now)) {
+      return Text(
+        l10n.dueTodayLabel,
+        style: context.textStyles.subSemiBold.copyWith(
+          fontWeight: FontWeight.w500,
+          color: colors.ratingAgainInk,
+          fontFeatures: const [FontFeature.tabularFigures()],
+        ),
+      );
+    }
+    if (card.due != null) {
+      final daysLeft = math.max(1, card.due!.difference(now).inDays);
+      return Text(
+        l10n.dueInDaysLabel(daysLeft),
+        style: context.textStyles.subMuted.copyWith(
+          fontFeatures: const [FontFeature.tabularFigures()],
+        ),
+      );
+    }
+    if (card.intervalDays > 0) {
+      return Text(
+        l10n.dueInDaysLabel(card.intervalDays),
+        style: context.textStyles.subMuted.copyWith(
+          fontFeatures: const [FontFeature.tabularFigures()],
+        ),
+      );
+    }
+    return null;
+  }
+
+  String? _buildFsrsMetric() {
+    if (card.stability > 0) {
+      return 'S: ${card.stability.toStringAsFixed(1)}d';
+    }
+    if (card.difficulty > 0) {
+      return 'D: ${card.difficulty.toStringAsFixed(1)}/10';
+    }
+    return null;
   }
 }

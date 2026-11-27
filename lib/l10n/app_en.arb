@@ -1639,5 +1639,33 @@
   "flagBlueLabel": "Blue flag",
   "flagPinkLabel": "Pink flag",
   "flagTurquoiseLabel": "Cyan flag",
-  "flagPurpleLabel": "Purple flag"
+  "flagPurpleLabel": "Purple flag",
+  "browserScreenTitle": "Card browser",
+  "browserCardCountPill": "{count} cards",
+  "@browserCardCountPill": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "cardStateDue": "Due",
+  "cardStateLearning": "Learning",
+  "cardStateNew": "New",
+  "cardStateMature": "Mature",
+  "cardStateSuspended": "Suspended",
+  "dueTodayLabel": "Today",
+  "dueInDaysLabel": "In {days}d",
+  "@dueInDaysLabel": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "notStudiedYetLabel": "Not studied",
+  "sortNewest": "Newest first",
+  "sortDueSoonest": "Due soonest",
+  "sortStabilityDesc": "Highest stability",
+  "sortDifficultyDesc": "Highest difficulty",
+  "sortAlphabetical": "Front (A-Z)",
+  "browserSortTooltip": "Sort cards",
+  "browserBackTooltip": "Back",
+  "browserAddCardTooltip": "Add new card"
 }

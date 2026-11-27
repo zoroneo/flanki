@@ -4027,6 +4027,114 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Purple flag'**
   String get flagPurpleLabel;
+
+  /// No description provided for @browserScreenTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Card browser'**
+  String get browserScreenTitle;
+
+  /// No description provided for @browserCardCountPill.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} cards'**
+  String browserCardCountPill(int count);
+
+  /// No description provided for @cardStateDue.
+  ///
+  /// In en, this message translates to:
+  /// **'Due'**
+  String get cardStateDue;
+
+  /// No description provided for @cardStateLearning.
+  ///
+  /// In en, this message translates to:
+  /// **'Learning'**
+  String get cardStateLearning;
+
+  /// No description provided for @cardStateNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New'**
+  String get cardStateNew;
+
+  /// No description provided for @cardStateMature.
+  ///
+  /// In en, this message translates to:
+  /// **'Mature'**
+  String get cardStateMature;
+
+  /// No description provided for @cardStateSuspended.
+  ///
+  /// In en, this message translates to:
+  /// **'Suspended'**
+  String get cardStateSuspended;
+
+  /// No description provided for @dueTodayLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get dueTodayLabel;
+
+  /// No description provided for @dueInDaysLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'In {days}d'**
+  String dueInDaysLabel(int days);
+
+  /// No description provided for @notStudiedYetLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Not studied'**
+  String get notStudiedYetLabel;
+
+  /// No description provided for @sortNewest.
+  ///
+  /// In en, this message translates to:
+  /// **'Newest first'**
+  String get sortNewest;
+
+  /// No description provided for @sortDueSoonest.
+  ///
+  /// In en, this message translates to:
+  /// **'Due soonest'**
+  String get sortDueSoonest;
+
+  /// No description provided for @sortStabilityDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Highest stability'**
+  String get sortStabilityDesc;
+
+  /// No description provided for @sortDifficultyDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Highest difficulty'**
+  String get sortDifficultyDesc;
+
+  /// No description provided for @sortAlphabetical.
+  ///
+  /// In en, this message translates to:
+  /// **'Front (A-Z)'**
+  String get sortAlphabetical;
+
+  /// No description provided for @browserSortTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Sort cards'**
+  String get browserSortTooltip;
+
+  /// No description provided for @browserBackTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get browserBackTooltip;
+
+  /// No description provided for @browserAddCardTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Add new card'**
+  String get browserAddCardTooltip;
 }
 
 class _AppLocalizationsDelegate

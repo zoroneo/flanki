@@ -31,19 +31,29 @@ class CardContentParser {
   static final typeResultRegex = RegExp(r'\[\[TYPE_RESULT:(.*?)\]\]');
   // ignore: deprecated_member_use
   static final curlyTagsRegex = RegExp(r'\{\{[^}]+\}\}');
+  static final _blockHtmlTagRegex = RegExp(
+    r'(?:<br\s*/?>|</?(?:div|p|li|tr|td|th|h[1-6]|blockquote|hr)[^>]*>|<img[^>]*>)',
+    caseSensitive: false,
+  );
   static final _htmlTagRegex = RegExp(r'<[^>]*>');
   static final _whitespaceRegex = RegExp(r'\s+');
 
-  /// Strips HTML tags and normalizes whitespace for plain-text previews & hints.
+  /// Strips HTML tags and internal card markers for clean plain-text previews.
   static String stripHtml(String text) {
     if (text.isEmpty) return '';
     return text
-        .replaceAll(_htmlTagRegex, ' ')
+        .replaceAll(soundRegex, '')
+        .replaceAll(typeInputRegex, '')
+        .replaceAllMapped(typeResultRegex, (m) => m.group(1)!.trim())
+        .replaceAll(curlyTagsRegex, '')
+        .replaceAll(_blockHtmlTagRegex, ' ')
+        .replaceAll(_htmlTagRegex, '')
         .replaceAll('&nbsp;', ' ')
         .replaceAll('&lt;', '<')
         .replaceAll('&gt;', '>')
         .replaceAll('&amp;', '&')
         .replaceAll('&quot;', '"')
+        .replaceAll('&#39;', "'")
         .replaceAll(_whitespaceRegex, ' ')
         .trim();
   }
