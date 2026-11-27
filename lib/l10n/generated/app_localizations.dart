@@ -3913,6 +3913,120 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Review'**
   String get reviewDeckAction;
+
+  /// No description provided for @studyProgressCounter.
+  ///
+  /// In en, this message translates to:
+  /// **'{current} / {total} cards'**
+  String studyProgressCounter(int current, int total);
+
+  /// No description provided for @studyFrontLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Front'**
+  String get studyFrontLabel;
+
+  /// No description provided for @studyAnswerLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer'**
+  String get studyAnswerLabel;
+
+  /// No description provided for @studyHintPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Hint: {hint}'**
+  String studyHintPrefix(String hint);
+
+  /// No description provided for @studyStabilityShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Stability'**
+  String get studyStabilityShort;
+
+  /// No description provided for @studyDifficultyShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Difficulty'**
+  String get studyDifficultyShort;
+
+  /// No description provided for @studyLastStudiedNever.
+  ///
+  /// In en, this message translates to:
+  /// **'Last studied: never'**
+  String get studyLastStudiedNever;
+
+  /// No description provided for @studyLastStudiedToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Last studied: today'**
+  String get studyLastStudiedToday;
+
+  /// No description provided for @studyLastStudiedDaysAgo.
+  ///
+  /// In en, this message translates to:
+  /// **'Last studied: {days}d'**
+  String studyLastStudiedDaysAgo(int days);
+
+  /// No description provided for @studyQueueSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'Queue: {due} due'**
+  String studyQueueSummary(int due);
+
+  /// No description provided for @studyQueueNewSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} new cards'**
+  String studyQueueNewSummary(int count);
+
+  /// No description provided for @studySwipeToRateHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Swipe card left or right to rate quickly'**
+  String get studySwipeToRateHint;
+
+  /// No description provided for @flagRedLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Red flag'**
+  String get flagRedLabel;
+
+  /// No description provided for @flagOrangeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Orange flag'**
+  String get flagOrangeLabel;
+
+  /// No description provided for @flagGreenLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Green flag'**
+  String get flagGreenLabel;
+
+  /// No description provided for @flagBlueLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Blue flag'**
+  String get flagBlueLabel;
+
+  /// No description provided for @flagPinkLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Pink flag'**
+  String get flagPinkLabel;
+
+  /// No description provided for @flagTurquoiseLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cyan flag'**
+  String get flagTurquoiseLabel;
+
+  /// No description provided for @flagPurpleLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Purple flag'**
+  String get flagPurpleLabel;
 }
 
 class _AppLocalizationsDelegate

@@ -2180,4 +2180,72 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get reviewDeckAction => 'Ôn tập';
+
+  @override
+  String studyProgressCounter(int current, int total) {
+    return '$current / $total thẻ';
+  }
+
+  @override
+  String get studyFrontLabel => 'Mặt trước';
+
+  @override
+  String get studyAnswerLabel => 'Đáp án';
+
+  @override
+  String studyHintPrefix(String hint) {
+    return 'Gợi nhớ: $hint';
+  }
+
+  @override
+  String get studyStabilityShort => 'Độ bền';
+
+  @override
+  String get studyDifficultyShort => 'Độ khó';
+
+  @override
+  String get studyLastStudiedNever => 'Lần học trước: chưa học';
+
+  @override
+  String get studyLastStudiedToday => 'Lần học trước: hôm nay';
+
+  @override
+  String studyLastStudiedDaysAgo(int days) {
+    return 'Lần học trước: $days ngày';
+  }
+
+  @override
+  String studyQueueSummary(int due) {
+    return 'Hàng đợi: $due cần ôn';
+  }
+
+  @override
+  String studyQueueNewSummary(int count) {
+    return '$count thẻ mới';
+  }
+
+  @override
+  String get studySwipeToRateHint =>
+      'Vuốt thẻ sang trái hoặc phải để đánh giá nhanh';
+
+  @override
+  String get flagRedLabel => 'Cờ đỏ';
+
+  @override
+  String get flagOrangeLabel => 'Cờ cam';
+
+  @override
+  String get flagGreenLabel => 'Cờ xanh lá';
+
+  @override
+  String get flagBlueLabel => 'Cờ xanh';
+
+  @override
+  String get flagPinkLabel => 'Cờ hồng';
+
+  @override
+  String get flagTurquoiseLabel => 'Cờ ngọc';
+
+  @override
+  String get flagPurpleLabel => 'Cờ tím';
 }

@@ -17,6 +17,19 @@ Color getAnkiFlagColor(BuildContext context, CardFlag flag) {
   };
 }
 
+String getAnkiFlagLabel(AppLocalizations l10n, CardFlag flag) {
+  return switch (flag) {
+    CardFlag.none => '',
+    CardFlag.red => l10n.flagRedLabel,
+    CardFlag.orange => l10n.flagOrangeLabel,
+    CardFlag.green => l10n.flagGreenLabel,
+    CardFlag.blue => l10n.flagBlueLabel,
+    CardFlag.pink => l10n.flagPinkLabel,
+    CardFlag.turquoise => l10n.flagTurquoiseLabel,
+    CardFlag.purple => l10n.flagPurpleLabel,
+  };
+}
+
 class CardFlagSelector extends StatelessWidget {
   final CardFlag currentFlag;
   final ValueChanged<CardFlag> onSelectFlag;

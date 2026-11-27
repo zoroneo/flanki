@@ -13,6 +13,8 @@ import '../../../core/services/card_audio_service.dart';
 import '../../../core/theme/app_tokens.dart';
 import '../../../core/config/settings_notifier.dart';
 import '../../../core/database/database_service.dart';
+import '../../../core/providers/shared_deck_provider.dart';
+import '../../../core/widgets/flanki_progress_bar.dart';
 import '../providers/study_session_notifier.dart';
 import 'widgets/card_action_sheet.dart';
 import 'widgets/scratchpad_overlay.dart';
@@ -47,10 +49,30 @@ class StudySessionScreen extends HookConsumerWidget {
     );
     final canUndo = ref.watch(studySessionProvider.select((s) => s.canUndo));
     final progress = ref.watch(studySessionProvider.select((s) => s.progress));
+    final currentPosition = ref.watch(
+      studySessionProvider.select((s) => s.currentPosition),
+    );
+    final initialCount = ref.watch(
+      studySessionProvider.select((s) => s.initialCount),
+    );
+    final queueDueCount = ref.watch(
+      studySessionProvider.select((s) => s.queueDueCount),
+    );
+    final queueNewCount = ref.watch(
+      studySessionProvider.select((s) => s.queueNewCount),
+    );
     final remainingCount = ref.watch(
       studySessionProvider.select(
         (s) => s.queue.length + (s.currentCard != null ? 1 : 0),
       ),
+    );
+    final deckTitle = ref.watch(
+      sharedDeckListProvider.select((decks) {
+        for (final d in decks) {
+          if (d.id == deckId) return d.title;
+        }
+        return null;
+      }),
     );
     final sessionNotifier = ref.read(studySessionProvider.notifier);
     final (fsrsEnabled, desiredRetention, fsrsParameters) = ref.watch(
@@ -213,6 +235,8 @@ class StudySessionScreen extends HookConsumerWidget {
               l10n: l10n,
               currentCard: currentCard,
               remainingCount: remainingCount,
+              currentPosition: currentPosition,
+              totalCount: initialCount,
               canUndo: canUndo,
               isWhiteboardOpen: isWhiteboardOpen.value,
               onUndo: handleUndo,
@@ -230,12 +254,16 @@ class StudySessionScreen extends HookConsumerWidget {
                     duration: AppDurations.medium,
                     curve: Curves.easeOutCubic,
                     builder: (context, animatedProgress, _) {
-                      return Progress(progress: animatedProgress);
+                      return FlankiProgressBar(
+                        value: animatedProgress,
+                        height: AppSpacing.s3,
+                      );
                     },
                   ),
                   Expanded(
                     child: StudyCardGestureArea(
                       currentCard: currentCard,
+                      deckTitle: deckTitle,
                       isFlipped: isFlipped,
                       isWhiteboardOpen: isWhiteboardOpen.value,
                       flipController: flipController,
@@ -247,6 +275,48 @@ class StudySessionScreen extends HookConsumerWidget {
                       quickFocusTagOffset: quickFocusTagOffset.value,
                       onQuickFocusTagOffsetChanged: (offset) =>
                           quickFocusTagOffset.value = offset,
+                    ),
+                  ),
+                  Center(
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(
+                        maxWidth: AppDimensions.cardMaxWidth,
+                      ),
+                      child: Padding(
+                        padding: EdgeInsets.fromLTRB(
+                          cardPadding,
+                          AppSpacing.none,
+                          cardPadding,
+                          AppSpacing.sm,
+                        ),
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            Text(
+                              l10n.studyQueueSummary(queueDueCount),
+                              style: context.textStyles.xSmall.copyWith(
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.mutedForeground,
+                                fontFeatures: const [
+                                  FontFeature.tabularFigures(),
+                                ],
+                              ),
+                            ),
+                            Text(
+                              l10n.studyQueueNewSummary(queueNewCount),
+                              style: context.textStyles.xSmall.copyWith(
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.mutedForeground,
+                                fontFeatures: const [
+                                  FontFeature.tabularFigures(),
+                                ],
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
                     ),
                   ),
                   StudyBottomActionArea(

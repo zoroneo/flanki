@@ -6,13 +6,15 @@ import '../../../../core/extensions/responsive_extensions.dart';
 import '../../../../core/models/card.dart';
 import '../../../../core/services/desktop_window_service.dart';
 import '../../../../core/theme/app_tokens.dart';
-import 'card_action_sheet.dart';
-import 'draggable_quick_focus_tag.dart';
-
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_label_divider.dart';
 import 'package:flanki/core/widgets/rich_card_content.dart';
+import 'draggable_quick_focus_tag.dart';
+import 'study_card_metadata.dart';
 
 class CardFrontView extends HookWidget {
   final CardModel? card;
+  final String? deckTitle;
   final ThemeData theme;
   final String? typedAnswer;
   final ValueChanged<String>? onAnswerChanged;
@@ -23,6 +25,7 @@ class CardFrontView extends HookWidget {
   const CardFrontView({
     super.key,
     required this.card,
+    this.deckTitle,
     required this.theme,
     this.typedAnswer,
     this.onAnswerChanged,
@@ -68,122 +71,103 @@ class CardFrontView extends HookWidget {
       }
     }
 
-    return Card(
-      clipBehavior: Clip.antiAlias,
-      padding: EdgeInsets.zero,
-      child: SizedBox.expand(
-        child: ClipRRect(
-          borderRadius: theme.borderRadiusLg,
-          child: LayoutBuilder(
-            builder: (context, constraints) {
-              final cardWidth = constraints.maxWidth;
-              final cardHeight = constraints.maxHeight;
+    final rawHint = card?.hint ?? '';
+    final plainHint = CardContentParser.stripHtml(rawHint);
+    final plainFront = CardContentParser.stripHtml(card?.front ?? '');
+    final normalizedHint = plainHint.replaceAll(' ', '');
+    final normalizedFront = plainFront.replaceAll(' ', '');
+    final showSeparateHint =
+        plainHint.isNotEmpty &&
+        (normalizedFront.isEmpty || !normalizedFront.contains(normalizedHint));
 
-              return Stack(
-                fit: StackFit.expand,
-                children: [
-                  CustomScrollView(
-                    controller: scrollController,
-                    clipBehavior: Clip.antiAlias,
-                    physics: const AlwaysScrollableScrollPhysics(),
-                    slivers: [
-                      SliverFillRemaining(
-                        hasScrollBody: false,
-                        child: Padding(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: AppSpacing.xl,
-                            vertical: AppSpacing.lg,
-                          ),
-                          child: Column(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              _buildBadgeRow(context, theme, l10n),
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.zero,
+      clipAntiAlias: true,
+      child: SizedBox.expand(
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            final cardWidth = constraints.maxWidth;
+            final cardHeight = constraints.maxHeight;
+
+            return Stack(
+              fit: StackFit.expand,
+              children: [
+                CustomScrollView(
+                  controller: scrollController,
+                  clipBehavior: Clip.antiAlias,
+                  physics: const AlwaysScrollableScrollPhysics(),
+                  slivers: [
+                    SliverFillRemaining(
+                      hasScrollBody: false,
+                      child: Padding(
+                        padding: AppEdgeInsets.all16,
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            StudyCardSideHeader(
+                              sideLabel: l10n.studyFrontLabel,
+                              deckTitle: deckTitle,
+                            ),
+                            AppGaps.v12,
+                            const Spacer(),
+                            RichCardContent(
+                              content: card?.front ?? '',
+                              autoPlayAudio: true,
+                              typedAnswer: typedAnswer,
+                              typeAnswerFocusNode: focusNode,
+                              onAnswerChanged: onAnswerChanged,
+                              onSubmitAnswer: onSubmitAnswer,
+                              textStyle: context.textStyles.h4.copyWith(
+                                color: theme.colorScheme.foreground,
+                                fontWeight: FontWeight.w700,
+                                letterSpacing: -0.4,
+                              ),
+                            ),
+                            if (showSeparateHint) ...[
                               AppGaps.v16,
-                              RichCardContent(
-                                content: card?.front ?? '',
-                                autoPlayAudio: true,
-                                typedAnswer: typedAnswer,
-                                typeAnswerFocusNode: focusNode,
-                                onAnswerChanged: onAnswerChanged,
-                                onSubmitAnswer: onSubmitAnswer,
-                                textStyle: theme.typography.h2.copyWith(
-                                  color: theme.colorScheme.foreground,
-                                  fontWeight: FontWeight.w700,
-                                ),
+                              StudyCardHintStrip(
+                                hint: l10n.studyHintPrefix(plainHint),
                               ),
                             ],
-                          ),
+                            const Spacer(),
+                          ],
                         ),
                       ),
-                    ],
-                  ),
-                  if (hasTypeInput &&
-                      !isDesktop &&
-                      cardWidth > 0 &&
-                      cardHeight > 0)
-                    DraggableQuickFocusTag(
-                      theme: theme,
-                      isFocused: isFocused,
-                      cardWidth: cardWidth,
-                      cardHeight: cardHeight,
-                      initialOffset: quickFocusTagOffset,
-                      onPositionChanged: onQuickFocusTagOffsetChanged,
-                      onTap: handleQuickFocus,
                     ),
-                ],
-              );
-            },
-          ),
+                  ],
+                ),
+                if (hasTypeInput &&
+                    !isDesktop &&
+                    cardWidth > 0 &&
+                    cardHeight > 0)
+                  DraggableQuickFocusTag(
+                    theme: theme,
+                    isFocused: isFocused,
+                    cardWidth: cardWidth,
+                    cardHeight: cardHeight,
+                    initialOffset: quickFocusTagOffset,
+                    onPositionChanged: onQuickFocusTagOffsetChanged,
+                    onTap: handleQuickFocus,
+                  ),
+              ],
+            );
+          },
         ),
       ),
-    );
-  }
-
-  Widget _buildBadgeRow(BuildContext context, ThemeData theme, dynamic l10n) {
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.center,
-      children: [
-        Container(
-          padding: const EdgeInsets.symmetric(
-            horizontal: AppSpacing.smPlus,
-            vertical: AppSpacing.xs,
-          ),
-          decoration: BoxDecoration(
-            color: theme.colorScheme.muted,
-            borderRadius: AppRadius.borderFull,
-          ),
-          child: Text(
-            l10n.studyQuestion,
-            style: theme.typography.xSmall.copyWith(
-              color: theme.colorScheme.mutedForeground,
-              letterSpacing: 1.1,
-            ),
-          ),
-        ),
-        if (card != null && card!.hasFlag) ...[
-          AppGaps.h8,
-          Container(
-            width: AppSpacing.sm,
-            height: AppSpacing.sm,
-            decoration: BoxDecoration(
-              color: CardActionSheet.getFlagColor(context, card!.flag),
-              shape: BoxShape.circle,
-            ),
-          ),
-        ],
-      ],
     );
   }
 }
 
 class CardBackView extends StatelessWidget {
   final CardModel? card;
+  final String? deckTitle;
   final ThemeData theme;
   final String? typedAnswer;
 
   const CardBackView({
     super.key,
     required this.card,
+    this.deckTitle,
     required this.theme,
     this.typedAnswer,
   });
@@ -191,63 +175,88 @@ class CardBackView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
+    final rawBack = card?.back ?? '';
+    final rawFront = card?.front ?? '';
+    final plainFront = CardContentParser.stripHtml(rawFront);
+    final plainBack = CardContentParser.stripHtml(rawBack);
+    final plainHint = CardContentParser.stripHtml(card?.hint ?? '');
+    final normalizedHint = plainHint.replaceAll(' ', '');
+    final normalizedFront = plainFront.replaceAll(' ', '');
+    final showSeparateHint =
+        plainHint.isNotEmpty &&
+        (normalizedFront.isEmpty || !normalizedFront.contains(normalizedHint));
 
-    return Card(
-      clipBehavior: Clip.antiAlias,
-      padding: EdgeInsets.zero,
+    // Anki/fill-in back templates typically embed {{FrontSide}}, <hr>, or [[TYPE_RESULT:...]].
+    // Only render the front prompt separately when the back side contains only the answer.
+    final backIncludesFrontContext =
+        rawBack.contains('<hr') ||
+        rawBack.contains('[[TYPE_RESULT:') ||
+        (plainFront.isNotEmpty && plainBack.contains(plainFront));
+
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.zero,
+      clipAntiAlias: true,
       child: SizedBox.expand(
-        child: ClipRRect(
-          borderRadius: theme.borderRadiusLg,
-          child: CustomScrollView(
-            clipBehavior: Clip.antiAlias,
-            physics: const AlwaysScrollableScrollPhysics(),
-            slivers: [
-              SliverFillRemaining(
-                hasScrollBody: false,
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: AppSpacing.xl,
-                    vertical: AppSpacing.lg,
-                  ),
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: AppSpacing.smPlus,
-                          vertical: AppSpacing.xs,
+        child: CustomScrollView(
+          clipBehavior: Clip.antiAlias,
+          physics: const AlwaysScrollableScrollPhysics(),
+          slivers: [
+            SliverFillRemaining(
+              hasScrollBody: false,
+              child: Padding(
+                padding: AppEdgeInsets.all16,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    StudyCardSideHeader(
+                      sideLabel: backIncludesFrontContext
+                          ? l10n.studyAnswerLabel
+                          : l10n.studyFrontLabel,
+                      deckTitle: deckTitle,
+                    ),
+                    AppGaps.v12,
+                    if (!backIncludesFrontContext && rawFront.isNotEmpty) ...[
+                      RichCardContent(
+                        content: rawFront,
+                        autoPlayAudio: false,
+                        typedAnswer: typedAnswer,
+                        textStyle: context.textStyles.largeBold.copyWith(
+                          color: theme.colorScheme.foreground,
                         ),
-                        decoration: BoxDecoration(
-                          color: theme.colorScheme.primary.withValues(
-                            alpha: 0.1,
-                          ),
-                          borderRadius: AppRadius.borderFull,
+                      ),
+                      if (showSeparateHint) ...[
+                        AppGaps.v12,
+                        StudyCardHintStrip(
+                          hint: l10n.studyHintPrefix(plainHint),
                         ),
-                        child: Text(
-                          l10n.studyAnswer,
-                          style: theme.typography.xSmall.copyWith(
-                            color: theme.colorScheme.primary,
-                            fontWeight: FontWeight.w700,
-                            letterSpacing: 1.1,
-                          ),
-                        ),
+                      ],
+                      AppGaps.v16,
+                      FlankiLabelDivider(
+                        label: l10n.studyAnswerLabel,
+                        padding: AppEdgeInsets.zero,
                       ),
                       AppGaps.v16,
-                      RichCardContent(
-                        content: card?.back ?? '',
-                        autoPlayAudio: true,
-                        typedAnswer: typedAnswer,
-                        textStyle: theme.typography.h3.copyWith(
-                          color: theme.colorScheme.foreground,
-                          fontWeight: FontWeight.w500,
-                        ),
-                      ),
                     ],
-                  ),
+                    const Spacer(),
+                    RichCardContent(
+                      content: rawBack,
+                      autoPlayAudio: true,
+                      typedAnswer: typedAnswer,
+                      textStyle: context.textStyles.largeSemiBold.copyWith(
+                        color: theme.colorScheme.foreground,
+                        height: AppTypography.lineHeightBody,
+                      ),
+                    ),
+                    const Spacer(),
+                    if (card != null) ...[
+                      AppGaps.v16,
+                      StudyCardFsrsFooter(card: card!),
+                    ],
+                  ],
                 ),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

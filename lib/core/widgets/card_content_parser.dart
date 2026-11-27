@@ -31,6 +31,22 @@ class CardContentParser {
   static final typeResultRegex = RegExp(r'\[\[TYPE_RESULT:(.*?)\]\]');
   // ignore: deprecated_member_use
   static final curlyTagsRegex = RegExp(r'\{\{[^}]+\}\}');
+  static final _htmlTagRegex = RegExp(r'<[^>]*>');
+  static final _whitespaceRegex = RegExp(r'\s+');
+
+  /// Strips HTML tags and normalizes whitespace for plain-text previews & hints.
+  static String stripHtml(String text) {
+    if (text.isEmpty) return '';
+    return text
+        .replaceAll(_htmlTagRegex, ' ')
+        .replaceAll('&nbsp;', ' ')
+        .replaceAll('&lt;', '<')
+        .replaceAll('&gt;', '>')
+        .replaceAll('&amp;', '&')
+        .replaceAll('&quot;', '"')
+        .replaceAll(_whitespaceRegex, ' ')
+        .trim();
+  }
 
   static bool hasTypeInput(String? content) {
     if (content == null || content.isEmpty) return false;

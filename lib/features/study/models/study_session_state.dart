@@ -86,4 +86,23 @@ abstract class StudySessionState with _$StudySessionState {
 
   double get progress =>
       initialCount == 0 ? 1.0 : completedCount / initialCount;
+
+  int get currentPosition =>
+      initialCount == 0 ? 0 : (completedCount + 1).clamp(1, initialCount);
+
+  int get queueDueCount {
+    int count = (currentCard != null && currentCard!.reps > 0) ? 1 : 0;
+    for (final c in queue) {
+      if (c.reps > 0) count++;
+    }
+    return count;
+  }
+
+  int get queueNewCount {
+    int count = (currentCard != null && currentCard!.reps == 0) ? 1 : 0;
+    for (final c in queue) {
+      if (c.reps == 0) count++;
+    }
+    return count;
+  }
 }

@@ -9,6 +9,7 @@ import 'study_card_views.dart';
 class StudyCardFlipper extends StatelessWidget {
   final AnimationController flipController;
   final CardModel? currentCard;
+  final String? deckTitle;
   final bool isFlipped;
   final String typedAnswer;
   final ValueChanged<String> onAnswerChanged;
@@ -22,6 +23,7 @@ class StudyCardFlipper extends StatelessWidget {
     super.key,
     required this.flipController,
     required this.currentCard,
+    this.deckTitle,
     this.isFlipped = false,
     required this.typedAnswer,
     required this.onAnswerChanged,
@@ -93,12 +95,14 @@ class StudyCardFlipper extends StatelessWidget {
                                 transform: Matrix4.identity()..rotateY(math.pi),
                                 child: CardBackView(
                                   card: currentCard,
+                                  deckTitle: deckTitle,
                                   theme: theme,
                                   typedAnswer: typedAnswer,
                                 ),
                               )
                             : CardFrontView(
                                 card: currentCard,
+                                deckTitle: deckTitle,
                                 theme: theme,
                                 typedAnswer: typedAnswer,
                                 onAnswerChanged: onAnswerChanged,

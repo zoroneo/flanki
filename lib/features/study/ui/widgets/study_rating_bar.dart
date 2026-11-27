@@ -32,7 +32,9 @@ class StudyRatingBar extends StatelessWidget {
             interval:
                 intervals[ReviewRating.again] ??
                 '< ${l10n.intervalMinutes(FsrsEngineService.fallbackAgainMinutes)}',
-            backgroundColor: colors.ratingAgain,
+            backgroundColor: colors.ratingAgainSoft,
+            foregroundColor: colors.ratingAgainInk,
+            borderColor: colors.ratingAgain.withValues(alpha: 0.35),
             onTap: () => onRate(ReviewRating.again),
           ),
         ),
@@ -44,7 +46,9 @@ class StudyRatingBar extends StatelessWidget {
             interval:
                 intervals[ReviewRating.hard] ??
                 l10n.intervalDays(FsrsEngineService.fallbackHardIntervalDays),
-            backgroundColor: colors.ratingHard,
+            backgroundColor: colors.ratingHardSoft,
+            foregroundColor: colors.ratingHardInk,
+            borderColor: colors.ratingHard.withValues(alpha: 0.35),
             onTap: () => onRate(ReviewRating.hard),
           ),
         ),
@@ -56,7 +60,9 @@ class StudyRatingBar extends StatelessWidget {
             interval:
                 intervals[ReviewRating.good] ??
                 l10n.intervalDays(FsrsEngineService.fallbackGoodIntervalDays),
-            backgroundColor: colors.ratingGood,
+            backgroundColor: colors.ratingGoodSoft,
+            foregroundColor: colors.ratingGoodInk,
+            borderColor: colors.ratingGood.withValues(alpha: 0.35),
             onTap: () => onRate(ReviewRating.good),
           ),
         ),
@@ -68,7 +74,9 @@ class StudyRatingBar extends StatelessWidget {
             interval:
                 intervals[ReviewRating.easy] ??
                 l10n.intervalDays(FsrsEngineService.fallbackEasyIntervalDays),
-            backgroundColor: colors.ratingEasy,
+            backgroundColor: colors.ratingEasySoft,
+            foregroundColor: colors.ratingEasyInk,
+            borderColor: colors.ratingEasy.withValues(alpha: 0.35),
             onTap: () => onRate(ReviewRating.easy),
           ),
         ),
@@ -82,6 +90,8 @@ class RatingButton extends HookWidget {
   final String interval;
   final String? shortcutHint;
   final m.Color backgroundColor;
+  final m.Color? foregroundColor;
+  final m.Color? borderColor;
   final VoidCallback onTap;
 
   const RatingButton({
@@ -90,12 +100,15 @@ class RatingButton extends HookWidget {
     required this.interval,
     this.shortcutHint,
     required this.backgroundColor,
+    this.foregroundColor,
+    this.borderColor,
     required this.onTap,
   });
 
   @override
   Widget build(BuildContext context) {
     final isPressed = useState(false);
+    final fg = foregroundColor ?? AppColors.white;
 
     return MouseRegion(
       cursor: SystemMouseCursors.click,
@@ -112,31 +125,35 @@ class RatingButton extends HookWidget {
           curve: Curves.easeOutCubic,
           child: Container(
             constraints: const BoxConstraints(
-              minHeight: AppDimensions.ratingButtonMinHeight,
+              minHeight: AppDimensions.ratingButtonMinHeight + AppSpacing.xs,
             ),
-            padding: const EdgeInsets.symmetric(vertical: AppSpacing.sm),
+            padding: AppEdgeInsets.h4v2,
             decoration: BoxDecoration(
               color: backgroundColor,
               borderRadius: AppRadius.borderMd,
-              boxShadow: [
-                BoxShadow(
-                  color: backgroundColor.withValues(alpha: 0.25),
-                  blurRadius: 6,
-                  offset: const Offset(0, 2),
-                ),
-              ],
+              border: borderColor != null
+                  ? Border.all(
+                      color: borderColor!,
+                      width: AppDimensions.hairline,
+                    )
+                  : null,
             ),
             child: Column(
               mainAxisSize: MainAxisSize.min,
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                _buildLabelRow(context),
+                _buildLabelRow(context, fg),
                 AppGaps.v2,
-                Text(
-                  interval,
-                  style: context.textStyles.caption.copyWith(
-                    color: AppColors.white.withValues(alpha: 0.85),
-                    fontWeight: FontWeight.w500,
+                FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(
+                    interval,
+                    maxLines: 1,
+                    style: context.textStyles.sub.copyWith(
+                      color: fg.withValues(alpha: 0.9),
+                      fontWeight: FontWeight.w500,
+                      fontFeatures: const [FontFeature.tabularFigures()],
+                    ),
                   ),
                 ),
               ],
@@ -147,30 +164,34 @@ class RatingButton extends HookWidget {
     );
   }
 
-  Widget _buildLabelRow(BuildContext context) {
-    return Row(
-      mainAxisSize: MainAxisSize.min,
-      mainAxisAlignment: MainAxisAlignment.center,
-      children: [
-        Text(
-          label,
-          style: context.textStyles.navBold.copyWith(color: AppColors.white),
-        ),
-        if (shortcutHint != null) ...[
-          AppGaps.h4,
-          Container(
-            padding: AppEdgeInsets.ratingKeyBadge,
-            decoration: BoxDecoration(
-              color: AppColors.black.withValues(alpha: 0.25),
-              borderRadius: AppRadius.borderSm,
-            ),
-            child: Text(
-              shortcutHint!,
-              style: context.textStyles.badge.copyWith(color: AppColors.white),
-            ),
+  Widget _buildLabelRow(BuildContext context, m.Color fg) {
+    return FittedBox(
+      fit: BoxFit.scaleDown,
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Text(
+            label,
+            maxLines: 1,
+            style: context.textStyles.navBold.copyWith(color: fg),
           ),
+          if (shortcutHint != null) ...[
+            AppGaps.h4,
+            Container(
+              padding: AppEdgeInsets.ratingKeyBadge,
+              decoration: BoxDecoration(
+                color: fg.withValues(alpha: 0.14),
+                borderRadius: AppRadius.borderSm,
+              ),
+              child: Text(
+                shortcutHint!,
+                style: context.textStyles.badge.copyWith(color: fg),
+              ),
+            ),
+          ],
         ],
-      ],
+      ),
     );
   }
 }

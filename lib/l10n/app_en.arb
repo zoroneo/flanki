@@ -1594,5 +1594,50 @@
   "sortTitleAsc": "Name (A-Z)",
   "sortTotalDesc": "Most total cards",
   "sortLastStudiedDesc": "Recently studied",
-  "reviewDeckAction": "Review"
+  "reviewDeckAction": "Review",
+  "studyProgressCounter": "{current} / {total} cards",
+  "@studyProgressCounter": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "studyFrontLabel": "Front",
+  "studyAnswerLabel": "Answer",
+  "studyHintPrefix": "Hint: {hint}",
+  "@studyHintPrefix": {
+    "placeholders": {
+      "hint": { "type": "String" }
+    }
+  },
+  "studyStabilityShort": "Stability",
+  "studyDifficultyShort": "Difficulty",
+  "studyLastStudiedNever": "Last studied: never",
+  "studyLastStudiedToday": "Last studied: today",
+  "studyLastStudiedDaysAgo": "Last studied: {days}d",
+  "@studyLastStudiedDaysAgo": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "studyQueueSummary": "Queue: {due} due",
+  "@studyQueueSummary": {
+    "placeholders": {
+      "due": { "type": "int" }
+    }
+  },
+  "studyQueueNewSummary": "{count} new cards",
+  "@studyQueueNewSummary": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "studySwipeToRateHint": "Swipe card left or right to rate quickly",
+  "flagRedLabel": "Red flag",
+  "flagOrangeLabel": "Orange flag",
+  "flagGreenLabel": "Green flag",
+  "flagBlueLabel": "Blue flag",
+  "flagPinkLabel": "Pink flag",
+  "flagTurquoiseLabel": "Cyan flag",
+  "flagPurpleLabel": "Purple flag"
 }

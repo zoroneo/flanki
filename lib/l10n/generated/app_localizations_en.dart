@@ -2183,4 +2183,71 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reviewDeckAction => 'Review';
+
+  @override
+  String studyProgressCounter(int current, int total) {
+    return '$current / $total cards';
+  }
+
+  @override
+  String get studyFrontLabel => 'Front';
+
+  @override
+  String get studyAnswerLabel => 'Answer';
+
+  @override
+  String studyHintPrefix(String hint) {
+    return 'Hint: $hint';
+  }
+
+  @override
+  String get studyStabilityShort => 'Stability';
+
+  @override
+  String get studyDifficultyShort => 'Difficulty';
+
+  @override
+  String get studyLastStudiedNever => 'Last studied: never';
+
+  @override
+  String get studyLastStudiedToday => 'Last studied: today';
+
+  @override
+  String studyLastStudiedDaysAgo(int days) {
+    return 'Last studied: ${days}d';
+  }
+
+  @override
+  String studyQueueSummary(int due) {
+    return 'Queue: $due due';
+  }
+
+  @override
+  String studyQueueNewSummary(int count) {
+    return '$count new cards';
+  }
+
+  @override
+  String get studySwipeToRateHint => 'Swipe card left or right to rate quickly';
+
+  @override
+  String get flagRedLabel => 'Red flag';
+
+  @override
+  String get flagOrangeLabel => 'Orange flag';
+
+  @override
+  String get flagGreenLabel => 'Green flag';
+
+  @override
+  String get flagBlueLabel => 'Blue flag';
+
+  @override
+  String get flagPinkLabel => 'Pink flag';
+
+  @override
+  String get flagTurquoiseLabel => 'Cyan flag';
+
+  @override
+  String get flagPurpleLabel => 'Purple flag';
 }

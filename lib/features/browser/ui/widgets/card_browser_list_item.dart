@@ -2,23 +2,10 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/models/card.dart';
 import '../../../../core/theme/app_tokens.dart';
-
+import '../../../../core/widgets/card_content_parser.dart';
 import '../../../../core/widgets/cards/card_action_sheet.dart';
 
-final _htmlTagRegex = RegExp(r'<[^>]*>');
-final _whitespaceRegex = RegExp(r'\s+');
-
-String stripHtml(String text) {
-  if (!text.contains('<')) return text;
-  return text
-      .replaceAll(_htmlTagRegex, ' ')
-      .replaceAll('&nbsp;', ' ')
-      .replaceAll('&lt;', '<')
-      .replaceAll('&gt;', '>')
-      .replaceAll('&amp;', '&')
-      .replaceAll(_whitespaceRegex, ' ')
-      .trim();
-}
+String stripHtml(String text) => CardContentParser.stripHtml(text);
 
 class DesktopCardRowItem extends StatelessWidget {
   final CardModel card;

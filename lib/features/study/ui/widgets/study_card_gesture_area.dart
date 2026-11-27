@@ -7,6 +7,7 @@ import 'study_card_flipper.dart';
 
 class StudyCardGestureArea extends StatefulWidget {
   final CardModel? currentCard;
+  final String? deckTitle;
   final bool isFlipped;
   final bool isWhiteboardOpen;
   final AnimationController flipController;
@@ -21,6 +22,7 @@ class StudyCardGestureArea extends StatefulWidget {
   const StudyCardGestureArea({
     super.key,
     required this.currentCard,
+    this.deckTitle,
     required this.isFlipped,
     required this.isWhiteboardOpen,
     required this.flipController,
@@ -89,6 +91,7 @@ class _StudyCardGestureAreaState extends State<StudyCardGestureArea> {
           child: StudyCardFlipper(
             flipController: widget.flipController,
             currentCard: widget.currentCard,
+            deckTitle: widget.deckTitle,
             isFlipped: widget.isFlipped,
             typedAnswer: widget.typedAnswer,
             onAnswerChanged: widget.onAnswerChanged,
