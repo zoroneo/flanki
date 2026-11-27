@@ -42,7 +42,7 @@ final class GrammarSessionNotifierProvider
 }
 
 String _$grammarSessionNotifierHash() =>
-    r'cf04368d6033377f5c71d25235899e1ecc865dcb';
+    r'da274ead4ee7b28608a2a484cdc79547ddefaf1d';
 
 abstract class _$GrammarSessionNotifier extends $Notifier<GrammarSessionState> {
   GrammarSessionState build();

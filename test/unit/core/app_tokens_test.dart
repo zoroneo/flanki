@@ -198,11 +198,22 @@ void main() {
     });
 
     test('semantic alert colors are defined', () {
-      expect(AppColors.success, equals(const Color(0xFF4CAF50)));
-      expect(AppColors.warning, equals(const Color(0xFFFF9800)));
-      expect(AppColors.error, equals(const Color(0xFFF44336)));
-      expect(AppColors.info, equals(const Color(0xFF2196F3)));
-      expect(AppColors.streakFlame, equals(const Color(0xFFFF5722)));
+      expect(AppColors.success, equals(const Color(0xFF16A34A)));
+      expect(AppColors.warning, equals(const Color(0xFFD97706)));
+      expect(AppColors.error, equals(const Color(0xFFDC2626)));
+      expect(AppColors.info, equals(const Color(0xFF2563EB)));
+      expect(AppColors.streakFlame, equals(const Color(0xFFEA580C)));
+    });
+
+    test('Studio Paper and Night Carbon surface tokens match DESIGN.md', () {
+      expect(AppColors.lightBgPage, equals(const Color(0xFFFCFCFD)));
+      expect(AppColors.lightBgSubtle, equals(const Color(0xFFF3F4F7)));
+      expect(AppColors.lightBrandPrimary, equals(const Color(0xFF16171D)));
+      expect(AppColors.lightBorderHairline, equals(const Color(0xFFE2E4EA)));
+      expect(AppColors.darkBgPage, equals(const Color(0xFF0C0D12)));
+      expect(AppColors.darkBgCard, equals(const Color(0xFF14161D)));
+      expect(AppColors.darkBgSubtle, equals(const Color(0xFF1E2028)));
+      expect(AppColors.darkBorderHairline, equals(const Color(0xFF272A34)));
     });
   });
 

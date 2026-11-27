@@ -51,6 +51,7 @@ Map<String, dynamic> _$ExamPaperModelToJson(ExamPaperModel instance) =>
 const _$ExamCategoryEnumMap = {
   ExamCategory.jlpt: 'JLPT',
   ExamCategory.toeic: 'TOEIC',
+  ExamCategory.ielts: 'IELTS',
   ExamCategory.thptqg: 'THPTQG',
   ExamCategory.grammarTest: 'GRAMMAR',
   ExamCategory.custom: 'CUSTOM',

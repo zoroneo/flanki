@@ -228,6 +228,7 @@ abstract final class AppTypography {
 
   // Line heights
   static const double lineHeightNormal = 1.35;
+  static const double lineHeightBody = 1.5;
   static const double lineHeightTight = 1.2;
   static const double lineHeightBadge = 1.1;
 }
@@ -239,6 +240,29 @@ abstract final class AppColors {
   static const Color white = Color(0xFFFFFFFF);
   static const Color black = Color(0xFF000000);
   static const Color mutedGrey = Color(0xFF9E9E9E);
+
+  // Studio Paper (Light) & Night Carbon (Dark) Surface Palette (Stitch DESIGN.md)
+  static const Color lightBgPage = Color(0xFFFCFCFD);
+  static const Color lightBgCard = Color(0xFFFCFCFD);
+  static const Color lightBgSubtle = Color(0xFFF3F4F7);
+  static const Color lightBrandPrimary = Color(0xFF16171D);
+  static const Color lightBrandDark = Color(0xFF0C0D12);
+  static const Color lightBrandSoft = Color(0xFFECEEF2);
+  static const Color lightBrandInk = Color(0xFFF8F9FB);
+  static const Color lightInkPrimary = Color(0xFF14151B);
+  static const Color lightInkMuted = Color(0xFF5E616E);
+  static const Color lightBorderHairline = Color(0xFFE2E4EA);
+
+  static const Color darkBgPage = Color(0xFF0C0D12);
+  static const Color darkBgCard = Color(0xFF14161D);
+  static const Color darkBgSubtle = Color(0xFF1E2028);
+  static const Color darkBrandPrimary = Color(0xFFF5F6FA);
+  static const Color darkBrandDark = Color(0xFFE4E6EE);
+  static const Color darkBrandSoft = Color(0xFF232631);
+  static const Color darkBrandInk = Color(0xFF0C0D12);
+  static const Color darkInkPrimary = Color(0xFFF5F6FA);
+  static const Color darkInkMuted = Color(0xFF9EA2B0);
+  static const Color darkBorderHairline = Color(0xFF272A34);
 
   // FSRS & SM-2 Review Rating Colors
   static const Color ratingAgain = AppColorsExtension.lightRatingAgain;

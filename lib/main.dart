@@ -233,6 +233,50 @@ class FlankiApp extends ConsumerWidget {
       textSmall: () => baseTextStyle.copyWith(fontSize: AppTypography.small),
     );
 
+    final lightColorScheme = ColorSchemes.lightZinc.copyWith(
+      background: () => AppColors.lightBgPage,
+      foreground: () => AppColors.lightInkPrimary,
+      card: () => AppColors.lightBgCard,
+      cardForeground: () => AppColors.lightInkPrimary,
+      popover: () => AppColors.lightBgCard,
+      popoverForeground: () => AppColors.lightInkPrimary,
+      primary: () => AppColors.lightBrandPrimary,
+      primaryForeground: () => AppColors.lightBrandInk,
+      secondary: () => AppColors.lightBgSubtle,
+      secondaryForeground: () => AppColors.lightInkPrimary,
+      muted: () => AppColors.lightBgSubtle,
+      mutedForeground: () => AppColors.lightInkMuted,
+      accent: () => AppColors.lightBrandSoft,
+      accentForeground: () => AppColors.lightInkPrimary,
+      destructive: () => AppColorsExtension.lightRatingAgain,
+      destructiveForeground: () => AppColors.lightBrandInk,
+      border: () => AppColors.lightBorderHairline,
+      input: () => AppColors.lightBorderHairline,
+      ring: () => AppColors.lightBrandPrimary,
+    );
+
+    final darkColorScheme = ColorSchemes.darkZinc.copyWith(
+      background: () => AppColors.darkBgPage,
+      foreground: () => AppColors.darkInkPrimary,
+      card: () => AppColors.darkBgCard,
+      cardForeground: () => AppColors.darkInkPrimary,
+      popover: () => AppColors.darkBgCard,
+      popoverForeground: () => AppColors.darkInkPrimary,
+      primary: () => AppColors.darkBrandPrimary,
+      primaryForeground: () => AppColors.darkBrandInk,
+      secondary: () => AppColors.darkBgSubtle,
+      secondaryForeground: () => AppColors.darkInkPrimary,
+      muted: () => AppColors.darkBgSubtle,
+      mutedForeground: () => AppColors.darkInkMuted,
+      accent: () => AppColors.darkBrandSoft,
+      accentForeground: () => AppColors.darkInkPrimary,
+      destructive: () => AppColorsExtension.darkRatingAgain,
+      destructiveForeground: () => AppColors.darkBrandInk,
+      border: () => AppColors.darkBorderHairline,
+      input: () => AppColors.darkBorderHairline,
+      ring: () => AppColors.darkBrandPrimary,
+    );
+
     return ShadcnApp.router(
       title: AppConfig.displayAppName,
       debugShowCheckedModeBanner: false,
@@ -248,12 +292,12 @@ class FlankiApp extends ConsumerWidget {
         GlobalCupertinoLocalizations.delegate,
       ],
       theme: ThemeData(
-        colorScheme: ColorSchemes.lightZinc,
+        colorScheme: lightColorScheme,
         radius: AppThemeValues.shadcnRadiusFactor,
         typography: typography,
       ),
       darkTheme: ThemeData(
-        colorScheme: ColorSchemes.darkZinc,
+        colorScheme: darkColorScheme,
         radius: AppThemeValues.shadcnRadiusFactor,
         typography: typography,
       ),

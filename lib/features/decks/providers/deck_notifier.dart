@@ -19,6 +19,73 @@ final totalDueCountProvider = Provider<int>((ref) {
   );
 });
 
+enum DeckSortOption {
+  defaultOrder,
+  dueDesc,
+  titleAsc,
+  totalDesc,
+  lastStudiedDesc,
+}
+
+final deckSortOptionProvider =
+    NotifierProvider<DeckSortOptionNotifier, DeckSortOption>(
+      DeckSortOptionNotifier.new,
+    );
+
+class DeckSortOptionNotifier extends Notifier<DeckSortOption> {
+  @override
+  DeckSortOption build() => DeckSortOption.defaultOrder;
+
+  void setOption(DeckSortOption option) => state = option;
+}
+
+final sortedDeckListProvider = Provider<List<DeckModel>>((ref) {
+  final decks = ref.watch(deckListProvider);
+  final sort = ref.watch(deckSortOptionProvider);
+  if (sort == DeckSortOption.defaultOrder) return decks;
+  final copy = List<DeckModel>.from(decks);
+  switch (sort) {
+    case DeckSortOption.defaultOrder:
+      break;
+    case DeckSortOption.dueDesc:
+      copy.sort((a, b) => b.dueCount.compareTo(a.dueCount));
+    case DeckSortOption.titleAsc:
+      copy.sort(
+        (a, b) => a.title.toLowerCase().compareTo(b.title.toLowerCase()),
+      );
+    case DeckSortOption.totalDesc:
+      copy.sort((a, b) => b.totalCount.compareTo(a.totalCount));
+    case DeckSortOption.lastStudiedDesc:
+      copy.sort((a, b) {
+        final da = a.lastStudied;
+        final db = b.lastStudied;
+        if (da == null && db == null) return 0;
+        if (da == null) return 1;
+        if (db == null) return -1;
+        return db.compareTo(da);
+      });
+  }
+  return copy;
+});
+
+/// Daily review progress across all decks (reviewedToday / (reviewedToday + totalDue)).
+final dailyStudyProgressProvider =
+    Provider<({int reviewedToday, int totalGoal, double ratio})>((ref) {
+      // Recompute whenever deck list / counts change (which also updates on review)
+      final totalDue = ref.watch(totalDueCountProvider);
+      final now = DateTime.now();
+      final todayStart = DateTime(now.year, now.month, now.day);
+      final logs = DatabaseService.instance.getAllReviewLogs();
+      final reviewedToday = logs
+          .where((l) => !l.reviewTime.isBefore(todayStart))
+          .length;
+      final totalGoal = reviewedToday + totalDue;
+      final ratio = totalGoal > 0
+          ? (reviewedToday / totalGoal).clamp(0.0, 1.0)
+          : 0.0;
+      return (reviewedToday: reviewedToday, totalGoal: totalGoal, ratio: ratio);
+    });
+
 class DeckTreeNode {
   final DeckModel deck;
   final String shortName;

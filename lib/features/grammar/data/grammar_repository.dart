@@ -1,6 +1,8 @@
 import 'dart:convert';
 
 import 'package:drift/drift.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../../../core/config/app_config.dart';
@@ -11,6 +13,8 @@ import '../models/grammar_models.dart';
 
 part 'grammar_repository.g.dart';
 
+const String _kGrammarBookmarksKey = 'grammar_bookmarked_units';
+
 @Riverpod(keepAlive: true)
 GrammarRepository grammarRepository(Ref ref) {
   final db = DatabaseService.instance.db;
@@ -18,17 +22,63 @@ GrammarRepository grammarRepository(Ref ref) {
   return repo;
 }
 
+final grammarBookmarksProvider =
+    NotifierProvider<GrammarBookmarksNotifier, Set<String>>(
+      GrammarBookmarksNotifier.new,
+    );
+
+class GrammarBookmarksNotifier extends Notifier<Set<String>> {
+  @override
+  Set<String> build() {
+    final repo = ref.watch(grammarRepositoryProvider);
+    Future.microtask(() async {
+      await repo.init();
+      if (ref.mounted) {
+        state = repo.bookmarkedUnitIds;
+      }
+    });
+    return repo.bookmarkedUnitIds;
+  }
+
+  Future<void> toggle(String unitId) async {
+    final repo = ref.read(grammarRepositoryProvider);
+    await repo.toggleUnitBookmark(unitId);
+    state = repo.bookmarkedUnitIds;
+  }
+}
+
 class GrammarRepository {
   final AppDatabase _db;
+  final FlutterSecureStorage _storage;
 
   // In-memory cache keyed by "unitId:exerciseId" for zero-latency synchronous reads
   final Map<String, GrammarProgressModel> _cache = {};
+  final Set<String> _bookmarkedUnitIds = {};
   bool _isInitialized = false;
 
-  GrammarRepository(this._db);
+  GrammarRepository(this._db, {FlutterSecureStorage? storage})
+    : _storage = storage ?? const FlutterSecureStorage();
 
   String _cacheKey(String unitId, String exerciseId) =>
       '$unitId${GrammarConstants.cacheKeySeparator}$exerciseId';
+
+  Set<String> get bookmarkedUnitIds => Set.unmodifiable(_bookmarkedUnitIds);
+
+  bool isUnitBookmarked(String unitId) => _bookmarkedUnitIds.contains(unitId);
+
+  Future<void> toggleUnitBookmark(String unitId) async {
+    if (_bookmarkedUnitIds.contains(unitId)) {
+      _bookmarkedUnitIds.remove(unitId);
+    } else {
+      _bookmarkedUnitIds.add(unitId);
+    }
+    try {
+      await _storage.write(
+        key: _kGrammarBookmarksKey,
+        value: jsonEncode(_bookmarkedUnitIds.toList()),
+      );
+    } catch (_) {}
+  }
 
   /// Preload all progress entries into memory cache
   Future<void> init() async {
@@ -41,6 +91,17 @@ class GrammarRepository {
       final model = _toModel(entry);
       _cache[_cacheKey(model.unitId, model.exerciseId)] = model;
     }
+    try {
+      final rawBookmarks = await _storage.read(key: _kGrammarBookmarksKey);
+      if (rawBookmarks != null && rawBookmarks.isNotEmpty) {
+        final decoded = jsonDecode(rawBookmarks);
+        if (decoded is List) {
+          _bookmarkedUnitIds
+            ..clear()
+            ..addAll(decoded.map((e) => e.toString()));
+        }
+      }
+    } catch (_) {}
     _isInitialized = true;
   }
 

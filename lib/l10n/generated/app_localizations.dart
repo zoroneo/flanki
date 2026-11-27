@@ -2966,6 +2966,12 @@ abstract class AppLocalizations {
   /// **'TOEIC'**
   String get examCategoryToeic;
 
+  /// No description provided for @examCategoryIelts.
+  ///
+  /// In en, this message translates to:
+  /// **'IELTS'**
+  String get examCategoryIelts;
+
   /// No description provided for @examCategoryThptqg.
   ///
   /// In en, this message translates to:

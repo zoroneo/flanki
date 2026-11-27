@@ -14,8 +14,21 @@ abstract class ExamCatalogState with _$ExamCatalogState {
     @Default([]) List<ExamPaperModel> papers,
     ExamCategory? selectedCategory,
     String? selectedLevel,
+    @Default('') String searchQuery,
+    @Default({}) Map<String, int> latestScores,
+    @Default(0) int unresolvedWrongCount,
     String? error,
   }) = _ExamCatalogState;
+
+  List<ExamPaperModel> get filteredPapers {
+    final q = searchQuery.trim().toLowerCase();
+    if (q.isEmpty) return papers;
+    return papers.where((p) {
+      return p.title.toLowerCase().contains(q) ||
+          p.description.toLowerCase().contains(q) ||
+          p.level.toLowerCase().contains(q);
+    }).toList();
+  }
 
   String? getLocalizedError(AppLocalizations l10n) {
     final err = error;

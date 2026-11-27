@@ -50,52 +50,76 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
   final Color heatmapL2;
   final Color heatmapL3;
 
-  // Underlying static const tokens for Light Theme
-  static const Color lightRatingAgain = Color(0xFFE53935);
-  static const Color lightRatingHard = Color(0xFFF57C00);
-  static const Color lightRatingGood = Color(0xFF1E88E5);
-  static const Color lightRatingEasy = Color(0xFF43A047);
-  static const Color lightStreakFlame = Color(0xFFFF5722);
-  static const Color lightSuccess = Color(0xFF4CAF50);
-  static const Color lightSuccessDark = Color(0xFF388E3C);
-  static const Color lightWarning = Color(0xFFFF9800);
-  static const Color lightError = Color(0xFFF44336);
-  static const Color lightInfo = Color(0xFF2196F3);
-  static const Color lightCramAmber = Color(0xFFFFB300);
-  static const Color lightCramAmberBg = Color(0x26FFB300);
-  static const Color lightAccentCyan = Color(0xFF00BCD4);
-  static const Color lightAccentPurple = Color(0xFF8E24AA);
-  static const Color lightAccentBlue = Color(0xFF1E88E5);
-  static const Color lightAccentOrange = Color(0xFFF57C00);
-  static const Color lightFlagRed = Color(0xFFE53935);
-  static const Color lightFlagOrange = Color(0xFFF57C00);
-  static const Color lightFlagGreen = Color(0xFF43A047);
-  static const Color lightFlagBlue = Color(0xFF1E88E5);
-  static const Color lightFlagPink = Color(0xFFE91E63);
-  static const Color lightFlagTurquoise = Color(0xFF00BCD4);
-  static const Color lightFlagPurple = Color(0xFF8E24AA);
+  // Semantic Soft / Ink pairs & Surfaces (Stitch DESIGN.md)
+  final Color ratingAgainSoft;
+  final Color ratingAgainInk;
+  final Color ratingHardSoft;
+  final Color ratingHardInk;
+  final Color ratingGoodSoft;
+  final Color ratingGoodInk;
+  final Color ratingEasySoft;
+  final Color ratingEasyInk;
+  final Color brandSoft;
+  final Color surfaceSubtle;
+  final Color borderHairline;
+
+  // Underlying static const tokens for Light Theme (Studio Paper / Tailwind Zinc)
+  static const Color lightRatingAgain = Color(0xFFDC2626);
+  static const Color lightRatingHard = Color(0xFFD97706);
+  static const Color lightRatingGood = Color(0xFF2563EB);
+  static const Color lightRatingEasy = Color(0xFF16A34A);
+  static const Color lightStreakFlame = Color(0xFFEA580C);
+  static const Color lightSuccess = Color(0xFF16A34A);
+  static const Color lightSuccessDark = Color(0xFF166534);
+  static const Color lightWarning = Color(0xFFD97706);
+  static const Color lightError = Color(0xFFDC2626);
+  static const Color lightInfo = Color(0xFF2563EB);
+  static const Color lightCramAmber = Color(0xFFD97706);
+  static const Color lightCramAmberBg = Color(0xFFFFFBEB);
+  static const Color lightAccentCyan = Color(0xFF0891B2);
+  static const Color lightAccentPurple = Color(0xFF7C3AED);
+  static const Color lightAccentBlue = Color(0xFF2563EB);
+  static const Color lightAccentOrange = Color(0xFFEA580C);
+  static const Color lightFlagRed = Color(0xFFDC2626);
+  static const Color lightFlagOrange = Color(0xFFEA580C);
+  static const Color lightFlagGreen = Color(0xFF16A34A);
+  static const Color lightFlagBlue = Color(0xFF2563EB);
+  static const Color lightFlagPink = Color(0xFFDB2777);
+  static const Color lightFlagTurquoise = Color(0xFF0891B2);
+  static const Color lightFlagPurple = Color(0xFF7C3AED);
   static const Color lightScratchAmber = Color(0xFFFFE082);
   static const Color lightScratchCyan = Color(0xFF80DEEA);
-  static const Color lightScratchWhite = Color(0xFFFFFFFF);
+  static const Color lightScratchWhite = Color(0xFFF8F9FB);
   static const Color lightScratchRed = Color(0xFFEF5350);
-  static const Color lightScratchBorder = Color(0x42000000);
-  static const Color lightHeatmapL1 = Color(0xFFA5D6A7);
-  static const Color lightHeatmapL2 = Color(0xFF4CAF50);
-  static const Color lightHeatmapL3 = Color(0xFF2E7D32);
+  static const Color lightScratchBorder = Color(0x4214151B);
+  static const Color lightHeatmapL1 = Color(0xFFDCFCE7);
+  static const Color lightHeatmapL2 = Color(0xFF4ADE80);
+  static const Color lightHeatmapL3 = Color(0xFF16A34A);
+  static const Color lightRatingAgainSoft = Color(0xFFFEF2F2);
+  static const Color lightRatingAgainInk = Color(0xFF991B1B);
+  static const Color lightRatingHardSoft = Color(0xFFFFFBEB);
+  static const Color lightRatingHardInk = Color(0xFF92400E);
+  static const Color lightRatingGoodSoft = Color(0xFFEFF6FF);
+  static const Color lightRatingGoodInk = Color(0xFF1E40AF);
+  static const Color lightRatingEasySoft = Color(0xFFF0FDF4);
+  static const Color lightRatingEasyInk = Color(0xFF166534);
+  static const Color lightBrandSoft = Color(0xFFECEEF2);
+  static const Color lightSurfaceSubtle = Color(0xFFF3F4F7);
+  static const Color lightBorderHairline = Color(0xFFE2E4EA);
 
-  // Underlying static const tokens for Dark Theme
+  // Underlying static const tokens for Dark Theme (Night Carbon)
   static const Color darkRatingAgain = Color(0xFFF87171);
   static const Color darkRatingHard = Color(0xFFFB923C);
   static const Color darkRatingGood = Color(0xFF60A5FA);
   static const Color darkRatingEasy = Color(0xFF34D399);
-  static const Color darkStreakFlame = Color(0xFFFF7043);
-  static const Color darkSuccess = Color(0xFF22C55E);
-  static const Color darkSuccessDark = Color(0xFF4ADE80);
+  static const Color darkStreakFlame = Color(0xFFFB923C);
+  static const Color darkSuccess = Color(0xFF34D399);
+  static const Color darkSuccessDark = Color(0xFF6EE7B7);
   static const Color darkWarning = Color(0xFFFB923C);
   static const Color darkError = Color(0xFFF87171);
-  static const Color darkInfo = Color(0xFF38BDF8);
+  static const Color darkInfo = Color(0xFF60A5FA);
   static const Color darkCramAmber = Color(0xFFFBBF24);
-  static const Color darkCramAmberBg = Color(0x26FBBF24);
+  static const Color darkCramAmberBg = Color(0xFF2A1D12);
   static const Color darkAccentCyan = Color(0xFF22D3EE);
   static const Color darkAccentPurple = Color(0xFFC084FC);
   static const Color darkAccentBlue = Color(0xFF60A5FA);
@@ -109,12 +133,23 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
   static const Color darkFlagPurple = Color(0xFFC084FC);
   static const Color darkScratchAmber = Color(0xFFFFE082);
   static const Color darkScratchCyan = Color(0xFF80DEEA);
-  static const Color darkScratchWhite = Color(0xFFF1F5F9);
+  static const Color darkScratchWhite = Color(0xFFF5F6FA);
   static const Color darkScratchRed = Color(0xFFEF5350);
-  static const Color darkScratchBorder = Color(0x33FFFFFF);
-  static const Color darkHeatmapL1 = Color(0xFF1B5E20);
-  static const Color darkHeatmapL2 = Color(0xFF388E3C);
-  static const Color darkHeatmapL3 = Color(0xFF66BB6A);
+  static const Color darkScratchBorder = Color(0x33F5F6FA);
+  static const Color darkHeatmapL1 = Color(0xFF14532D);
+  static const Color darkHeatmapL2 = Color(0xFF15803D);
+  static const Color darkHeatmapL3 = Color(0xFF4ADE80);
+  static const Color darkRatingAgainSoft = Color(0xFF2B1418);
+  static const Color darkRatingAgainInk = Color(0xFFFCA5A5);
+  static const Color darkRatingHardSoft = Color(0xFF2A1D12);
+  static const Color darkRatingHardInk = Color(0xFFFDBA74);
+  static const Color darkRatingGoodSoft = Color(0xFF132036);
+  static const Color darkRatingGoodInk = Color(0xFF93C5FD);
+  static const Color darkRatingEasySoft = Color(0xFF112920);
+  static const Color darkRatingEasyInk = Color(0xFF6EE7B7);
+  static const Color darkBrandSoft = Color(0xFF232631);
+  static const Color darkSurfaceSubtle = Color(0xFF1E2028);
+  static const Color darkBorderHairline = Color(0xFF272A34);
 
   const AppColorsExtension({
     required this.ratingAgain,
@@ -148,6 +183,17 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
     required this.heatmapL1,
     required this.heatmapL2,
     required this.heatmapL3,
+    required this.ratingAgainSoft,
+    required this.ratingAgainInk,
+    required this.ratingHardSoft,
+    required this.ratingHardInk,
+    required this.ratingGoodSoft,
+    required this.ratingGoodInk,
+    required this.ratingEasySoft,
+    required this.ratingEasyInk,
+    required this.brandSoft,
+    required this.surfaceSubtle,
+    required this.borderHairline,
   });
 
   /// Preset màu chuẩn cho Light Theme
@@ -183,6 +229,17 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
     heatmapL1: lightHeatmapL1,
     heatmapL2: lightHeatmapL2,
     heatmapL3: lightHeatmapL3,
+    ratingAgainSoft: lightRatingAgainSoft,
+    ratingAgainInk: lightRatingAgainInk,
+    ratingHardSoft: lightRatingHardSoft,
+    ratingHardInk: lightRatingHardInk,
+    ratingGoodSoft: lightRatingGoodSoft,
+    ratingGoodInk: lightRatingGoodInk,
+    ratingEasySoft: lightRatingEasySoft,
+    ratingEasyInk: lightRatingEasyInk,
+    brandSoft: lightBrandSoft,
+    surfaceSubtle: lightSurfaceSubtle,
+    borderHairline: lightBorderHairline,
   );
 
   /// Preset màu chuẩn cho Dark Theme
@@ -218,6 +275,17 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
     heatmapL1: darkHeatmapL1,
     heatmapL2: darkHeatmapL2,
     heatmapL3: darkHeatmapL3,
+    ratingAgainSoft: darkRatingAgainSoft,
+    ratingAgainInk: darkRatingAgainInk,
+    ratingHardSoft: darkRatingHardSoft,
+    ratingHardInk: darkRatingHardInk,
+    ratingGoodSoft: darkRatingGoodSoft,
+    ratingGoodInk: darkRatingGoodInk,
+    ratingEasySoft: darkRatingEasySoft,
+    ratingEasyInk: darkRatingEasyInk,
+    brandSoft: darkBrandSoft,
+    surfaceSubtle: darkSurfaceSubtle,
+    borderHairline: darkBorderHairline,
   );
 
   @override
@@ -253,6 +321,17 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
     Color? heatmapL1,
     Color? heatmapL2,
     Color? heatmapL3,
+    Color? ratingAgainSoft,
+    Color? ratingAgainInk,
+    Color? ratingHardSoft,
+    Color? ratingHardInk,
+    Color? ratingGoodSoft,
+    Color? ratingGoodInk,
+    Color? ratingEasySoft,
+    Color? ratingEasyInk,
+    Color? brandSoft,
+    Color? surfaceSubtle,
+    Color? borderHairline,
   }) {
     return AppColorsExtension(
       ratingAgain: ratingAgain ?? this.ratingAgain,
@@ -286,6 +365,17 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
       heatmapL1: heatmapL1 ?? this.heatmapL1,
       heatmapL2: heatmapL2 ?? this.heatmapL2,
       heatmapL3: heatmapL3 ?? this.heatmapL3,
+      ratingAgainSoft: ratingAgainSoft ?? this.ratingAgainSoft,
+      ratingAgainInk: ratingAgainInk ?? this.ratingAgainInk,
+      ratingHardSoft: ratingHardSoft ?? this.ratingHardSoft,
+      ratingHardInk: ratingHardInk ?? this.ratingHardInk,
+      ratingGoodSoft: ratingGoodSoft ?? this.ratingGoodSoft,
+      ratingGoodInk: ratingGoodInk ?? this.ratingGoodInk,
+      ratingEasySoft: ratingEasySoft ?? this.ratingEasySoft,
+      ratingEasyInk: ratingEasyInk ?? this.ratingEasyInk,
+      brandSoft: brandSoft ?? this.brandSoft,
+      surfaceSubtle: surfaceSubtle ?? this.surfaceSubtle,
+      borderHairline: borderHairline ?? this.borderHairline,
     );
   }
 
@@ -327,6 +417,17 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
       heatmapL1: Color.lerp(heatmapL1, other.heatmapL1, t)!,
       heatmapL2: Color.lerp(heatmapL2, other.heatmapL2, t)!,
       heatmapL3: Color.lerp(heatmapL3, other.heatmapL3, t)!,
+      ratingAgainSoft: Color.lerp(ratingAgainSoft, other.ratingAgainSoft, t)!,
+      ratingAgainInk: Color.lerp(ratingAgainInk, other.ratingAgainInk, t)!,
+      ratingHardSoft: Color.lerp(ratingHardSoft, other.ratingHardSoft, t)!,
+      ratingHardInk: Color.lerp(ratingHardInk, other.ratingHardInk, t)!,
+      ratingGoodSoft: Color.lerp(ratingGoodSoft, other.ratingGoodSoft, t)!,
+      ratingGoodInk: Color.lerp(ratingGoodInk, other.ratingGoodInk, t)!,
+      ratingEasySoft: Color.lerp(ratingEasySoft, other.ratingEasySoft, t)!,
+      ratingEasyInk: Color.lerp(ratingEasyInk, other.ratingEasyInk, t)!,
+      brandSoft: Color.lerp(brandSoft, other.brandSoft, t)!,
+      surfaceSubtle: Color.lerp(surfaceSubtle, other.surfaceSubtle, t)!,
+      borderHairline: Color.lerp(borderHairline, other.borderHairline, t)!,
     );
   }
 }

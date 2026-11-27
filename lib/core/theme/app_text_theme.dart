@@ -338,17 +338,27 @@ class AppTextTheme {
   // Monospace & Code
   // ---------------------------------------------------------------------------
 
-  /// Monospace code thông dụng (14px, JetBrainsMono).
+  /// Monospace code thông dụng (14px, JetBrainsMono, tabular-nums).
   TextStyle get code => _baseMono.copyWith(
     fontSize: AppTypography.small,
     fontWeight: FontWeight.w500,
+    fontFeatures: const [FontFeature.tabularFigures()],
   );
 
-  /// Monospace code kích thước nhỏ cho IDs, hash, keyboard shortcut keys (11px, JetBrainsMono).
+  /// Monospace code kích thước nhỏ cho IDs, hash, keyboard shortcut keys (11px, JetBrainsMono, tabular-nums).
   TextStyle get codeSmall => _baseMono.copyWith(
     fontSize: AppTypography.sub,
     height: AppTypography.lineHeightTight,
     fontWeight: FontWeight.w500,
+    fontFeatures: const [FontFeature.tabularFigures()],
+  );
+
+  /// Monospace numeric metrics (12px, JetBrainsMono, tabular-nums) cho counts, timers, FSRS metrics.
+  TextStyle get monoMetric => _baseMono.copyWith(
+    fontSize: AppTypography.xSmall,
+    height: AppTypography.lineHeightTight,
+    fontWeight: FontWeight.w500,
+    fontFeatures: const [FontFeature.tabularFigures()],
   );
 }
 

@@ -14,6 +14,8 @@ part 'stats_notifier.g.dart';
 
 @Riverpod(keepAlive: true, name: 'statsNotifierProvider')
 class StatsNotifier extends _$StatsNotifier {
+  StatsPeriod _period = StatsPeriod.days30;
+
   @override
   StatsData build() {
     final sub = DataChangeBus.instance.stream.listen((scope) {
@@ -31,46 +33,89 @@ class StatsNotifier extends _$StatsNotifier {
     state = _computeStats();
   }
 
+  void setPeriod(StatsPeriod period) {
+    if (_period == period) return;
+    _period = period;
+    state = _computeStats();
+  }
+
   void recordStudyDuration(int seconds) {
     StudyTimerService.instance.recordStudyDuration(seconds);
   }
 
   StatsData _computeStats() {
+    final cards = DatabaseService.instance.getAllCards();
+    int matureCount = 0;
+    int learningCount = 0;
+    int newCount = 0;
+    for (final card in cards) {
+      if (card.isSuspended) continue;
+      if (card.reps == 0) {
+        newCount++;
+      } else if (card.intervalDays >= 21) {
+        matureCount++;
+      } else {
+        learningCount++;
+      }
+    }
+
     final logs = DatabaseService.instance.getAllReviewLogs();
     if (logs.isEmpty) {
-      return StatsData.initial();
+      return StatsData.initial().copyWith(
+        period: _period,
+        matureCardsCount: matureCount,
+        learningCardsCount: learningCount,
+        newCardsCount: newCount,
+      );
     }
 
     final now = DateTime.now();
     final todayStart = DateTime(now.year, now.month, now.day);
+    final yesterdayStart = todayStart.subtract(AppDurations.day1);
+    final periodCutoff = _period.days > 0
+        ? todayStart.subtract(Duration(days: _period.days - 1))
+        : null;
 
     int reviewedToday = 0;
-    int successfulReviews = 0;
+    int reviewedYesterday = 0;
+    int periodReviews = 0;
+    int successfulPeriodReviews = 0;
 
     // Group reviews by Day (yyyy-mm-dd)
     final reviewsPerDay = <String, int>{};
 
     for (final log in logs) {
-      // Retention: ratings Hard, Good, Easy are remembered; Again is lapse
-      if (log.rating != ReviewRating.again) {
-        successfulReviews++;
+      if (periodCutoff == null || !log.reviewTime.isBefore(periodCutoff)) {
+        periodReviews++;
+        if (log.rating != ReviewRating.again) {
+          successfulPeriodReviews++;
+        }
       }
 
-      if (log.reviewTime.isAfter(todayStart)) {
+      if (!log.reviewTime.isBefore(todayStart)) {
         reviewedToday++;
+      } else if (!log.reviewTime.isBefore(yesterdayStart)) {
+        reviewedYesterday++;
       }
 
       final dayKey = AppConfig.formatDayKey(log.reviewTime);
       reviewsPerDay[dayKey] = (reviewsPerDay[dayKey] ?? 0) + 1;
     }
 
-    final retention = logs.isNotEmpty ? (successfulReviews / logs.length) : 0.0;
+    final retention = periodReviews > 0
+        ? (successfulPeriodReviews / periodReviews)
+        : 0.0;
 
     // Study time: prefer tracked real duration, or fallback to configured seconds per card
     final trackedSeconds = StudyTimerService.instance.trackedStudySecondsToday;
     final studyTimeMinutes = trackedSeconds > 0
         ? (trackedSeconds / 60).ceil()
         : (reviewedToday * AppConfig.fallbackSecondsPerCard / 60).round();
+    final avgSecondsPerCard = reviewedToday > 0
+        ? (trackedSeconds > 0
+              ? (trackedSeconds / reviewedToday).round()
+              : AppConfig.fallbackSecondsPerCard)
+        : 0;
 
     // Calculate Streak
     int streak = 0;
@@ -126,6 +171,12 @@ class StatsNotifier extends _$StatsNotifier {
       studyTimeMinutes: studyTimeMinutes,
       streakDays: streak,
       heatmapLevels: heatmap,
+      period: _period,
+      reviewedYesterday: reviewedYesterday,
+      avgSecondsPerCard: avgSecondsPerCard,
+      matureCardsCount: matureCount,
+      learningCardsCount: learningCount,
+      newCardsCount: newCount,
     );
   }
 }

@@ -42,7 +42,7 @@ final class StudySessionNotifierProvider
 }
 
 String _$studySessionNotifierHash() =>
-    r'c06cafd3ad57a2d55bca56cb342ffe3793aff7ce';
+    r'948a3edcffd565b4280870d70d66092b50f48d92';
 
 abstract class _$StudySessionNotifier extends $Notifier<StudySessionState> {
   StudySessionState build();

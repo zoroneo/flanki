@@ -20,6 +20,7 @@ abstract class GrammarSessionState with _$GrammarSessionState {
     bool? isCurrentCorrect,
     @Default([]) List<GrammarExercise> ghostChallengeQueue,
     @Default(false) bool isGhostChallenge,
+    @Default({}) Set<String> flaggedExerciseIds,
     @Default(false) bool isFinished,
     DateTime? startTime,
     DateTime? questionStartTime,

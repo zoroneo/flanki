@@ -1670,6 +1670,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get examCategoryToeic => 'TOEIC';
 
   @override
+  String get examCategoryIelts => 'IELTS';
+
+  @override
   String get examCategoryThptqg => 'National High School Exam';
 
   @override

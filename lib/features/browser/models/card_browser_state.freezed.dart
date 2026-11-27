@@ -15,7 +15,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$CardBrowserState {
 
- List<CardModel> get allCards; String get searchQuery; CardFilterType get filterType; String? get selectedDeckId;
+ List<CardModel> get allCards; String get searchQuery; CardFilterType get filterType; CardSortOption get sortOption; String? get selectedDeckId;
 /// Create a copy of CardBrowserState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -27,20 +27,20 @@ $CardBrowserStateCopyWith<CardBrowserState> get copyWith => _$CardBrowserStateCo
 @override
 bool operator ==(Object other) {
   final _this = this as CardBrowserState;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CardBrowserState&&const DeepCollectionEquality().equals(other.allCards, _this.allCards)&&(identical(other.searchQuery, _this.searchQuery) || other.searchQuery == _this.searchQuery)&&(identical(other.filterType, _this.filterType) || other.filterType == _this.filterType)&&(identical(other.selectedDeckId, _this.selectedDeckId) || other.selectedDeckId == _this.selectedDeckId));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CardBrowserState&&const DeepCollectionEquality().equals(other.allCards, _this.allCards)&&(identical(other.searchQuery, _this.searchQuery) || other.searchQuery == _this.searchQuery)&&(identical(other.filterType, _this.filterType) || other.filterType == _this.filterType)&&(identical(other.sortOption, _this.sortOption) || other.sortOption == _this.sortOption)&&(identical(other.selectedDeckId, _this.selectedDeckId) || other.selectedDeckId == _this.selectedDeckId));
 }
 
 
 @override
 int get hashCode {
   final _this = this as CardBrowserState;
-  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.allCards),_this.searchQuery,_this.filterType,_this.selectedDeckId);
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.allCards),_this.searchQuery,_this.filterType,_this.sortOption,_this.selectedDeckId);
 }
 
 @override
 String toString() {
   final _this = this as CardBrowserState;
-  return 'CardBrowserState(allCards: ${_this.allCards}, searchQuery: ${_this.searchQuery}, filterType: ${_this.filterType}, selectedDeckId: ${_this.selectedDeckId})';
+  return 'CardBrowserState(allCards: ${_this.allCards}, searchQuery: ${_this.searchQuery}, filterType: ${_this.filterType}, sortOption: ${_this.sortOption}, selectedDeckId: ${_this.selectedDeckId})';
 }
 
 
@@ -51,7 +51,7 @@ abstract mixin class $CardBrowserStateCopyWith<$Res>  {
   factory $CardBrowserStateCopyWith(CardBrowserState value, $Res Function(CardBrowserState) _then) = _$CardBrowserStateCopyWithImpl;
 @useResult
 $Res call({
- List<CardModel> allCards, String searchQuery, CardFilterType filterType, String? selectedDeckId
+ List<CardModel> allCards, String searchQuery, CardFilterType filterType, CardSortOption sortOption, String? selectedDeckId
 });
 
 
@@ -68,12 +68,13 @@ class _$CardBrowserStateCopyWithImpl<$Res>
 
 /// Create a copy of CardBrowserState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? allCards = null,Object? searchQuery = null,Object? filterType = null,Object? selectedDeckId = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? allCards = null,Object? searchQuery = null,Object? filterType = null,Object? sortOption = null,Object? selectedDeckId = freezed,}) {
   return _then(CardBrowserState(
 allCards: null == allCards ? _self.allCards : allCards // ignore: cast_nullable_to_non_nullable
 as List<CardModel>,searchQuery: null == searchQuery ? _self.searchQuery : searchQuery // ignore: cast_nullable_to_non_nullable
 as String,filterType: null == filterType ? _self.filterType : filterType // ignore: cast_nullable_to_non_nullable
-as CardFilterType,selectedDeckId: freezed == selectedDeckId ? _self.selectedDeckId : selectedDeckId // ignore: cast_nullable_to_non_nullable
+as CardFilterType,sortOption: null == sortOption ? _self.sortOption : sortOption // ignore: cast_nullable_to_non_nullable
+as CardSortOption,selectedDeckId: freezed == selectedDeckId ? _self.selectedDeckId : selectedDeckId // ignore: cast_nullable_to_non_nullable
 as String?,
   ));
 }
@@ -159,10 +160,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( List<CardModel> allCards,  String searchQuery,  CardFilterType filterType,  String? selectedDeckId)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( List<CardModel> allCards,  String searchQuery,  CardFilterType filterType,  CardSortOption sortOption,  String? selectedDeckId)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _CardBrowserState() when $default != null:
-return $default(_that.allCards,_that.searchQuery,_that.filterType,_that.selectedDeckId);case _:
+return $default(_that.allCards,_that.searchQuery,_that.filterType,_that.sortOption,_that.selectedDeckId);case _:
   return orElse();
 
 }
@@ -180,10 +181,10 @@ return $default(_that.allCards,_that.searchQuery,_that.filterType,_that.selected
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( List<CardModel> allCards,  String searchQuery,  CardFilterType filterType,  String? selectedDeckId)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( List<CardModel> allCards,  String searchQuery,  CardFilterType filterType,  CardSortOption sortOption,  String? selectedDeckId)  $default,) {final _that = this;
 switch (_that) {
 case _CardBrowserState():
-return $default(_that.allCards,_that.searchQuery,_that.filterType,_that.selectedDeckId);case _:
+return $default(_that.allCards,_that.searchQuery,_that.filterType,_that.sortOption,_that.selectedDeckId);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -200,10 +201,10 @@ return $default(_that.allCards,_that.searchQuery,_that.filterType,_that.selected
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( List<CardModel> allCards,  String searchQuery,  CardFilterType filterType,  String? selectedDeckId)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( List<CardModel> allCards,  String searchQuery,  CardFilterType filterType,  CardSortOption sortOption,  String? selectedDeckId)?  $default,) {final _that = this;
 switch (_that) {
 case _CardBrowserState() when $default != null:
-return $default(_that.allCards,_that.searchQuery,_that.filterType,_that.selectedDeckId);case _:
+return $default(_that.allCards,_that.searchQuery,_that.filterType,_that.sortOption,_that.selectedDeckId);case _:
   return null;
 
 }
@@ -215,7 +216,7 @@ return $default(_that.allCards,_that.searchQuery,_that.filterType,_that.selected
 
 
 class _CardBrowserState extends CardBrowserState {
-  const _CardBrowserState({ List<CardModel> allCards = const [], this.searchQuery = '', this.filterType = CardFilterType.all, this.selectedDeckId}): _allCards = allCards,super._();
+  const _CardBrowserState({ List<CardModel> allCards = const [], this.searchQuery = '', this.filterType = CardFilterType.all, this.sortOption = CardSortOption.newest, this.selectedDeckId}): _allCards = allCards,super._();
   
 
  final  List<CardModel> _allCards;
@@ -227,6 +228,7 @@ class _CardBrowserState extends CardBrowserState {
 
 @override@JsonKey() final  String searchQuery;
 @override@JsonKey() final  CardFilterType filterType;
+@override@JsonKey() final  CardSortOption sortOption;
 @override final  String? selectedDeckId;
 
 /// Create a copy of CardBrowserState
@@ -239,18 +241,18 @@ _$CardBrowserStateCopyWith<_CardBrowserState> get copyWith => __$CardBrowserStat
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CardBrowserState&&const DeepCollectionEquality().equals(other.allCards, _allCards)&&(identical(other.searchQuery, searchQuery) || other.searchQuery == searchQuery)&&(identical(other.filterType, filterType) || other.filterType == filterType)&&(identical(other.selectedDeckId, selectedDeckId) || other.selectedDeckId == selectedDeckId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CardBrowserState&&const DeepCollectionEquality().equals(other.allCards, _allCards)&&(identical(other.searchQuery, searchQuery) || other.searchQuery == searchQuery)&&(identical(other.filterType, filterType) || other.filterType == filterType)&&(identical(other.sortOption, sortOption) || other.sortOption == sortOption)&&(identical(other.selectedDeckId, selectedDeckId) || other.selectedDeckId == selectedDeckId));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_allCards),searchQuery,filterType,selectedDeckId);
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_allCards),searchQuery,filterType,sortOption,selectedDeckId);
 }
 
 @override
 String toString() {
-    return 'CardBrowserState(allCards: $allCards, searchQuery: $searchQuery, filterType: $filterType, selectedDeckId: $selectedDeckId)';
+    return 'CardBrowserState(allCards: $allCards, searchQuery: $searchQuery, filterType: $filterType, sortOption: $sortOption, selectedDeckId: $selectedDeckId)';
 }
 
 
@@ -261,7 +263,7 @@ abstract mixin class _$CardBrowserStateCopyWith<$Res> implements $CardBrowserSta
   factory _$CardBrowserStateCopyWith(_CardBrowserState value, $Res Function(_CardBrowserState) _then) = __$CardBrowserStateCopyWithImpl;
 @override @useResult
 $Res call({
- List<CardModel> allCards, String searchQuery, CardFilterType filterType, String? selectedDeckId
+ List<CardModel> allCards, String searchQuery, CardFilterType filterType, CardSortOption sortOption, String? selectedDeckId
 });
 
 
@@ -278,12 +280,13 @@ class __$CardBrowserStateCopyWithImpl<$Res>
 
 /// Create a copy of CardBrowserState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? allCards = null,Object? searchQuery = null,Object? filterType = null,Object? selectedDeckId = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? allCards = null,Object? searchQuery = null,Object? filterType = null,Object? sortOption = null,Object? selectedDeckId = freezed,}) {
   return _then(_CardBrowserState(
 allCards: null == allCards ? _self._allCards : allCards // ignore: cast_nullable_to_non_nullable
 as List<CardModel>,searchQuery: null == searchQuery ? _self.searchQuery : searchQuery // ignore: cast_nullable_to_non_nullable
 as String,filterType: null == filterType ? _self.filterType : filterType // ignore: cast_nullable_to_non_nullable
-as CardFilterType,selectedDeckId: freezed == selectedDeckId ? _self.selectedDeckId : selectedDeckId // ignore: cast_nullable_to_non_nullable
+as CardFilterType,sortOption: null == sortOption ? _self.sortOption : sortOption // ignore: cast_nullable_to_non_nullable
+as CardSortOption,selectedDeckId: freezed == selectedDeckId ? _self.selectedDeckId : selectedDeckId // ignore: cast_nullable_to_non_nullable
 as String?,
   ));
 }

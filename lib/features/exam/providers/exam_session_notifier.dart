@@ -70,6 +70,7 @@ class ExamSessionNotifier extends Notifier<ExamSessionState> {
         totalDurationSeconds: durationSec,
         isFinished: false,
         isSubmitting: false,
+        isDrillMode: false,
         submission: null,
         wrongQuestions: [],
       );
@@ -84,6 +85,27 @@ class ExamSessionNotifier extends Notifier<ExamSessionState> {
       );
       state = state.copyWith(isLoading: false, error: '$errExamLoadPrefix$e');
     }
+  }
+
+  void initWrongNotebookDrill(List<ExamQuestionModel> drillQuestions) {
+    _timer?.cancel();
+    state = state.copyWith(
+      isLoading: false,
+      error: null,
+      paper: null,
+      sections: const [],
+      questions: drillQuestions,
+      currentIndex: 0,
+      selectedAnswers: const {},
+      flaggedQuestionIds: const {},
+      remainingSeconds: 0,
+      totalDurationSeconds: 0,
+      isFinished: false,
+      isSubmitting: false,
+      isDrillMode: true,
+      submission: null,
+      wrongQuestions: const [],
+    );
   }
 
   Future<void> reloadQuestions() async {
@@ -184,12 +206,13 @@ class ExamSessionNotifier extends Notifier<ExamSessionState> {
         }
       }
 
+      final paperId = state.paper?.id ?? 'wrong_notebook_drill';
       final submission = ExamSubmissionModel(
         id: IdHelper.examSubmissionId(
-          state.paper!.id,
+          paperId,
           now.millisecondsSinceEpoch,
         ),
-        examId: state.paper!.id,
+        examId: paperId,
         score: score,
         totalCorrect: totalCorrect,
         totalQuestions: state.questions.length,
@@ -198,10 +221,12 @@ class ExamSessionNotifier extends Notifier<ExamSessionState> {
         submittedAt: now,
       );
 
-      await _repository.submitExam(
-        submission: submission,
-        wrongQuestions: wrongList,
-      );
+      if (!state.isDrillMode && state.paper != null) {
+        await _repository.submitExam(
+          submission: submission,
+          wrongQuestions: wrongList,
+        );
+      }
 
       state = state.copyWith(
         isFinished: true,

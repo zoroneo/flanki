@@ -1083,6 +1083,7 @@
   "unansweredPlaceholder": "(Unanswered)",
   "examCategoryJlpt": "JLPT",
   "examCategoryToeic": "TOEIC",
+  "examCategoryIelts": "IELTS",
   "examCategoryThptqg": "National High School Exam",
   "examCategoryGrammarTest": "Grammar Mastery Test",
   "examCategoryCustom": "Custom Exam",

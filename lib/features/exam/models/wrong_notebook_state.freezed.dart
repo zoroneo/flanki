@@ -13,9 +13,9 @@ part of 'wrong_notebook_state.dart';
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
-mixin _$WrongNotebookState {
+mixin _$WrongNotebookState implements DiagnosticableTreeMixin {
 
- bool get isLoading; List<WrongQuestionModel> get questions; WrongQuestionStatus? get filterStatus; String? get error;
+ bool get isLoading; List<WrongQuestionModel> get questions; List<WrongNotebookItem> get allItems; WrongQuestionStatus? get filterStatus; String? get error;
 /// Create a copy of WrongNotebookState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -23,24 +23,31 @@ mixin _$WrongNotebookState {
 $WrongNotebookStateCopyWith<WrongNotebookState> get copyWith => _$WrongNotebookStateCopyWithImpl<WrongNotebookState>(this as WrongNotebookState, _$identity);
 
 
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as WrongNotebookState;
+  properties
+    ..add(DiagnosticsProperty('type', 'WrongNotebookState'))
+    ..add(DiagnosticsProperty('isLoading', _this.isLoading))..add(DiagnosticsProperty('questions', _this.questions))..add(DiagnosticsProperty('allItems', _this.allItems))..add(DiagnosticsProperty('filterStatus', _this.filterStatus))..add(DiagnosticsProperty('error', _this.error));
+}
 
 @override
 bool operator ==(Object other) {
   final _this = this as WrongNotebookState;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is WrongNotebookState&&(identical(other.isLoading, _this.isLoading) || other.isLoading == _this.isLoading)&&const DeepCollectionEquality().equals(other.questions, _this.questions)&&(identical(other.filterStatus, _this.filterStatus) || other.filterStatus == _this.filterStatus)&&(identical(other.error, _this.error) || other.error == _this.error));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is WrongNotebookState&&(identical(other.isLoading, _this.isLoading) || other.isLoading == _this.isLoading)&&const DeepCollectionEquality().equals(other.questions, _this.questions)&&const DeepCollectionEquality().equals(other.allItems, _this.allItems)&&(identical(other.filterStatus, _this.filterStatus) || other.filterStatus == _this.filterStatus)&&(identical(other.error, _this.error) || other.error == _this.error));
 }
 
 
 @override
 int get hashCode {
   final _this = this as WrongNotebookState;
-  return Object.hash(runtimeType,_this.isLoading,const DeepCollectionEquality().hash(_this.questions),_this.filterStatus,_this.error);
+  return Object.hash(runtimeType,_this.isLoading,const DeepCollectionEquality().hash(_this.questions),const DeepCollectionEquality().hash(_this.allItems),_this.filterStatus,_this.error);
 }
 
 @override
-String toString() {
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
   final _this = this as WrongNotebookState;
-  return 'WrongNotebookState(isLoading: ${_this.isLoading}, questions: ${_this.questions}, filterStatus: ${_this.filterStatus}, error: ${_this.error})';
+  return 'WrongNotebookState(isLoading: ${_this.isLoading}, questions: ${_this.questions}, allItems: ${_this.allItems}, filterStatus: ${_this.filterStatus}, error: ${_this.error})';
 }
 
 
@@ -51,7 +58,7 @@ abstract mixin class $WrongNotebookStateCopyWith<$Res>  {
   factory $WrongNotebookStateCopyWith(WrongNotebookState value, $Res Function(WrongNotebookState) _then) = _$WrongNotebookStateCopyWithImpl;
 @useResult
 $Res call({
- bool isLoading, List<WrongQuestionModel> questions, WrongQuestionStatus? filterStatus, String? error
+ bool isLoading, List<WrongQuestionModel> questions, List<WrongNotebookItem> allItems, WrongQuestionStatus? filterStatus, String? error
 });
 
 
@@ -68,11 +75,12 @@ class _$WrongNotebookStateCopyWithImpl<$Res>
 
 /// Create a copy of WrongNotebookState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? isLoading = null,Object? questions = null,Object? filterStatus = freezed,Object? error = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? isLoading = null,Object? questions = null,Object? allItems = null,Object? filterStatus = freezed,Object? error = freezed,}) {
   return _then(WrongNotebookState(
 isLoading: null == isLoading ? _self.isLoading : isLoading // ignore: cast_nullable_to_non_nullable
 as bool,questions: null == questions ? _self.questions : questions // ignore: cast_nullable_to_non_nullable
-as List<WrongQuestionModel>,filterStatus: freezed == filterStatus ? _self.filterStatus : filterStatus // ignore: cast_nullable_to_non_nullable
+as List<WrongQuestionModel>,allItems: null == allItems ? _self.allItems : allItems // ignore: cast_nullable_to_non_nullable
+as List<WrongNotebookItem>,filterStatus: freezed == filterStatus ? _self.filterStatus : filterStatus // ignore: cast_nullable_to_non_nullable
 as WrongQuestionStatus?,error: freezed == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
 as String?,
   ));
@@ -159,10 +167,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( bool isLoading,  List<WrongQuestionModel> questions,  WrongQuestionStatus? filterStatus,  String? error)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( bool isLoading,  List<WrongQuestionModel> questions,  List<WrongNotebookItem> allItems,  WrongQuestionStatus? filterStatus,  String? error)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _WrongNotebookState() when $default != null:
-return $default(_that.isLoading,_that.questions,_that.filterStatus,_that.error);case _:
+return $default(_that.isLoading,_that.questions,_that.allItems,_that.filterStatus,_that.error);case _:
   return orElse();
 
 }
@@ -180,10 +188,10 @@ return $default(_that.isLoading,_that.questions,_that.filterStatus,_that.error);
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( bool isLoading,  List<WrongQuestionModel> questions,  WrongQuestionStatus? filterStatus,  String? error)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( bool isLoading,  List<WrongQuestionModel> questions,  List<WrongNotebookItem> allItems,  WrongQuestionStatus? filterStatus,  String? error)  $default,) {final _that = this;
 switch (_that) {
 case _WrongNotebookState():
-return $default(_that.isLoading,_that.questions,_that.filterStatus,_that.error);case _:
+return $default(_that.isLoading,_that.questions,_that.allItems,_that.filterStatus,_that.error);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -200,10 +208,10 @@ return $default(_that.isLoading,_that.questions,_that.filterStatus,_that.error);
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( bool isLoading,  List<WrongQuestionModel> questions,  WrongQuestionStatus? filterStatus,  String? error)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( bool isLoading,  List<WrongQuestionModel> questions,  List<WrongNotebookItem> allItems,  WrongQuestionStatus? filterStatus,  String? error)?  $default,) {final _that = this;
 switch (_that) {
 case _WrongNotebookState() when $default != null:
-return $default(_that.isLoading,_that.questions,_that.filterStatus,_that.error);case _:
+return $default(_that.isLoading,_that.questions,_that.allItems,_that.filterStatus,_that.error);case _:
   return null;
 
 }
@@ -214,8 +222,8 @@ return $default(_that.isLoading,_that.questions,_that.filterStatus,_that.error);
 /// @nodoc
 
 
-class _WrongNotebookState extends WrongNotebookState {
-  const _WrongNotebookState({this.isLoading = false,  List<WrongQuestionModel> questions = const [], this.filterStatus, this.error}): _questions = questions,super._();
+class _WrongNotebookState extends WrongNotebookState with DiagnosticableTreeMixin {
+  const _WrongNotebookState({this.isLoading = false,  List<WrongQuestionModel> questions = const [],  List<WrongNotebookItem> allItems = const [], this.filterStatus, this.error}): _questions = questions,_allItems = allItems,super._();
   
 
 @override@JsonKey() final  bool isLoading;
@@ -224,6 +232,13 @@ class _WrongNotebookState extends WrongNotebookState {
   if (_questions is EqualUnmodifiableListView) return _questions;
   // ignore: implicit_dynamic_type
   return EqualUnmodifiableListView(_questions);
+}
+
+ final  List<WrongNotebookItem> _allItems;
+@override@JsonKey() List<WrongNotebookItem> get allItems {
+  if (_allItems is EqualUnmodifiableListView) return _allItems;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_allItems);
 }
 
 @override final  WrongQuestionStatus? filterStatus;
@@ -236,21 +251,27 @@ class _WrongNotebookState extends WrongNotebookState {
 _$WrongNotebookStateCopyWith<_WrongNotebookState> get copyWith => __$WrongNotebookStateCopyWithImpl<_WrongNotebookState>(this, _$identity);
 
 
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'WrongNotebookState'))
+    ..add(DiagnosticsProperty('isLoading', isLoading))..add(DiagnosticsProperty('questions', questions))..add(DiagnosticsProperty('allItems', allItems))..add(DiagnosticsProperty('filterStatus', filterStatus))..add(DiagnosticsProperty('error', error));
+}
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _WrongNotebookState&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&const DeepCollectionEquality().equals(other.questions, _questions)&&(identical(other.filterStatus, filterStatus) || other.filterStatus == filterStatus)&&(identical(other.error, error) || other.error == error));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _WrongNotebookState&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&const DeepCollectionEquality().equals(other.questions, _questions)&&const DeepCollectionEquality().equals(other.allItems, _allItems)&&(identical(other.filterStatus, filterStatus) || other.filterStatus == filterStatus)&&(identical(other.error, error) || other.error == error));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,isLoading,const DeepCollectionEquality().hash(_questions),filterStatus,error);
+    return Object.hash(runtimeType,isLoading,const DeepCollectionEquality().hash(_questions),const DeepCollectionEquality().hash(_allItems),filterStatus,error);
 }
 
 @override
-String toString() {
-    return 'WrongNotebookState(isLoading: $isLoading, questions: $questions, filterStatus: $filterStatus, error: $error)';
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'WrongNotebookState(isLoading: $isLoading, questions: $questions, allItems: $allItems, filterStatus: $filterStatus, error: $error)';
 }
 
 
@@ -261,7 +282,7 @@ abstract mixin class _$WrongNotebookStateCopyWith<$Res> implements $WrongNoteboo
   factory _$WrongNotebookStateCopyWith(_WrongNotebookState value, $Res Function(_WrongNotebookState) _then) = __$WrongNotebookStateCopyWithImpl;
 @override @useResult
 $Res call({
- bool isLoading, List<WrongQuestionModel> questions, WrongQuestionStatus? filterStatus, String? error
+ bool isLoading, List<WrongQuestionModel> questions, List<WrongNotebookItem> allItems, WrongQuestionStatus? filterStatus, String? error
 });
 
 
@@ -278,11 +299,12 @@ class __$WrongNotebookStateCopyWithImpl<$Res>
 
 /// Create a copy of WrongNotebookState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? isLoading = null,Object? questions = null,Object? filterStatus = freezed,Object? error = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? isLoading = null,Object? questions = null,Object? allItems = null,Object? filterStatus = freezed,Object? error = freezed,}) {
   return _then(_WrongNotebookState(
 isLoading: null == isLoading ? _self.isLoading : isLoading // ignore: cast_nullable_to_non_nullable
 as bool,questions: null == questions ? _self._questions : questions // ignore: cast_nullable_to_non_nullable
-as List<WrongQuestionModel>,filterStatus: freezed == filterStatus ? _self.filterStatus : filterStatus // ignore: cast_nullable_to_non_nullable
+as List<WrongQuestionModel>,allItems: null == allItems ? _self._allItems : allItems // ignore: cast_nullable_to_non_nullable
+as List<WrongNotebookItem>,filterStatus: freezed == filterStatus ? _self.filterStatus : filterStatus // ignore: cast_nullable_to_non_nullable
 as WrongQuestionStatus?,error: freezed == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
 as String?,
   ));

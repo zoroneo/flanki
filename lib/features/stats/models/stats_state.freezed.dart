@@ -15,7 +15,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$StatsData {
 
- double get retentionRate; int get reviewedToday; int get totalReviews; int get studyTimeMinutes; int get streakDays; List<List<int>> get heatmapLevels;
+ double get retentionRate; int get reviewedToday; int get totalReviews; int get studyTimeMinutes; int get streakDays; List<List<int>> get heatmapLevels; StatsPeriod get period; int get reviewedYesterday; int get avgSecondsPerCard; int get matureCardsCount; int get learningCardsCount; int get newCardsCount;
 /// Create a copy of StatsData
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -27,20 +27,20 @@ $StatsDataCopyWith<StatsData> get copyWith => _$StatsDataCopyWithImpl<StatsData>
 @override
 bool operator ==(Object other) {
   final _this = this as StatsData;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is StatsData&&(identical(other.retentionRate, _this.retentionRate) || other.retentionRate == _this.retentionRate)&&(identical(other.reviewedToday, _this.reviewedToday) || other.reviewedToday == _this.reviewedToday)&&(identical(other.totalReviews, _this.totalReviews) || other.totalReviews == _this.totalReviews)&&(identical(other.studyTimeMinutes, _this.studyTimeMinutes) || other.studyTimeMinutes == _this.studyTimeMinutes)&&(identical(other.streakDays, _this.streakDays) || other.streakDays == _this.streakDays)&&const DeepCollectionEquality().equals(other.heatmapLevels, _this.heatmapLevels));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is StatsData&&(identical(other.retentionRate, _this.retentionRate) || other.retentionRate == _this.retentionRate)&&(identical(other.reviewedToday, _this.reviewedToday) || other.reviewedToday == _this.reviewedToday)&&(identical(other.totalReviews, _this.totalReviews) || other.totalReviews == _this.totalReviews)&&(identical(other.studyTimeMinutes, _this.studyTimeMinutes) || other.studyTimeMinutes == _this.studyTimeMinutes)&&(identical(other.streakDays, _this.streakDays) || other.streakDays == _this.streakDays)&&const DeepCollectionEquality().equals(other.heatmapLevels, _this.heatmapLevels)&&(identical(other.period, _this.period) || other.period == _this.period)&&(identical(other.reviewedYesterday, _this.reviewedYesterday) || other.reviewedYesterday == _this.reviewedYesterday)&&(identical(other.avgSecondsPerCard, _this.avgSecondsPerCard) || other.avgSecondsPerCard == _this.avgSecondsPerCard)&&(identical(other.matureCardsCount, _this.matureCardsCount) || other.matureCardsCount == _this.matureCardsCount)&&(identical(other.learningCardsCount, _this.learningCardsCount) || other.learningCardsCount == _this.learningCardsCount)&&(identical(other.newCardsCount, _this.newCardsCount) || other.newCardsCount == _this.newCardsCount));
 }
 
 
 @override
 int get hashCode {
   final _this = this as StatsData;
-  return Object.hash(runtimeType,_this.retentionRate,_this.reviewedToday,_this.totalReviews,_this.studyTimeMinutes,_this.streakDays,const DeepCollectionEquality().hash(_this.heatmapLevels));
+  return Object.hash(runtimeType,_this.retentionRate,_this.reviewedToday,_this.totalReviews,_this.studyTimeMinutes,_this.streakDays,const DeepCollectionEquality().hash(_this.heatmapLevels),_this.period,_this.reviewedYesterday,_this.avgSecondsPerCard,_this.matureCardsCount,_this.learningCardsCount,_this.newCardsCount);
 }
 
 @override
 String toString() {
   final _this = this as StatsData;
-  return 'StatsData(retentionRate: ${_this.retentionRate}, reviewedToday: ${_this.reviewedToday}, totalReviews: ${_this.totalReviews}, studyTimeMinutes: ${_this.studyTimeMinutes}, streakDays: ${_this.streakDays}, heatmapLevels: ${_this.heatmapLevels})';
+  return 'StatsData(retentionRate: ${_this.retentionRate}, reviewedToday: ${_this.reviewedToday}, totalReviews: ${_this.totalReviews}, studyTimeMinutes: ${_this.studyTimeMinutes}, streakDays: ${_this.streakDays}, heatmapLevels: ${_this.heatmapLevels}, period: ${_this.period}, reviewedYesterday: ${_this.reviewedYesterday}, avgSecondsPerCard: ${_this.avgSecondsPerCard}, matureCardsCount: ${_this.matureCardsCount}, learningCardsCount: ${_this.learningCardsCount}, newCardsCount: ${_this.newCardsCount})';
 }
 
 
@@ -51,7 +51,7 @@ abstract mixin class $StatsDataCopyWith<$Res>  {
   factory $StatsDataCopyWith(StatsData value, $Res Function(StatsData) _then) = _$StatsDataCopyWithImpl;
 @useResult
 $Res call({
- double retentionRate, int reviewedToday, int totalReviews, int studyTimeMinutes, int streakDays, List<List<int>> heatmapLevels
+ double retentionRate, int reviewedToday, int totalReviews, int studyTimeMinutes, int streakDays, List<List<int>> heatmapLevels, StatsPeriod period, int reviewedYesterday, int avgSecondsPerCard, int matureCardsCount, int learningCardsCount, int newCardsCount
 });
 
 
@@ -68,7 +68,7 @@ class _$StatsDataCopyWithImpl<$Res>
 
 /// Create a copy of StatsData
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? retentionRate = null,Object? reviewedToday = null,Object? totalReviews = null,Object? studyTimeMinutes = null,Object? streakDays = null,Object? heatmapLevels = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? retentionRate = null,Object? reviewedToday = null,Object? totalReviews = null,Object? studyTimeMinutes = null,Object? streakDays = null,Object? heatmapLevels = null,Object? period = null,Object? reviewedYesterday = null,Object? avgSecondsPerCard = null,Object? matureCardsCount = null,Object? learningCardsCount = null,Object? newCardsCount = null,}) {
   return _then(StatsData(
 retentionRate: null == retentionRate ? _self.retentionRate : retentionRate // ignore: cast_nullable_to_non_nullable
 as double,reviewedToday: null == reviewedToday ? _self.reviewedToday : reviewedToday // ignore: cast_nullable_to_non_nullable
@@ -76,7 +76,13 @@ as int,totalReviews: null == totalReviews ? _self.totalReviews : totalReviews //
 as int,studyTimeMinutes: null == studyTimeMinutes ? _self.studyTimeMinutes : studyTimeMinutes // ignore: cast_nullable_to_non_nullable
 as int,streakDays: null == streakDays ? _self.streakDays : streakDays // ignore: cast_nullable_to_non_nullable
 as int,heatmapLevels: null == heatmapLevels ? _self.heatmapLevels : heatmapLevels // ignore: cast_nullable_to_non_nullable
-as List<List<int>>,
+as List<List<int>>,period: null == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as StatsPeriod,reviewedYesterday: null == reviewedYesterday ? _self.reviewedYesterday : reviewedYesterday // ignore: cast_nullable_to_non_nullable
+as int,avgSecondsPerCard: null == avgSecondsPerCard ? _self.avgSecondsPerCard : avgSecondsPerCard // ignore: cast_nullable_to_non_nullable
+as int,matureCardsCount: null == matureCardsCount ? _self.matureCardsCount : matureCardsCount // ignore: cast_nullable_to_non_nullable
+as int,learningCardsCount: null == learningCardsCount ? _self.learningCardsCount : learningCardsCount // ignore: cast_nullable_to_non_nullable
+as int,newCardsCount: null == newCardsCount ? _self.newCardsCount : newCardsCount // ignore: cast_nullable_to_non_nullable
+as int,
   ));
 }
 
@@ -161,10 +167,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( double retentionRate,  int reviewedToday,  int totalReviews,  int studyTimeMinutes,  int streakDays,  List<List<int>> heatmapLevels)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( double retentionRate,  int reviewedToday,  int totalReviews,  int studyTimeMinutes,  int streakDays,  List<List<int>> heatmapLevels,  StatsPeriod period,  int reviewedYesterday,  int avgSecondsPerCard,  int matureCardsCount,  int learningCardsCount,  int newCardsCount)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _StatsData() when $default != null:
-return $default(_that.retentionRate,_that.reviewedToday,_that.totalReviews,_that.studyTimeMinutes,_that.streakDays,_that.heatmapLevels);case _:
+return $default(_that.retentionRate,_that.reviewedToday,_that.totalReviews,_that.studyTimeMinutes,_that.streakDays,_that.heatmapLevels,_that.period,_that.reviewedYesterday,_that.avgSecondsPerCard,_that.matureCardsCount,_that.learningCardsCount,_that.newCardsCount);case _:
   return orElse();
 
 }
@@ -182,10 +188,10 @@ return $default(_that.retentionRate,_that.reviewedToday,_that.totalReviews,_that
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( double retentionRate,  int reviewedToday,  int totalReviews,  int studyTimeMinutes,  int streakDays,  List<List<int>> heatmapLevels)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( double retentionRate,  int reviewedToday,  int totalReviews,  int studyTimeMinutes,  int streakDays,  List<List<int>> heatmapLevels,  StatsPeriod period,  int reviewedYesterday,  int avgSecondsPerCard,  int matureCardsCount,  int learningCardsCount,  int newCardsCount)  $default,) {final _that = this;
 switch (_that) {
 case _StatsData():
-return $default(_that.retentionRate,_that.reviewedToday,_that.totalReviews,_that.studyTimeMinutes,_that.streakDays,_that.heatmapLevels);case _:
+return $default(_that.retentionRate,_that.reviewedToday,_that.totalReviews,_that.studyTimeMinutes,_that.streakDays,_that.heatmapLevels,_that.period,_that.reviewedYesterday,_that.avgSecondsPerCard,_that.matureCardsCount,_that.learningCardsCount,_that.newCardsCount);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -202,10 +208,10 @@ return $default(_that.retentionRate,_that.reviewedToday,_that.totalReviews,_that
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( double retentionRate,  int reviewedToday,  int totalReviews,  int studyTimeMinutes,  int streakDays,  List<List<int>> heatmapLevels)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( double retentionRate,  int reviewedToday,  int totalReviews,  int studyTimeMinutes,  int streakDays,  List<List<int>> heatmapLevels,  StatsPeriod period,  int reviewedYesterday,  int avgSecondsPerCard,  int matureCardsCount,  int learningCardsCount,  int newCardsCount)?  $default,) {final _that = this;
 switch (_that) {
 case _StatsData() when $default != null:
-return $default(_that.retentionRate,_that.reviewedToday,_that.totalReviews,_that.studyTimeMinutes,_that.streakDays,_that.heatmapLevels);case _:
+return $default(_that.retentionRate,_that.reviewedToday,_that.totalReviews,_that.studyTimeMinutes,_that.streakDays,_that.heatmapLevels,_that.period,_that.reviewedYesterday,_that.avgSecondsPerCard,_that.matureCardsCount,_that.learningCardsCount,_that.newCardsCount);case _:
   return null;
 
 }
@@ -217,7 +223,7 @@ return $default(_that.retentionRate,_that.reviewedToday,_that.totalReviews,_that
 
 
 class _StatsData extends StatsData {
-  const _StatsData({required this.retentionRate, required this.reviewedToday, required this.totalReviews, required this.studyTimeMinutes, required this.streakDays, required  List<List<int>> heatmapLevels}): _heatmapLevels = heatmapLevels,super._();
+  const _StatsData({required this.retentionRate, required this.reviewedToday, required this.totalReviews, required this.studyTimeMinutes, required this.streakDays, required  List<List<int>> heatmapLevels, this.period = StatsPeriod.days30, this.reviewedYesterday = 0, this.avgSecondsPerCard = 0, this.matureCardsCount = 0, this.learningCardsCount = 0, this.newCardsCount = 0}): _heatmapLevels = heatmapLevels,super._();
   
 
 @override final  double retentionRate;
@@ -232,6 +238,12 @@ class _StatsData extends StatsData {
   return EqualUnmodifiableListView(_heatmapLevels);
 }
 
+@override@JsonKey() final  StatsPeriod period;
+@override@JsonKey() final  int reviewedYesterday;
+@override@JsonKey() final  int avgSecondsPerCard;
+@override@JsonKey() final  int matureCardsCount;
+@override@JsonKey() final  int learningCardsCount;
+@override@JsonKey() final  int newCardsCount;
 
 /// Create a copy of StatsData
 /// with the given fields replaced by the non-null parameter values.
@@ -243,18 +255,18 @@ _$StatsDataCopyWith<_StatsData> get copyWith => __$StatsDataCopyWithImpl<_StatsD
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _StatsData&&(identical(other.retentionRate, retentionRate) || other.retentionRate == retentionRate)&&(identical(other.reviewedToday, reviewedToday) || other.reviewedToday == reviewedToday)&&(identical(other.totalReviews, totalReviews) || other.totalReviews == totalReviews)&&(identical(other.studyTimeMinutes, studyTimeMinutes) || other.studyTimeMinutes == studyTimeMinutes)&&(identical(other.streakDays, streakDays) || other.streakDays == streakDays)&&const DeepCollectionEquality().equals(other.heatmapLevels, _heatmapLevels));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _StatsData&&(identical(other.retentionRate, retentionRate) || other.retentionRate == retentionRate)&&(identical(other.reviewedToday, reviewedToday) || other.reviewedToday == reviewedToday)&&(identical(other.totalReviews, totalReviews) || other.totalReviews == totalReviews)&&(identical(other.studyTimeMinutes, studyTimeMinutes) || other.studyTimeMinutes == studyTimeMinutes)&&(identical(other.streakDays, streakDays) || other.streakDays == streakDays)&&const DeepCollectionEquality().equals(other.heatmapLevels, _heatmapLevels)&&(identical(other.period, period) || other.period == period)&&(identical(other.reviewedYesterday, reviewedYesterday) || other.reviewedYesterday == reviewedYesterday)&&(identical(other.avgSecondsPerCard, avgSecondsPerCard) || other.avgSecondsPerCard == avgSecondsPerCard)&&(identical(other.matureCardsCount, matureCardsCount) || other.matureCardsCount == matureCardsCount)&&(identical(other.learningCardsCount, learningCardsCount) || other.learningCardsCount == learningCardsCount)&&(identical(other.newCardsCount, newCardsCount) || other.newCardsCount == newCardsCount));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,retentionRate,reviewedToday,totalReviews,studyTimeMinutes,streakDays,const DeepCollectionEquality().hash(_heatmapLevels));
+    return Object.hash(runtimeType,retentionRate,reviewedToday,totalReviews,studyTimeMinutes,streakDays,const DeepCollectionEquality().hash(_heatmapLevels),period,reviewedYesterday,avgSecondsPerCard,matureCardsCount,learningCardsCount,newCardsCount);
 }
 
 @override
 String toString() {
-    return 'StatsData(retentionRate: $retentionRate, reviewedToday: $reviewedToday, totalReviews: $totalReviews, studyTimeMinutes: $studyTimeMinutes, streakDays: $streakDays, heatmapLevels: $heatmapLevels)';
+    return 'StatsData(retentionRate: $retentionRate, reviewedToday: $reviewedToday, totalReviews: $totalReviews, studyTimeMinutes: $studyTimeMinutes, streakDays: $streakDays, heatmapLevels: $heatmapLevels, period: $period, reviewedYesterday: $reviewedYesterday, avgSecondsPerCard: $avgSecondsPerCard, matureCardsCount: $matureCardsCount, learningCardsCount: $learningCardsCount, newCardsCount: $newCardsCount)';
 }
 
 
@@ -265,7 +277,7 @@ abstract mixin class _$StatsDataCopyWith<$Res> implements $StatsDataCopyWith<$Re
   factory _$StatsDataCopyWith(_StatsData value, $Res Function(_StatsData) _then) = __$StatsDataCopyWithImpl;
 @override @useResult
 $Res call({
- double retentionRate, int reviewedToday, int totalReviews, int studyTimeMinutes, int streakDays, List<List<int>> heatmapLevels
+ double retentionRate, int reviewedToday, int totalReviews, int studyTimeMinutes, int streakDays, List<List<int>> heatmapLevels, StatsPeriod period, int reviewedYesterday, int avgSecondsPerCard, int matureCardsCount, int learningCardsCount, int newCardsCount
 });
 
 
@@ -282,7 +294,7 @@ class __$StatsDataCopyWithImpl<$Res>
 
 /// Create a copy of StatsData
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? retentionRate = null,Object? reviewedToday = null,Object? totalReviews = null,Object? studyTimeMinutes = null,Object? streakDays = null,Object? heatmapLevels = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? retentionRate = null,Object? reviewedToday = null,Object? totalReviews = null,Object? studyTimeMinutes = null,Object? streakDays = null,Object? heatmapLevels = null,Object? period = null,Object? reviewedYesterday = null,Object? avgSecondsPerCard = null,Object? matureCardsCount = null,Object? learningCardsCount = null,Object? newCardsCount = null,}) {
   return _then(_StatsData(
 retentionRate: null == retentionRate ? _self.retentionRate : retentionRate // ignore: cast_nullable_to_non_nullable
 as double,reviewedToday: null == reviewedToday ? _self.reviewedToday : reviewedToday // ignore: cast_nullable_to_non_nullable
@@ -290,7 +302,13 @@ as int,totalReviews: null == totalReviews ? _self.totalReviews : totalReviews //
 as int,studyTimeMinutes: null == studyTimeMinutes ? _self.studyTimeMinutes : studyTimeMinutes // ignore: cast_nullable_to_non_nullable
 as int,streakDays: null == streakDays ? _self.streakDays : streakDays // ignore: cast_nullable_to_non_nullable
 as int,heatmapLevels: null == heatmapLevels ? _self._heatmapLevels : heatmapLevels // ignore: cast_nullable_to_non_nullable
-as List<List<int>>,
+as List<List<int>>,period: null == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as StatsPeriod,reviewedYesterday: null == reviewedYesterday ? _self.reviewedYesterday : reviewedYesterday // ignore: cast_nullable_to_non_nullable
+as int,avgSecondsPerCard: null == avgSecondsPerCard ? _self.avgSecondsPerCard : avgSecondsPerCard // ignore: cast_nullable_to_non_nullable
+as int,matureCardsCount: null == matureCardsCount ? _self.matureCardsCount : matureCardsCount // ignore: cast_nullable_to_non_nullable
+as int,learningCardsCount: null == learningCardsCount ? _self.learningCardsCount : learningCardsCount // ignore: cast_nullable_to_non_nullable
+as int,newCardsCount: null == newCardsCount ? _self.newCardsCount : newCardsCount // ignore: cast_nullable_to_non_nullable
+as int,
   ));
 }
 

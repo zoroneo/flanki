@@ -15,7 +15,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$ExamSessionState {
 
- bool get isLoading; ExamPaperModel? get paper; List<ExamSectionModel> get sections; List<ExamQuestionModel> get questions; int get currentIndex; Map<String, String> get selectedAnswers; Set<String> get flaggedQuestionIds; int get remainingSeconds; int get totalDurationSeconds; bool get isFinished; bool get isSubmitting; ExamSubmissionModel? get submission; List<WrongQuestionModel> get wrongQuestions; String? get error;
+ bool get isLoading; ExamPaperModel? get paper; List<ExamSectionModel> get sections; List<ExamQuestionModel> get questions; int get currentIndex; Map<String, String> get selectedAnswers; Set<String> get flaggedQuestionIds; int get remainingSeconds; int get totalDurationSeconds; bool get isFinished; bool get isSubmitting; bool get isDrillMode; ExamSubmissionModel? get submission; List<WrongQuestionModel> get wrongQuestions; String? get error;
 /// Create a copy of ExamSessionState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -27,20 +27,20 @@ $ExamSessionStateCopyWith<ExamSessionState> get copyWith => _$ExamSessionStateCo
 @override
 bool operator ==(Object other) {
   final _this = this as ExamSessionState;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ExamSessionState&&(identical(other.isLoading, _this.isLoading) || other.isLoading == _this.isLoading)&&(identical(other.paper, _this.paper) || other.paper == _this.paper)&&const DeepCollectionEquality().equals(other.sections, _this.sections)&&const DeepCollectionEquality().equals(other.questions, _this.questions)&&(identical(other.currentIndex, _this.currentIndex) || other.currentIndex == _this.currentIndex)&&const DeepCollectionEquality().equals(other.selectedAnswers, _this.selectedAnswers)&&const DeepCollectionEquality().equals(other.flaggedQuestionIds, _this.flaggedQuestionIds)&&(identical(other.remainingSeconds, _this.remainingSeconds) || other.remainingSeconds == _this.remainingSeconds)&&(identical(other.totalDurationSeconds, _this.totalDurationSeconds) || other.totalDurationSeconds == _this.totalDurationSeconds)&&(identical(other.isFinished, _this.isFinished) || other.isFinished == _this.isFinished)&&(identical(other.isSubmitting, _this.isSubmitting) || other.isSubmitting == _this.isSubmitting)&&(identical(other.submission, _this.submission) || other.submission == _this.submission)&&const DeepCollectionEquality().equals(other.wrongQuestions, _this.wrongQuestions)&&(identical(other.error, _this.error) || other.error == _this.error));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ExamSessionState&&(identical(other.isLoading, _this.isLoading) || other.isLoading == _this.isLoading)&&(identical(other.paper, _this.paper) || other.paper == _this.paper)&&const DeepCollectionEquality().equals(other.sections, _this.sections)&&const DeepCollectionEquality().equals(other.questions, _this.questions)&&(identical(other.currentIndex, _this.currentIndex) || other.currentIndex == _this.currentIndex)&&const DeepCollectionEquality().equals(other.selectedAnswers, _this.selectedAnswers)&&const DeepCollectionEquality().equals(other.flaggedQuestionIds, _this.flaggedQuestionIds)&&(identical(other.remainingSeconds, _this.remainingSeconds) || other.remainingSeconds == _this.remainingSeconds)&&(identical(other.totalDurationSeconds, _this.totalDurationSeconds) || other.totalDurationSeconds == _this.totalDurationSeconds)&&(identical(other.isFinished, _this.isFinished) || other.isFinished == _this.isFinished)&&(identical(other.isSubmitting, _this.isSubmitting) || other.isSubmitting == _this.isSubmitting)&&(identical(other.isDrillMode, _this.isDrillMode) || other.isDrillMode == _this.isDrillMode)&&(identical(other.submission, _this.submission) || other.submission == _this.submission)&&const DeepCollectionEquality().equals(other.wrongQuestions, _this.wrongQuestions)&&(identical(other.error, _this.error) || other.error == _this.error));
 }
 
 
 @override
 int get hashCode {
   final _this = this as ExamSessionState;
-  return Object.hash(runtimeType,_this.isLoading,_this.paper,const DeepCollectionEquality().hash(_this.sections),const DeepCollectionEquality().hash(_this.questions),_this.currentIndex,const DeepCollectionEquality().hash(_this.selectedAnswers),const DeepCollectionEquality().hash(_this.flaggedQuestionIds),_this.remainingSeconds,_this.totalDurationSeconds,_this.isFinished,_this.isSubmitting,_this.submission,const DeepCollectionEquality().hash(_this.wrongQuestions),_this.error);
+  return Object.hash(runtimeType,_this.isLoading,_this.paper,const DeepCollectionEquality().hash(_this.sections),const DeepCollectionEquality().hash(_this.questions),_this.currentIndex,const DeepCollectionEquality().hash(_this.selectedAnswers),const DeepCollectionEquality().hash(_this.flaggedQuestionIds),_this.remainingSeconds,_this.totalDurationSeconds,_this.isFinished,_this.isSubmitting,_this.isDrillMode,_this.submission,const DeepCollectionEquality().hash(_this.wrongQuestions),_this.error);
 }
 
 @override
 String toString() {
   final _this = this as ExamSessionState;
-  return 'ExamSessionState(isLoading: ${_this.isLoading}, paper: ${_this.paper}, sections: ${_this.sections}, questions: ${_this.questions}, currentIndex: ${_this.currentIndex}, selectedAnswers: ${_this.selectedAnswers}, flaggedQuestionIds: ${_this.flaggedQuestionIds}, remainingSeconds: ${_this.remainingSeconds}, totalDurationSeconds: ${_this.totalDurationSeconds}, isFinished: ${_this.isFinished}, isSubmitting: ${_this.isSubmitting}, submission: ${_this.submission}, wrongQuestions: ${_this.wrongQuestions}, error: ${_this.error})';
+  return 'ExamSessionState(isLoading: ${_this.isLoading}, paper: ${_this.paper}, sections: ${_this.sections}, questions: ${_this.questions}, currentIndex: ${_this.currentIndex}, selectedAnswers: ${_this.selectedAnswers}, flaggedQuestionIds: ${_this.flaggedQuestionIds}, remainingSeconds: ${_this.remainingSeconds}, totalDurationSeconds: ${_this.totalDurationSeconds}, isFinished: ${_this.isFinished}, isSubmitting: ${_this.isSubmitting}, isDrillMode: ${_this.isDrillMode}, submission: ${_this.submission}, wrongQuestions: ${_this.wrongQuestions}, error: ${_this.error})';
 }
 
 
@@ -51,7 +51,7 @@ abstract mixin class $ExamSessionStateCopyWith<$Res>  {
   factory $ExamSessionStateCopyWith(ExamSessionState value, $Res Function(ExamSessionState) _then) = _$ExamSessionStateCopyWithImpl;
 @useResult
 $Res call({
- bool isLoading, ExamPaperModel? paper, List<ExamSectionModel> sections, List<ExamQuestionModel> questions, int currentIndex, Map<String, String> selectedAnswers, Set<String> flaggedQuestionIds, int remainingSeconds, int totalDurationSeconds, bool isFinished, bool isSubmitting, ExamSubmissionModel? submission, List<WrongQuestionModel> wrongQuestions, String? error
+ bool isLoading, ExamPaperModel? paper, List<ExamSectionModel> sections, List<ExamQuestionModel> questions, int currentIndex, Map<String, String> selectedAnswers, Set<String> flaggedQuestionIds, int remainingSeconds, int totalDurationSeconds, bool isFinished, bool isSubmitting, bool isDrillMode, ExamSubmissionModel? submission, List<WrongQuestionModel> wrongQuestions, String? error
 });
 
 
@@ -68,7 +68,7 @@ class _$ExamSessionStateCopyWithImpl<$Res>
 
 /// Create a copy of ExamSessionState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? isLoading = null,Object? paper = freezed,Object? sections = null,Object? questions = null,Object? currentIndex = null,Object? selectedAnswers = null,Object? flaggedQuestionIds = null,Object? remainingSeconds = null,Object? totalDurationSeconds = null,Object? isFinished = null,Object? isSubmitting = null,Object? submission = freezed,Object? wrongQuestions = null,Object? error = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? isLoading = null,Object? paper = freezed,Object? sections = null,Object? questions = null,Object? currentIndex = null,Object? selectedAnswers = null,Object? flaggedQuestionIds = null,Object? remainingSeconds = null,Object? totalDurationSeconds = null,Object? isFinished = null,Object? isSubmitting = null,Object? isDrillMode = null,Object? submission = freezed,Object? wrongQuestions = null,Object? error = freezed,}) {
   return _then(ExamSessionState(
 isLoading: null == isLoading ? _self.isLoading : isLoading // ignore: cast_nullable_to_non_nullable
 as bool,paper: freezed == paper ? _self.paper : paper // ignore: cast_nullable_to_non_nullable
@@ -81,6 +81,7 @@ as Set<String>,remainingSeconds: null == remainingSeconds ? _self.remainingSecon
 as int,totalDurationSeconds: null == totalDurationSeconds ? _self.totalDurationSeconds : totalDurationSeconds // ignore: cast_nullable_to_non_nullable
 as int,isFinished: null == isFinished ? _self.isFinished : isFinished // ignore: cast_nullable_to_non_nullable
 as bool,isSubmitting: null == isSubmitting ? _self.isSubmitting : isSubmitting // ignore: cast_nullable_to_non_nullable
+as bool,isDrillMode: null == isDrillMode ? _self.isDrillMode : isDrillMode // ignore: cast_nullable_to_non_nullable
 as bool,submission: freezed == submission ? _self.submission : submission // ignore: cast_nullable_to_non_nullable
 as ExamSubmissionModel?,wrongQuestions: null == wrongQuestions ? _self.wrongQuestions : wrongQuestions // ignore: cast_nullable_to_non_nullable
 as List<WrongQuestionModel>,error: freezed == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
@@ -169,10 +170,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( bool isLoading,  ExamPaperModel? paper,  List<ExamSectionModel> sections,  List<ExamQuestionModel> questions,  int currentIndex,  Map<String, String> selectedAnswers,  Set<String> flaggedQuestionIds,  int remainingSeconds,  int totalDurationSeconds,  bool isFinished,  bool isSubmitting,  ExamSubmissionModel? submission,  List<WrongQuestionModel> wrongQuestions,  String? error)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( bool isLoading,  ExamPaperModel? paper,  List<ExamSectionModel> sections,  List<ExamQuestionModel> questions,  int currentIndex,  Map<String, String> selectedAnswers,  Set<String> flaggedQuestionIds,  int remainingSeconds,  int totalDurationSeconds,  bool isFinished,  bool isSubmitting,  bool isDrillMode,  ExamSubmissionModel? submission,  List<WrongQuestionModel> wrongQuestions,  String? error)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _ExamSessionState() when $default != null:
-return $default(_that.isLoading,_that.paper,_that.sections,_that.questions,_that.currentIndex,_that.selectedAnswers,_that.flaggedQuestionIds,_that.remainingSeconds,_that.totalDurationSeconds,_that.isFinished,_that.isSubmitting,_that.submission,_that.wrongQuestions,_that.error);case _:
+return $default(_that.isLoading,_that.paper,_that.sections,_that.questions,_that.currentIndex,_that.selectedAnswers,_that.flaggedQuestionIds,_that.remainingSeconds,_that.totalDurationSeconds,_that.isFinished,_that.isSubmitting,_that.isDrillMode,_that.submission,_that.wrongQuestions,_that.error);case _:
   return orElse();
 
 }
@@ -190,10 +191,10 @@ return $default(_that.isLoading,_that.paper,_that.sections,_that.questions,_that
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( bool isLoading,  ExamPaperModel? paper,  List<ExamSectionModel> sections,  List<ExamQuestionModel> questions,  int currentIndex,  Map<String, String> selectedAnswers,  Set<String> flaggedQuestionIds,  int remainingSeconds,  int totalDurationSeconds,  bool isFinished,  bool isSubmitting,  ExamSubmissionModel? submission,  List<WrongQuestionModel> wrongQuestions,  String? error)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( bool isLoading,  ExamPaperModel? paper,  List<ExamSectionModel> sections,  List<ExamQuestionModel> questions,  int currentIndex,  Map<String, String> selectedAnswers,  Set<String> flaggedQuestionIds,  int remainingSeconds,  int totalDurationSeconds,  bool isFinished,  bool isSubmitting,  bool isDrillMode,  ExamSubmissionModel? submission,  List<WrongQuestionModel> wrongQuestions,  String? error)  $default,) {final _that = this;
 switch (_that) {
 case _ExamSessionState():
-return $default(_that.isLoading,_that.paper,_that.sections,_that.questions,_that.currentIndex,_that.selectedAnswers,_that.flaggedQuestionIds,_that.remainingSeconds,_that.totalDurationSeconds,_that.isFinished,_that.isSubmitting,_that.submission,_that.wrongQuestions,_that.error);case _:
+return $default(_that.isLoading,_that.paper,_that.sections,_that.questions,_that.currentIndex,_that.selectedAnswers,_that.flaggedQuestionIds,_that.remainingSeconds,_that.totalDurationSeconds,_that.isFinished,_that.isSubmitting,_that.isDrillMode,_that.submission,_that.wrongQuestions,_that.error);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -210,10 +211,10 @@ return $default(_that.isLoading,_that.paper,_that.sections,_that.questions,_that
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( bool isLoading,  ExamPaperModel? paper,  List<ExamSectionModel> sections,  List<ExamQuestionModel> questions,  int currentIndex,  Map<String, String> selectedAnswers,  Set<String> flaggedQuestionIds,  int remainingSeconds,  int totalDurationSeconds,  bool isFinished,  bool isSubmitting,  ExamSubmissionModel? submission,  List<WrongQuestionModel> wrongQuestions,  String? error)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( bool isLoading,  ExamPaperModel? paper,  List<ExamSectionModel> sections,  List<ExamQuestionModel> questions,  int currentIndex,  Map<String, String> selectedAnswers,  Set<String> flaggedQuestionIds,  int remainingSeconds,  int totalDurationSeconds,  bool isFinished,  bool isSubmitting,  bool isDrillMode,  ExamSubmissionModel? submission,  List<WrongQuestionModel> wrongQuestions,  String? error)?  $default,) {final _that = this;
 switch (_that) {
 case _ExamSessionState() when $default != null:
-return $default(_that.isLoading,_that.paper,_that.sections,_that.questions,_that.currentIndex,_that.selectedAnswers,_that.flaggedQuestionIds,_that.remainingSeconds,_that.totalDurationSeconds,_that.isFinished,_that.isSubmitting,_that.submission,_that.wrongQuestions,_that.error);case _:
+return $default(_that.isLoading,_that.paper,_that.sections,_that.questions,_that.currentIndex,_that.selectedAnswers,_that.flaggedQuestionIds,_that.remainingSeconds,_that.totalDurationSeconds,_that.isFinished,_that.isSubmitting,_that.isDrillMode,_that.submission,_that.wrongQuestions,_that.error);case _:
   return null;
 
 }
@@ -225,7 +226,7 @@ return $default(_that.isLoading,_that.paper,_that.sections,_that.questions,_that
 
 
 class _ExamSessionState extends ExamSessionState {
-  const _ExamSessionState({this.isLoading = false, this.paper,  List<ExamSectionModel> sections = const [],  List<ExamQuestionModel> questions = const [], this.currentIndex = 0,  Map<String, String> selectedAnswers = const {},  Set<String> flaggedQuestionIds = const {}, this.remainingSeconds = 0, this.totalDurationSeconds = 0, this.isFinished = false, this.isSubmitting = false, this.submission,  List<WrongQuestionModel> wrongQuestions = const [], this.error}): _sections = sections,_questions = questions,_selectedAnswers = selectedAnswers,_flaggedQuestionIds = flaggedQuestionIds,_wrongQuestions = wrongQuestions,super._();
+  const _ExamSessionState({this.isLoading = false, this.paper,  List<ExamSectionModel> sections = const [],  List<ExamQuestionModel> questions = const [], this.currentIndex = 0,  Map<String, String> selectedAnswers = const {},  Set<String> flaggedQuestionIds = const {}, this.remainingSeconds = 0, this.totalDurationSeconds = 0, this.isFinished = false, this.isSubmitting = false, this.isDrillMode = false, this.submission,  List<WrongQuestionModel> wrongQuestions = const [], this.error}): _sections = sections,_questions = questions,_selectedAnswers = selectedAnswers,_flaggedQuestionIds = flaggedQuestionIds,_wrongQuestions = wrongQuestions,super._();
   
 
 @override@JsonKey() final  bool isLoading;
@@ -263,6 +264,7 @@ class _ExamSessionState extends ExamSessionState {
 @override@JsonKey() final  int totalDurationSeconds;
 @override@JsonKey() final  bool isFinished;
 @override@JsonKey() final  bool isSubmitting;
+@override@JsonKey() final  bool isDrillMode;
 @override final  ExamSubmissionModel? submission;
  final  List<WrongQuestionModel> _wrongQuestions;
 @override@JsonKey() List<WrongQuestionModel> get wrongQuestions {
@@ -283,18 +285,18 @@ _$ExamSessionStateCopyWith<_ExamSessionState> get copyWith => __$ExamSessionStat
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ExamSessionState&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.paper, paper) || other.paper == paper)&&const DeepCollectionEquality().equals(other.sections, _sections)&&const DeepCollectionEquality().equals(other.questions, _questions)&&(identical(other.currentIndex, currentIndex) || other.currentIndex == currentIndex)&&const DeepCollectionEquality().equals(other.selectedAnswers, _selectedAnswers)&&const DeepCollectionEquality().equals(other.flaggedQuestionIds, _flaggedQuestionIds)&&(identical(other.remainingSeconds, remainingSeconds) || other.remainingSeconds == remainingSeconds)&&(identical(other.totalDurationSeconds, totalDurationSeconds) || other.totalDurationSeconds == totalDurationSeconds)&&(identical(other.isFinished, isFinished) || other.isFinished == isFinished)&&(identical(other.isSubmitting, isSubmitting) || other.isSubmitting == isSubmitting)&&(identical(other.submission, submission) || other.submission == submission)&&const DeepCollectionEquality().equals(other.wrongQuestions, _wrongQuestions)&&(identical(other.error, error) || other.error == error));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ExamSessionState&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.paper, paper) || other.paper == paper)&&const DeepCollectionEquality().equals(other.sections, _sections)&&const DeepCollectionEquality().equals(other.questions, _questions)&&(identical(other.currentIndex, currentIndex) || other.currentIndex == currentIndex)&&const DeepCollectionEquality().equals(other.selectedAnswers, _selectedAnswers)&&const DeepCollectionEquality().equals(other.flaggedQuestionIds, _flaggedQuestionIds)&&(identical(other.remainingSeconds, remainingSeconds) || other.remainingSeconds == remainingSeconds)&&(identical(other.totalDurationSeconds, totalDurationSeconds) || other.totalDurationSeconds == totalDurationSeconds)&&(identical(other.isFinished, isFinished) || other.isFinished == isFinished)&&(identical(other.isSubmitting, isSubmitting) || other.isSubmitting == isSubmitting)&&(identical(other.isDrillMode, isDrillMode) || other.isDrillMode == isDrillMode)&&(identical(other.submission, submission) || other.submission == submission)&&const DeepCollectionEquality().equals(other.wrongQuestions, _wrongQuestions)&&(identical(other.error, error) || other.error == error));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,isLoading,paper,const DeepCollectionEquality().hash(_sections),const DeepCollectionEquality().hash(_questions),currentIndex,const DeepCollectionEquality().hash(_selectedAnswers),const DeepCollectionEquality().hash(_flaggedQuestionIds),remainingSeconds,totalDurationSeconds,isFinished,isSubmitting,submission,const DeepCollectionEquality().hash(_wrongQuestions),error);
+    return Object.hash(runtimeType,isLoading,paper,const DeepCollectionEquality().hash(_sections),const DeepCollectionEquality().hash(_questions),currentIndex,const DeepCollectionEquality().hash(_selectedAnswers),const DeepCollectionEquality().hash(_flaggedQuestionIds),remainingSeconds,totalDurationSeconds,isFinished,isSubmitting,isDrillMode,submission,const DeepCollectionEquality().hash(_wrongQuestions),error);
 }
 
 @override
 String toString() {
-    return 'ExamSessionState(isLoading: $isLoading, paper: $paper, sections: $sections, questions: $questions, currentIndex: $currentIndex, selectedAnswers: $selectedAnswers, flaggedQuestionIds: $flaggedQuestionIds, remainingSeconds: $remainingSeconds, totalDurationSeconds: $totalDurationSeconds, isFinished: $isFinished, isSubmitting: $isSubmitting, submission: $submission, wrongQuestions: $wrongQuestions, error: $error)';
+    return 'ExamSessionState(isLoading: $isLoading, paper: $paper, sections: $sections, questions: $questions, currentIndex: $currentIndex, selectedAnswers: $selectedAnswers, flaggedQuestionIds: $flaggedQuestionIds, remainingSeconds: $remainingSeconds, totalDurationSeconds: $totalDurationSeconds, isFinished: $isFinished, isSubmitting: $isSubmitting, isDrillMode: $isDrillMode, submission: $submission, wrongQuestions: $wrongQuestions, error: $error)';
 }
 
 
@@ -305,7 +307,7 @@ abstract mixin class _$ExamSessionStateCopyWith<$Res> implements $ExamSessionSta
   factory _$ExamSessionStateCopyWith(_ExamSessionState value, $Res Function(_ExamSessionState) _then) = __$ExamSessionStateCopyWithImpl;
 @override @useResult
 $Res call({
- bool isLoading, ExamPaperModel? paper, List<ExamSectionModel> sections, List<ExamQuestionModel> questions, int currentIndex, Map<String, String> selectedAnswers, Set<String> flaggedQuestionIds, int remainingSeconds, int totalDurationSeconds, bool isFinished, bool isSubmitting, ExamSubmissionModel? submission, List<WrongQuestionModel> wrongQuestions, String? error
+ bool isLoading, ExamPaperModel? paper, List<ExamSectionModel> sections, List<ExamQuestionModel> questions, int currentIndex, Map<String, String> selectedAnswers, Set<String> flaggedQuestionIds, int remainingSeconds, int totalDurationSeconds, bool isFinished, bool isSubmitting, bool isDrillMode, ExamSubmissionModel? submission, List<WrongQuestionModel> wrongQuestions, String? error
 });
 
 
@@ -322,7 +324,7 @@ class __$ExamSessionStateCopyWithImpl<$Res>
 
 /// Create a copy of ExamSessionState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? isLoading = null,Object? paper = freezed,Object? sections = null,Object? questions = null,Object? currentIndex = null,Object? selectedAnswers = null,Object? flaggedQuestionIds = null,Object? remainingSeconds = null,Object? totalDurationSeconds = null,Object? isFinished = null,Object? isSubmitting = null,Object? submission = freezed,Object? wrongQuestions = null,Object? error = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? isLoading = null,Object? paper = freezed,Object? sections = null,Object? questions = null,Object? currentIndex = null,Object? selectedAnswers = null,Object? flaggedQuestionIds = null,Object? remainingSeconds = null,Object? totalDurationSeconds = null,Object? isFinished = null,Object? isSubmitting = null,Object? isDrillMode = null,Object? submission = freezed,Object? wrongQuestions = null,Object? error = freezed,}) {
   return _then(_ExamSessionState(
 isLoading: null == isLoading ? _self.isLoading : isLoading // ignore: cast_nullable_to_non_nullable
 as bool,paper: freezed == paper ? _self.paper : paper // ignore: cast_nullable_to_non_nullable
@@ -335,6 +337,7 @@ as Set<String>,remainingSeconds: null == remainingSeconds ? _self.remainingSecon
 as int,totalDurationSeconds: null == totalDurationSeconds ? _self.totalDurationSeconds : totalDurationSeconds // ignore: cast_nullable_to_non_nullable
 as int,isFinished: null == isFinished ? _self.isFinished : isFinished // ignore: cast_nullable_to_non_nullable
 as bool,isSubmitting: null == isSubmitting ? _self.isSubmitting : isSubmitting // ignore: cast_nullable_to_non_nullable
+as bool,isDrillMode: null == isDrillMode ? _self.isDrillMode : isDrillMode // ignore: cast_nullable_to_non_nullable
 as bool,submission: freezed == submission ? _self.submission : submission // ignore: cast_nullable_to_non_nullable
 as ExamSubmissionModel?,wrongQuestions: null == wrongQuestions ? _self._wrongQuestions : wrongQuestions // ignore: cast_nullable_to_non_nullable
 as List<WrongQuestionModel>,error: freezed == error ? _self.error : error // ignore: cast_nullable_to_non_nullable

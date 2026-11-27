@@ -69,6 +69,15 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
     state = state.copyWith(selectedAnswer: answer);
   }
 
+  /// Toggle bookmark/flag for an exercise during practice
+  void toggleExerciseFlag(String exerciseId) {
+    final updated = Set<String>.from(state.flaggedExerciseIds);
+    if (!updated.add(exerciseId)) {
+      updated.remove(exerciseId);
+    }
+    state = state.copyWith(flaggedExerciseIds: updated);
+  }
+
   /// Submit current answer, score it and schedule with FSRS
   Future<bool> submitAnswer() async {
     final current = state.currentExercise;

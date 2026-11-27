@@ -42,7 +42,7 @@ final class CardBrowserNotifierProvider
 }
 
 String _$cardBrowserNotifierHash() =>
-    r'81318a7f0436c814f33f560552152968df6579e4';
+    r'3596669e987a48f684f85846de7b1c88da0e9829';
 
 abstract class _$CardBrowserNotifier extends $Notifier<CardBrowserState> {
   CardBrowserState build();

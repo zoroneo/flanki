@@ -36,6 +36,10 @@ class CardBrowserNotifier extends _$CardBrowserNotifier {
     state = state.copyWith(filterType: filter);
   }
 
+  void setSortOption(CardSortOption sortOption) {
+    state = state.copyWith(sortOption: sortOption);
+  }
+
   void setSelectedDeck(String? deckId) {
     state = state.copyWith(selectedDeckId: deckId);
   }

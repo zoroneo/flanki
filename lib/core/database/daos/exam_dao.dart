@@ -333,6 +333,44 @@ class ExamDao {
         .toList();
   }
 
+  Future<Map<String, int>> getLatestExamScores() async {
+    final rows =
+        await (_db.select(_db.examSubmissions)
+              ..where((tbl) => tbl.isDeleted.equals(false))
+              ..orderBy([(tbl) => OrderingTerm.desc(tbl.submittedAt)]))
+            .get();
+    final scores = <String, int>{};
+    for (final r in rows) {
+      scores.putIfAbsent(r.examId, () => r.score);
+    }
+    return scores;
+  }
+
+  Future<Map<String, ExamQuestionModel>> getExamQuestionsByIds(
+    List<String> questionIds,
+  ) async {
+    if (questionIds.isEmpty) return const {};
+    final rows = await (_db.select(
+      _db.examQuestions,
+    )..where((tbl) => tbl.id.isIn(questionIds))).get();
+    return {
+      for (final r in rows)
+        r.id: ExamQuestionModel.fromJson({
+          'id': r.id,
+          'exam_id': r.examId,
+          'section_id': r.sectionId,
+          'question_number': r.questionNumber,
+          'question_text': r.questionText,
+          'context_passage': r.contextPassage,
+          'audio_url': r.audioUrl,
+          'options_json': r.optionsJson,
+          'correct_answer': r.correctAnswer,
+          'explanation': r.explanation,
+          'points': r.points,
+        }),
+    };
+  }
+
   Future<List<WrongQuestionModel>> getWrongQuestions({
     String? examId,
     WrongQuestionStatus? status,

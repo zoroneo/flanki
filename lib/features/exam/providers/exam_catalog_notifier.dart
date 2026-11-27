@@ -26,11 +26,26 @@ class ExamCatalogNotifier extends Notifier<ExamCatalogState> {
   Future<void> loadCatalog() async {
     state = state.copyWith(isLoading: true, error: null);
     try {
-      final papers = await _repository.getExamCatalog(
-        category: state.selectedCategory,
-        level: state.selectedLevel,
+      final results = await Future.wait([
+        _repository.getExamCatalog(
+          category: state.selectedCategory,
+          level: state.selectedLevel,
+        ),
+        _repository.getLatestExamScores(),
+        _repository.getWrongQuestions(),
+      ]);
+      final papers = results[0] as List<ExamPaperModel>;
+      final latestScores = results[1] as Map<String, int>;
+      final allWrongs = results[2] as List<WrongQuestionModel>;
+      final unresolvedCount = allWrongs
+          .where((w) => w.status != WrongQuestionStatus.mastered)
+          .length;
+      state = state.copyWith(
+        isLoading: false,
+        papers: papers,
+        latestScores: latestScores,
+        unresolvedWrongCount: unresolvedCount,
       );
-      state = state.copyWith(isLoading: false, papers: papers);
     } catch (e) {
       state = state.copyWith(isLoading: false, error: e.toString());
     }
@@ -39,14 +54,33 @@ class ExamCatalogNotifier extends Notifier<ExamCatalogState> {
   Future<void> refreshFromCloud() async {
     state = state.copyWith(isLoading: true, error: null);
     try {
-      final papers = await _repository.refreshOnlineCatalog(
-        category: state.selectedCategory,
-        level: state.selectedLevel,
+      final results = await Future.wait([
+        _repository.refreshOnlineCatalog(
+          category: state.selectedCategory,
+          level: state.selectedLevel,
+        ),
+        _repository.getLatestExamScores(),
+        _repository.getWrongQuestions(),
+      ]);
+      final papers = results[0] as List<ExamPaperModel>;
+      final latestScores = results[1] as Map<String, int>;
+      final allWrongs = results[2] as List<WrongQuestionModel>;
+      final unresolvedCount = allWrongs
+          .where((w) => w.status != WrongQuestionStatus.mastered)
+          .length;
+      state = state.copyWith(
+        isLoading: false,
+        papers: papers,
+        latestScores: latestScores,
+        unresolvedWrongCount: unresolvedCount,
       );
-      state = state.copyWith(isLoading: false, papers: papers);
     } catch (e) {
       state = state.copyWith(isLoading: false, error: e.toString());
     }
+  }
+
+  void setSearchQuery(String query) {
+    state = state.copyWith(searchQuery: query);
   }
 
   Future<void> downloadExam(String examId) async {

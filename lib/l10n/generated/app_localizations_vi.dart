@@ -1666,6 +1666,9 @@ class AppLocalizationsVi extends AppLocalizations {
   String get examCategoryToeic => 'Chứng chỉ TOEIC Quốc tế';
 
   @override
+  String get examCategoryIelts => 'Chứng chỉ IELTS Học thuật';
+
+  @override
   String get examCategoryThptqg => 'Thi tốt nghiệp THPT Quốc Gia';
 
   @override

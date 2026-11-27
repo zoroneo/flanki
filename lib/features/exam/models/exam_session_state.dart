@@ -21,6 +21,7 @@ abstract class ExamSessionState with _$ExamSessionState {
     @Default(0) int totalDurationSeconds,
     @Default(false) bool isFinished,
     @Default(false) bool isSubmitting,
+    @Default(false) bool isDrillMode,
     ExamSubmissionModel? submission,
     @Default([]) List<WrongQuestionModel> wrongQuestions,
     String? error,

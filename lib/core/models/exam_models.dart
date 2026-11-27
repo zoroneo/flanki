@@ -17,6 +17,8 @@ enum ExamCategory {
   jlpt('JLPT', 'Japanese Language Proficiency Test'),
   @JsonValue('TOEIC')
   toeic('TOEIC', 'Test of English for International Communication'),
+  @JsonValue('IELTS')
+  ielts('IELTS', 'International English Language Testing System'),
   @JsonValue('THPTQG')
   thptqg('THPTQG', 'National High School Graduation Exam'),
   @JsonValue('GRAMMAR')
@@ -35,6 +37,8 @@ enum ExamCategory {
         return l10n.examCategoryJlpt;
       case ExamCategory.toeic:
         return l10n.examCategoryToeic;
+      case ExamCategory.ielts:
+        return l10n.examCategoryIelts;
       case ExamCategory.thptqg:
         return l10n.examCategoryThptqg;
       case ExamCategory.grammarTest:
