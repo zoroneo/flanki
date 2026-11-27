@@ -207,3 +207,9 @@ ehthumbs.db
 
 # Context Mode MCP Sessions
 .github/context-mode/
+
+# Local Storage, Backups & ETL Staging
+storage/
+
+# Local Screenshot Captures & UI Probes
+screenshots/

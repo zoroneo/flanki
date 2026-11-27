@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Flanki - Đọc lý thuyết ngữ pháp</title>
+<meta name="description" content="Trình đọc lý thuyết ngữ pháp Flanki tối ưu khả năng đối chiếu bản chất, công thức và bẫy đề thi trên di động." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
+</script>
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
+/* Critique: open editorial header + borderless contrast wells + hairline formula table replace cramped banner card and emoji traps */
+:root{--bg-page:#FCFCFD;--bg-page-blur:rgba(252,252,253,0.95);--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--rating-again-soft:#FEF2F2;--rating-again-ink:#991B1B;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
+html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
+.bg-page{background-color:var(--bg-page);}.bg-page-blur{background-color:var(--bg-page-blur);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}
+.bg-again-soft{background-color:var(--rating-again-soft);}.bg-easy-soft{background-color:var(--rating-easy-soft);}
+.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}.text-again-ink{color:var(--rating-again-ink);}.text-easy-ink{color:var(--rating-easy-ink);}
+.border-hairline{border-color:var(--border-hairline);}.divide-hairline>:not([hidden])~:not([hidden]){border-color:var(--border-hairline);}
+.shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
+.hover-subtle:hover{background-color:var(--bg-subtle);}.hover-ink:hover{color:var(--ink-primary);}
+.tabular-nums{font-variant-numeric:tabular-nums;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}
+button:focus-visible,a:focus-visible{outline:2px solid var(--border-focus);outline-offset:2px;transition:none;}
+button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-color:var(--border-hairline);cursor:not-allowed;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}}
+</style>
+</head>
+<body class="bg-page text-ink font-sans min-h-dvh flex flex-col antialiased">
+<header class="sticky top-0 inset-x-0 z-50 bg-page-blur backdrop-blur-md border-b border-hairline pt-safe">
+<div class="h-14 px-3 max-w-[760px] mx-auto flex items-center justify-between gap-2">
+<div class="flex items-center gap-1 min-w-0">
+<button type="button" aria-label="Quay lại danh mục ngữ pháp" class="w-11 h-11 rounded-lg flex items-center justify-center text-ink hover-subtle active:scale-[0.97] transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]" aria-hidden="true">chevron_left</span>
+</button>
+<span class="text-[14px] font-semibold text-ink truncate">Unit 01 · Thì tiếng Anh</span>
+</div>
+<button type="button" aria-label="Lưu bài học" class="w-11 h-11 rounded-lg flex items-center justify-center text-ink-muted hover-ink hover-subtle active:scale-[0.97] transition-colors shrink-0">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">bookmark</span>
+</button>
+</div>
+</header>
+<main class="w-full max-w-[760px] mx-auto px-4 pt-4 pb-6 flex-1 flex flex-col gap-5">
+<section class="flex flex-col gap-1.5">
+<span class="text-[12px] font-medium text-ink-muted">Cơ bản · Thời gian và Trạng thái</span>
+<h1 class="text-[20px] font-bold tracking-[-0.02em] text-ink leading-snug">Present Simple vs. Present Continuous</h1>
+<p class="text-[14px] text-ink-muted leading-relaxed">Hiện tại đơn và Hiện tại tiếp diễn: phân biệt sự thật bền vững với hành động đang diễn tiến tạm thời.</p>
+</section>
+<div class="p-1 rounded-xl bg-subtle grid grid-cols-3 gap-1" role="tablist" aria-label="Mục lý thuyết">
+<button type="button" role="tab" aria-selected="true" class="min-h-[40px] px-2 rounded-lg bg-card text-ink shadow-card text-[13px] font-semibold transition-colors">Khái niệm</button>
+<button type="button" role="tab" aria-selected="false" class="min-h-[40px] px-2 rounded-lg text-ink-muted hover-ink text-[13px] font-medium transition-colors">Công thức</button>
+<button type="button" role="tab" aria-selected="false" class="min-h-[40px] px-2 rounded-lg text-ink-muted hover-ink text-[13px] font-medium transition-colors">Bẫy &amp; Mẹo</button>
+</div>
+<section class="flex flex-col gap-3">
+<h2 class="text-[16px] font-bold text-ink">1. Đối chiếu bản chất</h2>
+<div class="rounded-xl bg-subtle p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between gap-2">
+<h3 class="text-[14px] font-semibold text-ink">Hiện tại đơn</h3>
+<span class="text-[12px] font-medium text-ink-muted">Tĩnh · Quy luật</span>
+</div>
+<p class="text-[14px] text-ink leading-relaxed">Diễn tả chân lý khách quan, đặc tính cố định hoặc thói quen lặp lại, không giới hạn tại thời điểm nói.</p>
+<div class="border-l-2 border-hairline pl-3 text-[13px] text-ink-muted">
+<p class="text-ink font-medium">“I live in Hanoi.”</p>
+<p>Ngầm định nơi cư trú ổn định, lâu dài.</p>
+</div>
+</div>
+<div class="rounded-xl bg-subtle p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between gap-2">
+<h3 class="text-[14px] font-semibold text-ink">Hiện tại tiếp diễn</h3>
+<span class="text-[12px] font-medium text-ink-muted">Động · Tạm thời</span>
+</div>
+<p class="text-[14px] text-ink leading-relaxed">Phóng to vào tiến trình đang xảy ra dở dang lúc nói, tình huống ngắn hạn hoặc xu hướng biến đổi.</p>
+<div class="border-l-2 border-hairline pl-3 text-[13px] text-ink-muted">
+<p class="text-ink font-medium">“I am living in Hanoi for three months.”</p>
+<p>Cư trú tạm thời trong khoảng thời gian ngắn.</p>
+</div>
+</div>
+</section>
+<section class="flex flex-col gap-3">
+<h2 class="text-[16px] font-bold text-ink">2. Công thức chuẩn</h2>
+<div class="rounded-xl border border-hairline bg-card shadow-card divide-y divide-hairline overflow-hidden">
+<div class="p-3.5 flex flex-col gap-1.5">
+<span class="text-[12px] font-semibold text-ink-muted">Khẳng định</span>
+<div class="flex flex-col gap-1 text-[13px] text-ink">
+<span>Đơn: <code class="font-mono">S + V(s/es)</code></span>
+<span>Tiếp diễn: <code class="font-mono">S + am/is/are + V-ing</code></span>
+</div>
+</div>
+<div class="p-3.5 flex flex-col gap-1.5">
+<span class="text-[12px] font-semibold text-ink-muted">Phủ định</span>
+<div class="flex flex-col gap-1 text-[13px] text-ink">
+<span>Đơn: <code class="font-mono">S + do/does + not + V</code></span>
+<span>Tiếp diễn: <code class="font-mono">S + am/is/are + not + V-ing</code></span>
+</div>
+</div>
+<div class="p-3.5 flex flex-col gap-1.5">
+<span class="text-[12px] font-semibold text-ink-muted">Lưu ý Động từ trạng thái (Stative Verbs)</span>
+<p class="text-[13px] text-ink leading-relaxed">Nhóm nhận thức và sở hữu (<code class="font-mono text-[12px]">know, understand, believe, own</code>) không chia dạng tiếp diễn khi mang nghĩa tĩnh.</p>
+</div>
+</div>
+</section>
+<section class="flex flex-col gap-3">
+<h2 class="text-[16px] font-bold text-ink">3. Bẫy hay gặp trong đề thi</h2>
+<div class="rounded-xl border border-hairline bg-card p-4 shadow-card flex flex-col gap-3">
+<h3 class="text-[14px] font-semibold text-ink leading-snug">Bẫy: Stative Verbs đi kèm trạng từ chỉ hiện tại</h3>
+<div class="rounded-lg bg-again-soft p-3 flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-again-ink shrink-0 mt-0.5" aria-hidden="true">close</span>
+<div class="text-[13px] text-again-ink leading-relaxed min-w-0">
+<span class="font-semibold">Sai: </span>Our legal team <span class="underline">is understanding</span> the regulation at the moment.
+</div>
+</div>
+<div class="rounded-lg bg-easy-soft p-3 flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-easy-ink shrink-0 mt-0.5" aria-hidden="true">check</span>
+<div class="text-[13px] text-easy-ink leading-relaxed min-w-0">
+<span class="font-semibold">Đúng: </span>Our legal team <span class="underline font-semibold">understands</span> the regulation at the moment.
+</div>
+</div>
+<p class="text-[13px] text-ink-muted leading-relaxed">Dù câu xuất hiện <code class="font-mono text-[12px] text-ink">at the moment</code> hay <code class="font-mono text-[12px] text-ink">currently</code>, động từ tri thức và sở hữu luôn chia Hiện tại đơn.</p>
+</div>
+</section>
+</main>
+<footer class="sticky bottom-0 inset-x-0 z-40 bg-page-blur backdrop-blur-md border-t border-hairline pb-safe">
+<div class="max-w-[760px] mx-auto px-4 py-3 flex items-center gap-3">
+<div class="flex flex-col gap-1 shrink-0">
+<span class="text-[12px] font-medium text-ink-muted tabular-nums">Đã làm 11/15</span>
+<div class="w-20 h-1.5 rounded-full bg-subtle overflow-hidden"><div class="h-full bg-brand rounded-full" style="width:73%"></div></div>
+</div>
+<a href="#practice-01" class="flex-1 min-h-[44px] px-4 rounded-lg bg-brand text-brand-ink font-semibold text-[14px] inline-flex items-center justify-center gap-2 active:scale-[0.97] transition-transform whitespace-nowrap">
+<span>Làm 15 câu thực hành</span>
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+</a>
+</div>
+</footer>
+</body>
+</html>

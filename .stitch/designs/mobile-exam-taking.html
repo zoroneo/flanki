@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Flanki - Làm bài thi</title>
+<meta name="description" content="Không gian làm bài thi tập trung JLPT N3 trên di động." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
+</script>
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
+/* Critique: distraction-free exam focus shell replaces cluttered primary-submit topbar, nested passage cards, and disabled-on-last toolbar */
+:root{--bg-page:#FCFCFD;--bg-page-blur:rgba(252,252,253,0.95);--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--cram-soft:#FFFBEB;--rating-hard-ink:#92400E;--rating-easy:#16A34A;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
+html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
+.bg-page{background-color:var(--bg-page);}.bg-page-blur{background-color:var(--bg-page-blur);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}.bg-cram-soft{background-color:var(--cram-soft);}.bg-easy-dot{background-color:var(--rating-easy);}
+.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}.text-hard-ink{color:var(--rating-hard-ink);}
+.border-hairline{border-color:var(--border-hairline);}.border-focus{border-color:var(--border-focus);}
+.shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
+.hover-subtle:hover{background-color:var(--bg-subtle);}.hover-ink:hover{color:var(--ink-primary);}
+.choice-row{width:100%;min-height:56px;padding:12px 16px;border-radius:12px;border:1px solid var(--border-hairline);background-color:var(--bg-card);display:flex;align-items:center;gap:12px;text-align:left;transition:background-color .15s,border-color .15s;}
+.choice-row:hover{background-color:var(--bg-subtle);}
+.choice-row.is-selected{border-color:var(--border-focus);box-shadow:inset 0 0 0 1px var(--border-focus);background-color:var(--brand-soft);}
+.choice-badge{width:32px;height:32px;border-radius:9999px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0;background-color:var(--bg-subtle);color:var(--ink-primary);}
+.choice-row.is-selected .choice-badge{background-color:var(--brand-primary);color:var(--brand-ink);}
+.tabular-nums{font-variant-numeric:tabular-nums;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--border-focus);outline-offset:2px;transition:none;}
+button:active{transform:scale(0.97);}
+button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-color:var(--border-hairline);cursor:not-allowed;transform:none;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}}
+</style>
+</head>
+<body class="bg-page text-ink font-sans min-h-dvh flex flex-col antialiased">
+<header class="sticky top-0 inset-x-0 z-50 bg-page-blur backdrop-blur-md border-b border-hairline pt-safe">
+<div class="h-14 px-4 flex items-center justify-between gap-2 max-w-[960px] mx-auto">
+<button type="button" aria-label="Thoát bài thi" class="w-11 h-11 -ml-2 rounded-lg flex items-center justify-center text-ink-muted hover-ink hover-subtle transition-colors shrink-0">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+</button>
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-subtle border border-hairline">
+<span class="w-2 h-2 rounded-full bg-easy-dot shrink-0" aria-hidden="true"></span>
+<span class="font-mono text-[14px] font-semibold text-ink tabular-nums tracking-tight">38:42</span>
+</div>
+<button type="button" class="min-h-[38px] px-3 rounded-lg border border-hairline bg-card text-ink text-[13px] font-semibold hover-subtle transition-colors whitespace-nowrap shrink-0">Nộp bài</button>
+</div>
+<div class="h-[3px] w-full bg-subtle overflow-hidden">
+<div class="h-full bg-brand w-[36%]" role="progressbar" aria-valuenow="36" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ thời gian làm bài"></div>
+</div>
+</header>
+<main class="w-full max-w-[960px] mx-auto px-4 pt-4 pb-8 flex-1 flex flex-col gap-5">
+<div class="flex items-center justify-between gap-3">
+<div class="min-w-0">
+<p class="text-[12px] font-medium text-ink-muted truncate">JLPT N3 Mock Exam 01 · Từ vựng</p>
+<p class="font-mono text-[14px] font-semibold text-ink tabular-nums mt-0.5">Câu 02 / 30</p>
+</div>
+<button type="button" aria-pressed="true" aria-label="Bỏ đánh dấu xem lại câu 02" class="h-11 px-3 rounded-lg bg-cram-soft text-hard-ink inline-flex items-center gap-1.5 text-[12px] font-semibold transition-colors shrink-0">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">bookmark</span>
+<span>Đã gắn cờ</span>
+</button>
+</div>
+<blockquote class="border-l-2 border-hairline pl-3.5 py-0.5 text-[14px] leading-[1.6] text-ink-muted max-w-[65ch]">
+<span class="block text-[12px] font-semibold text-ink-muted mb-1">Ngữ cảnh câu hỏi</span>
+明日の会議は午後二時から始まります。事前にこの書類をご確認ください。
+</blockquote>
+<section aria-labelledby="question-stem" class="flex flex-col gap-1.5">
+<h1 id="question-stem" class="text-[20px] leading-[1.5] font-semibold text-ink tracking-[-0.01em] max-w-[65ch]">
+この書類は<mark class="bg-brand-soft text-ink px-1.5 py-0.5 rounded font-bold">【重要】</mark>です。適切な読み方を選びなさい。
+</h1>
+<p class="text-[13px] text-ink-muted">Chọn cách đọc đúng cho từ được đánh dấu trong câu.</p>
+</section>
+<fieldset class="flex flex-col gap-2.5 border-0 p-0 m-0">
+<legend class="sr-only">Danh sách đáp án trắc nghiệm</legend>
+<button type="button" aria-pressed="true" class="choice-row is-selected">
+<span class="choice-badge">A</span>
+<span class="flex-1 text-[16px] font-semibold text-ink">じゅうよう</span>
+<span class="material-symbols-outlined text-[20px] text-ink shrink-0" aria-hidden="true">check_circle</span>
+</button>
+<button type="button" aria-pressed="false" class="choice-row">
+<span class="choice-badge">B</span>
+<span class="flex-1 text-[16px] font-medium text-ink">じゅうよ</span>
+</button>
+<button type="button" aria-pressed="false" class="choice-row">
+<span class="choice-badge">C</span>
+<span class="flex-1 text-[16px] font-medium text-ink">ちょよう</span>
+</button>
+<button type="button" aria-pressed="false" class="choice-row">
+<span class="choice-badge">D</span>
+<span class="flex-1 text-[16px] font-medium text-ink">ちょうよう</span>
+</button>
+</fieldset>
+</main>
+<footer class="sticky bottom-0 inset-x-0 z-40 bg-page-blur backdrop-blur-md border-t border-hairline pb-safe">
+<div class="max-w-[960px] mx-auto px-4 py-2.5 flex items-center gap-2">
+<button type="button" class="flex-1 min-h-[44px] px-3 rounded-lg border border-hairline bg-card text-ink text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 hover-subtle transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+<span>Câu trước</span>
+</button>
+<button type="button" aria-label="Mở danh sách 30 câu hỏi" class="min-h-[44px] px-3.5 rounded-lg border border-hairline bg-subtle text-ink inline-flex items-center justify-center gap-1.5 hover-subtle transition-colors shrink-0">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_view</span>
+<span class="font-mono text-[13px] font-semibold tabular-nums">12/30</span>
+</button>
+<button type="button" class="flex-1 min-h-[44px] px-3 rounded-lg bg-brand text-brand-ink text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 shadow-card transition-colors whitespace-nowrap">
+<span>Câu tiếp</span>
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+</button>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Flanki - Thống kê học tập</title>
+<meta name="description" content="Theo dõi tỷ lệ ghi nhớ FSRS, thời gian học hàng ngày và biểu đồ nhiệt hoạt động học tập." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
+</script>
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
+/* Critique: replaces animated sparkles/fire emojis with semantic icons and merges fragmented metric cards into unified hairline rhythm */
+:root{--bg-page:#FCFCFD;--bg-page-blur:rgba(252,252,253,0.95);--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--rating-easy:#16A34A;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--rating-good:#2563EB;--streak-flame:#EA580C;--heatmap-l1:#DCFCE7;--heatmap-l2:#4ADE80;--heatmap-l3:#16A34A;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
+html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
+.bg-page{background-color:var(--bg-page);}.bg-page-blur{background-color:var(--bg-page-blur);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}
+.bg-easy{background-color:var(--rating-easy);}.bg-easy-soft{background-color:var(--rating-easy-soft);}.bg-good{background-color:var(--rating-good);}
+.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-easy-ink{color:var(--rating-easy-ink);}.text-flame{color:var(--streak-flame);}
+.border-hairline{border-color:var(--border-hairline);}.divide-hairline>:not([hidden])~:not([hidden]){border-color:var(--border-hairline);}
+.shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
+.hover-subtle:hover{background-color:var(--bg-subtle);}
+.hm-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;}
+.hm-cell{aspect-ratio:1/1;border-radius:3px;}
+.hm-0{background-color:var(--bg-subtle);}.hm-1{background-color:var(--heatmap-l1);}.hm-2{background-color:var(--heatmap-l2);}.hm-3{background-color:var(--heatmap-l3);}
+.tabular-nums{font-variant-numeric:tabular-nums;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}
+button:focus-visible,a:focus-visible{outline:2px solid var(--border-focus);outline-offset:2px;transition:none;}
+button:active{transform:scale(0.97);}
+button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-color:var(--border-hairline);cursor:not-allowed;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}}
+</style>
+</head>
+<body class="bg-page text-ink font-sans min-h-dvh flex flex-col antialiased">
+<header class="sticky top-0 inset-x-0 z-50 bg-page-blur backdrop-blur-md border-b border-hairline pt-safe">
+<div class="h-14 px-3 max-w-[880px] mx-auto flex items-center justify-between gap-2">
+<div class="flex items-center gap-1 min-w-0">
+<button type="button" aria-label="Quay lại cài đặt" class="w-11 h-11 rounded-lg flex items-center justify-center text-ink hover-subtle active:scale-[0.97] transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]" aria-hidden="true">chevron_left</span>
+</button>
+<h1 class="text-[18px] font-bold tracking-[-0.02em] text-ink truncate">Thống kê</h1>
+</div>
+<span class="px-2.5 py-1 rounded-lg bg-subtle text-ink-muted text-[12px] font-medium tabular-nums whitespace-nowrap shrink-0">30 ngày qua</span>
+</div>
+</header>
+<main class="w-full max-w-[880px] mx-auto px-4 pt-4 pb-8 flex-1 flex flex-col gap-5">
+<section class="w-full rounded-xl border border-hairline bg-card shadow-card overflow-hidden">
+<div class="p-4 flex flex-col gap-3">
+<div class="flex items-center justify-between gap-2">
+<span class="text-[13px] font-medium text-ink-muted">Tỷ lệ ghi nhớ (FSRS)</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg bg-easy-soft text-easy-ink text-[12px] font-semibold whitespace-nowrap shrink-0">
+<span class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span>
+<span>Đạt mục tiêu</span>
+</span>
+</div>
+<div class="flex items-baseline gap-2.5">
+<span class="text-[32px] font-bold tracking-[-0.03em] text-ink leading-none tabular-nums">92.4%</span>
+<span class="text-[13px] text-ink-muted tabular-nums">Mục tiêu 90%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-subtle overflow-hidden" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="Tỷ lệ ghi nhớ FSRS">
+<div class="h-full bg-brand rounded-full" style="width:92.4%"></div>
+</div>
+</div>
+<div class="grid grid-cols-2 border-t border-hairline divide-x divide-hairline">
+<div class="p-4 flex flex-col gap-1">
+<span class="text-[12px] text-ink-muted">Đã ôn hôm nay</span>
+<div class="text-[20px] font-bold text-ink tabular-nums leading-tight">65 thẻ</div>
+<span class="text-[12px] text-easy-ink font-medium tabular-nums">+12 so với hôm qua</span>
+</div>
+<div class="p-4 flex flex-col gap-1">
+<span class="text-[12px] text-ink-muted">Thời gian học</span>
+<div class="text-[20px] font-bold text-ink tabular-nums leading-tight">24 phút</div>
+<span class="text-[12px] text-ink-muted tabular-nums">Trung bình 22s / thẻ</span>
+</div>
+</div>
+</section>
+<section class="w-full rounded-xl border border-hairline bg-card p-4 shadow-card flex flex-col gap-3">
+<div class="flex items-center justify-between gap-2">
+<h2 class="text-[15px] font-bold text-ink">Lịch sử ôn tập</h2>
+<div class="inline-flex items-center gap-1 text-[13px] font-semibold text-ink tabular-nums whitespace-nowrap shrink-0">
+<span class="material-symbols-outlined text-[18px] text-flame" aria-hidden="true">local_fire_department</span>
+<span>14 ngày streak</span>
+</div>
+</div>
+<div class="hm-grid" role="img" aria-label="Biểu đồ nhiệt hoạt động học tập 12 tuần">
+<div class="hm-cell hm-0"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-0"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div>
+<div class="hm-cell hm-1"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-0"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-2"></div>
+<div class="hm-cell hm-0"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-0"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div>
+<div class="hm-cell hm-2"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-0"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-2"></div>
+<div class="hm-cell hm-1"></div><div class="hm-cell hm-0"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-0"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-3"></div>
+<div class="hm-cell hm-0"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div>
+<div class="hm-cell hm-1"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-1"></div><div class="hm-cell hm-0"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-2"></div><div class="hm-cell hm-3"></div><div class="hm-cell hm-3"></div>
+</div>
+<div class="flex items-center justify-end gap-1.5 text-[11px] text-ink-muted">
+<span>Ít</span>
+<span class="w-2.5 h-2.5 rounded-[2px] hm-0"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] hm-1"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] hm-2"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] hm-3"></span>
+<span>Nhiều</span>
+</div>
+</section>
+<section class="w-full rounded-xl border border-hairline bg-card shadow-card overflow-hidden">
+<div class="p-4 flex flex-col gap-3">
+<div class="flex items-center justify-between gap-2">
+<h2 class="text-[15px] font-bold text-ink">Trạng thái thẻ nhớ</h2>
+<span class="text-[12px] text-ink-muted tabular-nums">635 thẻ</span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-subtle overflow-hidden flex gap-0.5">
+<div class="h-full bg-easy" style="width:65%"></div>
+<div class="h-full bg-good" style="width:22%"></div>
+<div class="h-full bg-brand-soft" style="width:13%"></div>
+</div>
+</div>
+<div class="divide-y divide-hairline border-t border-hairline text-[13px]">
+<div class="px-4 py-3 flex items-center justify-between">
+<span class="flex items-center gap-2 text-ink font-medium"><span class="w-2.5 h-2.5 rounded-full bg-easy"></span>Thuộc vững (21+ ngày)</span>
+<span class="font-semibold text-ink tabular-nums">412 thẻ · 65%</span>
+</div>
+<div class="px-4 py-3 flex items-center justify-between">
+<span class="flex items-center gap-2 text-ink font-medium"><span class="w-2.5 h-2.5 rounded-full bg-good"></span>Đang học</span>
+<span class="font-semibold text-ink tabular-nums">138 thẻ · 22%</span>
+</div>
+<div class="px-4 py-3 flex items-center justify-between">
+<span class="flex items-center gap-2 text-ink font-medium"><span class="w-2.5 h-2.5 rounded-full bg-brand-soft border border-hairline"></span>Thẻ mới</span>
+<span class="font-semibold text-ink tabular-nums">85 thẻ · 13%</span>
+</div>
+</div>
+</section>
+</main>
+</body>
+</html>

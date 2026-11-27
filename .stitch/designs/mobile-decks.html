@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Flanki - Bộ thẻ học tập FSRS</title>
+<meta name="description" content="Trang chủ bộ thẻ Flanki với lịch ôn tập FSRS v5, chuỗi ngày học và tiến độ hàng ngày trên di động." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
+</script>
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
+/* Critique: pure CSS semantic utility classes bound to :root tokens so Stitch canvas renders fills and borders reliably without JS config */
+:root{--bg-page:#FCFCFD;--bg-page-blur:rgba(252,252,253,0.95);--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--rating-again:#DC2626;--rating-again-soft:#FEF2F2;--rating-again-ink:#991B1B;--rating-easy:#16A34A;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--streak-flame:#EA580C;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
+html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
+.bg-page{background-color:var(--bg-page);}.bg-page-blur{background-color:var(--bg-page-blur);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}.bg-again-soft{background-color:var(--rating-again-soft);}
+.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}.text-again-ink{color:var(--rating-again-ink);}.text-success-ink{color:var(--rating-easy-ink);}.text-flame{color:var(--streak-flame);}
+.border-hairline{border-color:var(--border-hairline);}.divide-hairline>:not([hidden])~:not([hidden]){border-color:var(--border-hairline);}
+.shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
+.hover-subtle:hover{background-color:var(--bg-subtle);}.hover-brand-soft:hover{background-color:var(--brand-soft);}.hover-ink:hover{color:var(--ink-primary);}.ph-muted::placeholder{color:var(--ink-muted);}
+.deck-card{width:100%;border-radius:12px;border:1px solid var(--border-hairline);background-color:var(--bg-card);padding:16px;box-shadow:var(--shadow-card);display:flex;flex-direction:column;gap:14px;}
+.deck-btn-sec{min-height:40px;padding:0 14px;border-radius:8px;background-color:var(--bg-subtle);color:var(--ink-primary);font-weight:600;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;flex-shrink:0;transition:background-color .15s;}
+.deck-btn-sec:hover{background-color:var(--brand-soft);}
+.pill-due{display:inline-flex;align-items:center;padding:4px 10px;border-radius:8px;font-size:12px;font-weight:600;background-color:var(--rating-again-soft);color:var(--rating-again-ink);font-variant-numeric:tabular-nums;white-space:nowrap;}
+.pill-new{display:inline-flex;align-items:center;padding:4px 10px;border-radius:8px;font-size:12px;font-weight:500;background-color:var(--bg-subtle);color:var(--ink-primary);font-variant-numeric:tabular-nums;white-space:nowrap;}
+.nav-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:48px;gap:4px;color:var(--ink-muted);transition:color .15s;}
+.nav-tab:hover{color:var(--ink-primary);}
+.nav-pill{width:64px;height:32px;border-radius:9999px;display:flex;align-items:center;justify-content:center;}
+.tabular-nums{font-variant-numeric:tabular-nums;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--border-focus);outline-offset:2px;transition:none;}
+button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-color:var(--border-hairline);cursor:not-allowed;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+</style>
+</head>
+<body class="bg-page text-ink font-sans min-h-dvh antialiased">
+<header class="fixed top-0 inset-x-0 z-50 bg-page-blur backdrop-blur-md border-b border-hairline pt-safe">
+<div class="h-14 px-4 flex items-center justify-between gap-2 max-w-[960px] mx-auto">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[20px] text-ink shrink-0" aria-hidden="true">bolt</span>
+<h1 class="text-[18px] font-bold tracking-[-0.02em] text-ink truncate">Flanki</h1>
+<span class="inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-semibold bg-subtle text-ink-muted tabular-nums whitespace-nowrap shrink-0">FSRS v5</span>
+</div>
+<button type="button" class="inline-flex items-center gap-1.5 min-h-[40px] px-3 rounded-lg bg-subtle hover-brand-soft active:scale-[0.97] transition-colors text-[12px] font-medium text-ink whitespace-nowrap shrink-0">
+<span class="material-symbols-outlined text-[16px] text-success-ink" aria-hidden="true">cloud_done</span>
+<span>Đã đồng bộ</span>
+</button>
+</div>
+</header>
+<main class="w-full max-w-[960px] mx-auto px-4 pt-[72px] pb-36 flex flex-col gap-5">
+<section class="w-full rounded-xl border border-hairline bg-card shadow-card overflow-hidden">
+<div class="px-4 py-3 flex items-center justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[20px] text-flame shrink-0" aria-hidden="true">local_fire_department</span>
+<span class="text-[15px] font-bold text-ink truncate">14 ngày streak</span>
+</div>
+<a href="#stats" class="inline-flex items-center gap-0.5 min-h-[36px] text-[12px] font-medium text-ink-muted hover-ink transition-colors whitespace-nowrap shrink-0">
+<span>Mục tiêu 90% nhớ</span>
+<span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+</a>
+</div>
+<div class="grid grid-cols-2 border-t border-hairline divide-x divide-hairline">
+<div class="px-4 py-3 bg-again-soft flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px] text-again-ink shrink-0" aria-hidden="true">schedule</span>
+<div class="min-w-0"><div class="text-[20px] font-bold text-again-ink leading-tight tabular-nums">47</div><div class="text-[12px] font-medium text-again-ink">Cần ôn</div></div>
+</div>
+<div class="px-4 py-3 bg-subtle flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px] text-ink shrink-0" aria-hidden="true">auto_awesome</span>
+<div class="min-w-0"><div class="text-[20px] font-bold text-ink leading-tight tabular-nums">29</div><div class="text-[12px] font-medium text-ink-muted">Thẻ mới</div></div>
+</div>
+</div>
+<div class="px-4 py-3 border-t border-hairline flex flex-col gap-1.5">
+<div class="flex items-center justify-between text-[12px]">
+<span class="text-ink-muted font-medium">Đã ôn <strong class="text-ink font-semibold tabular-nums">18 / 65</strong> thẻ hôm nay</span>
+<span class="font-semibold text-ink tabular-nums">28%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-subtle overflow-hidden" role="progressbar" aria-valuenow="28" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ ôn tập hôm nay">
+<div class="h-full bg-brand rounded-full" style="width:28%"></div>
+</div>
+</div>
+</section>
+<section class="flex items-center gap-2 w-full">
+<div class="relative flex-1 min-w-0">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[20px] text-ink-muted pointer-events-none" aria-hidden="true">search</span>
+<input type="search" aria-label="Tìm bộ thẻ" placeholder="Tìm bộ thẻ..." class="w-full h-11 pl-10 pr-3 rounded-lg border border-hairline bg-card text-[14px] text-ink ph-muted transition-colors" />
+</div>
+<a href="#browser" aria-label="Mở trình duyệt thẻ" class="w-11 h-11 rounded-lg border border-hairline bg-card hover-subtle active:scale-[0.97] transition-colors flex items-center justify-center text-ink shrink-0">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">manage_search</span>
+</a>
+</section>
+<section class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<h2 class="text-[16px] font-bold text-ink tabular-nums">Bộ thẻ (3)</h2>
+<button type="button" class="inline-flex items-center gap-1 min-h-[40px] px-2.5 rounded-lg text-[13px] font-medium text-ink-muted hover-ink hover-subtle active:scale-[0.97] transition-colors whitespace-nowrap shrink-0">
+<span class="material-symbols-outlined text-[16px]" aria-hidden="true">swap_vert</span>
+<span>Sắp xếp</span>
+</button>
+</div>
+<article class="deck-card">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-subtle flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px] text-ink" aria-hidden="true">folder</span></div>
+<div class="flex-1 min-w-0">
+<h3 class="text-[16px] font-semibold text-ink leading-snug truncate">Từ vựng IELTS 7.5+ (Academic &amp; Collocations)</h3>
+<p class="text-[13px] text-ink-muted mt-0.5 line-clamp-2">Bộ từ vựng học thuật chuyên sâu chuẩn bị thi IELTS</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-2 flex-wrap">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="pill-due">18 Cần ôn</span><span class="pill-new">7 Mới</span><span class="text-[12px] text-ink-muted tabular-nums whitespace-nowrap">145 thẻ</span>
+</div>
+<button type="button" class="min-h-[40px] px-4 rounded-lg bg-brand text-brand-ink font-semibold text-[14px] inline-flex items-center justify-center gap-1.5 active:scale-[0.97] transition-transform whitespace-nowrap shrink-0">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">play_arrow</span><span>Học ngay</span>
+</button>
+</div>
+</article>
+<article class="deck-card">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-subtle flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px] text-ink" aria-hidden="true">folder_open</span></div>
+<div class="flex-1 min-w-0">
+<div class="text-[12px] font-medium text-ink-muted truncate">JLPT N2</div>
+<h3 class="text-[16px] font-semibold text-ink leading-snug truncate">Từ vựng &amp; Hán tự Thường gặp</h3>
+<p class="text-[13px] text-ink-muted mt-0.5 line-clamp-1">Toàn bộ từ vựng và kanji cốt lõi cấp độ N2</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-2 flex-wrap">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="pill-due">24 Cần ôn</span><span class="pill-new">10 Mới</span><span class="text-[12px] text-ink-muted tabular-nums whitespace-nowrap">320 thẻ</span>
+</div>
+<button type="button" class="deck-btn-sec"><span>Ôn tập</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span></button>
+</div>
+</article>
+<article class="deck-card">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-subtle flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px] text-ink" aria-hidden="true">folder</span></div>
+<div class="flex-1 min-w-0">
+<h3 class="text-[16px] font-semibold text-ink leading-snug truncate">Tiếng Anh Giao Tiếp Hàng Ngày</h3>
+<p class="text-[13px] text-ink-muted mt-0.5 line-clamp-1">Mẫu câu thông dụng công sở và đời sống</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-2 flex-wrap">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="pill-due">5 Cần ôn</span><span class="pill-new">12 Mới</span><span class="text-[12px] text-ink-muted tabular-nums whitespace-nowrap">210 thẻ</span>
+</div>
+<button type="button" class="deck-btn-sec"><span>Ôn tập</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span></button>
+</div>
+</article>
+</section>
+</main>
+<div class="fixed right-4 bottom-20 z-40">
+<button type="button" aria-label="Tạo bộ thẻ hoặc thêm thẻ mới" class="w-[52px] h-[52px] rounded-full bg-brand text-brand-ink shadow-card flex items-center justify-center active:scale-[0.94] transition-transform">
+<span class="material-symbols-outlined text-[24px]" aria-hidden="true">add</span>
+</button>
+</div>
+<nav aria-label="Điều hướng chính" class="fixed bottom-0 inset-x-0 z-50 bg-page border-t border-hairline pb-safe">
+<div class="h-16 px-2 max-w-[960px] mx-auto grid grid-cols-4 items-center">
+<a href="#decks" aria-current="page" class="nav-tab text-ink font-semibold"><span class="nav-pill bg-brand-soft"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">layers</span></span><span class="text-[11px] leading-none truncate">Bộ thẻ</span></a>
+<a href="#grammar" class="nav-tab"><span class="nav-pill"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span></span><span class="text-[11px] leading-none truncate">Ngữ pháp</span></a>
+<a href="#exams" class="nav-tab"><span class="nav-pill"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span></span><span class="text-[11px] leading-none truncate">Đề thi</span></a>
+<a href="#settings" class="nav-tab"><span class="nav-pill"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span></span><span class="text-[11px] leading-none truncate">Cài đặt</span></a>
+</div>
+</nav>
+</body>
+</html>

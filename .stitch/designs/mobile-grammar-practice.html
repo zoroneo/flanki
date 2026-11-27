@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Flanki - Thực hành Ngữ pháp</title>
+<meta name="description" content="Màn hình làm bài tập ngữ pháp và giải thích nội dòng tức thì không che khuất câu hỏi trên di động." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
+</script>
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
+/* Critique: inline explanation card directly below answers eliminates blocking bottom sheet and 5-color rainbow overload */
+:root{--bg-page:#FCFCFD;--bg-page-blur:rgba(252,252,253,0.95);--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--rating-again:#DC2626;--rating-again-soft:#FEF2F2;--rating-again-ink:#991B1B;--rating-again-line:#FECACA;--rating-easy:#16A34A;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--rating-easy-line:#BBF7D0;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
+html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
+.bg-page{background-color:var(--bg-page);}.bg-page-blur{background-color:var(--bg-page-blur);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}
+.bg-again{background-color:var(--rating-again);}.bg-again-soft{background-color:var(--rating-again-soft);}.bg-easy{background-color:var(--rating-easy);}.bg-easy-soft{background-color:var(--rating-easy-soft);}
+.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}.text-again-ink{color:var(--rating-again-ink);}.text-easy-ink{color:var(--rating-easy-ink);}
+.border-hairline{border-color:var(--border-hairline);}.border-again-line{border-color:var(--rating-again-line);}.border-easy-line{border-color:var(--rating-easy-line);}.divide-hairline>:not([hidden])~:not([hidden]){border-color:var(--border-hairline);}
+.shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
+.hover-subtle:hover{background-color:var(--bg-subtle);}.hover-ink:hover{color:var(--ink-primary);}
+.tabular-nums{font-variant-numeric:tabular-nums;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}
+button:focus-visible,a:focus-visible{outline:2px solid var(--border-focus);outline-offset:2px;transition:none;}
+button:disabled{cursor:default;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}}
+</style>
+</head>
+<body class="bg-page text-ink font-sans min-h-dvh flex flex-col antialiased">
+<header class="sticky top-0 inset-x-0 z-50 bg-page-blur backdrop-blur-md pt-safe">
+<div class="h-14 px-3 max-w-[760px] mx-auto flex items-center justify-between gap-2">
+<button type="button" aria-label="Thoát phiên thực hành" class="w-11 h-11 rounded-lg flex items-center justify-center text-ink hover-subtle active:scale-[0.97] transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]" aria-hidden="true">close</span>
+</button>
+<div class="flex items-center gap-2 min-w-0">
+<h1 class="text-[14px] font-semibold text-ink tabular-nums whitespace-nowrap">Câu 4 / 15</h1>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-subtle text-ink-muted text-[12px] font-medium whitespace-nowrap shrink-0">Trắc nghiệm</span>
+</div>
+<button type="button" aria-label="Đánh dấu câu hỏi" class="w-11 h-11 rounded-lg flex items-center justify-center text-ink-muted hover-ink hover-subtle active:scale-[0.97] transition-colors shrink-0">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">flag</span>
+</button>
+</div>
+<div class="w-full h-[3px] bg-subtle" role="progressbar" aria-valuenow="27" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ bài tập">
+<div class="h-full bg-brand" style="width:27%"></div>
+</div>
+</header>
+<main class="w-full max-w-[760px] mx-auto px-4 pt-4 pb-6 flex-1 flex flex-col gap-4">
+<section class="rounded-xl border border-hairline bg-card p-4 shadow-card flex flex-col gap-3">
+<div class="flex items-center justify-between gap-2 text-[12px] text-ink-muted">
+<span class="truncate font-medium">Unit 01 · Hiện tại đơn &amp; Tiếp diễn</span>
+<span class="whitespace-nowrap shrink-0">Nhận biết</span>
+</div>
+<p class="text-[16px] font-semibold text-ink leading-relaxed">
+Although Mr. Tanaka usually <span class="inline-block min-w-[68px] border-b-2 border-hairline text-center text-easy-ink font-bold px-1">works</span> from home on Fridays, he is attending an emergency board meeting at headquarters today.
+</p>
+<div class="pt-2 border-t border-hairline flex items-center justify-between">
+<button type="button" class="inline-flex items-center gap-1.5 min-h-[36px] px-2.5 -ml-2 rounded-lg text-[13px] font-medium text-ink-muted hover-ink hover-subtle transition-colors">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">volume_up</span>
+<span>Nghe câu mẫu</span>
+</button>
+<span class="font-mono text-[12px] text-ink-muted tabular-nums">0:05</span>
+</div>
+</section>
+<section class="flex flex-col gap-2" aria-label="Các phương án trả lời">
+<button type="button" disabled class="w-full min-h-[48px] px-3.5 py-3 rounded-xl border border-easy-line bg-easy-soft flex items-center justify-between gap-3 text-left">
+<span class="flex items-center gap-3 min-w-0">
+<span class="w-7 h-7 rounded-full bg-easy text-brand-ink flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span></span>
+<span class="text-[15px] font-semibold text-easy-ink truncate">A. works</span>
+</span>
+<span class="text-[12px] font-semibold text-easy-ink whitespace-nowrap shrink-0">Chính xác</span>
+</button>
+<button type="button" disabled class="whitespace-nowrap w-full min-h-[48px] px-3.5 py-3 rounded-xl border border-again-line bg-again-soft flex items-center justify-between gap-3 text-left">
+<span class="flex items-center gap-3 min-w-0">
+<span class="w-7 h-7 rounded-full bg-again text-brand-ink flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span></span>
+<span class="text-[15px] font-semibold text-again-ink truncate">B. is working</span>
+</span>
+<span class="text-[12px] font-semibold text-again-ink whitespace-nowrap shrink-0">Bạn chọn</span>
+</button>
+<button type="button" disabled class="w-full min-h-[48px] px-3.5 py-3 rounded-xl border border-hairline bg-subtle flex items-center gap-3 text-left">
+<span class="w-7 h-7 rounded-full bg-card border border-hairline text-ink-muted text-[12px] font-bold flex items-center justify-center shrink-0">C</span>
+<span class="text-[15px] font-medium text-ink-muted truncate">C. has worked</span>
+</button>
+<button type="button" disabled class="w-full min-h-[48px] px-3.5 py-3 rounded-xl border border-hairline bg-subtle flex items-center gap-3 text-left">
+<span class="w-7 h-7 rounded-full bg-card border border-hairline text-ink-muted text-[12px] font-bold flex items-center justify-center shrink-0">D</span>
+<span class="text-[15px] font-medium text-ink-muted truncate">D. worked</span>
+</button>
+</section>
+<section class="rounded-xl border border-hairline bg-card shadow-card divide-y divide-hairline overflow-hidden" aria-label="Giải thích nội dòng">
+<div class="p-4 flex flex-col gap-2.5">
+<div class="flex items-center justify-between gap-2">
+<h2 class="text-[15px] font-bold text-ink">Giải thích trọng tâm</h2>
+<span class="px-2 py-0.5 rounded-lg bg-easy-soft text-easy-ink text-[12px] font-semibold whitespace-nowrap shrink-0">Hiện tại đơn</span>
+</div>
+<div class="rounded-lg bg-subtle p-3 text-[13px] text-ink leading-relaxed">
+<span class="font-semibold">Dấu hiệu: </span><mark class="bg-transparent underline decoration-2 underline-offset-2 font-semibold text-ink">usually … on Fridays</mark> diễn tả thói quen định kỳ nên động từ chia Hiện tại đơn ngôi thứ ba số ít (<code class="font-mono text-[12px]">works</code>).
+</div>
+<p class="text-[13px] text-ink-muted leading-relaxed">
+<strong class="text-ink font-medium">Dịch: </strong>Mặc dù ông Tanaka thường làm việc tại nhà vào các ngày thứ Sáu, hôm nay ông đang dự họp khẩn cấp tại trụ sở chính.
+</p>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<h3 class="text-[13px] font-semibold text-ink">Phân tích đáp án nhiễu</h3>
+<div class="divide-y divide-hairline text-[13px] text-ink-muted leading-relaxed">
+<p class="pb-2"><strong class="text-again-ink font-semibold">B · is working: </strong>Mâu thuẫn với thói quen cố định <code class="font-mono text-[12px] text-ink">usually on Fridays</code> (chỉ vế sau <code class="font-mono text-[12px] text-ink">today</code> mới dùng tiếp diễn).</p>
+<p class="py-2"><strong class="text-ink font-semibold">C · has worked: </strong>Hiện tại hoàn thành nhấn mạnh kết quả đến hiện tại, không dùng cho lịch lặp hàng tuần.</p>
+<p class="pt-2"><strong class="text-ink font-semibold">D · worked: </strong>Quá khứ đơn chỉ hành động đã kết thúc hẳn trong quá khứ.</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="sticky bottom-0 inset-x-0 z-40 bg-page border-t border-hairline pb-safe">
+<div class="max-w-[760px] mx-auto px-4 py-3">
+<button type="button" class="whitespace-nowrap w-full min-h-[44px] px-4 rounded-lg bg-brand text-brand-ink font-semibold text-[14px] inline-flex items-center justify-center gap-2 active:scale-[0.97] transition-transform">
+<span>Câu tiếp theo</span>
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+</button>
+</div>
+</footer>
+</body>
+</html>

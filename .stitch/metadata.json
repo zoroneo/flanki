@@ -1,0 +1,145 @@
+{
+  "projectId": "10119445048147469496",
+  "title": "Flanki",
+  "designSystem": {
+    "name": "assets/8732080959366457622",
+    "displayName": "Flanki Zinc Workspace",
+    "colorMode": "LIGHT",
+    "headlineFont": "BE_VIETNAM_PRO",
+    "bodyFont": "BE_VIETNAM_PRO",
+    "roundness": "ROUND_EIGHT",
+    "customColor": "#16171D"
+  },
+  "screens": {
+    "mobile-decks": {
+      "id": "2f59da288fc1462db673bc671160b2eb",
+      "name": "projects/10119445048147469496/screens/2f59da288fc1462db673bc671160b2eb",
+      "title": "Flanki - Trang chủ Bộ thẻ",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "2140",
+      "htmlFileName": "projects/10119445048147469496/files/3992317930114728228",
+      "localHtml": ".stitch/designs/mobile-decks.html"
+    },
+    "mobile-study": {
+      "id": "d49554d324fa4837ab63d0604f2f85ff",
+      "name": "projects/10119445048147469496/screens/d49554d324fa4837ab63d0604f2f85ff",
+      "title": "Flanki - Phiên học Thẻ ghi nhớ",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "1768",
+      "htmlFileName": "projects/10119445048147469496/files/5305913857180419956",
+      "localHtml": ".stitch/designs/mobile-study.html"
+    },
+    "mobile-browser": {
+      "id": "fa62742be5404936a78156d59a9c868f",
+      "name": "projects/10119445048147469496/screens/fa62742be5404936a78156d59a9c868f",
+      "title": "Flanki - Trình duyệt thẻ",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "2322",
+      "htmlFileName": "projects/10119445048147469496/files/2302779282602792067",
+      "localHtml": ".stitch/designs/mobile-browser.html"
+    },
+    "mobile-editor": {
+      "id": "8880a9777d9a4bb4903d15c1f7e78eea",
+      "name": "projects/10119445048147469496/screens/8880a9777d9a4bb4903d15c1f7e78eea",
+      "title": "Flanki - Thêm thẻ mới",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "1992",
+      "htmlFileName": "projects/10119445048147469496/files/7781844320118924953",
+      "localHtml": ".stitch/designs/mobile-editor.html"
+    },
+    "mobile-grammar-catalog": {
+      "id": "c4d8b660b1e74208a6220ea9f4446b8a",
+      "name": "projects/10119445048147469496/screens/c4d8b660b1e74208a6220ea9f4446b8a",
+      "title": "Flanki - Danh mục Ngữ pháp",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "2294",
+      "htmlFileName": "projects/10119445048147469496/files/12949501614046100961",
+      "localHtml": ".stitch/designs/mobile-grammar-catalog.html"
+    },
+    "mobile-grammar-theory": {
+      "id": "40d3265edc924f3e908b0e8cfe7dedbe",
+      "name": "projects/10119445048147469496/screens/40d3265edc924f3e908b0e8cfe7dedbe",
+      "title": "Flanki - Đọc lý thuyết ngữ pháp",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "4892",
+      "htmlFileName": "projects/10119445048147469496/files/9333089967203172982",
+      "localHtml": ".stitch/designs/mobile-grammar-theory.html"
+    },
+    "mobile-grammar-practice": {
+      "id": "2d74f72dbcbb41b7800864737efe620a",
+      "name": "projects/10119445048147469496/screens/2d74f72dbcbb41b7800864737efe620a",
+      "title": "Flanki - Thực hành Ngữ pháp (Inline Explanation)",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "3160",
+      "htmlFileName": "projects/10119445048147469496/files/1806457000023565249",
+      "localHtml": ".stitch/designs/mobile-grammar-practice.html"
+    },
+    "mobile-exam-hub": {
+      "id": "00d518481e0e4e84aa729d3b86ec2388",
+      "name": "projects/10119445048147469496/screens/00d518481e0e4e84aa729d3b86ec2388",
+      "title": "Flanki - Danh sách Đề thi",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "2136",
+      "htmlFileName": "projects/10119445048147469496/files/10262166384414033103",
+      "localHtml": ".stitch/designs/mobile-exam-hub.html"
+    },
+    "mobile-stats": {
+      "id": "a16adb46ccfb470e964cb7b40b7b0d83",
+      "name": "projects/10119445048147469496/screens/a16adb46ccfb470e964cb7b40b7b0d83",
+      "title": "Flanki - Thống kê học tập",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "2508",
+      "htmlFileName": "projects/10119445048147469496/files/12541485964570450708",
+      "localHtml": ".stitch/designs/mobile-stats.html"
+    },
+    "mobile-settings": {
+      "id": "af1066aeacde4754acb131ac8fe869bd",
+      "name": "projects/10119445048147469496/screens/af1066aeacde4754acb131ac8fe869bd",
+      "title": "Flanki - Cài đặt",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "2698",
+      "htmlFileName": "projects/10119445048147469496/files/6557160720678131223",
+      "localHtml": ".stitch/designs/mobile-settings.html"
+    },
+    "mobile-exam-taking": {
+      "id": "66837924d1a0421988d5516389553550",
+      "name": "projects/10119445048147469496/screens/66837924d1a0421988d5516389553550",
+      "title": "Flanki - Làm bài thi",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "1768",
+      "htmlFileName": "projects/10119445048147469496/files/12401038951002235717",
+      "localHtml": ".stitch/designs/mobile-exam-taking.html"
+    },
+    "mobile-exam-result": {
+      "id": "89fa00e8cc5c4be7893465a352729dd7",
+      "name": "projects/10119445048147469496/screens/89fa00e8cc5c4be7893465a352729dd7",
+      "title": "Flanki - Kết quả bài thi",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "2708",
+      "htmlFileName": "projects/10119445048147469496/files/15674531537165367069",
+      "localHtml": ".stitch/designs/mobile-exam-result.html"
+    },
+    "mobile-wrong-notebook": {
+      "id": "6c50a10602a646adb9820a596372d624",
+      "name": "projects/10119445048147469496/screens/6c50a10602a646adb9820a596372d624",
+      "title": "Flanki - Sổ tay lỗi sai",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "2020",
+      "htmlFileName": "projects/10119445048147469496/files/5998698370169300061",
+      "localHtml": ".stitch/designs/mobile-wrong-notebook.html"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Flanki - Trình duyệt thẻ ghi nhớ</title>
+<meta name="description" content="Tìm kiếm, lọc trạng thái FSRS và quản lý toàn bộ thẻ ghi nhớ Flanki trên thiết bị di động." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
+</script>
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
+/* Critique: pure CSS semantic utility classes bound to :root tokens so Stitch canvas renders active pills, FSRS tags and borders reliably */
+:root{--bg-page:#FCFCFD;--bg-page-blur:rgba(252,252,253,0.95);--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--rating-again-soft:#FEF2F2;--rating-again-ink:#991B1B;--rating-good-soft:#EFF6FF;--rating-good-ink:#1E40AF;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
+html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
+.bg-page{background-color:var(--bg-page);}.bg-page-blur{background-color:var(--bg-page-blur);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}
+.bg-again-soft{background-color:var(--rating-again-soft);}.bg-good-soft{background-color:var(--rating-good-soft);}.bg-easy-soft{background-color:var(--rating-easy-soft);}
+.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}.text-again-ink{color:var(--rating-again-ink);}.text-good-ink{color:var(--rating-good-ink);}.text-easy-ink{color:var(--rating-easy-ink);}
+.border-hairline{border-color:var(--border-hairline);}.shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
+.hover-subtle:hover{background-color:var(--bg-subtle);}.hover-ink:hover{color:var(--ink-primary);}.ph-muted::placeholder{color:var(--ink-muted);}
+.tabular-nums{font-variant-numeric:tabular-nums;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}
+.no-scrollbar::-webkit-scrollbar{display:none;}.no-scrollbar{-ms-overflow-style:none;scrollbar-width:none;}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--border-focus);outline-offset:2px;transition:none;}
+button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-color:var(--border-hairline);cursor:not-allowed;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}}
+</style>
+</head>
+<body class="bg-page text-ink font-sans min-h-dvh antialiased">
+<header class="fixed top-0 inset-x-0 z-50 bg-page-blur backdrop-blur-md border-b border-hairline pt-safe">
+<div class="max-w-[760px] mx-auto px-4 pt-2 pb-3 flex flex-col gap-2.5">
+<div class="h-11 flex items-center justify-between gap-2">
+<div class="flex items-center gap-1 min-w-0">
+<button type="button" aria-label="Quay lại" class="w-11 h-11 -ml-2 rounded-lg flex items-center justify-center text-ink hover-subtle active:scale-[0.97] transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+</button>
+<h1 class="text-[18px] font-bold tracking-[-0.02em] text-ink truncate">Trình duyệt thẻ</h1>
+<span class="px-2 py-0.5 rounded-lg bg-subtle text-ink-muted text-[12px] font-medium tabular-nums whitespace-nowrap shrink-0">148 thẻ</span>
+</div>
+<button type="button" aria-label="Sắp xếp thẻ" class="w-11 h-11 -mr-2 rounded-lg flex items-center justify-center text-ink-muted hover-ink hover-subtle active:scale-[0.97] transition-colors shrink-0">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">swap_vert</span>
+</button>
+</div>
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[20px] text-ink-muted pointer-events-none" aria-hidden="true">search</span>
+<input type="search" aria-label="Tìm câu hỏi, đáp án hoặc tag" placeholder="Tìm câu hỏi, đáp án, tag..." class="w-full h-11 pl-10 pr-3 rounded-lg border border-hairline bg-card text-[14px] text-ink ph-muted transition-colors" />
+</div>
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
+<button type="button" class="min-h-[36px] px-3.5 rounded-full bg-brand text-brand-ink text-[13px] font-semibold whitespace-nowrap shrink-0 active:scale-[0.97] transition-colors tabular-nums">Tất cả 148</button>
+<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink text-[13px] font-medium whitespace-nowrap shrink-0 active:scale-[0.97] transition-colors tabular-nums">Cần ôn 47</button>
+<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink text-[13px] font-medium whitespace-nowrap shrink-0 active:scale-[0.97] transition-colors tabular-nums">Thẻ mới 29</button>
+<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink text-[13px] font-medium inline-flex items-center gap-1 whitespace-nowrap shrink-0 active:scale-[0.97] transition-colors tabular-nums">
+<span class="material-symbols-outlined text-[15px]" aria-hidden="true">flag</span>
+<span>Có cờ 6</span>
+</button>
+<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink text-[13px] font-medium whitespace-nowrap shrink-0 active:scale-[0.97] transition-colors tabular-nums">Tạm dừng 3</button>
+</div>
+</div>
+</header>
+<main class="w-full max-w-[760px] mx-auto px-4 pt-[182px] pb-28 flex flex-col gap-2.5">
+<article class="w-full rounded-xl border border-hairline bg-card p-3.5 shadow-card flex flex-col gap-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-baseline gap-1.5 flex-wrap min-w-0"><h2 class="text-[15px] font-semibold text-ink leading-snug">Pervasive</h2><span class="text-[13px] text-ink-muted">/pəˈveɪsɪv/</span></div>
+<span class="material-symbols-outlined text-[18px] text-good-ink shrink-0" aria-label="Có cờ xanh">flag</span>
+</div>
+<p class="text-[13px] text-ink-muted line-clamp-2 leading-relaxed">Lan tỏa khắp nơi, tràn ngập, thâm nhập sâu rộng vào đời sống xã hội.</p>
+<div class="flex items-center justify-between gap-2 pt-1 flex-wrap text-[12px]">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 rounded-lg bg-subtle text-ink-muted font-medium">IELTS 7.5+</span>
+<span class="px-2 py-0.5 rounded-lg bg-again-soft text-again-ink font-semibold">Cần ôn</span>
+</div>
+<div class="flex items-center gap-2 text-ink-muted tabular-nums">
+<span class="text-again-ink font-medium">Hôm nay</span>
+<span class="font-mono">S: 4.5d</span>
+</div>
+</div>
+</article>
+<article class="w-full rounded-xl border border-hairline bg-card p-3.5 shadow-card flex flex-col gap-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-baseline gap-1.5 flex-wrap min-w-0"><h2 class="text-[15px] font-semibold text-ink leading-snug">把握</h2><span class="font-mono text-[13px] text-ink-muted">(はあく - Haaku)</span></div>
+<span class="material-symbols-outlined text-[18px] text-ink-muted shrink-0" aria-hidden="true">chevron_right</span>
+</div>
+<p class="text-[13px] text-ink-muted line-clamp-1 leading-relaxed">Lĩnh hội, nắm vững, hiểu rõ toàn diện sự việc.</p>
+<div class="flex items-center justify-between gap-2 pt-1 flex-wrap text-[12px]">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 rounded-lg bg-subtle text-ink-muted font-medium">JLPT N2</span>
+<span class="px-2 py-0.5 rounded-lg bg-good-soft text-good-ink font-semibold">Đang học</span>
+</div>
+<div class="flex items-center gap-2 text-ink-muted tabular-nums">
+<span>Sau 4 ngày</span>
+<span class="font-mono">D: 4.2/10</span>
+</div>
+</div>
+</article>
+<article class="w-full rounded-xl border border-hairline bg-card p-3.5 shadow-card flex flex-col gap-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-baseline gap-1.5 flex-wrap min-w-0"><h2 class="text-[15px] font-semibold text-ink leading-snug">Ubiquitous</h2><span class="text-[13px] text-ink-muted">/juːˈbɪkwɪtəs/</span></div>
+<span class="material-symbols-outlined text-[18px] text-ink-muted shrink-0" aria-hidden="true">chevron_right</span>
+</div>
+<p class="text-[13px] text-ink-muted line-clamp-1 leading-relaxed">Có mặt ở khắp mọi nơi, phổ biến rộng rãi.</p>
+<div class="flex items-center justify-between gap-2 pt-1 flex-wrap text-[12px]">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 rounded-lg bg-subtle text-ink-muted font-medium">IELTS 7.5+</span>
+<span class="px-2 py-0.5 rounded-lg bg-subtle text-ink font-semibold">Thẻ mới</span>
+</div>
+<span class="text-ink-muted">Chưa học</span>
+</div>
+</article>
+<article class="w-full rounded-xl border border-hairline bg-card p-3.5 shadow-card flex flex-col gap-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-baseline gap-1.5 flex-wrap min-w-0"><h2 class="text-[15px] font-semibold text-ink leading-snug">Eloquent</h2><span class="text-[13px] text-ink-muted">/ˈel.ə.kwənt/</span></div>
+<span class="material-symbols-outlined text-[18px] text-easy-ink shrink-0" aria-hidden="true">verified</span>
+</div>
+<p class="text-[13px] text-ink-muted line-clamp-1 leading-relaxed">Có tài hùng biện, diễn đạt lưu loát và thuyết phục.</p>
+<div class="flex items-center justify-between gap-2 pt-1 flex-wrap text-[12px]">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 rounded-lg bg-subtle text-ink-muted font-medium">IELTS 7.5+</span>
+<span class="px-2 py-0.5 rounded-lg bg-easy-soft text-easy-ink font-semibold">Thuộc vững</span>
+</div>
+<div class="flex items-center gap-2 text-ink-muted tabular-nums">
+<span>Sau 28 ngày</span>
+<span class="font-mono">S: 41.2d</span>
+</div>
+</div>
+</article>
+<article class="w-full rounded-xl border border-hairline bg-subtle p-3.5 flex flex-col gap-2">
+<div class="flex items-start justify-between gap-2">
+<h2 class="text-[15px] font-medium text-ink-muted leading-snug min-w-0 break-words">Take something for granted</h2>
+<span class="material-symbols-outlined text-[18px] text-ink-muted shrink-0" aria-hidden="true">pause_circle</span>
+</div>
+<p class="text-[13px] text-ink-muted line-clamp-1 leading-relaxed">Coi điều gì đó là hiển nhiên, không biết trân trọng.</p>
+<div class="flex items-center justify-between gap-2 pt-1 flex-wrap text-[12px]">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 rounded-lg bg-card text-ink-muted font-medium">Giao tiếp</span>
+<span class="px-2 py-0.5 rounded-lg bg-card text-ink-muted font-medium">Tạm dừng</span>
+</div>
+<span class="font-mono text-ink-muted tabular-nums">S: 12.0d</span>
+</div>
+</article>
+</main>
+<div class="fixed right-4 bottom-6 z-40 pb-safe">
+<button type="button" aria-label="Tạo thẻ mới" class="w-[52px] h-[52px] rounded-full bg-brand text-brand-ink shadow-card flex items-center justify-center active:scale-[0.94] transition-transform">
+<span class="material-symbols-outlined text-[24px]" aria-hidden="true">add</span>
+</button>
+</div>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Flanki - Danh sách Đề thi</title>
+<meta name="description" content="Ngân hàng đề thi thử JLPT, IELTS, TOEIC và sổ tay lỗi sai trên di động." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
+</script>
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
+/* Critique: actionable wrong-notebook strip and adaptive-height exam cards replace rigid 170px boxes and hidden topbar bookmark */
+:root{--bg-page:#FCFCFD;--bg-page-blur:rgba(252,252,253,0.95);--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--rating-again-soft:#FEF2F2;--rating-again-ink:#991B1B;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
+html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
+.bg-page{background-color:var(--bg-page);}.bg-page-blur{background-color:var(--bg-page-blur);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}
+.bg-again-soft{background-color:var(--rating-again-soft);}.bg-easy-soft{background-color:var(--rating-easy-soft);}
+.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}.text-again-ink{color:var(--rating-again-ink);}.text-easy-ink{color:var(--rating-easy-ink);}
+.border-hairline{border-color:var(--border-hairline);}.divide-hairline>:not([hidden])~:not([hidden]){border-color:var(--border-hairline);}
+.shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
+.hover-subtle:hover{background-color:var(--bg-subtle);}.hover-ink:hover{color:var(--ink-primary);}.ph-muted::placeholder{color:var(--ink-muted);}
+.exam-card{width:100%;border-radius:12px;border:1px solid var(--border-hairline);background-color:var(--bg-card);padding:16px;box-shadow:var(--shadow-card);display:flex;flex-direction:column;gap:12px;}
+.exam-link{min-height:40px;display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600;color:var(--ink-primary);white-space:nowrap;transition:color .15s;}
+.nav-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:48px;gap:4px;color:var(--ink-muted);transition:color .15s;}
+.nav-tab:hover{color:var(--ink-primary);}
+.nav-pill{width:64px;height:32px;border-radius:9999px;display:flex;align-items:center;justify-content:center;}
+.tabular-nums{font-variant-numeric:tabular-nums;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}
+.no-scrollbar::-webkit-scrollbar{display:none;}.no-scrollbar{-ms-overflow-style:none;scrollbar-width:none;}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--border-focus);outline-offset:2px;transition:none;}
+button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-color:var(--border-hairline);cursor:not-allowed;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}}
+</style>
+</head>
+<body class="bg-page text-ink font-sans min-h-dvh flex flex-col antialiased">
+<header class="sticky top-0 inset-x-0 z-50 bg-page-blur backdrop-blur-md border-b border-hairline pt-safe">
+<div class="h-14 px-4 flex items-center justify-between gap-2 max-w-[960px] mx-auto">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[20px] text-ink shrink-0" aria-hidden="true">school</span>
+<h1 class="text-[18px] font-bold tracking-[-0.02em] text-ink truncate">Đề thi</h1>
+<span class="inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-semibold bg-subtle text-ink-muted tabular-nums whitespace-nowrap shrink-0">4 đề</span>
+</div>
+<button type="button" aria-label="Đồng bộ ngân hàng đề thi" class="w-11 h-11 -mr-2 rounded-lg flex items-center justify-center text-ink-muted hover-ink hover-subtle active:scale-[0.97] transition-colors shrink-0">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">refresh</span>
+</button>
+</div>
+</header>
+<main class="w-full max-w-[960px] mx-auto px-4 pt-4 pb-6 flex-1 flex flex-col gap-5">
+<section class="w-full rounded-xl bg-subtle p-4 flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-lg bg-again-soft flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px] text-again-ink" aria-hidden="true">edit_note</span>
+</div>
+<div class="min-w-0">
+<h2 class="text-[14px] font-semibold text-ink truncate">Sổ tay lỗi sai</h2>
+<p class="text-[12px] text-ink-muted tabular-nums truncate">7 câu hay làm sai từ đề thi thử</p>
+</div>
+</div>
+<a href="#wrong-notebook" class="whitespace-nowrap inline-flex items-center gap-0.5 min-h-[36px] px-2.5 rounded-lg text-again-ink text-[13px] font-semibold shrink-0 hover-subtle transition-colors">
+<span>Ôn tập</span>
+<span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+</a>
+</section>
+<section class="flex flex-col gap-3">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[20px] text-ink-muted pointer-events-none" aria-hidden="true">search</span>
+<input type="search" aria-label="Tìm đề thi thử" placeholder="Tìm đề thi thử JLPT, IELTS, TOEIC…" class="w-full h-11 pl-10 pr-3 rounded-lg border border-hairline bg-card text-[14px] text-ink ph-muted transition-colors" />
+</div>
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
+<button type="button" class="min-h-[36px] px-3.5 rounded-full bg-brand-soft border border-hairline text-ink text-[13px] font-semibold whitespace-nowrap shrink-0 tabular-nums">Tất cả 4</button>
+<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink-muted text-[13px] font-medium whitespace-nowrap shrink-0 transition-colors">JLPT</button>
+<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink-muted text-[13px] font-medium whitespace-nowrap shrink-0 transition-colors">IELTS</button>
+<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink-muted text-[13px] font-medium whitespace-nowrap shrink-0 transition-colors">TOEIC</button>
+</div>
+</section>
+<section class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<h2 class="text-[16px] font-bold text-ink">Đề thi thử đề xuất</h2>
+<span class="text-[12px] text-ink-muted font-medium">Chế độ phòng thi</span>
+</div>
+<article class="exam-card">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="px-2 py-0.5 rounded-lg bg-subtle text-ink text-[12px] font-semibold whitespace-nowrap">JLPT N3</span>
+<span class="text-[12px] text-ink-muted tabular-nums truncate">30 phút · 45 câu</span>
+</div>
+<span class="inline-flex items-center gap-1 text-[12px] font-medium text-easy-ink whitespace-nowrap shrink-0">
+<span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+<span>Đã tải</span>
+</span>
+</div>
+<div class="min-w-0">
+<h3 class="text-[16px] font-semibold text-ink leading-snug">JLPT N3 Mock Exam 01</h3>
+<p class="text-[13px] text-ink-muted mt-0.5 leading-relaxed">Đề thi thử JLPT N3 chuẩn cấu trúc: Từ vựng, Ngữ pháp và Đọc hiểu.</p>
+</div>
+<a href="#exam-n3-01" class="whitespace-nowrap w-full min-h-[44px] px-4 rounded-lg bg-brand text-brand-ink font-semibold text-[14px] inline-flex items-center justify-center gap-2 active:scale-[0.97] transition-transform">
+<span>Làm đề ngay</span>
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+</a>
+</article>
+<article class="exam-card">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="px-2 py-0.5 rounded-lg bg-subtle text-ink text-[12px] font-semibold whitespace-nowrap">IELTS Academic</span>
+<span class="text-[12px] text-ink-muted tabular-nums truncate">60 phút · 40 câu</span>
+</div>
+<span class="inline-flex items-center gap-1 text-[12px] text-ink-muted whitespace-nowrap shrink-0">
+<span class="material-symbols-outlined text-[16px]" aria-hidden="true">cloud_download</span>
+<span>Chưa tải</span>
+</span>
+</div>
+<div class="min-w-0">
+<h3 class="text-[16px] font-semibold text-ink leading-snug">IELTS Reading Practice Test 04</h3>
+<p class="text-[13px] text-ink-muted mt-0.5">Ba bài đọc học thuật theo định dạng chấm điểm chuẩn band 9.0.</p>
+</div>
+<div class="flex items-center justify-between pt-1 border-t border-hairline">
+<span class="text-[12px] text-ink-muted tabular-nums">1.8 MB · Ngoại tuyến</span>
+<button type="button" class="whitespace-nowrap exam-link"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">download</span><span>Tải đề</span></button>
+</div>
+</article>
+<article class="exam-card">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="px-2 py-0.5 rounded-lg bg-subtle text-ink text-[12px] font-semibold whitespace-nowrap">TOEIC</span>
+<span class="text-[12px] text-ink-muted tabular-nums truncate">45 phút · 100 câu</span>
+</div>
+<span class="inline-flex items-center gap-1 text-[12px] font-medium text-easy-ink whitespace-nowrap shrink-0">
+<span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+<span>Đã tải</span>
+</span>
+</div>
+<div class="min-w-0">
+<h3 class="text-[16px] font-semibold text-ink leading-snug">TOEIC Part 5 &amp; 6 Grammar Drill</h3>
+<p class="text-[13px] text-ink-muted mt-0.5">Tổng hợp câu hỏi chọn từ loại, thì và liên từ thương mại.</p>
+</div>
+<div class="flex items-center justify-between pt-1 border-t border-hairline">
+<span class="text-[12px] text-ink-muted tabular-nums">Lần trước: 82/100</span>
+<a href="#exam-toeic" class="whitespace-nowrap exam-link"><span>Làm bài</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span></a>
+</div>
+</article>
+</section>
+</main>
+<nav aria-label="Điều hướng chính" class="sticky bottom-0 inset-x-0 z-50 bg-page border-t border-hairline pb-safe">
+<div class="h-16 px-2 max-w-[960px] mx-auto grid grid-cols-4 items-center">
+<a href="#decks" class="nav-tab"><span class="nav-pill"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">layers</span></span><span class="text-[11px] leading-none truncate">Bộ thẻ</span></a>
+<a href="#grammar" class="nav-tab"><span class="nav-pill"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span></span><span class="text-[11px] leading-none truncate">Ngữ pháp</span></a>
+<a href="#exams" aria-current="page" class="nav-tab text-ink font-semibold"><span class="nav-pill bg-brand-soft"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span></span><span class="text-[11px] leading-none truncate">Đề thi</span></a>
+<a href="#settings" class="nav-tab"><span class="nav-pill"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span></span><span class="text-[11px] leading-none truncate">Cài đặt</span></a>
+</div>
+</nav>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Flanki - Phiên học thẻ FSRS</title>
+<meta name="description" content="Phiên ôn tập flashcard FSRS v5 không xao nhãng trên di động với thanh đánh giá vùng ngón cái." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
+</script>
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
+/* Critique: pure CSS semantic utility classes bound to :root tokens so Stitch canvas renders FSRS button tints and hairline borders reliably */
+:root{--bg-page:#FCFCFD;--bg-page-blur:rgba(252,252,253,0.95);--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--rating-again:#DC2626;--rating-again-soft:#FEF2F2;--rating-again-ink:#991B1B;--rating-again-line:#FECACA;--rating-hard:#D97706;--rating-hard-soft:#FFFBEB;--rating-hard-ink:#92400E;--rating-hard-line:#FDE68A;--rating-good:#2563EB;--rating-good-soft:#EFF6FF;--rating-good-ink:#1E40AF;--rating-good-line:#BFDBFE;--rating-easy:#16A34A;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--rating-easy-line:#BBF7D0;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
+html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
+.bg-page{background-color:var(--bg-page);}.bg-page-blur{background-color:var(--bg-page-blur);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}
+.bg-again-soft{background-color:var(--rating-again-soft);}.bg-hard-soft{background-color:var(--rating-hard-soft);}.bg-good-soft{background-color:var(--rating-good-soft);}.bg-easy-soft{background-color:var(--rating-easy-soft);}
+.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}.text-again-ink{color:var(--rating-again-ink);}.text-hard-ink{color:var(--rating-hard-ink);}.text-good-ink{color:var(--rating-good-ink);}.text-easy-ink{color:var(--rating-easy-ink);}
+.border-hairline{border-color:var(--border-hairline);}.border-again-line{border-color:var(--rating-again-line);}.border-hard-line{border-color:var(--rating-hard-line);}.border-good-line{border-color:var(--rating-good-line);}.border-easy-line{border-color:var(--rating-easy-line);}
+.shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
+.hover-subtle:hover{background-color:var(--bg-subtle);}.hover-brand-soft:hover{background-color:var(--brand-soft);}.hover-ink:hover{color:var(--ink-primary);}
+.tabular-nums{font-variant-numeric:tabular-nums;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}
+button:focus-visible,a:focus-visible{outline:2px solid var(--border-focus);outline-offset:2px;transition:none;}
+button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-color:var(--border-hairline);cursor:not-allowed;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}}
+</style>
+</head>
+<body class="bg-page text-ink font-sans min-h-dvh antialiased">
+<header class="fixed top-0 inset-x-0 z-50 bg-page-blur backdrop-blur-md pt-safe">
+<div class="h-14 px-3 max-w-[760px] mx-auto flex items-center justify-between gap-2">
+<div class="flex items-center gap-1 min-w-0">
+<button type="button" aria-label="Quay lại danh sách bộ thẻ" class="w-11 h-11 rounded-lg flex items-center justify-center text-ink hover-subtle active:scale-[0.97] transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]" aria-hidden="true">chevron_left</span>
+</button>
+<div class="flex items-center gap-2 min-w-0">
+<h1 class="text-[14px] font-semibold text-ink tabular-nums whitespace-nowrap">14 / 32 thẻ</h1>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-good-soft text-good-ink text-[12px] font-medium whitespace-nowrap shrink-0">
+<span class="material-symbols-outlined text-[14px]" aria-hidden="true">flag</span>
+<span>Cờ xanh</span>
+</span>
+</div>
+</div>
+<div class="flex items-center gap-1 shrink-0">
+<button type="button" aria-label="Hoàn tác đánh giá" class="w-11 h-11 rounded-lg flex items-center justify-center text-ink-muted hover-ink hover-subtle active:scale-[0.97] transition-colors">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">undo</span>
+</button>
+<button type="button" aria-label="Mở bảng viết nháp" class="w-11 h-11 rounded-lg flex items-center justify-center text-ink-muted hover-ink hover-subtle active:scale-[0.97] transition-colors">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">draw</span>
+</button>
+<button type="button" aria-label="Tùy chọn thẻ" class="w-11 h-11 rounded-lg flex items-center justify-center text-ink-muted hover-ink hover-subtle active:scale-[0.97] transition-colors">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">more_vert</span>
+</button>
+</div>
+</div>
+<div class="w-full h-[3px] bg-subtle" role="progressbar" aria-valuenow="44" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ phiên học">
+<div class="h-full bg-brand transition-transform" style="width:44%"></div>
+</div>
+</header>
+<main class="w-full max-w-[760px] mx-auto px-4 pt-[76px] pb-36 flex flex-col gap-3">
+<article class="w-full rounded-xl border border-hairline bg-card shadow-card overflow-hidden">
+<div class="p-4 flex flex-col gap-3">
+<div class="flex items-center justify-between text-[12px] text-ink-muted">
+<span class="font-medium">Mặt trước</span>
+<span class="tabular-nums">Từ vựng IELTS 7.5+</span>
+</div>
+<div class="flex items-start justify-between gap-3">
+          <div class="min-w-0">
+            <div class="flex items-baseline gap-2 flex-wrap">
+              <h2 class="text-[24px] font-bold text-ink tracking-[-0.02em] leading-tight break-words">Pervasive</h2>
+              <span class="text-[15px] font-medium text-ink-muted">(adj)</span>
+            </div>
+            <p class="text-[14px] text-ink-muted mt-1">/pəˈveɪsɪv/</p>
+          </div>
+<button type="button" aria-label="Nghe phát âm" class="w-11 h-11 rounded-full border border-hairline bg-subtle hover-brand-soft flex items-center justify-center text-ink active:scale-[0.95] transition-colors shrink-0">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">volume_up</span>
+</button>
+</div>
+<div class="flex items-center gap-1.5 text-[13px] text-ink-muted">
+<span class="material-symbols-outlined text-[16px] shrink-0" aria-hidden="true">lightbulb</span>
+<span>Gợi nhớ: per (xuyên suốt) + vadere (lan tỏa)</span>
+</div>
+</div>
+<div class="px-4 flex items-center gap-3">
+<div class="h-px bg-hairline flex-1" style="background-color:var(--border-hairline);"></div>
+<span class="text-[12px] font-medium text-ink-muted">Đáp án</span>
+<div class="h-px bg-hairline flex-1" style="background-color:var(--border-hairline);"></div>
+</div>
+<div class="p-4 flex flex-col gap-3.5">
+<div>
+<p class="text-[17px] font-semibold text-ink leading-snug">Lan tỏa khắp nơi, tràn ngập, thâm nhập sâu rộng.</p>
+<p class="text-[14px] text-ink-muted mt-1 leading-relaxed">Thường dùng cho xu hướng, công nghệ hoặc ảnh hưởng xuất hiện ở mọi ngóc ngách.</p>
+</div>
+<div class="p-3.5 rounded-lg bg-subtle flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-ink-muted shrink-0 mt-0.5" aria-hidden="true">format_quote</span>
+<div class="flex flex-col gap-1 min-w-0">
+<p class="text-[14px] font-medium text-ink leading-relaxed">Smartphones have become pervasive in modern classrooms.</p>
+<p class="text-[13px] text-ink-muted leading-relaxed">Điện thoại thông minh đã trở nên phổ biến khắp các lớp học hiện đại.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-hairline flex items-center justify-between gap-2 flex-wrap text-[12px] text-ink-muted">
+<span class="tabular-nums">Độ bền <strong class="font-mono text-ink">4.5 ngày</strong></span>
+<span class="tabular-nums">Độ khó <strong class="font-mono text-ink">3.2/10</strong></span>
+<span class="tabular-nums">Lần học trước: 2 ngày</span>
+</div>
+</div>
+</article>
+<div class="flex items-center justify-between px-1 text-[12px] text-ink-muted tabular-nums">
+<span>Hàng đợi: 18 cần ôn</span>
+<span>4 thẻ mới</span>
+</div>
+</main>
+<footer class="fixed bottom-0 inset-x-0 z-40 bg-page border-t border-hairline pb-safe">
+<div class="max-w-[760px] mx-auto px-3 pt-2.5 pb-3 flex flex-col gap-1.5">
+<div class="grid grid-cols-4 gap-2">
+<button type="button" class="min-h-[52px] px-1 py-2 rounded-lg border border-again-line bg-again-soft text-again-ink flex flex-col items-center justify-center active:scale-[0.94] transition-transform">
+<span class="text-[13px] font-bold leading-tight">Quên</span>
+<span class="text-[11px] font-medium tabular-nums mt-0.5">&lt; 10 phút</span>
+</button>
+<button type="button" class="min-h-[52px] px-1 py-2 rounded-lg border border-hard-line bg-hard-soft text-hard-ink flex flex-col items-center justify-center active:scale-[0.94] transition-transform">
+<span class="text-[13px] font-bold leading-tight">Khó</span>
+<span class="text-[11px] font-medium tabular-nums mt-0.5">1 ngày</span>
+</button>
+<button type="button" class="min-h-[52px] px-1 py-2 rounded-lg border border-good-line bg-good-soft text-good-ink flex flex-col items-center justify-center active:scale-[0.94] transition-transform">
+<span class="text-[13px] font-bold leading-tight">Tốt</span>
+<span class="text-[11px] font-medium tabular-nums mt-0.5">4 ngày</span>
+</button>
+<button type="button" class="min-h-[52px] px-1 py-2 rounded-lg border border-easy-line bg-easy-soft text-easy-ink flex flex-col items-center justify-center active:scale-[0.94] transition-transform">
+<span class="text-[13px] font-bold leading-tight">Dễ</span>
+<span class="text-[11px] font-medium tabular-nums mt-0.5">9 ngày</span>
+</button>
+</div>
+<p class="text-center text-[11px] text-ink-muted">Vuốt thẻ sang trái hoặc phải để đánh giá nhanh</p>
+</div>
+</footer>
+</body>
+</html>
