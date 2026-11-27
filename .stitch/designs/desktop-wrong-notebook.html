@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Flanki Desktop - Sổ tay lỗi sai</title>
+<meta name="description" content="Tổng hợp câu hỏi làm sai từ các đề thi thử, phân loại trạng thái ôn tập và giải thích chi tiết trên desktop." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
+</script>
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
+/* Critique: 4:8 sticky filter-summary + mistake stream brings prompt + answer contrast side-by-side without narrow vertical stack */
+:root{--bg-page:#FCFCFD;--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--cram-soft:#FFFBEB;--rating-hard-ink:#92400E;--rating-again-soft:#FEF2F2;--rating-again-ink:#991B1B;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
+html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
+.bg-page{background-color:var(--bg-page);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}.bg-cram-soft{background-color:var(--cram-soft);}.bg-again-soft{background-color:var(--rating-again-soft);}.bg-easy-soft{background-color:var(--rating-easy-soft);}
+.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}.text-hard-ink{color:var(--rating-hard-ink);}.text-again-ink{color:var(--rating-again-ink);}.text-easy-ink{color:var(--rating-easy-ink);}
+.border-hairline{border-color:var(--border-hairline);}.divide-hairline>:not([hidden])~:not([hidden]){border-color:var(--border-hairline);}
+.shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
+.hover-subtle:hover{background-color:var(--bg-subtle);}.hover-ink:hover{color:var(--ink-primary);}
+.surface-card{width:100%;border-radius:12px;border:1px solid var(--border-hairline);background-color:var(--bg-card);box-shadow:var(--shadow-card);}
+.filter-row{width:100%;min-height:40px;padding:0 12px;border-radius:8px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:500;color:var(--ink-muted);transition:background-color .15s,color .15s;}
+.filter-row:hover{background-color:var(--bg-subtle);color:var(--ink-primary);}
+.filter-row.is-active{background-color:var(--brand-soft);color:var(--ink-primary);font-weight:600;}
+.card-action{min-height:36px;padding:0 12px;border-radius:8px;font-size:12px;font-weight:600;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;transition:background-color .15s,color .15s;}
+.tabular-nums{font-variant-numeric:tabular-nums;}.whitespace-nowrap{white-space:nowrap;}
+button:focus-visible,a:focus-visible{outline:2px solid var(--border-focus);outline-offset:2px;transition:none;}
+button:active,a:active{transform:scale(0.97);}
+button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-color:var(--border-hairline);cursor:not-allowed;transform:none;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}}
+</style>
+</head>
+<body class="bg-page text-ink font-sans min-h-dvh flex flex-col antialiased">
+<header class="sticky top-0 inset-x-0 z-30 bg-page border-b border-hairline">
+<div class="h-14 max-w-[1200px] mx-auto px-6 flex items-center justify-between gap-4">
+<div class="flex items-center gap-2.5 min-w-0">
+<a href="#exams" aria-label="Quay lại danh sách đề thi" class="h-10 px-2.5 -ml-2 rounded-lg text-[13px] font-semibold text-ink-muted hover-ink hover-subtle inline-flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+<span>Đề thi</span>
+</a>
+<span class="text-hairline" aria-hidden="true">/</span>
+<h1 class="text-[16px] font-bold tracking-[-0.02em] text-ink truncate">Sổ tay lỗi sai</h1>
+<span class="px-2 py-0.5 rounded-md bg-subtle font-mono text-[12px] font-semibold text-ink-muted tabular-nums whitespace-nowrap shrink-0">12 câu</span>
+</div>
+<button type="button" class="h-10 px-4 rounded-lg bg-brand text-brand-ink text-[13px] font-semibold inline-flex items-center gap-1.5 shadow-card transition-colors whitespace-nowrap shrink-0">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">play_arrow</span>
+<span>Ôn tập ngay 9 câu chưa thuộc</span>
+</button>
+</div>
+</header>
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-6 py-8 grid grid-cols-12 gap-8 items-start">
+<aside aria-label="Phân loại và lọc lỗi sai" class="col-span-4 sticky top-[80px] flex flex-col gap-4">
+<div class="surface-card p-5 flex flex-col gap-4">
+<div class="flex items-center justify-between gap-2">
+<h2 class="text-[14px] font-semibold text-ink">Phân loại câu hỏi</h2>
+<span class="font-mono text-[12px] text-ink-muted tabular-nums">9 / 12 cần ôn</span>
+</div>
+<div class="flex flex-col gap-1" role="tablist" aria-label="Lọc trạng thái lỗi sai">
+<button type="button" role="tab" aria-selected="false" class="filter-row">
+<span>Tất cả câu</span>
+<span class="font-mono text-[12px] tabular-nums">12</span>
+</button>
+<button type="button" role="tab" aria-selected="true" class="filter-row is-active">
+<span>Mới sai</span>
+<span class="font-mono text-[12px] tabular-nums">5</span>
+</button>
+<button type="button" role="tab" aria-selected="false" class="filter-row">
+<span>Đang ôn</span>
+<span class="font-mono text-[12px] tabular-nums">4</span>
+</button>
+<button type="button" role="tab" aria-selected="false" class="filter-row">
+<span>Đã thuộc</span>
+<span class="font-mono text-[12px] tabular-nums">3</span>
+</button>
+</div>
+<div class="pt-3 border-t border-hairline flex flex-col gap-1.5 text-[12px] text-ink-muted">
+<div class="flex items-center justify-between">
+<span>Lỗi sai nhiều nhất</span>
+<span class="font-medium text-ink">Từ vựng N3</span>
+</div>
+<div class="flex items-center justify-between">
+<span>Lần ôn gần nhất</span>
+<span class="tabular-nums text-ink">Hôm qua</span>
+</div>
+</div>
+</div>
+</aside>
+<section aria-label="Danh sách câu làm sai" class="col-span-8 flex flex-col gap-4">
+<article class="surface-card p-5 flex flex-col gap-3">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-again-soft text-again-ink shrink-0">Mới sai</span>
+<span class="text-[12px] font-medium text-ink-muted truncate">JLPT N3 Mock 01 · Câu 02</span>
+</div>
+<span class="text-[12px] font-semibold text-again-ink tabular-nums shrink-0">Sai 2 lần</span>
+</div>
+<p class="text-[16px] leading-[1.55] font-semibold text-ink max-w-[65ch]">会議の【予定】が変更になりました。</p>
+<div class="border-y border-hairline py-2.5 flex flex-col gap-1.5 text-[13px]">
+<div class="flex items-center justify-between gap-2">
+<span class="text-ink-muted">Bạn chọn</span>
+<span class="font-medium text-again-ink">B. よて</span>
+</div>
+<div class="flex items-center justify-between gap-2">
+<span class="text-ink-muted">Đáp án đúng</span>
+<span class="font-semibold text-easy-ink">A. よてい</span>
+</div>
+</div>
+<p class="border-l-2 border-hairline pl-3 text-[13px] leading-[1.55] text-ink-muted max-w-[65ch]">
+「予定」(よてい) có trường âm い ở âm tiết cuối. Đề thi N3 thường gài bẫy lược bỏ trường âm.
+</p>
+<div class="flex items-center justify-end gap-2 pt-1">
+<button type="button" class="card-action text-ink-muted hover-ink hover-subtle">Chuyển Đang ôn</button>
+<button type="button" class="card-action text-ink hover-subtle">
+<span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+<span>Đánh dấu đã thuộc</span>
+</button>
+</div>
+</article>
+<article class="surface-card p-5 flex flex-col gap-3">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-cram-soft text-hard-ink shrink-0">Đang ôn</span>
+<span class="text-[12px] font-medium text-ink-muted truncate">JLPT N2 Đọc hiểu · Câu 14</span>
+</div>
+<span class="text-[12px] font-semibold text-ink-muted tabular-nums shrink-0">Sai 1 lần</span>
+</div>
+<p class="text-[16px] leading-[1.55] font-semibold text-ink max-w-[65ch]">筆者が最も言いたいことは何か。</p>
+<div class="border-y border-hairline py-2.5 flex flex-col gap-1.5 text-[13px]">
+<div class="flex items-center justify-between gap-2">
+<span class="text-ink-muted">Bạn chọn</span>
+<span class="font-medium text-again-ink">C. 経験の重視</span>
+</div>
+<div class="flex items-center justify-between gap-2">
+<span class="text-ink-muted">Đáp án đúng</span>
+<span class="font-semibold text-easy-ink">B. 継続的な努力</span>
+</div>
+</div>
+<p class="border-l-2 border-hairline pl-3 text-[13px] leading-[1.55] text-ink-muted max-w-[65ch]">
+Đoạn cuối nhấn mạnh việc duy trì thói quen hàng ngày quan trọng hơn kinh nghiệm ngắn hạn.
+</p>
+<div class="flex items-center justify-end gap-2 pt-1">
+<button type="button" class="card-action text-ink hover-subtle">
+<span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+<span>Đánh dấu đã thuộc</span>
+</button>
+</div>
+</article>
+<article class="surface-card p-5 flex flex-col gap-3">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-easy-soft text-easy-ink shrink-0">Đã thuộc</span>
+<span class="text-[12px] font-medium text-ink-muted truncate">JLPT N3 Từ vựng · Câu 08</span>
+</div>
+<span class="text-[12px] font-semibold text-ink-muted tabular-nums shrink-0">Sai 1 lần</span>
+</div>
+<p class="text-[16px] leading-[1.55] font-semibold text-ink max-w-[65ch]">この書類は【重要】です。適切な読み方を選びなさい。</p>
+<div class="border-y border-hairline py-2.5 flex flex-col gap-1.5 text-[13px]">
+<div class="flex items-center justify-between gap-2">
+<span class="text-ink-muted">Bạn chọn</span>
+<span class="font-medium text-again-ink">C. ちょうよう</span>
+</div>
+<div class="flex items-center justify-between gap-2">
+<span class="text-ink-muted">Đáp án đúng</span>
+<span class="font-semibold text-easy-ink">A. じゅうよう</span>
+</div>
+</div>
+<div class="flex items-center justify-end gap-2 pt-1">
+<button type="button" class="card-action text-ink-muted hover-ink hover-subtle">Ôn lại</button>
+</div>
+</article>
+</section>
+</main>
+</body>
+</html>

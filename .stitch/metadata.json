@@ -240,6 +240,36 @@
       "height": "4644",
       "htmlFileName": "projects/10119445048147469496/files/8636948462471233159",
       "localHtml": ".stitch/designs/desktop-exam-result.html"
+    },
+    "desktop-wrong-notebook": {
+      "id": "aeeba9ca99414173bd22d3c0a88b1f0b",
+      "name": "projects/10119445048147469496/screens/aeeba9ca99414173bd22d3c0a88b1f0b",
+      "title": "Flanki - Sổ tay lỗi sai (Desktop Workspace)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "2772",
+      "htmlFileName": "projects/10119445048147469496/files/9784238213425086399",
+      "localHtml": ".stitch/designs/desktop-wrong-notebook.html"
+    },
+    "desktop-stats": {
+      "id": "8405110b73d847268589d46219dab5d3",
+      "name": "projects/10119445048147469496/screens/8405110b73d847268589d46219dab5d3",
+      "title": "Flanki - Thống kê học tập (Desktop Workspace)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "2414",
+      "htmlFileName": "projects/10119445048147469496/files/14477062268542163040",
+      "localHtml": ".stitch/designs/desktop-stats.html"
+    },
+    "desktop-settings": {
+      "id": "1f0f9ccbb5d34c9d857e19311145bd3b",
+      "name": "projects/10119445048147469496/screens/1f0f9ccbb5d34c9d857e19311145bd3b",
+      "title": "Flanki - Cài đặt (Desktop Workspace)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "2708",
+      "htmlFileName": "projects/10119445048147469496/files/4272133653755956611",
+      "localHtml": ".stitch/designs/desktop-settings.html"
     }
   }
 }
