@@ -2154,4 +2154,30 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get defaultLabel => 'Mặc định';
+
+  @override
+  String reviewedTodayProgress(int done, int total) {
+    return 'Đã ôn $done / $total thẻ hôm nay';
+  }
+
+  @override
+  String get sortLabel => 'Sắp xếp';
+
+  @override
+  String get sortDefault => 'Thứ tự mặc định';
+
+  @override
+  String get sortDueDesc => 'Cần ôn nhiều nhất';
+
+  @override
+  String get sortTitleAsc => 'Tên (A-Z)';
+
+  @override
+  String get sortTotalDesc => 'Nhiều thẻ nhất';
+
+  @override
+  String get sortLastStudiedDesc => 'Học gần đây';
+
+  @override
+  String get reviewDeckAction => 'Ôn tập';
 }

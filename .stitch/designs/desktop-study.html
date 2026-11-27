@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Flanki Desktop - Phiên học tập trung</title>
+<meta name="description" content="Không gian học thẻ ghi nhớ FSRS tập trung trên desktop với phím tắt bàn phím." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
+</script>
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
+/* Critique: centered 760px distraction-free desktop stage without sidebar clutter; keyboard hints paired directly with FSRS rating bar */
+:root{--bg-page:#FCFCFD;--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--rating-again-soft:#FEF2F2;--rating-again-ink:#991B1B;--rating-hard-soft:#FFFBEB;--rating-hard-ink:#92400E;--rating-good-soft:#EFF6FF;--rating-good-ink:#1E40AF;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
+html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
+.bg-page{background-color:var(--bg-page);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}
+.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}
+.border-hairline{border-color:var(--border-hairline);}
+.shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
+.hover-subtle:hover{background-color:var(--bg-subtle);}.hover-ink:hover{color:var(--ink-primary);}
+.stage-card{width:100%;border-radius:12px;border:1px solid var(--border-hairline);background-color:var(--bg-card);box-shadow:var(--shadow-card);}
+.kbd-cap{font-family:var(--font-mono);font-size:11px;font-weight:600;padding:4px;border-radius:4px;background-color:var(--bg-subtle);color:var(--ink-primary);}
+.rating-btn{min-height:48px;padding:8px 12px;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;white-space:nowrap;transition:transform .12s,background-color .15s;}
+.rating-btn:active{transform:scale(0.94);}
+.rate-again{background-color:var(--rating-again-soft);color:var(--rating-again-ink);}
+.rate-hard{background-color:var(--rating-hard-soft);color:var(--rating-hard-ink);}
+.rate-good{background-color:var(--rating-good-soft);color:var(--rating-good-ink);}
+.rate-easy{background-color:var(--rating-easy-soft);color:var(--rating-easy-ink);}
+.tabular-nums{font-variant-numeric:tabular-nums;}.whitespace-nowrap{white-space:nowrap;}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--border-focus);outline-offset:2px;transition:none;}
+button:active{transform:scale(0.97);}
+button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-color:var(--border-hairline);cursor:not-allowed;transform:none;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}}
+</style>
+</head>
+<body class="bg-page text-ink font-sans min-h-dvh flex flex-col antialiased">
+<header class="sticky top-0 inset-x-0 z-30 bg-page border-b border-hairline">
+<div class="h-14 px-6 flex items-center justify-between gap-4">
+<button type="button" class="h-10 px-3 -ml-2 rounded-lg text-[13px] font-semibold text-ink-muted hover-ink hover-subtle inline-flex items-center gap-2 transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+<span>Thoát</span>
+<kbd class="kbd-cap">Esc</kbd>
+</button>
+<div class="flex items-center gap-3 min-w-0">
+<span class="text-[14px] font-semibold text-ink truncate">Từ vựng IELTS 7.5+</span>
+<span class="px-2 py-0.5 rounded-md bg-subtle font-mono text-[12px] font-semibold text-ink-muted tabular-nums whitespace-nowrap">12 / 48</span>
+</div>
+<div class="flex items-center gap-1.5">
+<button type="button" aria-label="Hoàn tác đánh giá" class="h-10 px-3 rounded-lg text-[13px] font-medium text-ink-muted hover-ink hover-subtle inline-flex items-center gap-1.5 transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">undo</span>
+<kbd class="kbd-cap">Z</kbd>
+</button>
+<button type="button" aria-label="Chỉnh sửa thẻ" class="w-10 h-10 rounded-lg flex items-center justify-center text-ink-muted hover-ink hover-subtle transition-colors">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+</button>
+<button type="button" aria-label="Gắn cờ thẻ" class="w-10 h-10 rounded-lg flex items-center justify-center text-ink-muted hover-ink hover-subtle transition-colors">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">flag</span>
+</button>
+</div>
+</div>
+<div class="h-[3px] w-full bg-subtle overflow-hidden">
+<div class="h-full bg-brand w-[25%]" role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ phiên học 25 phần trăm"></div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-[760px] mx-auto px-6 py-8 flex flex-col justify-center gap-6">
+<article class="stage-card">
+<div class="p-8 flex flex-col gap-4">
+<div class="flex items-center justify-between gap-2">
+<span class="px-2.5 py-0.5 rounded-md bg-subtle text-[12px] font-medium text-ink-muted">Academic · Lần ôn <span class="font-mono">5</span></span>
+<button type="button" aria-label="Phát âm thanh mẫu" class="w-10 h-10 rounded-lg bg-subtle text-ink flex items-center justify-center hover:bg-brand-soft transition-colors">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">volume_up</span>
+</button>
+</div>
+<div>
+<h1 class="text-[32px] leading-[1.2] font-bold tracking-[-0.02em] text-ink">pervasive</h1>
+<p class="font-mono text-[15px] text-ink-muted mt-1">/pəˈveɪsɪv/</p>
+</div>
+<p class="text-[15px] leading-[1.6] text-ink-muted max-w-[65ch]">
+Remote sensing has become <mark class="bg-brand-soft text-ink px-1.5 py-0.5 rounded font-semibold">pervasive</mark> in environmental monitoring.
+</p>
+</div>
+<div class="p-8 border-t border-hairline flex flex-col gap-3">
+<p class="text-[18px] leading-[1.5] font-semibold text-ink max-w-[65ch]">Lan tỏa khắp nơi, thâm nhập sâu rộng</p>
+<p class="text-[15px] leading-[1.6] text-ink-muted max-w-[65ch]">
+Ví dụ: Smartphones have become pervasive in modern classrooms and reshape how students take notes.
+</p>
+<div class="flex items-center gap-2 pt-1">
+<span class="px-2 py-0.5 rounded bg-subtle text-[12px] font-medium text-ink-muted">ielts-writing</span>
+<span class="px-2 py-0.5 rounded bg-subtle text-[12px] font-medium text-ink-muted">academic</span>
+</div>
+</div>
+</article>
+<section aria-label="Đánh giá mức độ ghi nhớ" class="flex flex-col gap-3">
+<div class="grid grid-cols-4 gap-3">
+<button type="button" class="rating-btn rate-again">
+<span class="text-[14px] font-bold flex items-center gap-1.5"><span class="font-mono text-[11px] opacity-80">1</span><span>Lại</span></span>
+<span class="text-[12px] font-medium tabular-nums"><span class="font-mono">&lt;1</span> phút</span>
+</button>
+<button type="button" class="rating-btn rate-hard">
+<span class="text-[14px] font-bold flex items-center gap-1.5"><span class="font-mono text-[11px] opacity-80">2</span><span>Khó</span></span>
+<span class="text-[12px] font-medium tabular-nums"><span class="font-mono">6</span> phút</span>
+</button>
+<button type="button" class="rating-btn rate-good">
+<span class="text-[14px] font-bold flex items-center gap-1.5"><span class="font-mono text-[11px] opacity-80">3</span><span>Tốt</span></span>
+<span class="text-[12px] font-medium tabular-nums"><span class="font-mono">4</span> ngày</span>
+</button>
+<button type="button" class="rating-btn rate-easy">
+<span class="text-[14px] font-bold flex items-center gap-1.5"><span class="font-mono text-[11px] opacity-80">4</span><span>Dễ</span></span>
+<span class="text-[12px] font-medium tabular-nums"><span class="font-mono">9</span> ngày</span>
+</button>
+</div>
+<div class="flex items-center justify-center gap-5 text-[12px] text-ink-muted pt-1">
+<span class="inline-flex items-center gap-1.5"><kbd class="kbd-cap">Space</kbd><span>Lật / Chọn Tốt</span></span>
+<span class="inline-flex items-center gap-1.5"><kbd class="kbd-cap">1-4</kbd><span>Chấm điểm FSRS</span></span>
+<span class="inline-flex items-center gap-1.5"><kbd class="kbd-cap">Z</kbd><span>Hoàn tác</span></span>
+</div>
+</section>
+</main>
+</body>
+</html>

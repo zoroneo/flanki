@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Flanki Desktop - Thêm thẻ mới</title>
+<meta name="description" content="Trình soạn thảo thẻ ghi nhớ 2 cột hỗ trợ Cloze, ghi âm và gắn nhãn nhanh." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
+</script>
+<style>
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
+/* Critique: full-screen editor merges 3 stacked sidebar cards into 1 hairline-divided inspector panel matching rootNavigatorKey route */
+:root{--bg-page:#FCFCFD;--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
+html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
+.bg-page{background-color:var(--bg-page);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}
+.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}
+.border-hairline{border-color:var(--border-hairline);}
+.shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
+.hover-subtle:hover{background-color:var(--bg-subtle);}.hover-ink:hover{color:var(--ink-primary);}.ph-muted::placeholder{color:var(--ink-muted);}
+.editor-panel{width:100%;border-radius:12px;border:1px solid var(--border-hairline);background-color:var(--bg-card);box-shadow:var(--shadow-card);}
+.kbd-cap{font-family:var(--font-mono);font-size:11px;font-weight:600;padding:4px;border-radius:4px;background-color:var(--bg-subtle);color:var(--ink-primary);}
+.seg-tab{min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:500;color:var(--ink-muted);white-space:nowrap;transition:background-color .15s,color .15s;}
+.seg-tab.is-active{background-color:var(--bg-card);color:var(--ink-primary);font-weight:600;box-shadow:var(--shadow-card);}
+.tabular-nums{font-variant-numeric:tabular-nums;}.whitespace-nowrap{white-space:nowrap;}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--border-focus);outline-offset:2px;transition:none;}
+button:active{transform:scale(0.97);}
+button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-color:var(--border-hairline);cursor:not-allowed;transform:none;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}}
+</style>
+</head>
+<body class="bg-page text-ink font-sans min-h-dvh flex flex-col antialiased">
+<header class="sticky top-0 inset-x-0 z-30 bg-page border-b border-hairline">
+<div class="h-14 max-w-[1120px] mx-auto px-6 flex items-center justify-between gap-4">
+<div class="flex items-center gap-2 min-w-0">
+<button type="button" aria-label="Đóng trình soạn thảo" class="w-10 h-10 -ml-2 rounded-lg flex items-center justify-center text-ink-muted hover-ink hover-subtle transition-colors shrink-0">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+</button>
+<h1 class="text-[18px] font-bold tracking-[-0.02em] text-ink truncate">Thêm thẻ mới</h1>
+</div>
+<div class="flex items-center gap-2.5">
+<button type="button" class="h-10 px-3.5 rounded-lg border border-hairline bg-card text-ink text-[13px] font-semibold hover-subtle transition-colors whitespace-nowrap">Lưu &amp; thêm tiếp</button>
+<button type="button" class="h-10 px-4 rounded-lg bg-brand text-brand-ink text-[13px] font-semibold inline-flex items-center gap-2 shadow-card transition-colors whitespace-nowrap">
+<span>Lưu thẻ</span>
+<span class="font-mono text-[11px] opacity-80">Ctrl+Enter</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-[1120px] mx-auto px-6 py-6 grid grid-cols-12 gap-6 items-start">
+<section aria-label="Nội dung thẻ" class="col-span-8 editor-panel">
+<div class="p-6 flex flex-col gap-3">
+<div class="flex items-center justify-between gap-3">
+<label for="front-field" class="text-[13px] font-semibold text-ink">Mặt trước <span class="text-ink-muted font-normal">(bắt buộc)</span></label>
+<div class="flex items-center gap-1.5">
+<button type="button" class="h-9 px-3 rounded-lg bg-subtle text-ink text-[12px] font-semibold inline-flex items-center gap-1 hover:bg-brand-soft transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[16px]" aria-hidden="true">code</span>
+<span>+ Cloze</span>
+</button>
+<button type="button" aria-label="Ghi âm mặt trước" class="w-9 h-9 rounded-lg bg-subtle text-ink-muted hover-ink hover:bg-brand-soft flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">mic</span>
+</button>
+<button type="button" aria-label="Đính kèm ảnh" class="w-9 h-9 rounded-lg bg-subtle text-ink-muted hover-ink hover:bg-brand-soft flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">image</span>
+</button>
+</div>
+</div>
+<textarea id="front-field" rows="4" class="w-full p-3.5 rounded-lg bg-subtle text-[15px] leading-[1.6] text-ink resize-y border-0">Remote sensing has become {{c1::pervasive}} in environmental monitoring.</textarea>
+<div class="flex items-center justify-between text-[12px] text-ink-muted">
+<span>Bôi đen từ rồi nhấn <kbd class="kbd-cap">Ctrl+Shift+C</kbd> để chèn Cloze</span>
+<span class="tabular-nums"><span class="font-mono font-semibold text-ink">1</span> thẻ Cloze · <span class="font-mono">69</span> ký tự</span>
+</div>
+</div>
+<div class="p-6 border-t border-hairline flex flex-col gap-3">
+<div class="flex items-center justify-between gap-3">
+<label for="back-field" class="text-[13px] font-semibold text-ink">Mặt sau và ghi chú</label>
+<span class="text-[12px] text-ink-muted">Tùy chọn với chế độ Cloze</span>
+</div>
+<textarea id="back-field" rows="5" class="w-full p-3.5 rounded-lg bg-subtle text-[15px] leading-[1.6] text-ink resize-y border-0">Phiên âm: /pəˈveɪsɪv/
+Nghĩa: Lan tỏa khắp nơi, thâm nhập sâu rộng vào đời sống.
+Ví dụ: Smartphones have become pervasive in modern classrooms.</textarea>
+<div class="flex items-center justify-between gap-3 pt-1">
+<div class="flex items-center gap-2.5 flex-1">
+<button type="button" aria-label="Nghe bản ghi âm" class="w-9 h-9 rounded-lg bg-subtle text-ink flex items-center justify-center hover:bg-brand-soft transition-colors shrink-0">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">play_arrow</span>
+</button>
+<div class="h-1.5 flex-1 rounded-full bg-subtle overflow-hidden">
+<div class="h-full bg-brand w-[45%]"></div>
+</div>
+<span class="font-mono text-[12px] text-ink-muted tabular-nums shrink-0">0:02</span>
+</div>
+<button type="button" aria-label="Xóa file âm thanh" class="h-9 px-2.5 rounded-lg text-[12px] font-medium text-ink-muted hover-ink hover-subtle transition-colors whitespace-nowrap">Xóa âm</button>
+</div>
+</div>
+</section>
+<aside aria-label="Thuộc tính thẻ" class="col-span-4 editor-panel">
+<div class="p-5 flex flex-col gap-2">
+<label for="deck-select" class="text-[13px] font-semibold text-ink flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-ink-muted" aria-hidden="true">layers</span>
+<span>Bộ thẻ đích</span>
+</label>
+<select id="deck-select" class="w-full h-10 px-3 rounded-lg bg-subtle text-[13px] font-medium text-ink border-0">
+<option value="ielts">Từ vựng IELTS 7.5+ (145 thẻ)</option>
+<option value="jlpt">JLPT N2 · Kanji &amp; Ngữ pháp (320 thẻ)</option>
+</select>
+</div>
+<div class="p-5 border-t border-hairline flex flex-col gap-2.5">
+<p class="text-[13px] font-semibold text-ink flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-ink-muted" aria-hidden="true">style</span>
+<span>Loại ghi chú</span>
+</p>
+<div class="grid grid-cols-3 gap-1 p-1 rounded-lg bg-subtle" role="tablist" aria-label="Chọn loại thẻ">
+<button type="button" role="tab" aria-selected="false" class="seg-tab">Cơ bản</button>
+<button type="button" role="tab" aria-selected="true" class="seg-tab is-active">Cloze</button>
+<button type="button" role="tab" aria-selected="false" class="seg-tab">2 chiều</button>
+</div>
+</div>
+<div class="p-5 border-t border-hairline flex flex-col gap-3">
+<label for="tag-input" class="text-[13px] font-semibold text-ink flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-ink-muted" aria-hidden="true">sell</span>
+<span>Thẻ gắn (Tags)</span>
+</label>
+<div class="flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-subtle text-[12px] font-medium text-ink">ielts-writing <button type="button" aria-label="Gỡ tag ielts-writing" class="text-ink-muted hover-ink">×</button></span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-subtle text-[12px] font-medium text-ink">academic <button type="button" aria-label="Gỡ tag academic" class="text-ink-muted hover-ink">×</button></span>
+</div>
+<div class="flex items-center gap-2">
+<input id="tag-input" type="text" placeholder="Thêm tag mới..." class="flex-1 h-9 px-3 rounded-lg bg-subtle text-[13px] text-ink ph-muted border-0" />
+<button type="button" aria-label="Thêm tag" class="w-9 h-9 rounded-lg bg-subtle text-ink hover:bg-brand-soft flex items-center justify-center transition-colors shrink-0">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+</button>
+</div>
+</div>
+<div class="p-5 border-t border-hairline flex items-center justify-between gap-3">
+<span class="text-[13px] font-medium text-ink">Giữ bộ thẻ &amp; tags cho thẻ tiếp theo</span>
+<button type="button" role="switch" aria-checked="true" aria-label="Giữ bộ thẻ và tags cho thẻ tiếp theo" class="w-11 h-6 rounded-full bg-brand p-0.5 flex justify-end items-center shrink-0">
+<span class="w-5 h-5 rounded-full bg-card block"></span>
+</button>
+</div>
+</aside>
+</main>
+</body>
+</html>

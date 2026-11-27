@@ -119,7 +119,7 @@ class BottomNavItem extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final color = isSelected
-        ? theme.colorScheme.primary
+        ? theme.colorScheme.foreground
         : theme.colorScheme.mutedForeground;
 
     return GestureDetector(
@@ -147,6 +147,7 @@ class BottomNavItem extends StatelessWidget {
   }
 
   Widget _buildIconStack(BuildContext context, ThemeData theme, Color color) {
+    final colors = context.colors;
     return Stack(
       clipBehavior: Clip.none,
       alignment: Alignment.center,
@@ -156,9 +157,7 @@ class BottomNavItem extends StatelessWidget {
           width: AppDimensions.navIndicatorPillWidth,
           height: AppDimensions.navIndicatorPillHeight,
           decoration: BoxDecoration(
-            color: isSelected
-                ? theme.colorScheme.primary.withValues(alpha: 0.14)
-                : AppColors.transparent,
+            color: isSelected ? colors.brandSoft : AppColors.transparent,
             borderRadius: AppRadius.borderFull,
           ),
           child: Center(

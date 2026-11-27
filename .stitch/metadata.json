@@ -118,7 +118,7 @@
       "deviceType": "MOBILE",
       "width": "780",
       "height": "1768",
-      "htmlFileName": "projects/10119445048147469496/files/12401038951002235717",
+      "htmlFileName": "projects/10119445048147469496/files/10471039939383049148",
       "localHtml": ".stitch/designs/mobile-exam-taking.html"
     },
     "mobile-exam-result": {
@@ -128,7 +128,7 @@
       "deviceType": "MOBILE",
       "width": "780",
       "height": "2708",
-      "htmlFileName": "projects/10119445048147469496/files/15674531537165367069",
+      "htmlFileName": "projects/10119445048147469496/files/6635411604313329968",
       "localHtml": ".stitch/designs/mobile-exam-result.html"
     },
     "mobile-wrong-notebook": {
@@ -140,6 +140,76 @@
       "height": "2020",
       "htmlFileName": "projects/10119445048147469496/files/5998698370169300061",
       "localHtml": ".stitch/designs/mobile-wrong-notebook.html"
+    },
+    "desktop-decks": {
+      "id": "8c07a83240da43e196796a76b8f54023",
+      "name": "projects/10119445048147469496/screens/8c07a83240da43e196796a76b8f54023",
+      "title": "Flanki - Bộ thẻ của tôi (Desktop Workspace)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "2048",
+      "htmlFileName": "projects/10119445048147469496/files/9549699491279176346",
+      "localHtml": ".stitch/designs/desktop-decks.html"
+    },
+    "desktop-study": {
+      "id": "3cd8752831c743ca9104dcab1ec8c7aa",
+      "name": "projects/10119445048147469496/screens/3cd8752831c743ca9104dcab1ec8c7aa",
+      "title": "Flanki - Phiên học tập trung (Desktop Distraction-Free Study Session)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "2048",
+      "htmlFileName": "projects/10119445048147469496/files/2606751917037428860",
+      "localHtml": ".stitch/designs/desktop-study.html"
+    },
+    "desktop-browser": {
+      "id": "e377eb014a324f138d37707563966f4f",
+      "name": "projects/10119445048147469496/screens/e377eb014a324f138d37707563966f4f",
+      "title": "Flanki - Trình duyệt thẻ (Desktop 2-Pane Workspace)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "2048",
+      "htmlFileName": "projects/10119445048147469496/files/16688738084175825201",
+      "localHtml": ".stitch/designs/desktop-browser.html"
+    },
+    "desktop-editor": {
+      "id": "ea3c196ca8764430b79970172d1559c5",
+      "name": "projects/10119445048147469496/screens/ea3c196ca8764430b79970172d1559c5",
+      "title": "Flanki - Thêm thẻ mới (Desktop Workspace)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "2048",
+      "htmlFileName": "projects/10119445048147469496/files/943345794262011529",
+      "localHtml": ".stitch/designs/desktop-editor.html"
+    },
+    "desktop-grammar-catalog": {
+      "id": "d4a6644df6094f3e92966cecda4dd9b4",
+      "name": "projects/10119445048147469496/screens/d4a6644df6094f3e92966cecda4dd9b4",
+      "title": "Flanki - Danh mục Ngữ pháp (Desktop Workspace)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "2204",
+      "htmlFileName": "projects/10119445048147469496/files/3349964872473265155",
+      "localHtml": ".stitch/designs/desktop-grammar-catalog.html"
+    },
+    "desktop-grammar-theory": {
+      "id": "2ebeef72a77c4b769a42ccd811907fca",
+      "name": "projects/10119445048147469496/screens/2ebeef72a77c4b769a42ccd811907fca",
+      "title": "Flanki - Đọc lý thuyết ngữ pháp (Desktop Workspace)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "4762",
+      "htmlFileName": "projects/10119445048147469496/files/4942285191604301319",
+      "localHtml": ".stitch/designs/desktop-grammar-theory.html"
+    },
+    "desktop-grammar-practice": {
+      "id": "03a2e57ba383472cb0bd3a13e3ff1fbb",
+      "name": "projects/10119445048147469496/screens/03a2e57ba383472cb0bd3a13e3ff1fbb",
+      "title": "Flanki - Thực hành Ngữ pháp (Desktop Workspace)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "2048",
+      "htmlFileName": "projects/10119445048147469496/files/7488161974815341465",
+      "localHtml": ".stitch/designs/desktop-grammar-practice.html"
     }
   }
 }

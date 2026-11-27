@@ -32,7 +32,7 @@ class DeckToolbar extends StatelessWidget {
         final isUltraCompact = availableWidth < 520;
 
         return SizedBox(
-          height: AppDimensions.searchToolbarHeight,
+          height: AppDimensions.touchTargetMin,
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
@@ -56,12 +56,16 @@ class DeckToolbar extends StatelessWidget {
                 Tooltip(
                   tooltip: (context) =>
                       TooltipContainer(child: Text(l10n.navBrowser)),
-                  child: IconButton.outline(
-                    icon: const Icon(
-                      LucideIcons.fileSearch,
-                      size: AppIconSize.sm,
+                  child: SizedBox(
+                    width: AppDimensions.touchTargetMin,
+                    height: AppDimensions.touchTargetMin,
+                    child: IconButton.outline(
+                      icon: const Icon(
+                        LucideIcons.fileSearch,
+                        size: AppIconSize.md,
+                      ),
+                      onPressed: () => context.go(AppRoutes.browser),
                     ),
-                    onPressed: () => context.go(AppRoutes.browser),
                   ),
                 ),
               ],

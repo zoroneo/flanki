@@ -44,6 +44,7 @@ class DeckSlivers extends StatelessWidget {
                 parentName: entry.key,
                 subdecks: entry.value,
                 autoExpand: searchQuery.isNotEmpty,
+                isPrimaryCta: index == 0,
                 onStudyDeck: (deckId) {
                   context.push(AppRoutes.study(deckId));
                 },
@@ -69,6 +70,7 @@ class DeckSlivers extends StatelessWidget {
                 dueCount: deck.dueCount,
                 newCount: deck.newCount,
                 totalCount: deck.totalCount,
+                isPrimaryCta: groupedEntries.isEmpty && index == 0,
                 onStudy: () {
                   context.push(AppRoutes.study(deck.id));
                 },

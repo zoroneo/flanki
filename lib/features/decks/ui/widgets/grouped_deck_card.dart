@@ -3,12 +3,17 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/models/deck.dart';
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_icon_badge.dart';
+import '../../../../core/widgets/flanki_status_pill.dart';
+import 'deck_footer_actions.dart';
 import 'subdeck_row_item.dart';
 
 class GroupedDeckCard extends HookWidget {
   final String parentName;
   final List<DeckModel> subdecks;
   final bool autoExpand;
+  final bool isPrimaryCta;
   final void Function(String deckId) onStudyDeck;
 
   const GroupedDeckCard({
@@ -16,6 +21,7 @@ class GroupedDeckCard extends HookWidget {
     required this.parentName,
     required this.subdecks,
     required this.autoExpand,
+    this.isPrimaryCta = true,
     required this.onStudyDeck,
   });
 
@@ -43,8 +49,9 @@ class GroupedDeckCard extends HookWidget {
       ),
     );
 
-    return Card(
-      padding: EdgeInsets.zero,
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.zero,
+      clipAntiAlias: true,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -58,7 +65,7 @@ class GroupedDeckCard extends HookWidget {
             targetStudyDeck: targetStudyDeck,
           ),
           if (isExpanded.value) ...[
-            Divider(height: 1, color: theme.colorScheme.border),
+            const Divider(height: AppDimensions.hairline),
             _buildSubdecksList(context: context, theme: theme),
           ],
         ],
@@ -90,49 +97,38 @@ class GroupedDeckCard extends HookWidget {
             Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Container(
-                  padding: AppEdgeInsets.all8,
-                  decoration: BoxDecoration(
-                    color: theme.colorScheme.primary.withValues(alpha: 0.1),
-                    borderRadius: AppRadius.borderMd,
-                  ),
-                  child: Icon(
-                    isExpanded.value
-                        ? LucideIcons.folderOpen
-                        : LucideIcons.folder,
-                    size: AppIconSize.md,
-                    color: theme.colorScheme.primary,
-                  ),
+                FlankiIconBadge(
+                  icon: isExpanded.value
+                      ? LucideIcons.folderOpen
+                      : LucideIcons.folder,
                 ),
                 AppGaps.h12,
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Container(
-                        padding: AppEdgeInsets.tag,
-                        decoration: BoxDecoration(
-                          color: theme.colorScheme.secondary,
-                          borderRadius: AppRadius.borderSm,
-                        ),
-                        child: Text(
-                          l10n.subdecksCount(subdecks.length),
-                          style: context.textStyles.captionBold.copyWith(
-                            color: theme.colorScheme.secondaryForeground,
-                          ),
-                        ),
+                      FlankiStatusPill(
+                        label: l10n.subdecksCount(subdecks.length),
+                        tone: FlankiPillTone.brandSoft,
+                        padding: AppEdgeInsets.h8v2,
+                        fontSize: AppTypography.caption,
                       ),
                       AppGaps.v4,
                       Text(
                         parentName,
-                        style: theme.typography.h4.copyWith(
-                          fontWeight: FontWeight.w700,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: context.textStyles.bodySemiBold.copyWith(
+                          height: AppTypography.lineHeightTight,
                         ),
                       ),
                       AppGaps.v4,
                       Text(
                         l10n.importedFromApkg,
-                        style: theme.typography.xSmall.copyWith(
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: context.textStyles.nav.copyWith(
+                          fontWeight: FontWeight.w400,
                           color: theme.colorScheme.mutedForeground,
                         ),
                       ),
@@ -156,67 +152,12 @@ class GroupedDeckCard extends HookWidget {
               ],
             ),
             AppGaps.v16,
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Expanded(
-                  child: Wrap(
-                    spacing: AppSpacing.s6,
-                    runSpacing: AppSpacing.xs,
-                    crossAxisAlignment: WrapCrossAlignment.center,
-                    children: [
-                      if (totalDue > 0)
-                        Container(
-                          padding: AppEdgeInsets.countBadge,
-                          decoration: BoxDecoration(
-                            color: theme.colorScheme.destructive.withValues(
-                              alpha: 0.15,
-                            ),
-                            borderRadius: AppRadius.borderSm,
-                          ),
-                          child: Text(
-                            l10n.dueCardsCount(totalDue),
-                            style: context.textStyles.sub.copyWith(
-                              fontWeight: FontWeight.w700,
-                              color: theme.colorScheme.destructive,
-                            ),
-                          ),
-                        ),
-                      if (totalNew > 0)
-                        Container(
-                          padding: AppEdgeInsets.countBadge,
-                          decoration: BoxDecoration(
-                            color: theme.colorScheme.primary.withValues(
-                              alpha: 0.15,
-                            ),
-                            borderRadius: AppRadius.borderSm,
-                          ),
-                          child: Text(
-                            l10n.newCardsCount(totalNew),
-                            style: context.textStyles.sub.copyWith(
-                              fontWeight: FontWeight.w700,
-                              color: theme.colorScheme.primary,
-                            ),
-                          ),
-                        ),
-                      Text(
-                        l10n.cardsCount(totalCards),
-                        style: context.textStyles.xSmallMuted,
-                      ),
-                    ],
-                  ),
-                ),
-                AppGaps.h8,
-                PrimaryButton(
-                  alignment: Alignment.center,
-                  onPressed: () => onStudyDeck(targetStudyDeck.id),
-                  size: ButtonSize.small,
-                  leading: const Center(
-                    child: Icon(LucideIcons.play, size: AppIconSize.sm),
-                  ),
-                  child: Center(child: Text(l10n.studyNow)),
-                ),
-              ],
+            DeckFooterActions(
+              dueCount: totalDue,
+              newCount: totalNew,
+              totalCount: totalCards,
+              isPrimaryCta: isPrimaryCta,
+              onStudy: () => onStudyDeck(targetStudyDeck.id),
             ),
           ],
         ),
@@ -228,13 +169,10 @@ class GroupedDeckCard extends HookWidget {
     required BuildContext context,
     required ThemeData theme,
   }) {
+    final colors = context.colors;
+
     return Container(
-      decoration: BoxDecoration(
-        color: theme.colorScheme.muted.withValues(alpha: 0.25),
-        borderRadius: const BorderRadius.vertical(
-          bottom: Radius.circular(AppRadius.md),
-        ),
-      ),
+      color: colors.surfaceSubtle,
       child: Padding(
         padding: AppEdgeInsets.v4,
         child: Column(
@@ -243,10 +181,10 @@ class GroupedDeckCard extends HookWidget {
             for (int index = 0; index < subdecks.length; index++) ...[
               if (index > 0)
                 Divider(
-                  height: 1,
-                  indent: 44,
-                  endIndent: 16,
-                  color: theme.colorScheme.border.withValues(alpha: 0.4),
+                  height: AppDimensions.hairline,
+                  indent: AppSpacing.xxxl,
+                  endIndent: AppSpacing.md,
+                  color: theme.colorScheme.border,
                 ),
               SubdeckRowItem(deck: subdecks[index], onStudyDeck: onStudyDeck),
             ],

@@ -401,6 +401,7 @@ abstract final class AppDimensions {
   static const double horizontalTabsHeight = 38.0;
 
   // Component Metrics
+  static const double iconBadgeSize = 40.0;
   static const double cardThumbnailSize = 52.0;
   static const double summaryIconContainerSize = 64.0;
   static const double legendColorDotSize = 10.0;

@@ -3,6 +3,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 import '../../../../core/config/app_config.dart';
 import '../../../../core/models/deck.dart';
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_status_pill.dart';
 
 class SubdeckRowItem extends StatelessWidget {
   final DeckModel deck;
@@ -43,34 +44,18 @@ class SubdeckRowItem extends StatelessWidget {
               crossAxisAlignment: WrapCrossAlignment.center,
               children: [
                 if (deck.dueCount > 0)
-                  Container(
+                  FlankiStatusPill(
+                    label: l10n.badgeDue(deck.dueCount),
+                    tone: FlankiPillTone.due,
                     padding: AppEdgeInsets.tag,
-                    decoration: BoxDecoration(
-                      color: theme.colorScheme.destructive.withValues(
-                        alpha: 0.15,
-                      ),
-                      borderRadius: AppRadius.borderSm,
-                    ),
-                    child: Text(
-                      l10n.badgeDue(deck.dueCount),
-                      style: context.textStyles.captionBold.copyWith(
-                        color: theme.colorScheme.destructive,
-                      ),
-                    ),
+                    fontSize: AppTypography.caption,
                   ),
                 if (deck.newCount > 0)
-                  Container(
+                  FlankiStatusPill(
+                    label: l10n.badgeNew(deck.newCount),
+                    tone: FlankiPillTone.brandSoft,
                     padding: AppEdgeInsets.tag,
-                    decoration: BoxDecoration(
-                      color: theme.colorScheme.primary.withValues(alpha: 0.15),
-                      borderRadius: AppRadius.borderSm,
-                    ),
-                    child: Text(
-                      l10n.badgeNew(deck.newCount),
-                      style: context.textStyles.captionBold.copyWith(
-                        color: theme.colorScheme.primary,
-                      ),
-                    ),
+                    fontSize: AppTypography.caption,
                   ),
                 Text(
                   l10n.badgeTotalCards(deck.totalCount),

@@ -7,6 +7,8 @@ import '../../../core/config/app_config.dart';
 import '../../../core/config/settings_notifier.dart';
 import '../../../core/models/deck.dart';
 import '../../../core/theme/app_tokens.dart';
+import '../../../core/widgets/flanki_section_header.dart';
+import '../../../core/widgets/flanki_sort_button.dart';
 import '../providers/deck_notifier.dart';
 import '../../stats/providers/stats_notifier.dart';
 import '../../sync/providers/sync_state_notifier.dart';
@@ -26,8 +28,8 @@ class DecksScreen extends HookConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final theme = Theme.of(context);
-    final decks = ref.watch(deckListProvider);
+    final decks = ref.watch(sortedDeckListProvider);
+    final sortOption = ref.watch(deckSortOptionProvider);
     final deckNotifier = ref.read(deckListProvider.notifier);
     final l10n = context.l10n;
 
@@ -171,11 +173,16 @@ class DecksScreen extends HookConsumerWidget {
                                       ),
                                     ),
                                   );
+                                  final dailyProgress = ref.watch(
+                                    dailyStudyProgressProvider,
+                                  );
                                   return DeckStatsBar(
                                     totalDue: totalDue,
                                     totalNew: totalNew,
                                     streakDays: streakDays,
                                     desiredRetention: desiredRetention,
+                                    reviewedToday: dailyProgress.reviewedToday,
+                                    dailyGoal: dailyProgress.totalGoal,
                                   );
                                 },
                               ),
@@ -188,9 +195,40 @@ class DecksScreen extends HookConsumerWidget {
                                 onCustomStudy: openCramModal,
                               ),
                               AppGaps.v20,
-                              Text(
-                                l10n.navDecksWithCount(filteredDecksCount),
-                                style: theme.typography.semiBold,
+                              FlankiSectionHeader(
+                                title: l10n.navDecksWithCount(
+                                  filteredDecksCount,
+                                ),
+                                trailing: FlankiSortButton<DeckSortOption>(
+                                  label: l10n.sortLabel,
+                                  modalTitle: l10n.sortLabel,
+                                  currentValue: sortOption,
+                                  options: [
+                                    (
+                                      value: DeckSortOption.defaultOrder,
+                                      label: l10n.sortDefault,
+                                    ),
+                                    (
+                                      value: DeckSortOption.dueDesc,
+                                      label: l10n.sortDueDesc,
+                                    ),
+                                    (
+                                      value: DeckSortOption.titleAsc,
+                                      label: l10n.sortTitleAsc,
+                                    ),
+                                    (
+                                      value: DeckSortOption.totalDesc,
+                                      label: l10n.sortTotalDesc,
+                                    ),
+                                    (
+                                      value: DeckSortOption.lastStudiedDesc,
+                                      label: l10n.sortLastStudiedDesc,
+                                    ),
+                                  ],
+                                  onSelected: (opt) => ref
+                                      .read(deckSortOptionProvider.notifier)
+                                      .setOption(opt),
+                                ),
                               ),
                               AppGaps.v12,
                               if (filteredDecksCount == 0)

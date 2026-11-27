@@ -2,6 +2,9 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/config/app_config.dart';
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_icon_badge.dart';
+import 'deck_footer_actions.dart';
 
 class DeckCard extends StatelessWidget {
   final String deckId;
@@ -10,6 +13,7 @@ class DeckCard extends StatelessWidget {
   final int dueCount;
   final int newCount;
   final int totalCount;
+  final bool isPrimaryCta;
   final VoidCallback onStudy;
 
   const DeckCard({
@@ -20,6 +24,7 @@ class DeckCard extends StatelessWidget {
     required this.dueCount,
     required this.newCount,
     required this.totalCount,
+    this.isPrimaryCta = true,
     required this.onStudy,
   });
 
@@ -41,19 +46,21 @@ class DeckCard extends StatelessWidget {
         title.startsWith('⚡') ||
         title.toLowerCase().contains(IdHelper.prefixCram);
 
-    return GestureDetector(
-      behavior: HitTestBehavior.opaque,
+    return FlankiHairlineCard(
       onTap: onStudy,
-      child: Card(
-        padding: AppEdgeInsets.all16,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            _buildHeader(context, theme, isCram, parentPath, leafName),
-            AppGaps.v16,
-            _buildFooter(context, theme),
-          ],
-        ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          _buildHeader(context, theme, isCram, parentPath, leafName),
+          AppGaps.v16,
+          DeckFooterActions(
+            dueCount: dueCount,
+            newCount: newCount,
+            totalCount: totalCount,
+            isPrimaryCta: isPrimaryCta,
+            onStudy: onStudy,
+          ),
+        ],
       ),
     );
   }
@@ -69,19 +76,10 @@ class DeckCard extends StatelessWidget {
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Container(
-          padding: AppEdgeInsets.all8,
-          decoration: BoxDecoration(
-            color: isCram
-                ? colors.cramAmber.withValues(alpha: 0.15)
-                : theme.colorScheme.muted,
-            borderRadius: AppRadius.borderMd,
-          ),
-          child: Icon(
-            isCram ? LucideIcons.zap : LucideIcons.folder,
-            size: AppIconSize.md,
-            color: isCram ? colors.cramAmber : theme.colorScheme.foreground,
-          ),
+        FlankiIconBadge(
+          icon: isCram ? LucideIcons.zap : LucideIcons.folder,
+          backgroundColor: isCram ? colors.cramAmberBg : colors.surfaceSubtle,
+          iconColor: isCram ? colors.cramAmber : theme.colorScheme.foreground,
         ),
         AppGaps.h12,
         Expanded(
@@ -91,92 +89,37 @@ class DeckCard extends StatelessWidget {
               if (parentPath != null)
                 Padding(
                   padding: const EdgeInsets.only(bottom: AppSpacing.xxs),
-                  child: Text(parentPath, style: context.textStyles.caption),
+                  child: Text(
+                    parentPath,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: context.textStyles.xSmallMedium.copyWith(
+                      color: theme.colorScheme.mutedForeground,
+                    ),
+                  ),
                 ),
               Text(
                 leafName,
-                style: theme.typography.h4.copyWith(
-                  fontWeight: FontWeight.w600,
-                ),
-              ),
-              AppGaps.v4,
-              Text(
-                description,
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
+                style: context.textStyles.bodySemiBold.copyWith(
+                  height: AppTypography.lineHeightTight,
                 ),
               ),
+              if (description.isNotEmpty) ...[
+                AppGaps.v4,
+                Text(
+                  description,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: context.textStyles.nav.copyWith(
+                    fontWeight: FontWeight.w400,
+                    color: theme.colorScheme.mutedForeground,
+                  ),
+                ),
+              ],
             ],
           ),
-        ),
-      ],
-    );
-  }
-
-  Widget _buildFooter(BuildContext context, ThemeData theme) {
-    final l10n = context.l10n;
-
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-      children: [
-        Expanded(
-          child: Wrap(
-            spacing: AppSpacing.s6,
-            runSpacing: AppSpacing.xs,
-            crossAxisAlignment: WrapCrossAlignment.center,
-            children: [
-              if (dueCount > 0)
-                Container(
-                  padding: AppEdgeInsets.countBadge,
-                  decoration: BoxDecoration(
-                    color: theme.colorScheme.destructive.withValues(
-                      alpha: 0.15,
-                    ),
-                    borderRadius: AppRadius.borderSm,
-                  ),
-                  child: Text(
-                    l10n.dueCardsCount(dueCount),
-                    style: context.textStyles.sub.copyWith(
-                      fontWeight: FontWeight.w700,
-                      color: theme.colorScheme.destructive,
-                    ),
-                  ),
-                ),
-              if (newCount > 0)
-                Container(
-                  padding: AppEdgeInsets.countBadge,
-                  decoration: BoxDecoration(
-                    color: theme.colorScheme.primary.withValues(alpha: 0.15),
-                    borderRadius: AppRadius.borderSm,
-                  ),
-                  child: Text(
-                    l10n.newCardsCount(newCount),
-                    style: context.textStyles.sub.copyWith(
-                      fontWeight: FontWeight.w700,
-                      color: theme.colorScheme.primary,
-                    ),
-                  ),
-                ),
-              Text(
-                l10n.cardsCount(totalCount),
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                ),
-              ),
-            ],
-          ),
-        ),
-        AppGaps.h8,
-        PrimaryButton(
-          alignment: Alignment.center,
-          onPressed: onStudy,
-          size: ButtonSize.small,
-          leading: const Center(
-            child: Icon(LucideIcons.play, size: AppIconSize.sm),
-          ),
-          child: Center(child: Text(l10n.studyNow)),
         ),
       ],
     );

@@ -1576,5 +1576,23 @@
   "fsrsWeightsCustomBadge": "Custom Weights",
   "fsrsWeightsDefaultBadge": "Default Weights",
   "closeButton": "Close",
-  "defaultLabel": "Default"
+  "defaultLabel": "Default",
+  "reviewedTodayProgress": "Reviewed {done} / {total} cards today",
+  "@reviewedTodayProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "sortLabel": "Sort",
+  "sortDefault": "Default order",
+  "sortDueDesc": "Most due cards",
+  "sortTitleAsc": "Name (A-Z)",
+  "sortTotalDesc": "Most total cards",
+  "sortLastStudiedDesc": "Recently studied",
+  "reviewDeckAction": "Review"
 }

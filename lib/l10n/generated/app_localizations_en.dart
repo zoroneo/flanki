@@ -2157,4 +2157,30 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get defaultLabel => 'Default';
+
+  @override
+  String reviewedTodayProgress(int done, int total) {
+    return 'Reviewed $done / $total cards today';
+  }
+
+  @override
+  String get sortLabel => 'Sort';
+
+  @override
+  String get sortDefault => 'Default order';
+
+  @override
+  String get sortDueDesc => 'Most due cards';
+
+  @override
+  String get sortTitleAsc => 'Name (A-Z)';
+
+  @override
+  String get sortTotalDesc => 'Most total cards';
+
+  @override
+  String get sortLastStudiedDesc => 'Recently studied';
+
+  @override
+  String get reviewDeckAction => 'Review';
 }

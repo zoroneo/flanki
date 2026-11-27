@@ -3865,6 +3865,54 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Default'**
   String get defaultLabel;
+
+  /// No description provided for @reviewedTodayProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Reviewed {done} / {total} cards today'**
+  String reviewedTodayProgress(int done, int total);
+
+  /// No description provided for @sortLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Sort'**
+  String get sortLabel;
+
+  /// No description provided for @sortDefault.
+  ///
+  /// In en, this message translates to:
+  /// **'Default order'**
+  String get sortDefault;
+
+  /// No description provided for @sortDueDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Most due cards'**
+  String get sortDueDesc;
+
+  /// No description provided for @sortTitleAsc.
+  ///
+  /// In en, this message translates to:
+  /// **'Name (A-Z)'**
+  String get sortTitleAsc;
+
+  /// No description provided for @sortTotalDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Most total cards'**
+  String get sortTotalDesc;
+
+  /// No description provided for @sortLastStudiedDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Recently studied'**
+  String get sortLastStudiedDesc;
+
+  /// No description provided for @reviewDeckAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Review'**
+  String get reviewDeckAction;
 }
 
 class _AppLocalizationsDelegate

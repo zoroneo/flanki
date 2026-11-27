@@ -1,0 +1,136 @@
+import 'dart:io';
+
+import 'package:flutter/material.dart' as m;
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:shadcn_flutter/shadcn_flutter.dart';
+
+import 'package:flanki/core/database/database_service.dart';
+import 'package:flanki/core/localization/shadcn_localizations_vi.dart';
+import 'package:flanki/core/models/deck.dart';
+import 'package:flanki/core/theme/app_tokens.dart';
+import 'package:flanki/features/decks/ui/decks_screen.dart';
+import 'package:flanki/features/decks/ui/widgets/deck_stats_bar.dart';
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  late Directory tempDir;
+
+  setUp(() async {
+    tempDir = Directory.systemTemp.createTempSync('decks_redesign_test_');
+    await DatabaseService.instance.init(
+      customPath: '${tempDir.path}/test.sqlite',
+    );
+  });
+
+  tearDown(() async {
+    await DatabaseService.instance.close();
+    if (tempDir.existsSync()) {
+      tempDir.deleteSync(recursive: true);
+    }
+  });
+
+  Widget wrapScreen({required Widget child}) {
+    return ProviderScope(
+      child: ShadcnApp(
+        locale: const Locale('vi'),
+        localizationsDelegates: const [
+          AppLocalizations.delegate,
+          ShadcnLocalizationsViDelegate(),
+          GlobalMaterialLocalizations.delegate,
+          GlobalWidgetsLocalizations.delegate,
+          GlobalCupertinoLocalizations.delegate,
+        ],
+        supportedLocales: AppLocalizations.supportedLocales,
+        theme: const ThemeData(colorScheme: ColorSchemes.lightZinc, radius: 0.5),
+        builder: (context, inner) => MediaQuery(
+          data: const MediaQueryData(size: Size(390, 844)),
+          child: m.Theme(
+            data: m.ThemeData(extensions: const [AppColorsExtension.light]),
+            child: inner ?? const SizedBox.shrink(),
+          ),
+        ),
+        home: child,
+      ),
+    );
+  }
+
+  testWidgets('DeckStatsBar renders flattened summary with daily progress', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      wrapScreen(
+        child: const Scaffold(
+          child: Padding(
+            padding: AppEdgeInsets.all16,
+            child: DeckStatsBar(
+              totalDue: 47,
+              totalNew: 29,
+              streakDays: 14,
+              desiredRetention: 0.9,
+              reviewedToday: 18,
+              dailyGoal: 65,
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.text('14 Ngày Streak'), findsOneWidget);
+    expect(find.text('47'), findsOneWidget);
+    expect(find.text('29'), findsOneWidget);
+    expect(find.text('Đã ôn 18 / 65 thẻ hôm nay'), findsOneWidget);
+    expect(find.text('28%'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('DecksScreen shows 1 primary CTA, sort button, and sorts decks', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(390, 844);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.resetPhysicalSize);
+
+    const decks = [
+      DeckModel(
+        id: 'd1',
+        title: 'Từ vựng IELTS 7.5+',
+        description: 'Academic',
+        dueCount: 5,
+        newCount: 7,
+        totalCount: 145,
+      ),
+      DeckModel(
+        id: 'd2',
+        title: 'JLPT N2',
+        description: 'Kanji',
+        dueCount: 24,
+        newCount: 10,
+        totalCount: 320,
+      ),
+    ];
+    await DatabaseService.instance.saveDecks(decks);
+
+    await tester.pumpWidget(wrapScreen(child: const DecksScreen()));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Bộ thẻ (2)'), findsOneWidget);
+    expect(find.text('Sắp xếp'), findsOneWidget);
+    // Only top card has primary "Học ngay", second card has "Ôn tập"
+    expect(find.text('Học ngay'), findsOneWidget);
+    expect(find.text('Ôn tập'), findsOneWidget);
+
+    // Tap sort button & select "Cần ôn nhiều nhất"
+    await tester.tap(find.text('Sắp xếp'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Cần ôn nhiều nhất'));
+    await tester.pumpAndSettle();
+
+    final ieltsTop = tester.getTopLeft(find.text('Từ vựng IELTS 7.5+')).dy;
+    final jlptTop = tester.getTopLeft(find.text('JLPT N2')).dy;
+    expect(jlptTop, lessThan(ieltsTop));
+    expect(tester.takeException(), isNull);
+  });
+}

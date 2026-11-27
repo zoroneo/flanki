@@ -660,5 +660,13 @@
   "fsrsWeightsCustomBadge": "Trọng số cá nhân",
   "fsrsWeightsDefaultBadge": "Trọng số mặc định",
   "closeButton": "Đóng",
-  "defaultLabel": "Mặc định"
+  "defaultLabel": "Mặc định",
+  "reviewedTodayProgress": "Đã ôn {done} / {total} thẻ hôm nay",
+  "sortLabel": "Sắp xếp",
+  "sortDefault": "Thứ tự mặc định",
+  "sortDueDesc": "Cần ôn nhiều nhất",
+  "sortTitleAsc": "Tên (A-Z)",
+  "sortTotalDesc": "Nhiều thẻ nhất",
+  "sortLastStudiedDesc": "Học gần đây",
+  "reviewDeckAction": "Ôn tập"
 }
