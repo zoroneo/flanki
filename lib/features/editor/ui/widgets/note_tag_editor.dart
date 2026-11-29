@@ -1,7 +1,7 @@
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
-import '../../../../core/config/app_config.dart';
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
 
 class NoteTagEditor extends StatelessWidget {
   final TextEditingController controller;
@@ -22,60 +22,126 @@ class NoteTagEditor extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        TextField(
-          controller: controller,
-          focusNode: focusNode,
-          placeholder: Text(l10n.addTagPlaceholder),
-          features: [
-            InputFeature.trailing(
-              IconButton.ghost(
-                icon: const Icon(LucideIcons.plus, size: AppIconSize.sm),
-                onPressed: onAddTag,
-              ),
+    return Container(
+      padding: AppEdgeInsets.all12,
+      decoration: BoxDecoration(
+        color: colors.surfaceSubtle,
+        borderRadius: AppRadius.borderLg,
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          if (tags.isNotEmpty) ...[
+            Wrap(
+              spacing: AppSpacing.sm,
+              runSpacing: AppSpacing.xs,
+              children: tags
+                  .map((tag) => _TagChip(label: tag, onRemove: () => onRemoveTag(tag)))
+                  .toList(),
             ),
+            AppGaps.v10,
           ],
-          onSubmitted: (_) => onAddTag(),
-        ),
-        if (tags.isNotEmpty) ...[
-          AppGaps.v8,
-          Wrap(
-            spacing: AppSpacing.xs,
-            runSpacing: AppSpacing.xs,
-            children: tags.map((t) {
-              return Container(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: AppSpacing.smPlus,
-                  vertical: AppSpacing.xs,
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(
+                  child: TextField(
+                    controller: controller,
+                    focusNode: focusNode,
+                    placeholder: Text(l10n.addTagPlaceholder),
+                    onSubmitted: (_) => onAddTag(),
+                  ),
                 ),
-                decoration: BoxDecoration(
-                  color: theme.colorScheme.muted,
-                  borderRadius: AppRadius.borderFull,
-                  border: Border.all(color: theme.colorScheme.border),
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(
-                      '${AppConfig.tagPrefix}$t',
-                      style: context.textStyles.sub,
+                AppGaps.h8,
+                Semantics(
+                  button: true,
+                  label: l10n.addTagPlaceholder,
+                  child: AspectRatio(
+                    aspectRatio: 1,
+                    child: FlankiHairlineCard(
+                      padding: AppEdgeInsets.zero,
+                      borderRadius: AppRadius.borderMd,
+                      onTap: onAddTag,
+                      child: Center(
+                        child: Icon(
+                          LucideIcons.plus,
+                          size: AppIconSize.smPlus,
+                          color: theme.colorScheme.foreground,
+                        ),
+                      ),
                     ),
-                    AppGaps.h4,
-                    GestureDetector(
-                      onTap: () => onRemoveTag(t),
-                      child: const Icon(LucideIcons.x, size: AppIconSize.xs),
-                    ),
-                  ],
+                  ),
                 ),
-              );
-            }).toList(),
+              ],
+            ),
           ),
         ],
-      ],
+      ),
+    );
+  }
+}
+
+class _TagChip extends StatelessWidget {
+  final String label;
+  final VoidCallback onRemove;
+
+  const _TagChip({required this.label, required this.onRemove});
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final colors = context.colors;
+
+    return Container(
+      constraints: const BoxConstraints(minHeight: AppDimensions.filterChipHeight),
+      padding: const EdgeInsets.only(
+        left: AppSpacing.smPlus,
+        right: AppSpacing.xs,
+      ),
+      decoration: BoxDecoration(
+        color: theme.colorScheme.card,
+        borderRadius: AppRadius.borderFull,
+        border: Border.all(
+          color: colors.borderHairline,
+          width: AppDimensions.hairline,
+        ),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Flexible(
+            child: Text(
+              label,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: context.textStyles.xSmallPlus.copyWith(
+                fontWeight: FontWeight.w500,
+                color: theme.colorScheme.foreground,
+              ),
+            ),
+          ),
+          AppGaps.h4,
+          GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTap: onRemove,
+            child: MouseRegion(
+              cursor: SystemMouseCursors.click,
+              child: Padding(
+                padding: AppEdgeInsets.all4,
+                child: Icon(
+                  LucideIcons.x,
+                  size: AppIconSize.xsPlus,
+                  color: theme.colorScheme.mutedForeground,
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

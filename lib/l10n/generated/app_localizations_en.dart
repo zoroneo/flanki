@@ -2308,4 +2308,62 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get browserAddCardTooltip => 'Add new card';
+
+  @override
+  String get editorTargetDeckLabel => 'Target deck';
+
+  @override
+  String get editorSelectDeckTitle => 'Select deck';
+
+  @override
+  String get editorFrontLabel => 'Front';
+
+  @override
+  String get editorBackNotesLabel => 'Back & notes';
+
+  @override
+  String get editorOptionalForCloze => 'Optional for Cloze';
+
+  @override
+  String get editorInsertClozeAction => '+ Cloze';
+
+  @override
+  String editorClozeHint(String action, String syntax) {
+    return 'Highlight text and tap $action to insert $syntax.';
+  }
+
+  @override
+  String get editorClozeShortcutHint =>
+      'Select text and press Ctrl+Shift+C for Cloze';
+
+  @override
+  String editorClozeCount(int count) {
+    return '$count Cloze';
+  }
+
+  @override
+  String editorCharCount(int count) {
+    return '$count chars';
+  }
+
+  @override
+  String get editorTagsHeader => 'Tags';
+
+  @override
+  String get editorKeepDeckAndTags => 'Keep deck and tags for next card';
+
+  @override
+  String get editorSaveAndAddAnother => 'Save & add next';
+
+  @override
+  String get editorCloseTooltip => 'Close editor';
+
+  @override
+  String get editorAttachImageTooltip => 'Attach image';
+
+  @override
+  String get editorAttachAudioTooltip => 'Attach audio';
+
+  @override
+  String get editorRemoveMediaTooltip => 'Remove media';
 }

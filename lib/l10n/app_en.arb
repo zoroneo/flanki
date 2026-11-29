@@ -1667,5 +1667,38 @@
   "sortAlphabetical": "Front (A-Z)",
   "browserSortTooltip": "Sort cards",
   "browserBackTooltip": "Back",
-  "browserAddCardTooltip": "Add new card"
+  "browserAddCardTooltip": "Add new card",
+  "editorTargetDeckLabel": "Target deck",
+  "editorSelectDeckTitle": "Select deck",
+  "editorFrontLabel": "Front",
+  "editorBackNotesLabel": "Back & notes",
+  "editorOptionalForCloze": "Optional for Cloze",
+  "editorInsertClozeAction": "+ Cloze",
+  "editorClozeHint": "Highlight text and tap {action} to insert {syntax}.",
+  "@editorClozeHint": {
+    "placeholders": {
+      "action": { "type": "String" },
+      "syntax": { "type": "String" }
+    }
+  },
+  "editorClozeShortcutHint": "Select text and press Ctrl+Shift+C for Cloze",
+  "editorClozeCount": "{count} Cloze",
+  "@editorClozeCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "editorCharCount": "{count} chars",
+  "@editorCharCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "editorTagsHeader": "Tags",
+  "editorKeepDeckAndTags": "Keep deck and tags for next card",
+  "editorSaveAndAddAnother": "Save & add next",
+  "editorCloseTooltip": "Close editor",
+  "editorAttachImageTooltip": "Attach image",
+  "editorAttachAudioTooltip": "Attach audio",
+  "editorRemoveMediaTooltip": "Remove media"
 }

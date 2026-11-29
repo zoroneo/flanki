@@ -17,6 +17,10 @@ abstract class NoteEditorState with _$NoteEditorState {
     @Default(false) bool keepDeckAndTags,
     @Default(0) int frontCharCount,
     @Default(0) int clozeCardCount,
+    @Default([]) List<String> frontImages,
+    @Default([]) List<String> frontAudios,
+    @Default([]) List<String> backImages,
+    @Default([]) List<String> backAudios,
     @Default(false) bool isSaving,
   }) = _NoteEditorState;
 

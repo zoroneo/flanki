@@ -705,5 +705,22 @@
   "sortAlphabetical": "Mặt trước (A-Z)",
   "browserSortTooltip": "Sắp xếp thẻ",
   "browserBackTooltip": "Quay lại",
-  "browserAddCardTooltip": "Thêm thẻ mới"
+  "browserAddCardTooltip": "Thêm thẻ mới",
+  "editorTargetDeckLabel": "Bộ thẻ đích",
+  "editorSelectDeckTitle": "Chọn bộ thẻ",
+  "editorFrontLabel": "Mặt trước",
+  "editorBackNotesLabel": "Mặt sau và ghi chú",
+  "editorOptionalForCloze": "Tùy chọn với Cloze",
+  "editorInsertClozeAction": "+ Cloze",
+  "editorClozeHint": "Bôi đen từ cần ẩn rồi chạm {action} để chèn cú pháp {syntax}.",
+  "editorClozeShortcutHint": "Bôi đen từ rồi nhấn Ctrl+Shift+C để chèn Cloze",
+  "editorClozeCount": "{count} thẻ Cloze",
+  "editorCharCount": "{count} ký tự",
+  "editorTagsHeader": "Thẻ gắn (Tags)",
+  "editorKeepDeckAndTags": "Giữ lại bộ thẻ và tags cho thẻ tiếp theo",
+  "editorSaveAndAddAnother": "Lưu & thêm tiếp",
+  "editorCloseTooltip": "Đóng trình soạn thẻ",
+  "editorAttachImageTooltip": "Chèn hình ảnh",
+  "editorAttachAudioTooltip": "Chèn âm thanh",
+  "editorRemoveMediaTooltip": "Xóa tệp đính kèm"
 }

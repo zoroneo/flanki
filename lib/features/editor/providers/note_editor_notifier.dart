@@ -50,10 +50,62 @@ class NoteEditorNotifier extends Notifier<NoteEditorState> {
     );
   }
 
+  void addFrontImage(String filename) {
+    if (!state.frontImages.contains(filename)) {
+      state = state.copyWith(frontImages: [...state.frontImages, filename]);
+    }
+  }
+
+  void removeFrontImage(String filename) {
+    state = state.copyWith(
+      frontImages: state.frontImages.where((f) => f != filename).toList(),
+    );
+  }
+
+  void addFrontAudio(String filename) {
+    if (!state.frontAudios.contains(filename)) {
+      state = state.copyWith(frontAudios: [...state.frontAudios, filename]);
+    }
+  }
+
+  void removeFrontAudio(String filename) {
+    state = state.copyWith(
+      frontAudios: state.frontAudios.where((f) => f != filename).toList(),
+    );
+  }
+
+  void addBackImage(String filename) {
+    if (!state.backImages.contains(filename)) {
+      state = state.copyWith(backImages: [...state.backImages, filename]);
+    }
+  }
+
+  void removeBackImage(String filename) {
+    state = state.copyWith(
+      backImages: state.backImages.where((f) => f != filename).toList(),
+    );
+  }
+
+  void addBackAudio(String filename) {
+    if (!state.backAudios.contains(filename)) {
+      state = state.copyWith(backAudios: [...state.backAudios, filename]);
+    }
+  }
+
+  void removeBackAudio(String filename) {
+    state = state.copyWith(
+      backAudios: state.backAudios.where((f) => f != filename).toList(),
+    );
+  }
+
   void resetAfterSave({String? defaultDeckId}) {
     state = state.copyWith(
       frontCharCount: 0,
       clozeCardCount: 0,
+      frontImages: const [],
+      frontAudios: const [],
+      backImages: const [],
+      backAudios: const [],
       selectedDeckId: state.keepDeckAndTags
           ? state.selectedDeckId
           : (defaultDeckId ?? state.selectedDeckId),

@@ -2306,4 +2306,63 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get browserAddCardTooltip => 'Thêm thẻ mới';
+
+  @override
+  String get editorTargetDeckLabel => 'Bộ thẻ đích';
+
+  @override
+  String get editorSelectDeckTitle => 'Chọn bộ thẻ';
+
+  @override
+  String get editorFrontLabel => 'Mặt trước';
+
+  @override
+  String get editorBackNotesLabel => 'Mặt sau và ghi chú';
+
+  @override
+  String get editorOptionalForCloze => 'Tùy chọn với Cloze';
+
+  @override
+  String get editorInsertClozeAction => '+ Cloze';
+
+  @override
+  String editorClozeHint(String action, String syntax) {
+    return 'Bôi đen từ cần ẩn rồi chạm $action để chèn cú pháp $syntax.';
+  }
+
+  @override
+  String get editorClozeShortcutHint =>
+      'Bôi đen từ rồi nhấn Ctrl+Shift+C để chèn Cloze';
+
+  @override
+  String editorClozeCount(int count) {
+    return '$count thẻ Cloze';
+  }
+
+  @override
+  String editorCharCount(int count) {
+    return '$count ký tự';
+  }
+
+  @override
+  String get editorTagsHeader => 'Thẻ gắn (Tags)';
+
+  @override
+  String get editorKeepDeckAndTags =>
+      'Giữ lại bộ thẻ và tags cho thẻ tiếp theo';
+
+  @override
+  String get editorSaveAndAddAnother => 'Lưu & thêm tiếp';
+
+  @override
+  String get editorCloseTooltip => 'Đóng trình soạn thẻ';
+
+  @override
+  String get editorAttachImageTooltip => 'Chèn hình ảnh';
+
+  @override
+  String get editorAttachAudioTooltip => 'Chèn âm thanh';
+
+  @override
+  String get editorRemoveMediaTooltip => 'Xóa tệp đính kèm';
 }

@@ -60,6 +60,7 @@ Future<T?> showAdaptiveModal<T>({
 /// Adaptive container styling for sheets (mobile) and dialogs (desktop).
 class AdaptiveModalFrame extends StatelessWidget {
   final Widget child;
+  final Widget? header;
   final bool isDesktop;
   final EdgeInsetsGeometry? padding;
   final bool showGrabHandle;
@@ -67,6 +68,7 @@ class AdaptiveModalFrame extends StatelessWidget {
   const AdaptiveModalFrame({
     super.key,
     required this.child,
+    this.header,
     this.isDesktop = false,
     this.padding,
     this.showGrabHandle = true,
@@ -125,32 +127,35 @@ class AdaptiveModalFrame extends StatelessWidget {
           child: SafeArea(
             top: false,
             bottom: !isDesktop,
-            child: SingleChildScrollView(
-              padding: padding,
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  if (!isDesktop && showGrabHandle)
-                    Center(
-                      child: Container(
-                        width: AppDimensions.modalGrabHandleWidth,
-                        height: AppDimensions.modalGrabHandleHeight,
-                        margin: const EdgeInsets.only(
-                          top: AppSpacing.sm,
-                          bottom: AppSpacing.smPlus,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                if (!isDesktop && showGrabHandle)
+                  Center(
+                    child: Container(
+                      width: AppDimensions.modalGrabHandleWidth,
+                      height: AppDimensions.modalGrabHandleHeight,
+                      margin: const EdgeInsets.only(
+                        top: AppSpacing.sm,
+                        bottom: AppSpacing.smPlus,
+                      ),
+                      decoration: BoxDecoration(
+                        color: theme.colorScheme.mutedForeground.withValues(
+                          alpha: 0.25,
                         ),
-                        decoration: BoxDecoration(
-                          color: theme.colorScheme.mutedForeground.withValues(
-                            alpha: 0.25,
-                          ),
-                          borderRadius: AppRadius.borderXs,
-                        ),
+                        borderRadius: AppRadius.borderXs,
                       ),
                     ),
-                  child,
-                ],
-              ),
+                  ),
+                ?header,
+                Flexible(
+                  child: SingleChildScrollView(
+                    padding: padding,
+                    child: child,
+                  ),
+                ),
+              ],
             ),
           ),
         ),

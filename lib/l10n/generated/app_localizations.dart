@@ -4135,6 +4135,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Add new card'**
   String get browserAddCardTooltip;
+
+  /// No description provided for @editorTargetDeckLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Target deck'**
+  String get editorTargetDeckLabel;
+
+  /// No description provided for @editorSelectDeckTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Select deck'**
+  String get editorSelectDeckTitle;
+
+  /// No description provided for @editorFrontLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Front'**
+  String get editorFrontLabel;
+
+  /// No description provided for @editorBackNotesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Back & notes'**
+  String get editorBackNotesLabel;
+
+  /// No description provided for @editorOptionalForCloze.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional for Cloze'**
+  String get editorOptionalForCloze;
+
+  /// No description provided for @editorInsertClozeAction.
+  ///
+  /// In en, this message translates to:
+  /// **'+ Cloze'**
+  String get editorInsertClozeAction;
+
+  /// No description provided for @editorClozeHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Highlight text and tap {action} to insert {syntax}.'**
+  String editorClozeHint(String action, String syntax);
+
+  /// No description provided for @editorClozeShortcutHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Select text and press Ctrl+Shift+C for Cloze'**
+  String get editorClozeShortcutHint;
+
+  /// No description provided for @editorClozeCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} Cloze'**
+  String editorClozeCount(int count);
+
+  /// No description provided for @editorCharCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} chars'**
+  String editorCharCount(int count);
+
+  /// No description provided for @editorTagsHeader.
+  ///
+  /// In en, this message translates to:
+  /// **'Tags'**
+  String get editorTagsHeader;
+
+  /// No description provided for @editorKeepDeckAndTags.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep deck and tags for next card'**
+  String get editorKeepDeckAndTags;
+
+  /// No description provided for @editorSaveAndAddAnother.
+  ///
+  /// In en, this message translates to:
+  /// **'Save & add next'**
+  String get editorSaveAndAddAnother;
+
+  /// No description provided for @editorCloseTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Close editor'**
+  String get editorCloseTooltip;
+
+  /// No description provided for @editorAttachImageTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach image'**
+  String get editorAttachImageTooltip;
+
+  /// No description provided for @editorAttachAudioTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach audio'**
+  String get editorAttachAudioTooltip;
+
+  /// No description provided for @editorRemoveMediaTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove media'**
+  String get editorRemoveMediaTooltip;
 }
 
 class _AppLocalizationsDelegate

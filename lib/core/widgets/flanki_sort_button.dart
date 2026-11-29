@@ -94,9 +94,23 @@ class FlankiSortButton<T> extends StatelessWidget {
         final theme = Theme.of(modalContext);
         return AdaptiveModalFrame(
           isDesktop: isDesktop,
+          header: Padding(
+            padding: EdgeInsets.fromLTRB(
+              AppSpacing.md + AppSpacing.smPlus,
+              isDesktop ? AppSpacing.md : AppSpacing.xs,
+              AppSpacing.md + AppSpacing.smPlus,
+              AppSpacing.smPlus,
+            ),
+            child: Text(
+              modalTitle,
+              style: theme.typography.base.copyWith(
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ),
           padding: const EdgeInsets.fromLTRB(
             AppSpacing.md,
-            AppSpacing.xs,
+            0,
             AppSpacing.md,
             AppSpacing.md,
           ),
@@ -104,18 +118,6 @@ class FlankiSortButton<T> extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Padding(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: AppSpacing.smPlus,
-                ),
-                child: Text(
-                  modalTitle,
-                  style: theme.typography.base.copyWith(
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
-              ),
-              AppGaps.v12,
               for (final option in options) ...[
                 _SortOptionTile(
                   label: option.label,
