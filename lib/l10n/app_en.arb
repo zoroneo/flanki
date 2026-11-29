@@ -879,9 +879,9 @@
   "grammarTypeChoice": "MULTIPLE CHOICE",
   "grammarTypeErrorId": "FIND THE ERROR",
   "grammarTypeCloze": "FILL IN THE BLANK",
-  "grammarLevelFoundation": "Level 1: Foundation",
-  "grammarLevelIntermediate": "Level 2: Intermediate",
-  "grammarLevelAdvanced": "Level 3: Advanced C1/C2",
+  "grammarLevelFoundation": "Foundation",
+  "grammarLevelIntermediate": "Intermediate",
+  "grammarLevelAdvanced": "Advanced",
   "grammarTabConcept": "Concept",
   "grammarTabFormulas": "Formulas",
   "grammarTabTraps": "Traps",
@@ -1700,5 +1700,47 @@
   "editorCloseTooltip": "Close editor",
   "editorAttachImageTooltip": "Attach image",
   "editorAttachAudioTooltip": "Attach audio",
-  "editorRemoveMediaTooltip": "Remove media"
+  "editorRemoveMediaTooltip": "Remove media",
+  "grammarMasteredProgressLabel": "Mastered {done} / {total} questions",
+  "@grammarMasteredProgressLabel": {
+    "placeholders": {
+      "done": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "grammarGhostsAndDueSummary": "{ghosts} mistakes and {dues} due",
+  "@grammarGhostsAndDueSummary": {
+    "placeholders": {
+      "ghosts": { "type": "int" },
+      "dues": { "type": "int" }
+    }
+  },
+  "grammarReviewMistakesAction": "Review mistakes",
+  "grammarNoMistakesSummary": "No mistakes pending review",
+  "grammarNoMistakesHint": "Great progress across all grammar units",
+  "grammarQuestionsCountPill": "{count} Qs",
+  "@grammarQuestionsCountPill": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "grammarMasteredBadge": "Mastered",
+  "grammarMistakeCountPill": "{count} mistakes",
+  "@grammarMistakeCountPill": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "grammarDueCountPill": "{count} due",
+  "@grammarDueCountPill": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "grammarUnitsShortCount": "{count} units",
+  "@grammarUnitsShortCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  }
 }

@@ -2369,19 +2369,19 @@ abstract class AppLocalizations {
   /// No description provided for @grammarLevelFoundation.
   ///
   /// In en, this message translates to:
-  /// **'Level 1: Foundation'**
+  /// **'Foundation'**
   String get grammarLevelFoundation;
 
   /// No description provided for @grammarLevelIntermediate.
   ///
   /// In en, this message translates to:
-  /// **'Level 2: Intermediate'**
+  /// **'Intermediate'**
   String get grammarLevelIntermediate;
 
   /// No description provided for @grammarLevelAdvanced.
   ///
   /// In en, this message translates to:
-  /// **'Level 3: Advanced C1/C2'**
+  /// **'Advanced'**
   String get grammarLevelAdvanced;
 
   /// No description provided for @grammarTabConcept.
@@ -4237,6 +4237,66 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Remove media'**
   String get editorRemoveMediaTooltip;
+
+  /// No description provided for @grammarMasteredProgressLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Mastered {done} / {total} questions'**
+  String grammarMasteredProgressLabel(int done, int total);
+
+  /// No description provided for @grammarGhostsAndDueSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'{ghosts} mistakes and {dues} due'**
+  String grammarGhostsAndDueSummary(int ghosts, int dues);
+
+  /// No description provided for @grammarReviewMistakesAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Review mistakes'**
+  String get grammarReviewMistakesAction;
+
+  /// No description provided for @grammarNoMistakesSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'No mistakes pending review'**
+  String get grammarNoMistakesSummary;
+
+  /// No description provided for @grammarNoMistakesHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Great progress across all grammar units'**
+  String get grammarNoMistakesHint;
+
+  /// No description provided for @grammarQuestionsCountPill.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} Qs'**
+  String grammarQuestionsCountPill(int count);
+
+  /// No description provided for @grammarMasteredBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Mastered'**
+  String get grammarMasteredBadge;
+
+  /// No description provided for @grammarMistakeCountPill.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} mistakes'**
+  String grammarMistakeCountPill(int count);
+
+  /// No description provided for @grammarDueCountPill.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} due'**
+  String grammarDueCountPill(int count);
+
+  /// No description provided for @grammarUnitsShortCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} units'**
+  String grammarUnitsShortCount(int count);
 }
 
 class _AppLocalizationsDelegate

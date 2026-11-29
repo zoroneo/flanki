@@ -1325,13 +1325,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get grammarTypeCloze => 'FILL IN THE BLANK';
 
   @override
-  String get grammarLevelFoundation => 'Level 1: Foundation';
+  String get grammarLevelFoundation => 'Foundation';
 
   @override
-  String get grammarLevelIntermediate => 'Level 2: Intermediate';
+  String get grammarLevelIntermediate => 'Intermediate';
 
   @override
-  String get grammarLevelAdvanced => 'Level 3: Advanced C1/C2';
+  String get grammarLevelAdvanced => 'Advanced';
 
   @override
   String get grammarTabConcept => 'Concept';
@@ -2366,4 +2366,46 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get editorRemoveMediaTooltip => 'Remove media';
+
+  @override
+  String grammarMasteredProgressLabel(int done, int total) {
+    return 'Mastered $done / $total questions';
+  }
+
+  @override
+  String grammarGhostsAndDueSummary(int ghosts, int dues) {
+    return '$ghosts mistakes and $dues due';
+  }
+
+  @override
+  String get grammarReviewMistakesAction => 'Review mistakes';
+
+  @override
+  String get grammarNoMistakesSummary => 'No mistakes pending review';
+
+  @override
+  String get grammarNoMistakesHint => 'Great progress across all grammar units';
+
+  @override
+  String grammarQuestionsCountPill(int count) {
+    return '$count Qs';
+  }
+
+  @override
+  String get grammarMasteredBadge => 'Mastered';
+
+  @override
+  String grammarMistakeCountPill(int count) {
+    return '$count mistakes';
+  }
+
+  @override
+  String grammarDueCountPill(int count) {
+    return '$count due';
+  }
+
+  @override
+  String grammarUnitsShortCount(int count) {
+    return '$count units';
+  }
 }

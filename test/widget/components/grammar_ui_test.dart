@@ -732,7 +732,7 @@ void main() {
       expect(delegate.crossAxisCount, equals(2));
     });
 
-    testWidgets('GrammarCatalogScreen renders 1-column grid on mobile', (
+    testWidgets('GrammarCatalogScreen renders adaptive single-column list on mobile', (
       tester,
     ) async {
       tester.view.physicalSize = const Size(400, 800);
@@ -744,7 +744,7 @@ void main() {
 
       const unit = GrammarUnit(
         unitId: 'u1',
-        title: 'Present Simple',
+        title: 'Unit 01: Present Simple (Hiện tại đơn)',
         category: GrammarCategory.tenses,
         level: GrammarLevel.foundation,
         coreConcept: 'Core',
@@ -765,14 +765,17 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      final gridFinder = find.byType(SliverGrid);
-      expect(gridFinder, findsOneWidget);
-      final sliverGrid = tester.widget<SliverGrid>(gridFinder);
-      final delegate =
-          sliverGrid.gridDelegate as SliverGridDelegateWithFixedCrossAxisCount;
-      expect(delegate.crossAxisCount, equals(1));
+      expect(find.byType(SliverList), findsOneWidget);
+      expect(find.byType(SliverGrid), findsNothing);
       // On mobile, Wrap is not used for filter
       expect(find.byType(Wrap), findsNothing);
+      // Unified Stitch progress + mistake status banner + clean split title
+      expect(find.text('Không có lỗi sai cần ôn'), findsOneWidget);
+      expect(find.text('Tất cả'), findsOneWidget);
+      expect(find.text('Cơ bản'), findsOneWidget);
+      expect(find.text('Present Simple'), findsOneWidget);
+      expect(find.text('Hiện tại đơn'), findsOneWidget);
+      expect(find.text('0/15 · 0%'), findsOneWidget);
     });
 
     testWidgets(

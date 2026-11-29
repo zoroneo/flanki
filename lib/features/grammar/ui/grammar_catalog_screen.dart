@@ -1,11 +1,14 @@
+import 'dart:math' as math;
+
+import 'package:animated_emoji/animated_emoji.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
-import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:responsive_builder/responsive_builder.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../core/theme/app_tokens.dart';
-import '../../../router/app_router.dart';
+import '../../../core/widgets/flanki_animated_emoji.dart';
+import '../../../core/widgets/flanki_status_pill.dart';
 import '../data/grammar_repository.dart';
 import '../data/grammar_service.dart';
 import '../models/grammar_models.dart';
@@ -19,6 +22,7 @@ class GrammarCatalogScreen extends HookConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
     final grammarAsync = ref.watch(grammarUnitsProvider);
     final repo = ref.watch(grammarRepositoryProvider);
@@ -27,6 +31,16 @@ class GrammarCatalogScreen extends HookConsumerWidget {
     final searchQuery = useState<String>('');
 
     final allUnits = grammarAsync.value ?? const <GrammarUnit>[];
+    final levelCounts = useMemoized(() {
+      final counts = <GrammarLevel, int>{
+        for (final level in GrammarLevel.values) level: 0,
+      };
+      for (final unit in allUnits) {
+        counts[unit.level] = (counts[unit.level] ?? 0) + 1;
+      }
+      return counts;
+    }, [allUnits]);
+
     final filteredUnits = useMemoized(() {
       if (allUnits.isEmpty) return const <GrammarUnit>[];
       return allUnits.where((u) {
@@ -61,6 +75,17 @@ class GrammarCatalogScreen extends HookConsumerWidget {
     final totalGhosts = repo.totalGhostCount;
     final totalDues = repo.totalDueCount;
     final totalCompleted = repo.totalCompletedCount;
+    final catalogUnitCount = allUnits.isNotEmpty
+        ? allUnits.length
+        : GrammarConstants.totalUnits;
+    final computedExercises = allUnits.fold<int>(
+      0,
+      (sum, unit) => sum + unit.totalExercises,
+    );
+    final totalExercises = computedExercises > 0
+        ? computedExercises
+        : GrammarConstants.totalExercises;
+    final textScale = MediaQuery.textScalerOf(context).scale(1.0);
 
     return ResponsiveBuilder(
       builder: (context, sizingInfo) {
@@ -77,22 +102,29 @@ class GrammarCatalogScreen extends HookConsumerWidget {
           tablet: AppSpacing.md,
           desktop: AppSpacing.md,
         );
-        final mainAxisExtent = getValueForScreenType<double>(
-          context: context,
-          mobile: 185.0,
-          tablet: 220.0,
-          desktop: 230.0,
-        );
+        final baseExtent = isMobile ? 216.0 : 228.0;
+        final mainAxisExtent =
+            baseExtent * math.max(1.0, textScale > 1.1 ? textScale * 0.92 : 1.0);
         final horizontalPadding = getValueForScreenType<double>(
           context: context,
           mobile: AppSpacing.pageMobile,
           tablet: AppSpacing.pageTablet,
           desktop: AppSpacing.pageDesktop,
         );
-        final vSpacing = isMobile ? AppGaps.v12 : AppGaps.v16;
+        final vSpacing = isMobile ? AppGaps.v16 : AppGaps.v20;
 
         return Scaffold(
-          headers: [_buildAppBar(context, l10n, totalGhosts, isMobile)],
+          headers: [
+            _buildAppBar(
+              context,
+              l10n,
+              theme,
+              colors,
+              unitCount: catalogUnitCount,
+              questionCount: totalExercises,
+              isMobile: isMobile,
+            ),
+          ],
           child: switch (grammarAsync) {
             AsyncLoading() => const Center(child: CircularProgressIndicator()),
             AsyncError(:final error) => Center(
@@ -118,6 +150,7 @@ class GrammarCatalogScreen extends HookConsumerWidget {
                               child: GrammarCatalogStats(
                                 isCompact: isMobile,
                                 totalCompleted: totalCompleted,
+                                totalExercises: totalExercises,
                                 totalDues: totalDues,
                                 totalGhosts: totalGhosts,
                               ),
@@ -129,12 +162,14 @@ class GrammarCatalogScreen extends HookConsumerWidget {
                               ),
                               child: _buildSearchField(l10n, searchQuery),
                             ),
-                            vSpacing,
+                            AppGaps.v12,
                             if (isMobile)
                               GrammarLevelFilters(
                                 selectedLevel: selectedLevel,
                                 isMobile: true,
                                 horizontalPadding: horizontalPadding,
+                                totalCount: catalogUnitCount,
+                                levelCounts: levelCounts,
                               )
                             else
                               Padding(
@@ -145,6 +180,8 @@ class GrammarCatalogScreen extends HookConsumerWidget {
                                   selectedLevel: selectedLevel,
                                   isMobile: false,
                                   horizontalPadding: horizontalPadding,
+                                  totalCount: catalogUnitCount,
+                                  levelCounts: levelCounts,
                                 ),
                               ),
                             vSpacing,
@@ -174,45 +211,64 @@ class GrammarCatalogScreen extends HookConsumerWidget {
     );
   }
 
-  AppBar _buildAppBar(
+  Widget _buildAppBar(
     BuildContext context,
     AppLocalizations l10n,
-    int totalGhosts,
-    bool isMobile,
-  ) {
-    final theme = Theme.of(context);
-    return AppBar(
-      title: Text(
-        l10n.grammarAcademicTitle,
-        maxLines: 1,
-        overflow: TextOverflow.ellipsis,
-        style: (isMobile ? theme.typography.large : theme.typography.h4)
-            .copyWith(fontWeight: FontWeight.w700),
+    ThemeData theme,
+    AppColorsExtension colors, {
+    required int unitCount,
+    required int questionCount,
+    required bool isMobile,
+  }) {
+    return Container(
+      decoration: BoxDecoration(
+        color: theme.colorScheme.background,
+        border: Border(
+          bottom: BorderSide(
+            color: colors.borderHairline,
+            width: AppDimensions.hairline,
+          ),
+        ),
       ),
-      trailing: [
-        if (totalGhosts > 0)
-          GhostButton(
-            density: ButtonDensity.compact,
-            size: ButtonSize.small,
-            onPressed: () => context.push(
-              AppRoutes.grammarPractice(
-                'ghost_review',
-                mode: GrammarPracticeMode.ghost.value,
+      child: AppBar(
+        title: Row(
+          children: [
+            Icon(
+              LucideIcons.bookOpen,
+              size: AppIconSize.md,
+              color: theme.colorScheme.foreground,
+            ),
+            AppGaps.h8,
+            Flexible(
+              child: Text(
+                l10n.navGrammar,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style:
+                    (isMobile
+                            ? context.textStyles.largeBold
+                            : context.textStyles.h4)
+                        .copyWith(letterSpacing: -0.36),
               ),
             ),
-            leading: const Icon(
-              LucideIcons.flame,
-              size: AppIconSize.sm,
-              color: AppColors.streakFlame,
+            AppGaps.h8,
+            FlankiStatusPill(
+              label: l10n.grammarUnitsShortCount(unitCount),
+              tone: FlankiPillTone.neutral,
+              foregroundColor: theme.colorScheme.mutedForeground,
+              padding: AppEdgeInsets.countBadge,
             ),
-            child: Text(
-              isMobile
-                  ? l10n.grammarGhostsCount(totalGhosts)
-                  : l10n.grammarClearGhostsButton(totalGhosts),
-              maxLines: 1,
-            ),
+          ],
+        ),
+        trailing: [
+          FlankiStatusPill(
+            label: l10n.grammarQuestionsCountPill(questionCount),
+            tone: FlankiPillTone.neutral,
+            foregroundColor: theme.colorScheme.mutedForeground,
+            padding: AppEdgeInsets.h8v4,
           ),
-      ],
+        ],
+      ),
     );
   }
 
@@ -220,12 +276,17 @@ class GrammarCatalogScreen extends HookConsumerWidget {
     AppLocalizations l10n,
     ValueNotifier<String> searchQuery,
   ) {
-    return TextField(
-      features: const [
-        InputFeature.leading(Icon(LucideIcons.search, size: AppIconSize.sm)),
-      ],
-      placeholder: Text(l10n.grammarSearchPlaceholder),
-      onChanged: (val) => searchQuery.value = val,
+    return ConstrainedBox(
+      constraints: const BoxConstraints(
+        minHeight: AppDimensions.touchTargetMin,
+      ),
+      child: TextField(
+        features: const [
+          InputFeature.leading(Icon(LucideIcons.search, size: AppIconSize.sm)),
+        ],
+        placeholder: Text(l10n.grammarSearchPlaceholder),
+        onChanged: (val) => searchQuery.value = val,
+      ),
     );
   }
 
@@ -236,11 +297,7 @@ class GrammarCatalogScreen extends HookConsumerWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(
-              LucideIcons.searchX,
-              size: 44,
-              color: theme.colorScheme.mutedForeground,
-            ),
+            const FlankiAnimatedEmoji(emoji: AnimatedEmojis.eyes, size: 48.0),
             AppGaps.v12,
             Text(
               l10n.grammarUnitNotFound,
@@ -261,6 +318,30 @@ class GrammarCatalogScreen extends HookConsumerWidget {
     required double mainAxisExtent,
     required bool isMobile,
   }) {
+    if (isMobile) {
+      return SliverPadding(
+        padding: EdgeInsets.fromLTRB(
+          horizontalPadding,
+          AppSpacing.none,
+          horizontalPadding,
+          AppDimensions.bottomNavClearance,
+        ),
+        sliver: SliverList.separated(
+          itemCount: filteredUnits.length,
+          separatorBuilder: (_, _) => AppGaps.v12,
+          itemBuilder: (context, index) {
+            final unit = filteredUnits[index];
+            final summary = repo.getUnitSummary(unit.unitId);
+            return GrammarUnitCard(
+              unit: unit,
+              summary: summary,
+              isMobile: true,
+            );
+          },
+        ),
+      );
+    }
+
     return SliverPadding(
       padding: EdgeInsets.fromLTRB(
         horizontalPadding,
@@ -281,7 +362,7 @@ class GrammarCatalogScreen extends HookConsumerWidget {
           return GrammarUnitCard(
             unit: unit,
             summary: summary,
-            isMobile: isMobile,
+            isMobile: false,
           );
         }, childCount: filteredUnits.length),
       ),

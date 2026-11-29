@@ -1321,13 +1321,13 @@ class AppLocalizationsVi extends AppLocalizations {
   String get grammarTypeCloze => 'ĐIỀN TỪ';
 
   @override
-  String get grammarLevelFoundation => 'Level 1: Foundation';
+  String get grammarLevelFoundation => 'Cơ bản';
 
   @override
-  String get grammarLevelIntermediate => 'Level 2: Intermediate';
+  String get grammarLevelIntermediate => 'Trung cấp';
 
   @override
-  String get grammarLevelAdvanced => 'Level 3: Advanced C1/C2';
+  String get grammarLevelAdvanced => 'Nâng cao';
 
   @override
   String get grammarTabConcept => 'Cốt lõi';
@@ -2365,4 +2365,46 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get editorRemoveMediaTooltip => 'Xóa tệp đính kèm';
+
+  @override
+  String grammarMasteredProgressLabel(int done, int total) {
+    return 'Đã thành thạo $done / $total câu';
+  }
+
+  @override
+  String grammarGhostsAndDueSummary(int ghosts, int dues) {
+    return '$ghosts lỗi sai và $dues câu cần ôn';
+  }
+
+  @override
+  String get grammarReviewMistakesAction => 'Ôn lỗi sai';
+
+  @override
+  String get grammarNoMistakesSummary => 'Không có lỗi sai cần ôn';
+
+  @override
+  String get grammarNoMistakesHint => 'Tiến độ ôn tập đang ổn định';
+
+  @override
+  String grammarQuestionsCountPill(int count) {
+    return '$count câu';
+  }
+
+  @override
+  String get grammarMasteredBadge => 'Đã thuộc';
+
+  @override
+  String grammarMistakeCountPill(int count) {
+    return '$count lỗi sai';
+  }
+
+  @override
+  String grammarDueCountPill(int count) {
+    return '$count cần ôn';
+  }
+
+  @override
+  String grammarUnitsShortCount(int count) {
+    return '$count bài';
+  }
 }

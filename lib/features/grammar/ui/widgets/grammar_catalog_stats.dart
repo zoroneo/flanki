@@ -1,14 +1,17 @@
-import 'package:flutter/material.dart' as m;
 import 'package:go_router/go_router.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_progress_bar.dart';
 import '../../../../router/app_router.dart';
 import '../../models/grammar_models.dart';
 
+/// Unified Grammar mastery progress + mistake/due review callout card.
 class GrammarCatalogStats extends StatelessWidget {
   final bool isCompact;
   final int totalCompleted;
+  final int totalExercises;
   final int totalDues;
   final int totalGhosts;
 
@@ -16,6 +19,7 @@ class GrammarCatalogStats extends StatelessWidget {
     super.key,
     required this.isCompact,
     required this.totalCompleted,
+    this.totalExercises = GrammarConstants.totalExercises,
     required this.totalDues,
     required this.totalGhosts,
   });
@@ -25,284 +29,165 @@ class GrammarCatalogStats extends StatelessWidget {
     final l10n = context.l10n;
     final theme = Theme.of(context);
     final colors = context.colors;
+    final denominator = totalExercises > 0
+        ? totalExercises
+        : GrammarConstants.totalExercises;
+    final progressRatio = (totalCompleted / denominator).clamp(0.0, 1.0);
+    final percentText = '${(progressRatio * 100).round()}%';
+    final hasIssues = totalGhosts > 0 || totalDues > 0;
 
-    if (isCompact) {
-      return Card(
-        child: Padding(
-          padding: const EdgeInsets.symmetric(
-            horizontal: AppSpacing.smPlus,
-            vertical: AppSpacing.smPlus,
-          ),
-          child: Row(
+    final progressPane = Padding(
+      padding: AppEdgeInsets.all16,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Row(
             children: [
               Expanded(
-                child: _buildCompactColumn(
-                  theme: theme,
-                  colors: colors,
-                  icon: LucideIcons.layers,
-                  iconColor: colors.info,
-                  value: '${GrammarConstants.totalUnits}',
-                  label: l10n.grammarMetricTotalUnits,
-                ),
-              ),
-              _buildDivider(theme),
-              Expanded(
-                child: _buildCompactColumn(
-                  theme: theme,
-                  colors: colors,
-                  icon: LucideIcons.circleCheck,
-                  iconColor: colors.success,
-                  value: '$totalCompleted / ${GrammarConstants.totalExercises}',
-                  label: l10n.grammarMetricCompletedExercises,
-                ),
-              ),
-              _buildDivider(theme),
-              Expanded(
-                child: GestureDetector(
-                  behavior: HitTestBehavior.opaque,
-                  onTap: totalGhosts > 0
-                      ? () => context.push(
-                          AppRoutes.grammarPractice(
-                            'ghost_review',
-                            mode: GrammarPracticeMode.ghost.value,
-                          ),
-                        )
-                      : null,
-                  child: _buildCompactColumn(
-                    theme: theme,
-                    colors: colors,
-                    icon: LucideIcons.shieldAlert,
-                    iconColor: (totalGhosts > 0 || totalDues > 0)
-                        ? colors.error
-                        : colors.success,
-                    value: '$totalDues / $totalGhosts',
-                    label: l10n.grammarMetricDueGhosts,
-                    isAlert: totalGhosts > 0 || totalDues > 0,
+                child: Text(
+                  l10n.grammarMasteredProgressLabel(totalCompleted, denominator),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: context.textStyles.nav.copyWith(
+                    color: theme.colorScheme.mutedForeground,
+                    fontWeight: FontWeight.w500,
+                    fontFeatures: const [FontFeature.tabularFigures()],
                   ),
+                ),
+              ),
+              AppGaps.h8,
+              Text(
+                percentText,
+                style: context.textStyles.navBold.copyWith(
+                  color: theme.colorScheme.foreground,
+                  fontFeatures: const [FontFeature.tabularFigures()],
                 ),
               ),
             ],
           ),
-        ),
-      );
-    }
-
-    return Row(
-      children: [
-        Expanded(
-          child: GrammarMetricCard(
-            label: l10n.grammarMetricTotalUnits,
-            value: l10n.grammarUnitsCount(GrammarConstants.totalUnits),
-            icon: LucideIcons.layers,
-            color: colors.info,
-            isCompact: isCompact,
-          ),
-        ),
-        AppGaps.h12,
-        Expanded(
-          child: GrammarMetricCard(
-            label: l10n.grammarMetricCompletedExercises,
-            value: '$totalCompleted / ${GrammarConstants.totalExercises}',
-            icon: LucideIcons.circleCheck,
-            color: colors.success,
-            isCompact: isCompact,
-          ),
-        ),
-        AppGaps.h12,
-        Expanded(
-          child: GrammarMetricCard(
-            label: l10n.grammarMetricDueGhosts,
-            value: '$totalDues / $totalGhosts',
-            icon: LucideIcons.shieldAlert,
-            color: (totalGhosts > 0 || totalDues > 0)
-                ? colors.error
-                : colors.success,
-            isCompact: isCompact,
-            onTap: totalGhosts > 0
-                ? () => context.push(
-                    AppRoutes.grammarPractice(
-                      'ghost_review',
-                      mode: GrammarPracticeMode.ghost.value,
-                    ),
-                  )
-                : null,
-          ),
-        ),
-      ],
+          AppGaps.v8,
+          FlankiProgressBar(value: progressRatio),
+        ],
+      ),
     );
-  }
 
-  Widget _buildDivider(ThemeData theme) {
-    return Container(
-      width: AppDimensions.hairline,
-      height: AppDimensions.statDividerHeight,
-      margin: AppEdgeInsets.h4,
-      color: theme.colorScheme.border.withValues(alpha: 0.6),
+    final calloutPane = _buildCalloutPane(
+      context,
+      theme,
+      colors,
+      l10n,
+      hasIssues: hasIssues,
     );
-  }
 
-  Widget _buildCompactColumn({
-    required ThemeData theme,
-    required AppColorsExtension colors,
-    required IconData icon,
-    required m.Color iconColor,
-    required String value,
-    required String label,
-    bool isAlert = false,
-  }) {
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      crossAxisAlignment: CrossAxisAlignment.center,
-      children: [
-        Row(
-          mainAxisSize: MainAxisSize.min,
-          mainAxisAlignment: MainAxisAlignment.center,
+    if (isCompact) {
+      return FlankiHairlineCard(
+        padding: AppEdgeInsets.zero,
+        clipAntiAlias: true,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Icon(icon, size: AppIconSize.statIcon, color: iconColor),
-            AppGaps.h4,
-            Flexible(
-              child: Text(
-                value,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: TextStyle(
-                  fontSize: AppTypography.navPlus,
-                  fontWeight: FontWeight.bold,
-                  letterSpacing: -0.2,
-                  color: isAlert ? colors.error : theme.colorScheme.foreground,
-                ),
-              ),
-            ),
+            progressPane,
+            const Divider(height: AppDimensions.hairline),
+            calloutPane,
           ],
         ),
-        AppGaps.v2,
-        Text(
-          label,
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-          textAlign: TextAlign.center,
-          style: TextStyle(
-            fontSize: AppTypography.caption,
-            color: theme.colorScheme.mutedForeground,
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-class GrammarMetricCard extends StatelessWidget {
-  final String label;
-  final String value;
-  final IconData icon;
-  final m.Color color;
-  final bool isCompact;
-  final VoidCallback? onTap;
-
-  const GrammarMetricCard({
-    super.key,
-    required this.label,
-    required this.value,
-    required this.icon,
-    required this.color,
-    this.isCompact = false,
-    this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    final cardWidget = isCompact
-        ? Card(
-            child: Padding(
-              padding: const EdgeInsets.symmetric(
-                horizontal: AppSpacing.sm,
-                vertical: AppSpacing.md,
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Container(
-                    padding: AppEdgeInsets.all8,
-                    decoration: BoxDecoration(
-                      color: color.withValues(alpha: 0.12),
-                      borderRadius: AppRadius.borderSm,
-                    ),
-                    child: Icon(icon, size: AppIconSize.sm, color: color),
-                  ),
-                  AppGaps.v8,
-                  Text(
-                    value,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: theme.typography.small.copyWith(
-                      fontWeight: FontWeight.bold,
-                    ),
-                  ),
-                  AppGaps.v2,
-                  Text(
-                    label,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: theme.typography.xSmall.copyWith(
-                      fontSize: AppTypography.caption,
-                      color: theme.colorScheme.mutedForeground,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          )
-        : Card(
-            child: Padding(
-              padding: AppEdgeInsets.h16v12,
-              child: Row(
-                children: [
-                  Container(
-                    padding: AppEdgeInsets.all8,
-                    decoration: BoxDecoration(
-                      color: color.withValues(alpha: 0.12),
-                      borderRadius: AppRadius.borderMd,
-                    ),
-                    child: Icon(icon, size: AppIconSize.md, color: color),
-                  ),
-                  AppGaps.h12,
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          value,
-                          style: theme.typography.base.copyWith(
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                        Text(
-                          label,
-                          style: theme.typography.xSmall.copyWith(
-                            color: theme.colorScheme.mutedForeground,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          );
-
-    if (onTap != null) {
-      return MouseRegion(
-        cursor: SystemMouseCursors.click,
-        child: GestureDetector(
-          onTap: onTap,
-          behavior: HitTestBehavior.opaque,
-          child: cardWidget,
-        ),
       );
     }
 
-    return cardWidget;
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.zero,
+      clipAntiAlias: true,
+      child: IntrinsicHeight(
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Expanded(flex: 7, child: progressPane),
+            const VerticalDivider(width: AppDimensions.hairline),
+            Expanded(flex: 5, child: calloutPane),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildCalloutPane(
+    BuildContext context,
+    ThemeData theme,
+    AppColorsExtension colors,
+    AppLocalizations l10n, {
+    required bool hasIssues,
+  }) {
+    final canReviewGhosts = totalGhosts > 0;
+    final bgColor = hasIssues ? colors.ratingAgainSoft : colors.surfaceSubtle;
+    final accentColor = hasIssues ? colors.ratingAgainInk : colors.ratingEasyInk;
+    final labelText = hasIssues
+        ? l10n.grammarGhostsAndDueSummary(totalGhosts, totalDues)
+        : l10n.grammarNoMistakesSummary;
+
+    final content = Container(
+      color: bgColor,
+      padding: AppEdgeInsets.h16v12,
+      child: Row(
+        children: [
+          Icon(
+            hasIssues ? LucideIcons.rotateCcw : LucideIcons.circleCheck,
+            size: AppIconSize.smPlus,
+            color: accentColor,
+          ),
+          AppGaps.h8,
+          Expanded(
+            child: Text(
+              labelText,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: context.textStyles.nav.copyWith(
+                fontWeight: FontWeight.w600,
+                color: hasIssues
+                    ? colors.ratingAgainInk
+                    : theme.colorScheme.foreground,
+                fontFeatures: const [FontFeature.tabularFigures()],
+              ),
+            ),
+          ),
+          if (canReviewGhosts) ...[
+            AppGaps.h8,
+            Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  l10n.grammarReviewMistakesAction,
+                  style: context.textStyles.navBold.copyWith(
+                    color: colors.ratingAgainInk,
+                  ),
+                ),
+                AppGaps.h4,
+                Icon(
+                  LucideIcons.chevronRight,
+                  size: AppIconSize.sm,
+                  color: colors.ratingAgainInk,
+                ),
+              ],
+            ),
+          ],
+        ],
+      ),
+    );
+
+    if (!canReviewGhosts) return content;
+
+    return MouseRegion(
+      cursor: SystemMouseCursors.click,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: () => context.push(
+          AppRoutes.grammarPractice(
+            'ghost_review',
+            mode: GrammarPracticeMode.ghost.value,
+          ),
+        ),
+        child: content,
+      ),
+    );
   }
 }

@@ -1,33 +1,41 @@
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_filter_chip.dart';
 import '../../models/grammar_models.dart';
 
 class GrammarLevelFilters extends StatelessWidget {
   final ValueNotifier<GrammarLevel?> selectedLevel;
   final bool isMobile;
   final double horizontalPadding;
+  final int? totalCount;
+  final Map<GrammarLevel, int> levelCounts;
 
   const GrammarLevelFilters({
     super.key,
     required this.selectedLevel,
     required this.isMobile,
     this.horizontalPadding = AppSpacing.pageMobile,
+    this.totalCount,
+    this.levelCounts = const {},
   });
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
+    final allCount = totalCount ?? GrammarConstants.totalUnits;
 
     final chips = [
-      GrammarFilterChip(
-        label: l10n.grammarFilterAll(GrammarConstants.totalUnits),
+      FlankiFilterChip(
+        label: l10n.filterAll,
+        count: allCount,
         isSelected: selectedLevel.value == null,
         onTap: () => selectedLevel.value = null,
       ),
       ...GrammarLevel.values.map((lvl) {
-        return GrammarFilterChip(
+        return FlankiFilterChip(
           label: lvl.getLocalizedName(l10n),
+          count: levelCounts[lvl],
           isSelected: selectedLevel.value == lvl,
           onTap: () => selectedLevel.value = lvl,
         );
@@ -53,52 +61,6 @@ class GrammarLevelFilters extends StatelessWidget {
       spacing: AppSpacing.sm,
       runSpacing: AppSpacing.sm,
       children: chips,
-    );
-  }
-}
-
-class GrammarFilterChip extends StatelessWidget {
-  final String label;
-  final bool isSelected;
-  final VoidCallback onTap;
-
-  const GrammarFilterChip({
-    super.key,
-    required this.label,
-    required this.isSelected,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    return GestureDetector(
-      onTap: onTap,
-      child: AnimatedContainer(
-        duration: AppDurations.short,
-        padding: AppEdgeInsets.h12v6,
-        decoration: BoxDecoration(
-          color: isSelected
-              ? theme.colorScheme.primary
-              : theme.colorScheme.muted.withValues(alpha: 0.5),
-          borderRadius: AppRadius.borderFull,
-          border: Border.all(
-            color: isSelected
-                ? theme.colorScheme.primary
-                : theme.colorScheme.border,
-          ),
-        ),
-        child: Text(
-          label,
-          style: TextStyle(
-            fontSize: AppTypography.xSmall,
-            fontWeight: isSelected ? FontWeight.bold : FontWeight.w500,
-            color: isSelected
-                ? theme.colorScheme.primaryForeground
-                : theme.colorScheme.foreground,
-          ),
-        ),
-      ),
     );
   }
 }
