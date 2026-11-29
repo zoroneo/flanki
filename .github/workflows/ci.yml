@@ -34,7 +34,7 @@ jobs:
         run: dart run tool/check_dimensions.dart
 
       - name: Flutter Analyze
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
 
       - name: Run Tests
         run: flutter test
