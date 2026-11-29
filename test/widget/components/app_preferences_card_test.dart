@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:flanki/core/localization/locale_notifier.dart';
 import 'package:flanki/core/localization/shadcn_localizations_vi.dart';
 import 'package:flanki/core/theme/theme_notifier.dart';
+import 'package:flanki/core/widgets/flanki_segmented_control.dart';
 import 'package:flanki/features/settings/ui/widgets/app_preferences_card.dart';
 import 'package:flanki/features/settings/ui/widgets/settings_info_rows.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
@@ -73,25 +74,18 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      final buttons = tester
-          .widgetList<LanguageOptionButton>(find.byType(LanguageOptionButton))
-          .toList();
+      expect(
+        find.byType(FlankiSegmentedControl<String>),
+        findsOneWidget,
+      );
+      expect(
+        find.byType(FlankiSegmentedControl<ThemeMode>),
+        findsOneWidget,
+      );
 
-      expect(buttons.length, 6); // 3 language buttons + 3 theme buttons
-
-      // Check Appearance / Theme buttons (last 3 buttons)
-      final themeButtonFinders = find
-          .byType(LanguageOptionButton)
-          .evaluate()
-          .skip(3)
-          .map((element) => find.byWidget(element.widget))
-          .toList();
-
-      expect(themeButtonFinders.length, 3);
-
-      final height1 = tester.getSize(themeButtonFinders[0]).height;
-      final height2 = tester.getSize(themeButtonFinders[1]).height;
-      final height3 = tester.getSize(themeButtonFinders[2]).height;
+      final height1 = tester.getSize(find.text('Light')).height;
+      final height2 = tester.getSize(find.text('Dark')).height;
+      final height3 = tester.getSize(find.text('System').last).height;
 
       expect(height1, equals(height2));
       expect(height2, equals(height3));
@@ -111,18 +105,9 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      final languageButtonFinders = find
-          .byType(LanguageOptionButton)
-          .evaluate()
-          .take(3)
-          .map((element) => find.byWidget(element.widget))
-          .toList();
-
-      expect(languageButtonFinders.length, 3);
-
-      final height1 = tester.getSize(languageButtonFinders[0]).height;
-      final height2 = tester.getSize(languageButtonFinders[1]).height;
-      final height3 = tester.getSize(languageButtonFinders[2]).height;
+      final height1 = tester.getSize(find.text('Tiếng Việt')).height;
+      final height2 = tester.getSize(find.text('English')).height;
+      final height3 = tester.getSize(find.text('Hệ thống').first).height;
 
       expect(height1, equals(height2));
       expect(height2, equals(height3));

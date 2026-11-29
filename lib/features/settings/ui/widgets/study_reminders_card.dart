@@ -1,15 +1,20 @@
 import 'dart:io';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/services/desktop_window_service.dart';
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_segmented_control.dart';
+import '../../../../router/app_router.dart';
 import '../../providers/settings_notifier.dart';
-import 'settings_info_rows.dart';
 
 class StudyRemindersCard extends ConsumerWidget {
-  const StudyRemindersCard({super.key});
+  final bool showStatsEntry;
+
+  const StudyRemindersCard({super.key, this.showStatsEntry = false});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -20,112 +25,165 @@ class StudyRemindersCard extends ConsumerWidget {
     );
     final studySettingsNotifier = ref.read(studySettingsProvider.notifier);
 
-    return Card(
-      padding: AppEdgeInsets.all16,
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.zero,
+      clipAntiAlias: true,
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          _buildDailyReminderToggle(
-            theme,
-            l10n,
-            reminderEnabled,
-            studySettingsNotifier,
-          ),
-          if (reminderEnabled) ...[
-            AppGaps.v16,
-            Consumer(
-              builder: (context, ref, _) {
-                final (hour, min) = ref.watch(
-                  studySettingsProvider.select(
-                    (s) => (s.reminderHour, s.reminderMinute),
-                  ),
-                );
-                return _buildReminderTimes(
-                  theme,
-                  l10n,
-                  hour,
-                  min,
-                  studySettingsNotifier,
-                );
-              },
-            ),
-            AppGaps.v16,
-            const Divider(),
-            AppGaps.v12,
-            Consumer(
-              builder: (context, ref, _) {
-                final streakSaverEnabled = ref.watch(
-                  studySettingsProvider.select((s) => s.streakSaverEnabled),
-                );
-                return _buildStreakSaverToggle(
-                  context,
-                  theme,
-                  l10n,
-                  streakSaverEnabled,
-                  studySettingsNotifier,
-                );
-              },
-            ),
-            if (DesktopWindowService.isDesktop) ...[
-              AppGaps.v16,
-              const Divider(),
-              AppGaps.v12,
-              Consumer(
-                builder: (context, ref, _) {
-                  final minimizeToTray = ref.watch(
-                    studySettingsProvider.select(
-                      (s) => s.minimizeToTrayOnClose,
-                    ),
-                  );
-                  return _buildMinimizeToTrayToggle(
-                    theme,
-                    l10n,
-                    minimizeToTray,
-                    studySettingsNotifier,
-                  );
-                },
-              ),
-              AppGaps.v16,
-              const Divider(),
-              AppGaps.v12,
-              Consumer(
-                builder: (context, ref, _) {
-                  final launchAtStartup = ref.watch(
-                    studySettingsProvider.select((s) => s.launchAtStartup),
-                  );
-                  return _buildLaunchAtStartupToggle(
-                    theme,
-                    l10n,
-                    launchAtStartup,
-                    studySettingsNotifier,
-                  );
-                },
-              ),
-              AppGaps.v16,
-              const Divider(),
-              AppGaps.v12,
-              StatefulBuilder(
-                builder: (context, setState) {
-                  final globalHotkey =
-                      DesktopWindowService.instance.globalHotkeyEnabled;
-                  return _buildGlobalHotkeyToggle(theme, l10n, globalHotkey, (
-                    val,
-                  ) async {
-                    await studySettingsNotifier.toggleGlobalHotkey(val);
-                    setState(() {});
-                  });
-                },
-              ),
-            ],
+          if (showStatsEntry) ...[
+            _buildStatsEntryRow(context, theme, l10n),
+            const Divider(height: AppDimensions.hairline),
           ],
+          Padding(
+            padding: AppEdgeInsets.all16,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                _buildDailyReminderToggle(
+                  context,
+                  l10n,
+                  reminderEnabled,
+                  studySettingsNotifier,
+                ),
+                if (reminderEnabled) ...[
+                  AppGaps.v16,
+                  Consumer(
+                    builder: (context, ref, _) {
+                      final (hour, min) = ref.watch(
+                        studySettingsProvider.select(
+                          (s) => (s.reminderHour, s.reminderMinute),
+                        ),
+                      );
+                      return _buildReminderTimes(
+                        context,
+                        l10n,
+                        hour,
+                        min,
+                        studySettingsNotifier,
+                      );
+                    },
+                  ),
+                  AppGaps.v16,
+                  const Divider(height: AppDimensions.hairline),
+                  AppGaps.v12,
+                  Consumer(
+                    builder: (context, ref, _) {
+                      final streakSaverEnabled = ref.watch(
+                        studySettingsProvider.select(
+                          (s) => s.streakSaverEnabled,
+                        ),
+                      );
+                      return _buildStreakSaverToggle(
+                        context,
+                        l10n,
+                        streakSaverEnabled,
+                        studySettingsNotifier,
+                      );
+                    },
+                  ),
+                  if (DesktopWindowService.isDesktop) ...[
+                    AppGaps.v16,
+                    const Divider(height: AppDimensions.hairline),
+                    AppGaps.v12,
+                    Consumer(
+                      builder: (context, ref, _) {
+                        final minimizeToTray = ref.watch(
+                          studySettingsProvider.select(
+                            (s) => s.minimizeToTrayOnClose,
+                          ),
+                        );
+                        return _buildMinimizeToTrayToggle(
+                          context,
+                          l10n,
+                          minimizeToTray,
+                          studySettingsNotifier,
+                        );
+                      },
+                    ),
+                    AppGaps.v16,
+                    const Divider(height: AppDimensions.hairline),
+                    AppGaps.v12,
+                    Consumer(
+                      builder: (context, ref, _) {
+                        final launchAtStartup = ref.watch(
+                          studySettingsProvider.select(
+                            (s) => s.launchAtStartup,
+                          ),
+                        );
+                        return _buildLaunchAtStartupToggle(
+                          context,
+                          l10n,
+                          launchAtStartup,
+                          studySettingsNotifier,
+                        );
+                      },
+                    ),
+                    AppGaps.v16,
+                    const Divider(height: AppDimensions.hairline),
+                    AppGaps.v12,
+                    StatefulBuilder(
+                      builder: (context, setState) {
+                        final globalHotkey =
+                            DesktopWindowService.instance.globalHotkeyEnabled;
+                        return _buildGlobalHotkeyToggle(
+                          context,
+                          globalHotkey,
+                          (val) async {
+                            await studySettingsNotifier.toggleGlobalHotkey(val);
+                            setState(() {});
+                          },
+                        );
+                      },
+                    ),
+                  ],
+                ],
+              ],
+            ),
+          ),
         ],
       ),
     );
   }
 
-  Widget _buildDailyReminderToggle(
+  Widget _buildStatsEntryRow(
+    BuildContext context,
     ThemeData theme,
-    dynamic l10n,
+    AppLocalizations l10n,
+  ) {
+    return MouseRegion(
+      cursor: SystemMouseCursors.click,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: () => context.push(AppRoutes.stats),
+        child: Padding(
+          padding: AppEdgeInsets.h16v12,
+          child: Row(
+            children: [
+              Expanded(
+                child: Text(
+                  l10n.navStats,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: context.textStyles.smallSemiBold,
+                ),
+              ),
+              AppGaps.h8,
+              Icon(
+                LucideIcons.chevronRight,
+                size: AppIconSize.smPlus,
+                color: theme.colorScheme.mutedForeground,
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildDailyReminderToggle(
+    BuildContext context,
+    AppLocalizations l10n,
     bool reminderEnabled,
     StudySettingsNotifier studySettingsNotifier,
   ) {
@@ -138,14 +196,12 @@ class StudyRemindersCard extends ConsumerWidget {
             children: [
               Text(
                 l10n.settingsDailyReminder,
-                style: theme.typography.semiBold,
+                style: context.textStyles.smallSemiBold,
               ),
               AppGaps.v2,
               Text(
                 l10n.settingsDailyReminderSubtitle,
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                ),
+                style: context.textStyles.xSmallMuted,
               ),
             ],
           ),
@@ -160,50 +216,34 @@ class StudyRemindersCard extends ConsumerWidget {
   }
 
   Widget _buildReminderTimes(
-    ThemeData theme,
-    dynamic l10n,
+    BuildContext context,
+    AppLocalizations l10n,
     int selectedHour,
     int selectedMin,
     StudySettingsNotifier studySettingsNotifier,
   ) {
+    final activeHour = const [19, 20, 21, 22].contains(selectedHour)
+        ? selectedHour
+        : 20;
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
           l10n.settingsReminderTime,
-          style: theme.typography.small.copyWith(fontWeight: FontWeight.w600),
+          style: context.textStyles.smallSemiBold,
         ),
         AppGaps.v8,
-        IntrinsicHeight(
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children:
-                [
-                  [19, 0],
-                  [20, 0],
-                  [21, 0],
-                  [22, 0],
-                ].map((time) {
-                  final hour = time[0];
-                  final min = time[1];
-                  final label =
-                      '${hour.toString().padLeft(2, '0')}:${min.toString().padLeft(2, '0')}';
-                  final isSelected = selectedHour == hour && selectedMin == min;
-                  return Expanded(
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: AppSpacing.xxs,
-                      ),
-                      child: LanguageOptionButton(
-                        label: label,
-                        isSelected: isSelected,
-                        onTap: () =>
-                            studySettingsNotifier.setReminderTime(hour, min),
-                      ),
-                    ),
-                  );
-                }).toList(),
-          ),
+        FlankiSegmentedControl<int>(
+          currentValue: activeHour,
+          useBrandFillForSelected: true,
+          options: const [
+            (value: 19, label: '19:00'),
+            (value: 20, label: '20:00'),
+            (value: 21, label: '21:00'),
+            (value: 22, label: '22:00'),
+          ],
+          onChanged: (hour) => studySettingsNotifier.setReminderTime(hour, 0),
         ),
       ],
     );
@@ -211,8 +251,7 @@ class StudyRemindersCard extends ConsumerWidget {
 
   Widget _buildStreakSaverToggle(
     BuildContext context,
-    ThemeData theme,
-    dynamic l10n,
+    AppLocalizations l10n,
     bool streakSaverEnabled,
     StudySettingsNotifier studySettingsNotifier,
   ) {
@@ -225,15 +264,22 @@ class StudyRemindersCard extends ConsumerWidget {
             children: [
               Row(
                 children: [
-                  Text(l10n.settingsStreakSaver),
-                  AppGaps.h8,
-                  Text('(22:30)', style: context.textStyles.xSmallMedium),
+                  Flexible(
+                    child: Text(
+                      l10n.settingsStreakSaver,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: context.textStyles.smallSemiBold,
+                    ),
+                  ),
+                  AppGaps.h6,
+                  Text('(22:30)', style: context.textStyles.xSmallMuted),
                 ],
               ),
               AppGaps.v2,
               Text(
                 l10n.settingsStreakSaverSubtitle,
-                style: context.textStyles.subMuted,
+                style: context.textStyles.xSmallMuted,
               ),
             ],
           ),
@@ -248,8 +294,8 @@ class StudyRemindersCard extends ConsumerWidget {
   }
 
   Widget _buildMinimizeToTrayToggle(
-    ThemeData theme,
-    dynamic l10n,
+    BuildContext context,
+    AppLocalizations l10n,
     bool minimizeToTray,
     StudySettingsNotifier studySettingsNotifier,
   ) {
@@ -262,14 +308,12 @@ class StudyRemindersCard extends ConsumerWidget {
             children: [
               Text(
                 l10n.settingsMinimizeToTray,
-                style: theme.typography.semiBold,
+                style: context.textStyles.smallSemiBold,
               ),
               AppGaps.v2,
               Text(
                 l10n.settingsMinimizeToTraySubtitle,
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                ),
+                style: context.textStyles.xSmallMuted,
               ),
             ],
           ),
@@ -284,8 +328,8 @@ class StudyRemindersCard extends ConsumerWidget {
   }
 
   Widget _buildLaunchAtStartupToggle(
-    ThemeData theme,
-    dynamic l10n,
+    BuildContext context,
+    AppLocalizations l10n,
     bool launchAtStartup,
     StudySettingsNotifier studySettingsNotifier,
   ) {
@@ -298,14 +342,12 @@ class StudyRemindersCard extends ConsumerWidget {
             children: [
               Text(
                 l10n.settingsLaunchAtStartup,
-                style: theme.typography.semiBold,
+                style: context.textStyles.smallSemiBold,
               ),
               AppGaps.v2,
               Text(
                 l10n.settingsLaunchAtStartupSubtitle,
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                ),
+                style: context.textStyles.xSmallMuted,
               ),
             ],
           ),
@@ -313,17 +355,14 @@ class StudyRemindersCard extends ConsumerWidget {
         AppGaps.h12,
         Switch(
           value: launchAtStartup,
-          onChanged: (val) {
-            studySettingsNotifier.toggleLaunchAtStartup(val);
-          },
+          onChanged: studySettingsNotifier.toggleLaunchAtStartup,
         ),
       ],
     );
   }
 
   Widget _buildGlobalHotkeyToggle(
-    ThemeData theme,
-    dynamic l10n,
+    BuildContext context,
     bool globalHotkeyEnabled,
     ValueChanged<bool> onChanged,
   ) {
@@ -339,14 +378,12 @@ class StudyRemindersCard extends ConsumerWidget {
             children: [
               Text(
                 'Phím tắt toàn cục ($shortcutText)',
-                style: theme.typography.semiBold,
+                style: context.textStyles.smallSemiBold,
               ),
               AppGaps.v2,
               Text(
                 'Bấm tổ hợp phím ở bất kỳ đâu để mở nhanh thẻ ôn tập.',
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                ),
+                style: context.textStyles.xSmallMuted,
               ),
             ],
           ),

@@ -4,7 +4,8 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 import '../../../../core/localization/locale_notifier.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/theme/theme_notifier.dart';
-import 'settings_info_rows.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_segmented_control.dart';
 
 class AppPreferencesCard extends ConsumerWidget {
   const AppPreferencesCard({super.key});
@@ -18,148 +19,94 @@ class AppPreferencesCard extends ConsumerWidget {
     final themeMode = ref.watch(themeNotifierProvider);
     final themeNotifier = ref.read(themeNotifierProvider.notifier);
 
-    final isVi = currentLocale?.languageCode == 'vi';
-    final isEn = currentLocale?.languageCode == 'en';
-    final isSystem = currentLocale == null;
+    final localeKey = currentLocale?.languageCode ?? 'system';
 
-    return Card(
-      padding: AppEdgeInsets.all16,
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.zero,
+      clipAntiAlias: true,
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          _buildLanguageHeader(theme, l10n),
-          AppGaps.v12,
-          _buildLanguageOptions(l10n, localeNotifier, isVi, isEn, isSystem),
-          AppGaps.v16,
-          const Divider(),
-          AppGaps.v16,
-          _buildAppearanceHeader(theme, l10n),
-          AppGaps.v12,
-          _buildThemeOptions(l10n, themeMode, themeNotifier),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildLanguageHeader(ThemeData theme, dynamic l10n) {
-    return Row(
-      children: [
-        const Icon(LucideIcons.languages, size: AppIconSize.md),
-        AppGaps.h12,
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(l10n.language, style: theme.typography.semiBold),
-              Text(
-                l10n.languageSubtitle,
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                ),
-              ),
-            ],
-          ),
-        ),
-      ],
-    );
-  }
-
-  Widget _buildLanguageOptions(
-    dynamic l10n,
-    LocaleNotifier localeNotifier,
-    bool isVi,
-    bool isEn,
-    bool isSystem,
-  ) {
-    return IntrinsicHeight(
-      child: Row(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Expanded(
-            child: LanguageOptionButton(
-              label: l10n.languageVietnamese,
-              isSelected: isVi,
-              onTap: () => localeNotifier.setLocale(const Locale('vi')),
-            ),
-          ),
-          AppGaps.h8,
-          Expanded(
-            child: LanguageOptionButton(
-              label: l10n.languageEnglish,
-              isSelected: isEn,
-              onTap: () => localeNotifier.setLocale(const Locale('en')),
-            ),
-          ),
-          AppGaps.h8,
-          Expanded(
-            child: LanguageOptionButton(
-              label: l10n.languageSystem,
-              isSelected: isSystem,
-              onTap: () => localeNotifier.setLocale(null),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildAppearanceHeader(ThemeData theme, dynamic l10n) {
-    return Row(
-      children: [
-        const Icon(LucideIcons.sunMoon, size: AppIconSize.md),
-        AppGaps.h12,
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(l10n.appearance, style: theme.typography.semiBold),
-              Text(
-                l10n.appearanceSubtitle,
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
+          Padding(
+            padding: AppEdgeInsets.all16,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                _buildRowHeader(
+                  context,
+                  theme,
+                  LucideIcons.languages,
+                  l10n.language,
+                  l10n.languageSubtitle,
                 ),
-              ),
-            ],
-          ),
-        ),
-      ],
-    );
-  }
-
-  Widget _buildThemeOptions(
-    dynamic l10n,
-    ThemeMode themeMode,
-    ThemeNotifier themeNotifier,
-  ) {
-    return IntrinsicHeight(
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Expanded(
-            child: LanguageOptionButton(
-              label: l10n.themeLight,
-              isSelected: themeMode == ThemeMode.light,
-              onTap: () => themeNotifier.setThemeMode(ThemeMode.light),
+                AppGaps.v12,
+                FlankiSegmentedControl<String>(
+                  currentValue: localeKey,
+                  useBrandFillForSelected: true,
+                  options: [
+                    (value: 'vi', label: l10n.languageVietnamese),
+                    (value: 'en', label: l10n.languageEnglish),
+                    (value: 'system', label: l10n.languageSystem),
+                  ],
+                  onChanged: (val) {
+                    if (val == 'vi') {
+                      localeNotifier.setLocale(const Locale('vi'));
+                    } else if (val == 'en') {
+                      localeNotifier.setLocale(const Locale('en'));
+                    } else {
+                      localeNotifier.setLocale(null);
+                    }
+                  },
+                ),
+              ],
             ),
           ),
-          AppGaps.h8,
-          Expanded(
-            child: LanguageOptionButton(
-              label: l10n.themeDark,
-              isSelected: themeMode == ThemeMode.dark,
-              onTap: () => themeNotifier.setThemeMode(ThemeMode.dark),
-            ),
-          ),
-          AppGaps.h8,
-          Expanded(
-            child: LanguageOptionButton(
-              label: l10n.themeSystem,
-              isSelected: themeMode == ThemeMode.system,
-              onTap: () => themeNotifier.setThemeMode(ThemeMode.system),
+          const Divider(height: AppDimensions.hairline),
+          Padding(
+            padding: AppEdgeInsets.all16,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                _buildRowHeader(
+                  context,
+                  theme,
+                  LucideIcons.sunMoon,
+                  l10n.appearance,
+                  l10n.appearanceSubtitle,
+                ),
+                AppGaps.v12,
+                FlankiSegmentedControl<ThemeMode>(
+                  currentValue: themeMode,
+                  useBrandFillForSelected: true,
+                  options: [
+                    (value: ThemeMode.light, label: l10n.themeLight),
+                    (value: ThemeMode.dark, label: l10n.themeDark),
+                    (value: ThemeMode.system, label: l10n.themeSystem),
+                  ],
+                  onChanged: themeNotifier.setThemeMode,
+                ),
+              ],
             ),
           ),
         ],
       ),
+    );
+  }
+
+  Widget _buildRowHeader(
+    BuildContext context,
+    ThemeData theme,
+    IconData icon,
+    String title,
+    String subtitle,
+  ) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(title, style: context.textStyles.smallSemiBold),
+        AppGaps.v2,
+        Text(subtitle, style: context.textStyles.xSmallMuted),
+      ],
     );
   }
 }

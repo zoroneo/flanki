@@ -75,24 +75,30 @@ class InfoRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     return Padding(
-      padding: const EdgeInsets.symmetric(vertical: AppSpacing.sm),
+      padding: AppEdgeInsets.h16v12,
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          Text(
-            label,
-            style: theme.typography.small.copyWith(
-              color: theme.colorScheme.mutedForeground,
+          Expanded(
+            child: Text(
+              label,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: context.textStyles.small.copyWith(
+                fontWeight: FontWeight.w500,
+              ),
             ),
           ),
           AppGaps.h12,
-          Expanded(
+          Flexible(
             child: Text(
               value,
               textAlign: TextAlign.end,
+              maxLines: 1,
               overflow: TextOverflow.ellipsis,
-              style: theme.typography.small.copyWith(
-                fontWeight: FontWeight.w600,
+              style: context.textStyles.nav.copyWith(
+                fontWeight: FontWeight.w500,
+                color: theme.colorScheme.mutedForeground,
               ),
             ),
           ),
@@ -125,42 +131,43 @@ class VersionInfoRow extends StatelessWidget {
     final isSupported = DesktopUpdateService.isSupported;
 
     return Padding(
-      padding: AppEdgeInsets.v6,
+      padding: AppEdgeInsets.h16v12,
       child: Row(
         children: [
           Expanded(
-            flex: 4,
             child: Text(
               label,
-              style: theme.typography.small.copyWith(
-                color: theme.colorScheme.mutedForeground,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: context.textStyles.small.copyWith(
+                fontWeight: FontWeight.w500,
               ),
             ),
           ),
           AppGaps.h8,
-          Expanded(
-            flex: 6,
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.end,
-              children: [
-                const FlankiAnimatedEmoji(
-                  emoji: AnimatedEmojis.rocket,
-                  size: 18.0,
-                  interactive: true,
+          Row(
+            mainAxisSize: MainAxisSize.min,
+            mainAxisAlignment: MainAxisAlignment.end,
+            children: [
+              const FlankiAnimatedEmoji(
+                emoji: AnimatedEmojis.rocket,
+                size: AppIconSize.sm,
+                interactive: true,
+              ),
+              AppGaps.h6,
+              Text(
+                version,
+                style: context.textStyles.nav.copyWith(
+                  fontWeight: FontWeight.w500,
+                  color: theme.colorScheme.mutedForeground,
+                  fontFeatures: const [FontFeature.tabularFigures()],
                 ),
-                AppGaps.h6,
-                Text(
-                  version,
-                  style: theme.typography.small.copyWith(
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
-                if (isSupported) ...[
-                  AppGaps.h8,
-                  _buildUpdateStatusWidget(theme, l10n),
-                ],
+              ),
+              if (isSupported) ...[
+                AppGaps.h8,
+                _buildUpdateStatusWidget(theme, l10n),
               ],
-            ),
+            ],
           ),
         ],
       ),
@@ -295,27 +302,33 @@ class ClickableInfoRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    return GestureDetector(
-      behavior: HitTestBehavior.opaque,
-      onTap: onTap,
-      child: Padding(
-        padding: const EdgeInsets.symmetric(vertical: AppSpacing.sm),
-        child: Row(
-          children: [
-            Expanded(
-              child: Text(
-                label,
-                style: theme.typography.small.copyWith(
-                  color: theme.colorScheme.mutedForeground,
+    return MouseRegion(
+      cursor: SystemMouseCursors.click,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: onTap,
+        child: Padding(
+          padding: AppEdgeInsets.h16v12,
+          child: Row(
+            children: [
+              Expanded(
+                child: Text(
+                  label,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: context.textStyles.small.copyWith(
+                    fontWeight: FontWeight.w500,
+                  ),
                 ),
               ),
-            ),
-            Icon(
-              LucideIcons.chevronRight,
-              size: AppIconSize.sm,
-              color: theme.colorScheme.mutedForeground,
-            ),
-          ],
+              AppGaps.h8,
+              Icon(
+                LucideIcons.chevronRight,
+                size: AppIconSize.smPlus,
+                color: theme.colorScheme.mutedForeground,
+              ),
+            ],
+          ),
         ),
       ),
     );

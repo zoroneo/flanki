@@ -2,16 +2,14 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
 
-/// Bọc một cụm cài đặt liên quan với tiêu đề trực quan, biểu tượng và khoảng cách chuẩn.
+/// Clean text-only Stitch section header + grouped children.
 class SettingsSection extends StatelessWidget {
-  final IconData icon;
   final String title;
   final String? subtitle;
   final List<Widget> children;
 
   const SettingsSection({
     super.key,
-    required this.icon,
     required this.title,
     this.subtitle,
     required this.children,
@@ -19,63 +17,33 @@ class SettingsSection extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisSize: MainAxisSize.min,
       children: [
-        // Section Header
         Padding(
           padding: const EdgeInsets.only(
             left: AppSpacing.xs,
             bottom: AppSpacing.sm,
           ),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.center,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Container(
-                padding: const EdgeInsets.all(AppSpacing.s6),
-                decoration: BoxDecoration(
-                  color: theme.colorScheme.muted.withValues(alpha: 0.5),
-                  borderRadius: AppRadius.borderSm,
-                ),
-                child: Icon(
-                  icon,
-                  size: AppIconSize.sm,
-                  color: theme.colorScheme.foreground,
+              Text(
+                title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: context.textStyles.smallBold.copyWith(
+                  letterSpacing: -0.2,
                 ),
               ),
-              AppGaps.h10,
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      title,
-                      style: theme.typography.small.copyWith(
-                        fontWeight: FontWeight.w600,
-                        color: theme.colorScheme.foreground,
-                        letterSpacing: -0.2,
-                      ),
-                    ),
-                    if (subtitle != null) ...[
-                      AppGaps.v2,
-                      Text(
-                        subtitle!,
-                        style: theme.typography.xSmall.copyWith(
-                          color: theme.colorScheme.mutedForeground,
-                        ),
-                      ),
-                    ],
-                  ],
-                ),
-              ),
+              if (subtitle != null) ...[
+                AppGaps.v2,
+                Text(subtitle!, style: context.textStyles.xSmallMuted),
+              ],
             ],
           ),
         ),
-
-        // Section Children
         ...children,
       ],
     );

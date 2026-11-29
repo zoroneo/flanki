@@ -1,10 +1,11 @@
 import 'package:responsive_builder/responsive_builder.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
+import '../../../core/config/app_config.dart';
 import '../../../core/theme/app_tokens.dart';
+import '../../../core/widgets/flanki_status_pill.dart';
 import 'widgets/about_info_card.dart';
 import 'widgets/account_sync_card.dart';
-import 'widgets/cloud_backup_card.dart';
 import 'widgets/app_preferences_card.dart';
 import 'widgets/settings_section.dart';
 import 'widgets/spaced_repetition_card.dart';
@@ -21,58 +22,79 @@ class SettingsScreen extends StatelessWidget {
       builder: (context, sizingInfo) {
         final isMobile = sizingInfo.deviceScreenType == DeviceScreenType.mobile;
         final theme = Theme.of(context);
+        final colors = context.colors;
         final horizontalPadding = isMobile
             ? AppSpacing.pageMobile
             : AppSpacing.pageDesktop;
 
-        // Semantic Group 1: Đồng bộ & Dữ liệu
-        final syncAndDataSection = SettingsSection(
-          icon: LucideIcons.cloud,
+        // 1. Đồng bộ & Sao lưu
+        final syncSection = SettingsSection(
           title: l10n.accountAndSync,
-          children: const [AccountSyncCard(), AppGaps.v16, CloudBackupCard()],
+          children: const [AccountSyncCard()],
         );
 
-        // Semantic Group 2: Thuật toán & Nhắc nhở
-        final learningSection = SettingsSection(
-          icon: LucideIcons.brain,
+        // 2. Thuật toán FSRS & Lịch học
+        final fsrsSection = SettingsSection(
           title: l10n.spacedRepetitionAlgorithm,
-          children: const [
-            SpacedRepetitionCard(),
-            AppGaps.v16,
-            StudyRemindersCard(),
-          ],
+          children: const [SpacedRepetitionCard()],
         );
 
-        // Semantic Group 3: Giao diện & Hệ thống
-        final preferencesSection = SettingsSection(
-          icon: LucideIcons.slidersHorizontal,
+        // 3. Thống kê & Nhắc nhở
+        final statsAndRemindersSection = SettingsSection(
+          title: l10n.settingsDailyReminder,
+          children: [StudyRemindersCard(showStatsEntry: isMobile)],
+        );
+
+        // 4. Giao diện & Hệ thống
+        final preferencesAndAboutSection = SettingsSection(
           title: l10n.appPreferences,
-          children: const [AppPreferencesCard()],
-        );
-
-        // Semantic Group 4: Thông tin ứng dụng & Bản quyền
-        final aboutSection = SettingsSection(
-          icon: LucideIcons.info,
-          title: l10n.aboutSection,
-          children: const [AboutInfoCard()],
+          children: const [
+            AppPreferencesCard(),
+            AppGaps.v16,
+            AboutInfoCard(),
+          ],
         );
 
         return Scaffold(
           headers: [
-            AppBar(
-              title: Text(
-                l10n.settingsTitle,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: (isMobile ? theme.typography.large : theme.typography.h4)
-                    .copyWith(fontWeight: FontWeight.w700),
+            Container(
+              decoration: BoxDecoration(
+                color: theme.colorScheme.background,
+                border: Border(
+                  bottom: BorderSide(
+                    color: colors.borderHairline,
+                    width: AppDimensions.hairline,
+                  ),
+                ),
+              ),
+              child: AppBar(
+                title: Text(
+                  l10n.navSettings,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style:
+                      (isMobile
+                              ? context.textStyles.largeBold
+                              : context.textStyles.h4)
+                          .copyWith(letterSpacing: -0.36),
+                ),
+                trailing: [
+                  FlankiStatusPill(
+                    label: 'v${AppConfig.version}',
+                    tone: FlankiPillTone.neutral,
+                    foregroundColor: theme.colorScheme.mutedForeground,
+                    padding: AppEdgeInsets.countBadge,
+                  ),
+                ],
               ),
             ),
           ],
           child: Align(
             alignment: Alignment.topCenter,
             child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 1000),
+              constraints: const BoxConstraints(
+                maxWidth: AppDimensions.wideContentMaxWidth - 160,
+              ),
               child: ListView(
                 padding: EdgeInsets.symmetric(
                   horizontal: horizontalPadding,
@@ -80,15 +102,14 @@ class SettingsScreen extends StatelessWidget {
                 ),
                 children: [
                   if (isMobile) ...[
-                    syncAndDataSection,
-                    AppGaps.v24,
-                    learningSection,
-                    AppGaps.v24,
-                    preferencesSection,
-                    AppGaps.v24,
-                    aboutSection,
+                    syncSection,
+                    AppGaps.v20,
+                    fsrsSection,
+                    AppGaps.v20,
+                    statsAndRemindersSection,
+                    AppGaps.v20,
+                    preferencesAndAboutSection,
                   ] else ...[
-                    // Responsive Desktop / Tablet: 2-Column Balanced Grid
                     Row(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
@@ -96,9 +117,9 @@ class SettingsScreen extends StatelessWidget {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.stretch,
                             children: [
-                              syncAndDataSection,
+                              syncSection,
                               AppGaps.v24,
-                              preferencesSection,
+                              preferencesAndAboutSection,
                             ],
                           ),
                         ),
@@ -107,16 +128,20 @@ class SettingsScreen extends StatelessWidget {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.stretch,
                             children: [
-                              learningSection,
+                              fsrsSection,
                               AppGaps.v24,
-                              aboutSection,
+                              statsAndRemindersSection,
                             ],
                           ),
                         ),
                       ],
                     ),
                   ],
-                  SizedBox(height: isMobile ? 110 : 40),
+                  SizedBox(
+                    height: isMobile
+                        ? AppDimensions.bottomNavClearance
+                        : AppSpacing.xxxl,
+                  ),
                 ],
               ),
             ),

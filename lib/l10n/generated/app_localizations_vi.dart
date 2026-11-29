@@ -108,7 +108,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get settingsTitle => 'Cài đặt & cấu hình';
 
   @override
-  String get accountAndSync => 'TÀI KHOẢN & ĐỒNG BỘ';
+  String get accountAndSync => 'Đồng bộ & Sao lưu';
 
   @override
   String get loginToSyncHint =>
@@ -133,7 +133,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Đồng bộ 2 chiều thẻ flashcard và tiến độ học tập với máy chủ Anki.';
 
   @override
-  String get appPreferences => 'TÙY CHỌN ỨNG DỤNG';
+  String get appPreferences => 'Giao diện & Hệ thống';
 
   @override
   String get language => 'Ngôn ngữ';
@@ -166,7 +166,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get themeSystem => 'Hệ thống';
 
   @override
-  String get spacedRepetitionAlgorithm => 'THUẬT TOÁN HỌC TẬP';
+  String get spacedRepetitionAlgorithm => 'Thuật toán FSRS & Lịch học';
 
   @override
   String get enableFsrs => 'Kích hoạt FSRS v5';
