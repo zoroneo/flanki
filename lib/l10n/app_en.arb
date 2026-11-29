@@ -1051,6 +1051,7 @@
   "retakeExam": "Retake Exam",
   "questionDetails": "Question & Answer Details",
   "correctBadge": "Correct",
+  "incorrectBadge": "Incorrect",
   "explanationPrefix": "Explanation: {exp}",
   "@explanationPrefix": {
     "placeholders": {
@@ -1742,5 +1743,75 @@
     "placeholders": {
       "count": { "type": "int" }
     }
-  }
+  },
+  "statsPeriodModalTitle": "Time range",
+  "statsPeriod7Days": "Last 7 days",
+  "statsPeriod30Days": "Last 30 days",
+  "statsPeriod90Days": "Last 90 days",
+  "statsPeriodAll": "All time",
+  "statsRetentionFsrsLabel": "Retention rate (FSRS)",
+  "statsStudyMinutes": "{minutes} min",
+  "@statsStudyMinutes": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "statsDeltaPositive": "+{delta} vs yesterday",
+  "@statsDeltaPositive": {
+    "placeholders": {
+      "delta": { "type": "int" }
+    }
+  },
+  "statsDeltaNegative": "{delta} vs yesterday",
+  "@statsDeltaNegative": {
+    "placeholders": {
+      "delta": { "type": "int" }
+    }
+  },
+  "statsAvgSecondsPerCard": "Avg {seconds}s / card",
+  "@statsAvgSecondsPerCard": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "statsStreakTitle": "Current streak",
+  "statsTotalReviewsInPeriod": "{count} reviews in period",
+  "@statsTotalReviewsInPeriod": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "statsCardMaturityTitle": "Card maturity",
+  "statsMatureDetailLabel": "Mature (21+ days)",
+  "statsNewCardsLabel": "New cards",
+  "statsCountWithPercent": "{count} · {percent}%",
+  "@statsCountWithPercent": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "percent": { "type": "int" }
+    }
+  },
+  "examFilterAll": "All",
+  "examFilterWrong": "Incorrect",
+  "examFilterCorrect": "Correct",
+  "examFilterUnanswered": "Unanswered",
+  "examAllSections": "All sections",
+  "examAccuracyStat": "Accuracy",
+  "examSectionBreakdown": "Section breakdown",
+  "examAnsweredProgress": "{answered}/{total} answered",
+  "@examAnsweredProgress": {
+    "placeholders": {
+      "answered": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "examReplayAudio": "Replay audio",
+  "examUserPickLabel": "Your answer",
+  "examCorrectAnswerLabel": "Correct answer",
+  "examFilterEmpty": "No questions match this filter.",
+  "examPaletteLegendCurrent": "Current",
+  "examPaletteLegendAnswered": "Answered",
+  "examPaletteLegendFlagged": "Saved",
+  "examShowPassage": "Show passage",
+  "examHidePassage": "Hide passage"
 }

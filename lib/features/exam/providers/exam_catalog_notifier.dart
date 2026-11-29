@@ -46,6 +46,13 @@ class ExamCatalogNotifier extends Notifier<ExamCatalogState> {
         latestScores: latestScores,
         unresolvedWrongCount: unresolvedCount,
       );
+
+      // Sync latest catalog from cloud in background (falls back to local if offline)
+      final onlinePapers = await _repository.refreshOnlineCatalog(
+        category: state.selectedCategory,
+        level: state.selectedLevel,
+      );
+      state = state.copyWith(papers: onlinePapers);
     } catch (e) {
       state = state.copyWith(isLoading: false, error: e.toString());
     }

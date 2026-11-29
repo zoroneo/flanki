@@ -356,10 +356,6 @@ void main() {
         AppConfig.desktopIconDefault,
         equals(Assets.icons.appIconPng.path),
       );
-      expect(
-        AppConfig.sampleMockExamAssetPath,
-        equals(Assets.data.exams.jlptN3Mock01),
-      );
       expect(Assets.data.grammar.values.length, equals(36));
       expect(Assets.icons.flanki.path, equals('assets/icons/flanki.png'));
     });

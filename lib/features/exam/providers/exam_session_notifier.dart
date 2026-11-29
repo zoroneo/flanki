@@ -108,14 +108,6 @@ class ExamSessionNotifier extends Notifier<ExamSessionState> {
     );
   }
 
-  Future<void> reloadQuestions() async {
-    if (state.paper == null) return;
-    final examId = state.paper!.id;
-    await _repository.seedSampleExams();
-    final questions = await _repository.getExamQuestions(examId);
-    state = state.copyWith(questions: questions);
-  }
-
   void _startTimer() {
     _timer?.cancel();
     _timer = Timer.periodic(AppConfig.examTimerTickInterval, (timer) {

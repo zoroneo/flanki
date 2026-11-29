@@ -1,10 +1,5 @@
-import 'dart:convert';
-import 'dart:io';
-
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../../core/config/app_config.dart';
 import '../../../core/database/database_service.dart';
 import '../../../core/sync/supabase_sync_engine.dart';
 import '../models/exam_models.dart';
@@ -27,16 +22,7 @@ class ExamRepository {
     ExamCategory? category,
     String? level,
   }) async {
-    final list = await dbService.getExamCatalog(
-      category: category,
-      level: level,
-    );
-    if (list.isEmpty) {
-      // Seed default sample exam if empty so offline experience works immediately
-      await seedSampleExams();
-      return dbService.getExamCatalog(category: category, level: level);
-    }
-    return list;
+    return dbService.getExamCatalog(category: category, level: level);
   }
 
   /// Refreshes exam catalog from cloud via Supabase.
@@ -68,13 +54,7 @@ class ExamRepository {
   }
 
   Future<List<ExamQuestionModel>> getExamQuestions(String examId) async {
-    final list = await dbService.getExamQuestions(examId);
-    if (list.isNotEmpty && list.any((q) => q.options.isEmpty)) {
-      // Re-seed to repair questions that were seeded with old json structure
-      await seedSampleExams();
-      return dbService.getExamQuestions(examId);
-    }
-    return list;
+    return dbService.getExamQuestions(examId);
   }
 
   Future<void> submitExam({
@@ -110,39 +90,5 @@ class ExamRepository {
     WrongQuestionStatus status,
   ) async {
     await dbService.updateWrongQuestionStatus(id, status);
-  }
-
-  /// Pre-populates sample test papers for immediate offline usability and verification.
-  Future<void> seedSampleExams({AssetBundle? bundle}) async {
-    final targetBundle = bundle ?? rootBundle;
-    try {
-      final jsonStr = await targetBundle.loadString(
-        AppConfig.sampleMockExamAssetPath,
-      );
-      final data = jsonDecode(jsonStr) as Map<String, dynamic>;
-      final details = ExamPaperDetailsDto.fromJson(data);
-
-      await dbService.saveExamPaperWithQuestions(
-        details.paper,
-        details.sections,
-        details.questions,
-      );
-    } catch (_) {
-      // In headless test environments where rootBundle is unavailable, load from file system directly
-      try {
-        final file = File(AppConfig.sampleMockExamAssetPath);
-        if (file.existsSync()) {
-          final jsonStr = await file.readAsString();
-          final data = jsonDecode(jsonStr) as Map<String, dynamic>;
-          final details = ExamPaperDetailsDto.fromJson(data);
-
-          await dbService.saveExamPaperWithQuestions(
-            details.paper,
-            details.sections,
-            details.questions,
-          );
-        }
-      } catch (_) {}
-    }
   }
 }

@@ -95,6 +95,7 @@ ExamQuestionModel _$ExamQuestionModelFromJson(Map<String, dynamic> json) =>
       questionText: json['question_text'] as String? ?? '',
       contextPassage: json['context_passage'] as String?,
       audioUrl: json['audio_url'] as String?,
+      imageUrl: json['image_url'] as String?,
       options: const ExamOptionsConverter().fromJson(
         _readOptions(json, 'options_json'),
       ),
@@ -112,6 +113,7 @@ Map<String, dynamic> _$ExamQuestionModelToJson(ExamQuestionModel instance) =>
       'question_text': instance.questionText,
       'context_passage': instance.contextPassage,
       'audio_url': instance.audioUrl,
+      'image_url': instance.imageUrl,
       'options_json': const ExamOptionsConverter().toJson(instance.options),
       'correct_answer': instance.correctAnswer,
       'explanation': instance.explanation,

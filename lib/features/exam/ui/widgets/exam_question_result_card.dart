@@ -1,28 +1,40 @@
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
 import '../../models/exam_models.dart';
+import 'exam_audio_player_bar.dart';
+import 'exam_media_widgets.dart';
 
-class ExamQuestionResultCard extends StatelessWidget {
+class ExamQuestionResultCard extends HookWidget {
   final ExamQuestionModel question;
   final String? userAnswer;
-  final dynamic l10n;
+  final AppLocalizations l10n;
+  final String? sectionTitle;
 
   const ExamQuestionResultCard({
     super.key,
     required this.question,
     required this.userAnswer,
     required this.l10n,
+    this.sectionTitle,
   });
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final showAudio = useState(false);
     final userAns = userAnswer;
+    final hasAnswered = userAns != null && userAns.trim().isNotEmpty;
     final isCorrect =
-        userAns != null &&
+        hasAnswered &&
         userAns.trim().toUpperCase() ==
             question.correctAnswer.trim().toUpperCase();
+
+    final hasAudio =
+        question.audioUrl != null && question.audioUrl!.isNotEmpty;
+    final userOptionText = _findOptionText(userAns);
+    final correctOptionText = _findOptionText(question.correctAnswer);
 
     return Padding(
       padding: const EdgeInsets.only(bottom: AppSpacing.smPlus),
@@ -34,136 +46,145 @@ class ExamQuestionResultCard extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text(
-                  l10n.questionNumberPrefix(question.questionNumber),
-                  style: theme.typography.small.copyWith(
-                    fontWeight: FontWeight.bold,
+                Expanded(
+                  child: Text(
+                    sectionTitle != null && sectionTitle!.isNotEmpty
+                        ? '${l10n.questionNumberPrefix(question.questionNumber)} · $sectionTitle'
+                        : l10n.questionNumberPrefix(question.questionNumber),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: theme.typography.xSmall.copyWith(
+                      fontWeight: FontWeight.w600,
+                      color: theme.colorScheme.mutedForeground,
+                    ),
                   ),
                 ),
-                if (isCorrect)
-                  Row(
-                    children: [
-                      const Icon(
-                        RadixIcons.checkCircled,
-                        size: AppIconSize.sm,
-                        color: AppColors.success,
-                      ),
-                      AppGaps.h4,
-                      Text(
-                        l10n.correctBadge,
-                        style: theme.typography.xSmall.copyWith(
-                          color: AppColors.success,
-                          fontWeight: FontWeight.bold,
+                AppGaps.h8,
+                if (hasAudio) ...[
+                  OutlineButton(
+                    size: ButtonSize.xSmall,
+                    density: ButtonDensity.compact,
+                    onPressed: () => showAudio.value = !showAudio.value,
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        const Icon(LucideIcons.volume2, size: AppIconSize.xs),
+                        AppGaps.h4,
+                        Text(
+                          l10n.examReplayAudio,
+                          style: theme.typography.xSmall.copyWith(
+                            fontWeight: FontWeight.w600,
+                          ),
                         ),
-                      ),
-                    ],
-                  )
-                else
-                  Row(
-                    children: [
-                      const Icon(
-                        RadixIcons.crossCircled,
-                        size: AppIconSize.sm,
-                        color: AppColors.error,
-                      ),
-                      AppGaps.h4,
-                      Text(
-                        l10n.incorrectBadge,
-                        style: theme.typography.xSmall.copyWith(
-                          color: AppColors.error,
-                          fontWeight: FontWeight.bold,
-                        ),
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
+                  AppGaps.h8,
+                ],
+                _buildStatusBadge(
+                  theme: theme,
+                  context: context,
+                  isCorrect: isCorrect,
+                  hasAnswered: hasAnswered,
+                ),
               ],
             ),
+            if (hasAudio && showAudio.value) ...[
+              AppGaps.v8,
+              ExamAudioPlayerBar(audioUrl: question.audioUrl!),
+            ],
+            if (question.imageUrl != null && question.imageUrl!.isNotEmpty) ...[
+              AppGaps.v8,
+              ExamMediaImage(imageUrl: question.imageUrl!, maxHeight: 180),
+            ],
             AppGaps.v8,
-            Text(question.questionText, style: theme.typography.small),
+            ExamRichText(
+              content: question.questionText,
+              style: theme.typography.small.copyWith(
+                fontWeight: FontWeight.w600,
+              ),
+            ),
             AppGaps.v12,
-            ...question.options.map((opt) {
-              final isUserPick =
-                  userAns != null &&
-                  userAns.trim().toUpperCase() == opt.id.trim().toUpperCase();
-              final isActualCorrect =
-                  opt.id.trim().toUpperCase() ==
-                  question.correctAnswer.trim().toUpperCase();
-
-              BoxDecoration optDecoration;
-              if (isActualCorrect) {
-                optDecoration = BoxDecoration(
-                  color: context.colors.success.withValues(alpha: 0.1),
-                  border: Border.all(color: context.colors.success),
-                  borderRadius: AppRadius.borderSm,
-                );
-              } else if (isUserPick && !isCorrect) {
-                optDecoration = BoxDecoration(
-                  color: context.colors.error.withValues(alpha: 0.1),
-                  border: Border.all(color: context.colors.error),
-                  borderRadius: AppRadius.borderSm,
-                );
-              } else {
-                optDecoration = BoxDecoration(
-                  color: theme.colorScheme.muted.withValues(alpha: 0.2),
-                  borderRadius: AppRadius.borderSm,
-                );
-              }
-
-              return Container(
-                margin: const EdgeInsets.only(bottom: AppSpacing.xs),
-                padding: const EdgeInsets.symmetric(
-                  horizontal: AppSpacing.sm,
-                  vertical: AppSpacing.xs,
+            Container(
+              padding: const EdgeInsets.symmetric(vertical: AppSpacing.sm),
+              decoration: BoxDecoration(
+                border: Border.symmetric(
+                  horizontal: BorderSide(color: theme.colorScheme.border),
                 ),
-                decoration: optDecoration,
-                child: Row(
-                  children: [
-                    Text(
-                      '${opt.id}. ',
-                      style: theme.typography.xSmall.copyWith(
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                    Expanded(
-                      child: Text(
-                        opt.text,
+              ),
+              child: Column(
+                children: [
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        l10n.examUserPickLabel,
                         style: theme.typography.xSmall.copyWith(
-                          fontWeight: (isActualCorrect || isUserPick)
-                              ? FontWeight.w600
-                              : FontWeight.normal,
+                          color: theme.colorScheme.mutedForeground,
                         ),
                       ),
+                      AppGaps.h12,
+                      Expanded(
+                        child: Text(
+                          hasAnswered
+                              ? '$userAns. $userOptionText'
+                              : l10n.unansweredPlaceholder,
+                          textAlign: TextAlign.end,
+                          style: theme.typography.xSmall.copyWith(
+                            fontWeight: FontWeight.w600,
+                            color: isCorrect
+                                ? context.colors.success
+                                : context.colors.error,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                  if (!isCorrect) ...[
+                    AppGaps.v6,
+                    Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          l10n.examCorrectAnswerLabel,
+                          style: theme.typography.xSmall.copyWith(
+                            color: theme.colorScheme.mutedForeground,
+                          ),
+                        ),
+                        AppGaps.h12,
+                        Expanded(
+                          child: Text(
+                            '${question.correctAnswer}. $correctOptionText',
+                            textAlign: TextAlign.end,
+                            style: theme.typography.xSmall.copyWith(
+                              fontWeight: FontWeight.w700,
+                              color: context.colors.success,
+                            ),
+                          ),
+                        ),
+                      ],
                     ),
-                    if (isActualCorrect)
-                      Icon(
-                        RadixIcons.check,
-                        size: AppIconSize.xsPlus,
-                        color: context.colors.success,
-                      ),
-                    if (isUserPick && !isCorrect)
-                      Icon(
-                        RadixIcons.cross2,
-                        size: AppIconSize.xsPlus,
-                        color: context.colors.error,
-                      ),
                   ],
-                ),
-              );
-            }),
+                ],
+              ),
+            ),
             if (question.explanation.isNotEmpty) ...[
-              AppGaps.v8,
+              AppGaps.v10,
               Container(
                 width: double.infinity,
-                padding: const EdgeInsets.all(AppSpacing.sm),
+                padding: const EdgeInsets.only(left: AppSpacing.smPlus),
                 decoration: BoxDecoration(
-                  color: theme.colorScheme.muted.withValues(alpha: 0.3),
-                  borderRadius: AppRadius.borderSm,
+                  border: Border(
+                    left: BorderSide(
+                      color: theme.colorScheme.primary,
+                      width: AppDimensions.borderSelected,
+                    ),
+                  ),
                 ),
-                child: Text(
-                  l10n.explanationPrefix(question.explanation),
+                child: ExamRichText(
+                  content: l10n.explanationPrefix(question.explanation),
                   style: theme.typography.xSmall.copyWith(
                     color: theme.colorScheme.mutedForeground,
-                    fontStyle: FontStyle.italic,
                   ),
                 ),
               ),
@@ -172,5 +193,65 @@ class ExamQuestionResultCard extends StatelessWidget {
         ),
       ),
     );
+  }
+
+  Widget _buildStatusBadge({
+    required ThemeData theme,
+    required BuildContext context,
+    required bool isCorrect,
+    required bool hasAnswered,
+  }) {
+    final Color color;
+    final IconData icon;
+    final String label;
+    if (isCorrect) {
+      color = context.colors.success;
+      icon = RadixIcons.checkCircled;
+      label = l10n.correctBadge;
+    } else if (!hasAnswered) {
+      color = theme.colorScheme.mutedForeground;
+      icon = RadixIcons.minusCircled;
+      label = l10n.examFilterUnanswered;
+    } else {
+      color = context.colors.error;
+      icon = RadixIcons.crossCircled;
+      label = l10n.incorrectBadge;
+    }
+
+    return Container(
+      padding: const EdgeInsets.symmetric(
+        horizontal: AppSpacing.sm,
+        vertical: AppSpacing.xxs,
+      ),
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.12),
+        borderRadius: AppRadius.borderFull,
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(icon, size: AppIconSize.xs, color: color),
+          AppGaps.h4,
+          Text(
+            label,
+            style: theme.typography.xSmall.copyWith(
+              color: color,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  String _findOptionText(String? optionId) {
+    if (optionId == null || optionId.trim().isEmpty) return '';
+    final key = optionId.trim().toUpperCase();
+    for (final opt in question.options) {
+      if (opt.id.trim().toUpperCase() == key) {
+        return opt.text;
+      }
+    }
+    return '';
   }
 }

@@ -14,9 +14,6 @@ import 'package:flutter/widgets.dart';
 class $AssetsDataGen {
   const $AssetsDataGen();
 
-  /// Directory path: assets/data/exams
-  $AssetsDataExamsGen get exams => const $AssetsDataExamsGen();
-
   /// Directory path: assets/data/grammar
   $AssetsDataGrammarGen get grammar => const $AssetsDataGrammarGen();
 }
@@ -86,16 +83,6 @@ class $AssetsIconsGen {
 
   /// List of all assets
   List<dynamic> get values => [appIconIco, appIconPng, appIconForeground, appIconSquare, flanki];
-}
-
-class $AssetsDataExamsGen {
-  const $AssetsDataExamsGen();
-
-  /// File path: assets/data/exams/jlpt_n3_mock_01.json
-  String get jlptN3Mock01 => 'assets/data/exams/jlpt_n3_mock_01.json';
-
-  /// List of all assets
-  List<String> get values => [jlptN3Mock01];
 }
 
 class $AssetsDataGrammarGen {

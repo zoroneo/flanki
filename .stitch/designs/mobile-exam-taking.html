@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Flanki - Làm bài thi</title>
-<meta name="description" content="Không gian làm bài thi tập trung JLPT N3 trên di động." />
+<meta name="description" content="Không gian làm bài thi TOEIC 200 câu hỗ trợ audio Listening, hình ảnh và bảng đọc hiểu trên di động." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -15,7 +15,7 @@ tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui'
 </script>
 <style>
 /* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
-/* Critique: distraction-free exam focus shell replaces cluttered primary-submit topbar, nested passage cards, and disabled-on-last toolbar */
+/* Critique: supports TOEIC 200Q Listening + Reading workflow with compact audio bar, graphic/table passage, and 200-question palette trigger */
 :root{--bg-page:#FCFCFD;--bg-page-blur:rgba(252,252,253,0.95);--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--cram-soft:#FFFBEB;--rating-hard-ink:#92400E;--rating-easy:#16A34A;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
 html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
 .bg-page{background-color:var(--bg-page);}.bg-page-blur{background-color:var(--bg-page-blur);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}.bg-cram-soft{background-color:var(--cram-soft);}.bg-easy-dot{background-color:var(--rating-easy);}
@@ -23,10 +23,11 @@ html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);col
 .border-hairline{border-color:var(--border-hairline);}.border-focus{border-color:var(--border-focus);}
 .shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
 .hover-subtle:hover{background-color:var(--bg-subtle);}.hover-ink:hover{color:var(--ink-primary);}
-.choice-row{width:100%;min-height:56px;padding:12px 16px;border-radius:12px;border:1px solid var(--border-hairline);background-color:var(--bg-card);display:flex;align-items:center;gap:12px;text-align:left;transition:background-color .15s,border-color .15s;}
+.surface-card{width:100%;border-radius:12px;border:1px solid var(--border-hairline);background-color:var(--bg-card);box-shadow:var(--shadow-card);}
+.choice-row{width:100%;min-height:52px;padding:12px 16px;border-radius:12px;border:1px solid var(--border-hairline);background-color:var(--bg-card);display:flex;align-items:center;gap:12px;text-align:left;cursor:pointer;transition:background-color .15s,border-color .15s;}
 .choice-row:hover{background-color:var(--bg-subtle);}
 .choice-row.is-selected{border-color:var(--border-focus);box-shadow:inset 0 0 0 1px var(--border-focus);background-color:var(--brand-soft);}
-.choice-badge{width:32px;height:32px;border-radius:9999px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0;background-color:var(--bg-subtle);color:var(--ink-primary);}
+.choice-badge{width:30px;height:30px;border-radius:9999px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0;background-color:var(--bg-subtle);color:var(--ink-primary);}
 .choice-row.is-selected .choice-badge{background-color:var(--brand-primary);color:var(--brand-ink);}
 .tabular-nums{font-variant-numeric:tabular-nums;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--border-focus);outline-offset:2px;transition:none;}
@@ -43,68 +44,123 @@ button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-
 </button>
 <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-subtle border border-hairline">
 <span class="w-2 h-2 rounded-full bg-easy-dot shrink-0" aria-hidden="true"></span>
-<span class="font-mono text-[14px] font-semibold text-ink tabular-nums tracking-tight">38:42</span>
+<span class="font-mono text-[14px] font-semibold text-ink tabular-nums tracking-tight">114:20</span>
 </div>
-<button type="button" class="min-h-[38px] px-3 rounded-lg border border-hairline bg-card text-ink text-[13px] font-semibold hover-subtle transition-colors whitespace-nowrap shrink-0">Nộp bài</button>
+<button type="button" class="min-h-[40px] px-3.5 rounded-lg border border-hairline bg-card text-ink text-[13px] font-semibold hover-subtle transition-colors whitespace-nowrap shrink-0">Nộp bài</button>
 </div>
 <div class="h-[3px] w-full bg-subtle overflow-hidden">
-<div class="h-full bg-brand w-[36%]" role="progressbar" aria-valuenow="36" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ thời gian làm bài"></div>
+<div class="h-full bg-brand w-[16%]" role="progressbar" aria-valuenow="16" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ thời gian làm bài"></div>
 </div>
 </header>
-<main class="w-full max-w-[960px] mx-auto px-4 pt-4 pb-8 flex-1 flex flex-col gap-5">
+
+<main class="w-full max-w-[960px] mx-auto px-4 pt-3 pb-6 flex-1 flex flex-col gap-4">
+<section aria-label="Trình phát âm thanh phần nghe" class="surface-card px-3 py-2.5 flex items-center gap-2.5">
+<button type="button" aria-label="Phát hoặc tạm dừng audio câu 32 đến 34" class="w-10 h-10 rounded-full bg-brand text-brand-ink flex items-center justify-center shrink-0 transition-colors">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">pause</span>
+</button>
+<span class="font-mono text-[12px] font-medium text-ink tabular-nums shrink-0">00:18</span>
+<div class="flex-1 flex items-center">
+<div class="relative w-full h-1.5 rounded-full bg-subtle overflow-hidden">
+<div class="h-full w-[42%] bg-brand rounded-full"></div>
+</div>
+</div>
+<span class="font-mono text-[12px] text-ink-muted tabular-nums shrink-0">00:43</span>
+<button type="button" aria-label="Đổi tốc độ phát âm thanh" class="min-h-[32px] px-2.5 rounded-md bg-subtle border border-hairline font-mono text-[11px] font-semibold text-ink tabular-nums hover-subtle transition-colors shrink-0">1.0x</button>
+</section>
+
 <div class="flex items-center justify-between gap-3">
 <div class="min-w-0">
-<p class="text-[12px] font-medium text-ink-muted truncate">JLPT N3 Mock Exam 01 · Từ vựng</p>
-<p class="font-mono text-[14px] font-semibold text-ink tabular-nums mt-0.5">Câu 02 / 30</p>
+<p class="text-[12px] font-medium text-ink-muted truncate">ETS TOEIC 2024 - Test 01 · Part 3: Conversations</p>
+<p class="font-mono text-[14px] font-semibold text-ink tabular-nums mt-0.5">Câu 32 / 200</p>
 </div>
-<button type="button" aria-pressed="true" aria-label="Bỏ đánh dấu xem lại câu 02" class="h-11 px-3 rounded-lg bg-cram-soft text-hard-ink inline-flex items-center gap-1.5 text-[12px] font-semibold transition-colors shrink-0">
+<button type="button" aria-pressed="true" aria-label="Bỏ đánh dấu xem lại câu 32" class="h-11 px-3 rounded-lg bg-cram-soft text-hard-ink inline-flex items-center gap-1.5 text-[12px] font-semibold transition-colors shrink-0">
 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bookmark</span>
-<span>Đã gắn cờ</span>
+<span>Đã lưu</span>
 </button>
 </div>
-<blockquote class="border-l-2 border-hairline pl-3.5 py-0.5 text-[14px] leading-[1.6] text-ink-muted max-w-[65ch]">
-<span class="block text-[12px] font-semibold text-ink-muted mb-1">Ngữ cảnh câu hỏi</span>
-明日の会議は午後二時から始まります。事前にこの書類をご確認ください。
-</blockquote>
-<section aria-labelledby="question-stem" class="flex flex-col gap-1.5">
-<h1 id="question-stem" class="text-[20px] leading-[1.5] font-semibold text-ink tracking-[-0.01em] max-w-[65ch]">
-この書類は<mark class="bg-brand-soft text-ink px-1.5 py-0.5 rounded font-bold">【重要】</mark>です。適切な読み方を選びなさい。
-</h1>
-<p class="text-[13px] text-ink-muted">Chọn cách đọc đúng cho từ được đánh dấu trong câu.</p>
+
+<section aria-label="Ngữ cảnh và bảng biểu đính kèm" class="surface-card overflow-hidden">
+<div class="px-3.5 py-2.5 border-b border-hairline bg-subtle flex items-center justify-between gap-2">
+<span class="text-[12px] font-semibold text-ink">Lịch trình hội thảo · Câu 32 - 34</span>
+<button type="button" class="text-[12px] font-semibold text-ink-muted hover-ink inline-flex items-center gap-1 transition-colors shrink-0">
+<span class="material-symbols-outlined text-[16px]" aria-hidden="true">zoom_in</span>
+<span>Phóng to</span>
+</button>
+</div>
+<div class="p-3.5 overflow-x-auto">
+<table class="w-full text-left border-collapse text-[13px] tabular-nums">
+<thead>
+<tr class="border-b border-hairline text-ink-muted">
+<th class="py-1.5 pr-3 font-semibold">Thời gian</th>
+<th class="py-1.5 px-3 font-semibold">Phiên trình bày</th>
+<th class="py-1.5 pl-3 font-semibold">Phòng</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-[var(--border-hairline)] text-ink">
+<tr>
+<td class="py-2 pr-3 font-mono text-[12px]">09:00</td>
+<td class="py-2 px-3">Opening Keynote</td>
+<td class="py-2 pl-3">Hall A</td>
+</tr>
+<tr>
+<td class="py-2 pr-3 font-mono text-[12px]">10:30</td>
+<td class="py-2 px-3 font-semibold">Supply Chain Tech</td>
+<td class="py-2 pl-3">Room 204</td>
+</tr>
+<tr>
+<td class="py-2 pr-3 font-mono text-[12px]">13:15</td>
+<td class="py-2 px-3">Q3 Budget Review</td>
+<td class="py-2 pl-3">Room 108</td>
+</tr>
+</tbody>
+</table>
+</div>
 </section>
+
+<section aria-labelledby="question-stem" class="flex flex-col gap-1">
+<h1 id="question-stem" class="text-[18px] leading-[1.45] font-semibold text-ink tracking-[-0.01em] max-w-[65ch]">
+Look at the graphic. Where will the speakers most likely meet at 10:30 A.M.?
+</h1>
+</section>
+
 <fieldset class="flex flex-col gap-2.5 border-0 p-0 m-0">
 <legend class="sr-only">Danh sách đáp án trắc nghiệm</legend>
-<button type="button" aria-pressed="true" class="choice-row is-selected">
+<label class="choice-row">
+<input type="radio" name="exam-q32" value="A" class="sr-only" />
 <span class="choice-badge">A</span>
-<span class="flex-1 text-[16px] font-semibold text-ink">じゅうよう</span>
-<span class="material-symbols-outlined text-[20px] text-ink shrink-0" aria-hidden="true">check_circle</span>
-</button>
-<button type="button" aria-pressed="false" class="choice-row">
+<span class="flex-1 text-[15px] font-medium text-ink">In Hall A</span>
+</label>
+<label class="choice-row is-selected">
+<input type="radio" name="exam-q32" value="B" checked class="sr-only" />
 <span class="choice-badge">B</span>
-<span class="flex-1 text-[16px] font-medium text-ink">じゅうよ</span>
-</button>
-<button type="button" aria-pressed="false" class="choice-row">
+<span class="flex-1 text-[15px] font-semibold text-ink">In Room 204</span>
+<span class="material-symbols-outlined text-[20px] text-ink shrink-0" aria-hidden="true">check_circle</span>
+</label>
+<label class="choice-row">
+<input type="radio" name="exam-q32" value="C" class="sr-only" />
 <span class="choice-badge">C</span>
-<span class="flex-1 text-[16px] font-medium text-ink">ちょよう</span>
-</button>
-<button type="button" aria-pressed="false" class="choice-row">
+<span class="flex-1 text-[15px] font-medium text-ink">In Room 108</span>
+</label>
+<label class="choice-row">
+<input type="radio" name="exam-q32" value="D" class="sr-only" />
 <span class="choice-badge">D</span>
-<span class="flex-1 text-[16px] font-medium text-ink">ちょうよう</span>
-</button>
+<span class="flex-1 text-[15px] font-medium text-ink">In the main lobby</span>
+</label>
 </fieldset>
 </main>
+
 <footer class="sticky bottom-0 inset-x-0 z-40 bg-page-blur backdrop-blur-md border-t border-hairline pb-safe">
 <div class="max-w-[960px] mx-auto px-4 py-2.5 flex items-center gap-2">
 <button type="button" class="flex-1 min-h-[44px] px-3 rounded-lg border border-hairline bg-card text-ink text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 hover-subtle transition-colors whitespace-nowrap">
 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
 <span>Câu trước</span>
 </button>
-<button type="button" aria-label="Mở danh sách 30 câu hỏi" class="min-h-[44px] px-3.5 rounded-lg border border-hairline bg-subtle text-ink inline-flex items-center justify-center gap-1.5 hover-subtle transition-colors shrink-0">
+<button type="button" aria-label="Mở bảng 200 câu hỏi theo từng Part" class="min-h-[44px] px-3.5 rounded-lg border border-hairline bg-subtle text-ink inline-flex items-center justify-center gap-1.5 hover-subtle transition-colors shrink-0">
 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_view</span>
-<span class="font-mono text-[13px] font-semibold tabular-nums">12/30</span>
+<span class="font-mono text-[13px] font-semibold tabular-nums">32/200</span>
 </button>
 <button type="button" class="flex-1 min-h-[44px] px-3 rounded-lg bg-brand text-brand-ink text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 shadow-card transition-colors whitespace-nowrap">
-<span>Câu tiếp</span>
+<span>Câu sau</span>
 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
 </button>
 </div>

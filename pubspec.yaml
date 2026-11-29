@@ -110,7 +110,6 @@ flutter:
     - assets/icons/
     - assets/fonts/
     - assets/data/grammar/
-    - assets/data/exams/
     - packages/animated_emoji/lottie/partyPopper.json
     - packages/animated_emoji/lottie/trophy.json
     - packages/animated_emoji/lottie/fire.json

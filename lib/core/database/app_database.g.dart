@@ -5098,6 +5098,17 @@ class $ExamQuestionsTable extends ExamQuestions
     type: DriftSqlType.string,
     requiredDuringInsert: false,
   );
+  static const VerificationMeta _imageUrlMeta = const VerificationMeta(
+    'imageUrl',
+  );
+  @override
+  late final GeneratedColumn<String> imageUrl = GeneratedColumn<String>(
+    'image_url',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+  );
   static const VerificationMeta _optionsJsonMeta = const VerificationMeta(
     'optionsJson',
   );
@@ -5152,6 +5163,7 @@ class $ExamQuestionsTable extends ExamQuestions
     questionText,
     contextPassage,
     audioUrl,
+    imageUrl,
     optionsJson,
     correctAnswer,
     explanation,
@@ -5223,6 +5235,12 @@ class $ExamQuestionsTable extends ExamQuestions
       context.handle(
         _audioUrlMeta,
         audioUrl.isAcceptableOrUnknown(data['audio_url']!, _audioUrlMeta),
+      );
+    }
+    if (data.containsKey('image_url')) {
+      context.handle(
+        _imageUrlMeta,
+        imageUrl.isAcceptableOrUnknown(data['image_url']!, _imageUrlMeta),
       );
     }
     if (data.containsKey('options_json')) {
@@ -5297,6 +5315,10 @@ class $ExamQuestionsTable extends ExamQuestions
         DriftSqlType.string,
         data['${effectivePrefix}audio_url'],
       ),
+      imageUrl: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}image_url'],
+      ),
       optionsJson: attachedDatabase.typeMapping.read(
         DriftSqlType.string,
         data['${effectivePrefix}options_json'],
@@ -5330,6 +5352,7 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
   final String questionText;
   final String? contextPassage;
   final String? audioUrl;
+  final String? imageUrl;
   final String optionsJson;
   final String correctAnswer;
   final String explanation;
@@ -5342,6 +5365,7 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
     required this.questionText,
     this.contextPassage,
     this.audioUrl,
+    this.imageUrl,
     required this.optionsJson,
     required this.correctAnswer,
     required this.explanation,
@@ -5360,6 +5384,9 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
     }
     if (!nullToAbsent || audioUrl != null) {
       map['audio_url'] = Variable<String>(audioUrl);
+    }
+    if (!nullToAbsent || imageUrl != null) {
+      map['image_url'] = Variable<String>(imageUrl);
     }
     map['options_json'] = Variable<String>(optionsJson);
     map['correct_answer'] = Variable<String>(correctAnswer);
@@ -5381,6 +5408,9 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
       audioUrl: audioUrl == null && nullToAbsent
           ? const Value.absent()
           : Value(audioUrl),
+      imageUrl: imageUrl == null && nullToAbsent
+          ? const Value.absent()
+          : Value(imageUrl),
       optionsJson: Value(optionsJson),
       correctAnswer: Value(correctAnswer),
       explanation: Value(explanation),
@@ -5401,6 +5431,7 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
       questionText: serializer.fromJson<String>(json['questionText']),
       contextPassage: serializer.fromJson<String?>(json['contextPassage']),
       audioUrl: serializer.fromJson<String?>(json['audioUrl']),
+      imageUrl: serializer.fromJson<String?>(json['imageUrl']),
       optionsJson: serializer.fromJson<String>(json['optionsJson']),
       correctAnswer: serializer.fromJson<String>(json['correctAnswer']),
       explanation: serializer.fromJson<String>(json['explanation']),
@@ -5418,6 +5449,7 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
       'questionText': serializer.toJson<String>(questionText),
       'contextPassage': serializer.toJson<String?>(contextPassage),
       'audioUrl': serializer.toJson<String?>(audioUrl),
+      'imageUrl': serializer.toJson<String?>(imageUrl),
       'optionsJson': serializer.toJson<String>(optionsJson),
       'correctAnswer': serializer.toJson<String>(correctAnswer),
       'explanation': serializer.toJson<String>(explanation),
@@ -5433,6 +5465,7 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
     String? questionText,
     Value<String?> contextPassage = const Value.absent(),
     Value<String?> audioUrl = const Value.absent(),
+    Value<String?> imageUrl = const Value.absent(),
     String? optionsJson,
     String? correctAnswer,
     String? explanation,
@@ -5447,6 +5480,7 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
         ? contextPassage.value
         : this.contextPassage,
     audioUrl: audioUrl.present ? audioUrl.value : this.audioUrl,
+    imageUrl: imageUrl.present ? imageUrl.value : this.imageUrl,
     optionsJson: optionsJson ?? this.optionsJson,
     correctAnswer: correctAnswer ?? this.correctAnswer,
     explanation: explanation ?? this.explanation,
@@ -5467,6 +5501,7 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
           ? data.contextPassage.value
           : this.contextPassage,
       audioUrl: data.audioUrl.present ? data.audioUrl.value : this.audioUrl,
+      imageUrl: data.imageUrl.present ? data.imageUrl.value : this.imageUrl,
       optionsJson: data.optionsJson.present
           ? data.optionsJson.value
           : this.optionsJson,
@@ -5490,6 +5525,7 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
           ..write('questionText: $questionText, ')
           ..write('contextPassage: $contextPassage, ')
           ..write('audioUrl: $audioUrl, ')
+          ..write('imageUrl: $imageUrl, ')
           ..write('optionsJson: $optionsJson, ')
           ..write('correctAnswer: $correctAnswer, ')
           ..write('explanation: $explanation, ')
@@ -5507,6 +5543,7 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
     questionText,
     contextPassage,
     audioUrl,
+    imageUrl,
     optionsJson,
     correctAnswer,
     explanation,
@@ -5523,6 +5560,7 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
           other.questionText == this.questionText &&
           other.contextPassage == this.contextPassage &&
           other.audioUrl == this.audioUrl &&
+          other.imageUrl == this.imageUrl &&
           other.optionsJson == this.optionsJson &&
           other.correctAnswer == this.correctAnswer &&
           other.explanation == this.explanation &&
@@ -5537,6 +5575,7 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
   final Value<String> questionText;
   final Value<String?> contextPassage;
   final Value<String?> audioUrl;
+  final Value<String?> imageUrl;
   final Value<String> optionsJson;
   final Value<String> correctAnswer;
   final Value<String> explanation;
@@ -5550,6 +5589,7 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
     this.questionText = const Value.absent(),
     this.contextPassage = const Value.absent(),
     this.audioUrl = const Value.absent(),
+    this.imageUrl = const Value.absent(),
     this.optionsJson = const Value.absent(),
     this.correctAnswer = const Value.absent(),
     this.explanation = const Value.absent(),
@@ -5564,6 +5604,7 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
     required String questionText,
     this.contextPassage = const Value.absent(),
     this.audioUrl = const Value.absent(),
+    this.imageUrl = const Value.absent(),
     this.optionsJson = const Value.absent(),
     required String correctAnswer,
     this.explanation = const Value.absent(),
@@ -5582,6 +5623,7 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
     Expression<String>? questionText,
     Expression<String>? contextPassage,
     Expression<String>? audioUrl,
+    Expression<String>? imageUrl,
     Expression<String>? optionsJson,
     Expression<String>? correctAnswer,
     Expression<String>? explanation,
@@ -5596,6 +5638,7 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
       if (questionText != null) 'question_text': questionText,
       if (contextPassage != null) 'context_passage': contextPassage,
       if (audioUrl != null) 'audio_url': audioUrl,
+      if (imageUrl != null) 'image_url': imageUrl,
       if (optionsJson != null) 'options_json': optionsJson,
       if (correctAnswer != null) 'correct_answer': correctAnswer,
       if (explanation != null) 'explanation': explanation,
@@ -5612,6 +5655,7 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
     Value<String>? questionText,
     Value<String?>? contextPassage,
     Value<String?>? audioUrl,
+    Value<String?>? imageUrl,
     Value<String>? optionsJson,
     Value<String>? correctAnswer,
     Value<String>? explanation,
@@ -5626,6 +5670,7 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
       questionText: questionText ?? this.questionText,
       contextPassage: contextPassage ?? this.contextPassage,
       audioUrl: audioUrl ?? this.audioUrl,
+      imageUrl: imageUrl ?? this.imageUrl,
       optionsJson: optionsJson ?? this.optionsJson,
       correctAnswer: correctAnswer ?? this.correctAnswer,
       explanation: explanation ?? this.explanation,
@@ -5658,6 +5703,9 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
     if (audioUrl.present) {
       map['audio_url'] = Variable<String>(audioUrl.value);
     }
+    if (imageUrl.present) {
+      map['image_url'] = Variable<String>(imageUrl.value);
+    }
     if (optionsJson.present) {
       map['options_json'] = Variable<String>(optionsJson.value);
     }
@@ -5686,6 +5734,7 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
           ..write('questionText: $questionText, ')
           ..write('contextPassage: $contextPassage, ')
           ..write('audioUrl: $audioUrl, ')
+          ..write('imageUrl: $imageUrl, ')
           ..write('optionsJson: $optionsJson, ')
           ..write('correctAnswer: $correctAnswer, ')
           ..write('explanation: $explanation, ')
@@ -7992,15 +8041,20 @@ class $$DecksTableTableManager
               getPrefetchedDataCallback: (items) async {
                 return [
                   if (cardsRefs)
-                    await $_getPrefetchedData<Deck, $DecksTable, Card>(
+                    await $_getPrefetchedDataByColumns<
+                      Deck,
+                      $DecksTable,
+                      Card,
+                      $CardsTable
+                    >(
                       currentTable: table,
                       referencedTable: $$DecksTableReferences._cardsRefsTable(
                         db,
                       ),
                       managerFromTypedResult: (p0) =>
                           $$DecksTableReferences(db, table, p0).cardsRefs,
-                      referencedItemsForCurrentItem: (item, referencedItems) =>
-                          referencedItems.where((e) => e.deckId == item.id),
+                      currentColumn: 'id',
+                      referencedColumn: 'deck_id',
                       typedResults: items,
                     ),
                 ];
@@ -8681,14 +8735,19 @@ class $$CardsTableTableManager
               getPrefetchedDataCallback: (items) async {
                 return [
                   if (reviewLogsRefs)
-                    await $_getPrefetchedData<Card, $CardsTable, ReviewLog>(
+                    await $_getPrefetchedDataByColumns<
+                      Card,
+                      $CardsTable,
+                      ReviewLog,
+                      $ReviewLogsTable
+                    >(
                       currentTable: table,
                       referencedTable: $$CardsTableReferences
                           ._reviewLogsRefsTable(db),
                       managerFromTypedResult: (p0) =>
                           $$CardsTableReferences(db, table, p0).reviewLogsRefs,
-                      referencedItemsForCurrentItem: (item, referencedItems) =>
-                          referencedItems.where((e) => e.cardId == item.id),
+                      currentColumn: 'id',
+                      referencedColumn: 'card_id',
                       typedResults: items,
                     ),
                 ];
@@ -10519,10 +10578,11 @@ class $$ExamPapersTableTableManager
                   getPrefetchedDataCallback: (items) async {
                     return [
                       if (examSectionsRefs)
-                        await $_getPrefetchedData<
+                        await $_getPrefetchedDataByColumns<
                           ExamPaper,
                           $ExamPapersTable,
-                          ExamSection
+                          ExamSection,
+                          $ExamSectionsTable
                         >(
                           currentTable: table,
                           referencedTable: $$ExamPapersTableReferences
@@ -10533,17 +10593,16 @@ class $$ExamPapersTableTableManager
                                 table,
                                 p0,
                               ).examSectionsRefs,
-                          referencedItemsForCurrentItem:
-                              (item, referencedItems) => referencedItems.where(
-                                (e) => e.examId == item.id,
-                              ),
+                          currentColumn: 'id',
+                          referencedColumn: 'exam_id',
                           typedResults: items,
                         ),
                       if (examQuestionsRefs)
-                        await $_getPrefetchedData<
+                        await $_getPrefetchedDataByColumns<
                           ExamPaper,
                           $ExamPapersTable,
-                          ExamQuestion
+                          ExamQuestion,
+                          $ExamQuestionsTable
                         >(
                           currentTable: table,
                           referencedTable: $$ExamPapersTableReferences
@@ -10554,17 +10613,16 @@ class $$ExamPapersTableTableManager
                                 table,
                                 p0,
                               ).examQuestionsRefs,
-                          referencedItemsForCurrentItem:
-                              (item, referencedItems) => referencedItems.where(
-                                (e) => e.examId == item.id,
-                              ),
+                          currentColumn: 'id',
+                          referencedColumn: 'exam_id',
                           typedResults: items,
                         ),
                       if (examSubmissionsRefs)
-                        await $_getPrefetchedData<
+                        await $_getPrefetchedDataByColumns<
                           ExamPaper,
                           $ExamPapersTable,
-                          ExamSubmission
+                          ExamSubmission,
+                          $ExamSubmissionsTable
                         >(
                           currentTable: table,
                           referencedTable: $$ExamPapersTableReferences
@@ -10575,10 +10633,8 @@ class $$ExamPapersTableTableManager
                                 table,
                                 p0,
                               ).examSubmissionsRefs,
-                          referencedItemsForCurrentItem:
-                              (item, referencedItems) => referencedItems.where(
-                                (e) => e.examId == item.id,
-                              ),
+                          currentColumn: 'id',
+                          referencedColumn: 'exam_id',
                           typedResults: items,
                         ),
                     ];
@@ -10997,10 +11053,11 @@ class $$ExamSectionsTableTableManager
               getPrefetchedDataCallback: (items) async {
                 return [
                   if (examQuestionsRefs)
-                    await $_getPrefetchedData<
+                    await $_getPrefetchedDataByColumns<
                       ExamSection,
                       $ExamSectionsTable,
-                      ExamQuestion
+                      ExamQuestion,
+                      $ExamQuestionsTable
                     >(
                       currentTable: table,
                       referencedTable: $$ExamSectionsTableReferences
@@ -11011,8 +11068,8 @@ class $$ExamSectionsTableTableManager
                             table,
                             p0,
                           ).examQuestionsRefs,
-                      referencedItemsForCurrentItem: (item, referencedItems) =>
-                          referencedItems.where((e) => e.sectionId == item.id),
+                      currentColumn: 'id',
+                      referencedColumn: 'section_id',
                       typedResults: items,
                     ),
                 ];
@@ -11046,6 +11103,7 @@ typedef $$ExamQuestionsTableCreateCompanionBuilder =
       required String questionText,
       Value<String?> contextPassage,
       Value<String?> audioUrl,
+      Value<String?> imageUrl,
       Value<String> optionsJson,
       required String correctAnswer,
       Value<String> explanation,
@@ -11061,6 +11119,7 @@ typedef $$ExamQuestionsTableUpdateCompanionBuilder =
       Value<String> questionText,
       Value<String?> contextPassage,
       Value<String?> audioUrl,
+      Value<String?> imageUrl,
       Value<String> optionsJson,
       Value<String> correctAnswer,
       Value<String> explanation,
@@ -11142,6 +11201,11 @@ class $$ExamQuestionsTableFilterComposer
 
   ColumnFilters<String> get audioUrl => $composableBuilder(
     column: $table.audioUrl,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get imageUrl => $composableBuilder(
+    column: $table.imageUrl,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -11246,6 +11310,11 @@ class $$ExamQuestionsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<String> get imageUrl => $composableBuilder(
+    column: $table.imageUrl,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<String> get optionsJson => $composableBuilder(
     column: $table.optionsJson,
     builder: (column) => ColumnOrderings(column),
@@ -11342,6 +11411,9 @@ class $$ExamQuestionsTableAnnotationComposer
 
   GeneratedColumn<String> get audioUrl =>
       $composableBuilder(column: $table.audioUrl, builder: (column) => column);
+
+  GeneratedColumn<String> get imageUrl =>
+      $composableBuilder(column: $table.imageUrl, builder: (column) => column);
 
   GeneratedColumn<String> get optionsJson => $composableBuilder(
     column: $table.optionsJson,
@@ -11443,6 +11515,7 @@ class $$ExamQuestionsTableTableManager
                 Value<String> questionText = const Value.absent(),
                 Value<String?> contextPassage = const Value.absent(),
                 Value<String?> audioUrl = const Value.absent(),
+                Value<String?> imageUrl = const Value.absent(),
                 Value<String> optionsJson = const Value.absent(),
                 Value<String> correctAnswer = const Value.absent(),
                 Value<String> explanation = const Value.absent(),
@@ -11456,6 +11529,7 @@ class $$ExamQuestionsTableTableManager
                 questionText: questionText,
                 contextPassage: contextPassage,
                 audioUrl: audioUrl,
+                imageUrl: imageUrl,
                 optionsJson: optionsJson,
                 correctAnswer: correctAnswer,
                 explanation: explanation,
@@ -11471,6 +11545,7 @@ class $$ExamQuestionsTableTableManager
                 required String questionText,
                 Value<String?> contextPassage = const Value.absent(),
                 Value<String?> audioUrl = const Value.absent(),
+                Value<String?> imageUrl = const Value.absent(),
                 Value<String> optionsJson = const Value.absent(),
                 required String correctAnswer,
                 Value<String> explanation = const Value.absent(),
@@ -11484,6 +11559,7 @@ class $$ExamQuestionsTableTableManager
                 questionText: questionText,
                 contextPassage: contextPassage,
                 audioUrl: audioUrl,
+                imageUrl: imageUrl,
                 optionsJson: optionsJson,
                 correctAnswer: correctAnswer,
                 explanation: explanation,

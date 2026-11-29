@@ -17,9 +17,31 @@ class ExamDao {
 
   AppDatabase get _db => _context.db;
 
-  Future<void> saveExamCatalog(List<ExamPaperModel> exams) async {
+  Future<void> saveExamCatalog(
+    List<ExamPaperModel> exams, {
+    bool pruneMissing = false,
+  }) async {
     await _db.transaction(() async {
+      final existingDownloadedIds = (await (_db.select(_db.examPapers)
+            ..where((t) => t.isDownloaded.equals(true)))
+          .get())
+          .map((e) => e.id)
+          .toSet();
+
+      if (pruneMissing) {
+        final keepIds = exams.map((e) => e.id).toList();
+        if (keepIds.isEmpty) {
+          await _db.delete(_db.examPapers).go();
+        } else {
+          await (_db.delete(_db.examPapers)
+                ..where((t) => t.id.isNotIn(keepIds)))
+              .go();
+        }
+      }
+
       for (final exam in exams) {
+        final keepDownloaded =
+            exam.isDownloaded || existingDownloadedIds.contains(exam.id);
         await _db
             .into(_db.examPapers)
             .insertOnConflictUpdate(
@@ -35,7 +57,7 @@ class ExamDao {
                 iconName: Value(exam.iconName),
                 version: Value(exam.version),
                 isPublished: Value(exam.isPublished),
-                isDownloaded: Value(exam.isDownloaded),
+                isDownloaded: Value(keepDownloaded),
                 createdAt: Value(exam.createdAt),
                 updatedAt: Value(exam.updatedAt),
               ),
@@ -160,6 +182,7 @@ class ExamDao {
                 questionText: q.questionText,
                 contextPassage: Value(q.contextPassage),
                 audioUrl: Value(q.audioUrl),
+                imageUrl: Value(q.imageUrl),
                 optionsJson: Value(
                   jsonEncode(q.options.map((o) => o.toJson()).toList()),
                 ),
@@ -208,6 +231,7 @@ class ExamDao {
             'question_text': r.questionText,
             'context_passage': r.contextPassage,
             'audio_url': r.audioUrl,
+            'image_url': r.imageUrl,
             'options_json': r.optionsJson,
             'correct_answer': r.correctAnswer,
             'explanation': r.explanation,
@@ -363,6 +387,7 @@ class ExamDao {
           'question_text': r.questionText,
           'context_passage': r.contextPassage,
           'audio_url': r.audioUrl,
+          'image_url': r.imageUrl,
           'options_json': r.optionsJson,
           'correct_answer': r.correctAnswer,
           'explanation': r.explanation,

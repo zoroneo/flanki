@@ -3,6 +3,7 @@ import 'package:flanki/core/widgets/flanki_animated_emoji.dart';
 import 'package:flanki/features/decks/ui/widgets/deck_empty_state.dart';
 import 'package:flanki/features/exam/models/exam_models.dart';
 import 'package:flanki/features/exam/ui/widgets/exam_score_summary_card.dart';
+import 'package:flanki/l10n/generated/app_localizations_en.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
@@ -160,9 +161,10 @@ void main() {
     );
 
     testWidgets(
-      'ExamScoreSummaryCard renders confettiBall when passed and thinkingFace when failed',
+      'ExamScoreSummaryCard renders passed and failed editorial badges',
       (tester) async {
         final now = DateTime.now();
+        final l10n = AppLocalizationsEn();
         final paper = ExamPaperModel(
           id: 'p1',
           title: 'TOEIC Practice Test',
@@ -191,16 +193,14 @@ void main() {
               child: ExamScoreSummaryCard(
                 submission: passedSubmission,
                 paper: paper,
-                l10n: MockExamL10n(),
+                l10n: l10n,
               ),
             ),
           ),
         );
 
-        var emojiFinder = find.byType(FlankiAnimatedEmoji);
-        expect(emojiFinder, findsOneWidget);
-        var emojiWidget = tester.widget<FlankiAnimatedEmoji>(emojiFinder);
-        expect(emojiWidget.emoji, equals(AnimatedEmojis.confettiBall));
+        expect(find.text(l10n.examPassed), findsOneWidget);
+        expect(find.byIcon(RadixIcons.checkCircled), findsOneWidget);
 
         final failedSubmission = ExamSubmissionModel(
           id: 's2',
@@ -219,16 +219,14 @@ void main() {
               child: ExamScoreSummaryCard(
                 submission: failedSubmission,
                 paper: paper,
-                l10n: MockExamL10n(),
+                l10n: l10n,
               ),
             ),
           ),
         );
 
-        emojiFinder = find.byType(FlankiAnimatedEmoji);
-        expect(emojiFinder, findsOneWidget);
-        emojiWidget = tester.widget<FlankiAnimatedEmoji>(emojiFinder);
-        expect(emojiWidget.emoji, equals(AnimatedEmojis.thinkingFace));
+        expect(find.text(l10n.examFailed), findsOneWidget);
+        expect(find.byIcon(RadixIcons.crossCircled), findsOneWidget);
       },
     );
   });

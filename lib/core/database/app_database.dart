@@ -161,6 +161,7 @@ class ExamQuestions extends Table {
   TextColumn get questionText => text()();
   TextColumn get contextPassage => text().nullable()();
   TextColumn get audioUrl => text().nullable()();
+  TextColumn get imageUrl => text().nullable()();
   TextColumn get optionsJson => text().withDefault(const Constant('[]'))();
   TextColumn get correctAnswer => text()();
   TextColumn get explanation => text().withDefault(const Constant(''))();
@@ -290,6 +291,9 @@ class AppDatabase extends _$AppDatabase {
       }
       if (from < 6) {
         await m.addColumn(decks, decks.isSyncEnabled);
+      }
+      if (from < 7) {
+        await m.addColumn(examQuestions, examQuestions.imageUrl);
       }
     },
   );

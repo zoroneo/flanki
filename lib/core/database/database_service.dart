@@ -374,8 +374,10 @@ class DatabaseService implements DatabaseContext {
       _userMediaDao.deleteMediaLocal(filename);
 
   // --- Exam Bank Delegation ---
-  Future<void> saveExamCatalog(List<ExamPaperModel> exams) =>
-      _examDao.saveExamCatalog(exams);
+  Future<void> saveExamCatalog(
+    List<ExamPaperModel> exams, {
+    bool pruneMissing = false,
+  }) => _examDao.saveExamCatalog(exams, pruneMissing: pruneMissing);
 
   Future<List<ExamPaperModel>> getExamCatalog({
     ExamCategory? category,

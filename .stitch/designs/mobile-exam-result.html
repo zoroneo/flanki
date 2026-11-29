@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Flanki - Kết quả bài thi</title>
-<meta name="description" content="Tổng kết điểm số, lọc câu sai và xem giải thích chi tiết sau khi nộp bài." />
+<meta name="description" content="Tổng kết điểm số, phân tích theo từng Part TOEIC, lọc câu sai/bỏ trống và nghe lại audio đáp án." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -15,7 +15,7 @@ tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui'
 </script>
 <style>
 /* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
-/* Critique: editorial score ledger replaces giant centered emoji card; filterable hairline review cards remove 4-option nested box clutter */
+/* Critique: adds TOEIC 200Q Part 1-7 breakdown ledger, 4-status + Part filters, and inline audio replay in review cards */
 :root{--bg-page:#FCFCFD;--bg-page-blur:rgba(252,252,253,0.95);--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--rating-again-soft:#FEF2F2;--rating-again-ink:#991B1B;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
 html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
 .bg-page{background-color:var(--bg-page);}.bg-page-blur{background-color:var(--bg-page-blur);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}.bg-again-soft{background-color:var(--rating-again-soft);}.bg-easy-soft{background-color:var(--rating-easy-soft);}
@@ -43,120 +43,151 @@ button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-
 </button>
 <h1 class="text-[18px] font-bold tracking-[-0.02em] text-ink truncate">Kết quả bài thi</h1>
 </div>
-<span class="text-[12px] font-medium text-ink-muted tabular-nums shrink-0">Hôm nay · 14:20</span>
+<span class="text-[12px] font-medium text-ink-muted tabular-nums shrink-0">Hôm nay · 21:35</span>
 </div>
 </header>
+
 <main class="w-full max-w-[960px] mx-auto px-4 pt-4 pb-8 flex-1 flex flex-col gap-5 pb-safe">
 <section aria-labelledby="score-ledger-heading" class="surface-card">
 <div class="flex items-center justify-between gap-2">
-<h2 id="score-ledger-heading" class="text-[13px] font-semibold text-ink-muted truncate">JLPT N3 Mock Exam 01</h2>
+<h2 id="score-ledger-heading" class="text-[13px] font-semibold text-ink-muted truncate">ETS TOEIC 2024 - Test 01</h2>
 <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-easy-soft text-easy-ink shrink-0">
 <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
-<span>Đạt chuẩn</span>
+<span>ĐẠT</span>
 </span>
 </div>
 <div class="flex items-baseline gap-2">
-<span class="font-mono text-[44px] leading-none font-bold tracking-[-0.03em] text-ink tabular-nums">84</span>
-<span class="text-[14px] font-medium text-ink-muted">/ 100 điểm</span>
+<span class="font-mono text-[44px] leading-none font-bold tracking-[-0.03em] text-ink tabular-nums">820</span>
+<span class="text-[14px] font-medium text-ink-muted">/ 990 điểm</span>
 </div>
-<p class="text-[13px] font-medium text-easy-ink inline-flex items-center gap-1 tabular-nums">
-<span class="material-symbols-outlined text-[16px]" aria-hidden="true">trending_up</span>
-<span>+24 điểm so với ngưỡng đạt 60</span>
-</p>
 <div class="pt-3 border-t border-hairline grid grid-cols-3 col-div">
 <div class="pr-2 flex flex-col gap-0.5">
 <span class="text-[11px] text-ink-muted">Số câu đúng</span>
-<span class="font-mono text-[15px] font-bold text-ink tabular-nums">25 / 30</span>
+<span class="font-mono text-[15px] font-bold text-ink tabular-nums">164 / 200</span>
 </div>
 <div class="px-3 flex flex-col gap-0.5">
 <span class="text-[11px] text-ink-muted">Thời gian</span>
-<span class="font-mono text-[15px] font-bold text-ink tabular-nums">24:18</span>
+<span class="font-mono text-[15px] font-bold text-ink tabular-nums">98:15</span>
 </div>
 <div class="pl-3 flex flex-col gap-0.5">
 <span class="text-[11px] text-ink-muted">Chính xác</span>
-<span class="font-mono text-[15px] font-bold text-ink tabular-nums">83%</span>
+<span class="font-mono text-[15px] font-bold text-ink tabular-nums">82%</span>
+</div>
+</div>
+<div class="pt-3 border-t border-hairline flex flex-col gap-2 text-[12px]">
+<span class="font-semibold text-ink-muted">Phân tích theo phần</span>
+<div class="grid grid-cols-2 gap-x-4 gap-y-1.5">
+<div class="flex items-center justify-between">
+<span class="text-ink-muted">Part 1</span>
+<span class="font-mono font-semibold text-ink tabular-nums">5 / 6</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-ink-muted">Part 2</span>
+<span class="font-mono font-semibold text-ink tabular-nums">22 / 25</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-ink-muted">Part 3</span>
+<span class="font-mono font-semibold text-ink tabular-nums">31 / 39</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-ink-muted">Part 4</span>
+<span class="font-mono font-semibold text-ink tabular-nums">25 / 30</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-ink-muted">Part 5</span>
+<span class="font-mono font-semibold text-ink tabular-nums">26 / 30</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-ink-muted">Part 6</span>
+<span class="font-mono font-semibold text-ink tabular-nums">13 / 16</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-ink-muted">Part 7</span>
+<span class="font-mono font-semibold text-ink tabular-nums">42 / 54</span>
+</div>
 </div>
 </div>
 </section>
+
 <div class="grid grid-cols-2 gap-2.5">
 <a href="#wrong-notebook" class="min-h-[44px] px-3 rounded-lg border border-hairline bg-card text-ink text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 hover-subtle transition-colors whitespace-nowrap">
 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit_note</span>
-<span>Sổ lỗi sai (5)</span>
+<span>Sổ lỗi sai (36)</span>
 </a>
 <button type="button" class="min-h-[44px] px-3 rounded-lg bg-brand text-brand-ink text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 shadow-card transition-colors whitespace-nowrap">
 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">refresh</span>
 <span>Làm lại đề</span>
 </button>
 </div>
+
 <section aria-labelledby="review-list-heading" class="flex flex-col gap-3">
 <div class="flex items-center justify-between gap-2">
-<h2 id="review-list-heading" class="text-[15px] font-semibold text-ink">Chi tiết câu hỏi</h2>
-<span class="text-[12px] text-ink-muted tabular-nums">Hiển thị 5 câu làm sai</span>
+<h2 id="review-list-heading" class="text-[15px] font-semibold text-ink">Chi tiết câu hỏi &amp; đáp án</h2>
+<span class="text-[12px] text-ink-muted tabular-nums">36 / 200 câu</span>
 </div>
 <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5">
-<button type="button" class="filter-chip">Tất cả <span class="font-mono tabular-nums">30</span></button>
-<button type="button" class="filter-chip is-active">Làm sai <span class="font-mono tabular-nums">5</span></button>
-<button type="button" class="filter-chip">Đúng <span class="font-mono tabular-nums">25</span></button>
+<button type="button" class="filter-chip">Tất cả <span class="font-mono tabular-nums">200</span></button>
+<button type="button" class="filter-chip is-active">Làm sai <span class="font-mono tabular-nums">36</span></button>
+<button type="button" class="filter-chip">Đúng <span class="font-mono tabular-nums">164</span></button>
+<button type="button" class="filter-chip">Bỏ trống <span class="font-mono tabular-nums">0</span></button>
 </div>
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+<button type="button" class="filter-chip is-active">Tất cả phần</button>
+<button type="button" class="filter-chip">Part 1</button>
+<button type="button" class="filter-chip">Part 2</button>
+<button type="button" class="filter-chip">Part 3</button>
+<button type="button" class="filter-chip">Part 4</button>
+<button type="button" class="filter-chip">Part 5</button>
+<button type="button" class="filter-chip">Part 6</button>
+<button type="button" class="filter-chip">Part 7</button>
+</div>
+
 <div class="flex flex-col gap-3">
 <article class="surface-card">
 <div class="flex items-center justify-between gap-2">
-<span class="text-[12px] font-semibold text-ink-muted tabular-nums">Câu 02 / 30 · Từ vựng</span>
+<span class="text-[12px] font-semibold text-ink-muted tabular-nums">Câu 32 / 200 · Part 3</span>
+<div class="flex items-center gap-2 shrink-0">
+<button type="button" class="min-h-[30px] px-2.5 rounded-md border border-hairline bg-subtle text-[11px] font-semibold text-ink inline-flex items-center gap-1 hover-subtle transition-colors">
+<span class="material-symbols-outlined text-[14px]" aria-hidden="true">volume_up</span>
+<span>Nghe lại</span>
+</button>
 <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-again-soft text-again-ink">Sai</span>
 </div>
-<p class="text-[16px] leading-[1.5] font-semibold text-ink max-w-[65ch]">会議の【予定】が変更になりました。</p>
+</div>
+<p class="text-[15px] leading-[1.5] font-semibold text-ink max-w-[65ch]">Look at the graphic. Where will the speakers most likely meet at 10:30 A.M.?</p>
 <div class="border-y border-hairline py-2.5 flex flex-col gap-1.5 text-[13px]">
 <div class="flex items-center justify-between gap-2">
 <span class="text-ink-muted">Bạn chọn</span>
-<span class="font-medium text-again-ink">B. よて</span>
+<span class="font-medium text-again-ink">A. In Hall A</span>
 </div>
 <div class="flex items-center justify-between gap-2">
 <span class="text-ink-muted">Đáp án đúng</span>
-<span class="font-semibold text-easy-ink">A. よてい</span>
+<span class="font-semibold text-easy-ink">B. In Room 204</span>
 </div>
 </div>
 <p class="border-l-2 border-focus pl-3 text-[13px] leading-[1.5] text-ink-muted max-w-[65ch]">
-「予定」(dự định) đọc là よてい, cần chú ý trường âm い ở cuối để tránh bẫy nghe gần giống.
+Trong hội thoại, người nói nhắc tới phiên “Supply Chain Tech” lúc 10:30, đối chiếu bảng lịch trình là Room 204.
 </p>
 </article>
+
 <article class="surface-card">
 <div class="flex items-center justify-between gap-2">
-<span class="text-[12px] font-semibold text-ink-muted tabular-nums">Câu 05 / 30 · Ngữ pháp</span>
+<span class="text-[12px] font-semibold text-ink-muted tabular-nums">Câu 114 / 200 · Part 5</span>
 <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-again-soft text-again-ink">Sai</span>
 </div>
-<p class="text-[16px] leading-[1.5] font-semibold text-ink max-w-[65ch]">図書館では静かに【しなければなりません】。</p>
+<p class="text-[15px] leading-[1.5] font-semibold text-ink max-w-[65ch]">Ms. Takahashi will review the quarterly sales report ------- submitting it to the board.</p>
 <div class="border-y border-hairline py-2.5 flex flex-col gap-1.5 text-[13px]">
 <div class="flex items-center justify-between gap-2">
 <span class="text-ink-muted">Bạn chọn</span>
-<span class="font-medium text-again-ink">C. しなくてもいい</span>
+<span class="font-medium text-again-ink">C. during</span>
 </div>
 <div class="flex items-center justify-between gap-2">
 <span class="text-ink-muted">Đáp án đúng</span>
-<span class="font-semibold text-easy-ink">A. しなければならない</span>
+<span class="font-semibold text-easy-ink">B. before</span>
 </div>
 </div>
 <p class="border-l-2 border-focus pl-3 text-[13px] leading-[1.5] text-ink-muted max-w-[65ch]">
-Cấu trúc ~なければなりません diễn tả nghĩa vụ bắt buộc phải giữ yên lặng trong thư viện.
-</p>
-</article>
-<article class="surface-card">
-<div class="flex items-center justify-between gap-2">
-<span class="text-[12px] font-semibold text-ink-muted tabular-nums">Câu 11 / 30 · Ngữ pháp</span>
-<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-again-soft text-again-ink">Sai</span>
-</div>
-<p class="text-[16px] leading-[1.5] font-semibold text-ink max-w-[65ch]">雨が降りそうだから、傘を【持って行ったほうが】いいですよ。</p>
-<div class="border-y border-hairline py-2.5 flex flex-col gap-1.5 text-[13px]">
-<div class="flex items-center justify-between gap-2">
-<span class="text-ink-muted">Bạn chọn</span>
-<span class="font-medium text-again-ink">B. 持って行くうちに</span>
-</div>
-<div class="flex items-center justify-between gap-2">
-<span class="text-ink-muted">Đáp án đúng</span>
-<span class="font-semibold text-easy-ink">A. 持って行ったほうが</span>
-</div>
-</div>
-<p class="border-l-2 border-focus pl-3 text-[13px] leading-[1.5] text-ink-muted max-w-[65ch]">
-Mẫu ~たほうがいい dùng để đưa ra lời khuyên nên làm gì trong tình huống sắp có mưa.
+“during” chỉ đi với cụm danh từ, không đi trực tiếp trước V-ing (“submitting”). “before” phù hợp cả ngữ pháp lẫn nghĩa.
 </p>
 </article>
 </div>

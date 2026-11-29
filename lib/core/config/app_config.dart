@@ -201,7 +201,6 @@ class AppConfig {
   /// Asset paths
   static String get desktopIconWindows => Assets.icons.appIconIco;
   static String get desktopIconDefault => Assets.icons.appIconPng.path;
-  static String get sampleMockExamAssetPath => Assets.data.exams.jlptN3Mock01;
   static const String grammarAssetDir = 'assets/data/grammar';
 
   /// Temp and database file markers
@@ -240,7 +239,7 @@ class AppConfig {
   static const int errorLogMaxStackTraceLength = 8192;
 
   /// Local Drift Database schema and defaults
-  static const int currentDatabaseSchemaVersion = 6;
+  static const int currentDatabaseSchemaVersion = 7;
   static const String defaultNoteType = 'basic';
   static const String defaultQuestionStatus = 'new';
 

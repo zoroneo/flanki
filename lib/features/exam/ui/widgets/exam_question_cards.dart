@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart' as m;
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
 import '../../models/exam_models.dart';
+import 'exam_media_widgets.dart';
 
-class ExamPassageCard extends StatelessWidget {
+class ExamPassageCard extends HookWidget {
   final String passage;
 
   const ExamPassageCard({super.key, required this.passage});
@@ -13,20 +15,58 @@ class ExamPassageCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final l10n = context.l10n;
+    final isCollapsible = passage.length > 260;
+    final isExpanded = useState(true);
+
     return Card(
       padding: const EdgeInsets.all(AppSpacing.smPlus),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
-            l10n.readingPassage,
-            style: theme.typography.xSmall.copyWith(
-              color: theme.colorScheme.mutedForeground,
-              fontWeight: FontWeight.bold,
-            ),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Text(
+                l10n.readingPassage,
+                style: theme.typography.xSmall.copyWith(
+                  color: theme.colorScheme.mutedForeground,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+              if (isCollapsible)
+                GhostButton(
+                  size: ButtonSize.xSmall,
+                  density: ButtonDensity.compact,
+                  onPressed: () => isExpanded.value = !isExpanded.value,
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text(
+                        isExpanded.value
+                            ? l10n.examHidePassage
+                            : l10n.examShowPassage,
+                        style: theme.typography.xSmall.copyWith(
+                          color: theme.colorScheme.mutedForeground,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                      AppGaps.h4,
+                      Icon(
+                        isExpanded.value
+                            ? RadixIcons.chevronUp
+                            : RadixIcons.chevronDown,
+                        size: AppIconSize.xs,
+                        color: theme.colorScheme.mutedForeground,
+                      ),
+                    ],
+                  ),
+                ),
+            ],
           ),
-          AppGaps.v6,
-          Text(passage, style: theme.typography.small),
+          if (isExpanded.value) ...[
+            AppGaps.v6,
+            ExamRichText(content: passage, style: theme.typography.small),
+          ],
         ],
       ),
     );
@@ -218,9 +258,13 @@ class ExamQuestionPromptCard extends StatelessWidget {
               ),
             ],
           ),
+          if (question.imageUrl != null && question.imageUrl!.isNotEmpty) ...[
+            AppGaps.v8,
+            ExamMediaImage(imageUrl: question.imageUrl!),
+          ],
           AppGaps.v8,
-          Text(
-            question.questionText,
+          ExamRichText(
+            content: question.questionText,
             style: theme.typography.base.copyWith(
               fontWeight: FontWeight.w600,
               height: AppTypography.lineHeightNormal,

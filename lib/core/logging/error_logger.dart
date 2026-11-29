@@ -279,10 +279,18 @@ class ErrorLogger {
       }
 
       try {
-        final payload = itemsToFlush
-            .map((item) => item.toSupabaseMap())
-            .toList();
-        await client.from(SupabaseConfig.tableAppErrorLogs).insert(payload);
+        final deduped = <String, ErrorLogItem>{
+          for (final item in itemsToFlush) item.id: item,
+        }.values.toList();
+        final payload = deduped.map((item) => item.toSupabaseMap()).toList();
+        await client
+            .from(SupabaseConfig.tableAppErrorLogs)
+            .upsert(payload, onConflict: 'id', ignoreDuplicates: true);
+      } on PostgrestException catch (e) {
+        debugPrint('[ErrorLogger] Failed to push error logs to Supabase: $e');
+        if (e.code != '23505') {
+          await _savePendingOfflineLogs(itemsToFlush);
+        }
       } catch (e) {
         debugPrint('[ErrorLogger] Failed to push error logs to Supabase: $e');
         // Re-queue or save offline so logs are not lost

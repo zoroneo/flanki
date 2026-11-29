@@ -5,16 +5,22 @@ import '../../../../core/theme/app_tokens.dart';
 class ExamTakingToolbar extends StatelessWidget {
   final bool isFirst;
   final bool isLast;
+  final int answeredCount;
+  final int totalQuestions;
   final VoidCallback? onPrev;
   final VoidCallback onNext;
+  final VoidCallback onSubmit;
   final VoidCallback onOpenSheet;
 
   const ExamTakingToolbar({
     super.key,
     required this.isFirst,
     required this.isLast,
+    required this.answeredCount,
+    required this.totalQuestions,
     required this.onPrev,
     required this.onNext,
+    required this.onSubmit,
     required this.onOpenSheet,
   });
 
@@ -43,20 +49,24 @@ class ExamTakingToolbar extends StatelessWidget {
                 Expanded(
                   child: OutlineButton(
                     alignment: Alignment.center,
-                    size: ButtonSize.normal,
+                    size: ButtonSize.small,
+                    density: ButtonDensity.compact,
                     onPressed: isFirst ? null : onPrev,
                     child: Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        const Icon(RadixIcons.arrowLeft, size: AppIconSize.sm),
-                        AppGaps.h8,
+                        const Icon(
+                          RadixIcons.arrowLeft,
+                          size: AppIconSize.xsPlus,
+                        ),
+                        AppGaps.h4,
                         Flexible(
                           child: Text(
                             l10n.previousQuestion,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: theme.typography.small.copyWith(
+                            style: theme.typography.xSmall.copyWith(
                               fontWeight: FontWeight.w600,
                             ),
                           ),
@@ -66,33 +76,45 @@ class ExamTakingToolbar extends StatelessWidget {
                   ),
                 ),
                 AppGaps.h8,
-                IconButton.outline(
-                  size: ButtonSize.normal,
-                  icon: const Icon(RadixIcons.viewGrid, size: AppIconSize.md),
-                  onPressed: onOpenSheet,
+                SizedBox(
+                  width: AppSpacing.xxxl,
+                  child: OutlineButton(
+                    alignment: Alignment.center,
+                    size: ButtonSize.small,
+                    density: ButtonDensity.compact,
+                    onPressed: onOpenSheet,
+                    child: const Icon(
+                      RadixIcons.viewGrid,
+                      size: AppIconSize.sm,
+                    ),
+                  ),
                 ),
                 AppGaps.h8,
                 Expanded(
                   child: PrimaryButton(
                     alignment: Alignment.center,
-                    size: ButtonSize.normal,
-                    onPressed: isLast ? null : onNext,
+                    size: ButtonSize.small,
+                    density: ButtonDensity.compact,
+                    onPressed: isLast ? onSubmit : onNext,
                     child: Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         Flexible(
                           child: Text(
-                            l10n.nextQuestion,
+                            isLast ? l10n.submitExam : l10n.nextQuestion,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: theme.typography.small.copyWith(
+                            style: theme.typography.xSmall.copyWith(
                               fontWeight: FontWeight.w700,
                             ),
                           ),
                         ),
-                        AppGaps.h8,
-                        const Icon(RadixIcons.arrowRight, size: AppIconSize.sm),
+                        AppGaps.h4,
+                        Icon(
+                          isLast ? RadixIcons.check : RadixIcons.arrowRight,
+                          size: AppIconSize.xsPlus,
+                        ),
                       ],
                     ),
                   ),

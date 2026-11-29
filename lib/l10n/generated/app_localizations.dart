@@ -2900,6 +2900,12 @@ abstract class AppLocalizations {
   /// **'Correct'**
   String get correctBadge;
 
+  /// No description provided for @incorrectBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Incorrect'**
+  String get incorrectBadge;
+
   /// No description provided for @explanationPrefix.
   ///
   /// In en, this message translates to:
@@ -4297,6 +4303,204 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count} units'**
   String grammarUnitsShortCount(int count);
+
+  /// No description provided for @statsPeriodModalTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Time range'**
+  String get statsPeriodModalTitle;
+
+  /// No description provided for @statsPeriod7Days.
+  ///
+  /// In en, this message translates to:
+  /// **'Last 7 days'**
+  String get statsPeriod7Days;
+
+  /// No description provided for @statsPeriod30Days.
+  ///
+  /// In en, this message translates to:
+  /// **'Last 30 days'**
+  String get statsPeriod30Days;
+
+  /// No description provided for @statsPeriod90Days.
+  ///
+  /// In en, this message translates to:
+  /// **'Last 90 days'**
+  String get statsPeriod90Days;
+
+  /// No description provided for @statsPeriodAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All time'**
+  String get statsPeriodAll;
+
+  /// No description provided for @statsRetentionFsrsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Retention rate (FSRS)'**
+  String get statsRetentionFsrsLabel;
+
+  /// No description provided for @statsStudyMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes} min'**
+  String statsStudyMinutes(int minutes);
+
+  /// No description provided for @statsDeltaPositive.
+  ///
+  /// In en, this message translates to:
+  /// **'+{delta} vs yesterday'**
+  String statsDeltaPositive(int delta);
+
+  /// No description provided for @statsDeltaNegative.
+  ///
+  /// In en, this message translates to:
+  /// **'{delta} vs yesterday'**
+  String statsDeltaNegative(int delta);
+
+  /// No description provided for @statsAvgSecondsPerCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Avg {seconds}s / card'**
+  String statsAvgSecondsPerCard(int seconds);
+
+  /// No description provided for @statsStreakTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Current streak'**
+  String get statsStreakTitle;
+
+  /// No description provided for @statsTotalReviewsInPeriod.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} reviews in period'**
+  String statsTotalReviewsInPeriod(int count);
+
+  /// No description provided for @statsCardMaturityTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Card maturity'**
+  String get statsCardMaturityTitle;
+
+  /// No description provided for @statsMatureDetailLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Mature (21+ days)'**
+  String get statsMatureDetailLabel;
+
+  /// No description provided for @statsNewCardsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'New cards'**
+  String get statsNewCardsLabel;
+
+  /// No description provided for @statsCountWithPercent.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} · {percent}%'**
+  String statsCountWithPercent(int count, int percent);
+
+  /// No description provided for @examFilterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get examFilterAll;
+
+  /// No description provided for @examFilterWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Incorrect'**
+  String get examFilterWrong;
+
+  /// No description provided for @examFilterCorrect.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct'**
+  String get examFilterCorrect;
+
+  /// No description provided for @examFilterUnanswered.
+  ///
+  /// In en, this message translates to:
+  /// **'Unanswered'**
+  String get examFilterUnanswered;
+
+  /// No description provided for @examAllSections.
+  ///
+  /// In en, this message translates to:
+  /// **'All sections'**
+  String get examAllSections;
+
+  /// No description provided for @examAccuracyStat.
+  ///
+  /// In en, this message translates to:
+  /// **'Accuracy'**
+  String get examAccuracyStat;
+
+  /// No description provided for @examSectionBreakdown.
+  ///
+  /// In en, this message translates to:
+  /// **'Section breakdown'**
+  String get examSectionBreakdown;
+
+  /// No description provided for @examAnsweredProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{answered}/{total} answered'**
+  String examAnsweredProgress(int answered, int total);
+
+  /// No description provided for @examReplayAudio.
+  ///
+  /// In en, this message translates to:
+  /// **'Replay audio'**
+  String get examReplayAudio;
+
+  /// No description provided for @examUserPickLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answer'**
+  String get examUserPickLabel;
+
+  /// No description provided for @examCorrectAnswerLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct answer'**
+  String get examCorrectAnswerLabel;
+
+  /// No description provided for @examFilterEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No questions match this filter.'**
+  String get examFilterEmpty;
+
+  /// No description provided for @examPaletteLegendCurrent.
+  ///
+  /// In en, this message translates to:
+  /// **'Current'**
+  String get examPaletteLegendCurrent;
+
+  /// No description provided for @examPaletteLegendAnswered.
+  ///
+  /// In en, this message translates to:
+  /// **'Answered'**
+  String get examPaletteLegendAnswered;
+
+  /// No description provided for @examPaletteLegendFlagged.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved'**
+  String get examPaletteLegendFlagged;
+
+  /// No description provided for @examShowPassage.
+  ///
+  /// In en, this message translates to:
+  /// **'Show passage'**
+  String get examShowPassage;
+
+  /// No description provided for @examHidePassage.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide passage'**
+  String get examHidePassage;
 }
 
 class _AppLocalizationsDelegate

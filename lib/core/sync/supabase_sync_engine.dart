@@ -6,11 +6,14 @@ import '../logging/error_logger.dart';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:dio/dio.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../config/supabase_config.dart';
 import '../database/database_service.dart';
+import '../database/media_storage_service.dart';
 import '../models/exam_models.dart';
+import '../services/exam_media_helper.dart';
 import '../../l10n/generated/app_localizations.dart';
 import 'payload_optimizer.dart';
 import 'supabase_media_sync_service.dart';
@@ -168,10 +171,28 @@ class SupabaseSyncEngine {
       final sentBytes = utf8.encode(jsonEncode(optimizedPayload)).length;
       final savedBytes = rawBytes > sentBytes ? rawBytes - sentBytes : 0;
 
-      final response = await _client.rpc(
-        SupabaseConfig.rpcPushMutations,
-        params: {SupabaseConfig.paramMutations: optimizedPayload},
-      );
+      final dynamic response;
+      try {
+        response = await _client.rpc(
+          SupabaseConfig.rpcPushMutations,
+          params: {SupabaseConfig.paramMutations: optimizedPayload},
+        );
+      } on PostgrestException catch (e) {
+        if (e.code == '23503' && e.message.contains('exam_submissions')) {
+          final orphanIds = batch
+              .where(
+                (item) =>
+                    item.entityType == SupabaseConfig.entityExamSubmission,
+              )
+              .map((item) => item.id)
+              .toList();
+          if (orphanIds.isNotEmpty) {
+            await _dbService.acknowledgeOutboxBatch(orphanIds);
+            continue;
+          }
+        }
+        rethrow;
+      }
 
       final respBytes = response != null
           ? utf8.encode(jsonEncode(response)).length
@@ -400,8 +421,9 @@ class SupabaseSyncEngine {
         return ExamPaperModel.fromJson(map);
       }).toList();
 
-      if (papers.isNotEmpty) {
-        await _dbService.saveExamCatalog(papers);
+      final pruneMissing = category == null && level == null;
+      if (papers.isNotEmpty || pruneMissing) {
+        await _dbService.saveExamCatalog(papers, pruneMissing: pruneMissing);
       }
       return papers;
     } catch (_) {
@@ -431,7 +453,43 @@ class SupabaseSyncEngine {
       details.sections,
       details.questions,
     );
+    await _cacheExamMediaOffline(details.questions);
     return paper;
+  }
+
+  Future<void> _cacheExamMediaOffline(List<ExamQuestionModel> questions) async {
+    final keys = ExamMediaHelper.extractMediaKeys(questions).toList();
+    if (keys.isEmpty) return;
+    final dio = Dio();
+    try {
+      const batchSize = SupabaseConfig.defaultMediaConcurrentTransfers;
+      for (var i = 0; i < keys.length; i += batchSize) {
+        final batch = keys.sublist(i, (i + batchSize).clamp(0, keys.length));
+        await Future.wait(
+          batch.map((key) async {
+            if (ExamMediaHelper.resolveCachedFile(key) != null) return;
+            try {
+              final url = ExamMediaHelper.resolvePublicUrl(key);
+              final resp = await dio.get<List<int>>(
+                url,
+                options: Options(responseType: ResponseType.bytes),
+              );
+              final bytes = resp.data;
+              if (bytes != null && bytes.isNotEmpty) {
+                await MediaStorageService.instance.saveMediaFile(
+                  ExamMediaHelper.localCacheFilename(key),
+                  bytes,
+                );
+              }
+            } catch (_) {
+              // Best-effort offline media cache; UI falls back to network URL
+            }
+          }),
+        );
+      }
+    } finally {
+      dio.close();
+    }
   }
 
   /// Executes a full synchronization cycle: Push local outbox -> Pull remote deltas.

@@ -3,11 +3,13 @@ import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
+import '../../../core/extensions/responsive_extensions.dart';
 import '../../../core/theme/app_tokens.dart';
 import '../../../router/app_router.dart';
 import '../data/exam_repository.dart';
 import '../models/exam_models.dart';
 import 'widgets/exam_question_result_card.dart';
+import 'widgets/exam_result_filter_bar.dart';
 import 'widgets/exam_score_summary_card.dart';
 
 class ExamResultScreen extends HookConsumerWidget {
@@ -24,19 +26,39 @@ class ExamResultScreen extends HookConsumerWidget {
     final isLoading = useState(true);
     final paper = useState<ExamPaperModel?>(null);
     final submission = useState<ExamSubmissionModel?>(null);
+    final sections = useState<List<ExamSectionModel>>([]);
     final questions = useState<List<ExamQuestionModel>>([]);
+    final statusFilter = useState(ExamResultStatusFilter.wrong);
+    final selectedSectionId = useState<String?>(null);
 
     useEffect(() {
       Future.microtask(() async {
-        final p = await repository.getExamPaper(examId);
-        final subs = await repository.getSubmissions(examId);
-        final qs = await repository.getExamQuestions(examId);
+        final results = await Future.wait([
+          repository.getExamPaper(examId),
+          repository.getSubmissions(examId),
+          repository.getExamSections(examId),
+          repository.getExamQuestions(examId),
+        ]);
 
-        paper.value = p;
+        paper.value = results[0] as ExamPaperModel?;
+        final subs = results[1] as List<ExamSubmissionModel>;
         if (subs.isNotEmpty) {
           submission.value = subs.first;
         }
+        sections.value = results[2] as List<ExamSectionModel>;
+        final qs = results[3] as List<ExamQuestionModel>;
         questions.value = qs;
+
+        if (subs.isNotEmpty &&
+            !qs.any((q) {
+              final ans = subs.first.answers[q.id];
+              return ans != null &&
+                  ans.trim().isNotEmpty &&
+                  ans.trim().toUpperCase() !=
+                      q.correctAnswer.trim().toUpperCase();
+            })) {
+          statusFilter.value = ExamResultStatusFilter.all;
+        }
         isLoading.value = false;
       });
       return null;
@@ -48,42 +70,83 @@ class ExamResultScreen extends HookConsumerWidget {
 
     final sub = submission.value;
     final p = paper.value;
-    if (sub != null && p != null) {
-      return _buildResultScaffold(
-        context: context,
-        theme: theme,
-        l10n: l10n,
-        sub: sub,
-        p: p,
-        questions: questions.value,
+    if (sub == null || p == null) {
+      return Scaffold(
+        child: Center(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text(l10n.examResultNotFound),
+              AppGaps.v16,
+              PrimaryButton(
+                onPressed: () => context.go(AppRoutes.exams),
+                child: Text(l10n.backToCatalog),
+              ),
+            ],
+          ),
+        ),
       );
     }
 
-    return Scaffold(
-      child: Center(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Text(l10n.examResultNotFound),
-            AppGaps.v16,
-            PrimaryButton(
-              onPressed: () => context.go(AppRoutes.exams),
-              child: Text(l10n.backToCatalog),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
+    final sectionTitles = {
+      for (final sec in sections.value) sec.id: sec.title,
+    };
 
-  Widget _buildResultScaffold({
-    required BuildContext context,
-    required ThemeData theme,
-    required dynamic l10n,
-    required ExamSubmissionModel sub,
-    required ExamPaperModel p,
-    required List<ExamQuestionModel> questions,
-  }) {
+    var wrongCount = 0;
+    var correctCount = 0;
+    var unansweredCount = 0;
+    for (final q in questions.value) {
+      final ans = sub.answers[q.id];
+      if (ans == null || ans.trim().isEmpty) {
+        unansweredCount++;
+      } else if (ans.trim().toUpperCase() ==
+          q.correctAnswer.trim().toUpperCase()) {
+        correctCount++;
+      } else {
+        wrongCount++;
+      }
+    }
+
+    final filteredQuestions = questions.value.where((q) {
+      if (selectedSectionId.value != null &&
+          q.sectionId != selectedSectionId.value) {
+        return false;
+      }
+      final ans = sub.answers[q.id];
+      final isBlank = ans == null || ans.trim().isEmpty;
+      final isRight =
+          !isBlank &&
+          ans.trim().toUpperCase() == q.correctAnswer.trim().toUpperCase();
+      return switch (statusFilter.value) {
+        ExamResultStatusFilter.all => true,
+        ExamResultStatusFilter.wrong => !isBlank && !isRight,
+        ExamResultStatusFilter.correct => isRight,
+        ExamResultStatusFilter.unanswered => isBlank,
+      };
+    }).toList();
+
+    final summaryBlock = _SummaryColumn(
+      sub: sub,
+      paper: p,
+      sections: sections.value,
+      questions: questions.value,
+      examId: examId,
+      l10n: l10n,
+    );
+
+    final filterBar = ExamResultFilterBar(
+      totalCount: questions.value.length,
+      wrongCount: wrongCount,
+      correctCount: correctCount,
+      unansweredCount: unansweredCount,
+      filteredCount: filteredQuestions.length,
+      selectedStatus: statusFilter.value,
+      onStatusChanged: (f) => statusFilter.value = f,
+      sections: sections.value,
+      selectedSectionId: selectedSectionId.value,
+      onSectionChanged: (s) => selectedSectionId.value = s,
+    );
+
     return Scaffold(
       headers: [
         AppBar(
@@ -97,80 +160,206 @@ class ExamResultScreen extends HookConsumerWidget {
         ),
       ],
       child: SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.all(AppSpacing.md),
-          child: Column(
+        child: context.isDesktop
+            ? Center(
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(
+                    maxWidth: AppDimensions.wideContentMaxWidth,
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.all(AppSpacing.pageDesktop),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        SizedBox(
+                          width: AppDimensions.noteEditorSidebarWidth,
+                          child: SingleChildScrollView(child: summaryBlock),
+                        ),
+                        AppGaps.h24,
+                        Expanded(
+                          child: CustomScrollView(
+                            slivers: [
+                              SliverToBoxAdapter(child: filterBar),
+                              const SliverToBoxAdapter(child: AppGaps.v12),
+                              _buildReviewSliver(
+                                filteredQuestions,
+                                sub,
+                                sectionTitles,
+                                l10n,
+                                theme,
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              )
+            : CustomScrollView(
+                slivers: [
+                  SliverPadding(
+                    padding: const EdgeInsets.fromLTRB(
+                      AppSpacing.md,
+                      AppSpacing.md,
+                      AppSpacing.md,
+                      AppSpacing.none,
+                    ),
+                    sliver: SliverToBoxAdapter(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          summaryBlock,
+                          AppGaps.v20,
+                          filterBar,
+                          AppGaps.v12,
+                        ],
+                      ),
+                    ),
+                  ),
+                  SliverPadding(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: AppSpacing.md,
+                    ),
+                    sliver: _buildReviewSliver(
+                      filteredQuestions,
+                      sub,
+                      sectionTitles,
+                      l10n,
+                      theme,
+                    ),
+                  ),
+                  const SliverPadding(
+                    padding: EdgeInsets.only(bottom: AppSpacing.xl),
+                  ),
+                ],
+              ),
+      ),
+    );
+  }
+
+  Widget _buildReviewSliver(
+    List<ExamQuestionModel> filtered,
+    ExamSubmissionModel sub,
+    Map<String, String> sectionTitles,
+    AppLocalizations l10n,
+    ThemeData theme,
+  ) {
+    if (filtered.isEmpty) {
+      return SliverToBoxAdapter(
+        child: Card(
+          padding: const EdgeInsets.all(AppSpacing.xl),
+          child: Center(
+            child: Text(
+              l10n.examFilterEmpty,
+              style: theme.typography.small.copyWith(
+                color: theme.colorScheme.mutedForeground,
+              ),
+            ),
+          ),
+        ),
+      );
+    }
+
+    return SliverList.builder(
+      itemCount: filtered.length,
+      itemBuilder: (context, index) {
+        final q = filtered[index];
+        return ExamQuestionResultCard(
+          key: ValueKey(q.id),
+          question: q,
+          userAnswer: sub.answers[q.id],
+          l10n: l10n,
+          sectionTitle: sectionTitles[q.sectionId],
+        );
+      },
+    );
+  }
+}
+
+class _SummaryColumn extends StatelessWidget {
+  final ExamSubmissionModel sub;
+  final ExamPaperModel paper;
+  final List<ExamSectionModel> sections;
+  final List<ExamQuestionModel> questions;
+  final String examId;
+  final AppLocalizations l10n;
+
+  const _SummaryColumn({
+    required this.sub,
+    required this.paper,
+    required this.sections,
+    required this.questions,
+    required this.examId,
+    required this.l10n,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        ExamScoreSummaryCard(
+          submission: sub,
+          paper: paper,
+          l10n: l10n,
+          sections: sections,
+          questions: questions,
+        ),
+        AppGaps.v12,
+        IntrinsicHeight(
+          child: Row(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              // Big Result Summary Card
-              ExamScoreSummaryCard(submission: sub, paper: p, l10n: l10n),
-              AppGaps.v16,
-
-              // Action Buttons
-              IntrinsicHeight(
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    Expanded(
-                      child: OutlineButton(
-                        alignment: Alignment.center,
-                        onPressed: () => context.push(AppRoutes.wrongNotebook),
-                        child: Row(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: [
-                            const Icon(
-                              RadixIcons.bookmark,
-                              size: AppIconSize.xsPlus,
-                            ),
-                            AppGaps.h8,
-                            Text(l10n.wrongNotebook),
-                          ],
+              Expanded(
+                child: OutlineButton(
+                  alignment: Alignment.center,
+                  onPressed: () => context.push(AppRoutes.wrongNotebook),
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      const Icon(
+                        RadixIcons.bookmark,
+                        size: AppIconSize.xsPlus,
+                      ),
+                      AppGaps.h8,
+                      Flexible(
+                        child: Text(
+                          l10n.wrongNotebook,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
                         ),
                       ),
-                    ),
-                    AppGaps.h12,
-                    Expanded(
-                      child: PrimaryButton(
-                        alignment: Alignment.center,
-                        onPressed: () =>
-                            context.pushReplacement('/exams/$examId/taking'),
-                        child: Row(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: [
-                            const Icon(
-                              RadixIcons.reload,
-                              size: AppIconSize.xsPlus,
-                            ),
-                            AppGaps.h8,
-                            Text(l10n.retakeExam),
-                          ],
+                    ],
+                  ),
+                ),
+              ),
+              AppGaps.h12,
+              Expanded(
+                child: PrimaryButton(
+                  alignment: Alignment.center,
+                  onPressed: () =>
+                      context.pushReplacement('/exams/$examId/taking'),
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      const Icon(RadixIcons.reload, size: AppIconSize.xsPlus),
+                      AppGaps.h8,
+                      Flexible(
+                        child: Text(
+                          l10n.retakeExam,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
                         ),
                       ),
-                    ),
-                  ],
-                ),
-              ),
-              AppGaps.v24,
-
-              Text(
-                l10n.questionDetails,
-                style: theme.typography.base.copyWith(
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
-              AppGaps.v12,
-
-              ...questions.map(
-                (q) => ExamQuestionResultCard(
-                  question: q,
-                  userAnswer: sub.answers[q.id],
-                  l10n: l10n,
+                    ],
+                  ),
                 ),
               ),
             ],
           ),
         ),
-      ),
+      ],
     );
   }
 }

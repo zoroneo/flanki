@@ -1,37 +1,50 @@
 import 'package:animated_emoji/animated_emoji.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
+import '../../../../core/config/app_config.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/flanki_animated_emoji.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
 
+/// Activity heatmap card displaying daily review intensity across weeks.
 class StatsHeatmapGrid extends StatelessWidget {
-  final List<List<int>> levels;
+  final List<List<int>> heatmapLevels;
   final int streakDays;
-  final AppLocalizations l10n;
+  final int? totalReviews;
+  final bool showTotalReviews;
 
   const StatsHeatmapGrid({
     super.key,
-    required this.levels,
+    required this.heatmapLevels,
     required this.streakDays,
-    required this.l10n,
+    this.totalReviews,
+    this.showTotalReviews = false,
   });
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
+    final l10n = context.l10n;
 
-    return Card(
+    final levels = heatmapLevels.isEmpty
+        ? List.generate(AppConfig.heatmapTotalWeeks, (_) => List.filled(7, 0))
+        : heatmapLevels;
+
+    return FlankiHairlineCard(
       padding: AppEdgeInsets.all16,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
         children: [
           Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Expanded(
                 child: Text(
                   l10n.studyHistory,
-                  style: theme.typography.semiBold,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: context.textStyles.smallSemiBold,
                 ),
               ),
               AppGaps.h8,
@@ -40,49 +53,103 @@ class StatsHeatmapGrid extends StatelessWidget {
                 children: [
                   const FlankiAnimatedEmoji(
                     emoji: AnimatedEmojis.fire,
-                    size: 18.0,
+                    size: AppIconSize.smPlus,
                     interactive: true,
                   ),
                   AppGaps.h4,
                   Text(
                     l10n.streakDays(streakDays),
-                    style: theme.typography.xSmall.copyWith(
-                      color: theme.colorScheme.mutedForeground,
+                    style: context.textStyles.xSmallSemiBold.copyWith(
+                      color: streakDays > 0
+                          ? colors.streakFlame
+                          : theme.colorScheme.mutedForeground,
+                      fontFeatures: const [FontFeature.tabularFigures()],
                     ),
                   ),
                 ],
               ),
             ],
           ),
-          AppGaps.v16,
-          _buildHeatmapLayout(theme),
+          AppGaps.v12,
+          LayoutBuilder(
+            builder: (context, constraints) {
+              final cols = levels.length;
+              final gap = constraints.maxWidth >= 560
+                  ? AppSpacing.xs
+                  : AppSpacing.s3;
+              final rawCellSize =
+                  (constraints.maxWidth - gap * (cols - 1)) / cols;
+              final cellSize = rawCellSize.clamp(6.0, 20.0);
+              final cellRadius = cellSize >= 14
+                  ? AppRadius.borderSm
+                  : AppRadius.borderXs;
+
+              return Center(
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    for (int w = 0; w < cols; w++) ...[
+                      Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          for (int d = 0; d < 7; d++) ...[
+                            Container(
+                              width: cellSize,
+                              height: cellSize,
+                              decoration: BoxDecoration(
+                                color: _levelColor(
+                                  context,
+                                  d < levels[w].length ? levels[w][d] : 0,
+                                ),
+                                borderRadius: cellRadius,
+                              ),
+                            ),
+                            if (d < 6)
+                              SizedBox(height: gap), // allow-magic-dimension
+                          ],
+                        ],
+                      ),
+                      if (w < cols - 1)
+                        SizedBox(width: gap), // allow-magic-dimension
+                    ],
+                  ],
+                ),
+              );
+            },
+          ),
           AppGaps.v12,
           Row(
-            mainAxisAlignment: MainAxisAlignment.end,
             children: [
-              Text(
-                l10n.less,
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                ),
-              ),
-              AppGaps.h6,
-              for (int lvl = 0; lvl <= 4; lvl++) ...[
-                Container(
-                  width: AppDimensions.legendColorDotSize,
-                  height: AppDimensions.legendColorDotSize,
-                  decoration: BoxDecoration(
-                    color: _levelColor(theme, lvl),
-                    borderRadius: AppRadius.borderXs,
+              if (showTotalReviews && totalReviews != null)
+                Expanded(
+                  child: Text(
+                    l10n.statsTotalReviewsInPeriod(totalReviews!),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: context.textStyles.caption,
                   ),
-                ),
-                AppGaps.h4,
-              ],
-              Text(
-                l10n.more,
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                ),
+                )
+              else
+                const Spacer(),
+              Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(l10n.less, style: context.textStyles.caption),
+                  AppGaps.h6,
+                  for (int level = 0; level <= 3; level++) ...[
+                    Container(
+                      width: AppDimensions.legendColorDotSize,
+                      height: AppDimensions.legendColorDotSize,
+                      decoration: BoxDecoration(
+                        color: _levelColor(context, level),
+                        borderRadius: AppRadius.borderXs,
+                      ),
+                    ),
+                    if (level < 3) AppGaps.h4,
+                  ],
+                  AppGaps.h6,
+                  Text(l10n.more, style: context.textStyles.caption),
+                ],
               ),
             ],
           ),
@@ -91,73 +158,13 @@ class StatsHeatmapGrid extends StatelessWidget {
     );
   }
 
-  Widget _buildHeatmapLayout(ThemeData theme) {
-    const rows = 7;
-    final cols = levels.length;
-
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final availableWidth = constraints.maxWidth;
-        const cellSpacing = 3.0;
-        final cellSize = cols > 0
-            ? ((availableWidth - (cols - 1) * cellSpacing) / cols).clamp(
-                6.0,
-                14.0,
-              )
-            : 10.0;
-
-        return SingleChildScrollView(
-          scrollDirection: Axis.horizontal,
-          reverse: true,
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              for (int col = 0; col < cols; col++) ...[
-                if (col > 0) const SizedBox(width: cellSpacing),
-                Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    for (int row = 0; row < rows; row++) ...[
-                      if (row > 0) const SizedBox(height: cellSpacing),
-                      _buildCell(theme, col, row, cellSize),
-                    ],
-                  ],
-                ),
-              ],
-            ],
-          ),
-        );
-      },
-    );
-  }
-
-  Widget _buildCell(ThemeData theme, int col, int row, double size) {
-    final colDays = levels[col];
-    final level = row < colDays.length ? colDays[row] : 0;
-
-    return Container(
-      width: size,
-      height: size,
-      decoration: BoxDecoration(
-        color: _levelColor(theme, level),
-        borderRadius: AppRadius.borderXs,
-      ),
-    );
-  }
-
-  Color _levelColor(ThemeData theme, int level) {
-    final primary = theme.colorScheme.primary;
-    switch (level) {
-      case 1:
-        return primary.withValues(alpha: 0.25);
-      case 2:
-        return primary.withValues(alpha: 0.50);
-      case 3:
-        return primary.withValues(alpha: 0.75);
-      case 4:
-        return primary;
-      default:
-        return theme.colorScheme.muted.withValues(alpha: 0.3);
-    }
+  Color _levelColor(BuildContext context, int level) {
+    final colors = context.colors;
+    return switch (level) {
+      0 => colors.surfaceSubtle,
+      1 => colors.heatmapL1,
+      2 => colors.heatmapL2,
+      _ => colors.heatmapL3,
+    };
   }
 }

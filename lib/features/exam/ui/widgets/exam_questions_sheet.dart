@@ -4,6 +4,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/adaptive_modal.dart';
 import '../../providers/exam_session_notifier.dart';
+import 'exam_question_palette.dart';
 
 class ExamQuestionsSheet {
   const ExamQuestionsSheet._();
@@ -15,6 +16,7 @@ class ExamQuestionsSheet {
     required ThemeData theme,
   }) {
     final l10n = context.l10n;
+    final maxModalHeight = m.MediaQuery.sizeOf(context).height * 0.72;
 
     showAdaptiveModal(
       context: context,
@@ -25,87 +27,60 @@ class ExamQuestionsSheet {
             AppSpacing.lg,
             AppSpacing.sm,
             AppSpacing.lg,
-            AppSpacing.xxl,
+            AppSpacing.xl,
           ),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  Text(
-                    l10n.questionListTitle,
-                    style: theme.typography.base.copyWith(
-                      fontWeight: FontWeight.bold,
-                    ),
-                  ),
-                  IconButton.ghost(
-                    size: ButtonSize.small,
-                    density: ButtonDensity.compact,
-                    icon: const Icon(RadixIcons.cross1, size: AppIconSize.sm),
-                    onPressed: () => Navigator.pop(ctx),
-                  ),
-                ],
-              ),
-              AppGaps.v16,
-              Wrap(
-                spacing: AppSpacing.smPlus,
-                runSpacing: AppSpacing.smPlus,
-                children: List.generate(state.questions.length, (i) {
-                  final q = state.questions[i];
-                  final isAnswered = state.selectedAnswers.containsKey(q.id);
-                  final isFlagged = state.flaggedQuestionIds.contains(q.id);
-                  final isCurrent = state.currentIndex == i;
-
-                  Color bg = theme.colorScheme.muted;
-                  Color fg = theme.colorScheme.foreground;
-                  if (isCurrent) {
-                    bg = theme.colorScheme.primary;
-                    fg = theme.colorScheme.primaryForeground;
-                  } else if (isFlagged) {
-                    bg = AppColors.warning;
-                    fg = theme.colorScheme.primaryForeground;
-                  } else if (isAnswered) {
-                    bg = AppColors.success;
-                    fg = theme.colorScheme.primaryForeground;
-                  }
-
-                  return m.Material(
-                    type: m.MaterialType.transparency,
-                    child: m.InkWell(
-                      onTap: () {
-                        notifier.jumpTo(i);
-                        Navigator.pop(ctx);
-                      },
-                      borderRadius: AppRadius.borderMd,
-                      child: Container(
-                        width: AppDimensions.touchTargetMin,
-                        height: AppDimensions.touchTargetMin,
-                        alignment: Alignment.center,
-                        decoration: BoxDecoration(
-                          color: bg,
-                          borderRadius: AppRadius.borderMd,
-                          border: isCurrent
-                              ? Border.all(
-                                  color: theme.colorScheme.primary,
-                                  width: AppDimensions.borderSelected,
-                                )
-                              : null,
-                        ),
-                        child: Text(
-                          '${i + 1}',
-                          style: theme.typography.small.copyWith(
-                            color: fg,
-                            fontWeight: FontWeight.bold,
+          child: ConstrainedBox(
+            constraints: BoxConstraints(maxHeight: maxModalHeight),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            l10n.questionListTitle,
+                            style: theme.typography.base.copyWith(
+                              color: theme.colorScheme.foreground,
+                              fontWeight: FontWeight.bold,
+                            ),
                           ),
-                        ),
+                          Text(
+                            l10n.examAnsweredProgress(
+                              state.answeredCount,
+                              state.questions.length,
+                            ),
+                            style: theme.typography.xSmall.copyWith(
+                              color: theme.colorScheme.mutedForeground,
+                            ),
+                          ),
+                        ],
                       ),
                     ),
-                  );
-                }),
-              ),
-            ],
+                    IconButton.ghost(
+                      size: ButtonSize.small,
+                      density: ButtonDensity.compact,
+                      icon: const Icon(RadixIcons.cross1, size: AppIconSize.sm),
+                      onPressed: () => Navigator.pop(ctx),
+                    ),
+                  ],
+                ),
+                AppGaps.v12,
+                Flexible(
+                  child: ExamQuestionPalette(
+                    state: state,
+                    onSelectQuestion: (idx) {
+                      notifier.jumpTo(idx);
+                      Navigator.pop(ctx);
+                    },
+                  ),
+                ),
+              ],
+            ),
           ),
         );
       },

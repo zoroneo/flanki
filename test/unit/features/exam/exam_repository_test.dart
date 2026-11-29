@@ -36,45 +36,102 @@ void main() {
     await dbService.close();
   });
 
+  Future<void> seedTestExam() async {
+    final now = DateTime.now().toUtc();
+    await dbService.saveExamPaperWithQuestions(
+      ExamPaperModel(
+        id: 'exam_test_01',
+        title: 'JLPT N3 Test Exam 01',
+        category: ExamCategory.jlpt,
+        level: 'N3',
+        durationMinutes: 30,
+        totalQuestions: 3,
+        createdAt: now,
+        updatedAt: now,
+      ),
+      const [
+        ExamSectionModel(id: 'sec_1', examId: 'exam_test_01', title: 'Vocab', orderIndex: 1),
+        ExamSectionModel(id: 'sec_2', examId: 'exam_test_01', title: 'Grammar', orderIndex: 2),
+      ],
+      const [
+        ExamQuestionModel(
+          id: 'q1',
+          examId: 'exam_test_01',
+          sectionId: 'sec_1',
+          questionNumber: 1,
+          questionText: '重要',
+          options: [
+            ExamQuestionOption(id: 'A', text: 'じゅうよう'),
+            ExamQuestionOption(id: 'B', text: 'じゅうよ'),
+          ],
+          correctAnswer: 'A',
+        ),
+        ExamQuestionModel(
+          id: 'q2',
+          examId: 'exam_test_01',
+          sectionId: 'sec_1',
+          questionNumber: 2,
+          questionText: '親切',
+          options: [
+            ExamQuestionOption(id: 'A', text: 'しんせつ'),
+            ExamQuestionOption(id: 'B', text: 'しんさつ'),
+          ],
+          correctAnswer: 'A',
+        ),
+        ExamQuestionModel(
+          id: 'q3',
+          examId: 'exam_test_01',
+          sectionId: 'sec_2',
+          questionNumber: 3,
+          questionText: 'Test grammar',
+          options: [
+            ExamQuestionOption(id: 'A', text: 'さえ'),
+            ExamQuestionOption(id: 'B', text: 'ほど'),
+          ],
+          correctAnswer: 'B',
+        ),
+      ],
+    );
+  }
+
   group('ExamRepository Unit Tests', () {
     test(
-      'getExamCatalog auto-seeds sample exams when database is empty',
+      'getExamCatalog returns empty list when database is empty',
       () async {
         final catalog = await repo.getExamCatalog();
-        expect(catalog, isNotEmpty);
-        expect(catalog.first.id, equals('jlpt_n3_mock_01'));
-        expect(catalog.first.category, equals(ExamCategory.jlpt));
-        expect(catalog.first.level, equals('N3'));
-        expect(catalog.first.totalQuestions, equals(3));
+        expect(catalog, isEmpty);
       },
     );
 
     test(
       'getExamPaper, sections and questions return valid exam structure',
       () async {
-        // Seed via catalog call
-        await repo.getExamCatalog();
+        await seedTestExam();
 
-        final paper = await repo.getExamPaper('jlpt_n3_mock_01');
+        final catalog = await repo.getExamCatalog();
+        expect(catalog.length, equals(1));
+        expect(catalog.first.id, equals('exam_test_01'));
+
+        final paper = await repo.getExamPaper('exam_test_01');
         expect(paper, isNotNull);
-        expect(paper!.title, equals('JLPT N3 Mock Exam 01'));
+        expect(paper!.title, equals('JLPT N3 Test Exam 01'));
 
-        final sections = await repo.getExamSections('jlpt_n3_mock_01');
+        final sections = await repo.getExamSections('exam_test_01');
         expect(sections.length, equals(2));
 
-        final questions = await repo.getExamQuestions('jlpt_n3_mock_01');
+        final questions = await repo.getExamQuestions('exam_test_01');
         expect(questions.length, equals(3));
         expect(questions.first.questionText, contains('重要'));
       },
     );
 
     test('submitExam persists submission, saves wrong questions, and enqueues outbox mutations', () async {
-      await repo.getExamCatalog();
+      await seedTestExam();
       final now = DateTime.now().toUtc();
 
       final submission = ExamSubmissionModel(
         id: 'sub_001',
-        examId: 'jlpt_n3_mock_01',
+        examId: 'exam_test_01',
         score: 80,
         totalCorrect: 8,
         totalQuestions: 10,
@@ -86,7 +143,7 @@ void main() {
       final wrongQuestions = [
         WrongQuestionModel(
           id: 'wq_001',
-          examId: 'jlpt_n3_mock_01',
+          examId: 'exam_test_01',
           questionId: 'q2',
           userAnswer: 'B',
           explanation: '親切 (しんせつ) nghĩa là tốt bụng.',
@@ -102,7 +159,7 @@ void main() {
       );
 
       // Check submission persisted
-      final submissions = await repo.getSubmissions('jlpt_n3_mock_01');
+      final submissions = await repo.getSubmissions('exam_test_01');
       expect(submissions.length, equals(1));
       expect(submissions.first.id, equals('sub_001'));
       expect(submissions.first.score, equals(80));
@@ -110,7 +167,7 @@ void main() {
 
       // Check wrong question saved
       final savedWrongs = await repo.getWrongQuestions(
-        examId: 'jlpt_n3_mock_01',
+        examId: 'exam_test_01',
       );
       expect(savedWrongs.length, equals(1));
       expect(savedWrongs.first.id, equals('wq_001'));
@@ -124,12 +181,12 @@ void main() {
     });
 
     test('updateWrongQuestionStatus transitions status correctly', () async {
-      await repo.getExamCatalog();
+      await seedTestExam();
       final now = DateTime.now().toUtc();
 
       final wrongQuestion = WrongQuestionModel(
         id: 'wq_002',
-        examId: 'jlpt_n3_mock_01',
+        examId: 'exam_test_01',
         questionId: 'q3',
         userAnswer: 'A',
         explanation: 'Sample explanation',
@@ -141,7 +198,7 @@ void main() {
       await repo.submitExam(
         submission: ExamSubmissionModel(
           id: 'sub_002',
-          examId: 'jlpt_n3_mock_01',
+          examId: 'exam_test_01',
           score: 90,
           totalCorrect: 9,
           totalQuestions: 10,

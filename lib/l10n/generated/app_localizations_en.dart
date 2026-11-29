@@ -1630,6 +1630,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get correctBadge => 'Correct';
 
   @override
+  String get incorrectBadge => 'Incorrect';
+
+  @override
   String explanationPrefix(String exp) {
     return 'Explanation: $exp';
   }
@@ -2408,4 +2411,117 @@ class AppLocalizationsEn extends AppLocalizations {
   String grammarUnitsShortCount(int count) {
     return '$count units';
   }
+
+  @override
+  String get statsPeriodModalTitle => 'Time range';
+
+  @override
+  String get statsPeriod7Days => 'Last 7 days';
+
+  @override
+  String get statsPeriod30Days => 'Last 30 days';
+
+  @override
+  String get statsPeriod90Days => 'Last 90 days';
+
+  @override
+  String get statsPeriodAll => 'All time';
+
+  @override
+  String get statsRetentionFsrsLabel => 'Retention rate (FSRS)';
+
+  @override
+  String statsStudyMinutes(int minutes) {
+    return '$minutes min';
+  }
+
+  @override
+  String statsDeltaPositive(int delta) {
+    return '+$delta vs yesterday';
+  }
+
+  @override
+  String statsDeltaNegative(int delta) {
+    return '$delta vs yesterday';
+  }
+
+  @override
+  String statsAvgSecondsPerCard(int seconds) {
+    return 'Avg ${seconds}s / card';
+  }
+
+  @override
+  String get statsStreakTitle => 'Current streak';
+
+  @override
+  String statsTotalReviewsInPeriod(int count) {
+    return '$count reviews in period';
+  }
+
+  @override
+  String get statsCardMaturityTitle => 'Card maturity';
+
+  @override
+  String get statsMatureDetailLabel => 'Mature (21+ days)';
+
+  @override
+  String get statsNewCardsLabel => 'New cards';
+
+  @override
+  String statsCountWithPercent(int count, int percent) {
+    return '$count · $percent%';
+  }
+
+  @override
+  String get examFilterAll => 'All';
+
+  @override
+  String get examFilterWrong => 'Incorrect';
+
+  @override
+  String get examFilterCorrect => 'Correct';
+
+  @override
+  String get examFilterUnanswered => 'Unanswered';
+
+  @override
+  String get examAllSections => 'All sections';
+
+  @override
+  String get examAccuracyStat => 'Accuracy';
+
+  @override
+  String get examSectionBreakdown => 'Section breakdown';
+
+  @override
+  String examAnsweredProgress(int answered, int total) {
+    return '$answered/$total answered';
+  }
+
+  @override
+  String get examReplayAudio => 'Replay audio';
+
+  @override
+  String get examUserPickLabel => 'Your answer';
+
+  @override
+  String get examCorrectAnswerLabel => 'Correct answer';
+
+  @override
+  String get examFilterEmpty => 'No questions match this filter.';
+
+  @override
+  String get examPaletteLegendCurrent => 'Current';
+
+  @override
+  String get examPaletteLegendAnswered => 'Answered';
+
+  @override
+  String get examPaletteLegendFlagged => 'Saved';
+
+  @override
+  String get examShowPassage => 'Show passage';
+
+  @override
+  String get examHidePassage => 'Hide passage';
 }

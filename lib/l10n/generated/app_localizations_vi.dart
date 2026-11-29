@@ -1626,6 +1626,9 @@ class AppLocalizationsVi extends AppLocalizations {
   String get correctBadge => 'Đúng';
 
   @override
+  String get incorrectBadge => 'Sai';
+
+  @override
   String explanationPrefix(String exp) {
     return 'Giải thích: $exp';
   }
@@ -2407,4 +2410,117 @@ class AppLocalizationsVi extends AppLocalizations {
   String grammarUnitsShortCount(int count) {
     return '$count bài';
   }
+
+  @override
+  String get statsPeriodModalTitle => 'Khoảng thời gian';
+
+  @override
+  String get statsPeriod7Days => '7 ngày qua';
+
+  @override
+  String get statsPeriod30Days => '30 ngày qua';
+
+  @override
+  String get statsPeriod90Days => '90 ngày qua';
+
+  @override
+  String get statsPeriodAll => 'Tất cả';
+
+  @override
+  String get statsRetentionFsrsLabel => 'Tỷ lệ ghi nhớ (FSRS)';
+
+  @override
+  String statsStudyMinutes(int minutes) {
+    return '$minutes phút';
+  }
+
+  @override
+  String statsDeltaPositive(int delta) {
+    return '+$delta so với hôm qua';
+  }
+
+  @override
+  String statsDeltaNegative(int delta) {
+    return '$delta so với hôm qua';
+  }
+
+  @override
+  String statsAvgSecondsPerCard(int seconds) {
+    return 'Trung bình ${seconds}s / thẻ';
+  }
+
+  @override
+  String get statsStreakTitle => 'Chuỗi liên tục';
+
+  @override
+  String statsTotalReviewsInPeriod(int count) {
+    return '$count lượt ôn trong kỳ';
+  }
+
+  @override
+  String get statsCardMaturityTitle => 'Trạng thái thẻ nhớ';
+
+  @override
+  String get statsMatureDetailLabel => 'Thuộc vững (21+ ngày)';
+
+  @override
+  String get statsNewCardsLabel => 'Thẻ mới';
+
+  @override
+  String statsCountWithPercent(int count, int percent) {
+    return '$count · $percent%';
+  }
+
+  @override
+  String get examFilterAll => 'Tất cả';
+
+  @override
+  String get examFilterWrong => 'Làm sai';
+
+  @override
+  String get examFilterCorrect => 'Đúng';
+
+  @override
+  String get examFilterUnanswered => 'Bỏ trống';
+
+  @override
+  String get examAllSections => 'Tất cả phần';
+
+  @override
+  String get examAccuracyStat => 'Chính xác';
+
+  @override
+  String get examSectionBreakdown => 'Phân tích theo phần';
+
+  @override
+  String examAnsweredProgress(int answered, int total) {
+    return '$answered/$total đã làm';
+  }
+
+  @override
+  String get examReplayAudio => 'Nghe lại';
+
+  @override
+  String get examUserPickLabel => 'Bạn chọn';
+
+  @override
+  String get examCorrectAnswerLabel => 'Đáp án đúng';
+
+  @override
+  String get examFilterEmpty => 'Không có câu hỏi nào thuộc bộ lọc này.';
+
+  @override
+  String get examPaletteLegendCurrent => 'Đang xem';
+
+  @override
+  String get examPaletteLegendAnswered => 'Đã làm';
+
+  @override
+  String get examPaletteLegendFlagged => 'Đã lưu';
+
+  @override
+  String get examShowPassage => 'Hiện đoạn văn';
+
+  @override
+  String get examHidePassage => 'Thu gọn';
 }
