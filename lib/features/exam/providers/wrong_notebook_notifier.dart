@@ -56,6 +56,7 @@ class WrongNotebookNotifier extends Notifier<WrongNotebookState> {
           ? allWrongs
           : allWrongs.where((q) => q.status == state.filterStatus).toList();
 
+      if (!ref.mounted) return;
       state = state.copyWith(
         isLoading: false,
         questions: filteredQuestions,

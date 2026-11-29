@@ -422,7 +422,7 @@ class SupabaseSyncEngine {
       }).toList();
 
       final pruneMissing = category == null && level == null;
-      if (papers.isNotEmpty || pruneMissing) {
+      if (papers.isNotEmpty) {
         await _dbService.saveExamCatalog(papers, pruneMissing: pruneMissing);
       }
       return papers;

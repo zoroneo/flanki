@@ -130,17 +130,19 @@ void main() {
 
         expect(find.text('flanki_user@example.com'), findsOneWidget);
 
-        // Tap Sync button (PrimaryButton)
-        final primaryButtons = find.byType(PrimaryButton);
-        expect(primaryButtons, findsOneWidget);
-        await tester.tap(primaryButtons);
+        // Tap Sync pill button
+        final syncButton = find.text('Sync');
+        expect(syncButton, findsOneWidget);
+        await tester.tap(syncButton);
         await tester.pumpAndSettle();
         expect(syncNowCalled, isTrue);
 
-        // Tap Sign Out button (OutlineButton for Cloud)
-        final outlineButtons = find.byType(OutlineButton);
-        expect(outlineButtons, findsWidgets);
-        await tester.tap(outlineButtons.first);
+        // Open Cloud account modal and tap Sign Out
+        await tester.tap(find.text('flanki_user@example.com'));
+        await tester.pumpAndSettle();
+        final logoutButton = find.byIcon(LucideIcons.logOut);
+        expect(logoutButton, findsOneWidget);
+        await tester.tap(logoutButton);
         await tester.pumpAndSettle();
         expect(signOutCalled, isTrue);
       },

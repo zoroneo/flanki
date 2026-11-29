@@ -34,8 +34,76 @@ void main() {
 
     repo = ExamRepository(dbService: dbService, syncEngine: syncEngine);
 
-    // Pre-populate sample catalog
-    await repo.getExamCatalog();
+    // Pre-populate test exam fixture
+    await dbService.saveExamPaperWithQuestions(
+      ExamPaperModel(
+        id: 'jlpt_n3_mock_01',
+        title: 'JLPT N3 Mock Exam 01',
+        category: ExamCategory.jlpt,
+        level: 'N3',
+        durationMinutes: 30,
+        totalQuestions: 3,
+        passingScore: 60,
+        isDownloaded: true,
+        createdAt: DateTime(2026),
+        updatedAt: DateTime(2026),
+      ),
+      const [
+        ExamSectionModel(
+          id: 'sec_01',
+          examId: 'jlpt_n3_mock_01',
+          title: 'Vocabulary',
+          orderIndex: 0,
+        ),
+        ExamSectionModel(
+          id: 'sec_02',
+          examId: 'jlpt_n3_mock_01',
+          title: 'Grammar',
+          orderIndex: 1,
+        ),
+      ],
+      const [
+        ExamQuestionModel(
+          id: 'q_01',
+          examId: 'jlpt_n3_mock_01',
+          sectionId: 'sec_01',
+          questionNumber: 1,
+          questionText: 'Q1',
+          options: [
+            ExamQuestionOption(id: 'A', text: 'A'),
+            ExamQuestionOption(id: 'B', text: 'B'),
+          ],
+          correctAnswer: 'A',
+          points: 10,
+        ),
+        ExamQuestionModel(
+          id: 'q_02',
+          examId: 'jlpt_n3_mock_01',
+          sectionId: 'sec_01',
+          questionNumber: 2,
+          questionText: 'Q2',
+          options: [
+            ExamQuestionOption(id: 'A', text: 'A'),
+            ExamQuestionOption(id: 'B', text: 'B'),
+          ],
+          correctAnswer: 'B',
+          points: 10,
+        ),
+        ExamQuestionModel(
+          id: 'q_03',
+          examId: 'jlpt_n3_mock_01',
+          sectionId: 'sec_02',
+          questionNumber: 3,
+          questionText: 'Q3',
+          options: [
+            ExamQuestionOption(id: 'A', text: 'A'),
+            ExamQuestionOption(id: 'C', text: 'C'),
+          ],
+          correctAnswer: 'A',
+          points: 10,
+        ),
+      ],
+    );
 
     container = ProviderContainer(
       overrides: [examRepositoryProvider.overrideWithValue(repo)],

@@ -13,6 +13,7 @@ import 'package:flanki/features/browser/models/card_browser_state.dart';
 import 'package:flanki/features/decks/providers/deck_notifier.dart';
 import 'package:flanki/features/editor/providers/note_editor_notifier.dart';
 import 'package:flanki/features/exam/data/exam_repository.dart';
+import 'package:flanki/features/exam/models/exam_models.dart';
 import 'package:flanki/features/exam/providers/exam_catalog_notifier.dart';
 import 'package:flanki/features/exam/providers/exam_session_notifier.dart';
 import 'package:flanki/features/exam/providers/wrong_notebook_notifier.dart';
@@ -130,7 +131,69 @@ void main() {
       examRepo = ExamRepository(dbService: dbService, syncEngine: syncEngine);
       grammarRepo = GrammarRepository(db);
       await grammarRepo.init();
-      await examRepo.getExamCatalog();
+      await dbService.saveExamPaperWithQuestions(
+        ExamPaperModel(
+          id: 'jlpt_n3_mock_01',
+          title: 'JLPT N3 Mock Exam 01',
+          category: ExamCategory.jlpt,
+          level: 'N3',
+          durationMinutes: 30,
+          totalQuestions: 3,
+          passingScore: 60,
+          isDownloaded: true,
+          createdAt: DateTime(2026),
+          updatedAt: DateTime(2026),
+        ),
+        const [
+          ExamSectionModel(
+            id: 'sec_01',
+            examId: 'jlpt_n3_mock_01',
+            title: 'Vocabulary',
+            orderIndex: 0,
+          ),
+        ],
+        const [
+          ExamQuestionModel(
+            id: 'q_01',
+            examId: 'jlpt_n3_mock_01',
+            sectionId: 'sec_01',
+            questionNumber: 1,
+            questionText: 'Q1',
+            options: [
+              ExamQuestionOption(id: 'A', text: 'A'),
+              ExamQuestionOption(id: 'B', text: 'B'),
+            ],
+            correctAnswer: 'A',
+            points: 10,
+          ),
+          ExamQuestionModel(
+            id: 'q_02',
+            examId: 'jlpt_n3_mock_01',
+            sectionId: 'sec_01',
+            questionNumber: 2,
+            questionText: 'Q2',
+            options: [
+              ExamQuestionOption(id: 'A', text: 'A'),
+              ExamQuestionOption(id: 'B', text: 'B'),
+            ],
+            correctAnswer: 'B',
+            points: 10,
+          ),
+          ExamQuestionModel(
+            id: 'q_03',
+            examId: 'jlpt_n3_mock_01',
+            sectionId: 'sec_01',
+            questionNumber: 3,
+            questionText: 'Q3',
+            options: [
+              ExamQuestionOption(id: 'A', text: 'A'),
+              ExamQuestionOption(id: 'C', text: 'C'),
+            ],
+            correctAnswer: 'A',
+            points: 10,
+          ),
+        ],
+      );
 
       container = ProviderContainer(
         overrides: [

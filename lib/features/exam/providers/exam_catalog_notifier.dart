@@ -52,6 +52,7 @@ class ExamCatalogNotifier extends Notifier<ExamCatalogState> {
         category: state.selectedCategory,
         level: state.selectedLevel,
       );
+      if (!ref.mounted) return;
       state = state.copyWith(papers: onlinePapers);
     } catch (e) {
       state = state.copyWith(isLoading: false, error: e.toString());
