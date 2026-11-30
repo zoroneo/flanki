@@ -255,10 +255,13 @@ class _AnswerContrastRow extends StatelessWidget {
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(label, style: context.textStyles.nav.copyWith(
-          fontWeight: FontWeight.w400,
-          color: Theme.of(context).colorScheme.mutedForeground,
-        )),
+        Text(
+          label,
+          style: context.textStyles.nav.copyWith(
+            fontWeight: FontWeight.w400,
+            color: Theme.of(context).colorScheme.mutedForeground,
+          ),
+        ),
         AppGaps.h12,
         Expanded(
           child: Text(

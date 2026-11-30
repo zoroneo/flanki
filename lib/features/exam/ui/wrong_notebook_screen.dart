@@ -105,10 +105,7 @@ class WrongNotebookScreen extends HookConsumerWidget {
                 title: Row(
                   children: [
                     if (isDesktop) ...[
-                      Text(
-                        '/',
-                        style: context.textStyles.smallMuted,
-                      ),
+                      Text('/', style: context.textStyles.smallMuted),
                       AppGaps.h8,
                     ],
                     Flexible(
@@ -147,9 +144,7 @@ class WrongNotebookScreen extends HookConsumerWidget {
                             size: AppIconSize.xsPlus,
                           ),
                           AppGaps.h6,
-                          Text(
-                            l10n.wrongDrillStartCta(drillQuestions.length),
-                          ),
+                          Text(l10n.wrongDrillStartCta(drillQuestions.length)),
                         ],
                       ),
                     )
@@ -297,7 +292,10 @@ class WrongNotebookScreen extends HookConsumerWidget {
               ),
             Expanded(
               child: filteredItems.isEmpty
-                  ? _buildEmptyState(context, hasAnyItems: state.allItems.isNotEmpty)
+                  ? _buildEmptyState(
+                      context,
+                      hasAnyItems: state.allItems.isNotEmpty,
+                    )
                   : ListView.separated(
                       padding: EdgeInsets.fromLTRB(
                         hPadding,

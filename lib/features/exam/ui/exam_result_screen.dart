@@ -17,11 +17,7 @@ class ExamResultScreen extends HookConsumerWidget {
   final ({ExamSubmissionModel submission, List<ExamQuestionModel> questions})?
   drillResult;
 
-  const ExamResultScreen({
-    super.key,
-    required this.examId,
-    this.drillResult,
-  });
+  const ExamResultScreen({super.key, required this.examId, this.drillResult});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {

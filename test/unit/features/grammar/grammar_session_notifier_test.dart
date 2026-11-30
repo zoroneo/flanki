@@ -249,121 +249,121 @@ void main() {
       },
     );
 
+    test('Cross-unit Ghost review updates original unitId instead of globalReviewUnitId', () async {
+      final now = DateTime.now().toUtc();
+      await repo.saveProgress(
+        GrammarProgressModel(
+          unitId: 'unit-02-real',
+          exerciseId: 'ex_01',
+          stability: 0.4,
+          difficulty: 5.0,
+          due: now.subtract(const Duration(hours: 2)),
+          lastStudied: now.subtract(const Duration(days: 1)),
+          reps: 1,
+          lapses: 1,
+          isGhost: true,
+          isCompleted: true,
+          updatedAt: now,
+        ),
+      );
+
+      const ex = GrammarExercise(
+        id: 'ex_01',
+        type: GrammarExerciseType.listening,
+        difficulty: GrammarDifficulty.recognition,
+        prompt: '',
+        options: ['A', 'B', 'C'],
+        correctAnswer: 'B',
+        audioUrl: 'toeic/foundation/audio/part2_test1.mp3',
+        transcript: 'Where is the meeting? B. In Room 201.',
+        explanation: GrammarExplanation(
+          translation: 'Cuộc họp ở đâu?',
+          keySignal: 'Where',
+          rule: 'WH-question',
+          whyCorrect: 'Room 201 trả lời cho Where',
+        ),
+      );
+
+      expect(GrammarAnswerEvaluator.isCorrect(ex, 'B'), isTrue);
+
+      notifier.startCrossUnitSession([
+        (unitId: 'unit-02-real', exercise: ex),
+      ], isGhostChallenge: true);
+
+      notifier.selectAnswer('B');
+      final ok = await notifier.submitAnswer();
+      expect(ok, isTrue);
+
+      // Must clear Ghost on unit-02-real, NOT write to grammar_review
+      final realProgress = repo.getProgress('unit-02-real', 'ex_01');
+      expect(realProgress, isNotNull);
+      expect(realProgress!.isGhost, isFalse);
+      expect(
+        repo.getProgress(GrammarConstants.globalReviewUnitId, 'ex_01'),
+        isNull,
+      );
+    });
+
     test(
-      'Cross-unit Ghost review updates original unitId instead of globalReviewUnitId',
-      () async {
-        final now = DateTime.now().toUtc();
-        await repo.saveProgress(
-          GrammarProgressModel(
-            unitId: 'unit-02-real',
-            exerciseId: 'ex_01',
-            stability: 0.4,
-            difficulty: 5.0,
-            due: now.subtract(const Duration(hours: 2)),
-            lastStudied: now.subtract(const Duration(days: 1)),
-            reps: 1,
-            lapses: 1,
-            isGhost: true,
-            isCompleted: true,
-            updatedAt: now,
-          ),
-        );
-
-        const ex = GrammarExercise(
-          id: 'ex_01',
-          type: GrammarExerciseType.listening,
-          difficulty: GrammarDifficulty.recognition,
-          prompt: '',
-          options: ['A', 'B', 'C'],
-          correctAnswer: 'B',
-          audioUrl: 'toeic/foundation/audio/part2_test1.mp3',
-          transcript: 'Where is the meeting? B. In Room 201.',
-          explanation: GrammarExplanation(
-            translation: 'Cuộc họp ở đâu?',
-            keySignal: 'Where',
-            rule: 'WH-question',
-            whyCorrect: 'Room 201 trả lời cho Where',
-          ),
-        );
-
-        expect(GrammarAnswerEvaluator.isCorrect(ex, 'B'), isTrue);
-
-        notifier.startCrossUnitSession([
-          (unitId: 'unit-02-real', exercise: ex),
-        ], isGhostChallenge: true);
-
-        notifier.selectAnswer('B');
-        final ok = await notifier.submitAnswer();
-        expect(ok, isTrue);
-
-        // Must clear Ghost on unit-02-real, NOT write to grammar_review
-        final realProgress = repo.getProgress('unit-02-real', 'ex_01');
-        expect(realProgress, isNotNull);
-        expect(realProgress!.isGhost, isFalse);
-        expect(
-          repo.getProgress(GrammarConstants.globalReviewUnitId, 'ex_01'),
-          isNull,
-        );
-      },
-    );
-
-    test('GrammarUnit parses dynamic contrastMatrix and Listening media fields', () {
-      final json = <String, dynamic>{
-        'unitId': 'unit-15-listening-p1',
-        'title': 'Unit 15: Listening Part 1',
-        'category': 'capstone',
-        'level': 1,
-        'kind': 'listening',
-        'coreConcept': '<b>Part 1</b><br/>Mô tả tranh',
-        'contrastMatrix': {
-          'left': {
-            'title': 'Đang diễn ra',
-            'subtitle': 'Action',
-            'nature': 'Be + V-ing',
-            'example': 'She is typing.',
-            'meaning': 'Đang gõ phím',
-          },
-          'right': {
-            'title': 'Trạng thái',
-            'subtitle': 'State',
-            'nature': 'Be + being + V3/ed',
-            'example': 'The door is open.',
-            'meaning': 'Cửa đang mở',
-          },
-        },
-        'formulas': <String, dynamic>{},
-        'commonTraps': <dynamic>[],
-        'exercises': [
-          {
-            'id': 'ex_l1',
-            'type': 'listening',
-            'difficulty': 1,
-            'prompt': '',
-            'options': ['A', 'B', 'C', 'D'],
-            'correctAnswer': 'A',
-            'audioUrl': 'toeic/foundation/audio/part1_test1.mp3',
-            'imageUrl': 'toeic/foundation/images/part1_img_01.webp',
-            'transcript': '(A) They are wearing safety glasses.',
-            'explanation': {
-              'translation': 'Họ đang đeo kính bảo hộ.',
-              'keySignal': 'safety glasses',
-              'rule': 'Part 1 action',
-              'whyCorrect': 'Khớp tranh',
+      'GrammarUnit parses dynamic contrastMatrix and Listening media fields',
+      () {
+        final json = <String, dynamic>{
+          'unitId': 'unit-15-listening-p1',
+          'title': 'Unit 15: Listening Part 1',
+          'category': 'capstone',
+          'level': 1,
+          'kind': 'listening',
+          'coreConcept': '<b>Part 1</b><br/>Mô tả tranh',
+          'contrastMatrix': {
+            'left': {
+              'title': 'Đang diễn ra',
+              'subtitle': 'Action',
+              'nature': 'Be + V-ing',
+              'example': 'She is typing.',
+              'meaning': 'Đang gõ phím',
+            },
+            'right': {
+              'title': 'Trạng thái',
+              'subtitle': 'State',
+              'nature': 'Be + being + V3/ed',
+              'example': 'The door is open.',
+              'meaning': 'Cửa đang mở',
             },
           },
-        ],
-      };
+          'formulas': <String, dynamic>{},
+          'commonTraps': <dynamic>[],
+          'exercises': [
+            {
+              'id': 'ex_l1',
+              'type': 'listening',
+              'difficulty': 1,
+              'prompt': '',
+              'options': ['A', 'B', 'C', 'D'],
+              'correctAnswer': 'A',
+              'audioUrl': 'toeic/foundation/audio/part1_test1.mp3',
+              'imageUrl': 'toeic/foundation/images/part1_img_01.webp',
+              'transcript': '(A) They are wearing safety glasses.',
+              'explanation': {
+                'translation': 'Họ đang đeo kính bảo hộ.',
+                'keySignal': 'safety glasses',
+                'rule': 'Part 1 action',
+                'whyCorrect': 'Khớp tranh',
+              },
+            },
+          ],
+        };
 
-      final unit = GrammarUnit.fromJson(json);
-      expect(unit.kind, equals(GrammarUnitKind.listening));
-      expect(unit.contrastMatrix, isNotNull);
-      expect(unit.contrastMatrix!.left.title, equals('Đang diễn ra'));
-      expect(unit.listeningExercises.length, equals(1));
-      expect(
-        unit.listeningExercises.first.audioUrl,
-        equals('toeic/foundation/audio/part1_test1.mp3'),
-      );
-      expect(unit.extraGuides, isEmpty);
-    });
+        final unit = GrammarUnit.fromJson(json);
+        expect(unit.kind, equals(GrammarUnitKind.listening));
+        expect(unit.contrastMatrix, isNotNull);
+        expect(unit.contrastMatrix!.left.title, equals('Đang diễn ra'));
+        expect(unit.listeningExercises.length, equals(1));
+        expect(
+          unit.listeningExercises.first.audioUrl,
+          equals('toeic/foundation/audio/part1_test1.mp3'),
+        );
+        expect(unit.extraGuides, isEmpty);
+      },
+    );
   });
 }

@@ -197,9 +197,8 @@ void main() {
       ProviderScope(
         overrides: [
           grammarUnitsProvider.overrideWith((ref) async => [mockUnit]),
-          grammarUnitProvider(
-            'unit-01-tenses',
-          ).overrideWith((ref) async => mockUnit),
+          grammarUnitProvider('unit-01-tenses')
+              .overrideWith((ref) async => mockUnit),
           localeNotifierProvider.overrideWith(TestVietnameseLocaleNotifier.new),
         ],
         child: const FlankiApp(),
@@ -246,9 +245,8 @@ void main() {
       ProviderScope(
         overrides: [
           grammarUnitsProvider.overrideWith((ref) async => [mockUnit]),
-          grammarUnitProvider(
-            'unit-01-tenses',
-          ).overrideWith((ref) async => mockUnit),
+          grammarUnitProvider('unit-01-tenses')
+              .overrideWith((ref) async => mockUnit),
           localeNotifierProvider.overrideWith(TestVietnameseLocaleNotifier.new),
         ],
         child: const FlankiApp(),

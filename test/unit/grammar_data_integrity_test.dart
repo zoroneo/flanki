@@ -66,7 +66,8 @@ void main() {
               expect(
                 ex.options.length,
                 inInclusiveRange(3, 4),
-                reason: '$filename ${ex.id}: choice/listening needs 3-4 options',
+                reason:
+                    '$filename ${ex.id}: choice/listening needs 3-4 options',
               );
               expect(
                 ex.options.contains(ex.correctAnswer),

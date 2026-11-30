@@ -215,50 +215,49 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   group('WrongNotebookScreen Stitch redesign', () {
-    testWidgets('mobile renders enriched cards, answer contrast, filters, and transitions status',
-        (WidgetTester tester) async {
-      setTestViewport(tester, size: TestViewports.standardMobile);
+    testWidgets(
+      'mobile renders enriched cards, answer contrast, filters, and transitions status',
+      (WidgetTester tester) async {
+        setTestViewport(tester, size: TestViewports.standardMobile);
 
-      final fakeNotifier = _FakeWrongNotebookNotifier(_sampleState());
-      await tester.pumpWidget(_buildRouterHarness(notifier: fakeNotifier));
-      await tester.pumpAndSettle();
+        final fakeNotifier = _FakeWrongNotebookNotifier(_sampleState());
+        await tester.pumpWidget(_buildRouterHarness(notifier: fakeNotifier));
+        await tester.pumpAndSettle();
 
-      expect(find.byType(WrongNotebookCard), findsNWidgets(3));
-      expect(find.byType(FlankiFilterChip), findsNWidgets(4));
+        expect(find.byType(WrongNotebookCard), findsNWidgets(3));
+        expect(find.byType(FlankiFilterChip), findsNWidgets(4));
 
-      // Header count + drill CTA
-      expect(find.text('3 câu'), findsOneWidget);
-      expect(find.text('Ôn tập ngay 2 câu chưa thuộc'), findsOneWidget);
+        // Header count + drill CTA
+        expect(find.text('3 câu'), findsOneWidget);
+        expect(find.text('Ôn tập ngay 2 câu chưa thuộc'), findsOneWidget);
 
-      // Enriched prompt, contrast, repeat badge, explanation
-      expect(find.text('会議の【予定】が変更になりました。'), findsOneWidget);
-      expect(find.text('JLPT N3 Mock 01 · Câu 2'), findsOneWidget);
-      expect(find.text('Sai 2 lần'), findsOneWidget);
-      expect(find.text('B. よて'), findsOneWidget);
-      expect(find.text('A. よてい'), findsOneWidget);
+        // Enriched prompt, contrast, repeat badge, explanation
+        expect(find.text('会議の【予定】が変更になりました。'), findsOneWidget);
+        expect(find.text('JLPT N3 Mock 01 · Câu 2'), findsOneWidget);
+        expect(find.text('Sai 2 lần'), findsOneWidget);
+        expect(find.text('B. よて'), findsOneWidget);
+        expect(find.text('A. よてい'), findsOneWidget);
 
-      // Status filter to New Mistake -> shows only 1 card
-      await tester.tap(find.widgetWithText(FlankiFilterChip, 'Mới sai'));
-      await tester.pumpAndSettle();
-      expect(find.byType(WrongNotebookCard), findsOneWidget);
+        // Status filter to New Mistake -> shows only 1 card
+        await tester.tap(find.widgetWithText(FlankiFilterChip, 'Mới sai'));
+        await tester.pumpAndSettle();
+        expect(find.byType(WrongNotebookCard), findsOneWidget);
 
-      // Move to Reviewing
-      await tester.tap(find.text('Chuyển Đang ôn'));
-      await tester.pumpAndSettle();
-      expect(
-        fakeNotifier.updates,
-        contains((id: 'w1', status: WrongQuestionStatus.reviewing)),
-      );
-      expect(tester.takeException(), isNull);
-    });
+        // Move to Reviewing
+        await tester.tap(find.text('Chuyển Đang ôn'));
+        await tester.pumpAndSettle();
+        expect(
+          fakeNotifier.updates,
+          contains((id: 'w1', status: WrongQuestionStatus.reviewing)),
+        );
+        expect(tester.takeException(), isNull);
+      },
+    );
 
-    testWidgets('renders without overflow on 320px at 1.3x text scale',
-        (WidgetTester tester) async {
-      setTestViewport(
-        tester,
-        size: TestViewports.smallMobile,
-        textScale: 1.3,
-      );
+    testWidgets('renders without overflow on 320px at 1.3x text scale', (
+      WidgetTester tester,
+    ) async {
+      setTestViewport(tester, size: TestViewports.smallMobile, textScale: 1.3);
 
       final fakeNotifier = _FakeWrongNotebookNotifier(_sampleState());
       await tester.pumpWidget(_buildRouterHarness(notifier: fakeNotifier));
@@ -268,45 +267,52 @@ void main() {
       expect(tester.takeException(), isNull);
     });
 
-    testWidgets('desktop renders 4:8 layout with sidebar summary and drill CTA',
-        (WidgetTester tester) async {
-      setTestViewport(tester, size: TestViewports.desktop);
+    testWidgets(
+      'desktop renders 4:8 layout with sidebar summary and drill CTA',
+      (WidgetTester tester) async {
+        setTestViewport(tester, size: TestViewports.desktop);
 
-      final fakeNotifier = _FakeWrongNotebookNotifier(_sampleState());
-      await tester.pumpWidget(_buildRouterHarness(notifier: fakeNotifier));
-      await tester.pumpAndSettle();
+        final fakeNotifier = _FakeWrongNotebookNotifier(_sampleState());
+        await tester.pumpWidget(_buildRouterHarness(notifier: fakeNotifier));
+        await tester.pumpAndSettle();
 
-      expect(find.byType(WrongNotebookSidebar), findsOneWidget);
-      expect(find.text('Phân loại câu hỏi'), findsOneWidget);
-      expect(find.text('2 / 3 cần ôn'), findsOneWidget);
-      expect(find.text('JLPT N3 Mock 01'), findsOneWidget);
-      expect(find.text('29/11/2026'), findsOneWidget);
-      expect(find.text('Ôn tập ngay 2 câu chưa thuộc'), findsOneWidget);
-      expect(tester.takeException(), isNull);
-    });
+        expect(find.byType(WrongNotebookSidebar), findsOneWidget);
+        expect(find.text('Phân loại câu hỏi'), findsOneWidget);
+        expect(find.text('2 / 3 cần ôn'), findsOneWidget);
+        expect(find.text('JLPT N3 Mock 01'), findsOneWidget);
+        expect(find.text('29/11/2026'), findsOneWidget);
+        expect(find.text('Ôn tập ngay 2 câu chưa thuộc'), findsOneWidget);
+        expect(tester.takeException(), isNull);
+      },
+    );
 
-    testWidgets('drill CTA launches ExamTakingScreen in drill mode without DB paper',
-        (WidgetTester tester) async {
+    testWidgets(
+      'drill CTA launches ExamTakingScreen in drill mode without DB paper',
+      (WidgetTester tester) async {
+        setTestViewport(tester, size: TestViewports.standardMobile);
+
+        final fakeNotifier = _FakeWrongNotebookNotifier(_sampleState());
+        await tester.pumpWidget(_buildRouterHarness(notifier: fakeNotifier));
+        await tester.pumpAndSettle();
+
+        await tester.tap(find.text('Ôn tập ngay 2 câu chưa thuộc'));
+        await tester.pumpAndSettle();
+
+        expect(find.byType(ExamTakingScreen), findsOneWidget);
+        expect(find.byType(ExamQuestionPromptCard), findsOneWidget);
+        expect(find.text('よてい'), findsOneWidget);
+        expect(tester.takeException(), isNull);
+      },
+    );
+
+    testWidgets('empty notebook shows animated emoji empty state', (
+      WidgetTester tester,
+    ) async {
       setTestViewport(tester, size: TestViewports.standardMobile);
 
-      final fakeNotifier = _FakeWrongNotebookNotifier(_sampleState());
-      await tester.pumpWidget(_buildRouterHarness(notifier: fakeNotifier));
-      await tester.pumpAndSettle();
-
-      await tester.tap(find.text('Ôn tập ngay 2 câu chưa thuộc'));
-      await tester.pumpAndSettle();
-
-      expect(find.byType(ExamTakingScreen), findsOneWidget);
-      expect(find.byType(ExamQuestionPromptCard), findsOneWidget);
-      expect(find.text('よてい'), findsOneWidget);
-      expect(tester.takeException(), isNull);
-    });
-
-    testWidgets('empty notebook shows animated emoji empty state',
-        (WidgetTester tester) async {
-      setTestViewport(tester, size: TestViewports.standardMobile);
-
-      final fakeNotifier = _FakeWrongNotebookNotifier(const WrongNotebookState());
+      final fakeNotifier = _FakeWrongNotebookNotifier(
+        const WrongNotebookState(),
+      );
       await tester.pumpWidget(_buildRouterHarness(notifier: fakeNotifier));
       await tester.pumpAndSettle();
 

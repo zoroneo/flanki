@@ -1,4 +1,4 @@
-﻿import 'dart:io';
+import 'dart:io';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -136,10 +136,7 @@ void main() {
     });
 
     test('Json roundtrip serialization for GrammarUnit', () async {
-      final unit = await service.getUnit(
-        'unit-01-tenses',
-        bundle: testBundle,
-      );
+      final unit = await service.getUnit('unit-01-tenses', bundle: testBundle);
       expect(unit, isNotNull);
 
       final json = unit!.toJson();
