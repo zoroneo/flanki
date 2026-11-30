@@ -2288,6 +2288,12 @@ abstract class AppLocalizations {
   /// **'Exam Distractor Breakdown'**
   String get grammarSectionDistractors;
 
+  /// No description provided for @grammarSectionTranscript.
+  ///
+  /// In en, this message translates to:
+  /// **'Audio Transcript'**
+  String get grammarSectionTranscript;
+
   /// No description provided for @grammarNextQuestion.
   ///
   /// In en, this message translates to:
@@ -2365,6 +2371,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'FILL IN THE BLANK'**
   String get grammarTypeCloze;
+
+  /// No description provided for @grammarTypeListening.
+  ///
+  /// In en, this message translates to:
+  /// **'LISTENING'**
+  String get grammarTypeListening;
 
   /// No description provided for @grammarLevelFoundation.
   ///
@@ -4501,6 +4513,102 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Hide passage'**
   String get examHidePassage;
+
+  /// No description provided for @wrongDrillStartCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Review {count} unmastered'**
+  String wrongDrillStartCta(int count);
+
+  /// No description provided for @wrongRepeatCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong {count}x'**
+  String wrongRepeatCount(int count);
+
+  /// No description provided for @wrongMoveToReviewingAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Move to Reviewing'**
+  String get wrongMoveToReviewingAction;
+
+  /// No description provided for @wrongAllFilterLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get wrongAllFilterLabel;
+
+  /// No description provided for @wrongSidebarCategoryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Categories'**
+  String get wrongSidebarCategoryTitle;
+
+  /// No description provided for @wrongSidebarPendingCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{pending} / {total} to review'**
+  String wrongSidebarPendingCount(int pending, int total);
+
+  /// No description provided for @wrongSidebarTopExamLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Most mistakes'**
+  String get wrongSidebarTopExamLabel;
+
+  /// No description provided for @wrongSidebarLastReviewLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Last reviewed'**
+  String get wrongSidebarLastReviewLabel;
+
+  /// No description provided for @wrongSidebarAllQuestionsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'All questions'**
+  String get wrongSidebarAllQuestionsLabel;
+
+  /// No description provided for @wrongQuestionNumberSuffix.
+  ///
+  /// In en, this message translates to:
+  /// **'{examTitle} · Q{number}'**
+  String wrongQuestionNumberSuffix(String examTitle, int number);
+
+  /// No description provided for @grammarCheatsheetButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Cheatsheet'**
+  String get grammarCheatsheetButton;
+
+  /// No description provided for @grammarCheatsheetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'TOEIC Grammar Cheatsheet'**
+  String get grammarCheatsheetTitle;
+
+  /// No description provided for @grammarCheatsheetTabTables.
+  ///
+  /// In en, this message translates to:
+  /// **'Reference Tables'**
+  String get grammarCheatsheetTabTables;
+
+  /// No description provided for @grammarCheatsheetTabFormulas.
+  ///
+  /// In en, this message translates to:
+  /// **'Formulas & Traps'**
+  String get grammarCheatsheetTabFormulas;
+
+  /// No description provided for @grammarCheatsheetSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Filter verbs, pairs, formulas...'**
+  String get grammarCheatsheetSearchHint;
+
+  /// No description provided for @grammarCheatsheetNoMatches.
+  ///
+  /// In en, this message translates to:
+  /// **'No matching entries found.'**
+  String get grammarCheatsheetNoMatches;
 }
 
 class _AppLocalizationsDelegate

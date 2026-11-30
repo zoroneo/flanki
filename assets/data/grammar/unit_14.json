@@ -1,370 +1,538 @@
 {
-  "unitId": "unit-14-conjunctions-and-connectors",
-  "title": "Unit 14: Conjunctions, Connectors & Adverbial Clauses (Liên từ, Từ chuyển tiếp và Mệnh đề trạng ngữ)",
-  "category": "conjunctions",
-  "level": 2,
-  "coreConcept": "Tư duy bản xứ về Liên từ (Conjunctions), Từ chuyển tiếp (Connectors / Conjunctive Adverbs) và Mệnh đề trạng ngữ (Adverbial Clauses) được xây dựng dựa trên 3 CẤP ĐỘ CÚ PHÁP & NĂNG LỰC NGÔN NGỮ ĐỘC LẬP:<br/><br/>1. Cấp độ 1: Subordinating Conjunctions (Liên từ phụ thuộc: Although, Because, Since, While, Whereas, So that, In order that, Now that...):<br/>- Bản chất: Liên từ phụ thuộc dùng để nối một mệnh đề phụ trạng ngữ (<i>Dependent / Adverbial clause</i>) vào một mệnh đề chính (<i>Independent clause</i>), kiến tạo nên một CÂU PHỨC (<i>Complex Sentence</i>).<br/>- Bản chất nhận thức: Mệnh đề phụ trạng ngữ không thể tự đứng độc lập làm một câu hoàn chỉnh về mặt ngữ pháp và ngữ nghĩa. Nó phụ thuộc hoàn toàn vào mệnh đề chính để hoàn tất luồng suy nghĩ. Sau liên từ phụ thuộc BẮT BUỘC phải là một MỆNH ĐỀ HOÀN CHỈNH (Subject + Verb chia thì + Object/Complement).<br/>- Vị trí & Dấu câu: Khi mệnh đề phụ đứng đầu câu, bắt buộc dùng dấu phẩy (,) ngăn cách với mệnh đề chính. Khi đứng sau mệnh đề chính, thông thường không cần dấu phẩy (ngoại trừ mệnh đề nhượng bộ/tương phản mạnh với 'while' và 'whereas').<br/><br/>2. Cấp độ 2: Prepositional Phrases (Cụm giới từ tương đương: Despite, In spite of, Because of, Due to, Owing to, On account of, In order to, So as to...):<br/>- Bản chất: Giới từ thiết lập mối tương quan không gian, thời gian, nguyên nhân hoặc sự đối lập giữa một thực thể (danh từ) với phần còn lại của câu. Sau giới từ BẮT BUỘC là Cụm danh từ (<i>Noun Phrase</i>) hoặc Danh động từ (<i>V-ing</i>).<br/>- Quy tắc bất biến: Giới từ <b>KHÔNG</b> BAO GIỜ trực tiếp đi kèm một mệnh đề có động từ chia thì (trừ khi có danh từ trung gian làm cầu nối: 'the fact that + S + V').<br/>- Tư duy phong cách học thuật (<i>Register</i>): Người bản xứ chọn cụm giới từ khi muốn thực hiện thủ pháp Danh từ hóa (<i>Nominalization</i>) &mdash; nén thông tin hành động thành khái niệm trừu tượng nhằm tăng mật độ thông tin và tính khách quan, trang trọng trong các báo cáo kinh tế, kỹ thuật và bài thi TOEIC/IELTS.<br/><br/>3. Cấp độ 3: Conjunctive Adverbs (Trạng từ liên kết / Từ chuyển tiếp: However, Therefore, Furthermore, Moreover, Nevertheless, Consequently, Otherwise...):<br/>- Bản chất: Về mặt từ loại, đây là TRẠNG TỪ (<i>Adverb</i>), <b>KHÔNG</b> PHẢI liên từ (<i>Conjunction</i>). Chức năng của chúng là làm biển chỉ dẫn tư duy (<i>Discourse markers</i>) kết nối ý nghĩa giữa hai câu độc lập hoặc chuyển tiếp đoạn văn.<br/>- Quy tắc dấu câu bất biến: Vì là trạng từ, chúng hoàn toàn <b>KHÔNG</b> CÓ năng lực cú pháp để kết nối hai mệnh đề bằng một dấu phẩy đơn độc. Việc dùng dấu phẩy trước 'however' nối hai mệnh đề độc lập tạo ra lỗi Comma Splice kinh điển. Cú pháp bắt buộc phải là: Chấm phẩy trước, phẩy sau (S1 + V1; however, S2 + V2) hoặc tách thành hai câu riêng biệt với dấu chấm (S1 + V1. However, S2 + V2).",
+  "unitId": "unit-14-conditionals-and-inversion",
+  "title": "Unit 14: Câu điều kiện & Đảo ngữ điều kiện (Conditionals)",
+  "category": "conditionals",
+  "level": 1,
+  "kind": "lesson",
+  "coreConcept": "<b>1. Phân loại 3 thì của câu điều kiện (IF):</b><br/>• <b>IF Loại 1 (Tương lai):</b> Diễn tả sự việc có khả năng xảy ra ở tương lai.<br/>• <b>IF Loại 2 (Quá khứ):</b> Diễn tả sự việc <b>không có thật ở hiện tại</b>.<br/>• <b>IF Loại 3 (Quá khứ hoàn thành):</b> Diễn tả sự việc <b>không có thật ở quá khứ</b>.<br/><br/><b>2. Quy tắc đảo ngữ thay thế IF:</b><br/>• <code>SHOULD</code> chỉ được thay thế cho <code>IF</code> khi <code>IF</code> ở <b>loại 1</b>.<br/>• <code>WERE</code> chỉ được thay thế cho <code>IF</code> khi <code>IF</code> ở <b>loại 2</b>.<br/>• <code>HAD</code> chỉ được thay thế cho <code>IF</code> khi <code>IF</code> ở <b>loại 3</b>.<br/><br/><b>3. Các liên từ thay thế IF (đứng đầu câu + S + V):</b><br/>• <code>IF</code> (Nếu) = <code>AS LONG AS</code> = <code>ASSUMING</code> (Giả sử) = <code>PROVIDING THAT</code> = <code>SUPPOSING</code> + <code>S + V</code>.<br/>• <code>IF (NOT)</code> = <code>UNLESS + S + V</code> (mang nghĩa <i>nếu không</i>).",
+  "contrastMatrix": {
+    "left": {
+      "example": "If he has free time, he will play tennis.",
+      "meaning": "Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt.",
+      "nature": "Giữ nguyên liên từ IF (hoặc từ thay thế như As long as, Providing that, Unless) đứng trước S + V ở mệnh đề điều kiện.",
+      "subtitle": "IF + S + V, S + Modal + V",
+      "title": "Câu điều kiện thường (Dùng IF)"
+    },
+    "right": {
+      "example": "Should he have free time, he will play tennis.",
+      "meaning": "Nghĩa tương đương câu IF thường nhưng trang trọng hơn; không dùng lại IF khi đã đảo ngữ.",
+      "nature": "Lược bỏ IF, đưa SHOULD (loại 1), WERE (loại 2, thêm TO trước V thường) hoặc HAD (loại 3) lên đầu câu trước chủ ngữ S.",
+      "subtitle": "SHOULD / WERE / HAD + S + ...",
+      "title": "Đảo ngữ điều kiện (Bỏ IF)"
+    }
+  },
   "formulas": {
-    "concessionClauses": "CÁC CẤU TRÚC CHỈ SỰ NHƯỢNG BỘ VÀ TƯƠNG PHẢN (CONCESSION & CONTRAST):<br/>1. <b><b><b>Mệnh đề nhượng bộ chuẩn mực:</b> </b> </b><br/>- Although / Even though / Though + S + V, S + V<br/>Ví dụ: Although market volatility reached record highs, the hedge fund posted double-digit returns.<br/>- Despite / In spite of + Noun Phrase / V-ing, S + V<br/>Ví dụ: In spite of facing stringent regulatory scrutiny, the fintech startup secured Series B funding.<br/>- Cầu nối mệnh đề với giới từ: Despite / In spite of + THE FACT THAT + S + V, S + V<br/>Ví dụ: Despite the fact that raw material costs escalated, retail prices remained unchanged.<br/>2. <b><b><b>Cấu trúc đảo nhượng bộ kịch tính (Dramatic Concession Inversion - Trọng điểm THPTQG Chuyên & IELTS 7.0+):</b> </b> </b><br/>- Cấu trúc: ADJ / ADV + AS / THOUGH + S + VERB, S + V<br/>Ví dụ 1 (với Adj): Challenging as the offshore negotiation was, the consortium finalized the oil concession agreement.<br/>Ví dụ 2 (với Adv): Carefully though the logistics team planned the routing, seasonal typhoons caused port congestion.<br/>- CẢNH BÁO TUYỆT ĐỐI: Không bao giờ dùng 'Although' trong cấu trúc đảo tính từ này ('Challenging although...' là SAI ngữ pháp hoàn toàn).<br/>3. <b><b><b>Mệnh đề tương phản song song giữa hai đối tượng độc lập:</b> </b> </b><br/>- S1 + V1, WHILE / WHEREAS + S2 + V2 (Trong khi / Trái lại - luôn có dấu phẩy đi kèm phía trước).<br/>Ví dụ: Domestic sales expanded by 18%, whereas international export revenues contracted moderately.<br/>4. <b><b><b>Mức độ nhượng bộ cảm thán:</b> </b> </b><br/>- MUCH AS + S + V, S + V (Dù ... nhiều đến thế nào chăng nữa).<br/>Ví dụ: Much as the board of directors appreciates your proposal, corporate capital expenditure is currently frozen.",
-    "causeAndReason": "CÁC CẤU TRÚC CHỈ NGUYÊN NHÂN - LÝ DO (CAUSE & REASON):<br/>1. <b><b><b>Mệnh đề chỉ nguyên nhân (Clause of Reason):</b> </b> </b><br/>- Because / Since / As / Now that + S + V, S + V<br/>+ 'Because': Nhấn mạnh trọng tâm vào chính nguyên nhân (thường trả lời trực tiếp cho 'Why?').<br/>+ 'Since' / 'As': Giả định người nghe đã biết trước nguyên nhân, trọng tâm dồn vào mệnh đề chính.<br/>+ 'Now that' (= Bây giờ khi mà / Vì giờ đây sự việc đã hoàn tất): Diễn tả nguyên nhân mới xuất hiện dẫn tới kết quả mới.<br/>Ví dụ: Now that the municipal zoning board has approved the blueprints, ground excavation can proceed.<br/>2. <b><b><b>Cụm từ chỉ nguyên nhân (Prepositional Phrases of Reason):</b> </b> </b><br/>- Because of / Due to / Owing to / On account of / As a result of + Noun Phrase / V-ing<br/>Ví dụ: International maritime shipments were rerouted on account of geopolitical unrest in the Red Sea.<br/>3. <b><b><b>Phân biệt tinh tế giữa 'Due to' và 'Because of' theo chuẩn Prescriptive Grammar (Bẫy ETS TOEIC & SAT):</b> </b> </b><br/>- 'Due to' (Tính từ vị ngữ): Bổ nghĩa cho DANH TỪ. Chuẩn mực ngữ pháp truyền thống yêu cầu 'due to' đứng sau động từ to be hoặc linking verb:<br/>Cấu trúc: Noun + BE + DUE TO + Noun (Ví dụ: The flight cancellation was due to severe turbulence).<br/>- 'Because of' (Phó từ trạng ngữ): Bổ nghĩa cho ĐỘNG TỪ HÀNH ĐỘNG:<br/>Cấu trúc: Verb + BECAUSE OF + Noun (Ví dụ: The airline cancelled the flight because of severe turbulence).<br/>- 'Owing to': Mang tính phó từ, chuẩn mực nhất khi đứng ở ĐẦU CÂU bổ nghĩa cho toàn bộ mệnh đề chính (Ví dụ: Owing to unforeseen server maintenance, the portal will be offline until dawn).",
-    "purposeAndResult": "CÁC CẤU TRÚC CHỈ MỤC ĐÍCH VÀ KẾT QUẢ (PURPOSE & RESULT):<br/>1. <b>Mệnh đề chỉ mục đích (Adverbial Clause of Purpose):</b> <br/>- SO THAT / IN ORDER THAT + S + CAN / COULD / MAY / MIGHT / WILL / WOULD + V_bare<br/>Bản chất: Trong mệnh đề mục đích sau 'so that / in order that', người bản xứ hầu như luôn bắt buộc sử dụng một trợ động từ khuyết thiếu (modal verb) để thể hiện tính tiềm năng, chưa xảy ra.<br/>Ví dụ: The compliance officer updated the firewall protocols so that unauthorized intrusion attempts would be immediately blocked.<br/>2. <b>Cụm từ chỉ mục đích (Infinitive of Purpose):</b> <br/>- IN ORDER TO / SO AS TO / TO + V_bare (Để làm gì).<br/><b>Thể phủ định mục đích:</b> <code>IN ORDER NOT TO / SO AS NOT TO + V_bare (Để không làm gì).</code><br/>CẢNH BÁO: Tuyệt đối không dùng 'Not to + V' đứng đầu câu để chỉ mục đích phủ định (sai tự nhiên), bắt buộc dùng 'In order not to' hoặc 'So as not to'.<br/>Ví dụ: The research scientists calibrated the centrifuge repeatedly so as not to distort the laboratory assay results.<br/>3. <b>Mệnh đề chỉ kết quả (Adverbial Clause of Result):</b> <br/>- SO + ADJ / ADV + THAT + S + V (Quá ... đến nỗi mà...).<br/>Ví dụ: The quarterly audit was so thorough that no regulatory discrepancy escaped detection.<br/>- SUCH + (A/AN) + ADJ + NOUN + THAT + S + V (Một ... đến nỗi mà...).<br/>Ví dụ: It was such an intricate microchip architecture that reverse-engineering proved virtually impossible.<br/>- Đảo ngữ nhấn mạnh kết quả: So + Adj + Be + S + that... / Such + Be + S + that...<br/>Ví dụ: So catastrophic was the data breach that the chief information security officer tendered his resignation immediately.",
-    "connectorsAndPunctuation": "TRẠNG TỪ LIÊN KẾT & QUY TẮC DẤU CÂU BẤT BIẾN (CONJUNCTIVE ADVERBS & PUNCTUATION):<br/>1. <b><b><b>Phân loại trường nghĩa Conjunctive Adverbs cốt lõi:</b> </b> </b><br/>- Tương phản & Nhượng bộ: However (tuy nhiên), Nevertheless / Nonetheless (dẫu vậy / tuy nhiên), On the contrary (ngược lại), In contrast / By contrast (trái lại), On the other hand (mặt khác), Still (vẫn cứ).<br/>- Kết quả & Suy luận: Therefore (do đó), Consequently (hệ quả là), Thus / Hence (vì vậy / do đó), As a result (kết quả là), Accordingly (theo đó / vì lẽ đó).<br/>- Bổ sung & Tăng tiến: Furthermore (hơn nữa), Moreover (hơn thế nữa), In addition / Additionally (ngoài ra), Besides (bên cạnh đó).<br/>- Điều kiện & Thay thế: Otherwise (nếu không thì), Alternatively (hoặc là / một phương án khác), Instead (thay vào đó).<br/>2. <b><b><b>Bốn mô hình dấu câu chuẩn mực quốc tế:</b> </b> </b><br/>- Mô hình 1 (Nối 2 vế trong 1 câu - Chuẩn đề thi ETS TOEIC Part 5):<br/>S1 + V1; [CONNECTOR], S2 + V2.<br/>Ví dụ: The initial clinical trial data appeared promising; however, independent researchers failed to replicate the outcomes.<br/>- Mô hình 2 (Đầu câu độc lập):<br/>S1 + V1. [CONNECTOR], S2 + V2.<br/>Ví dụ: Operating overhead expanded drastically. Consequently, the executive board froze all discretionary expenditures.<br/>- Mô hình 3 (Chèn giữa chủ ngữ và vị ngữ của mệnh đề thứ 2):<br/>S1 + V1. S2, [CONNECTOR], V2...<br/>Ví dụ: Competitors lowered consumer prices. Our marketing department, however, refused to compromise product quality.<br/>- Mô hình 4 (Đứng cuối mệnh đề thứ 2):<br/>S1 + V1. S2 + V2, [CONNECTOR].<br/>Ví dụ: The supply chain faced severe maritime delays. Deliveries arrived before the holiday rush, nevertheless."
+    "ifType1": "<b>Thường:</b> <code>IF + S + PRESENT SIMPLE, S + WILL / CAN / MAY + V_BARE</code><br/><b>Đảo ngữ:</b> <code>SHOULD + S + V_BARE, PLEASE + V_BARE / S + WILL / CAN / MAY + V_BARE</code><br/><i>Ex:</i> <code>Should he have free time, he'll play tennis.</code> (Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt.)",
+    "ifType2": "<b>Thường:</b> <code>IF + S + PAST SIMPLE, S + WOULD / COULD / MIGHT + V_BARE</code><br/><b>Đảo ngữ:</b> <code>WERE + S + (TO - VERB) / (ADJ), S + WOULD / COULD / MIGHT + V_BARE</code><br/><i>Ex:</i> <code>Were I to learn Russian, I would read a Russian book.</code> (Nếu tôi học tiếng Nga, tôi sẽ đọc một cuốn sách tiếng Nga.)",
+    "ifType3": "<b>Thường:</b> <code>IF + S + PAST PERFECT, S + WOULD / COULD / MIGHT + HAVE + V3/VED</code><br/><b>Đảo ngữ:</b> <code>HAD + S + V3/VED, S + WOULD / COULD / MIGHT + HAVE + V3/VED</code><br/><i>Ex:</i> <code>Had he trained hard, he would have won the match.</code> (Nếu anh ấy tập luyện chăm chỉ, anh ấy đã thắng trận đấu.)",
+    "ifEquivalents": "<code>IF</code> = <code>AS LONG AS</code> = <code>ASSUMING</code> = <code>PROVIDING THAT</code> = <code>SUPPOSING</code> + <code>S + V</code> <i>(đứng đầu câu)</i><br/><code>IF (NOT)</code> = <code>UNLESS + S + V</code> <i>(đứng đầu câu)</i>"
   },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Nhầm lẫn giữa Liên từ (+ Clause) và Giới từ (+ Noun/V-ing) khi gặp Cụm danh từ phức hợp hoặc Mệnh đề quan hệ bổ nghĩa",
-      "exampleWrong": "<u>Although</u> the unprecedented surge in global fuel surcharges that severely disrupted international maritime shipping lanes, the freight consortium maintained scheduled container departures.",
-      "exampleRight": "<u>Despite</u> the unprecedented surge in global fuel surcharges that severely disrupted international maritime shipping lanes, the freight consortium maintained scheduled container departures.",
-      "note": "Thí sinh nhìn thấy vế câu dài và bắt gặp động từ chia thì ('severely disrupted') nên vội vã kết luận đây là một mệnh đề hoàn chỉnh (S + V) và chọn 'Although'. Thực chất, 'that severely disrupted...' chỉ là một mệnh đề quan hệ (Relative Clause) bổ nghĩa cho danh từ trung tâm 'surge'. Toàn bộ thành phần đứng trước dấu phẩy chỉ là một CỤM DANH TỪ phức hợp không có động từ chính của mệnh đề phụ trạng ngữ. Vì vậy, quy tắc bất biến là phải chọn Giới từ ('Despite' / 'In spite of')."
+      "trap": "Dùng đảo ngữ SHOULD (loại 1) nhưng vế sau chia WOULD (loại 2)",
+      "exampleWrong": "<u>Should</u> he have free time, he <u>would</u> play tennis.",
+      "exampleRight": "<u>Should</u> he have free time, he <u>will</u> play tennis.",
+      "note": "<code>SHOULD</code> ở đầu câu chỉ thay thế cho <code>IF</code> loại 1, nên mệnh đề chính phải dùng <code>will/can/may + V_bare</code> hoặc câu mệnh lệnh <code>Please + V_bare</code>."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Dùng đồng thời cặp liên từ kép 'Although... BUT...' hoặc 'Because... SO...' (Lỗi tư duy dịch xuôi từ tiếng Việt sang tiếng Anh)",
-      "exampleWrong": "Although the enterprise software overhaul required an extensive weekend server outage, <u>but it</u> significantly reinforced our cybersecurity infrastructure against ransomware.",
-      "exampleRight": "Although the enterprise software overhaul required an extensive weekend server outage, <u>it</u> significantly reinforced our cybersecurity infrastructure against ransomware.",
-      "note": "Trong tiếng Việt có thói quen tư duy thành cặp liên từ tương ứng 'Mặc dù... nhưng...' hoặc 'Bởi vì... cho nên...'. Tuy nhiên, trong ngữ pháp tiếng Anh chuẩn mực, một Liên từ phụ thuộc (Subordinating Conjunction) như 'Although' hay 'Because' đã hoàn toàn đủ năng lực cú pháp để kết nối mệnh đề phụ với mệnh đề chính tạo thành câu phức. Việc thêm 'but' hoặc 'so' là lỗi ngữ pháp thừa thãi nghiêm trọng (Double Conjunction / Pleonasm), làm biến mất mệnh đề độc lập của câu."
+      "trap": "Thiếu TO trước động từ thường trong đảo ngữ IF loại 2 với WERE",
+      "exampleWrong": "<u>Were</u> I <u>learn</u> Russian, I would read a Russian book.",
+      "exampleRight": "<u>Were</u> I <u>to learn</u> Russian, I would read a Russian book.",
+      "note": "Đảo ngữ loại 2 với động từ thường bắt buộc dùng cấu trúc <code>WERE + S + TO - VERB</code> (hoặc <code>WERE + S + ADJ</code> nếu theo sau là tính từ)."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Đảo tính từ / trạng từ trong cấu trúc nhượng bộ: Nhầm lẫn giữa 'Adj/Adv + as/though' và 'Although + Adj'",
-      "exampleWrong": "Exhaustive <u>although</u> the environmental impact assessment was, the municipal planning board requested supplementary hydrological studies.",
-      "exampleRight": "Exhaustive <u>though (hoặc: as)</u> the environmental impact assessment was, the municipal planning board requested supplementary hydrological studies.",
-      "note": "Khi muốn nhấn mạnh tính từ hoặc trạng từ trong câu nhượng bộ, người bản xứ sử dụng cấu trúc đảo: [ADJ / ADV + AS / THOUGH + S + V]. Các bài thi THPTQG Chuyên và ETS TOEIC thường gài bẫy thay thế 'as/though' bằng 'although' ('Exhaustive although...'). Cần khắc cốt ghi tâm quy tắc: Từ 'Although' KHÔNG BAO GIỜ được phép xuất hiện trong cấu trúc đảo tính từ này. Chỉ có duy nhất <code>as</code> hoặc 'though' mới hợp lệ."
+      "trap": "Dùng thể phủ định ngay sau UNLESS",
+      "exampleWrong": "<u>Unless</u> you <u>don't hurry</u>, you will miss the train.",
+      "exampleRight": "<u>Unless</u> you <u>hurry</u>, you will miss the train.",
+      "note": "<code>UNLESS</code> đã mang nghĩa <code>IF ... NOT</code> nên mệnh đề sau <code>UNLESS</code> không dùng phủ định thêm lần nữa."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Lỗi dấu câu Comma Splice khi nối hai mệnh đề độc lập bằng Trạng từ liên kết (Conjunctive Adverb)",
-      "exampleWrong": "The pharmaceutical multinational allocated billions of dollars to oncology <u>research, however</u> the candidate antibody failed to demonstrate statistical efficacy in Phase III trials.",
-      "exampleRight": "The pharmaceutical multinational allocated billions of dollars to oncology <u>research; however,</u> the candidate antibody failed to demonstrate statistical efficacy in Phase III trials.",
-      "note": "Trạng từ liên kết (however, therefore, nevertheless, consequently...) về bản chất từ loại là TRẠNG TỪ, không phải liên từ đẳng lập (FANBOYS: for, and, nor, but, or, yet, so). Do đó, việc chỉ đặt một dấu phẩy (,) đơn độc để ngăn cách hai mệnh đề hoàn chỉnh đứng cạnh 'however' sẽ vi phạm lỗi ngữ pháp Comma Splice. Cú pháp bắt buộc phải dùng dấu chấm phẩy trước và dấu phẩy sau (; however,) hoặc ngắt câu bằng dấu chấm (. However,)."
+      "trap": "Đảo ngữ IF loại 3 với HAD nhưng vế chính chia WOULD + V_bare (loại 2)",
+      "exampleWrong": "<u>Had</u> he trained hard, he <u>would win</u> the match.",
+      "exampleRight": "<u>Had</u> he trained hard, he <u>would have won</u> the match.",
+      "note": "<code>HAD + S + V3/VED</code> là đảo ngữ của <code>IF</code> loại 3, nên mệnh đề chính phải chia <code>would/could/might + have + V3/Ved</code>."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
-      "prompt": "<u>_______</u> persistent logistical bottlenecks at regional transshipment hubs, the manufacturing conglomerate managed to fulfill all overseas procurement orders on schedule.",
+      "prompt": "If he had studied harder in university, he _____ easily won admission to medical school.",
       "options": [
+        "could",
+        "must have",
+        "would have",
+        "have"
+      ],
+      "correctAnswer": "would have",
+      "explanation": {
+        "translation": "Nếu anh ấy học chăm chỉ hơn ở trường đại học, anh ấy đã có thể dễ dàng giành được suất vào trường y.",
+        "keySignal": "If he had studied harder ..., he _____ easily won",
+        "rule": "Câu điều kiện loại 3 (giả định trái ngược quá khứ): If + S + had + V3/ed, S + would have + V3/ed.",
+        "whyCorrect": "Mệnh đề If chia quá khứ hoàn thành (\"had studied\") nên đây là câu điều kiện loại 3; mệnh đề chính đã có V3 là \"won\", do đó cần \"would have\".",
+        "distractorBreakdown": {
+          "could": "Phía sau có quá khứ phân từ \"won\", nếu dùng \"could\" phải có \"have\" đi kèm (\"could have won\"), thiếu \"have\" là sai ngữ pháp.",
+          "must have": "\"must have + V3/ed\" dùng để suy đoán chắc chắn về quá khứ, không dùng làm mệnh đề chính trong câu điều kiện loại 3.",
+          "have": "Thiếu động từ khuyết thiếu (would/could) của mệnh đề kết quả trong câu điều kiện loại 3."
+        }
+      },
+      "id": "ex_01"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The lease with the Pawlicki Group _______ if modifications to the existing offices are made.",
+      "options": [
+        "had continued",
+        "will be continued",
+        "was continuing",
+        "has been continuing"
+      ],
+      "correctAnswer": "will be continued",
+      "explanation": {
+        "translation": "Hợp đồng thuê với Tập đoàn Pawlicki sẽ được gia hạn tiếp nếu các chỉnh sửa đối với văn phòng hiện tại được thực hiện.",
+        "keySignal": "_______ if modifications ... are made",
+        "rule": "Câu điều kiện loại 1: If + S + V(hiện tại đơn), S + will + V(nguyên mẫu).",
+        "whyCorrect": "Mệnh đề điều kiện dùng hiện tại đơn (are made) nên đây là câu điều kiện loại 1, mệnh đề chính chia tương lai đơn với will. Chủ ngữ The lease (hợp đồng thuê) nhận hành động nên dùng bị động will be continued.",
+        "distractorBreakdown": {
+          "had continued": "Quá khứ hoàn thành chủ động, sai phối hợp thì điều kiện loại 1 và sai thể bị động.",
+          "was continuing": "Quá khứ tiếp diễn, không đi với mệnh đề điều kiện hiện tại if ... are made.",
+          "has been continuing": "Hiện tại hoàn thành tiếp diễn chủ động, không phù hợp nghĩa bị động của hợp đồng thuê."
+        }
+      },
+      "id": "ex_02"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "If his flight from Madrid had arrived on time, Mr. Martin _______ the conference’s welcome reception.",
+      "options": [
+        "was attending",
+        "could have attended",
+        "can attend",
+        "had attended"
+      ],
+      "correctAnswer": "could have attended",
+      "explanation": {
+        "translation": "Nếu chuyến bay từ Madrid của ông ấy đến đúng giờ, ông Martin đã có thể tham dự tiệc chào mừng của hội nghị.",
+        "keySignal": "If his flight ... had arrived on time, Mr. Martin _______",
+        "rule": "Câu điều kiện loại 3 (giả định trái ngược quá khứ): If + S + had + V3/ed, S + would/could/might + have + V3/ed.",
+        "whyCorrect": "Mệnh đề If chia quá khứ hoàn thành 'had arrived' (loại 3), nên mệnh đề chính dùng 'could have attended'.",
+        "distractorBreakdown": {
+          "was attending": "Thì quá khứ tiếp diễn, sai cấu trúc kết quả của câu điều kiện loại 3.",
+          "can attend": "Thì hiện tại/tương lai với 'can', không khớp với mệnh đề If quá khứ hoàn thành (loại 3).",
+          "had attended": "Thì quá khứ hoàn thành dùng cho mệnh đề If, không dùng cho mệnh đề kết quả (cần động từ khuyết thiếu + have + V3)."
+        }
+      },
+      "id": "ex_03"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "If the package had been lost in transit, the shipping company _______ to compensate for the loss.",
+      "options": [
+        "would offer",
+        "will have offered",
+        "had been offered",
+        "would have offered"
+      ],
+      "correctAnswer": "would have offered",
+      "explanation": {
+        "translation": "Nếu kiện hàng bị thất lạc trong quá trình vận chuyển, công ty giao nhận hẳn đã đề nghị bồi thường cho tổn thất đó.",
+        "keySignal": "If the package had been lost ..., the shipping company _______ to compensate",
+        "rule": "Câu điều kiện loại 3 (giả định trái với quá khứ): If + S + had + V3/ed, S + would/could/might + have + V3/ed.",
+        "whyCorrect": "Mệnh đề If chia quá khứ hoàn thành (had been lost) -> đây là điều kiện loại 3, nên mệnh đề chính phải chia would have + V3/ed (would have offered).",
+        "distractorBreakdown": {
+          "would offer": "Mệnh đề chính của câu điều kiện loại 2, không khớp với mệnh đề If loại 3 (had been lost).",
+          "will have offered": "Thì tương lai hoàn thành, sai cấu trúc câu điều kiện loại 3.",
+          "had been offered": "Thì quá khứ hoàn thành bị động, đây là dạng của mệnh đề If chứ không phải mệnh đề kết quả, và còn sai nghĩa chủ động của shipping company."
+        }
+      },
+      "id": "ex_04"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Had Loco Moves, Inc. not provided an opportunity for the dance troupe to join its international shows, another dance company _______ so",
+      "options": [
+        "will be doing",
+        "should do",
+        "would have done",
+        "has done."
+      ],
+      "correctAnswer": "would have done",
+      "explanation": {
+        "translation": "Nếu Loco Moves, Inc. không trao cơ hội cho đoàn múa tham gia các buổi diễn quốc tế của mình, một công ty múa khác hẳn đã làm vậy.",
+        "keySignal": "Had Loco Moves, Inc. not provided ...",
+        "rule": "Đảo ngữ câu điều kiện loại 3: Had + S + (not) + V3/ed, S + would/could + have + V3/ed.",
+        "whyCorrect": "'Had ... not provided' là đảo ngữ điều kiện loại 3 (giả định trái quá khứ), nên mệnh đề chính phải dùng 'would have + V3/ed' -> 'would have done'.",
+        "distractorBreakdown": {
+          "will be doing": "Sai phối hợp thì của câu điều kiện loại 3 (không dùng 'will' cho kết quả giả định trong quá khứ).",
+          "should do": "Dùng cho điều kiện loại 1 hoặc lời khuyên hiện tại, không khớp vế 'Had ... not provided'.",
+          "has done.": "Thì hiện tại hoàn thành không dùng trong mệnh đề chính của câu điều kiện loại 3."
+        }
+      },
+      "id": "ex_05"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "_______ two additional designers are hired, current staffers will not need to work overtime to complete projects on time.",
+      "options": [
+        "Whether",
+        "Already",
+        "Instead",
+        "If"
+      ],
+      "correctAnswer": "If",
+      "explanation": {
+        "translation": "Nếu hai nhà thiết kế nữa được tuyển dụng, nhân viên hiện tại sẽ không cần phải làm thêm giờ để hoàn thành dự án đúng hạn.",
+        "keySignal": "Mệnh đề phụ chia hiện tại đơn \"are hired\", mệnh đề chính chia tương lai đơn \"will not need\"",
+        "rule": "Câu điều kiện loại 1: If + S + V (hiện tại đơn), S + will/can/may + V-bare.",
+        "whyCorrect": "Đây là cấu trúc chuẩn của câu điều kiện loại 1 diễn tả kết quả có thể xảy ra ở hiện tại/tương lai nếu điều kiện được đáp ứng, nên cần liên từ điều kiện \"If\".",
+        "distractorBreakdown": {
+          "Whether": "\"Whether\" dùng cho mệnh đề danh ngữ (\"liệu rằng\") hoặc đi với \"or not\" mang nghĩa nhượng bộ (\"dù... hay không\"), không hợp nghĩa với vế sau \"current staffers will not need to work overtime\".",
+          "Already": "Là trạng từ (\"đã rồi\"), không có chức năng liên từ nối hai mệnh đề.",
+          "Instead": "Là trạng từ (\"thay vào đó\"), phải có dấu phẩy tách riêng và không thể nối hai mệnh đề trực tiếp."
+        }
+      },
+      "id": "ex_06"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "If the marketing team submits the campaign proposal before Friday, the director _____ it at Monday’s executive meeting.",
+      "options": [
+        "reviews",
+        "reviewed",
+        "will review",
+        "would review"
+      ],
+      "correctAnswer": "will review",
+      "explanation": {
+        "translation": "Nếu đội ngũ tiếp thị nộp đề xuất chiến dịch trước thứ Sáu, giám đốc sẽ xem xét nó tại cuộc họp ban điều hành vào thứ Hai.",
+        "keySignal": "<code>If</code> + <code>the marketing team submits</code> (thì hiện tại đơn) ở mệnh đề điều kiện.",
+        "rule": "Câu điều kiện loại 1 (có thể xảy ra ở hiện tại/tương lai): <b><code>If + S + V(s/es), S + will/can/may + V0</code></b>.",
+        "whyCorrect": "Mệnh đề <code>If</code> chia ở thì hiện tại đơn (<code>submits</code>), nên mệnh đề chính dùng thì tương lai đơn <b><code>will review</code></b> để diễn tả hành động sẽ xảy ra nếu điều kiện được đáp ứng.",
+        "distractorBreakdown": {
+          "reviews": "Thì hiện tại đơn chỉ thói quen hoặc sự thật hiển nhiên, không diễn tả kết quả ở tương lai trong mệnh đề chính loại 1.",
+          "reviewed": "Thì quá khứ đơn không tương thích với mệnh đề <code>If</code> chia ở hiện tại đơn (<code>submits</code>).",
+          "would review": "<code>would + V0</code> dùng cho câu điều kiện loại 2 (giả định trái hiện tại), không dùng cho loại 1."
+        }
+      },
+      "id": "ex_07"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Employees can request reimbursement for travel expenses if they _____ original receipts to the finance department.",
+      "options": [
+        "provide",
+        "provided",
+        "will provide",
+        "had provided"
+      ],
+      "correctAnswer": "provide",
+      "explanation": {
+        "translation": "Nhân viên có thể yêu cầu hoàn trả chi phí đi công tác nếu họ cung cấp hóa đơn gốc cho phòng tài chính.",
+        "keySignal": "Mệnh đề chính dùng <code>can request</code> (hiện tại) và mệnh đề điều kiện <code>if they _____</code>.",
+        "rule": "Câu điều kiện loại 1 với động từ khuyết thiếu: <b><code>S + can/may/must + V0 + if + S + V(s/es)</code></b> (không chia <code>will</code> trong mệnh đề <code>if</code>).",
+        "whyCorrect": "Mệnh đề sau <code>if</code> phải chia ở thì hiện tại đơn; chủ ngữ số nhiều <code>they</code> đi với động từ nguyên mẫu <b><code>provide</code></b>.",
+        "distractorBreakdown": {
+          "provided": "Thì quá khứ đơn dùng cho điều kiện loại 2, không khớp với động từ khuyết thiếu hiện tại <code>can request</code> ở mệnh đề chính.",
+          "will provide": "Không dùng thì tương lai đơn <code>will</code> bên trong mệnh đề điều kiện bắt đầu bằng <code>if</code>.",
+          "had provided": "Thì quá khứ hoàn thành chỉ dùng trong câu điều kiện loại 3 (giả định trái quá khứ)."
+        }
+      },
+      "id": "ex_08"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The supplier will honor the discounted unit price _____ our company places a minimum order of 500 units per quarter.",
+      "options": [
+        "as long as",
+        "in spite of",
+        "due to",
+        "therefore"
+      ],
+      "correctAnswer": "as long as",
+      "explanation": {
+        "translation": "Nhà cung cấp sẽ áp dụng mức giá ưu đãi theo đơn vị miễn là công ty chúng ta đặt đơn hàng tối thiểu 500 sản phẩm mỗi quý.",
+        "keySignal": "Mệnh đề chính dùng <code>will honor</code> và phía sau chỗ trống là một mệnh đề hoàn chỉnh (<code>our company places...</code>).",
+        "rule": "Liên từ điều kiện tương đương <code>If</code>: <b><code>As long as + S + V(hiện tại đơn), S + will + V0</code></b> (<i>miễn là</i>).",
+        "whyCorrect": "<b><code>as long as</code></b> là liên từ chỉ điều kiện (<i>miễn là</i>), đứng trước mệnh đề <code>our company places...</code> và phù hợp ngữ nghĩa cam kết giá.",
+        "distractorBreakdown": {
+          "in spite of": "Là giới từ mang nghĩa <i>mặc dù</i>, theo sau phải là cụm danh từ hoặc <i>V-ing</i>, không đi với mệnh đề <code>S + V</code>.",
+          "due to": "Là giới từ mang nghĩa <i>do, bởi vì</i>, chỉ đứng trước cụm danh từ, không nối được hai mệnh đề.",
+          "therefore": "Là trạng từ liên kết (<i>do đó</i>), không đóng vai trò liên từ điều kiện để nối trực tiếp hai mệnh đề trong một câu đơn."
+        }
+      },
+      "id": "ex_09"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "If our customer support center had a larger staff, agents _____ able to resolve complex inquiries much faster.",
+      "options": [
+        "are",
+        "will be",
+        "would be",
+        "would have been"
+      ],
+      "correctAnswer": "would be",
+      "explanation": {
+        "translation": "Nếu trung tâm hỗ trợ khách hàng của chúng tôi có đội ngũ đông hơn, các nhân viên sẽ có thể giải quyết các yêu cầu phức tạp nhanh hơn nhiều.",
+        "keySignal": "Mệnh đề điều kiện <code>If ... had a larger staff</code> (<code>had</code> đứng trước danh từ nên là quá khứ đơn, không phải quá khứ hoàn thành).",
+        "rule": "Câu điều kiện loại 2 (giả định trái hiện tại): <b><code>If + S + V2/ed (hoặc were), S + would/could + V0</code></b>.",
+        "whyCorrect": "Động từ <code>had</code> trong <code>had a larger staff</code> là thì quá khứ đơn (điều kiện loại 2), nên mệnh đề chính dùng <b><code>would be</code></b>.",
+        "distractorBreakdown": {
+          "are": "Thì hiện tại đơn không diễn tả kết quả giả định trái với hiện tại của điều kiện loại 2.",
+          "will be": "<code>will + V0</code> chỉ dùng cho điều kiện loại 1 khi mệnh đề <code>If</code> chia ở thì hiện tại đơn.",
+          "would have been": "<code>would have + V3</code> chỉ dùng cho điều kiện loại 3 khi mệnh đề <code>If</code> chia quá khứ hoàn thành (<code>had + V3</code>), nhưng ở đây <code>had</code> là động từ chính."
+        }
+      },
+      "id": "ex_10"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "If the downtown warehouse _____ closer to the shipping port, the logistics division could reduce delivery costs by 20 percent.",
+      "options": [
+        "is",
+        "were",
+        "has been",
+        "will be"
+      ],
+      "correctAnswer": "were",
+      "explanation": {
+        "translation": "Nếu nhà kho ở trung tâm thành phố nằm gần cảng vận chuyển hơn, bộ phận hậu cần có thể giảm 20% chi phí giao hàng.",
+        "keySignal": "Mệnh đề chính dùng <code>could reduce</code> (<code>could + V0</code>) diễn tả giả định không có thật ở hiện tại.",
+        "rule": "Câu điều kiện loại 2 với động từ <i>to be</i>: Luôn ưu tiên dùng <b><code>were</code></b> cho mọi chủ ngữ trong mệnh đề <code>If</code> (<code>If + S + were..., S + would/could + V0</code>).",
+        "whyCorrect": "Mệnh đề chính có <code>could reduce</code> cho thấy đây là câu điều kiện loại 2, do đó động từ <i>to be</i> trong mệnh đề <code>If</code> phải chia dạng giả định <b><code>were</code></b> dù chủ ngữ là số ít.",
+        "distractorBreakdown": {
+          "is": "Thì hiện tại đơn dùng cho điều kiện loại 1, không khớp với <code>could reduce</code> (giả định trái hiện tại) ở mệnh đề chính.",
+          "has been": "Thì hiện tại hoàn thành không đi với mệnh đề chính mang tính giả định loại 2 (<code>could reduce</code>).",
+          "will be": "Không dùng thì tương lai đơn <code>will be</code> trong mệnh đề <code>If</code>."
+        }
+      },
+      "id": "ex_11"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "If the quality assurance team _____ the software glitch during beta testing, the product launch would not have been postponed.",
+      "options": [
+        "detects",
+        "detected",
+        "had detected",
+        "would detect"
+      ],
+      "correctAnswer": "had detected",
+      "explanation": {
+        "translation": "Nếu đội ngũ đảm bảo chất lượng đã phát hiện ra lỗi phần mềm trong quá trình thử nghiệm beta, buổi ra mắt sản phẩm đã không bị hoãn lại.",
+        "keySignal": "Mệnh đề chính dùng <code>would not have been postponed</code> (cấu trúc <code>would + not + have + V3</code>).",
+        "rule": "Câu điều kiện loại 3 (giả định trái quá khứ): <b><code>If + S + had + V3/ed, S + would/could + have + V3/ed</code></b>.",
+        "whyCorrect": "Mệnh đề chính chia dạng bị động loại 3 (<code>would not have been postponed</code>), nên mệnh đề <code>If</code> bắt buộc chia thì quá khứ hoàn thành <b><code>had detected</code></b>.",
+        "distractorBreakdown": {
+          "detects": "Thì hiện tại đơn thuộc điều kiện loại 1, không tương thích với <code>would not have been postponed</code>.",
+          "detected": "Thì quá khứ đơn dùng cho điều kiện loại 2 (kết quả <code>would + V0</code>), không dùng cho loại 3.",
+          "would detect": "Không dùng <code>would</code> bên trong mệnh đề điều kiện <code>If</code>."
+        }
+      },
+      "id": "ex_12"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Unless the client _____ the revised contract by 5:00 p.m. today, the legal department will withdraw the special pricing offer.",
+      "options": [
+        "signs",
+        "will sign",
+        "does not sign",
+        "had not signed"
+      ],
+      "correctAnswer": "signs",
+      "explanation": {
+        "translation": "Trừ khi khách hàng ký hợp đồng đã sửa đổi trước 5 giờ chiều hôm nay, bộ phận pháp chế sẽ rút lại ưu đãi giá đặc biệt.",
+        "keySignal": "Đầu câu có <code>Unless</code> (= <i>If ... not</i>) và mệnh đề chính dùng <code>will withdraw</code>.",
+        "rule": "Quy tắc <code>Unless</code> (tránh phủ định kép): <b><code>Unless = If ... not</code></b>, do đó động từ ngay sau <code>Unless</code> phải ở thể <b>khẳng định</b> (chia hiện tại đơn cho loại 1).",
+        "whyCorrect": "Vì <code>Unless</code> đã mang nghĩa phủ định nên động từ theo sau phải ở dạng khẳng định và chia hiện tại đơn theo chủ ngữ số ít <code>the client</code>: <b><code>signs</code></b>.",
+        "distractorBreakdown": {
+          "will sign": "Không dùng thì tương lai đơn <code>will</code> trong mệnh đề điều kiện bắt đầu bằng <code>Unless</code>.",
+          "does not sign": "Mắc lỗi <b>phủ định kép</b> (double negative) vì bản thân <code>Unless</code> đã mang nghĩa phủ định (<i>nếu không</i>).",
+          "had not signed": "Vừa sai thì (quá khứ hoàn thành không khớp với <code>will withdraw</code>) vừa mắc lỗi phủ định kép sau <code>Unless</code>."
+        }
+      },
+      "id": "ex_13"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The bank will approve the commercial loan _____ the applicant submits audited financial statements for the past three years.",
+      "options": [
+        "providing that",
+        "in case of",
+        "despite",
+        "unless"
+      ],
+      "correctAnswer": "providing that",
+      "explanation": {
+        "translation": "Ngân hàng sẽ phê duyệt khoản vay thương mại với điều kiện là bên nộp hồ sơ cung cấp báo cáo tài chính đã kiểm toán trong ba năm qua.",
+        "keySignal": "Sau chỗ trống là mệnh đề đầy đủ (<code>the applicant submits...</code>) nêu điều kiện cần để được duyệt vay.",
+        "rule": "Liên từ điều kiện tương đương <code>If</code>: <b><code>Providing that / Provided that + S + V</code></b> = <i>với điều kiện là, miễn là</i>.",
+        "whyCorrect": "<b><code>providing that</code></b> là liên từ điều kiện nối mệnh đề <code>S + V</code> phía sau và mang nghĩa khẳng định (<i>với điều kiện là</i>), khớp hoàn toàn về ngữ pháp lẫn ngữ cảnh.",
+        "distractorBreakdown": {
+          "in case of": "Là cụm giới từ (<i>phòng trường hợp</i>), chỉ đi với cụm danh từ hoặc <i>V-ing</i>, không đi với mệnh đề <code>S + V</code>.",
+          "despite": "Là giới từ (<i>mặc dù</i>), vừa sai cấu trúc (không đi với mệnh đề) vừa sai nghĩa.",
+          "unless": "Mang nghĩa phủ định (<i>trừ khi / nếu không</i>), làm ngược nghĩa câu (ngân hàng sẽ không duyệt vay nếu không nộp báo cáo tài chính)."
+        }
+      },
+      "id": "ex_14"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_____ the regional sales target is met this quarter, every account executive will receive a performance bonus.",
+      "options": [
+        "Assuming",
         "Despite",
-        "Although",
-        "Even though",
-        "Since"
+        "Without",
+        "Consequently"
       ],
-      "correctAnswer": "Despite",
+      "correctAnswer": "Assuming",
       "explanation": {
-        "translation": "Bất chấp những điểm nghẽn hậu cần dai dẳng tại các trung tâm trung chuyển khu vực, tập đoàn sản xuất vẫn xoay xở hoàn thành đúng hạn toàn bộ các đơn đặt hàng thu mua từ nước ngoài.",
-        "keySignal": "Thành phần đứng sau chỗ trống là một cụm danh từ: <mark>persistent logistical bottlenecks at regional transshipment hubs</mark> (không có động từ chia thì).",
-        "rule": "Despite / In spite of + Noun Phrase: Giới từ chỉ sự nhượng bộ đi kèm cụm danh từ; Although / Even though / Since + Clause (S + V).",
-        "whyCorrect": "Vế trước chỗ trống chứa cụm danh từ đóng vai trò bổ ngữ, trong khi mối quan hệ giữa hai vế là tương phản nhượng bộ ('điểm nghẽn hậu cần' đối lập với 'hoàn thành đúng hạn'). Do đó, phương án đúng duy nhất là giới từ <span style=\"color: #22c55e; font-weight: bold;\">'Despite'</span>.",
+        "translation": "Giả sử chỉ tiêu doanh số khu vực đạt được trong quý này, mỗi chuyên viên kinh doanh sẽ nhận được tiền thưởng hiệu suất.",
+        "keySignal": "Phía sau chỗ trống là một mệnh đề hoàn chỉnh (<code>the regional sales target is met...</code>) làm điều kiện cho kết quả tương lai (<code>will receive</code>).",
+        "rule": "Từ thay thế <code>If</code>: <b><code>Assuming (that) / Supposing (that) + S + V</code></b> (<i>giả sử rằng</i>).",
+        "whyCorrect": "<b><code>Assuming</code></b> (có thể lược bỏ <code>that</code>) đóng vai trò liên từ điều kiện đứng đầu câu trước mệnh đề <code>S + V</code> để đặt ra giả thiết.",
         "distractorBreakdown": {
-          "Although": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'Although' là liên từ phụ thuộc, bắt buộc phải theo sau bởi một mệnh đề hoàn chỉnh có chủ ngữ và động từ chia thì (S + V).",
-          "Even though": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'Even though' cũng là liên từ phụ thuộc đòi hỏi một mệnh đề có động từ chia thì, không đi trực tiếp với cụm danh từ.",
-          "Since": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cả ngữ pháp lẫn ngữ nghĩa: 'Since' đòi hỏi mệnh đề hoàn chỉnh khi chỉ nguyên nhân/thời gian, đồng thời mang nghĩa 'bởi vì' trái ngược với ý nghĩa tương phản của câu."
+          "Despite": "Là giới từ (<i>mặc dù</i>), không thể đứng trực tiếp trước một mệnh đề <code>S + V</code> đầy đủ.",
+          "Without": "Là giới từ (<i>nếu không có</i>), chỉ theo sau bởi danh từ hoặc <i>V-ing</i>, không nối mệnh đề.",
+          "Consequently": "Là trạng từ liên kết (<i>kết quả là</i>), không có chức năng nối hai mệnh đề bằng dấu phẩy như liên từ điều kiện."
         }
-      }
+      },
+      "id": "ex_15"
     },
     {
-      "id": "ex_02",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "The cloud infrastructure provider encrypted all data transmission channels <u>_______</u> unauthorized third parties could not intercept sensitive corporate credentials.",
-      "options": [
-        "so that",
-        "in order to",
-        "because of",
-        "now that"
-      ],
-      "correctAnswer": "so that",
-      "explanation": {
-        "translation": "Nhà cung cấp cơ sở hạ tầng đám mây đã mã hóa tất cả các kênh truyền dữ liệu để các bên thứ ba trái phép không thể đánh cắp thông tin xác thực nhạy cảm của doanh nghiệp.",
-        "keySignal": "Vế sau chỗ trống là một mệnh đề hoàn chỉnh chứa trợ động từ khuyết thiếu: <mark>unauthorized third parties (S) could not intercept (Modal + V) sensitive corporate credentials (O)</mark>.",
-        "rule": "So that / In order that + S + can/could/will/would + V_bare: Mệnh đề chỉ mục đích; In order to + V_bare: Cụm chỉ mục đích.",
-        "whyCorrect": "Câu diễn tả mục đích của việc mã hóa dữ liệu. Vì phía sau là một mệnh đề hoàn chỉnh có chủ ngữ và động từ khiếm khuyết 'could not intercept', liên từ chỉ mục đích duy nhất phù hợp là <span style=\"color: #22c55e; font-weight: bold;\">'so that'</span>.",
-        "distractorBreakdown": {
-          "in order to": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'In order to' chỉ kết hợp trực tiếp với động từ nguyên mẫu không 'to' (V_bare), không thể đi liền với một mệnh đề hoàn chỉnh có chủ ngữ.",
-          "because of": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'Because of' là cụm giới từ chỉ nguyên nhân, bắt buộc đi với Cụm danh từ hoặc V-ing, không đi với mệnh đề chia thì.",
-          "now that": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ nghĩa: 'Now that' là liên từ chỉ nguyên nhân hiện tại ('bởi vì giờ đây'), không dùng để diễn đạt mục đích hành động ngăn chặn rủi ro."
-        }
-      }
-    },
-    {
-      "id": "ex_03",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "Third-quarter net revenue exceeded Wall Street consensus estimates; <u>_______</u>, the board of directors opted for a conservative dividend distribution due to volatile market conditions.",
-      "options": [
-        "nevertheless",
-        "moreover",
-        "although",
-        "in spite of"
-      ],
-      "correctAnswer": "nevertheless",
-      "explanation": {
-        "translation": "Doanh thu thuần quý ba đã vượt mức dự báo đồng thuận của Phố Wall; dẫu vậy, hội đồng quản trị vẫn lựa chọn mức chi trả cổ tức thận trọng do điều kiện thị trường biến động.",
-        "keySignal": "Dấu chấm phẩy (;) đứng trước chỗ trống và dấu phẩy (,) đứng ngay sau chỗ trống nối hai mệnh đề độc lập có ý nghĩa tương phản.",
-        "rule": "S1 + V1; [Conjunctive Adverb], S2 + V2: Trạng từ liên kết đứng giữa dấu chấm phẩy và dấu phẩy để kết nối hai mệnh đề độc lập.",
-        "whyCorrect": "Hai mệnh đề thể hiện sự đối lập: 'doanh thu vượt dự báo' nhưng 'chi trả cổ tức thận trọng'. Với cấu trúc dấu câu chuẩn mực '; ________,', từ duy nhất vừa là trạng từ liên kết vừa mang nghĩa tương phản nhượng bộ là <span style=\"color: #22c55e; font-weight: bold;\">'nevertheless'</span>.",
-        "distractorBreakdown": {
-          "moreover": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ nghĩa: 'Moreover' là trạng từ liên kết mang ý nghĩa bổ sung, tăng tiến ('hơn thế nữa'), không phù hợp với quan hệ đối lập giữa hai vế câu.",
-          "although": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> dấu câu và ngữ pháp: 'Although' là liên từ phụ thuộc, không thể đứng sau dấu chấm phẩy và trước dấu phẩy để nối hai mệnh đề độc lập kiểu này.",
-          "in spite of": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'In spite of' là cụm giới từ, không thể đứng trơ trọi trước dấu phẩy làm từ chuyển tiếp giữa hai mệnh đề hoàn chỉnh."
-        }
-      }
-    },
-    {
-      "id": "ex_04",
       "type": "choice",
       "difficulty": 3,
-      "prompt": "<u>_______</u> the initial feasibility assessment appeared, the research consortium successfully engineered an operational commercial prototype well within the allocated budget.",
+      "prompt": "_____ any technical issue arise during the live webinar, attendees are advised to contact the support desk immediately.",
       "options": [
-        "Discouraging though",
-        "Although discouraging",
-        "Despite discouraging",
-        "In spite of discouraging"
+        "Should",
+        "Were",
+        "Had",
+        "Unless"
       ],
-      "correctAnswer": "Discouraging though",
+      "correctAnswer": "Should",
       "explanation": {
-        "translation": "Dẫu cho đánh giá tính khả thi ban đầu có vẻ nản lòng đến đâu, liên minh nghiên cứu vẫn chế tạo thành công một nguyên mẫu thương mại vận hành tốt trong phạm vi ngân sách được phân bổ.",
-        "keySignal": "Tính từ <mark>Discouraging</mark> đảo lên trước liên từ, theo sau là chủ ngữ <mark>the initial feasibility assessment</mark> và động từ nối <mark>appeared</mark>.",
-        "rule": "Cấu trúc đảo nhượng bộ kịch tính: Adj / Adv + AS / THOUGH + S + V.",
-        "whyCorrect": "Theo quy tắc đảo tính từ nhượng bộ, tính từ đứng đầu câu phải đi kèm với 'though' hoặc 'as' trước khi tới S + V ('Discouraging though the assessment appeared'). Cấu trúc này nhấn mạnh mức độ khó khăn, nản lòng ban đầu của bản đánh giá.",
+        "translation": "Nếu có bất kỳ sự cố kỹ thuật nào phát sinh trong buổi hội thảo trực tuyến, người tham dự được khuyến nghị liên hệ ngay với bộ phận hỗ trợ.",
+        "keySignal": "Chủ ngữ số ít <code>any technical issue</code> đi với động từ nguyên mẫu không chia <code>arise</code> ở đầu câu.",
+        "rule": "Đảo ngữ điều kiện loại 1: <b><code>Should + S + V0 (nguyên mẫu)..., S + will/can/V(mệnh lệnh)</code></b>.",
+        "whyCorrect": "Động từ <code>arise</code> ở dạng nguyên mẫu không chia <code>-s</code> dù chủ ngữ <code>any technical issue</code> là số ít, đây là dấu hiệu đặc trưng của cấu trúc đảo ngữ loại 1 với <b><code>Should</code></b>.",
         "distractorBreakdown": {
-          "Although discouraging": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cú pháp rút gọn: Rút gọn mệnh đề với 'Although + Adj' đòi hỏi chủ ngữ của hai mệnh đề phải trùng nhau. Ở đây, chủ ngữ mệnh đề sau là 'the research consortium' (liên minh nghiên cứu không thể là 'discouraging'), dẫn đến cấu trúc vô nghĩa và vỡ vụn cú pháp.",
-          "Despite discouraging": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp hoàn toàn: 'Despite' là giới từ, không thể đi kèm tính từ rồi theo sau là một mệnh đề hoàn chỉnh có chia động từ 'appeared'.",
-          "In spite of discouraging": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp tương tự: 'In spite of' không có cấu trúc kết hợp với tính từ đảo và mệnh đề theo sau."
+          "Were": "Đảo ngữ điều kiện loại 2 dùng <code>Were + S + to V / tính từ / danh từ</code>, không đi trực tiếp với động từ nguyên mẫu không <i>to</i> (<code>arise</code>).",
+          "Had": "Đảo ngữ điều kiện loại 3 đòi hỏi phân từ quá khứ <code>V3/ed</code> (<code>arisen</code>) và mệnh đề chính chia <code>would have + V3</code>.",
+          "Unless": "Chủ ngữ <code>any technical issue</code> là số ít; nếu dùng <code>Unless</code> thì động từ phải chia số ít là <code>arises</code> chứ không thể là <code>arise</code>, đồng thời sai nghĩa."
         }
-      }
+      },
+      "id": "ex_16"
     },
     {
-      "id": "ex_05",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "<u>_______</u> the municipal zoning authority has formally granted environmental clearance, ground excavation on the offshore wind terminal will commence next Monday.",
-      "options": [
-        "Now that",
-        "Owing to",
-        "Due to",
-        "Because of"
-      ],
-      "correctAnswer": "Now that",
-      "explanation": {
-        "translation": "Bây giờ khi mà cơ quan quy hoạch đô thị đã chính thức cấp phép môi trường, việc đào móng tại trạm điện gió ngoài khơi sẽ bắt đầu vào thứ Hai tới.",
-        "keySignal": "Vế sau chỗ trống là một mệnh đề hoàn chỉnh: <mark>the municipal zoning authority (S) + has formally granted (V) + environmental clearance (O)</mark>.",
-        "rule": "Now that + S + V: Liên từ chỉ nguyên nhân mang tính thời điểm ('bây giờ khi mà / vì giờ đây sự việc đã hoàn thành'); Due to / Owing to / Because of + Noun Phrase / V-ing.",
-        "whyCorrect": "Động từ 'has granted' ở thì Hiện tại hoàn thành diễn tả sự việc đã hoàn thành dẫn tới hành động tiếp theo trong tương lai ('will commence'). <span style=\"color: #22c55e; font-weight: bold;\">'Now that'</span> là liên từ duy nhất trong các phương án đi kèm một mệnh đề hoàn chỉnh (S + V) và mang ngữ nghĩa nhân - quả thời điểm chuẩn xác.",
-        "distractorBreakdown": {
-          "Owing to": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'Owing to' là giới từ, bắt buộc đi kèm Cụm danh từ hoặc V-ing, tuyệt đối không đi trực tiếp với mệnh đề có chủ vị.",
-          "Due to": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'Due to' là giới từ, không thể đứng trước một mệnh đề hoàn chỉnh có động từ chia thì.",
-          "Because of": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'Because of' là cụm giới từ, không kết hợp với mệnh đề (muốn dùng phải đổi thành liên từ 'Because')."
-        }
-      }
-    },
-    {
-      "id": "ex_06",
-      "type": "error_id",
-      "difficulty": 1,
-      "prompt": "Because [A] the international shipping tariff was revised [B] upwards without prior notice, so [C] the freight forwarding agency had to recalculate [D] its standard overland rates.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "translation": "Bởi vì biểu cước vận tải quốc tế bị điều chỉnh tăng lên mà không có thông báo trước, đại lý giao nhận vận tải đã phải tính toán lại cước phí đường bộ tiêu chuẩn của mình.",
-        "keySignal": "Sự xuất hiện đồng thời của liên từ phụ thuộc <mark>Because</mark> ở đầu câu [A] và liên từ đẳng lập <mark>so</mark> ở đầu mệnh đề chính [C].",
-        "rule": "Quy tắc cấm liên từ kép: Trong câu phức tiếng Anh, chỉ dùng MỘT liên từ phụ thuộc (Because) để kết nối hai mệnh đề, không được dùng kèm liên từ kết quả (so).",
-        "whyCorrect": "Vị trí [C] sai vì mắc lỗi 'Double Conjunction' kinh điển do thói quen dịch từ tiếng Việt ('Bởi vì... cho nên...'). Trong tiếng Anh, khi đã có 'Because' ở đầu câu thì mệnh đề thứ hai phải là mệnh đề chính độc lập, không được chèn 'so'. Phải loại bỏ hoàn toàn từ 'so'.",
-        "distractorBreakdown": {
-          "A (Because)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Liên từ phụ thuộc chỉ nguyên nhân chuẩn xác, mở đầu mệnh đề trạng ngữ chỉ lý do.",
-          "B (was revised)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Thể bị động thì Quá khứ đơn chuẩn xác với chủ ngữ số ít 'the international shipping tariff'.",
-          "D (had to recalculate)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ khuyết thiếu chỉ sự bắt buộc trong quá khứ đi với động từ nguyên mẫu."
-        }
-      }
-    },
-    {
-      "id": "ex_07",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "Despite [A] the chief economic strategist presented [B] compelling empirical forecasts during the quarterly summit, the conservative investment committee declined [C] to authorize the debt restructuring [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "translation": "Mặc dù nhà chiến lược kinh tế trưởng đã trình bày các dự báo thực nghiệm đầy sức thuyết phục trong hội nghị thượng đỉnh hàng quý, ủy ban đầu tư thận trọng vẫn từ chối phê duyệt việc tái cơ cấu nợ.",
-        "keySignal": "Theo sau vị trí [A] là một mệnh đề hoàn chỉnh có chủ ngữ <mark>the chief economic strategist</mark> và động từ <mark>presented</mark>.",
-        "rule": "Despite + Noun Phrase / V-ing (hoặc Despite the fact that + S + V); Although / Even though + S + V.",
-        "whyCorrect": "Vị trí [A] sai vì 'Despite' là giới từ, không thể đi trực tiếp với một mệnh đề có chia thì (the chief economic strategist presented...). Phải sửa 'Despite' thành liên từ phụ thuộc 'Although' hoặc 'Even though' (hoặc thêm 'the fact that': 'Despite the fact that...').",
-        "distractorBreakdown": {
-          "B (presented)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia thì Quá khứ đơn ở thể chủ động hòa hợp với thì của mệnh đề chính.",
-          "C (declined)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chính của câu ở thì Quá khứ đơn, diễn tả quyết định dứt khoát của ủy ban đầu tư.",
-          "D (to authorize the debt restructuring)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ 'decline' đi với To-Infinitive mang nghĩa từ chối thực hiện hành động gì."
-        }
-      }
-    },
-    {
-      "id": "ex_08",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "The semiconductor fabrication facility operated [A] at peak capacity throughout the third quarter, however [B] total shipment volumes failed to meet [C] the unprecedented surge in consumer demand [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "translation": "Cơ sở sản xuất chất bán dẫn đã vận hành ở công suất tối đa trong suốt quý ba, tuy nhiên tổng sản lượng xuất xưởng vẫn không đáp ứng được sự gia tăng chưa từng có trong nhu cầu của người tiêu dùng.",
-        "keySignal": "Hai mệnh đề độc lập hoàn chỉnh được ngăn cách chỉ bằng một dấu phẩy và từ <mark>however</mark> ở vị trí [B].",
-        "rule": "Lỗi Comma Splice: 'However' là trạng từ liên kết, không thể dùng dấu phẩy đơn độc để nối hai mệnh đề độc lập. Phải dùng dấu chấm phẩy trước và dấu phẩy sau (; however,) hoặc dấu chấm (. However,).",
-        "whyCorrect": "Vị trí [B] sai vì phạm lỗi Comma Splice nghiêm trọng. 'However' là phó từ, không có chức năng ngữ pháp của một liên từ đẳng lập để nối hai mệnh đề chỉ bằng dấu phẩy. Phải sửa ', however ' thành '; however, ' hoặc tách câu '. However, '.",
-        "distractorBreakdown": {
-          "A (operated)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ nội động từ ở thì Quá khứ đơn bổ nghĩa cho cơ sở sản xuất.",
-          "C (failed to meet)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc 'fail to do something' chuẩn mực mang nghĩa không đạt được/thất bại trong việc gì.",
-          "D (surge in consumer demand)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ kinh tế chuẩn xác mang nghĩa sự gia tăng đột biến trong nhu cầu tiêu dùng."
-        }
-      }
-    },
-    {
-      "id": "ex_09",
-      "type": "error_id",
       "difficulty": 3,
-      "prompt": "Lucrative although [A] the offshore oil drilling concession appeared [B] to institutional investors, stringent federal environmental regulations prevented [C] immediate resource exploration [D].",
+      "prompt": "Should the vendor _____ to deliver the raw materials by Wednesday, the factory manager will switch to a backup supplier.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "fail",
+        "fails",
+        "failed",
+        "to fail"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "fail",
       "explanation": {
-        "translation": "Dẫu cho quyền khai thác dầu mỏ ngoài khơi có vẻ béo bở đối với các nhà đầu tư tổ chức, các quy định môi trường nghiêm ngặt của liên bang đã ngăn chặn việc thăm dò tài nguyên ngay lập tức.",
-        "keySignal": "Tính từ <mark>Lucrative</mark> (béo bở/sinh lời) đứng đầu câu trước liên từ <mark>although</mark> ở vị trí [A].",
-        "rule": "Cấu trúc đảo nhượng bộ: Adj / Adv + AS / THOUGH + S + V. 'Although' KHÔNG BAO GIỜ được dùng trong cấu trúc đảo tính từ này.",
-        "whyCorrect": "Vị trí [A] sai vì trong tiếng Anh, liên từ 'although' không thể đi sau tính từ đảo ngữ. Cấu trúc đảo tính từ nhượng bộ bắt buộc phải dùng 'as' hoặc 'though'. Phải sửa 'Lucrative although' thành 'Lucrative though' hoặc 'Lucrative as'.",
+        "translation": "Nếu nhà cung cấp không giao nguyên vật liệu đúng hạn vào thứ Tư, quản lý nhà máy sẽ chuyển sang nhà cung cấp dự phòng.",
+        "keySignal": "Cấu trúc đảo ngữ <code>Should + the vendor _____</code> ở đầu câu và mệnh đề chính dùng <code>will switch</code>.",
+        "rule": "Đảo ngữ điều kiện loại 1: <b><code>Should + S + V0 (nguyên mẫu không to)</code></b> — tuyệt đối không chia động từ theo chủ ngữ số ít.",
+        "whyCorrect": "Trong đảo ngữ loại 1 bắt đầu bằng <code>Should</code>, động từ theo sau chủ ngữ <code>the vendor</code> bắt buộc giữ nguyên mẫu không <i>to</i> là <b><code>fail</code></b>.",
         "distractorBreakdown": {
-          "B (appeared)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ nối (linking verb) ở thì Quá khứ đơn đi với tính từ đảo 'Lucrative'.",
-          "C (prevented)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ ngoại động từ ở thì Quá khứ đơn hòa hợp thì với toàn bộ văn cảnh.",
-          "D (immediate resource exploration)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ làm tân ngữ trực tiếp cho động từ 'prevented'."
+          "fails": "Bẫy chia động từ theo chủ ngữ số ít <code>the vendor</code>; khi đã đảo <code>Should</code> lên đầu câu thì động từ chính không chia <code>-s/-es</code>.",
+          "failed": "Dạng quá khứ đơn/phân từ không đi sau cấu trúc đảo ngữ <code>Should + S</code>.",
+          "to fail": "<code>to V</code> dùng trong đảo ngữ loại 2 (<code>Were + S + to V</code>), không dùng sau <code>Should + S</code>."
         }
-      }
+      },
+      "id": "ex_17"
     },
     {
-      "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "The chief information officer overhauled the internal server protocols in order to [A] all remote software developers could access [B] the staging environment without compromising [C] confidential database clusters [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "translation": "Giám đốc thông tin đã đại tu các giao thức máy chủ nội bộ để tất cả các lập trình viên làm việc từ xa có thể truy cập môi trường thử nghiệm mà không làm tổn hại đến các cụm cơ sở dữ liệu mật.",
-        "keySignal": "Theo sau vị trí [A] là một mệnh đề hoàn chỉnh có chủ ngữ <mark>all remote software developers</mark> và động từ khuyết thiếu <mark>could access</mark>.",
-        "rule": "In order to + V_bare; So that / In order that + S + could + V_bare.",
-        "whyCorrect": "Vị trí [A] sai vì 'in order to' chỉ kết hợp trực tiếp với động từ nguyên mẫu không 'to' (V_bare). Khi theo sau là một mệnh đề hoàn chỉnh có chủ ngữ và modal verb ('could access'), bắt buộc phải sử dụng liên từ chỉ mục đích 'so that' hoặc 'in order that'. Phải sửa 'in order to' thành 'so that' hoặc 'in order that'.",
-        "distractorBreakdown": {
-          "B (could access)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Trợ động từ khuyết thiếu ở quá khứ đi với động từ nguyên thể chỉ khả năng truy cập.",
-          "C (without compromising)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ phủ định 'without' kết hợp chính xác với Danh động từ 'compromising'.",
-          "D (confidential database clusters)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ kỹ thuật chuẩn xác làm tân ngữ cho danh động từ."
-        }
-      }
-    },
-    {
-      "id": "ex_11",
-      "type": "cloze",
-      "difficulty": 1,
-      "prompt": "<u>_______</u> (Despite / Although) the sharp escalation in jet fuel surcharges, the regional commercial airline posted record operating margins for the second consecutive quarter.",
-      "options": [],
-      "correctAnswer": "Despite",
-      "explanation": {
-        "translation": "Bất chấp sự leo thang mạnh của các khoản phụ phí nhiên liệu bay, hãng hàng không thương mại khu vực vẫn ghi nhận biên lợi nhuận hoạt động kỷ lục trong quý thứ hai liên tiếp.",
-        "keySignal": "Thành phần theo sau chỗ trống là cụm danh từ <mark>the sharp escalation in jet fuel surcharges</mark> (danh từ trung tâm là <mark>escalation</mark>, không có vị ngữ chia thì).",
-        "rule": "Despite + Noun Phrase: Giới từ chỉ sự nhượng bộ đi kèm cụm danh từ; Although + Clause (S + V).",
-        "whyCorrect": "Vì thành phần sau chỗ trống là một cụm danh từ thuần túy diễn tả sự kiện đối lập với vế chính ('biên lợi nhuận kỷ lục'), từ cần điền bắt buộc phải là giới từ <span style=\"color: #22c55e; font-weight: bold;\">'Despite'</span>.",
-        "distractorBreakdown": {
-          "Although": "Bẫy ngộ nhận mệnh đề: Thí sinh thấy cụm từ dài tưởng là một câu nên chọn liên từ 'Although'. Tuy nhiên, 'Although' bắt buộc phải có chủ ngữ và động từ chia thì hoàn chỉnh."
-        }
-      }
-    },
-    {
-      "id": "ex_12",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "The enterprise security team mandated hardware-based security keys for all database administrators so as <u>_______</u> (not / compromise) high-priority financial ledger records.",
-      "options": [],
-      "correctAnswer": "not to compromise",
-      "explanation": {
-        "translation": "Đội ngũ an ninh doanh nghiệp đã bắt buộc sử dụng khóa bảo mật phần cứng cho tất cả các quản trị viên cơ sở dữ liệu để không làm lộ lọt các bản ghi sổ cái tài chính có độ ưu tiên cao.",
-        "keySignal": "Cấu trúc chỉ mục đích phủ định bắt đầu bằng <mark>so as</mark> kết hợp với từ gợi ý trong ngoặc <mark>(not / compromise)</mark>.",
-        "rule": "Cụm từ chỉ mục đích phủ định: So as not to + V_bare / In order not to + V_bare.",
-        "whyCorrect": "Theo quy tắc ngữ pháp chuẩn mực về mục đích phủ định, từ phủ định 'not' bắt buộc phải đứng trước giới từ 'to': 'so as not to + V_bare'. Do đó dạng chuẩn xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'not to compromise'</span>.",
-        "distractorBreakdown": {
-          "to not compromise": "Lỗi Split Infinitive: Đặt 'not' chen vào giữa 'to' và động từ nguyên mẫu ('to not compromise') bị coi là thiếu chuẩn mực trong văn phong hành chính và các bài thi quốc tế.",
-          "not compromise": "Thiếu giới từ 'to': Cấu trúc 'so as' bắt buộc phải có 'to' dẫn dắt động từ nguyên mẫu.",
-          "not compromising": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> dạng động từ: 'so as' không kết hợp trực tiếp với V-ing."
-        }
-      }
-    },
-    {
-      "id": "ex_13",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "Rigorous <u>_______</u> (though / although) the annual regulatory audit was, the newly incorporated commercial bank obtained full international compliance certification on its initial assessment.",
-      "options": [],
-      "correctAnswer": "though",
+      "prompt": "_____ the executive board to relocate the regional headquarters, several senior managers would consider working remotely.",
+      "options": [
+        "If",
+        "Were",
+        "Should",
+        "Had"
+      ],
+      "correctAnswer": "Were",
       "explanation": {
-        "translation": "Dù cho cuộc kiểm toán theo quy định hàng năm có nghiêm ngặt đến đâu, ngân hàng thương mại mới thành lập vẫn đạt được chứng nhận tuân thủ quốc tế đầy đủ ngay trong lần đánh giá đầu tiên.",
-        "keySignal": "Tính từ <mark>Rigorous</mark> (nghiêm ngặt) được đặt ở đầu câu, đứng ngay trước chỗ trống và theo sau là mệnh đề <mark>the annual regulatory audit was</mark>.",
-        "rule": "Cấu trúc đảo nhượng bộ kịch tính: Adj / Adv + AS / THOUGH + S + V. 'Although' KHÔNG BAO GIỜ được sử dụng trong cấu trúc này.",
-        "whyCorrect": "Trong cấu trúc đảo tính từ lên đầu câu để nhấn mạnh ý nghĩa nhượng bộ, chỉ có 'as' hoặc <span style=\"color: #22c55e; font-weight: bold;\">'though'</span> được chấp nhận về mặt ngữ pháp. Vì gợi ý trong ngoặc đưa ra lựa chọn giữa <span style=\"color: #22c55e; font-weight: bold;\">'though'</span> và 'although', đáp án chính xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'though'</span>.",
+        "translation": "Nếu ban điều hành quyết định di dời trụ sở khu vực, một số quản lý cấp cao sẽ cân nhắc làm việc từ xa.",
+        "keySignal": "Cấu trúc <code>_____ + S + to relocate</code> (<i>to-V</i>) kết hợp với mệnh đề chính <code>would consider</code>.",
+        "rule": "Đảo ngữ điều kiện loại 2: <b><code>Were + S + to V0..., S + would/could + V0</code></b>.",
+        "whyCorrect": "Sự xuất hiện của <code>to relocate</code> sau chủ ngữ và <code>would consider</code> ở mệnh đề chính khớp chính xác công thức đảo ngữ loại 2 với <b><code>Were</code></b>.",
         "distractorBreakdown": {
-          "although": "Bẫy từ vựng nhượng bộ: Thí sinh thường nghĩ 'although' và 'though' đồng nghĩa nên có thể thay thế cho nhau. Tuy nhiên, ngữ pháp tiếng Anh quy định tuyệt đối không dùng 'although' trong cấu trúc đảo [Adj + though/as + S + V]."
+          "If": "<code>If</code> không thể đi trực tiếp với cấu trúc <code>S + to relocate</code> (phải là <code>If the executive board relocated</code> hoặc <code>were to relocate</code>).",
+          "Should": "Đảo ngữ <code>Should</code> đi với động từ nguyên mẫu không <i>to</i> (<code>relocate</code>) và mệnh đề chính thường là <code>will + V0</code>.",
+          "Had": "Đảo ngữ <code>Had</code> đi với phân từ quá khứ <code>V3/ed</code> (<code>relocated</code>) và mệnh đề chính là <code>would have + V3</code>."
         }
-      }
+      },
+      "id": "ex_18"
     },
     {
-      "id": "ex_14",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "The longshoremen's union formally rejected the port authority's revised collective bargaining agreement; <u>_______</u> (consequently / although), maritime container operations ground to a complete standstill.",
-      "options": [],
-      "correctAnswer": "consequently",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "_____ the accounting staff verified the wire transfer details beforehand, the duplicate payment would have been prevented.",
+      "options": [
+        "Had",
+        "Were",
+        "Should",
+        "Did"
+      ],
+      "correctAnswer": "Had",
       "explanation": {
-        "translation": "Công đoàn công nhân bốc xếp đã chính thức bác bỏ thỏa ước lao động tập thể sửa đổi của chính quyền cảng; hệ quả là, các hoạt động container hàng hải đã đình trệ hoàn toàn.",
-        "keySignal": "Dấu chấm phẩy (;) phía trước và dấu phẩy (,) phía sau chỗ trống nối hai mệnh đề độc lập biểu thị mối quan hệ Nhân - Quả.",
-        "rule": "S1 + V1; [Conjunctive Adverb of Result], S2 + V2: Dùng trạng từ liên kết chỉ kết quả đứng giữa dấu chấm phẩy và dấu phẩy.",
-        "whyCorrect": "Vế trước nêu nguyên nhân ('bác bỏ thỏa ước'), vế sau nêu hệ quả tất yếu ('hoạt động đình trệ'). Với vị trí đứng giữa dấu chấm phẩy và dấu phẩy '; ________,', từ chuyển tiếp chỉ hệ quả chính xác là <span style=\"color: #22c55e; font-weight: bold;\">'consequently'</span>.",
+        "translation": "Nếu nhân viên kế toán đã xác minh thông tin chuyển khoản trước đó, khoản thanh toán trùng lặp hẳn đã được ngăn chặn.",
+        "keySignal": "Phân từ quá khứ <code>verified</code> ở mệnh đề đầu và <code>would have been prevented</code> ở mệnh đề chính.",
+        "rule": "Đảo ngữ điều kiện loại 3: <b><code>Had + S + V3/ed..., S + would/could + have + V3/ed</code></b>.",
+        "whyCorrect": "Mệnh đề chính dùng <code>would have been prevented</code> (điều kiện loại 3) cùng động từ phân từ <code>verified</code> ở mệnh đề đầu đòi hỏi trợ động từ đảo ngữ <b><code>Had</code></b>.",
         "distractorBreakdown": {
-          "although": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> dấu câu và ngữ nghĩa: 'Although' là liên từ phụ thuộc chỉ sự nhượng bộ, không thể đứng sau dấu chấm phẩy và trước dấu phẩy, đồng thời mang nghĩa tương phản mâu thuẫn hoàn toàn với quan hệ nhân - quả của câu."
+          "Were": "Đảo ngữ <code>Were</code> đi với <code>to V</code> hoặc mang nghĩa bị động (nếu ghép với <code>verified</code> sẽ vô nghĩa về ngữ pháp trong câu này).",
+          "Should": "Đảo ngữ <code>Should</code> đi với động từ nguyên mẫu <code>verify</code>, không đi với <code>verified</code> và không khớp <code>would have been prevented</code>.",
+          "Did": "Không dùng trợ động từ <code>Did</code> để tạo câu đảo ngữ điều kiện trong ngữ pháp chuẩn TOEIC."
         }
-      }
+      },
+      "id": "ex_19"
     },
     {
-      "id": "ex_15",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "The executive leadership decided to proceed with the enterprise software migration in spite of <u>_______</u> (fact) that several critical third-party integrations had not completed end-to-end stress testing.",
-      "options": [],
-      "correctAnswer": "the fact",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Had the logistics coordinator _____ the customs paperwork promptly, the shipment would have been held at the port for weeks.",
+      "options": [
+        "not submitted",
+        "not submit",
+        "did not submit",
+        "had not submitted"
+      ],
+      "correctAnswer": "not submitted",
       "explanation": {
-        "translation": "Ban lãnh đạo điều hành đã quyết định tiến hành việc chuyển đổi phần mềm doanh nghiệp bất chấp thực tế là một số tích hợp quan trọng của bên thứ ba vẫn chưa hoàn thành việc kiểm thử áp lực toàn diện.",
-        "keySignal": "Cụm giới từ nhượng bộ <mark>in spite of</mark> đứng trước chỗ trống và theo sau là mệnh đề danh từ <mark>that several critical third-party integrations had not completed...</mark>.",
-        "rule": "Despite / In spite of + THE FACT THAT + S + V: Cụm danh từ 'the fact' đóng vai trò là cầu nối ngữ pháp giúp giới từ kết nối hợp lệ với một mệnh đề hoàn chỉnh.",
-        "whyCorrect": "Giới từ 'in spite of' không thể đi trực tiếp với mệnh đề 'that S + V'. Cụm thành ngữ cố định chuẩn mực của tiếng Anh là 'in spite of the fact that'. Do đó, từ cần điền có mạo từ xác định là <span style=\"color: #22c55e; font-weight: bold;\">'the fact'</span>.",
+        "translation": "Nếu điều phối viên hậu cần không nộp giấy tờ hải quan kịp thời, lô hàng hẳn đã bị giữ tại cảng trong nhiều tuần.",
+        "keySignal": "Đảo ngữ đầu câu <code>Had the logistics coordinator _____</code> và mệnh đề chính <code>would have been held</code>.",
+        "rule": "Đảo ngữ điều kiện loại 3 thể phủ định: <b><code>Had + S + not + V3/ed..., S + would/could + have + V3/ed</code></b> (đặt <code>not</code> ngay sau chủ ngữ, không viết tắt <code>Hadn't</code> đầu câu).",
+        "whyCorrect": "Sau cấu trúc đảo ngữ <code>Had + S</code> ở thể phủ định của điều kiện loại 3, ta đặt <code>not</code> trước phân từ quá khứ <i>V3/ed</i>: <b><code>not submitted</code></b>.",
         "distractorBreakdown": {
-          "fact": "Thiếu mạo từ xác định: Trong cấu trúc này, danh từ 'fact' là danh từ đếm được số ít và được xác định bởi mệnh đề 'that' phía sau, bắt buộc phải có mạo từ xác định 'the' ('the fact').",
-          "a fact": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> mạo từ: Tiếng Anh không dùng 'a fact that' trong cấu trúc nhượng bộ làm cầu nối cho giới từ.",
-          "the facts": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> số lượng: Thành ngữ chuẩn mực chỉ dùng danh từ số ít 'the fact that'."
+          "not submit": "Thiếu dạng phân từ quá khứ <code>V3/ed</code> (<code>submitted</code>) sau trợ động từ đảo ngữ <code>Had</code>.",
+          "did not submit": "Thừa trợ động từ <code>did</code> và sai cấu trúc đảo ngữ câu điều kiện loại 3.",
+          "had not submitted": "Lặp lại trợ động từ <code>had</code> vì <code>Had</code> đã được đảo lên đầu câu trước chủ ngữ."
         }
-      }
+      },
+      "id": "ex_20"
     }
   ]
 }

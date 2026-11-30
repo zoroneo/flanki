@@ -1,40 +1,56 @@
 {
-  "unitId": "unit-19-pronouns-and-possessives",
-  "title": "Unit 19: Pronouns & Possessives (Đại từ & Tính từ sở hữu)",
-  "category": "pronouns",
-  "level": 1,
-  "coreConcept": "Tư duy bản xứ về Hệ thống Đại từ (Pronouns) và Quan hệ Sở hữu (Possessives) trong tiếng Anh phản ánh CƠ CHẾ ĐỊNH DANH VÀ PHÂN BỔ THỰC THỂ (Entity Reference & Syntactic Distribution) nhằm tối ưu hóa tính ngắn gọn, mạch lạc và chính xác trong giao tiếp. Người bản xứ vận hành hệ thống này dựa trên 5 NGUYÊN LÝ BẢN XỨ CỐT LÕI:<br/><br/>1. <b>Bản chất Hệ thống Cách & Vị trí Cú pháp</b> (<b>Syntactic Case & Distribution</b>):<br/>- Cách (<i>Case</i>) trong tiếng Anh quy định hình thái của đại từ dựa trên chức năng cú pháp mà nó đảm nhận trong câu:<br/>&nbsp;&nbsp;• Chủ cách (Nominative / Subject Pronouns: I, you, he, she, it, we, they): Đóng vai trò là Chủ ngữ (Agent/Subject), đứng trước động từ chính trong mệnh đề khẳng định (e.g., 'They finalized the merger agreement').<br/>&nbsp;&nbsp;• Đối cách (Accusative / Object Pronouns: me, you, him, her, it, us, them): Đóng vai trò là Tân ngữ (Patient/Object), BẮT BUỘC đứng sau ngoại động từ trực tiếp (Transitive Verbs: 'The director congratulated them') hoặc đứng sau giới từ (Prepositions: 'The contract was signed by us').<br/>- Bẫy cấu trúc song hành (<i>Coordinated Pronouns Trap</i>): Người học thường nhầm lẫn khi đại từ kết hợp với một danh từ/đại từ khác sau giới từ. Quy tắc bất biến: Sau giới từ bắt buộc dùng Object Pronoun (e.g., 'between you and me', TUYỆT ĐỐI <b>KHÔNG</b> dùng *between you and I*).<br/><br/>2. <b>Phân biệt triệt để Tính từ sở hữu</b> (<b>Possessive Adjectives) vs. Đại từ sở hữu (Possessive Pronouns</b>):<br/>- Tính từ sở hữu (Possessive Adjectives / Possessive Determiners: my, your, his, her, its, our, their):<br/>&nbsp;&nbsp;• Bản chất: Đóng vai trò là TỪ HẠN ĐỊNH (Determiners). Chúng KHÔNG THỂ đứng độc lập mà BẮT BUỘC PHẢI CÓ DANH TỪ ĐI KÈM phía sau để xác định quyền sở hữu (e.g., 'their proposal', 'its operational efficiency').<br/>- Đại từ sở hữu (Possessive Pronouns: mine, yours, his, hers, its [rất hiếm trong thực tế], ours, theirs):<br/>&nbsp;&nbsp;• <code>Bản chất: Đóng vai trò là ĐẠI TỪ ĐỘC LẬP (Autonomous Pronouns). Chúng đứng một mình làm chủ ngữ, tân ngữ hoặc bổ ngữ để THAY THẾ TOÀN BỘ CỤM 'Tính từ sở hữu + Danh từ' đã được đề cập trước đó, nhằm triệt tiêu sự lặp từ thô kệch trong văn phong bản xứ ('Our marketing budget exceeded theirs' = their marketing budget).</code><br/>- Cấu trúc sở hữu kép (<i>Double Possessive / Oblique Genitive</i>):<br/>&nbsp;&nbsp;• <code>Khi muốn diễn đạt 'một trong số những...' đi với sở hữu, người bản xứ sử dụng cấu trúc: a/an/some + Noun + of + Possessive Pronoun (e.g., 'a colleague of mine', 'an associate of theirs'). TUYỆT ĐỐI KHÔNG dùng *a colleague of me* hay *a colleague of them*.</code><br/><br/>3. <b>Bản chất Đại từ phản thân</b> (<b>Reflexive Pronouns: myself, yourself, yourselves, himself, herself, itself, ourselves, themselves</b>):<br/>- Chức năng Phản thân thực thụ (<i>Reflexive Function</i>):<br/>&nbsp;&nbsp;• Xuất hiện khi Chủ ngữ (Agent) và Tân ngữ (Patient) là CÙNG MỘT ĐỐI TƯỢNG (Subject = Object). Hành động do chủ ngữ phát ra quay ngược trở lại tác động lên chính bản thân họ (e.g., 'The director congratulated herself on the acquisition'). Nếu dùng tân ngữ thông thường ('The director congratulated her'), câu lập tức biến nghĩa thành vị giám đốc chúc mừng một người phụ nữ khác.<br/>- Chức năng Nhấn mạnh (<i>Emphatic / Intensive Function</i>):<br/>&nbsp;&nbsp;• Dùng để nhấn mạnh đích thân chủ thể thực hiện hành động mà không thông qua bất kỳ trung gian hay ủy quyền nào. Đại từ nhấn mạnh có thể đứng ngay sau chủ ngữ hoặc đặt ở cuối mệnh đề, và CÓ THỂ LƯỢC BỎ mà không làm biến đổi cấu trúc ngữ pháp cốt lõi của câu ('The CEO herself delivered the keynote address' / 'The CEO delivered the keynote address herself').<br/>- Thành ngữ sở quyền độc lập (<i>Idiomatic Expressions of Independence</i>):<br/>&nbsp;&nbsp;• 'by oneself' = 'on one's own': Diễn đạt trạng thái tự mình làm việc gì đó độc lập, không có sự trợ giúp của bất kỳ ai (e.g., 'She drafted the entire legal brief on her own' = 'by herself').<br/>&nbsp;&nbsp;• 'in itself': Tự bản thân nó, về bản chất cốt lõi.<br/><br/>4. <b>Bản chất Đại từ bất định</b> (<b>Indefinite Pronouns</b>):<br/>- Nhóm đại từ chỉ người/vật không xác định cụ thể: someone, anyone, everyone, no one; somebody, anybody, everybody, nobody; something, anything, everything, nothing.<br/>- Quy tắc hòa hợp Chủ &mdash; Vị (<i>Subject-Verb Agreement</i>): Toàn bộ các đại từ bất định trên LUÔN LUÔN ĐƯỢC COI LÀ SỐ ÍT và BẮT BUỘC ĐI VỚI ĐỘNG TỪ SỐ ÍT (Singular Verb: 'Everyone has submitted the annual report', 'Nothing was left unaddressed').<br/>- Trật tự từ với tính từ (<i>Post-positive Modification</i>): Trong tiếng Anh, tính từ thông thường đứng trước danh từ ('a new strategy'), nhưng đối với Đại từ bất định, TÍNH TỪ BẮT BUỘC ĐỨNG NGAY SAU ĐẠI TỪ BẤT ĐỊNH ('something innovative', 'nothing significant', 'anyone capable'). Việc đặt tính từ ra phía trước (*innovative something*) là lỗi sai ngữ pháp nghiêm trọng.<br/><br/>5. <b>Đại từ tương hỗ</b> (<b>Reciprocal Pronouns: each other vs. one another</b>):<br/>- Biểu thị mối quan hệ hành động tương tác qua lại hai chiều giữa các thành viên trong cùng một nhóm:<br/>&nbsp;&nbsp;• 'each other': Theo chuẩn ngữ pháp truyền thống và học thuật trang trọng, dùng khi tương tác giữa CHÍNH XÁC 2 ĐỐI TƯỢNG (e.g., 'The two negotiating partners respected each other').<br/>&nbsp;&nbsp;• 'one another': Dùng khi tương tác giữa 3 ĐỐI TƯỢNG TRỞ LÊN (e.g., 'The six committee members collaborated closely with one another').<br/>- Cả 'each other' và 'one another' đều có dạng sở hữu cách bằng cách thêm 's: 'each other's ideas', 'one another's responsibilities'.",
+  "unitId": "unit-19-noun-clauses",
+  "title": "Unit 19: Mệnh đề danh ngữ (Noun Clauses)",
+  "category": "noun_clauses",
+  "level": 2,
+  "kind": "lesson",
+  "coreConcept": "Mệnh đề danh ngữ (<b>Noun Clause</b>) là một mệnh đề hoàn chỉnh <code>Liên từ + S + V</code> đóng vai trò ngữ pháp tương đương <b>một Danh từ</b> trong câu. Trong TOEIC Part 5/6, nắm vững 4 nguyên tắc thực chiến sau giúp chốt đáp án trong 5 giây:<br/><br/>1. <b>4 vị trí vàng của Mệnh đề danh ngữ trong câu TOEIC</b>:<br/>- <b>Làm Chủ ngữ (Subject):</b> Đứng đầu câu trước động từ chính. Toàn bộ mệnh đề danh ngữ được tính là <b>Chủ ngữ số ít</b>, nên động từ chính luôn chia ở dạng <b>số ít</b> (<code>That the merger succeeded was widely praised</code>).<br/>- <b>Làm Tân ngữ của Ngoại động từ (Object of Verb):</b> Đứng ngay sau các động từ nhận thức, thông báo, yêu cầu như <code>announce, confirm, ensure, explain, know, ask, wonder, decide</code>.<br/>- <b>Làm Tân ngữ của Giới từ (Object of Preposition):</b> Đứng sau giới từ như <code>on, about, regarding, to</code> (chú ý: sau giới từ thông thường không dùng trực tiếp <code>that</code> hay <code>if</code>, mà dùng <code>whether</code> hoặc <code>Wh-words</code>).<br/>- <b>Làm Bổ ngữ (Complement):</b> Đứng sau động từ <code>be</code> hoặc sau tính từ chỉ thái độ (<code>It is essential that...</code>, <code>The problem is what...</code>).<br/><br/>2. <b>3 nhóm liên từ dẫn dắt Mệnh đề danh ngữ</b>:<br/>- <b>Nhóm khẳng định sự việc (<code>that</code>):</b> Mang nghĩa <i>rằng / việc mà</i>. Có thể lược bỏ <code>that</code> khi làm tân ngữ sau động từ, nhưng <b>tuyệt đối không</b> lược bỏ khi đứng đầu câu làm Chủ ngữ.<br/>- <b>Nhóm nghi vấn Có/Không (<code>whether</code> / <code>if</code>):</b> Mang nghĩa <i>liệu rằng... hay không</i>. Mẹo loại nhanh: Đầu câu, sau giới từ, đi sát <code>or not</code>, hoặc trước <code>to-V</code> chỉ dùng <b><code>whether</code></b>, loại <code>if</code>.<br/>- <b>Nhóm từ hỏi & từ ghép (<code>Wh-words</code> & <code>-ever</code>):</b> Bao gồm <code>what, who, whom, whose, which, when, where, why, how</code> và <code>whoever, whomever, whatever, whichever</code>.<br/><br/>3. <b>Nguyên tắc Trật tự từ trần thuật (No Inversion)</b>:<br/>- Khác với câu hỏi trực tiếp, mệnh đề danh ngữ mở đầu bằng <code>Wh-word</code> hay <code>whether/if</code> <b>KHÔNG ĐẢO NGỮ</b>. Luôn giữ đúng trật tự <code>Liên từ + S + V</code> (ví dụ: <code>ask when the report will be ready</code>, không viết <i>ask when will the report be ready</i>).<br/><br/>4. <b>Phân biệt cốt lõi <code>what</code> vs. <code>that</code> và <code>which</code></b>:<br/>- <b>Kiểm tra khuyết/đủ:</b> Nếu mệnh đề phía sau đã <b>đủ S + V (+ O)</b>, chọn <code>that</code>. Nếu mệnh đề phía sau bị <b>khuyết S hoặc O</b> và phía trước không có danh từ tiền ngữ, chọn <code>what</code> (<i>cái mà</i>).<br/>- <b>Phân biệt với Mệnh đề quan hệ:</b> Mệnh đề quan hệ (<code>which / who / that</code>) bắt buộc đứng sau một <b>Danh từ tiền ngữ</b> để bổ nghĩa cho danh từ đó; còn <code>what</code> tự thân đã chứa nghĩa <i>the thing that</i> nên không bao giờ đi sau danh từ tiền ngữ.",
+  "contrastMatrix": {
+    "left": {
+      "example": "Please confirm what the supplier shipped yesterday.",
+      "meaning": "Vui lòng xác nhận (thứ mà) nhà cung cấp đã giao hôm qua. Động từ <code>shipped</code> thiếu tân ngữ nên phải dùng <code>what</code>.",
+      "nature": "<code>What</code> vừa làm liên từ vừa gánh chức năng danh từ (<code>= the thing that</code>). Phía trước không có danh từ tiền ngữ, và mệnh đề phía sau bắt buộc <b>KHUYẾT</b> một thành phần (thiếu Chủ ngữ hoặc Tân ngữ).",
+      "subtitle": "<code>What + (S) + V</code> (mệnh đề KHUYẾT S hoặc O)",
+      "title": "Mệnh đề danh ngữ với WHAT"
+    },
+    "right": {
+      "example": "Please confirm that the supplier shipped the order yesterday.",
+      "meaning": "Vui lòng xác nhận (rằng) nhà cung cấp đã giao đơn hàng hôm qua. Mệnh đề sau đã đủ Chủ ngữ và Tân ngữ <code>the order</code> nên dùng <code>that</code>.",
+      "nature": "<code>That</code> chỉ là liên từ nối thuần túy (<i>rằng / việc mà</i>), không đóng vai trò S hay O bên trong mệnh đề. Phía sau <code>that</code> bắt buộc phải là một mệnh đề <b>ĐẦY ĐỦ</b> thành phần (<code>S + V + O/C</code>).",
+      "subtitle": "<code>That + S + V + (O)</code> (mệnh đề ĐỦ thành phần)",
+      "title": "Mệnh đề danh ngữ với THAT"
+    }
+  },
   "formulas": {
-    "caseTable": "BẢNG ĐỐI CHIẾU HỆ THỐNG ĐẠI TỪ VÀ SỞ HỮU TRONG TIẾNG ANH (PRONOUN CASE PARADIGM):\n\n| Ngôi / Số<br/>Chủ ngữ (Subject)<br/>Tân ngữ (Object)<br/>Tính từ sở hữu (Possessive Adj)<br/>Đại từ sở hữu (Possessive Pronoun)<br/>Đại từ phản thân (Reflexive Pronoun) |\n| :---<br/>:---<br/>:---<br/>:---<br/>:---<br/>:--- |\n| Ngôi 1 số ít<br/>I<br/>me<br/>my (+ N)<br/>mine<br/>myself |\n| Ngôi 2 số ít/nhiều<br/>you<br/>you<br/>your (+ N)<br/>yours<br/>yourself / yourselves |\n| Ngôi 3 số ít (nam)<br/>he<br/>him<br/>his (+ N)<br/>his<br/>himself |\n| Ngôi 3 số ít (nữ)<br/>she<br/>her<br/>her (+ N)<br/>hers<br/>herself |\n| Ngôi 3 số ít (vật)<br/>it<br/>it<br/>its (+ N)<br/>its (hiếm dùng)<br/>itself |\n| Ngôi 1 số nhiều<br/>we<br/>us<br/>our (+ N)<br/>ours<br/>ourselves |\n| Ngôi 3 số nhiều<br/>they<br/>them<br/>their (+ N)<br/>theirs<br/>themselves |\n\n* Quy tắc cốt lõi: Subject Pronoun đứng trước Động từ; Object Pronoun đứng sau Ngoại động từ hoặc Giới từ; Possessive Adjective luôn đi trước Danh từ; Possessive Pronoun và Reflexive Pronoun đứng độc lập không cần Danh từ theo sau.",
-    "possessiveAdjectiveVsPronoun": "CÔNG THỨC PHÂN BIỆT TÍNH TỪ SỞ HỮU VS. ĐẠI TỪ SỞ HỮU:<br/>1. <b>Tính từ sở hữu (Possessive Adjectives):</b> <br/><b>Công thức:</b> <code>Possessive Adjective + Noun (BẮT BUỘC PHẢI CÓ DANH TỪ ĐI KÈM).</code><br/>- Ví dụ: The board reviewed their strategic expansion proposal yesterday.<br/>2. <b>Đại từ sở hữu (Possessive Pronouns):</b> <br/><b>Công thức:</b> <code>Possessive Pronoun = Possessive Adjective + Noun (ĐỨNG ĐỘC LẬP, KHÔNG ĐI KÈM DANH TỪ).</code><br/>- Chức năng: Đóng vai trò Chủ ngữ, Tân ngữ hoặc Bổ ngữ để thay thế cho danh từ sở hữu đã nêu trước đó nhằm tránh lặp từ.<br/>- Ví dụ: Her analysis was persuasive, but theirs (= their analysis) was backed by empirical data.<br/>3. <b>Cấu trúc sở hữu kép (Double Possessive):</b> <br/><b>Công thức:</b> <code>a / an / some / any / that + Noun + of + Possessive Pronoun (mine / yours / his / hers / ours / theirs).</code><br/>- Ví dụ: An esteemed colleague of ours will present the opening address at the summit.",
-    "reflexiveFunctions": "CÔNG THỨC VÀ CHỨC NĂNG CỦA ĐẠI TỪ PHẢN THÂN (REFLEXIVE PRONOUNS):<br/>1. <b>Chức năng Phản thân (Reflexive Function - Bắt buộc khi Chủ ngữ trùng Tân ngữ):</b> <br/><b>Công thức:</b> <code>S + V + Reflexive Pronoun (với S = O).</code><br/>- Ví dụ: The CEO prepared herself thoroughly for the shareholder cross-examination.<br/>2. <b>Chức năng Nhấn mạnh (Emphatic / Intensive Function - Có thể lược bỏ):</b> <br/>- Công thức 1 (Đứng sau S): S + (Reflexive Pronoun) + V + O.<br/>- Công thức 2 (Đứng cuối câu): S + V + O + (Reflexive Pronoun).<br/>- Ví dụ: The regional director himself signed the approval letter (nhấn mạnh đích thân giám đốc ký).<br/>3. <b>Cấu trúc Thành ngữ diễn đạt tính Tự lập / Đơn độc (Independence Idioms):</b> <br/>- by oneself = on one's own = without any assistance (tự thân làm, không cần người khác giúp).<br/>- Ví dụ: She completed the financial audit by herself (= on her own).",
-    "indefinitePronouns": "CÔNG THỨC ĐẠI TỪ BẤT ĐỊNH (INDEFINITE PRONOUNS):<br/>1. <b>Quy tắc hòa hợp Chủ - Vị (Subject-Verb Agreement):</b> <br/><b>Công thức:</b> <code>Indefinite Pronoun (someone, anyone, everyone, no one, something, anything, everything, nothing...) + SINGULAR VERB.</code><br/>- Ví dụ: Everyone in the legal department has reviewed the nondisclosure contract.<br/>2. <b>Quy tắc Đảo tính từ bổ nghĩa (Post-positive Adjective Modification):</b> <br/><b>Công thức:</b> <code>Indefinite Pronoun + ADJECTIVE.</code><br/>- Ví dụ: The management team is seeking someone experienced to spearhead the restructuring initiative.<br/>* BẪY THI: TUYỆT ĐỐI KHÔNG đặt tính từ trước đại từ bất định (*experienced someone* là lỗi sai nặng).",
-    "reciprocal": "CÔNG THỨC ĐẠI TỪ TƯƠNG HỖ (RECIPROCAL PRONOUNS: EACH OTHER VS. ONE ANOTHER):<br/>1. <b>Each other (Tương tác qua lại giữa chính xác 2 đối tượng):</b> <br/><b>Công thức:</b> <code>Entity A and Entity B + Verb + each other.</code><br/>- Ví dụ: The two co-founders consulted each other prior to signing the term sheet.<br/>2. <b>One another (Tương tác qua lại giữa 3 đối tượng trở lên):</b> <br/><b>Công thức:</b> <code>Group of 3+ entities + Verb + one another.</code><br/>- Ví dụ: The department heads from all five regional branches regularly assist one another during budget allocations.<br/>3. <b>Hình thức sở hữu cách (Possessive Forms):</b> <br/>- each other's + Noun / one another's + Noun.<br/>- Ví dụ: They reviewed each other's research findings to verify accuracy."
+    "nounClausePositions": "<b>1. Chủ ngữ (S):</b> <code>[That / Whether / Wh-word + S + V] + V (chia số ít)</code><br/>Ví dụ: <i>Whether the contract is renewed remains unclear.</i><br/><b>2. Tân ngữ động từ (O):</b> <code>S + V (announce/confirm/know/ask) + [Liên từ + S + V]</code><br/>Ví dụ: <i>Management confirmed that production will double.</i><br/><b>3. Tân ngữ giới từ (O of Prep):</b> <code>Giới từ (on/about/regarding) + [whether / Wh-word + S + V]</code><br/>Lưu ý: Không dùng trực tiếp <code>that</code> hay <code>if</code> sau giới từ thông thường.<br/><b>4. Bổ ngữ (C):</b> <code>S + be (+ Adj) + [that / Wh-word + S + V]</code><br/>Ví dụ: <i>The main concern is how we can reduce shipping costs.</i>",
+    "whatVsThatRule": "<b>Bước 1:</b> Tách phần mệnh đề phía sau chỗ trống và kiểm tra đủ/khuyết thành phần.<br/><b>Bước 2:</b><br/>- Nếu mệnh đề <b>ĐẦY ĐỦ</b> (<code>S + V + O/C</code>) → Chọn <b><code>that</code></b> (<i>rằng / việc mà</i>).<br/>- Nếu mệnh đề <b>KHUYẾT</b> (thiếu Chủ ngữ hoặc Tân ngữ) và phía trước không có danh từ tiền ngữ → Chọn <b><code>what</code></b> (<i>cái mà</i>).",
+    "whetherVsIfRule": "Khi diễn đạt nghĩa <i>liệu rằng... hay không</i>, ưu tiên <b><code>whether</code></b> và loại ngay <code>if</code> nếu gặp 1 trong 4 vị trí sau:<br/>1. <b>Đầu câu làm Chủ ngữ:</b> <code>Whether + S + V + V_số_ít</code><br/>2. <b>Sau Giới từ:</b> <code>depend on / ask about + whether...</code><br/>3. <b>Đứng sát cụm <code>or not</code>:</b> <code>whether or not + S + V</code><br/>4. <b>Trước động từ nguyên mẫu có <code>to</code>:</b> <code>whether + to-V</code>",
+    "wordOrderAndAgreement": "<b>1. Không đảo ngữ trong câu hỏi gián tiếp:</b><br/><code>S + V + Wh-word / whether / if + S + V</code> (Tuyệt đối không đảo <code>do/does/did/is/are/will</code> lên trước S).<br/><b>2. Chia động từ số ít cho Chủ ngữ Mệnh đề danh ngữ:</b><br/><code>[Mệnh đề danh ngữ làm S] + V_số_ít (is / was / has / V-s/es)</code>.<br/><b>3. Bẫy <code>whoever</code> vs. <code>whomever</code> sau giới từ:</b><br/>Luôn xét vai trò bên trong mệnh đề danh ngữ: làm Chủ ngữ của động từ sau → <b><code>whoever</code></b>; làm Tân ngữ của động từ sau → <b><code>whomever</code></b>."
   },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Nhầm lẫn giữa Tính từ sở hữu và Đại từ sở hữu ở cuối mệnh đề hoặc sau liên từ so sánh (Determiner vs. Autonomous Pronoun)",
-      "exampleWrong": "While our division managed to submit the quarterly expenditure report on time, the logistics team has not yet completed <u>their.</u>",
-      "exampleRight": "While our division managed to submit the quarterly expenditure report on time, the logistics team has not yet completed <u>theirs.</u>",
-      "note": "Đề thi TOEIC Part 5 thường xuyên đặt khoảng trống ở vị trí tân ngữ cuối câu hoặc sau các liên từ so sánh (as, than). Thí sinh thường có thói quen chọn 'their' vì dịch nghĩa là 'của họ'. Tuy nhiên, 'their' là tính từ sở hữu bắt buộc phải có danh từ theo sau ('their report'). Khi danh từ đã được lược bỏ để tránh lặp từ, bắt buộc phải dùng đại từ sở hữu 'theirs' (= their report)."
+      "trap": "<b>Bẫy 1:</b> Đảo ngữ trong mệnh đề danh ngữ chứa từ hỏi (Indirect Question Inversion Trap)",
+      "exampleWrong": "The regional director asked when <u>would the auditors arrive</u> at the branch office.",
+      "exampleRight": "The regional director asked when <u>the auditors would arrive</u> at the branch office.",
+      "note": "Bẫy đảo ngữ câu hỏi gián tiếp: Khi từ hỏi (<code>when, where, how, why, what</code>) đứng giữa câu để mở đầu một mệnh đề danh ngữ làm tân ngữ, tuyệt đối <b>KHÔNG đảo trợ động từ hoặc động từ khuyết thiếu</b> lên trước chủ ngữ. Phải giữ nguyên trật tự câu trần thuật <code>Wh-word + S + V</code>."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Bẫy Tân ngữ thường vs. Đại từ phản thân khi Chủ ngữ và Tân ngữ cùng một thực thể (Subject-Object Identity Clash)",
-      "exampleWrong": "Facing intense scrutiny from the ethics committee, the senior vice president defended <u>him</u> vigorously during the closed-door inquiry.",
-      "exampleRight": "Facing intense scrutiny from the ethics committee, the senior vice president defended <u>himself</u> vigorously during the closed-door inquiry.",
-      "note": "Khi chủ ngữ của câu tự thực hiện hành động tác động lên chính bản thân mình (Subject = Object), bắt buộc phải dùng đại từ phản thân (himself, herself, themselves...). Nếu dùng tân ngữ thông thường (him, her, them), câu sẽ mang nghĩa chủ ngữ đang bảo vệ một người đàn ông khác, làm biến đổi hoàn toàn tính logic của ngữ cảnh."
+      "trap": "<b>Bẫy 2:</b> Dùng <code>if</code> thay cho <code>whether</code> sau giới từ hoặc đầu câu (Whether vs. If Restriction)",
+      "exampleWrong": "Our shipping schedule depends entirely on <u>if</u> customs clearance is completed before Friday.",
+      "exampleRight": "Our shipping schedule depends entirely on <u>whether</u> customs clearance is completed before Friday.",
+      "note": "Cả <code>whether</code> và <code>if</code> đều nghĩa là <i>liệu rằng... hay không</i>, nhưng đề TOEIC luôn gài <code>if</code> vào 4 vị trí cấm kỵ: (1) sau giới từ (<code>on whether</code>), (2) đầu câu làm chủ ngữ, (3) ngay trước <code>or not</code>, và (4) trước <code>to-V</code>. Gặp một trong 4 vị trí này, chọn ngay <code>whether</code>."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Bẫy chính tả và âm vị học: 'its' (tính từ sở hữu) vs. 'it's' (it is / it has); 'their' vs. 'they're' vs. 'there'",
-      "exampleWrong": "The multinational technology corporation announced that <u>it's</u> innovative software had increased cybersecurity resilience for all <u>they're</u> corporate clients.",
-      "exampleRight": "The multinational technology corporation announced that <u>its</u> innovative software had increased cybersecurity resilience for all <u>their</u> corporate clients.",
-      "note": "Đây là bẫy chính tả cực kỳ phổ biến trong các kỳ thi quốc tế. 'It's' là dạng viết tắt của 'it is' hoặc 'it has', TUYỆT ĐỐI KHÔNG mang nghĩa sở hữu. Tính từ sở hữu chỉ một sự vật/tổ chức phải viết là 'its' (không có dấu phẩy trên). Tương tự, 'they're' là viết tắt của 'they are', 'there' là phó từ chỉ nơi chốn/chủ ngữ giả, trong khi 'their' mới là tính từ sở hữu."
+      "trap": "<b>Bẫy 3:</b> Nhầm lẫn <code>that</code> và <code>what</code> do không kiểm tra tính đầy đủ của mệnh đề (Missing vs. Complete Clause)",
+      "exampleWrong": "The procurement team could not verify <u>that</u> the vendor delivered to the warehouse.",
+      "exampleRight": "The procurement team could not verify <u>what</u> the vendor delivered to the warehouse.",
+      "note": "Thí sinh hay chọn bừa <code>that</code> sau các động từ tường thuật/xác nhận (<code>verify, confirm, announce, report</code>). Mẹo thực chiến Ms. Thanh: đếm thành phần mệnh đề phía sau. Động từ <code>delivered</code> là ngoại động từ nhưng chưa có tân ngữ (giao <i>cái gì</i>?), nghĩa là mệnh đề đang <b>KHUYẾT tân ngữ</b> → bắt buộc chọn <code>what</code>; chỉ chọn <code>that</code> khi mệnh đề sau đã <b>ĐỦ thành phần</b> (ví dụ: <i>delivered the shipment</i>)."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Bẫy Trật tự từ của Tính từ bổ nghĩa cho Đại từ bất định (Post-positive Adjective Word Order)",
-      "exampleWrong": "To gain a competitive edge in artificial intelligence, the engineering startup is seeking <u>an</u> innovative <u>something to</u> file for international patent protection.",
-      "exampleRight": "To gain a competitive edge in artificial intelligence, the engineering startup is seeking <u>something</u> innovative <u>to</u> file for international patent protection.",
-      "note": "Người học tiếng Anh theo thói quen phản xạ luôn đặt tính từ đứng trước danh từ ('innovative solution'). Do đó, khi gặp đại từ bất định (something, someone, anything, anyone...), học viên rất dễ bị đánh lừa chọn phương án 'innovative something'. Quy tắc ngữ pháp bất biến của tiếng Anh: Tính từ bổ nghĩa cho đại từ bất định BẮT BUỘC ĐỨNG PHÍA SAU đại từ đó ('something innovative', 'someone qualified')."
+      "trap": "<b>Bẫy 4:</b> Chia động từ số nhiều cho Mệnh đề danh ngữ làm Chủ ngữ (Subject-Verb Agreement Trap)",
+      "exampleWrong": "<u>That</u> our overseas suppliers met every quality benchmark <u>were</u> confirmed in the audit report.",
+      "exampleRight": "<u>That</u> our overseas suppliers met every quality benchmark <u>was</u> confirmed in the audit report.",
+      "note": "Khi cả một mệnh đề danh ngữ đứng đầu câu làm Chủ ngữ, động từ chính của câu luôn chia ở dạng <b>SỐ ÍT</b>. Đề thi thường chèn một danh từ số nhiều (như <code>suppliers</code>) nằm lọt bên trong mệnh đề danh ngữ để đánh lừa thí sinh chia động từ số nhiều (<code>were</code>). Hãy đóng khung toàn bộ mệnh đề chủ ngữ và chia động từ số ít (<code>was</code>)."
     }
   ],
   "exercises": [
@@ -42,334 +58,479 @@
       "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
-      "prompt": "While our engineering department submitted the revised budget ahead of the deadline, the procurement team has not yet finalized <u>_______</u>.",
+      "prompt": "The vice president announced _______ the company would open two new distribution centers in Southeast Asia next quarter.",
       "options": [
-        "theirs",
-        "their",
-        "them",
-        "they"
+        "that",
+        "what",
+        "which",
+        "who"
       ],
-      "correctAnswer": "theirs",
+      "correctAnswer": "that",
       "explanation": {
-        "translation": "Trong khi phòng kỹ thuật của chúng tôi đã nộp ngân sách sửa đổi trước thời hạn, đội mua sắm vẫn chưa hoàn tất ngân sách của họ.",
-        "keySignal": "Vị trí cần điền đứng sau ngoại động từ <mark>finalized</mark> làm tân ngữ ở cuối câu; không có danh từ nào theo sau; đối tượng được so sánh trước đó là <mark>our revised budget</mark>.",
-        "rule": "Quy tắc Đại từ sở hữu (Possessive Pronouns): 'Theirs' là đại từ sở hữu độc lập, đóng vai trò tân ngữ thay thế cho cụm 'their budget' để tránh lặp từ trong câu so sánh đối ứng. Ngược lại, 'their' là tính từ sở hữu bắt buộc phải có danh từ đi kèm.",
-        "whyCorrect": "Khoảng trống đứng một mình sau động từ 'finalized' và không có danh từ theo sau. Đại từ sở hữu chuẩn xác duy nhất thay thế cho 'their budget' là <span style=\"color: #22c55e; font-weight: bold;\">'theirs'</span>.",
+        "translation": "Phó chủ tịch thông báo rằng công ty sẽ mở hai trung tâm phân phối mới tại Đông Nam Á vào quý tới.",
+        "keySignal": "Động từ tường thuật <b>announced</b> theo sau bởi mệnh đề trần thuật đầy đủ thành phần: <code>the company (S) + would open (V) + two new distribution centers (O)</code>.",
+        "rule": "Mệnh đề danh ngữ khẳng định sự việc làm tân ngữ cho ngoại động từ (<code>announce, confirm, report</code>) dùng liên từ <code>that</code> khi mệnh đề phía sau đã đầy đủ <code>S + V + O</code>.",
+        "whyCorrect": "Sau ngoại động từ <code>announced</code> cần một mệnh đề danh ngữ làm tân ngữ. Mệnh đề phía sau có đủ chủ ngữ <code>the company</code>, động từ <code>would open</code> và tân ngữ <code>two new distribution centers</code>, nên liên từ <b>that</b> là đáp án chính xác.",
         "distractorBreakdown": {
-          "their": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ loại: 'Their' là tính từ sở hữu, bắt buộc phải có danh từ theo sau (e.g. their budget), không thể đứng độc lập làm tân ngữ ở cuối câu.",
-          "them": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ nghĩa: 'Them' là đại từ tân ngữ chỉ người hoặc vật số nhiều ('bọn họ' / 'chúng'), trong khi ở đây đang nói về ngân sách số ít ('the revised budget').",
-          "they": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> chức năng cú pháp: 'They' là đại từ chủ ngữ, không thể đứng làm tân ngữ sau động từ 'finalized'."
+          "what": "<b>Sai cấu trúc:</b> Mệnh đề phía sau <code>the company would open two new distribution centers...</code> đã có đầy đủ Chủ ngữ, Động từ và Tân ngữ, không khuyết thành phần danh từ nào để dùng <code>what</code>.",
+          "which": "<b>Sai ngữ pháp:</b> Phía trước chỗ trống là động từ <code>announced</code>, không có danh từ tiền ngữ để làm mệnh đề quan hệ, và <code>which</code> đứng một mình ở đây không tạo được nghĩa khẳng định sự việc.",
+          "who": "<b>Sai chức năng:</b> <code>Who</code> chỉ người làm chủ ngữ trong mệnh đề, không thể đứng trước một mệnh đề trần thuật đã có sẵn chủ ngữ <code>the company</code>."
         }
       }
     },
     {
       "id": "ex_02",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "The senior legal counsel advised the managing director to prepare <u>_______</u> thoroughly for the upcoming regulatory inquiry rather than delegating the testimony to subordinates.",
+      "difficulty": 1,
+      "prompt": "Before signing the supply agreement, please verify _______ the logistics partner requires for customs clearance.",
       "options": [
-        "himself",
-        "him",
-        "his",
-        "he"
+        "what",
+        "that",
+        "which",
+        "whom"
       ],
-      "correctAnswer": "himself",
+      "correctAnswer": "what",
       "explanation": {
-        "translation": "Cố vấn pháp lý cấp cao đã khuyên giám đốc điều hành nên tự mình chuẩn bị kỹ lưỡng cho cuộc điều tra theo quy định sắp tới thay vì ủy quyền việc điều trần cho cấp dưới.",
-        "keySignal": "Chủ ngữ của động từ <mark>prepare</mark> là <mark>the managing director</mark>; cụm tương phản phía sau là <mark>rather than delegating the testimony to subordinates</mark> (thay vì ủy quyền cho cấp dưới).",
-        "rule": "Quy tắc Đại từ phản thân (Reflexive Pronouns): Khi chủ ngữ và tân ngữ cùng là một người (the managing director chuẩn bị cho chính bản thân ông ấy), bắt buộc phải dùng đại từ phản thân 'himself'. Nếu dùng tân ngữ 'him', câu sẽ mang nghĩa giám đốc điều hành chuẩn bị cho một người đàn ông khác.",
-        "whyCorrect": "Hành động 'prepare' do chính giám đốc điều hành tự thực hiện lên bản thân mình để trực tiếp ra điều trần ('rather than delegating'), do đó <span style=\"color: #22c55e; font-weight: bold;\">'himself'</span> là phương án đúng duy nhất.",
+        "translation": "Trước khi ký thỏa thuận cung ứng, vui lòng xác minh những gì đối tác hậu cần yêu cầu cho thủ tục thông quan hải quan.",
+        "keySignal": "Ngoại động từ <b>verify</b> không có danh từ đi sau; động từ <b>requires</b> trong mệnh đề sau bị <b>khuyết tân ngữ</b> (requires thứ gì?).",
+        "rule": "Quy tắc khuyết/đủ: Khi mệnh đề danh ngữ bị khuyết Chủ ngữ hoặc Tân ngữ và phía trước không có danh từ tiền ngữ, bắt buộc dùng <code>what</code> (<code>= the thing that</code>).",
+        "whyCorrect": "Mệnh đề <code>the logistics partner requires ... for customs clearance</code> thiếu tân ngữ sau ngoại động từ <code>requires</code>. Do đó, cần đại từ danh ngữ <b>what</b> (những thứ mà) để làm tân ngữ cho cả <code>verify</code> và <code>requires</code>.",
         "distractorBreakdown": {
-          "him": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ nghĩa logic: Dùng 'him' ngụ ý vị giám đốc đang chuẩn bị tài liệu cho một người khác, mâu thuẫn trực tiếp với ý 'thay vì ủy quyền cho cấp dưới' (rather than delegating).",
-          "his": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ loại: 'His' là tính từ sở hữu cần có danh từ theo sau, hoặc đại từ sở hữu không hợp nghĩa sau động từ 'prepare'.",
-          "he": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cách cú pháp: 'He' là đại từ chủ ngữ, không thể đứng làm tân ngữ sau động từ 'prepare'."
+          "that": "<b>Sai cấu trúc:</b> <code>That</code> chỉ đi với mệnh đề đầy đủ thành phần, nhưng động từ <code>requires</code> đang bị thiếu tân ngữ trực tiếp.",
+          "which": "<b>Sai ngữ pháp:</b> Phía trước chỗ trống là động từ <code>verify</code>, không có danh từ tiền ngữ cho đại từ quan hệ <code>which</code>, và cũng không có danh từ theo sau (kiểu <code>which document</code>).",
+          "whom": "<b>Sai ngữ nghĩa:</b> <code>Whom</code> chỉ người (ai), không phù hợp ngữ cảnh chỉ các yêu cầu/giấy tờ cần thiết cho thủ tục hải quan."
         }
       }
     },
     {
       "id": "ex_03",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "The venture capital syndicate announced that it would only finance startups capable of presenting <u>_______</u> that could disrupt the current telecommunications sector.",
+      "difficulty": 1,
+      "prompt": "Whether the annual trade fair is held indoors or outdoors depends entirely on _______ the venue renovation is completed on time.",
       "options": [
-        "something innovative",
-        "innovative something",
-        "some innovate",
-        "innovatively something"
+        "whether",
+        "if",
+        "that",
+        "what"
       ],
-      "correctAnswer": "something innovative",
+      "correctAnswer": "whether",
       "explanation": {
-        "translation": "Tập đoàn đầu tư mạo hiểm thông báo rằng họ sẽ chỉ tài trợ cho các công ty khởi nghiệp có khả năng trình bày một điều gì đó mang tính đổi mới sáng tạo có thể phá vỡ thị trường viễn thông hiện tại.",
-        "keySignal": "Vị trí cần điền làm tân ngữ cho danh động từ <mark>presenting</mark> và được bổ nghĩa bởi mệnh đề quan hệ <mark>that could disrupt...</mark>.",
-        "rule": "Quy tắc Trật tự từ với Đại từ bất định (Post-positive Adjective Position): Các đại từ bất định tận cùng bằng -thing, -body, -one (như something, anything, someone...) bắt buộc phải có tính từ bổ nghĩa ĐỨNG PHÍA SAU ('something + Adjective').",
-        "whyCorrect": "'Something innovative' tuân thủ chuẩn xác tuyệt đối trật tự từ: Đại từ bất định 'something' đứng trước tính từ 'innovative'.",
+        "translation": "Việc hội chợ thương mại thường niên được tổ chức trong nhà hay ngoài trời hoàn toàn phụ thuộc vào việc quá trình cải tạo địa điểm có hoàn thành đúng hạn hay không.",
+        "keySignal": "Giới từ <b>on</b> trong cụm <code>depends entirely on</code> đứng ngay trước chỗ trống; mệnh đề sau đầy đủ thành phần và mang tính chưa chắc chắn.",
+        "rule": "Sau giới từ (<code>on, about, regarding</code>), khi dẫn dắt mệnh đề danh ngữ mang nghĩa <i>liệu rằng... hay không</i>, bắt buộc dùng <code>whether</code>, tuyệt đối loại <code>if</code> và <code>that</code>.",
+        "whyCorrect": "Vị trí cần điền đứng ngay sau giới từ <code>on</code> và mở đầu mệnh đề danh ngữ diễn tả hai khả năng hoàn thành hoặc không, nên <b>whether</b> là lựa chọn đúng duy nhất.",
         "distractorBreakdown": {
-          "innovative something": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> trật tự từ: Tính từ bổ nghĩa cho đại từ bất định không được đặt phía trước trong tiếng Anh chuẩn mực.",
-          "some innovate": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ loại: 'Some' là từ hạn định không đi trực tiếp với động từ 'innovate' để làm tân ngữ.",
-          "innovatively something": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ loại và trật tự: Phó từ 'innovatively' không thể bổ nghĩa trực tiếp cho đại từ bất định 'something'."
+          "if": "<b>Sai vị trí cấm kỵ:</b> <code>If</code> mang nghĩa nghi vấn không được phép đứng ngay sau giới từ (<code>on if</code> là sai chuẩn ngữ pháp TOEIC).",
+          "that": "<b>Sai ngữ pháp và ngữ nghĩa:</b> Không dùng <code>that</code> trực tiếp sau giới từ <code>on</code>, đồng thời cụm <code>depends on</code> đòi hỏi tính chưa chắc chắn thay vì khẳng định <code>that</code>.",
+          "what": "<b>Sai cấu trúc:</b> Mệnh đề <code>the venue renovation is completed on time</code> đã hoàn chỉnh (bị động đủ nghĩa), không khuyết thành phần danh từ."
         }
       }
     },
     {
       "id": "ex_04",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "During the international trade expo, Ms. Alvarez was introduced to a former business partner of <u>_______</u> who currently directs supply chain operations at Global Logistics.",
+      "difficulty": 1,
+      "prompt": "Could you inform the accounting department when _______ for the overseas client visit?",
       "options": [
-        "hers",
-        "her",
-        "she",
-        "herself"
+        "the invoices will be issued",
+        "will the invoices be issued",
+        "are the invoices issued",
+        "did the invoices issue"
       ],
-      "correctAnswer": "hers",
+      "correctAnswer": "the invoices will be issued",
       "explanation": {
-        "translation": "Tại hội chợ triển lãm thương mại quốc tế, cô Alvarez đã được giới thiệu với một đối tác kinh doanh cũ của cô ấy, người hiện đang chỉ đạo hoạt động chuỗi cung ứng tại Global Logistics.",
-        "keySignal": "Cấu trúc sở hữu kép <mark>a former business partner of ________</mark>.",
-        "rule": "Quy tắc Sở hữu kép (Double Possessive): Cấu trúc diễn đạt 'một trong số những người/vật của ai đó' có dạng: a / an + Noun + of + Possessive Pronoun (mine / yours / his / hers / ours / theirs). Tuyệt đối không dùng Object Pronoun sau 'of' trong trường hợp này (*a partner of her* là sai).",
-        "whyCorrect": "Trong cấu trúc sở hữu kép 'a former business partner of...', vị trí sau giới từ 'of' bắt buộc phải là đại từ sở hữu <span style=\"color: #22c55e; font-weight: bold;\">'hers'</span>.",
+        "translation": "Bạn có thể thông báo cho phòng kế toán khi nào các hóa đơn sẽ được phát hành cho chuyến thăm của khách hàng nước ngoài không?",
+        "keySignal": "Từ hỏi <b>when</b> đứng sau động từ <code>inform the accounting department</code> để mở đầu mệnh đề danh ngữ gián tiếp.",
+        "rule": "Quy tắc Không đảo ngữ: Mệnh đề danh ngữ đứng sau từ hỏi (<code>when, where, how, why</code>) luôn giữ trật tự câu trần thuật <code>Wh-word + S + V</code>, bất chấp cả câu bên ngoài là câu hỏi.",
+        "whyCorrect": "Dù câu ngoài là câu hỏi lịch sự <code>Could you inform...</code>, phần đứng sau <code>when</code> là mệnh đề danh ngữ làm tân ngữ nên phải giữ nguyên trật tự Chủ ngữ đứng trước Động từ: <b>the invoices will be issued</b>.",
         "distractorBreakdown": {
-          "her": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'Her' ở vị trí này là tân ngữ thường (Object Pronoun) hoặc tính từ sở hữu đứng trơ trọi, vi phạm quy tắc sở hữu kép bắt buộc phải dùng đại từ sở hữu 'hers'.",
-          "she": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cách: 'She' là đại từ chủ ngữ, không thể đứng sau giới từ 'of'.",
-          "herself": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> chức năng: Đại từ phản thân 'herself' không được dùng trong cấu trúc sở hữu kép."
+          "will the invoices be issued": "<b>Sai trật tự từ:</b> Đảo trợ động từ <code>will</code> lên trước chủ ngữ <code>the invoices</code> tạo thành lỗi đảo ngữ trong mệnh đề danh ngữ.",
+          "are the invoices issued": "<b>Sai trật tự từ:</b> Đảo động từ <code>are</code> lên trước chủ ngữ <code>the invoices</code> là cấu trúc câu hỏi trực tiếp, không dùng sau <code>when</code> ở giữa câu trần thuật.",
+          "did the invoices issue": "<b>Sai cả trật tự lẫn thể:</b> Vừa đảo trợ động từ <code>did</code> lên trước chủ ngữ, vừa dùng thể chủ động sai nghĩa (hóa đơn phải được phát hành - bị động)."
         }
       }
     },
     {
       "id": "ex_05",
       "type": "choice",
-      "difficulty": 3,
-      "prompt": "To resolve the persistent inter-departmental dispute between the two division heads, the corporate mediator encouraged them to listen carefully to <u>_______</u> concerns.",
+      "difficulty": 1,
+      "prompt": "The human resources manager has not yet decided _______ will lead the onboarding workshop for newly hired engineers.",
       "options": [
-        "each other's",
-        "one another's",
-        "themselves",
-        "their own's"
+        "who",
+        "whom",
+        "whose",
+        "which"
       ],
-      "correctAnswer": "each other's",
+      "correctAnswer": "who",
       "explanation": {
-        "translation": "Để giải quyết tranh chấp dai dẳng giữa hai trưởng bộ phận, người hòa giải của công ty đã khuyến khích họ lắng nghe cẩn thận những mối quan ngại của nhau.",
-        "keySignal": "Số lượng đối tượng được nêu rõ ràng là 2 người: <mark>between the two division heads</mark>; vị trí đứng trước danh từ <mark>concerns</mark>.",
-        "rule": "Quy tắc Đại từ tương hỗ (Reciprocal Pronouns): 'Each other' dùng cho quan hệ tương tác qua lại giữa chính xác 2 đối tượng, trong khi 'one another' dùng cho 3 đối tượng trở lên. Dạng sở hữu cách đứng trước danh từ là 'each other's + Noun'.",
-        "whyCorrect": "Ngữ cảnh đề cập rõ ràng 'the two division heads' (chính xác 2 đối tượng). Dạng sở hữu bổ nghĩa cho danh từ 'concerns' bắt buộc phải là <span style=\"color: #22c55e; font-weight: bold;\">'each other's'</span>.",
+        "translation": "Trưởng phòng nhân sự vẫn chưa quyết định ai sẽ phụ trách buổi hội thảo định hướng cho các kỹ sư mới được tuyển dụng.",
+        "keySignal": "Động từ chính của mệnh đề danh ngữ là <b>will lead</b> đang bị khuyết Chủ ngữ chỉ người.",
+        "rule": "Bên trong mệnh đề danh ngữ, nếu vị trí liên từ kiêm luôn vai trò Chủ ngữ chỉ người đứng trước động từ chia thì, phải dùng chủ cách <code>who</code> (không dùng <code>whom</code>).",
+        "whyCorrect": "Khoảng trống vừa mở đầu mệnh đề danh ngữ sau <code>decided</code>, vừa đóng vai trò chủ ngữ chỉ người cho động từ <code>will lead</code>, nên <b>who</b> là đáp án chính xác.",
         "distractorBreakdown": {
-          "one another's": "Kém chuẩn xác về số lượng: 'One another' theo văn phong học thuật và chuẩn hóa chỉ dùng khi có từ 3 đối tượng trở lên.",
-          "themselves": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ loại: 'Themselves' là đại từ phản thân, không có chức năng sở hữu đứng trước danh từ 'concerns' (*themselves concerns* là sai).",
-          "their own's": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Không tồn tại dạng từ 'their own's' trong tiếng Anh."
+          "whom": "<b>Sai cách cú pháp:</b> <code>Whom</code> là đại từ tân ngữ, không thể làm chủ ngữ đứng ngay trước cụm động từ <code>will lead</code>.",
+          "whose": "<b>Sai từ loại:</b> <code>Whose</code> là từ hạn định sở hữu, bắt buộc phải có danh từ đi kèm ngay sau (<code>whose team</code>), không đứng trực tiếp trước động từ <code>will lead</code>.",
+          "which": "<b>Sai nghĩa và chức năng:</b> <code>Which</code> dùng chọn lựa vật hoặc cần tập hợp xác định, trong khi ở đây cần đại từ chỉ người làm chủ ngữ thực hiện hành động hướng dẫn (<code>lead</code>)."
         }
       }
     },
     {
       "id": "ex_06",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 1,
-      "prompt": "Although the design team finished [A] the preliminary architectural schematics yesterday, the structural engineers have not yet [B] uploaded their [C] to the centralized server [D].",
+      "prompt": "_______ the software upgrade significantly reduced system downtime pleased both the technical staff and end users.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "That",
+        "What",
+        "If",
+        "Which"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "That",
       "explanation": {
-        "translation": "Mặc dù đội thiết kế đã hoàn thành các bản vẽ kiến trúc sơ bộ ngày hôm qua, các kỹ sư kết cấu vẫn chưa tải bản vẽ của họ lên máy chủ tập trung.",
-        "keySignal": "Vị trí [C] chứa từ <mark>their</mark> đứng làm tân ngữ sau động từ <mark>uploaded</mark> mà không có danh từ nào theo sau.",
-        "rule": "Quy tắc Tính từ sở hữu vs. Đại từ sở hữu: 'Their' là tính từ sở hữu (Possessive Adjective), bắt buộc phải có danh từ theo sau ('their schematics'). Khi danh từ đã được lược bỏ để tránh lặp lại từ 'schematics', người bản xứ bắt buộc phải dùng đại từ sở hữu độc lập 'theirs' (= their schematics).",
-        "whyCorrect": "Vị trí [C] sai vì dùng tính từ sở hữu 'their' đứng một mình làm tân ngữ. Cần sửa [C] 'their' thành đại từ sở hữu 'theirs'.",
+        "translation": "Việc bản nâng cấp phần mềm đã giảm đáng kể thời gian ngừng hoạt động của hệ thống khiến cả nhân viên kỹ thuật và người dùng cuối đều hài lòng.",
+        "keySignal": "Động từ chính của câu là <b>pleased</b> đứng sau cả một mệnh đề hoàn chỉnh <code>the software upgrade significantly reduced system downtime</code>.",
+        "rule": "Khi một mệnh đề hoàn chỉnh (đủ <code>S + V + O</code>) đứng đầu câu làm Chủ ngữ cho động từ chính phía sau, bắt buộc phải đặt liên từ <code>That</code> ở đầu câu (không được lược bỏ).",
+        "whyCorrect": "Toàn bộ phần trước động từ <code>pleased</code> là mệnh đề danh ngữ làm Chủ ngữ và đã đầy đủ các thành phần (S + V + O), nên phải dùng liên từ <b>That</b> (việc mà) để biến mệnh đề đó thành một cụm chủ ngữ hợp lệ.",
         "distractorBreakdown": {
-          "A (finished)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở thì Quá khứ đơn diễn tả hành động đã hoàn tất ngày hôm qua ('yesterday').",
-          "B (have not yet)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Phó từ 'yet' đi với thì Hiện tại hoàn thành diễn tả hành động chưa diễn ra tính đến hiện tại.",
-          "D (to the centralized server)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ địa điểm/đích đến của hành động 'uploaded'."
+          "What": "<b>Sai cấu trúc:</b> Mệnh đề <code>the software upgrade significantly reduced system downtime</code> đã có đủ chủ ngữ và tân ngữ <code>system downtime</code>, không khuyết thành phần danh từ.",
+          "If": "<b>Sai vị trí:</b> <code>If</code> không bao giờ được phép đứng đầu câu để làm chủ ngữ cho mệnh đề danh ngữ.",
+          "Which": "<b>Sai ngữ pháp:</b> <code>Which</code> không mở đầu mệnh đề danh ngữ khẳng định sự việc đứng đầu câu làm chủ ngữ cho động từ <code>pleased</code>."
         }
       }
     },
     {
       "id": "ex_07",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Facing intense scrutiny [A] from regulatory authorities, the chief executive officer defended him [B] during the televised hearing by citing [C] the company's rigorous audit protocols [D].",
+      "prompt": "The legal team must confirm _______ or not the revised non-disclosure agreement complies with local labor regulations.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "whether",
+        "if",
+        "that",
+        "unless"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "whether",
       "explanation": {
-        "translation": "Đối mặt với sự giám sát chặt chẽ từ các cơ quan quản lý, tổng giám đốc điều hành đã tự bảo vệ mình trong buổi điều trần trên truyền hình bằng cách viện dẫn các quy trình kiểm toán nghiêm ngặt của công ty.",
-        "keySignal": "Chủ ngữ của câu là <mark>the chief executive officer</mark>; vị trí [B] là tân ngữ của hành động <mark>defended</mark> do chính ông ấy thực hiện.",
-        "rule": "Quy tắc Đại từ phản thân: Khi chủ ngữ và tân ngữ cùng là một thực thể (Subject = Object), tiếng Anh bắt buộc phải sử dụng đại từ phản thân 'himself'. Nếu dùng tân ngữ thường 'him', câu sẽ sai logic vì mang nghĩa vị tổng giám đốc đang đứng ra bảo vệ một người đàn ông khác.",
-        "whyCorrect": "Vị trí [B] sai vì dùng tân ngữ thường 'him' thay vì đại từ phản thân 'himself' khi chủ ngữ tự bào chữa cho bản thân mình trước cơ quan quản lý. Cần sửa [B] 'him' thành 'himself'.",
+        "translation": "Đội ngũ pháp chế phải xác nhận xem thỏa thuận bảo mật thông tin sửa đổi có tuân thủ các quy định lao động địa phương hay không.",
+        "keySignal": "Cụm <b>or not</b> đứng ngay liền kề sau chỗ trống, phía sau ngoại động từ <b>confirm</b>.",
+        "rule": "Khi xuất hiện <code>or not</code> đứng ngay sát phía sau liên từ, bắt buộc phải chọn <code>whether</code> (<code>whether or not</code>); tuyệt đối loại <code>if</code>.",
+        "whyCorrect": "Sự xuất hiện trực tiếp của <code>or not</code> ngay sau chỗ trống là dấu hiệu nhận diện kinh điển của <b>whether</b> trong cụm cố định <code>whether or not</code>.",
         "distractorBreakdown": {
-          "A (Facing intense scrutiny)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Phân từ hiện tại (Present Participle) đứng đầu câu làm mệnh đề trạng ngữ chỉ hoàn cảnh.",
-          "C (by citing)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ 'by' đi kèm danh động từ 'citing' để chỉ phương thức thực hiện hành động.",
-          "D (audit protocols)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ ghép chỉ các quy trình kiểm toán nội bộ."
+          "if": "<b>Sai quy tắc sát cạnh:</b> Không dùng <code>if</code> đứng ngay sát phía trước cụm <code>or not</code> (phải dùng <code>whether or not</code>).",
+          "that": "<b>Sai cấu trúc:</b> <code>That</code> mang nghĩa khẳng định chắc chắn, không bao giờ kết hợp với <code>or not</code> để nêu hai khả năng nghi vấn.",
+          "unless": "<b>Sai từ loại liên từ:</b> <code>Unless</code> mở đầu mệnh đề trạng ngữ điều kiện (trừ phi), không mở đầu mệnh đề danh ngữ làm tân ngữ cho <code>confirm</code> và không đi với <code>or not</code>."
         }
       }
     },
     {
       "id": "ex_08",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The multinational conglomerate attributed it's [A] unprecedented quarterly earnings [B] growth to the rapid expansion of [C] its renewable energy division in Southeast Asia [D].",
+      "prompt": "During tomorrow's executive meeting, the board will vote on _______ to extend the manufacturing contract for another three years.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "whether",
+        "if",
+        "that",
+        "what"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "whether",
       "explanation": {
-        "translation": "Tập đoàn đa quốc gia này quy sự tăng trưởng lợi nhuận hàng quý chưa từng có của nó cho việc mở rộng nhanh chóng bộ phận năng lượng tái tạo tại Đông Nam Á.",
-        "keySignal": "Vị trí [A] đứng trước cụm danh từ <mark>unprecedented quarterly earnings growth</mark> để thể hiện quyền sở hữu của tập đoàn (<mark>conglomerate</mark>).",
-        "rule": "Quy tắc Chính tả 'its' vs. 'it's': 'It's' là dạng viết tắt của 'it is' hoặc 'it has'. Tính từ sở hữu chỉ quyền sở hữu của một sự vật/tập thể số ít bắt buộc phải viết là 'its' (tuyệt đối không có dấu phẩy trên).",
-        "whyCorrect": "Vị trí [A] sai chính tả và từ loại vì dùng từ viết tắt 'it's' (it is / it has) thay cho tính từ sở hữu bổ nghĩa cho cụm danh từ 'earnings growth'. Cần sửa [A] 'it's' thành 'its'.",
+        "translation": "Trong cuộc họp điều hành ngày mai, hội đồng quản trị sẽ bỏ phiếu về việc có gia hạn hợp đồng sản xuất thêm ba năm nữa hay không.",
+        "keySignal": "Vị trí đứng sau giới từ <b>on</b> và ngay trước cụm động từ nguyên mẫu <b>to extend</b>.",
+        "rule": "Cấu trúc rút gọn mệnh đề danh ngữ trước động từ nguyên mẫu có <code>to</code> (<code>to-V</code>) sau giới từ hoặc động từ chỉ chấp nhận <code>whether</code> (<code>whether to V</code>), không dùng <code>if</code> hay <code>that</code>.",
+        "whyCorrect": "Chỗ trống thỏa mãn cả hai điều kiện bắt buộc dùng <b>whether</b>: đứng sau giới từ <code>on</code> và đứng ngay trước <code>to extend</code> (tạo thành cụm <code>whether to extend</code>).",
         "distractorBreakdown": {
-          "B (earnings)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: 'Earnings' là danh từ số nhiều quy ước mang nghĩa thu nhập/lợi nhuận công ty.",
-          "C (of)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chỉ quan hệ sở hữu/chủ thể của hành động mở rộng.",
-          "D (in Southeast Asia)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ địa điểm khu vực địa lý."
+          "if": "<b>Sai kép:</b> <code>If</code> vừa không được đứng sau giới từ <code>on</code>, vừa không đứng trước động từ nguyên mẫu có <code>to</code> (<code>if to extend</code> là sai).",
+          "that": "<b>Sai ngữ pháp:</b> Không dùng cấu trúc <code>that + to-V</code> và không dùng <code>that</code> sau giới từ <code>on</code>.",
+          "what": "<b>Sai cấu trúc và nghĩa:</b> Sau <code>to extend</code> đã có đủ tân ngữ <code>the manufacturing contract</code> nên không thể dùng <code>what</code>; ngữ cảnh biểu quyết cần nghĩa <i>liệu có... hay không</i>."
         }
       }
     },
     {
       "id": "ex_09",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The human resources director urgently needs [A] an experienced someone [B] to oversee the complex migration [C] of the payroll system before the fiscal year concludes [D].",
+      "prompt": "The procurement officer compared three bids to determine _______ vendor offered the most reliable delivery schedule.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "which",
+        "that",
+        "who",
+        "whom"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "which",
       "explanation": {
-        "translation": "Giám đốc nhân sự đang cần gấp một người có kinh nghiệm để giám sát quá trình chuyển đổi phức tạp của hệ thống bảng lương trước khi năm tài chính kết thúc.",
-        "keySignal": "Vị trí [B] có cụm <mark>an experienced someone</mark> với tính từ <mark>experienced</mark> đứng trước đại từ bất định <mark>someone</mark>.",
-        "rule": "Quy tắc Đảo tính từ bổ nghĩa cho Đại từ bất định: Đối với các đại từ bất định (someone, somebody, anyone, anything...), tính từ bổ nghĩa BẮT BUỘC PHẢI ĐỨNG PHÍA SAU đại từ đó ('someone experienced'). Ngoài ra, đại từ bất định bản thân nó đã mang tính chất hạn định nên không đi kèm mạo từ 'an'.",
-        "whyCorrect": "Vị trí [B] sai trật tự từ và thừa mạo từ khi đặt tính từ trước đại từ bất định. Cần sửa [B] 'an experienced someone' thành 'someone experienced'.",
+        "translation": "Chuyên viên mua sắm đã so sánh ba hồ sơ dự thầu để xác định nhà cung cấp nào đưa ra lịch trình giao hàng đáng tin cậy nhất.",
+        "keySignal": "Cụm giới hạn <b>three bids</b> (3 hồ sơ thầu) và danh từ <b>vendor</b> đứng ngay sau chỗ trống làm chủ ngữ cho <code>offered</code>.",
+        "rule": "Trong mệnh đề danh ngữ, <code>which</code> có thể đóng vai trò từ hạn định đứng trước danh từ (<code>which + Noun</code>) để chỉ sự lựa chọn trong một tập hợp giới hạn đã nêu trước.",
+        "whyCorrect": "Phía sau chỗ trống là danh từ <code>vendor</code> (thuộc nhóm ba nhà thầu đã so sánh <code>three bids</code>), nên cần từ hạn định <b>which</b> (nhà cung cấp nào) đứng trước <code>vendor</code> để mở đầu mệnh đề danh ngữ sau <code>determine</code>.",
         "distractorBreakdown": {
-          "A (urgently needs)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Phó từ 'urgently' bổ nghĩa cho động từ thường 'needs' được chia số ít theo chủ ngữ 'The human resources director'.",
-          "C (to oversee the complex migration)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ nguyên mẫu có 'to' chỉ mục đích sau cụm danh từ/đại từ.",
-          "D (concludes)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở Hiện tại đơn chỉ sự việc trong mệnh đề thời gian tương lai sau 'before'."
+          "that": "<b>Sai chức năng từ loại:</b> Liên từ <code>that</code> trong mệnh đề danh ngữ không đóng vai trò từ hạn định đứng ngay trước danh từ <code>vendor</code> để bổ nghĩa và làm chủ ngữ cho <code>offered</code>.",
+          "who": "<b>Sai từ loại:</b> <code>Who</code> là đại từ độc lập, không đứng trực tiếp trước danh từ <code>vendor</code> như một từ hạn định (không viết <i>who vendor</i>).",
+          "whom": "<b>Sai cả từ loại lẫn cách:</b> <code>Whom</code> là đại từ tân ngữ độc lập, không thể bổ nghĩa đứng trước danh từ <code>vendor</code>."
         }
       }
     },
     {
       "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "Despite the intricate [A] guidelines outlined in the compliance manual, everyone on the research team have demonstrated [B] a comprehensive understanding [C] of the safety standards [D].",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ the focus group recommended during last week's product testing will be incorporated into the final design.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "What",
+        "That",
+        "Which",
+        "Whether"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "What",
       "explanation": {
-        "translation": "Bất chấp các hướng dẫn phức tạp được nêu trong sổ tay tuân thủ, mọi thành viên trong đội nghiên cứu đều đã thể hiện sự hiểu biết toàn diện về các tiêu chuẩn an toàn.",
-        "keySignal": "Chủ ngữ của mệnh đề chính là đại từ bất định <mark>everyone</mark> (cụm giới từ chen ngang <mark>on the research team</mark> không làm thay đổi chủ ngữ cốt lõi).",
-        "rule": "Quy tắc Hòa hợp Chủ ngữ - Động từ với Đại từ bất định: Đại từ bất định 'everyone' luôn luôn được coi là danh từ số ít về mặt cú pháp học thuật, do đó động từ theo sau bắt buộc phải chia ở dạng SỐ ÍT (has demonstrated).",
-        "whyCorrect": "Vị trí [B] sai sự hòa hợp chủ vị vì chia trợ động từ số nhiều 'have' với chủ ngữ đại từ bất định số ít 'everyone'. Cần sửa [B] 'have demonstrated' thành 'has demonstrated'.",
+        "translation": "Những gì nhóm thảo luận trọng tâm đã đề xuất trong buổi thử nghiệm sản phẩm tuần trước sẽ được tích hợp vào thiết kế cuối cùng.",
+        "keySignal": "Đứng đầu câu làm chủ ngữ cho <code>will be incorporated</code>; động từ <b>recommended</b> trong mệnh đề chủ ngữ bị <b>khuyết tân ngữ</b>.",
+        "rule": "Khi mệnh đề danh ngữ đứng đầu câu làm Chủ ngữ mà bản thân động từ bên trong nó đang thiếu Tân ngữ, phải dùng <code>What</code> (những gì mà).",
+        "whyCorrect": "Ngoại động từ <code>recommended</code> chưa có tân ngữ trực tiếp (phía sau chỉ có cụm trạng ngữ thời gian <code>during...</code>), do đó cần <b>What</b> vừa làm chủ ngữ câu chính vừa gánh tân ngữ của <code>recommended</code>.",
         "distractorBreakdown": {
-          "A (intricate)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Tính từ mang nghĩa 'phức tạp, tinh xảo' bổ nghĩa cho danh từ 'guidelines'.",
-          "C (a comprehensive understanding)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ với tính từ 'comprehensive' (toàn diện) bổ nghĩa cho danh từ 'understanding'.",
-          "D (of the safety standards)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ đối tượng của sự hiểu biết."
+          "That": "<b>Sai cấu trúc:</b> Mệnh đề sau <code>What/That</code> có động từ <code>recommended</code> đang bị thiếu tân ngữ (đề xuất <i>cái gì</i>?), nên không thể dùng <code>That</code>.",
+          "Which": "<b>Sai ngữ pháp:</b> Không có danh từ tiền ngữ phía trước, và cũng không có danh từ theo sau <code>Which</code>, nên <code>Which</code> không dùng độc lập mở đầu câu kiểu này.",
+          "Whether": "<b>Sai cấu trúc và ngữ nghĩa:</b> Dùng <code>Whether</code> đòi hỏi mệnh đề sau đầy đủ thành phần và mang nghĩa phân vân <i>liệu rằng</i>, không khớp với động từ thiếu tân ngữ <code>recommended</code>."
         }
       }
     },
     {
       "id": "ex_11",
-      "type": "cloze",
-      "difficulty": 1,
-      "prompt": "The pharmaceutical corporation reaffirmed that <u>_______</u> (its / it's / their / theirs) proprietary vaccine had successfully completed the third phase of clinical trials without adverse effects.",
-      "options": [],
-      "correctAnswer": "its",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The reception desk needs to verify _______ signature appears on the authorized courier receipt before releasing the parcel.",
+      "options": [
+        "whose",
+        "who",
+        "whom",
+        "who's"
+      ],
+      "correctAnswer": "whose",
       "explanation": {
-        "translation": "Tập đoàn dược phẩm đã tái khẳng định rằng vắc-xin độc quyền của họ đã hoàn thành thành công giai đoạn thử nghiệm lâm sàng thứ ba mà không có tác dụng phụ.",
-        "keySignal": "Chủ ngữ quy chiếu là danh từ số ít chỉ tổ chức doanh nghiệp <mark>The pharmaceutical corporation</mark>; đứng ngay trước cụm danh từ <mark>proprietary vaccine</mark>.",
-        "rule": "Quy tắc Tính từ sở hữu số ít chỉ tổ chức: Một công ty hoặc tập đoàn là danh từ số ít chỉ thực thể pháp nhân vô tri, do đó tính từ sở hữu tương ứng bắt buộc là 'its' (không có dấu phẩy trên). 'It's' là dạng rút gọn của 'it is/has', còn 'their' chỉ dùng cho danh từ số nhiều.",
-        "whyCorrect": "Vị trí cần điền đứng trước danh từ 'proprietary vaccine' và quy chiếu về một doanh nghiệp số ít ('The pharmaceutical corporation'), do đó tính từ sở hữu chính xác là <span style=\"color: #22c55e; font-weight: bold;\">'its'</span>.",
+        "translation": "Quầy lễ tân cần xác minh chữ ký của ai xuất hiện trên biên nhận chuyển phát nhanh được ủy quyền trước khi bàn giao bưu kiện.",
+        "keySignal": "Danh từ <b>signature</b> (chữ ký) đứng ngay sau chỗ trống, làm chủ ngữ cho động từ <code>appears</code>.",
+        "rule": "Trong mệnh đề danh ngữ, khi cần hỏi hoặc xác định quyền sở hữu đứng ngay trước một danh từ (<code>... của ai</code>), phải dùng từ hạn định sở hữu <code>whose + Noun</code> (tránh bẫy đồng âm <code>who's</code>).",
+        "whyCorrect": "Chỗ trống đứng trước danh từ <code>signature</code> để diễn tả nghĩa sở hữu (chữ ký của ai), nên <b>whose</b> là đáp án chính xác.",
         "distractorBreakdown": {
-          "it's": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> chính tả và từ loại: 'It's' là viết tắt của 'it is' hoặc 'it has', không thể làm tính từ sở hữu đứng trước danh từ.",
-          "their": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> sự hòa hợp số lượng: 'Their' là tính từ sở hữu số nhiều, không tương thích với danh từ số ít 'corporation' trong ngữ pháp chuẩn mực.",
-          "theirs": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ loại: 'Theirs' là đại từ sở hữu độc lập, không được phép đứng trước một danh từ khác."
+          "who": "<b>Sai chức năng:</b> <code>Who</code> là đại từ chủ ngữ độc lập, không đứng trước danh từ <code>signature</code> để biểu thị quan hệ sở hữu.",
+          "whom": "<b>Sai chức năng:</b> <code>Whom</code> là đại từ tân ngữ, không có chức năng sở hữu đứng trước danh từ <code>signature</code>.",
+          "who's": "<b>Bẫy chính tả kinh điển:</b> <code>Who's</code> là dạng viết tắt của <code>who is</code> hoặc <code>who has</code>, hoàn toàn không phải tính từ sở hữu."
         }
       }
     },
     {
       "id": "ex_12",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Because the senior project manager was on unexpected medical leave, the associate had to coordinate the entire international rollout <u>_______</u> (on his own / by his own / of himself / for his own) without external assistance.",
-      "options": [],
-      "correctAnswer": "on his own",
+      "prompt": "_______ submits the completed expense reimbursement form by Friday afternoon will receive payment in the next payroll cycle.",
+      "options": [
+        "Whoever",
+        "Who",
+        "Whomever",
+        "Anyone"
+      ],
+      "correctAnswer": "Whoever",
       "explanation": {
-        "translation": "Bởi vì người quản lý dự án cấp cao nghỉ ốm đột xuất, người cộng sự đã phải tự mình điều phối toàn bộ chiến dịch ra mắt quốc tế mà không có sự trợ giúp từ bên ngoài.",
-        "keySignal": "Cụm giải thích <mark>without external assistance</mark> (không có sự trợ giúp bên ngoài); chủ ngữ là <mark>the associate</mark> (ngôi 3 số ít nam).",
-        "rule": "Quy tắc Thành ngữ chỉ tính độc lập: Trong tiếng Anh có 2 cấu trúc chuẩn xác để diễn tả hành động tự mình làm việc gì đó độc lập: 'by oneself' (by himself) hoặc 'on one's own' (on his own).",
-        "whyCorrect": "Trong các phương án được gợi ý trong ngoặc, cụm thành ngữ cố định chuẩn xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'on his own'</span> (= by himself = independently).",
+        "translation": "Bất kỳ ai nộp mẫu đơn hoàn trả chi phí đã điền đầy đủ trước chiều thứ Sáu sẽ nhận được tiền thanh toán trong kỳ lương tiếp theo.",
+        "keySignal": "Có hai động từ chia thì (<b>submits</b> và <b>will receive</b>) nhưng chưa có liên từ/đại từ ghép nối; chỗ trống làm chủ ngữ cho <code>submits</code>.",
+        "rule": "Đại từ danh ngữ ghép <code>Whoever</code> (= <code>anyone who</code>) vừa đóng vai trò liên từ mở đầu mệnh đề danh ngữ chủ ngữ, vừa làm chủ ngữ cho động từ đầu tiên (<code>submits</code>).",
+        "whyCorrect": "Câu cần một đại từ mang nghĩa <i>bất kỳ ai mà</i> làm chủ ngữ cho động từ <code>submits</code>, đồng thời biến cả vế đầu thành mệnh đề danh ngữ làm chủ ngữ cho <code>will receive</code>; do đó <b>Whoever</b> là đáp án chuẩn xác.",
         "distractorBreakdown": {
-          "by his own": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc thành ngữ: Giới từ 'by' chỉ kết hợp với đại từ phản thân 'by himself', không bao giờ kết hợp thành *by his own*.",
-          "of himself": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ nghĩa và cấu trúc: 'Of himself' mang nghĩa tự nhiên xảy ra (e.g. of itself), không dùng để chỉ việc ai đó tự lực làm việc.",
-          "for his own": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'For his own' thiếu danh từ phía sau (e.g. for his own benefit), không diễn đạt ý nghĩa độc lập thực hiện hành động."
+          "Who": "<b>Sai nghĩa tổng quát:</b> <code>Who</code> dùng trong câu hỏi/mệnh đề hỏi (ai), không mang nghĩa khẳng định tổng quát <i>bất kỳ ai</i> để làm chủ ngữ mệnh đề chính ở câu trần thuật này.",
+          "Whomever": "<b>Sai cách cú pháp:</b> Bên trong mệnh đề danh ngữ, vị trí trống đứng trước động từ <code>submits</code> nên phải là chủ cách (<code>Whoever</code>), không dùng tân cách <code>Whomever</code>.",
+          "Anyone": "<b>Sai ngữ pháp:</b> Nếu dùng đại từ <code>Anyone</code> thì cần có đại từ quan hệ <code>who</code> nối với động từ <code>submits</code> (<code>Anyone who submits</code>); thiếu <code>who</code> sẽ sai cấu trúc hai động từ chia thì trong một mệnh đề đơn."
         }
       }
     },
     {
       "id": "ex_13",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The working group comprising representatives from six distinct subsidiaries worked collaboratively with <u>_______</u> (one another / each other / theirselves / themselves) to formulate the consolidated annual budget.",
-      "options": [],
-      "correctAnswer": "one another",
+      "prompt": "Under the flexible benefits program, employees may select _______ wellness option best aligns with their personal healthcare needs.",
+      "options": [
+        "whatever",
+        "however",
+        "that",
+        "wherever"
+      ],
+      "correctAnswer": "whatever",
       "explanation": {
-        "translation": "Tổ công tác bao gồm các đại diện từ sáu công ty con khác nhau đã hợp tác chặt chẽ với nhau để xây dựng ngân sách hàng năm hợp nhất.",
-        "keySignal": "Số lượng đối tượng tương tác được chỉ định rõ ràng là 6 công ty con: <mark>six distinct subsidiaries</mark> (từ 3 đối tượng trở lên); động từ <mark>worked collaboratively with</mark>.",
-        "rule": "Quy tắc Phân biệt Đại từ tương hỗ: Theo chuẩn mực văn phong học thuật và bài thi chuẩn hóa, khi diễn tả hành động tương tác qua lại giữa 3 đối tượng trở lên, tiếng Anh sử dụng 'one another'. 'Each other' ưu tiên dùng cho chính xác 2 đối tượng.",
-        "whyCorrect": "Chủ thể bao gồm đại diện từ 'six distinct subsidiaries' (6 bên tham gia, tức lớn hơn 2), do đó đại từ tương hỗ chuẩn xác nhất trong văn phong trang trọng là <span style=\"color: #22c55e; font-weight: bold;\">'one another'</span>.",
+        "translation": "Theo chương trình phúc lợi linh hoạt, nhân viên có thể lựa chọn bất kỳ gói chăm sóc sức khỏe nào phù hợp nhất với nhu cầu y tế cá nhân của họ.",
+        "keySignal": "Cụm danh từ <b>wellness option</b> đứng ngay sau chỗ trống, theo sau bởi động từ <b>best aligns</b>, trong ngữ cảnh nhân viên được tự do lựa chọn (<code>flexible benefits program</code>).",
+        "rule": "<code>Whatever + Noun</code> hoạt động như từ hạn định mở đầu mệnh đề danh ngữ mang nghĩa <i>bất kỳ (danh từ) nào mà...</i>, làm tân ngữ cho động từ chính phía trước.",
+        "whyCorrect": "<b>Whatever</b> kết hợp trực tiếp với cụm danh từ <code>wellness option</code> để mở đầu mệnh đề danh ngữ làm tân ngữ cho <code>may select</code>, diễn đạt đúng nghĩa tự do chọn bất kỳ phương án nào phù hợp.",
         "distractorBreakdown": {
-          "each other": "Kém chuẩn xác về số lượng: Theo quy tắc ngữ pháp truyền thống và các bài thi quốc tế chuẩn mực, 'each other' chỉ dùng cho nhóm gồm 2 đối tượng.",
-          "theirselves": "Không tồn tại trong tiếng Anh: 'Theirselves' là từ sai ngữ pháp hoàn toàn (dạng đúng là 'themselves').",
-          "themselves": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> bản chất hành động: 'Themselves' là đại từ phản thân chỉ hành động tự tác động lên chính mình, không biểu thị sự tương tác hợp tác qua lại giữa các bên như cụm 'worked collaboratively with'."
+          "however": "<b>Sai chức năng và nghĩa:</b> <code>However</code> là trạng từ nối mang nghĩa <i>tuy nhiên</i> hoặc <i>dù thế nào đi nữa (+ Adj/Adv)</i>, không đứng trước cụm danh từ <code>wellness option</code>.",
+          "that": "<b>Sai cấu trúc:</b> Sau <code>that</code> nếu đi với danh từ <code>wellness option</code> chỉ đóng vai trò chỉ định (lựa chọn đó), khi đó động từ <code>best aligns</code> sẽ trở thành mệnh đề thiếu đại từ quan hệ hoặc sai nghĩa tự do lựa chọn của chương trình phúc lợi.",
+          "wherever": "<b>Sai từ loại và nghĩa:</b> <code>Wherever</code> là liên từ chỉ nơi chốn (bất cứ nơi đâu), không bổ nghĩa trực tiếp cho danh từ <code>wellness option</code>."
         }
       }
     },
     {
       "id": "ex_14",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Although our quarterly projections were conservative, the sales division's actual revenue was nearly identical to <u>_______</u> (theirs / their / them / they), proving the validity of the forecasting model.",
-      "options": [],
-      "correctAnswer": "theirs",
+      "prompt": "The quality assurance manual clearly specifies _______ defective components must be stored prior to supplier inspection.",
+      "options": [
+        "where",
+        "which",
+        "what",
+        "who"
+      ],
+      "correctAnswer": "where",
       "explanation": {
-        "translation": "Mặc dù các dự báo hàng quý của chúng tôi khá thận trọng, doanh thu thực tế của bộ phận bán hàng gần như giống hệt doanh thu của họ, chứng minh tính xác thực của mô hình dự báo.",
-        "keySignal": "Cấu trúc so sánh tương đương <mark>identical to ________</mark>; đối tượng so sánh trước đó là <mark>actual revenue</mark> (doanh thu); vị trí sau giới từ <mark>to</mark> không có danh từ theo sau.",
-        "rule": "Quy tắc Đại từ sở hữu trong cấu trúc so sánh: Khi so sánh thuộc tính hoặc quyền sở hữu của hai bên, để tránh lặp lại danh từ ('their revenue'), người bản xứ bắt buộc sử dụng đại từ sở hữu 'theirs'.",
-        "whyCorrect": "Khoảng trống đứng sau giới từ 'to' và thay thế cho cụm 'their revenue'. Đại từ sở hữu độc lập chuẩn xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'theirs'</span>.",
+        "translation": "Sổ tay đảm bảo chất lượng nêu rõ nơi các linh kiện lỗi phải được lưu trữ trước khi nhà cung cấp kiểm tra.",
+        "keySignal": "Ngoại động từ <b>specifies</b> (nêu rõ) theo sau bởi mệnh đề bị động hoàn chỉnh <code>defective components must be stored</code> cần trạng từ chỉ địa điểm lưu trữ.",
+        "rule": "Khi mệnh đề danh ngữ phía sau đã hoàn chỉnh về mặt <code>S + V</code> (nhất là dạng bị động) và ngữ cảnh hỏi về địa điểm, sử dụng trạng từ nghi vấn <code>where</code>.",
+        "whyCorrect": "Mệnh đề <code>defective components must be stored</code> đã hoàn chỉnh về chủ-vị ở thể bị động, chỉ còn thiếu thông tin địa điểm lưu trữ, nên trạng từ liên kết <b>where</b> là đáp án đúng.",
         "distractorBreakdown": {
-          "their": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ loại: 'Their' là tính từ sở hữu, bắt buộc phải có danh từ theo sau (*identical to their* là sai ngữ pháp).",
-          "them": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> logic so sánh (Faulty Comparison): Dùng 'them' sẽ khiến câu mang nghĩa 'doanh thu giống hệt con người của họ', vi phạm nguyên tắc so sánh tương xứng đối tượng trong tiếng Anh.",
-          "they": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cách: 'They' là đại từ chủ ngữ, không thể đứng sau giới từ 'to'."
+          "which": "<b>Sai cấu trúc:</b> Mệnh đề bị động <code>defective components must be stored</code> đã đầy đủ chủ ngữ và nội dung động từ bị động, không thiếu danh từ để dùng <code>which</code> không có giới từ.",
+          "what": "<b>Sai cấu trúc:</b> <code>What</code> chỉ dùng khi mệnh đề phía sau thiếu Chủ ngữ hoặc Tân ngữ, trong khi mệnh đề bị động này đã đủ cấu trúc.",
+          "who": "<b>Sai ngữ pháp và nghĩa:</b> Không thiếu chủ ngữ chỉ người; mệnh đề đã có chủ ngữ là <code>defective components</code>."
         }
       }
     },
     {
       "id": "ex_15",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "The executive board agreed that the current marketing strategy lacked originality and directed the creative director to devise <u>_______</u> (something groundbreaking / groundbreaking something / some groundbreaking / groundbreakings) for the upcoming brand campaign.",
-      "options": [],
-      "correctAnswer": "something groundbreaking",
+      "prompt": "Whether all regional retail branches adopt the upgraded inventory platform _______ yet to be determined by senior executives.",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctAnswer": "has",
       "explanation": {
-        "translation": "Ban điều hành đồng thuận rằng chiến lược tiếp thị hiện tại thiếu tính độc đáo và đã chỉ đạo giám đốc sáng tạo nghĩ ra một điều gì đó mang tính đột phá cho chiến dịch thương hiệu sắp tới.",
-        "keySignal": "Động từ <mark>devise</mark> (nghĩ ra/sáng chế ra) cần một tân ngữ mang ý nghĩa <mark>một điều gì đó mang tính đột phá</mark>.",
-        "rule": "Quy tắc Trật tự từ Tính từ sau Đại từ bất định (Post-positive Adjectives): Tính từ bổ nghĩa cho đại từ bất định (something, anything, nothing...) BẮT BUỘC ĐỨNG SAU đại từ đó ('something + Adjective').",
-        "whyCorrect": "Cụm từ <span style=\"color: #22c55e; font-weight: bold;\">'something groundbreaking'</span> tuân thủ trọn vẹn quy tắc trật tự từ: đại từ bất định 'something' đứng trước và tính từ 'groundbreaking' (mang tính đột phá) đứng ngay sau để bổ nghĩa.",
+        "translation": "Liệu tất cả các chi nhánh bán lẻ khu vực có áp dụng nền tảng kiểm kê nâng cấp hay không vẫn chưa được các giám đốc cấp cao quyết định.",
+        "keySignal": "Chủ ngữ đứng đầu câu là cả mệnh đề danh ngữ <b>Whether all regional retail branches adopt the upgraded inventory platform</b>; cụm vị ngữ theo sau là <code>_______ yet to be determined</code>.",
+        "rule": "Mọi mệnh đề danh ngữ (bắt đầu bằng <code>That</code>, <code>Whether</code>, hoặc <code>Wh-word</code>) khi làm Chủ ngữ đều được xem là danh từ số ít và <b>bắt buộc đi với động từ chia số ít</b> (<code>has yet to be determined</code>).",
+        "whyCorrect": "Chủ ngữ chính của câu là toàn bộ mệnh đề danh ngữ bắt đầu bằng <code>Whether</code> (mang tính đơn nhất), nên động từ chính phải chia ở ngôi thứ ba số ít: <b>has</b> (trong cấu trúc trang trọng <code>has yet to be + V3/ed</code>).",
         "distractorBreakdown": {
-          "groundbreaking something": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> trật tự từ: Người bản xứ không bao giờ đặt tính từ đứng trước đại từ bất định.",
-          "some groundbreaking": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc từ loại: 'Some' là lượng từ không thể đi trực tiếp với tính từ 'groundbreaking' mà thiếu danh từ cốt lõi làm tân ngữ.",
-          "groundbreakings": "Không tồn tại: 'Groundbreaking' là tính từ, không có dạng thêm 's' làm danh từ số nhiều."
+          "have": "<b>Bẫy hòa hợp chủ-vị số nhiều:</b> Thí sinh dễ bị danh từ số nhiều <code>branches</code> đứng bên trong mệnh đề làm nhiễu và chọn <code>have</code>, nhưng chủ ngữ thật của câu là cả mệnh đề danh ngữ (luôn tính số ít).",
+          "are": "<b>Sai số lượng:</b> <code>Are</code> là động từ số nhiều, không hòa hợp với chủ ngữ là mệnh đề danh ngữ <code>Whether... platform</code>.",
+          "were": "<b>Sai số lượng:</b> <code>Were</code> là động từ chia số nhiều, vi phạm quy tắc chia số ít cho chủ ngữ mệnh đề danh ngữ."
+        }
+      }
+    },
+    {
+      "id": "ex_16",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "The compliance officer prepared a detailed memorandum explaining _______ caused the unexpected delay in the quarterly tax filing.",
+      "options": [
+        "what",
+        "that",
+        "why",
+        "which"
+      ],
+      "correctAnswer": "what",
+      "explanation": {
+        "translation": "Chuyên viên tuân thủ đã chuẩn bị một bản ghi nhớ chi tiết giải thích điều gì đã gây ra sự chậm trễ ngoài dự kiến trong việc nộp hồ sơ thuế hàng quý.",
+        "keySignal": "Động từ <b>caused</b> ngay sau chỗ trống bị <b>khuyết Chủ ngữ</b>; phía trước chỗ trống là động từ <code>explaining</code>.",
+        "rule": "Bên trong mệnh đề danh ngữ sau động từ, khi động từ ngay sau chỗ trống bị khuyết Chủ ngữ chỉ sự vật/sự việc, bắt buộc dùng <code>what</code> (điều gì đã...).",
+        "whyCorrect": "Mệnh đề sau <code>explaining</code> có động từ <code>caused</code> nhưng chưa có chủ ngữ; đại từ <b>what</b> vừa nối mệnh đề danh ngữ sau <code>explaining</code> vừa đóng vai trò chủ ngữ cho <code>caused</code>.",
+        "distractorBreakdown": {
+          "that": "<b>Sai cấu trúc:</b> Trong mệnh đề danh ngữ, <code>that</code> không thể tự mình đứng làm chủ ngữ trực tiếp cho động từ <code>caused</code> (<code>that</code> chỉ nối hai mệnh đề hoàn chỉnh).",
+          "why": "<b>Sai cấu trúc:</b> <code>Why</code> là trạng từ nghi vấn chỉ lý do, không thể làm chủ ngữ cho động từ <code>caused</code> (<code>explaining why caused...</code> thiếu chủ ngữ).",
+          "which": "<b>Sai ngữ pháp:</b> Trước chỗ trống là phân từ/động từ <code>explaining</code>, không có danh từ tiền ngữ để <code>which</code> làm đại từ quan hệ thay thế."
+        }
+      }
+    },
+    {
+      "id": "ex_17",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "During the press briefing, the chief financial officer explained _______ operating expenses rose by twelve percent in the third quarter.",
+      "options": [
+        "why",
+        "because",
+        "due to",
+        "since"
+      ],
+      "correctAnswer": "why",
+      "explanation": {
+        "translation": "Trong buổi họp báo, giám đốc tài chính đã giải thích lý do tại sao chi phí hoạt động tăng mười hai phần trăm trong quý thứ ba.",
+        "keySignal": "Ngoại động từ <b>explained</b> cần một mệnh đề danh ngữ làm tân ngữ; mệnh đề sau <code>operating expenses rose by twelve percent...</code> đã hoàn chỉnh và chỉ nguyên nhân.",
+        "rule": "Sau ngoại động từ như <code>explain</code>, để nêu lý do dưới dạng mệnh đề danh ngữ làm tân ngữ, dùng <code>why + S + V</code> (tuyệt đối không dùng <code>because</code> hay <code>since</code>).",
+        "whyCorrect": "<code>Explained</code> cần một mệnh đề danh ngữ làm tân ngữ trực tiếp, nên phải dùng từ hỏi <b>why</b> (tại sao) thay vì các liên từ trạng ngữ như <code>because</code> hay <code>since</code>.",
+        "distractorBreakdown": {
+          "because": "<b>Bẫy kinh điển:</b> <code>Because</code> chỉ mở đầu mệnh đề trạng ngữ chỉ nguyên nhân, không mở đầu mệnh đề danh ngữ làm tân ngữ trực tiếp cho ngoại động từ <code>explained</code>.",
+          "due to": "<b>Sai từ loại:</b> <code>Due to</code> là giới từ kép chỉ đi với cụm danh từ, không đi với mệnh đề hoàn chỉnh <code>operating expenses rose...</code>.",
+          "since": "<b>Sai loại mệnh đề:</b> <code>Since</code> mở đầu mệnh đề trạng ngữ chỉ lý do hoặc thời gian, không dùng làm tân ngữ mệnh đề danh ngữ sau <code>explained</code>."
+        }
+      }
+    },
+    {
+      "id": "ex_18",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "The facility supervisor could not accurately estimate _______ the electrical maintenance would take without inspecting the main circuit panel first.",
+      "options": [
+        "how long",
+        "how many",
+        "how much of",
+        "how often"
+      ],
+      "correctAnswer": "how long",
+      "explanation": {
+        "translation": "Giám sát cơ sở vật chất không thể ước tính chính xác việc bảo trì hệ thống điện sẽ mất bao lâu nếu không kiểm tra bảng mạch chính trước.",
+        "keySignal": "Động từ <b>estimate</b> (ước tính) kết hợp với cụm động từ chỉ thời lượng <b>would take</b> ở cuối mệnh đề danh ngữ.",
+        "rule": "Cụm từ hỏi <code>how long + S + would take</code> mở đầu mệnh đề danh ngữ làm tân ngữ để diễn đạt khoảng thời gian thực hiện một công việc.",
+        "whyCorrect": "Động từ <code>take</code> trong ngữ cảnh bảo trì đòi hỏi đơn vị thời lượng (mất bao lâu), nên cụm từ hỏi <b>how long</b> là đáp án chính xác nhất.",
+        "distractorBreakdown": {
+          "how many": "<b>Sai ngữ pháp:</b> <code>How many</code> bắt buộc phải đi kèm ngay một danh từ đếm được số nhiều (<code>how many hours</code>), không thể đứng trước mệnh đề <code>the electrical maintenance would take</code>.",
+          "how much of": "<b>Sai cấu trúc và nghĩa:</b> <code>How much of</code> dùng chỉ tỷ lệ phần trăm/lượng của một danh từ xác định (<code>how much of the budget</code>), không dùng hỏi thời lượng với động từ <code>take</code>.",
+          "how often": "<b>Sai ngữ nghĩa:</b> <code>How often</code> hỏi tần suất (bao lâu một lần), không khớp với động từ <code>would take</code> (mất bao lâu cho một lần bảo trì)."
+        }
+      }
+    },
+    {
+      "id": "ex_19",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Please forward any urgent client inquiries regarding invoice discrepancies to _______ is assigned to the evening support shift.",
+      "options": [
+        "whoever",
+        "whomever",
+        "who",
+        "whom"
+      ],
+      "correctAnswer": "whoever",
+      "explanation": {
+        "translation": "Vui lòng chuyển tiếp bất kỳ yêu cầu khẩn cấp nào của khách hàng liên quan đến sai lệch hóa đơn cho bất kỳ ai được phân công trực ca hỗ trợ buổi tối.",
+        "keySignal": "Giới từ <b>to</b> đứng trước cả mệnh đề danh ngữ, nhưng ngay sau chỗ trống là động từ chia thì <b>is assigned</b> đang thiếu Chủ ngữ.",
+        "rule": "Khi chọn giữa <code>whoever</code> và <code>whomever</code> sau giới từ, hãy xét chức năng <b>bên trong mệnh đề danh ngữ</b>: nếu làm Chủ ngữ cho động từ phía sau, bắt buộc chọn <code>whoever</code> (chỉ chọn <code>whomever</code> khi nó làm Tân ngữ của động từ phía sau).",
+        "whyCorrect": "Cả mệnh đề <code>whoever is assigned to the evening support shift</code> đóng vai trò tân ngữ của giới từ <code>to</code>, nhưng bên trong mệnh đề đó chỗ trống là chủ ngữ của <code>is assigned</code>, nên phải dùng chủ cách <b>whoever</b>.",
+        "distractorBreakdown": {
+          "whomever": "<b>Bẫy tân ngữ sau giới từ:</b> Thí sinh dễ chọn <code>whomever</code> vì thấy giới từ <code>to</code> đứng trước, nhưng giới từ <code>to</code> đi với <i>cả mệnh đề</i>, còn bên trong mệnh đề thì chỗ trống là <b>Chủ ngữ</b> của <code>is assigned</code>.",
+          "who": "<b>Sai ngữ nghĩa tổng quát:</b> <code>Who</code> mang nghĩa nghi vấn xác định (ai), không mang nghĩa bất kỳ nhân viên nào trực ca (<code>anyone who</code>) như <code>whoever</code>.",
+          "whom": "<b>Sai cả cách lẫn nghĩa:</b> <code>Whom</code> là tân cách và không mang nghĩa tổng quát <i>bất kỳ ai</i>; không thể làm chủ ngữ cho <code>is assigned</code>."
+        }
+      }
+    },
+    {
+      "id": "ex_20",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "_______ the proposed merger proceeds as scheduled depends largely on the regulatory commission's final review.",
+      "options": [
+        "Whether",
+        "If",
+        "That",
+        "What"
+      ],
+      "correctAnswer": "Whether",
+      "explanation": {
+        "translation": "Liệu thương vụ sáp nhập được đề xuất có diễn ra đúng lịch trình hay không phụ thuộc phần lớn vào kết quả thẩm định cuối cùng của ủy ban quản lý.",
+        "keySignal": "Đứng đầu câu làm chủ ngữ cho động từ chính <b>depends largely on</b> (phụ thuộc vào kết quả chưa ngã ngũ); mệnh đề sau đã đầy đủ <code>S + V</code>.",
+        "rule": "Khi mệnh đề danh ngữ đứng đầu câu làm Chủ ngữ và động từ chính thể hiện sự phụ thuộc/chưa chắc chắn (<code>depends on, remains uncertain</code>), bắt buộc dùng <code>Whether</code> (loại <code>If</code> và <code>That</code>).",
+        "whyCorrect": "Chủ ngữ đứng đầu câu cần diễn đạt tính khả năng <i>liệu có... hay không</i> để tương ứng với vị ngữ <code>depends largely on...</code>, và chỉ <b>Whether</b> mới được phép đứng đầu câu làm chủ ngữ mệnh đề danh ngữ trong trường hợp này.",
+        "distractorBreakdown": {
+          "If": "<b>Sai vị trí cấm kỵ:</b> Liên từ <code>If</code> tuyệt đối không được đứng đầu câu để mở đầu mệnh đề danh ngữ làm Chủ ngữ.",
+          "That": "<b>Sai logic ngữ nghĩa:</b> <code>That</code> khẳng định một sự việc chắc chắn hoặc đã an bài, mâu thuẫn trực tiếp với động từ <code>depends largely on</code> (phụ thuộc phần lớn vào kết quả xem xét).",
+          "What": "<b>Sai cấu trúc:</b> Động từ <code>proceeds</code> là nội động từ, mệnh đề <code>the proposed merger proceeds as scheduled</code> đã hoàn chỉnh, không thiếu thành phần danh từ nào."
         }
       }
     }

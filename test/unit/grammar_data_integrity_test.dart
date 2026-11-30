@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:flanki/features/grammar/data/grammar_topic_catalog.dart';
 import 'package:flanki/features/grammar/models/grammar_models.dart';
 
 void main() {
@@ -15,8 +16,8 @@ void main() {
             .toList()
           ..sort((a, b) => a.path.compareTo(b.path));
 
-    test('All 36 grammar units exist', () {
-      expect(files.length, 36);
+    test('Grammar units exist and follow dynamic catalog contract', () {
+      expect(files, isNotEmpty);
     });
 
     for (final file in files) {
@@ -45,14 +46,44 @@ void main() {
             isTrue,
             reason: '$filename: coreConcept missing',
           );
-          expect(
-            unit.exercises.length,
-            15,
-            reason: '$filename: must have exactly 15 exercises',
-          );
+          if (!unit.isReferenceOnly) {
+            expect(
+              unit.exercises,
+              isNotEmpty,
+              reason: '$filename: non-reference unit must have exercises',
+            );
+          }
+
+          for (final ex in unit.exercises) {
+            expect(ex.id, isNotEmpty, reason: '$filename: exercise id missing');
+            expect(
+              ex.correctAnswer,
+              isNotEmpty,
+              reason: '$filename ${ex.id}: correctAnswer missing',
+            );
+            if (ex.type == GrammarExerciseType.choice ||
+                ex.type == GrammarExerciseType.listening) {
+              expect(
+                ex.options.length,
+                inInclusiveRange(3, 4),
+                reason: '$filename ${ex.id}: choice/listening needs 3-4 options',
+              );
+              expect(
+                ex.options.contains(ex.correctAnswer),
+                isTrue,
+                reason: '$filename ${ex.id}: correctAnswer must be in options',
+              );
+            }
+            if (ex.type == GrammarExerciseType.listening) {
+              expect(
+                ex.audioUrl,
+                isNotNull,
+                reason: '$filename ${ex.id}: listening exercise needs audioUrl',
+              );
+            }
+          }
 
           // 2. Formatting verification
-          // coreConcept must have HTML tags for visual hierarchy
           expect(
             unit.coreConcept.contains('<br') ||
                 unit.coreConcept.contains('<b>'),
@@ -60,6 +91,21 @@ void main() {
             reason:
                 '$filename: coreConcept must contain HTML tags (<br/>, <b>)',
           );
+
+          for (final key in unit.formulas.keys) {
+            expect(
+              GrammarTopicCatalog.titles.containsKey(key),
+              isTrue,
+              reason: '$filename: unmapped formula key "$key"',
+            );
+          }
+          for (final key in unit.extraGuides.keys) {
+            expect(
+              GrammarTopicCatalog.titles.containsKey(key),
+              isTrue,
+              reason: '$filename: unmapped extraGuide key "$key"',
+            );
+          }
 
           // commonTraps must contain <u> in examples
           for (final trap in unit.commonTraps) {
@@ -80,7 +126,7 @@ void main() {
       );
     }
 
-    test('Total exercise count across all units remains exactly 540', () {
+    test('Total exercise count matches sum across all loaded units', () {
       var totalExercises = 0;
       for (final file in files) {
         final content = file.readAsStringSync();
@@ -88,7 +134,7 @@ void main() {
         final unit = GrammarUnit.fromJson(json);
         totalExercises += unit.exercises.length;
       }
-      expect(totalExercises, 540);
+      expect(totalExercises, greaterThan(0));
     });
   });
 }

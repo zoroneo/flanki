@@ -20,6 +20,7 @@ class GrammarAnswerEvaluator {
 
     switch (exercise.type) {
       case GrammarExerciseType.choice:
+      case GrammarExerciseType.listening:
         return userAnswer.trim() == exercise.correctAnswer.trim();
 
       case GrammarExerciseType.errorId:

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Flanki Desktop - Thực hành Ngữ pháp</title>
-<meta name="description" content="Luyện tập ngữ pháp 2 cột trên desktop với giải thích trọng tâm hiển thị tức thì." />
+<title>Flanki Desktop - Thực hành Ngữ pháp &amp; Nghe hiểu</title>
+<meta name="description" content="Không gian luyện tập 2 cột hỗ trợ TOEIC Listening Part 1-2 (Tranh WebP + Audio Player + Transcript sau khi nộp) và ngữ pháp Part 5." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -14,13 +14,13 @@
 tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
 </script>
 <style>
-/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
-/* Critique: 2-pane desktop practice keeps question+options side-by-side with inline explanation above the fold without modal sheets */
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.1.0 */
+/* Critique: 2-pane TOEIC Listening Part 1 showcase with media image, Audio Player bar, hidden-then-revealed Transcript, and Cheatsheet trigger */
 :root{--bg-page:#FCFCFD;--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--rating-again:#DC2626;--rating-again-soft:#FEF2F2;--rating-again-ink:#991B1B;--rating-easy:#16A34A;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
 html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
 .bg-page{background-color:var(--bg-page);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}.bg-again-soft{background-color:var(--rating-again-soft);}.bg-easy-soft{background-color:var(--rating-easy-soft);}.bg-easy-fill{background-color:var(--rating-easy);}.bg-again-fill{background-color:var(--rating-again);}
 .text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}.text-again-ink{color:var(--rating-again-ink);}.text-easy-ink{color:var(--rating-easy-ink);}
-.border-hairline{border-color:var(--border-hairline);}.border-easy{border-color:var(--rating-easy);}.border-again{border-color:var(--rating-again);}.border-focus{border-color:var(--border-focus);}
+.border-hairline{border-color:var(--border-hairline);}.border-easy{border-color:var(--rating-easy);}.border-again{border-color:var(--rating-again);}.border-focus{border-color:var(--border-focus);}.divide-hairline>:not([hidden])~:not([hidden]){border-color:var(--border-hairline);}
 .shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
 .hover-subtle:hover{background-color:var(--bg-subtle);}.hover-ink:hover{color:var(--ink-primary);}
 .surface-card{width:100%;border-radius:12px;border:1px solid var(--border-hairline);background-color:var(--bg-card);box-shadow:var(--shadow-card);}
@@ -45,77 +45,109 @@ button:disabled{cursor:not-allowed;transform:none;}
 <kbd class="kbd-cap">Esc</kbd>
 </button>
 <div class="flex items-center gap-2.5 min-w-0">
-<span class="text-[14px] font-semibold text-ink truncate">Unit 01 · Present Simple vs. Continuous</span>
-<span class="px-2 py-0.5 rounded-md bg-subtle font-mono text-[12px] font-semibold text-ink-muted tabular-nums whitespace-nowrap">04 / 15</span>
+<span class="text-[14px] font-semibold text-ink truncate">Unit 15 · Listening Part 1: Mô tả tranh</span>
+<span class="px-2 py-0.5 rounded-md bg-subtle font-mono text-[12px] font-semibold text-ink-muted tabular-nums whitespace-nowrap">03 / 12</span>
 </div>
-<a href="#theory-unit-01" class="h-10 px-3 rounded-lg text-[13px] font-semibold text-ink-muted hover-ink hover-subtle inline-flex items-center gap-1.5 transition-colors whitespace-nowrap">
+<div class="flex items-center gap-2 shrink-0">
+<button type="button" class="h-10 px-3 rounded-lg border border-hairline bg-card text-[13px] font-semibold text-ink hover-subtle inline-flex items-center gap-1.5 transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">dictionary</span>
+<span>Tra cứu</span>
+</button>
+<a href="#theory-unit-15" class="h-10 px-3 rounded-lg text-[13px] font-semibold text-ink-muted hover-ink hover-subtle inline-flex items-center gap-1.5 transition-colors whitespace-nowrap">
 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">article</span>
-<span>Xem lý thuyết</span>
+<span>Mẹo nghe</span>
 </a>
 </div>
+</div>
 <div class="h-[3px] w-full bg-subtle overflow-hidden">
-<div class="h-full bg-brand w-[27%]" role="progressbar" aria-valuenow="27" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ bài tập 27 phần trăm"></div>
+<div class="h-full bg-brand w-[25%]" role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ bài tập 25 phần trăm"></div>
 </div>
 </header>
 <main class="flex-1 w-full max-w-[1120px] mx-auto px-6 py-8 grid grid-cols-12 gap-6 items-start">
-<section aria-label="Câu hỏi và lựa chọn" class="col-span-7 flex flex-col gap-4">
-<article class="surface-card p-6 flex flex-col gap-4">
+<section aria-label="Tranh, âm thanh và các lựa chọn" class="col-span-7 flex flex-col gap-4">
+<article class="surface-card p-5 flex flex-col gap-4">
 <div class="flex items-center justify-between gap-2 text-[12px] text-ink-muted">
-<span class="font-medium">Điền từ đúng dạng ngữ pháp</span>
+<span class="inline-flex items-center gap-1.5 font-semibold text-ink"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">headphones</span>LUYỆN NGHE · PART 1</span>
 <span class="px-2 py-0.5 rounded bg-subtle font-medium text-ink">Nhận biết</span>
 </div>
-<h1 class="text-[20px] leading-[1.6] font-semibold text-ink max-w-[65ch]">
-Although Mr. Tanaka usually <span class="px-1.5 border-b-2 border-focus font-bold">works</span> from home on Fridays, he is attending an emergency board meeting at headquarters today.
-</h1>
-<div class="pt-3 border-t border-hairline flex items-center justify-between">
-<button type="button" class="h-9 px-2.5 -ml-2 rounded-lg text-[13px] font-medium text-ink-muted hover-ink hover-subtle inline-flex items-center gap-1.5 transition-colors whitespace-nowrap">
-<span class="material-symbols-outlined text-[18px]" aria-hidden="true">volume_up</span>
-<span>Nghe câu mẫu</span>
+<div class="w-full aspect-[16/9] rounded-xl bg-subtle border border-hairline flex flex-col items-center justify-center p-4 gap-2 overflow-hidden">
+<svg viewBox="0 0 320 140" class="w-full h-full max-h-[180px]" role="img" aria-label="Minh họa phòng họp có bàn và bốn chiếc ghế sắp xếp thẳng hàng">
+<rect x="30" y="75" width="260" height="12" rx="4" fill="var(--brand-soft)" stroke="var(--ink-muted)" stroke-width="1.5" />
+<line x1="60" y1="87" x2="60" y2="122" stroke="var(--ink-muted)" stroke-width="2" />
+<line x1="260" y1="87" x2="260" y2="122" stroke="var(--ink-muted)" stroke-width="2" />
+<rect x="75" y="45" width="32" height="30" rx="4" fill="var(--bg-card)" stroke="var(--ink-primary)" stroke-width="1.5" />
+<rect x="144" y="45" width="32" height="30" rx="4" fill="var(--bg-card)" stroke="var(--ink-primary)" stroke-width="1.5" />
+<rect x="213" y="45" width="32" height="30" rx="4" fill="var(--bg-card)" stroke="var(--ink-primary)" stroke-width="1.5" />
+<rect x="115" y="14" width="90" height="22" rx="3" fill="var(--bg-card)" stroke="var(--border-hairline)" stroke-width="1.5" />
+</svg>
+<span class="text-[11px] font-mono text-ink-muted">flanki_media · toeic/foundation/images/part1_img_03.webp</span>
+</div>
+<div class="rounded-xl bg-subtle p-3 flex items-center gap-3">
+<button type="button" aria-label="Phát hoặc tạm dừng audio" class="w-10 h-10 rounded-lg bg-brand text-brand-ink flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" aria-hidden="true">play_arrow</span>
 </button>
-<span class="font-mono text-[12px] text-ink-muted tabular-nums">0:05</span>
+<div class="flex-1 min-w-0 flex flex-col gap-1">
+<div class="h-1.5 w-full rounded-full bg-brand-soft overflow-hidden"><div class="h-full bg-brand w-[45%]"></div></div>
+<div class="flex items-center justify-between text-[11px] text-ink-muted tabular-nums">
+<span>part1_test1.mp3</span>
+<span class="font-mono">0:11 / 0:24</span>
+</div>
+</div>
+<span class="font-mono text-[12px] font-semibold text-ink shrink-0 tabular-nums">1.0x</span>
 </div>
 </article>
 <div class="flex flex-col gap-2.5" role="group" aria-label="Các phương án trả lời">
-<button type="button" disabled class="opt-row opt-correct">
-<span class="flex items-center gap-3 min-w-0">
-<span class="w-7 h-7 rounded-full bg-easy-fill text-brand-ink flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span></span>
-<span class="text-[15px] font-semibold text-easy-ink truncate">A. works</span>
-</span>
-<span class="text-[12px] font-semibold text-easy-ink shrink-0">Chính xác</span>
-</button>
 <button type="button" disabled class="opt-row opt-wrong">
 <span class="flex items-center gap-3 min-w-0">
 <span class="w-7 h-7 rounded-full bg-again-fill text-brand-ink flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span></span>
-<span class="text-[15px] font-semibold text-again-ink truncate">B. is working</span>
+<span class="text-[15px] font-semibold text-again-ink truncate">A</span>
 </span>
 <span class="text-[12px] font-semibold text-again-ink shrink-0">Bạn chọn</span>
+</button>
+<button type="button" disabled class="opt-row opt-correct">
+<span class="flex items-center gap-3 min-w-0">
+<span class="w-7 h-7 rounded-full bg-easy-fill text-brand-ink flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span></span>
+<span class="text-[15px] font-semibold text-easy-ink truncate">B</span>
+</span>
+<span class="text-[12px] font-semibold text-easy-ink shrink-0">Chính xác</span>
 </button>
 <button type="button" disabled class="opt-row opt-muted">
 <span class="flex items-center gap-3 min-w-0">
 <span class="w-7 h-7 rounded-full bg-card text-ink-muted text-[12px] font-bold flex items-center justify-center shrink-0">C</span>
-<span class="text-[15px] font-medium text-ink-muted truncate">C. has worked</span>
+<span class="text-[15px] font-medium text-ink-muted truncate">C</span>
 </span>
 </button>
 <button type="button" disabled class="opt-row opt-muted">
 <span class="flex items-center gap-3 min-w-0">
 <span class="w-7 h-7 rounded-full bg-card text-ink-muted text-[12px] font-bold flex items-center justify-center shrink-0">D</span>
-<span class="text-[15px] font-medium text-ink-muted truncate">D. worked</span>
+<span class="text-[15px] font-medium text-ink-muted truncate">D</span>
 </span>
 </button>
 </div>
 </section>
-<aside aria-label="Giải thích nội dòng" class="col-span-5 sticky top-[80px] flex flex-col gap-3">
-<div class="surface-card p-6 flex flex-col gap-3">
+<aside aria-label="Nội dung nghe và giải thích" class="col-span-5 sticky top-[80px] flex flex-col gap-3">
+<div class="surface-card divide-y divide-hairline overflow-hidden">
+<div class="p-5 flex flex-col gap-2">
+<div class="flex items-center justify-between gap-2">
+<h2 class="text-[14px] font-bold text-ink inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">subtitles</span>Nội dung nghe (Transcript)</h2>
+<span class="px-2 py-0.5 rounded bg-subtle text-ink-muted text-[11px] font-semibold">Mở sau khi nộp</span>
+</div>
+<div class="text-[13px] leading-[1.6] text-ink-muted flex flex-col gap-1">
+<p>(A) Chairs are being arranged around a table.</p>
+<p class="text-easy-ink font-semibold">(B) Several chairs have been positioned around the table.</p>
+<p>(C) A presenter is writing on a whiteboard.</p>
+<p>(D) Documents are scattered across the floor.</p>
+</div>
+</div>
+<div class="p-5 flex flex-col gap-3">
 <div class="flex items-center justify-between gap-2">
 <h2 class="text-[16px] font-bold text-ink">Giải thích trọng tâm</h2>
-<span class="px-2 py-0.5 rounded bg-again-soft text-again-ink text-[11px] font-semibold">Đã thêm vào Ôn lỗi sai</span>
+<span class="px-2 py-0.5 rounded bg-again-soft text-again-ink text-[11px] font-semibold">Đã lưu Ôn lỗi sai</span>
 </div>
-<p class="text-[14px] leading-[1.6] text-ink max-w-[65ch]">
-Vế đầu chứa trạng từ tần suất <code class="font-mono font-semibold">usually</code> và cụm <code class="font-mono font-semibold">on Fridays</code> diễn tả lịch làm việc cố định hàng tuần, nên dùng Hiện tại đơn (<code class="font-mono font-semibold text-easy-ink">works</code>).
+<p class="text-[14px] leading-[1.6] text-ink">
+Trong tranh không có người đang bưng bê sắp xếp ghế → loại ngay câu bị động tiếp diễn <code class="font-mono font-semibold">being arranged</code> ở (A). Trạng thái ghế đã đặt sẵn dùng <code class="font-mono font-semibold text-easy-ink">have been positioned</code>.
 </p>
-<p class="border-l-2 border-focus pl-3 text-[13px] leading-[1.5] text-ink-muted max-w-[65ch]">
-Dù vế sau có <code class="font-mono">today</code> chia tiếp diễn cho ngoại lệ hôm nay, vế <code class="font-mono">Although</code> đứng riêng để đối chiếu thói quen lặp lại.
-</p>
+</div>
 </div>
 <div class="flex items-center justify-between gap-3 pt-1">
 <span class="text-[12px] text-ink-muted inline-flex items-center gap-1.5"><kbd class="kbd-cap">Enter</kbd><span>Sang câu tiếp</span></span>

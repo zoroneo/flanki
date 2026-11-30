@@ -113,6 +113,7 @@ class PracticeShortcutsGuide extends StatelessWidget {
     if (ex == null) return '';
     switch (ex.type) {
       case GrammarExerciseType.choice:
+      case GrammarExerciseType.listening:
         return l10n.grammarTipChoice;
       case GrammarExerciseType.errorId:
         return l10n.grammarTipErrorId;

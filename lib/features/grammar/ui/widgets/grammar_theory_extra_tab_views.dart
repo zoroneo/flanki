@@ -1,8 +1,10 @@
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/rich_card_content.dart';
 import '../../models/grammar_models.dart';
+import 'grammar_cheatsheet_modal.dart';
 import 'grammar_key_beautifier.dart';
 import 'grammar_theory_tab_views.dart';
 
@@ -25,85 +27,85 @@ class GrammarTrapsTabView extends StatelessWidget {
         AppSpacing.lg,
       ),
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          GrammarTabSectionHeader(
-            icon: LucideIcons.triangleAlert,
-            iconColor: colors.warning,
-            title: l10n.grammarCommonTrapsTitle,
-          ),
-          AppGaps.v8,
-          ...unit.commonTraps.map((trap) {
-            return Container(
-              margin: const EdgeInsets.only(bottom: AppSpacing.sm),
-              padding: AppEdgeInsets.all8,
-              decoration: BoxDecoration(
-                color: theme.colorScheme.card,
-                borderRadius: AppRadius.borderMd,
-                border: Border.all(color: theme.colorScheme.border),
+          GrammarTabSectionHeader(title: l10n.grammarCommonTrapsTitle),
+          AppGaps.v10,
+          Container(
+            decoration: BoxDecoration(
+              color: theme.colorScheme.card,
+              borderRadius: AppRadius.borderLg,
+              border: Border.all(
+                color: colors.borderHairline,
+                width: AppDimensions.hairline,
               ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  RichCardContent(
-                    content: trap.trap,
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    textAlign: TextAlign.start,
-                    textStyle: const TextStyle(
-                      fontSize: AppTypography.nav,
-                      fontWeight: FontWeight.w600,
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                for (var i = 0; i < unit.commonTraps.length; i++) ...[
+                  if (i > 0)
+                    Divider(
+                      height: 1,
+                      thickness: 1,
+                      color: colors.borderHairline,
                     ),
-                  ),
-                  AppGaps.v8,
-                  GrammarExampleBox(
-                    icon: '❌ ',
-                    content: trap.exampleWrong,
-                    color: colors.error,
-                  ),
-                  AppGaps.v4,
-                  GrammarExampleBox(
-                    icon: '✅ ',
-                    content: trap.exampleRight,
-                    color: colors.success,
-                    isBold: true,
-                  ),
-                  if (trap.note.isNotEmpty) ...[
-                    AppGaps.v6,
-                    Row(
+                  Padding(
+                    padding: AppEdgeInsets.all16,
+                    child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Icon(
-                          LucideIcons.info,
-                          size: AppIconSize.xs,
-                          color: colors.warning,
+                        RichCardContent(
+                          content: unit.commonTraps[i].trap,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          textAlign: TextAlign.start,
+                          textStyle: TextStyle(
+                            fontSize: AppTypography.medium,
+                            fontWeight: FontWeight.w600,
+                            height: 1.4,
+                            color: theme.colorScheme.foreground,
+                          ),
                         ),
-                        AppGaps.h4,
-                        Expanded(
-                          child: RichCardContent(
-                            content: trap.note,
+                        AppGaps.v10,
+                        GrammarExampleBox(
+                          iconData: LucideIcons.x,
+                          content: unit.commonTraps[i].exampleWrong,
+                          color: colors.error,
+                        ),
+                        AppGaps.v6,
+                        GrammarExampleBox(
+                          iconData: LucideIcons.check,
+                          content: unit.commonTraps[i].exampleRight,
+                          color: colors.success,
+                          isBold: true,
+                        ),
+                        if (unit.commonTraps[i].note.isNotEmpty) ...[
+                          AppGaps.v10,
+                          RichCardContent(
+                            content: unit.commonTraps[i].note,
                             crossAxisAlignment: CrossAxisAlignment.start,
                             textAlign: TextAlign.start,
                             textStyle: TextStyle(
-                              fontSize: AppTypography.xSmall,
+                              fontSize: AppTypography.small,
                               color: theme.colorScheme.mutedForeground,
-                              height: 1.35,
+                              height: AppTypography.lineHeightBody,
                             ),
                           ),
-                        ),
+                        ],
                       ],
                     ),
-                  ],
+                  ),
                 ],
-              ),
-            );
-          }),
+              ],
+            ),
+          ),
         ],
       ),
     );
   }
 }
 
-class GrammarGuidesTabView extends StatelessWidget {
+class GrammarGuidesTabView extends HookWidget {
   final GrammarUnit unit;
 
   const GrammarGuidesTabView({super.key, required this.unit});
@@ -113,6 +115,7 @@ class GrammarGuidesTabView extends StatelessWidget {
     final theme = Theme.of(context);
     final l10n = context.l10n;
     final colors = context.colors;
+    final query = useState<String>('');
 
     return SingleChildScrollView(
       padding: const EdgeInsets.fromLTRB(
@@ -122,46 +125,69 @@ class GrammarGuidesTabView extends StatelessWidget {
         AppSpacing.lg,
       ),
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          GrammarTabSectionHeader(
-            icon: LucideIcons.bookOpen,
-            iconColor: colors.accentPurple,
-            title: l10n.grammarExtraGuidesTitle,
-          ),
-          AppGaps.v8,
-          ...unit.extraGuides.entries.map((entry) {
-            return Container(
-              margin: const EdgeInsets.only(bottom: AppSpacing.sm),
-              padding: AppEdgeInsets.all8,
-              decoration: BoxDecoration(
-                color: theme.colorScheme.muted.withValues(alpha: 0.25),
-                borderRadius: AppRadius.borderSm,
-                border: Border.all(
-                  color: theme.colorScheme.border.withValues(alpha: 0.5),
-                ),
+          GrammarTabSectionHeader(title: l10n.grammarExtraGuidesTitle),
+          AppGaps.v10,
+          TextField(
+            features: const [
+              InputFeature.leading(
+                Icon(LucideIcons.search, size: AppIconSize.sm),
               ),
+            ],
+            placeholder: Text(l10n.grammarCheatsheetSearchHint),
+            onChanged: (v) => query.value = v,
+          ),
+          AppGaps.v12,
+          ...unit.extraGuides.entries.map((entry) {
+            final filtered = GrammarCheatsheetModal.filterHtmlTablesByQuery(
+              entry.value,
+              query.value,
+            );
+            return Padding(
+              padding: const EdgeInsets.only(bottom: AppSpacing.md),
               child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Text(
                     GrammarKeyBeautifier.format(entry.key),
                     style: TextStyle(
-                      fontSize: AppTypography.xSmallPlus,
-                      fontWeight: FontWeight.bold,
-                      color: colors.accentPurple,
+                      fontSize: AppTypography.small,
+                      fontWeight: FontWeight.w600,
+                      color: theme.colorScheme.mutedForeground,
                     ),
                   ),
-                  AppGaps.v4,
-                  RichCardContent(
-                    content: entry.value,
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    textAlign: TextAlign.start,
-                    textStyle: TextStyle(
-                      fontSize: AppTypography.xSmallPlus,
-                      height: 1.45,
-                      color: theme.colorScheme.foreground,
+                  AppGaps.v8,
+                  Container(
+                    width: double.infinity,
+                    clipBehavior: Clip.antiAlias,
+                    padding: AppEdgeInsets.all12,
+                    decoration: BoxDecoration(
+                      color: theme.colorScheme.card,
+                      borderRadius: AppRadius.borderLg,
+                      border: Border.all(
+                        color: colors.borderHairline,
+                        width: AppDimensions.hairline,
+                      ),
                     ),
+                    child: filtered.isEmpty
+                        ? Text(
+                            l10n.grammarCheatsheetNoMatches,
+                            style: TextStyle(
+                              fontSize: AppTypography.small,
+                              color: theme.colorScheme.mutedForeground,
+                            ),
+                          )
+                        : RichCardContent(
+                            content: filtered,
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            textAlign: TextAlign.start,
+                            textStyle: TextStyle(
+                              fontSize: AppTypography.small,
+                              height: AppTypography.lineHeightBody,
+                              color: theme.colorScheme.foreground,
+                            ),
+                          ),
                   ),
                 ],
               ),

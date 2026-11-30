@@ -14,8 +14,14 @@ import 'widgets/exam_score_summary_card.dart';
 
 class ExamResultScreen extends HookConsumerWidget {
   final String examId;
+  final ({ExamSubmissionModel submission, List<ExamQuestionModel> questions})?
+  drillResult;
 
-  const ExamResultScreen({super.key, required this.examId});
+  const ExamResultScreen({
+    super.key,
+    required this.examId,
+    this.drillResult,
+  });
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -33,6 +39,30 @@ class ExamResultScreen extends HookConsumerWidget {
 
     useEffect(() {
       Future.microtask(() async {
+        final drill = drillResult;
+        if (drill != null) {
+          submission.value = drill.submission;
+          questions.value = drill.questions;
+          paper.value = ExamPaperModel(
+            id: examId,
+            title: l10n.wrongNotebook,
+            totalQuestions: drill.questions.length,
+            createdAt: drill.submission.submittedAt,
+            updatedAt: drill.submission.submittedAt,
+          );
+          if (!drill.questions.any((q) {
+            final ans = drill.submission.answers[q.id];
+            return ans != null &&
+                ans.trim().isNotEmpty &&
+                ans.trim().toUpperCase() !=
+                    q.correctAnswer.trim().toUpperCase();
+          })) {
+            statusFilter.value = ExamResultStatusFilter.all;
+          }
+          isLoading.value = false;
+          return;
+        }
+
         final results = await Future.wait([
           repository.getExamPaper(examId),
           repository.getSubmissions(examId),
@@ -333,8 +363,13 @@ class _SummaryColumn extends StatelessWidget {
               Expanded(
                 child: PrimaryButton(
                   alignment: Alignment.center,
-                  onPressed: () =>
-                      context.pushReplacement('/exams/$examId/taking'),
+                  onPressed: () {
+                    if (paper.id == 'wrong_notebook_drill') {
+                      context.pop();
+                    } else {
+                      context.pushReplacement('/exams/$examId/taking');
+                    }
+                  },
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
@@ -342,7 +377,9 @@ class _SummaryColumn extends StatelessWidget {
                       AppGaps.h8,
                       Flexible(
                         child: Text(
-                          l10n.retakeExam,
+                          paper.id == 'wrong_notebook_drill'
+                              ? l10n.backButton
+                              : l10n.retakeExam,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                         ),

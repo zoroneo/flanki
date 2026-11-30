@@ -1,375 +1,1024 @@
 {
-  "unitId": "unit-10-wish-and-subjunctive",
-  "title": "Unit 10: Wish, Would Rather & Subjunctive Mood (Câu ước, Would Rather, It's Time và Thể giả định)",
-  "category": "subjunctive",
-  "level": 2,
-  "coreConcept": "Tư duy cốt lõi của người bản ngữ về Wish, Would Rather và Thể giả định (Subjunctive Mood) bắt nguồn từ hai nguyên lý ngôn ngữ học nền tảng: KHOẢNG CÁCH TÂM LÝ (Psychological Distance) và TÍNH PHI THÌ CỦA Ý NIỆM (Tenselessness of Abstract Mandates).<br/><br/>1. <b>Khoảng cách tâm lý trong Wish và If only</b>:<br/>- Trong tư duy tiếng Anh, khi người nói đối diện với một sự việc trái với mong muốn, họ không dùng các thì trực thuyết (<i>indicative tenses</i>). Thay vào đó, họ lùi thì động từ về một bậc như một tín hiệu tâm lý nhằm thông báo: 'Điều này hoàn toàn phi thực tế, xa rời sự thật hiện tại hoặc quá khứ'.<br/>&nbsp;&nbsp;• Hiện tại &rarr; Quá khứ đơn (Past Simple): Diễn tả điều ước trái ngược với sự thật hiển nhiên ở hiện tại. To be luôn chuẩn hóa thành 'were' cho mọi ngôi để khẳng định tính hư cấu.<br/>&nbsp;&nbsp;• Quá khứ &rarr; Quá khứ hoàn thành (Past Perfect): Sự việc quá khứ đã kết thúc và không thể vãn hồi. Lùi về Past Perfect biểu thị sự tiếc nuối (regret) sâu sắc.<br/>&nbsp;&nbsp;• Tương lai &rarr; Would / Could: Thể hiện mong muốn một tình trạng tương lai xảy ra hoặc hy vọng một khả năng mới.<br/><br/>2. <b>Sự khác biệt tinh tế giữa 'I wish I could' và 'I wish you/they would'</b>:<br/>- 'I wish I could': Ước về năng lực, khả năng của chính bản thân người nói (Tôi ước tôi có thể...).<br/>- 'I wish + S (ngôi khác) + would + V': Dùng để bộc lộ sự phàn nàn, bực bội (<i>annoyance/complaint</i>) trước một thói quen hoặc hành động lặp đi lặp lại của đối tượng khác và mong muốn họ thay đổi hành vi đó.<br/>- Quy tắc cấm kỵ: Tuyệt đối <b>KHÔNG</b> dùng 'I wish I would' hoặc 'We wish we would' vì người nói hoàn toàn có quyền chủ động quyết định hành vi của chính mình, không thể dùng 'would' mang hàm nghĩa chờ đợi ý chí từ bên ngoài.<br/><br/>3. Would rather & It's (high / about) time:<br/>- 'Would rather' khi có 2 chủ ngữ (S1 + would rather + S2...): Mang bản chất áp đặt nguyện vọng chủ quan của người này lên hành động của người khác. Vì người khác có thể không làm theo ý mình, người bản ngữ lùi thì (lùi về Quá khứ đơn cho mong muốn hiện tại/tương lai; lùi về Quá khứ hoàn thành cho sự việc quá khứ) để thể hiện tính phi thực tế.<br/>- 'It's (<i>high / about</i>) time + S + V2/ed': Thể hiện sự thúc bách và khiển trách nhẹ. Cấu trúc này ngụ ý: 'Đã đến lúc lẽ ra hành động này phải được thực hiện từ trước đó rồi, hiện tại đã là quá trễ!'. Vì mang tính chậm trễ so với kỳ vọng, động từ bắt buộc phải chia ở thì Quá khứ đơn.<br/><br/>4. Mandative / Present Subjunctive (Thể giả định thức mệnh lệnh) &mdash; Tính phi thì tuyệt đối:<br/>- Trong môi trường công sở, y tế, pháp lý và học thuật, khi một mệnh lệnh, yêu cầu, đề xuất hoặc tính cấp bách được tuyên bố (suggest, recommend, demand, imperative, essential...), hành động trong mệnh đề 'that' chưa hề diễn ra. Nó chỉ tồn tại dưới dạng một 'ý niệm trừu tượng' (<i>abstract notion</i>) hoặc một 'nghĩa vụ pháp lý/quy chuẩn'.<br/>- Vì không phải là một sự việc có thật đang diễn ra theo trục thời gian, động từ bị TƯỚC BỎ TOÀN BỘ CÁC DẤU HIỆU CHIA THÌ (<i>tenseless</i>). Động từ luôn giữ nguyên ở dạng NGUYÊN MẪU <b>KHÔNG</b> CHIA (bare infinitive: be, have, do, submit, provide...) cho TẤT CẢ các ngôi (kể cả he, she, it hay danh từ số ít), bất chấp thì của mệnh đề chính là hiện tại, tương lai hay quá khứ.",
+  "unitId": "unit-10-word-form-verbs-adjectives",
+  "title": "Unit 10: Từ loại — Động từ & Tính từ (Verbs & Adjectives)",
+  "category": "word_formation",
+  "level": 1,
+  "kind": "lesson",
+  "coreConcept": "<b>1. Dạng Động từ (Verb) với To-be &amp; Ngoại động từ:</b><br/>- <code>Be + Adj gốc</code>: Diễn tả trạng thái, cảm xúc, tính chất chủ ngữ (<i>was hesitant</i>).<br/>- <code>Be + V-ing / V-ed</code>: Dùng cho thì tiếp diễn chủ động (<i>is acknowledging that...</i>) hoặc câu bị động (<i>can be filmed</i>).<br/>- <code>Verb + Noun</code>: Ngoại động từ cần danh từ làm tân ngữ trực tiếp phía sau (<i>obtain certification</i>, <i>record attendance</i>).<br/>- <code>Adv + Verb</code>: Trạng từ đứng trước bổ nghĩa cho động từ/phân từ trong cụm bị động hoặc hoàn thành (<i>have only been partially completed</i>, <i>are actively involved</i>).<br/><br/><b>2. Nguyên tắc ưu tiên chọn Tính từ (Adjective):</b><br/>Khi cần 1 tính từ, luôn ưu tiên chọn <b>tính từ gốc (Adj gốc)</b> trước; nếu không có tính từ gốc mới xét đến tính từ đuôi <code>-ing</code> hoặc <code>-ed</code>.<br/><br/><b>3. 3 Vị trí của Tính từ:</b><br/>- <b>Vị trí 1:</b> <code>(Mạo từ) + Adj + Noun</code> tạo thành Cụm danh từ (lưu ý mạo từ <code>a/an</code> đi với Adj nguyên mẫu, không đi với so sánh nhất).<br/>- <b>Vị trí 2:</b> <code>Adv + Adj</code> (<i>extremely beautiful</i>, <i>taste distinguishably different</i>).<br/>- <b>Vị trí 3:</b> Sau <b>12 Động từ trạng thái (V thái)</b> tự động dùng Tính từ theo quy tắc <code>V thái + Adj</code> hoặc <code>make / find / keep + O + Adj</code>.<br/><br/><b>4. 12 Động từ trạng thái (V thái / Linking Verbs) + ADJ:</b><br/>Ghi nhớ theo 4 cụm 3 từ:<br/>- <b>Cụm 1 (BE - BE - FE):</b> <code>to be</code>, <code>become</code>, <code>feel</code><br/>- <b>Cụm 2 (SE - RE - KE):</b> <code>seem</code>, <code>remain</code>, <code>keep</code><br/>- <b>Cụm 3 (MA - FI - A):</b> <code>make</code>, <code>find</code>, <code>appear</code><br/>- <b>Cụm 4 (LO - GO - PRO):</b> <code>look</code>, <code>go</code>, <code>prove</code><br/><br/><b>5. Quy tắc 10 Trạng từ đặc biệt (<code>so, too, how, more, most, very, as, less, still, quite</code>):</b><br/>Áp dụng công thức <code>10 ADV + ADV / ADJ</code>: nhìn động từ phía trước để quyết định — nếu là <b>động từ thường (VERB)</b> thì chọn <b>ADV</b>; nếu là <b>động từ trạng thái (V thái)</b> thì chọn <b>ADJ</b>.",
+  "contrastMatrix": {
+    "left": {
+      "example": "He works very <b>carefully</b>. / Contracts have only been <b>partially</b> completed.",
+      "meaning": "Anh ấy làm việc rất cẩn thận. / Các hợp đồng mới chỉ hoàn thành một phần.",
+      "nature": "Động từ thường diễn tả hành động cần Trạng từ (-ly) bổ nghĩa. Trong cụm bị động hoặc hoàn thành (<code>be / have been + Adv + V-ed/V3</code>), từ kẹp giữa cũng phải là Trạng từ bổ nghĩa cho phân từ.",
+      "subtitle": "Bổ nghĩa hành động / phân từ",
+      "title": "Động từ thường (Action Verb) + ADV"
+    },
+    "right": {
+      "example": "She looks very <b>careful</b>. / The contract will become <b>effective</b> immediately.",
+      "meaning": "Cô ấy trông rất cẩn thận. / Hợp đồng sẽ trở nên có hiệu lực ngay lập tức.",
+      "nature": "12 V thái (<code>be, become, feel, seem, remain, keep, make, find, appear, look, go, prove</code>) nối chủ ngữ với Tính từ gốc (hoặc <code>V thái + O + ADJ</code>), không dùng Trạng từ.",
+      "subtitle": "Mô tả trạng thái / tính chất chủ ngữ",
+      "title": "12 Động từ trạng thái (V thái) + ADJ"
+    }
+  },
   "formulas": {
-    "wishAndIfOnly": "CÔNG THỨC & QUY TẮC CÂU ƯỚC (WISH & IF ONLY):<br/>1. <b><b><b>Ước trái ngược với Thực tế ở Hiện tại (Present Counterfactual):</b> </b> </b><br/>- Cấu trúc: S + wish(es) + (that) + S + V2/ed (To be: WERE cho mọi ngôi)<br/>- Tương đương: If only + S + V2/ed (were)<br/>- Ví dụ: The operations director wishes our overseas production plant were closer to the regional distribution hub. (Thực tế: Nhà máy ở rất xa).<br/>2. <b><b><b>Ước trái ngược với Sự việc trong Quá khứ (Past Regret):</b> </b> </b><br/>- Cấu trúc: S + wish(es) + (that) + S + had + V3/ed (hoặc could have + V3/ed)<br/>- Tương đương: If only + S + had + V3/ed<br/>- Ví dụ: The audit committee wishes that the chief accountant had retained the original invoice receipts before the system migration. (Thực tế: Kế toán trưởng đã không lưu hóa đơn gốc).<br/>3. <b><b><b>Ước cho Tương lai hoặc Thể hiện sự Phàn nàn (Future Wish & Annoyance):</b> </b> </b><br/>- Cấu trúc: S1 + wish(es) + (that) + S2 + would / could + V_bare<br/>- Tương đương: If only + S + would / could + V_bare<br/>- Lưu ý cốt lõi: Chỉ dùng 'would' khi S1 khác S2 để diễn tả lời phàn nàn/mong đối tượng khác thay đổi. Nếu cùng chủ ngữ, bắt buộc dùng 'could' (I wish I could attend the seminar; KHÔNG DÙNG: I wish I would attend).",
-    "wouldRatherAndTime": "CÔNG THỨC & BẢN CHẤT WOULD RATHER VÀ IT'S TIME:<br/>1. <b><b><b>Would Rather cùng chủ ngữ (1 Chủ ngữ - Sở thích/Lựa chọn của bản thân):</b> </b> </b><br/>- Hiện tại/Tương lai: S + would rather + V_bare + (than + V_bare)<br/>+ <b>Phủ định:</b> S + would rather NOT + V_bare<br/>+ Ví dụ: The project manager would rather negotiate directly with the vendor than exchange endless emails.<br/>- Quá khứ: S + would rather + HAVE + V3/ed (Tiếc nuối một lựa chọn trong quá khứ)<br/>+ Ví dụ: We would rather have launched the beta testing last month before our competitor unveiled their product.<br/>2. <b><b><b>Would Rather khác chủ ngữ (2 Chủ ngữ - Giả định ý muốn lên đối tượng khác):</b> </b> </b><br/>- Mong muốn ở Hiện tại/Tương lai: S1 + would rather + (that) + S2 + V2/ed (To be: were)<br/>+ <b>Phủ định:</b> S1 + would rather + (that) + S2 + DID NOT + V_bare<br/>+ Ví dụ: The CEO would rather that the media relations team did not release the preliminary quarterly earnings statement yet.<br/>- Tiếc nuối một sự việc ở Quá khứ: S1 + would rather + (that) + S2 + HAD + V3/ed<br/>+ <b>Phủ định:</b> S1 + would rather + (that) + S2 + HAD NOT + V3/ed<br/>+ Ví dụ: The client would rather our engineering firm had completed the structural retrofit prior to the monsoon season.<br/>3. <b><b><b>Cấu trúc It's (high / about) time (Đã đến lúc cần phải làm gì):</b> </b> </b><br/>- Cấu trúc giả định thúc bách: It is (high / about) time + S + V2/ed<br/>+ Bản chất: Nhấn mạnh sự chậm trễ, trách cứ nhẹ, thúc giục thực hiện ngay vì đã trễ so với thời điểm lẽ ra phải hoàn thành.<br/>+ Ví dụ: It is high time the municipal transport authority upgraded the automated ticketing barriers.<br/>- Dạng nguyên mẫu trung tính: It is time + (for O) + TO + V_bare (Đã đến giờ làm gì - thông báo lịch trình bình thường, không mang sắc thái thúc bách lùi thì).",
-    "presentSubjunctive": "CÔNG THỨC & QUY TẮC THỂ GIẢ ĐỊNH THỨC MỆNH LỆNH (MANDATIVE SUBJUNCTIVE):<br/>1. <b><b><b>Các Động từ đòi hỏi Giả định thức (Verbs of Mandate / Recommendation):</b> </b> </b><br/>- suggest, recommend, demand, insist, propose, require, request, urge, mandate, stipulate, advise, order, decree.<br/>- Cấu trúc: S1 + V(bất kỳ thì nào) + that + S2 + (should) + V_bare<br/>- Ví dụ: The regulatory agency requires that every pharmaceutical batch undergo rigorous purity testing.<br/>2. <b><b><b>Các Tính từ đòi hỏi Giả định thức (Adjectives of Urgency / Importance):</b> </b> </b><br/>- essential, vital, imperative, crucial, mandatory, necessary, advisable, urgent, critical, obligatory.<br/>- Cấu trúc: It is / was + Adj + that + S + (should) + V_bare<br/>- Ví dụ: It is imperative that the lead investigator remain neutral throughout the corporate inquiry.<br/>3. <b><b><b>Thể Bị động trong Subjunctive (Passive Subjunctive):</b> </b> </b><br/>- Cấu trúc: that + S + (should) + BE + V3/ed<br/>- Động từ to be luôn cố định là 'BE', tuyệt đối không chia 'is / are / was / were / been'.<br/>- Ví dụ: The committee recommended that the surplus budget be allocated to employee training programs.<br/>4. <b><b><b>Thể Phủ định trong Subjunctive (Negative Subjunctive):</b> </b> </b><br/>- Cấu trúc: that + S + (should) + NOT + V_bare / that + S + (should) + NOT BE + V3/ed<br/>- Tuyệt đối KHÔNG mượn trợ động từ don't, doesn't, didn't. Đặt trực tiếp 'NOT' trước động từ nguyên thể.<br/>- Ví dụ: The legal advisor urged that the executive not disclose confidential merger terms to unauthorized third parties."
+    "bePlusBaseAdj": "<code>Be + Adj gốc</code><br/><i>Ví dụ:</i> Although Mr. Cho was <b>hesitant</b> about transferring to the Houston office...",
+    "bePlusVingOrVed": "<code>Be + V-ing</code> (Chủ động tiếp diễn) / <code>Be + V-ed/V3</code> (Bị động)<br/><i>Ví dụ:</i> Barsan Photo is <b>acknowledging</b> that... / ...so it can be <b>filmed</b> any day next week.",
+    "verbPlusNoun": "<code>Verb (ngoại động từ) + Noun (tân ngữ)</code><br/><i>Ví dụ:</i> ...staff obtain <b>certification</b>... / Concert venues routinely record <b>attendance</b>...",
+    "advPlusVerb": "<code>Be / Have been + Adv + V-ed/V3</code> (<code>Adv + Verb</code>)<br/><i>Ví dụ:</i> ...contracts have only been <b>partially</b> completed. / ...are <b>actively</b> involved in...",
+    "adjPriorityRule": "<code>Ưu tiên chọn Tính từ gốc (Adj gốc) -&gt; nếu không có mới xét Adj -ing / -ed</code>",
+    "adjInNounPhrase": "<code>(a/an/the) + Adj + Noun = Cụm danh từ</code><br/><i>Ví dụ:</i> a <b>remarkable</b> decrease, a <b>firm</b> grasp, <b>substantial</b> savings, a <b>secure</b> server",
+    "advPlusAdj": "<code>Adv + Adj</code> (hoặc <code>V thái + Adv + Adj</code>)<br/><i>Ví dụ:</i> <b>extremely</b> beautiful / taste <b>distinguishably</b> different",
+    "linkingVerbsPlusAdj": "<code>V thái (be, become, feel, seem, remain, keep, make, find, appear, look, go, prove) + Adj</code><br/><i>Ví dụ:</i> ...will become <b>effective</b> immediately. / ...clients' records are <b>confidential</b>.",
+    "makeFindKeepObjectAdj": "<code>make / find / keep + O + Adj</code><br/><i>Ví dụ:</i> ...makes it <b>impossible</b> to hold... / I find this test <b>difficult</b>.",
+    "tenAdverbsRule": "<code>VERB thường + 10 ADV + ADV</code> | <code>V thái + 10 ADV + ADJ</code><br/><i>10 ADV:</i> <code>so, too, how, more, most, very, as, less, still, quite</code>"
   },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Chia thì thông thường (thêm -s/-es hoặc chia quá khứ) cho động từ sau 'that' trong mệnh đề Subjunctive thay vì giữ nguyên mẫu bare infinitive",
-      "exampleWrong": "The supervising engineer demanded that the construction contractor <u>accelerates</u> the concrete pouring schedule to meet the fiscal deadline.",
-      "exampleRight": "The supervising engineer demanded that the construction contractor <u>accelerate</u> the concrete pouring schedule to meet the fiscal deadline.",
-      "note": "Thí sinh thường mắc phản xạ chia động từ theo chủ ngữ ngôi thứ ba số ít ('the construction contractor' &rarr; 'accelerates') hoặc chia quá khứ theo mệnh đề chính ('demanded' &rarr; 'accelerated'). Trong cấu trúc Mandative Subjunctive, động từ sau 'that' mang tính phi thì (tenseless) và bắt buộc phải ở dạng nguyên mẫu không chia (bare infinitive) cho mọi chủ ngữ."
+      "trap": "Nhìn thấy động từ be liền chọn Tính từ mà bỏ qua V-ed/V3 đứng ngay sau chỗ trống",
+      "exampleWrong": "The contracts have only been <u>partial</u> completed. / Employees are <u>active</u> involved.",
+      "exampleRight": "The contracts have only been <u>partially</u> completed. / Employees are <u>actively</u> involved.",
+      "note": "Giữa trợ động từ (have been / are) và phân từ (completed / involved) là vị trí của Trạng từ (partially / actively) để bổ nghĩa cho động từ, không dùng Tính từ (partial / active)."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Phủ định trong mệnh đề Subjunctive mượn trợ động từ 'doesn't / didn't' thay vì dùng trực tiếp 'not + V_bare'",
-      "exampleWrong": "It is critical that the chief financial officer <u>does not</u> execute the foreign currency transaction until exchange rates stabilize.",
-      "exampleRight": "It is critical that the chief financial officer <u>not</u> execute the foreign currency transaction until exchange rates stabilize.",
-      "note": "Vì mệnh đề Subjunctive không mang thì, nó không thể kết hợp với các trợ động từ mang thì như 'does not', 'do not' hay 'did not'. Quy tắc ngữ pháp chuẩn hóa quy định chỉ cần đặt phó từ phủ định 'not' trực tiếp ngay trước động từ nguyên mẫu: 'that + S + NOT + V_bare' (hoặc 'should not + V_bare')."
+      "trap": "Dùng Trạng từ (-ly) sau 12 Động từ trạng thái hoặc cấu trúc make / find + O",
+      "exampleWrong": "The severe weather makes it <u>impossibly</u> to hold the event outdoors. / It will become <u>effectively</u> immediately.",
+      "exampleRight": "The severe weather makes it <u>impossible</u> to hold the event outdoors. / It will become <u>effective</u> immediately.",
+      "note": "Sau 12 động từ trạng thái (become, look, feel...) hoặc cấu trúc make/find + O bắt buộc dùng Tính từ (impossible, effective), không dùng Trạng từ đuôi -ly và không bị trạng từ cuối câu (immediately) gây nhiễu."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Would rather với 2 chủ ngữ bị chia ở Hiện tại đơn thay vì lùi thì sang Quá khứ đơn (hoặc Quá khứ hoàn thành)",
-      "exampleWrong": "The regional sales director would rather our marketing department <u>allocates</u> the promotional budget to digital advertising this quarter.",
-      "exampleRight": "The regional sales director would rather our marketing department <u>allocated</u> the promotional budget to digital advertising this quarter.",
-      "note": "Khi cấu trúc 'would rather' có 2 chủ ngữ (S1 muốn S2 làm gì), câu mang sắc thái giả định phi thực tế. Do đó, với mong muốn ở hiện tại hoặc tương lai, động từ của S2 bắt buộc phải lùi một thì về Quá khứ đơn ('allocated'). Nếu mong muốn một việc trong quá khứ xảy ra khác đi, phải lùi về Quá khứ hoàn thành ('had allocated'). Tuyệt đối không giữ ở Hiện tại đơn."
+      "trap": "Thấy V thái (taste) nhưng phía sau đã có sẵn Tính từ (different)",
+      "exampleWrong": "Sunnyside Chocolates taste <u>distinguishing</u> different from all other chocolates.",
+      "exampleRight": "Sunnyside Chocolates taste <u>distinguishably</u> different from all other chocolates.",
+      "note": "Thấy V thái (taste) liền vội chọn Adj là dính bẫy nếu phía sau chỗ trống ĐÃ CÓ sẵn Tính từ (different). Lúc này phải điền Trạng từ (distinguishably) theo cấu trúc V thái + Adv + Adj."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Wish dùng 'would' với chủ ngữ 'I' hoặc 'We' (Lỗi lẫn lộn giữa ý chí chủ quan và sự phàn nàn khách quan)",
-      "exampleWrong": "I wish I <u>would have</u> more professional leadership experience to qualify for the executive vice president <u>position.</u>",
-      "exampleRight": "I wish I <u>had</u> more professional leadership experience to qualify for the executive vice president <u>position. (hoặc: I wish I could obtain...)</u>",
-      "note": "Cấu trúc 'wish + would + V' chỉ dùng khi chủ ngữ của 'wish' KHÁC với chủ ngữ của mệnh đề sau (S1 != S2) nhằm bộc lộ sự bực bội hoặc mong muốn đối tượng khác thay đổi. Bản thân người nói ('I' hoặc 'We') có toàn quyền kiểm soát hành vi của chính mình nên không thể 'phàn nàn' chính mình bằng <code>would</code>. Đối với mong muốn về khả năng bản thân, phải dùng 'could' hoặc lùi về Quá khứ đơn."
+      "trap": "Thấy so/too/very/more/quite liền chọn cố định Adj hoặc Adv mà quên xét động từ phía trước",
+      "exampleWrong": "He works <u>very careful</u>. / She looks <u>very carefully</u>.",
+      "exampleRight": "He works <u>very carefully</u>. / She looks <u>very careful</u>.",
+      "note": "10 trạng từ (so, too, how, more, most, very, as, less, still, quite) chỉ là từ kẹp mức độ. Phải nhìn động từ gốc đứng trước: động từ thường (works) chọn Adv (carefully); V thái (looks) chọn Adj (careful)."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "It is imperative that the lead pharmaceutical researcher <u>_______</u> the anomalous clinical trial data to the supervisory ethics board before publishing the final drug efficacy report.",
+      "difficulty": 1,
+      "prompt": "The school board will debate a ______ educational proposal to change the way that the region’s history is taught.",
       "options": [
-        "submit",
-        "submits",
-        "submitted",
-        "has submitted"
+        "controversy",
+        "controversially",
+        "controversial",
+        "controversies"
       ],
-      "correctAnswer": "submit",
+      "correctAnswer": "controversial",
       "explanation": {
-        "translation": "Điều cấp thiết là nghiên cứu viên dược phẩm trưởng phải trình nộp dữ liệu thử nghiệm lâm sàng bất thường cho hội đồng đạo đức giám sát trước khi công bố báo cáo hiệu quả thuốc cuối cùng.",
-        "keySignal": "Cấu trúc tính từ giả định chỉ tính khẩn cấp: <mark>It is imperative that</mark> kết hợp với chủ ngữ số ít <mark>the lead pharmaceutical researcher</mark>.",
-        "rule": "Thể giả định thức mệnh lệnh (Mandative Subjunctive với tính từ): It is + imperative/essential/crucial + that + S + (should) + V_bare.",
-        "whyCorrect": "Sau cấu trúc 'It is imperative that', động từ trong mệnh đề 'that' phải ở dạng nguyên mẫu không chia (bare infinitive) cho mọi chủ ngữ. Do đó, <span style=\"color: #22c55e; font-weight: bold;\">'submit'</span> là đáp án chính xác duy nhất.",
+        "translation": "Hội đồng nhà trường sẽ tranh luận về một đề xuất giáo dục gây tranh cãi nhằm thay đổi cách giảng dạy lịch sử của khu vực.",
+        "keySignal": "debate a ______ educational proposal",
+        "rule": "Vị trí tính từ: a/an + Adj + Adj + N (tính từ đứng trước để bổ nghĩa cho danh từ chính 'proposal').",
+        "whyCorrect": "Giữa mạo từ 'a' và cụm danh từ 'educational proposal', cần một tính từ bổ nghĩa cho đề xuất ('a controversial proposal' = một đề xuất gây tranh cãi) -> 'controversial'.",
         "distractorBreakdown": {
-          "submits": "Bẫy hòa hợp chủ - vị thông thường: Thí sinh thấy chủ ngữ số ít 'the lead pharmaceutical researcher' nên chọn 'submits', nhưng mệnh đề giả định thức mệnh lệnh không chia đuôi -s/-es.",
-          "submitted": "Bẫy chia thì quá khứ: Mặc dù cấu trúc giả định ở câu điều kiện hay câu ước lùi về quá khứ, nhưng thể giả định thức mệnh lệnh (Mandative Subjunctive) không lùi thì mà cố định ở dạng nguyên mẫu.",
-          "has submitted": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì: Thì Hiện tại hoàn thành không được sử dụng trong mệnh đề giả định sau tính từ 'imperative'."
+          "controversy": "Sai từ loại: danh từ không dùng để bổ nghĩa trực tiếp cho cụm danh từ 'educational proposal' trong cấu trúc này.",
+          "controversially": "Sai từ loại: trạng từ không đứng trước tính từ 'educational' để bổ nghĩa cho danh từ trừ khi bổ nghĩa cho chính tính từ đó (ở đây 'gây tranh cãi' mô tả đề xuất, không mô tả 'mang tính giáo dục').",
+          "controversies": "Sai từ loại và số: danh từ số nhiều không đi sau mạo từ 'a' và không hợp chức năng bổ nghĩa."
         }
-      }
+      },
+      "id": "ex_01"
     },
     {
-      "id": "ex_02",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "The corporate board of directors mandated that all confidential merger dossiers <u>_______</u> under triple-layer encryption prior to the international shareholder assembly.",
+      "prompt": "Mr. Menzei is doubtful that an expansion will truly make the CEO’s annual sales target ______ by the end of the year",
       "options": [
-        "be stored",
-        "are stored",
-        "were stored",
-        "to be stored"
+        "attain",
+        "attainable",
+        "attained",
+        "attainment"
       ],
-      "correctAnswer": "be stored",
+      "correctAnswer": "attainable",
       "explanation": {
-        "translation": "Ban giám đốc công ty đã ra quy định bắt buộc rằng tất cả các hồ sơ sáp nhập mật phải được lưu trữ dưới cơ chế mã hóa ba lớp trước đại hội cổ đông quốc tế.",
-        "keySignal": "Động từ chính chỉ mệnh lệnh pháp quy <mark>mandated that</mark> kết hợp với chủ ngữ chịu tác động <mark>all confidential merger dossiers</mark>.",
-        "rule": "Thể giả định bị động (Passive Mandative Subjunctive): S + mandate/require/order + that + S + (should) + BE + V3/ed.",
-        "whyCorrect": "Vì hồ sơ tài liệu ('dossiers') là đối tượng tiếp nhận hành động (bị động), và mệnh đề đứng sau động từ chỉ mệnh lệnh 'mandated that', động từ to be phải giữ nguyên thể 'be' kết hợp quá khứ phân từ 'stored' (<span style=\"color: #22c55e; font-weight: bold;\">'be stored'</span>).",
+        "translation": "Ông Menzei nghi ngờ rằng việc mở rộng sẽ thực sự giúp mục tiêu doanh số hằng năm của CEO trở nên khả thi trước cuối năm.",
+        "keySignal": "make the CEO’s annual sales target ______ by the end of the year",
+        "rule": "Cấu trúc make + O + Adj: dùng tính từ mô tả trạng thái/tính chất mới của tân ngữ ('make something attainable/possible').",
+        "whyCorrect": "Cấu trúc 'make + O + Adj' đòi hỏi một tính từ mô tả tính chất của 'annual sales target'. Với mốc tương lai 'by the end of the year', chọn tính từ 'attainable' (có thể đạt được / khả thi).",
         "distractorBreakdown": {
-          "are stored": "Bẫy chia thì hiện tại: Mệnh đề Subjunctive không chia to be thành 'are' theo chủ ngữ số nhiều, mà bắt buộc giữ nguyên thể 'be'.",
-          "were stored": "Bẫy hòa hợp thì theo quá khứ: Mệnh đề chính có 'mandated' ở quá khứ khiến thí sinh dễ chọn 'were stored', nhưng Mandative Subjunctive mang tính phi thì (tenseless) nên không phụ thuộc vào thì của động từ chính.",
-          "to be stored": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Sau 'that + S' phải là một mệnh đề hoàn chỉnh với động từ nguyên mẫu không 'to', không dùng dạng to-infinitive."
+          "attain": "Sai từ loại: sau cấu trúc 'make + O', không dùng động từ nguyên mẫu với tân ngữ chỉ vật 'sales target' ở nghĩa bị động/tính chất.",
+          "attained": "Sai nghĩa tính từ: 'attained' mang nghĩa đã đạt được ở hiện tại/quá khứ, trong khi 'by the end of the year' nói về mục tiêu có thể đạt được trong tương lai.",
+          "attainment": "Sai từ loại: danh từ không phù hợp sau 'make + tân ngữ trừu tượng (target)' theo nghĩa tính chất."
         }
-      }
+      },
+      "id": "ex_02"
     },
     {
-      "id": "ex_03",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "The chief compliance officer requested that the external forensic auditor <u>_______</u> proprietary financial statements to third parties without prior executive authorization.",
+      "prompt": "Keeping your customers fully ______ depends on the ability to resolve complaints in a professional manner.",
       "options": [
-        "not disclose",
-        "does not disclose",
-        "did not disclose",
-        "will not disclose"
+        "satisfies",
+        "satisfied",
+        "satisfying",
+        "satisfaction"
       ],
-      "correctAnswer": "not disclose",
+      "correctAnswer": "satisfied",
       "explanation": {
-        "translation": "Giám đốc tuân thủ yêu cầu kiểm toán viên pháp y độc lập không được tiết lộ các báo cáo tài chính độc quyền cho bên thứ ba khi chưa có sự cho phép trước của ban điều hành.",
-        "keySignal": "Động từ <mark>requested that</mark> đi kèm mệnh đề mang ý nghĩa phủ định, cấm đoán.",
-        "rule": "Thể phủ định của Mandative Subjunctive: S + request/demand/urge + that + S + (should) + NOT + V_bare.",
-        "whyCorrect": "Trong thể giả định thức mệnh lệnh, dạng phủ định được tạo thành bằng cách đặt trực tiếp phó từ 'not' trước động từ nguyên mẫu không chia mà không mượn bất kỳ trợ động từ nào. Do đó, <span style=\"color: #22c55e; font-weight: bold;\">'not disclose'</span> là đáp án chuẩn xác.",
+        "translation": "Việc giữ cho khách hàng của bạn hoàn toàn hài lòng phụ thuộc vào khả năng giải quyết khiếu nại một cách chuyên nghiệp.",
+        "keySignal": "Keeping your customers fully ______ depends on",
+        "rule": "Cấu trúc keep + O + Adj & Phân biệt tính từ -ed/-ing: tính từ đuôi -ed chỉ cảm xúc/trạng thái của người ('customers').",
+        "whyCorrect": "Áp dụng cấu trúc 'keep + O + (Adv) + Adj', với tân ngữ chỉ người 'your customers', dùng tính từ đuôi '-ed' để diễn tả cảm xúc của khách hàng -> 'satisfied'.",
         "distractorBreakdown": {
-          "does not disclose": "Bẫy mượn trợ động từ hiện tại: Trong Mandative Subjunctive, tuyệt đối không mượn trợ động từ 'does/do' vì mệnh đề không mang thì trực thuyết.",
-          "did not disclose": "Bẫy mượn trợ động từ quá khứ: Tương tự, không dùng trợ động từ 'did not' trong cấu trúc giả định thức mệnh lệnh.",
-          "will not disclose": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Không sử dụng modal verb 'will' trong mệnh đề Subjunctive."
+          "satisfies": "Sai từ loại: động từ chia thì không dùng sau 'keep + O + trạng từ' để miêu tả trạng thái của tân ngữ.",
+          "satisfying": "Sai nghĩa tính từ: đuôi '-ing' mô tả tính chất gây hài lòng của sự vật/dịch vụ, không dùng chỉ cảm xúc của người ('customers').",
+          "satisfaction": "Sai từ loại: danh từ không đứng sau trạng từ 'fully' trong cấu trúc 'keep + O + Adj'."
         }
-      }
+      },
+      "id": "ex_03"
     },
     {
-      "id": "ex_04",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The recent drop in the value of the dollar has made importing goods from the United States more ____ for us.",
+      "options": [
+        "profitable",
+        "profitability",
+        "profiting",
+        "profit"
+      ],
+      "correctAnswer": "profitable",
+      "explanation": {
+        "translation": "Sự sụt giảm giá trị đồng đô la gần đây đã khiến việc nhập khẩu hàng hóa từ Hoa Kỳ trở nên có lợi nhuận hơn đối với chúng tôi.",
+        "keySignal": "made importing goods ... more ____ for us",
+        "rule": "Cấu trúc make + O + (more) + Adj: dùng tính từ làm bổ ngữ cho tân ngữ ('importing goods...').",
+        "whyCorrect": "Cấu trúc 'make + O + (more) + Adj' với tân ngữ là cụm danh động từ 'importing goods from the United States', cần tính từ đi sau 'more' -> 'profitable' (có lợi nhuận).",
+        "distractorBreakdown": {
+          "profitability": "Sai từ loại: danh từ không đi sau 'more' trong cấu trúc 'make + O + Adj'.",
+          "profiting": "Sai từ loại: V-ing không dùng như tính từ so sánh 'more profiting' cho cấu trúc 'make + O + Adj'.",
+          "profit": "Sai từ loại: danh từ/động từ không đi sau phó từ so sánh 'more' để bổ nghĩa cho cụm 'importing goods'."
+        }
+      },
+      "id": "ex_04"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Because experts ______ a strong allergy season, Chowlan Pharmacy has increased its stock of preventative medicine.",
+      "options": [
+        "predict",
+        "prediction",
+        "are predicted",
+        "predictably"
+      ],
+      "correctAnswer": "predict",
+      "explanation": {
+        "translation": "Bởi vì các chuyên gia dự đoán một mùa dị ứng mạnh, Nhà thuốc Chowlan đã tăng lượng dự trữ thuốc phòng ngừa.",
+        "keySignal": "Because experts ______ a strong allergy season",
+        "rule": "Vị trí động từ chính chia thì: Liên từ (Because) + S (số nhiều) + V (chủ động) + O.",
+        "whyCorrect": "Mệnh đề sau 'Because' có chủ ngữ số nhiều 'experts' và tân ngữ 'a strong allergy season', cần một động từ chính ở thể chủ động -> 'predict'.",
+        "distractorBreakdown": {
+          "prediction": "Sai từ loại: danh từ không thể làm động từ chính cho chủ ngữ 'experts'.",
+          "are predicted": "Sai thể: phía sau có tân ngữ trực tiếp 'a strong allergy season' nên động từ phải chia chủ động, không chia bị động.",
+          "predictably": "Sai từ loại: trạng từ không thể thay thế vị trí động từ chính của mệnh đề sau 'Because'."
+        }
+      },
+      "id": "ex_05"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Dr. Wu provides patiends with exceptional dental care at an ______ price.",
+      "options": [
+        "affords",
+        "affordable",
+        "affordablly",
+        "affordability"
+      ],
+      "correctAnswer": "affordable",
+      "explanation": {
+        "translation": "Bác sĩ Wu cung cấp cho bệnh nhân dịch vụ chăm sóc nha khoa xuất sắc với mức giá phải chăng.",
+        "keySignal": "at an ______ price",
+        "rule": "Vị trí giữa mạo từ (a/an/the) và danh từ cần một tính từ bổ nghĩa: Mạo từ + Adj + Noun.",
+        "whyCorrect": "Chỗ trống nằm giữa mạo từ 'an' và danh từ 'price', cần tính từ 'affordable' (phải chăng, hợp túi tiền).",
+        "distractorBreakdown": {
+          "affords": "Động từ chia ngôi thứ ba số ít, không đứng giữa mạo từ 'an' và danh từ 'price'.",
+          "affordablly": "Trạng từ viết sai chính tả (đúng là affordably), và trạng từ không bổ nghĩa trực tiếp cho danh từ 'price'.",
+          "affordability": "Danh từ (tính hợp lý về giá), không dùng để bổ nghĩa trước danh từ 'price' trong ngữ cảnh này."
+        }
+      },
+      "id": "ex_06"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Applicants for the position of data manager are expected to have at least three years’ ______ experience.",
+      "options": [
+        "supervisors",
+        "supervisory",
+        "supervise",
+        "supervises"
+      ],
+      "correctAnswer": "supervisory",
+      "explanation": {
+        "translation": "Ứng viên cho vị trí quản lý dữ liệu được kỳ vọng có ít nhất ba năm kinh nghiệm giám sát.",
+        "keySignal": "three years’ ______ experience",
+        "rule": "Trước danh từ 'experience' cần một tính từ bổ nghĩa: Possessive/Quantifier + Adj + Noun; đuôi '-ory' thường là dấu hiệu của tính từ.",
+        "whyCorrect": "Chỗ trống đứng trước danh từ 'experience' cần tính từ 'supervisory' (thuộc về giám sát) để tạo cụm 'supervisory experience'.",
+        "distractorBreakdown": {
+          "supervisors": "Danh từ chỉ người số nhiều (các giám sát viên), không ghép tự nhiên làm bổ nghĩa cho 'experience' bằng tính từ 'supervisory'.",
+          "supervise": "Động từ nguyên mẫu, không đứng trước danh từ 'experience' để bổ nghĩa.",
+          "supervises": "Động từ chia ngôi thứ ba số ít, sai từ loại tại vị trí trước danh từ."
+        }
+      },
+      "id": "ex_07"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr. Dornan was supposed to purchase the tickets to the opera, but he thought that they were too _____",
+      "options": [
+        "expense",
+        "expensive",
+        "expensiveness",
+        "expensively"
+      ],
+      "correctAnswer": "expensive",
+      "explanation": {
+        "translation": "Ông Dornan lẽ ra phải mua vé xem nhạc kịch, nhưng ông ấy nghĩ rằng chúng quá đắt.",
+        "keySignal": "they were too _____",
+        "rule": "Sau động từ nối 'be' (were) và trạng từ chỉ mức độ 'too' phải là tính từ: be + too + Adj.",
+        "whyCorrect": "Chỗ trống là bổ ngữ sau động từ 'were' và trạng từ 'too', nên chọn tính từ 'expensive'.",
+        "distractorBreakdown": {
+          "expense": "Danh từ (chi phí), không đứng sau 'were too' để miêu tả tính chất của 'they' (tickets).",
+          "expensiveness": "Danh từ (sự đắt đỏ), sai từ loại sau 'were too'.",
+          "expensively": "Trạng từ, không dùng làm bổ ngữ cho chủ ngữ sau động từ nối 'were'."
+        }
+      },
+      "id": "ex_08"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The initial feedback from early buyers of the Sunbell XC2 mobile phone indicates that they found it ________ to use.",
+      "options": [
+        "conveniences",
+        "conveniently",
+        "convenience",
+        "convenient"
+      ],
+      "correctAnswer": "convenient",
+      "explanation": {
+        "translation": "Phản hồi ban đầu từ những người mua sớm điện thoại di động Sunbell XC2 cho thấy họ thấy nó thuận tiện để sử dụng.",
+        "keySignal": "found it ________ to use",
+        "rule": "Cấu trúc với động từ 'find': find + O (it) + Adj (+ to V), dùng tính từ để đánh giá tính chất của tân ngữ.",
+        "whyCorrect": "Áp dụng cấu trúc 'find + tân ngữ (it) + tính từ', chọn tính từ 'convenient' (thuận tiện).",
+        "distractorBreakdown": {
+          "conveniences": "Danh từ số nhiều, sai cấu trúc 'find + O + Adj'.",
+          "conveniently": "Bẫy chọn trạng từ sau động từ: với động từ 'find', cấu trúc 'find + O + Adj' đòi hỏi tính từ để mô tả tân ngữ 'it' chứ không dùng trạng từ.",
+          "convenience": "Danh từ, không thể đi trực tiếp làm bổ ngữ mô tả tính chất cho 'it' trong cấu trúc 'find it ... to use'."
+        }
+      },
+      "id": "ex_09"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Before work can begin at the construction site, the ________ permit applications must be processed.",
+      "options": [
+        "relevant",
+        "relevantly",
+        "relevance",
+        "relevancies"
+      ],
+      "correctAnswer": "relevant",
+      "explanation": {
+        "translation": "Trước khi công việc có thể bắt đầu tại công trường xây dựng, các đơn xin giấy phép liên quan phải được xử lý.",
+        "keySignal": "the ________ permit applications",
+        "rule": "Mạo từ (the) + Tính từ (Adj) + Danh từ/Cụm danh từ (N).",
+        "whyCorrect": "Giữa mạo từ \"the\" và cụm danh từ \"permit applications\" cần một tính từ bổ nghĩa -> chọn \"relevant\" (có liên quan).",
+        "distractorBreakdown": {
+          "relevantly": "Trạng từ, không dùng để bổ nghĩa trực tiếp cho cụm danh từ \"permit applications\".",
+          "relevance": "Danh từ không đếm được (sự liên quan), ghép vào không phù hợp bằng tính từ chỉ tính chất \"liên quan\".",
+          "relevancies": "Danh từ số nhiều, sai ngữ pháp và nghĩa khi đứng giữa \"the\" và cụm danh từ \"permit applications\"."
+        }
+      },
+      "id": "ex_10"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "A ________ way to support economic growth in Ludlow City is to shop at area businesses.",
+      "options": [
+        "practice",
+        "practicing",
+        "practical",
+        "practically"
+      ],
+      "correctAnswer": "practical",
+      "explanation": {
+        "translation": "Một cách thiết thực để hỗ trợ tăng trưởng kinh tế ở thành phố Ludlow là mua sắm tại các doanh nghiệp địa phương.",
+        "keySignal": "A ________ way to support",
+        "rule": "Mạo từ (A) + Tính từ (Adj) + Danh từ (N).",
+        "whyCorrect": "Đứng giữa mạo từ \"A\" và danh từ đếm được số ít \"way\" cần một tính từ bổ nghĩa về tính chất -> chọn \"practical\" (thiết thực, thực tế).",
+        "distractorBreakdown": {
+          "practice": "Danh từ hoặc động từ, không mang chức năng tính từ mô tả tính chất \"thiết thực/thực tế\" cho \"way\".",
+          "practicing": "Hiện tại phân từ/tính từ mang nghĩa \"đang hành nghề\" (như practicing lawyer), sai nghĩa khi đi với \"way\".",
+          "practically": "Trạng từ, không thể đứng giữa mạo từ \"A\" và danh từ \"way\" để bổ nghĩa trực tiếp cho danh từ."
+        }
+      },
+      "id": "ex_11"
+    },
+    {
       "type": "choice",
       "difficulty": 3,
-      "prompt": "The regional supply chain director would rather our overseas logistics partner <u>_______</u> the consignment via maritime freight last Friday instead of utilizing costly air express transport.",
+      "prompt": "Many restaurants offer fixed-price menus that make the meal less ________ than if each course was ordered separately.",
       "options": [
-        "had dispatched",
-        "dispatched",
-        "dispatches",
-        "would dispatch"
+        "cost",
+        "costs",
+        "costly",
+        "costing"
       ],
-      "correctAnswer": "had dispatched",
+      "correctAnswer": "costly",
       "explanation": {
-        "translation": "Giám đốc chuỗi cung ứng khu vực muốn đối tác hậu cần ở nước ngoài của chúng tôi gửi lô hàng bằng đường biển vào thứ Sáu tuần trước hơn là sử dụng hình thức chuyển phát nhanh đường hàng không tốn kém.",
-        "keySignal": "Cấu trúc <mark>would rather</mark> với 2 chủ ngữ khác nhau (<mark>director</mark> và <mark>partner</mark>) kết hợp trạng từ thời gian quá khứ rõ rệt <mark>last Friday</mark>.",
-        "rule": "Would rather với 2 chủ ngữ giả định sự việc trái ngược quá khứ: S1 + would rather + (that) + S2 + HAD + V3/ed.",
-        "whyCorrect": "Hành động gửi hàng bằng máy bay đã diễn ra vào thứ Sáu tuần trước ('last Friday'). Để bày tỏ mong muốn một sự việc trong quá khứ diễn ra khác đi (tiếc nuối quá khứ), mệnh đề sau 'would rather' bắt buộc phải chia ở thì Quá khứ hoàn thành (<span style=\"color: #22c55e; font-weight: bold;\">'had dispatched'</span>).",
+        "translation": "Nhiều nhà hàng cung cấp thực đơn giá cố định giúp bữa ăn ít tốn kém hơn so với việc gọi riêng từng món.",
+        "keySignal": "make the meal less ________ than",
+        "rule": "Cấu trúc make + Tân ngữ (O) + (less) + Tính từ (Adj). Lưu ý: costly là tính từ đuôi -ly (đắt đỏ).",
+        "whyCorrect": "Cấu trúc \"make + O + Adj\" đòi hỏi một tính từ; \"costly\" tuy có đuôi -ly nhưng là tính từ (đắt đỏ, tốn kém), phù hợp với so sánh kém \"less ... than\".",
         "distractorBreakdown": {
-          "dispatched": "Bẫy lùi thì hiện tại: Thì Quá khứ đơn 'dispatched' chỉ dùng cho giả định mong muốn ở hiện tại hoặc tương lai, mâu thuẫn với mốc thời gian quá khứ 'last Friday'.",
-          "dispatches": "Bẫy thì hiện tại: Cấu trúc Would rather 2 chủ ngữ không bao giờ chia ở thì Hiện tại đơn vì đây là tình huống giả định phi thực tế.",
-          "would dispatch": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Không dùng 'would + V' ngay sau chủ ngữ thứ hai trong mệnh đề Would rather."
+          "cost": "Danh từ hoặc động từ nguyên mẫu, không dùng sau cấu trúc \"make + O + less + Adj\".",
+          "costs": "Danh từ số nhiều hoặc động từ chia thì hiện tại, sai vị trí tính từ sau \"make + O\".",
+          "costing": "Dạng V-ing, không dùng làm tính từ mang nghĩa \"đắt đỏ\" trong cấu trúc \"make the meal less ...\"."
         }
-      }
+      },
+      "id": "ex_12"
     },
     {
-      "id": "ex_05",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Restaurants in Rondale must follow all ________ health guidelines.",
+      "options": [
+        "local",
+        "locals",
+        "locally",
+        "localize"
+      ],
+      "correctAnswer": "local",
+      "explanation": {
+        "translation": "Các nhà hàng ở Rondale phải tuân thủ tất cả các hướng dẫn y tế của địa phương.",
+        "keySignal": "all ________ health guidelines",
+        "rule": "Từ hạn định (all) + Tính từ (Adj) + Cụm danh từ (N).",
+        "whyCorrect": "Trước cụm danh từ \"health guidelines\" và sau \"all\" cần một tính từ để bổ nghĩa -> chọn \"local\" (thuộc địa phương).",
+        "distractorBreakdown": {
+          "locals": "Danh từ số nhiều (người dân địa phương), không dùng làm bổ ngữ đứng trước cụm danh từ \"health guidelines\".",
+          "locally": "Trạng từ, không đứng trước để bổ nghĩa trực tiếp cho danh từ \"health guidelines\".",
+          "localize": "Động từ nguyên mẫu (địa phương hóa), sai vị trí từ loại giữa \"all\" và cụm danh từ."
+        }
+      },
+      "id": "ex_13"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The computing power of the new laptop is ________ to any desktop computer in the same price range.",
+      "options": [
+        "compare",
+        "comparing",
+        "comparison",
+        "comparable"
+      ],
+      "correctAnswer": "comparable",
+      "explanation": {
+        "translation": "Sức mạnh tính toán của chiếc máy tính xách tay mới này tương đương với bất kỳ máy tính để bàn nào trong cùng tầm giá.",
+        "keySignal": "is ________ to any desktop computer",
+        "rule": "Động từ to be (is) + Tính từ (Adj) + to: comparable to (tương đương với).",
+        "whyCorrect": "Sau động từ to be \"is\" cần tính từ miêu tả chủ ngữ \"the computing power\", kết hợp cụm \"comparable to\" (tương đương với).",
+        "distractorBreakdown": {
+          "compare": "Động từ nguyên mẫu, không đứng sau động từ \"is\" để miêu tả tính chất chủ ngữ.",
+          "comparing": "Hiện tại phân từ/danh động từ, không phù hợp nghĩa bị động/tính chất với giới từ \"to\" (comparable to).",
+          "comparison": "Danh từ (sự so sánh), sai ngữ nghĩa khi đặt sau \"The computing power ... is ...\" (năng lực tính toán không thể là \"sự so sánh\")."
+        }
+      },
+      "id": "ex_14"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "It has become increasing evident that the role of universities is changing, so they should be more ________ to the needs and desires of students with disabilities.",
+      "options": [
+        "attentively",
+        "attentive",
+        "attention",
+        "attend"
+      ],
+      "correctAnswer": "attentive",
+      "explanation": {
+        "translation": "Ngày càng rõ ràng rằng vai trò của các trường đại học đang thay đổi, vì vậy họ nên quan tâm nhiều hơn đến nhu cầu và mong muốn của sinh viên khuyết tật.",
+        "keySignal": "should be more ________ to the needs",
+        "rule": "Be + more + Tính từ (Adj) + to: attentive to (quan tâm, chú ý đến).",
+        "whyCorrect": "Sau \"should be more\" cần một tính từ để miêu tả tính chất của \"they\" (universities) -> chọn \"attentive\" (cụm \"be attentive to\": quan tâm đến).",
+        "distractorBreakdown": {
+          "attentively": "Trạng từ, không dùng làm bổ ngữ sau động từ liên kết \"be\" (should be more ...).",
+          "attention": "Danh từ không đếm được, không kết hợp với \"more\" sau động từ to be để chỉ tính chất chủ ngữ.",
+          "attend": "Động từ nguyên mẫu, không thể đứng sau \"be more\"."
+        }
+      },
+      "id": "ex_15"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The Ferrara Museum plans to exhibit a collection of Lucia Almeida’s most ________ sculptures.",
+      "options": [
+        "innovative",
+        "innovation",
+        "innovatively",
+        "innovate"
+      ],
+      "correctAnswer": "innovative",
+      "explanation": {
+        "translation": "Bảo tàng Ferrara dự định trưng bày bộ sưu tập những tác phẩm điêu khắc sáng tạo nhất của Lucia Almeida.",
+        "keySignal": "Lucia Almeida’s most ________ sculptures",
+        "rule": "Sở hữu cách + most + Tính từ (Adj) + Danh từ (N).",
+        "whyCorrect": "Trước danh từ \"sculptures\" và sau \"most\" cần một tính từ -> chọn \"innovative\" (mang tính đổi mới, sáng tạo).",
+        "distractorBreakdown": {
+          "innovation": "Danh từ (sự đổi mới), không đứng sau \"most\" để bổ nghĩa cho danh từ \"sculptures\".",
+          "innovatively": "Trạng từ, không thể đứng trước bổ nghĩa trực tiếp cho danh từ \"sculptures\".",
+          "innovate": "Động từ nguyên mẫu, sai vị trí từ loại trong cụm danh từ."
+        }
+      },
+      "id": "ex_16"
+    },
+    {
       "type": "choice",
       "difficulty": 2,
-      "prompt": "Several departmental team leaders wish that the senior executive board <u>_______</u> altering established operational workflows without offering adequate advance notice.",
+      "prompt": "The Ford Group’s proposed advertising campaign is by far the most ________ we have seen so far.",
       "options": [
-        "would cease",
-        "will cease",
-        "ceases",
-        "has ceased"
+        "innovate",
+        "innovative",
+        "innovations",
+        "innovatively"
       ],
-      "correctAnswer": "would cease",
+      "correctAnswer": "innovative",
       "explanation": {
-        "translation": "Một số trưởng nhóm phòng ban ước gì ban điều hành cấp cao ngừng thay đổi các quy trình vận hành đã thiết lập mà không thông báo trước thỏa đáng.",
-        "keySignal": "Động từ <mark>wish that</mark> bộc lộ sự phàn nàn (annoyance) về hành động lặp đi lặp lại của một chủ thể khác (<mark>the senior executive board</mark>).",
-        "rule": "Câu ước bộc lộ sự phàn nàn và mong muốn người khác thay đổi hành vi: S1 + wish(es) + that + S2 + WOULD + V_bare (với S1 != S2).",
-        "whyCorrect": "Các trưởng nhóm đang thể hiện sự không hài lòng trước hành vi tự ý thay đổi quy trình của ban điều hành và mong họ chấm dứt thói quen này trong tương lai. Cấu trúc chuẩn xác là 'would + V_bare' (<span style=\"color: #22c55e; font-weight: bold;\">'would cease'</span>).",
+        "translation": "Chiến dịch quảng cáo được đề xuất của Tập đoàn Ford cho đến nay là chiến dịch sáng tạo nhất mà chúng tôi từng thấy.",
+        "keySignal": "campaign is by far the most ________ we have seen",
+        "rule": "S + be + (by far) the most + Tính từ (Adj) (+ mệnh đề quan hệ lược bỏ).",
+        "whyCorrect": "Sau động từ to be \"is\" và cụm so sánh nhất \"the most\" cần một tính từ để miêu tả tính chất của chủ ngữ \"campaign\" (phía sau là mệnh đề quan hệ lược bỏ đại từ \"that\", không có danh từ).",
         "distractorBreakdown": {
-          "will cease": "Bẫy trợ động từ tương lai: Sau 'wish', không bao giờ dùng 'will' vì câu ước thể hiện tính phi thực tế, buộc phải lùi thành 'would'.",
-          "ceases": "Bẫy thì hiện tại đơn: Mệnh đề sau 'wish' không bao giờ chia ở thì Hiện tại đơn.",
-          "has ceased": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Thì Hiện tại hoàn thành không dùng trong mệnh đề sau động từ 'wish'."
+          "innovate": "Động từ nguyên mẫu, không đứng sau \"is by far the most\".",
+          "innovations": "Danh từ số nhiều, không phù hợp làm bổ ngữ cho chủ ngữ số ít \"campaign\" sau \"is\".",
+          "innovatively": "Trạng từ, không dùng làm bổ ngữ miêu tả tính chất cho chủ ngữ sau động từ to be \"is\"."
         }
-      }
+      },
+      "id": "ex_17"
     },
     {
-      "id": "ex_06",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "The hospital administration insisted [A] that every triage physician reviews [B] patient diagnostic charts thoroughly before admitting [C] emergency cases into [D] the intensive care unit.",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "We congratulate all Riverside employees, whose ________ effort has resulted in a 20 percent reduction in waste disposal costs.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "collect",
+        "collective",
+        "collects",
+        "collector"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "collective",
       "explanation": {
-        "translation": "Ban quản lý bệnh viện đã khăng khăng yêu cầu rằng mọi bác sĩ phân loại bệnh nhân phải xem xét kỹ lưỡng bệnh án chẩn đoán trước khi tiếp nhận các ca cấp cứu vào phòng chăm sóc đặc biệt.",
-        "keySignal": "Động từ <mark>insisted that</mark> đòi hỏi thể giả định thức mệnh lệnh, nhưng vị trí [B] lại chia động từ thêm <mark>s</mark> (<mark>reviews</mark>).",
-        "rule": "Mandative Subjunctive với động từ insist: S + insist + that + S + (should) + V_bare.",
-        "whyCorrect": "Vị trí [B] sai vì động từ sau 'insisted that' bắt buộc phải ở dạng nguyên mẫu không chia (bare infinitive) cho mọi ngôi. Phải sửa 'reviews' thành 'review'.",
+        "translation": "Chúng tôi chúc mừng toàn thể nhân viên Riverside, những người có nỗ lực tập thể đã mang lại mức giảm 20% chi phí xử lý chất thải.",
+        "keySignal": "whose ________ effort has resulted",
+        "rule": "Đại từ quan hệ sở hữu (whose) + Tính từ (Adj) + Danh từ (N).",
+        "whyCorrect": "Giữa từ hạn định sở hữu \"whose\" và danh từ \"effort\" cần một tính từ bổ nghĩa -> chọn \"collective\" (tập thể, chung).",
         "distractorBreakdown": {
-          "A (insisted)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chính chia ở thì Quá khứ đơn để thuật lại quyết định/yêu cầu đã ban hành của ban giám đốc bệnh viện.",
-          "C (admitting)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Sau giới từ chỉ thời gian 'before', động từ chuyển thành dạng danh động từ V-ing ('admitting').",
-          "D (into)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chỉ phương hướng chuyển động 'into' kết hợp chuẩn xác với động từ tiếp nhận ('admitting cases into the unit')."
+          "collect": "Động từ nguyên mẫu, không thể đứng giữa \"whose\" và danh từ \"effort\".",
+          "collects": "Động từ chia ngôi thứ ba số ít, sai vị trí trước danh từ \"effort\".",
+          "collector": "Danh từ chỉ người (người sưu tầm), sai nghĩa và không ghép thành cụm tự nhiên với \"effort\"."
         }
-      }
+      },
+      "id": "ex_18"
     },
     {
-      "id": "ex_07",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "Given [A] the strict data privacy regulations, it is essential [B] that the third-party marketing vendor doesn't retain [C] any unencrypted consumer credit profiles on [D] external cloud servers.",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Suto claims that important market trends become ________ with the use of data analysis.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "predict",
+        "prediction",
+        "predictable",
+        "predictably"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "predictable",
       "explanation": {
-        "translation": "Căn cứ vào các quy định nghiêm ngặt về bảo mật dữ liệu, điều thiết yếu là nhà cung cấp dịch vụ tiếp thị bên thứ ba không được lưu giữ bất kỳ hồ sơ tín dụng người tiêu dùng chưa mã hóa nào trên các máy chủ đám mây bên ngoài.",
-        "keySignal": "Cấu trúc tính từ giả định <mark>it is essential that</mark> đi kèm thể phủ định mượn trợ động từ 'doesn't retain' ở vị trí [C].",
-        "rule": "Thể phủ định của Mandative Subjunctive: It is + essential/vital + that + S + NOT + V_bare (tuyệt đối không dùng do/does/did).",
-        "whyCorrect": "Vị trí [C] sai vì mệnh đề Subjunctive không mang thì, do đó không được mượn trợ động từ 'doesn't'. Phải sửa 'doesn't retain' thành 'not retain' (hoặc 'should not retain').",
+        "translation": "Cô Suto khẳng định rằng các xu hướng thị trường quan trọng trở nên có thể dự đoán được nhờ sử dụng phân tích dữ liệu.",
+        "keySignal": "market trends become ________ with",
+        "rule": "Động từ liên kết (become) + Tính từ (Adj).",
+        "whyCorrect": "Sau động từ liên kết \"become\" cần một tính từ để miêu tả tính chất của chủ ngữ \"important market trends\" -> chọn \"predictable\" (có thể dự đoán được).",
         "distractorBreakdown": {
-          "A (Given)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Quá khứ phân từ 'Given' được dùng như một giới từ mang nghĩa 'Căn cứ vào / Xét đến tình huống'.",
-          "B (essential)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Tính từ chuẩn mực đòi hỏi thể giả định diễn đạt tính chất thiết yếu, quan trọng sống còn.",
-          "D (on)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ 'on' đi kèm chuẩn xác với các thiết bị lưu trữ, máy chủ đám mây ('on external cloud servers')."
+          "predict": "Động từ nguyên mẫu, không dùng làm bổ ngữ sau động từ liên kết \"become\".",
+          "prediction": "Danh từ (sự dự đoán), sai ngữ nghĩa vì \"xu hướng thị trường\" mang tính chất \"có thể dự đoán được\" chứ không phải \"trở thành sự dự đoán\".",
+          "predictably": "Trạng từ, không dùng sau động từ liên kết \"become\" để miêu tả tính chất chủ ngữ."
         }
-      }
+      },
+      "id": "ex_19"
     },
     {
-      "id": "ex_08",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "It is high time [A] the municipal public transit commission modernizes [B] the aging commuter railway infrastructure to reduce [C] severe congestion throughout [D] the metropolitan district.",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Even though Smithton Electronics’ second quarter was not ________, the company plan to invest large sums on research.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "profitable",
+        "profiting",
+        "profitability",
+        "profitably"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "profitable",
       "explanation": {
-        "translation": "Đã đến lúc ủy ban giao thông công cộng thành phố phải hiện đại hóa cơ sở hạ tầng đường sắt đô thị đang xuống cấp để giảm thiểu tình trạng ùn tắc nghiêm trọng trên toàn khu vực đô thị.",
-        "keySignal": "Cụm thành ngữ thúc bách <mark>It is high time</mark> ở vị trí [A] kết hợp với động từ chia Hiện tại đơn <mark>modernizes</mark> ở vị trí [B].",
-        "rule": "Cấu trúc It's (high / about) time: It is high time + S + V2/ed (lùi về Quá khứ đơn để nhấn mạnh sự chậm trễ so với kỳ vọng).",
-        "whyCorrect": "Vị trí [B] sai vì sau 'It is high time + S', động từ bắt buộc phải chia ở thì Quá khứ đơn. Phải sửa 'modernizes' thành 'modernized'.",
+        "translation": "Mặc dù quý hai của Smithton Electronics không có lãi, công ty vẫn dự định đầu tư những khoản lớn vào nghiên cứu.",
+        "keySignal": "second quarter was not ________",
+        "rule": "Sau động từ to be (was not) cần tính từ (Adj) làm bổ ngữ mô tả tính chất của chủ ngữ.",
+        "whyCorrect": "profitable là tính từ đứng sau was not để mô tả tình trạng kinh doanh của second quarter.",
         "distractorBreakdown": {
-          "A (high time)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Thành ngữ 'It is high time' được sử dụng chuẩn xác để gia tăng sắc thái cấp bách, thúc giục hơn 'It is time'.",
-          "C (to reduce)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ nguyên mẫu có 'to' đóng vai trò trạng ngữ chỉ mục đích hành động ('nhằm giảm thiểu').",
-          "D (throughout)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ 'throughout' mang nghĩa 'trên khắp / trên toàn bộ khu vực'."
+          "profiting": "Hiện tại phân từ/danh động từ, không diễn đạt tính chất \"có lãi\" của quý kinh doanh tự nhiên như tính từ.",
+          "profitability": "Danh từ (khả năng sinh lời), sai nghĩa khi ghép \"quý 2 không phải là khả năng sinh lời\".",
+          "profitably": "Trạng từ, không dùng làm bổ ngữ sau động từ liên kết was not để mô tả chủ ngữ."
         }
-      }
+      },
+      "id": "ex_20"
     },
     {
-      "id": "ex_09",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "We made a ________ estimate of how many tourists to expect in the coming month.",
+      "options": [
+        "conservative",
+        "conservation",
+        "conservatism",
+        "conservatively"
+      ],
+      "correctAnswer": "conservative",
+      "explanation": {
+        "translation": "Chúng tôi đã đưa ra một ước tính thận trọng về lượng khách du lịch dự kiến trong tháng tới.",
+        "keySignal": "a ________ estimate",
+        "rule": "Cấu trúc cụm danh từ: mạo từ (a/an/the) + Adj + N.",
+        "whyCorrect": "conservative là tính từ (thận trọng, dè dặt) đứng giữa mạo từ a và danh từ estimate.",
+        "distractorBreakdown": {
+          "conservation": "Danh từ (sự bảo tồn), không hợp nghĩa và sai vị trí tính từ bổ nghĩa cho estimate.",
+          "conservatism": "Danh từ (chủ nghĩa bảo thủ), không phù hợp bổ nghĩa cho danh từ estimate.",
+          "conservatively": "Trạng từ, không đứng trực tiếp bổ nghĩa cho danh từ estimate sau mạo từ a."
+        }
+      },
+      "id": "ex_21"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The Merrick Travel Agency organizes tours of national monuments and other ________ sites in the St. Petersburg area.",
+      "options": [
+        "historian",
+        "historic",
+        "historically",
+        "histories"
+      ],
+      "correctAnswer": "historic",
+      "explanation": {
+        "translation": "Công ty Du lịch Merrick tổ chức các tour tham quan tượng đài quốc gia và những di tích lịch sử khác tại khu vực St. Petersburg.",
+        "keySignal": "other ________ sites",
+        "rule": "Sau từ hạn định/tính từ (other) và trước danh từ (sites) cần tính từ (Adj) để mô tả tính chất.",
+        "whyCorrect": "historic là tính từ (mang tính/có giá trị lịch sử) đứng trước danh từ sites.",
+        "distractorBreakdown": {
+          "historian": "Danh từ chỉ người (nhà sử học), không phù hợp bổ nghĩa trước danh từ sites (di tích/địa điểm).",
+          "historically": "Trạng từ, không trực tiếp bổ nghĩa cho danh từ sites sau tính từ other.",
+          "histories": "Danh từ số nhiều, sai từ loại khi đứng trước danh từ sites để mô tả tính chất."
+        }
+      },
+      "id": "ex_22"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Dr. Itaru Matsuda’s studies have proven the ________ effects of the new medication on patients.",
+      "options": [
+        "advantageously",
+        "advantageous",
+        "advantage",
+        "advantages"
+      ],
+      "correctAnswer": "advantageous",
+      "explanation": {
+        "translation": "Các nghiên cứu của Tiến sĩ Itaru Matsuda đã chứng minh những tác dụng có lợi của loại thuốc mới đối với bệnh nhân.",
+        "keySignal": "the ________ effects of",
+        "rule": "Cấu trúc cụm danh từ: the + Adj + N.",
+        "whyCorrect": "advantageous là tính từ (có lợi) đứng giữa mạo từ the và danh từ effects.",
+        "distractorBreakdown": {
+          "advantageously": "Trạng từ, không bổ nghĩa trực tiếp cho danh từ effects sau mạo từ the.",
+          "advantage": "Danh từ số ít, không dùng làm tính từ đứng trước effects ở đây.",
+          "advantages": "Danh từ số nhiều, không đứng trước danh từ effects để bổ nghĩa."
+        }
+      },
+      "id": "ex_23"
+    },
+    {
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "I wish I would participate [A] in the international nanotechnology symposium in Zurich next week, but our research unit cannot secure [B] adequate travel sponsorship due to [C] ongoing institutional budget cuts [D].",
+      "prompt": "The vice president of Chestonville Bank believes that ________ employees is vital to the company’s success.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "empowered",
+        "empower",
+        "empowering",
+        "empowers"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "empowering",
       "explanation": {
-        "translation": "Tôi ước gì mình có thể tham dự hội nghị chuyên đề công nghệ nano quốc tế tại Zurich vào tuần tới, nhưng đơn vị nghiên cứu của chúng tôi không thể đảm bảo đủ tài trợ kinh phí chuyến đi do các đợt cắt giảm ngân sách viện nghiên cứu đang diễn ra.",
-        "keySignal": "Chủ ngữ của mệnh đề chính và mệnh đề ước đều là ngôi thứ nhất <mark>I</mark> (<mark>I wish I would participate</mark> ở vị trí [A]).",
-        "rule": "Quy tắc dùng 'wish': Không bao giờ dùng 'wish + would' khi hai chủ ngữ là cùng một đối tượng (I wish I would -> SAI). Để diễn tả mong muốn về khả năng của bản thân, bắt buộc dùng 'could'.",
-        "whyCorrect": "Vị trí [A] sai nghiêm trọng về tư duy bản ngữ. 'Would' thể hiện sự phàn nàn trước ý chí của người khác, không áp dụng cho bản thân người nói. Phải sửa 'would participate' thành 'could participate'.",
+        "translation": "Phó chủ tịch Ngân hàng Chestonville tin rằng việc trao quyền cho nhân viên là yếu tố sống còn đối với thành công của công ty.",
+        "keySignal": "that ________ employees is vital",
+        "rule": "Mệnh đề sau <code>that</code> có động từ chính chia số ít là <code>is vital</code>, nên cần một cụm Danh động từ (<code>V-ing + O</code>) làm chủ ngữ số ít.",
+        "whyCorrect": "<b>empowering</b> tạo thành cụm danh động từ <code>empowering employees</code> (việc trao quyền cho nhân viên) đóng vai trò chủ ngữ số ít đi với <code>is</code>.",
         "distractorBreakdown": {
-          "B (cannot secure)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ khuyết thiếu 'cannot' diễn tả sự bất khả năng ở hiện tại trong việc xin tài trợ kinh phí.",
-          "C (due to)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ nguyên nhân 'due to' đứng trước một cụm danh từ.",
-          "D (budget cuts)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ ghép chỉ các đợt cắt giảm ngân sách."
+          "empowered": "Nếu dùng tính từ/V-ed tạo thành <i>empowered employees</i> (số nhiều) thì động từ phải là <i>are</i>, mâu thuẫn với <code>is vital</code>.",
+          "empower": "Động từ nguyên mẫu không làm chủ ngữ trực tiếp đứng trước danh từ <i>employees</i> ở đây.",
+          "empowers": "Động từ chia thì hiện tại đơn không phù hợp cấu trúc chủ ngữ của động từ <code>is vital</code>."
         }
-      }
+      },
+      "id": "ex_24"
     },
     {
-      "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "The chief risk officer would rather that our investment enterprise does not acquire [A] substantial stakes in volatile emerging market equities at present [B], given [C] the prevailing macroeconomic instability [D].",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Most analysts agree that all three of the suggested tax measures offer ________ alternatives to the system that is currently in place.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "preferences",
+        "preferring",
+        "preferable",
+        "prefer"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "preferable",
       "explanation": {
-        "translation": "Giám đốc quản trị rủi ro muốn doanh nghiệp đầu tư của chúng tôi hiện tại không mua lượng lớn cổ phần trong các cổ phiếu thị trường mới nổi đầy biến động, xét đến tình trạng bất ổn kinh tế vĩ mô đang phổ biến.",
-        "keySignal": "Cấu trúc <mark>would rather that</mark> với 2 chủ ngữ khác nhau (<mark>chief risk officer</mark> và <mark>enterprise</mark>) đi kèm trạng từ hiện tại <mark>at present</mark> ở vị trí [B].",
-        "rule": "Would rather với 2 chủ ngữ ở hiện tại/tương lai: S1 + would rather (that) + S2 + DID NOT + V_bare (lùi về Quá khứ đơn).",
-        "whyCorrect": "Vị trí [A] sai vì dùng thì Hiện tại đơn 'does not acquire'. Khi muốn người khác làm hoặc không làm gì ở hiện tại/tương lai, cấu trúc Would rather bắt buộc phải lùi một thì về Quá khứ đơn. Phải sửa 'does not acquire' thành 'did not acquire'.",
+        "translation": "Hầu hết các nhà phân tích đồng ý rằng cả ba biện pháp thuế được đề xuất đều mang lại những lựa chọn đáng ưu tiên hơn so với hệ thống hiện hành.",
+        "keySignal": "offer ________ alternatives to",
+        "rule": "Sau ngoại động từ (offer) và trước danh từ tân ngữ (alternatives) là tính từ (Adj) bổ nghĩa cho danh từ đó.",
+        "whyCorrect": "preferable là tính từ (đáng ưu tiên hơn, thích hợp hơn) đứng trước danh từ alternatives và đi kèm giới từ to.",
         "distractorBreakdown": {
-          "B (at present)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Trạng từ chỉ thời gian ở hiện tại ('hiện thời / vào lúc này').",
-          "C (given)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Phân từ đóng vai trò liên từ/giới từ mang nghĩa 'trong bối cảnh / xét thấy'.",
-          "D (macroeconomic instability)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ học thuật chỉ sự bất ổn kinh tế vĩ mô."
+          "preferences": "Danh từ số nhiều, không dùng làm tính từ bổ nghĩa cho danh từ alternatives.",
+          "preferring": "Hiện tại phân từ/danh động từ, sai nghĩa và không tạo cụm tính từ tự nhiên trước alternatives.",
+          "prefer": "Động từ nguyên mẫu, không đứng sau động từ offer để bổ nghĩa cho danh từ alternatives."
         }
-      }
+      },
+      "id": "ex_25"
     },
     {
-      "id": "ex_11",
-      "type": "cloze",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The recently adopted policy restructures the company's debt according to a ________ five-step plan.",
+      "options": [
+        "managing",
+        "manageably",
+        "manages",
+        "manageable"
+      ],
+      "correctAnswer": "manageable",
+      "explanation": {
+        "translation": "Chính sách mới được thông qua gần đây tái cơ cấu khoản nợ của công ty theo một kế hoạch năm bước có thể quản lý được.",
+        "keySignal": "a ________ five-step plan",
+        "rule": "Cấu trúc cụm danh từ: mạo từ (a/an/the) + tính từ (adj) + danh từ ghép/danh từ (N).",
+        "whyCorrect": "Cần một tính từ đứng sau mạo từ 'a' để bổ nghĩa cho cụm danh từ 'five-step plan'. 'manageable' (adj: có thể quản lý/kiểm soát được) hợp cả ngữ pháp lẫn ngữ nghĩa.",
+        "distractorBreakdown": {
+          "managing": "Dạng V-ing/tính từ mang nghĩa chủ động (đang quản lý), không hợp nghĩa với 'kế hoạch có thể kiểm soát/quản lý được'.",
+          "manageably": "Trạng từ (adv), không đứng trước bổ nghĩa trực tiếp cho danh từ 'five-step plan'.",
+          "manages": "Động từ chia ngôi thứ 3 số ít, sai vị trí từ loại sau mạo từ 'a' và trước cụm danh từ."
+        }
+      },
+      "id": "ex_26"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Following the discovery of an unpatched security vulnerability, the chief information security officer insisted that all employee database privileges <u>_______</u> (revoke) immediately until system integrity could be verified.",
-      "options": [],
-      "correctAnswer": "be revoked",
+      "prompt": "The negotiators made a few minor changes to the contract to make the terms ________ to both parties.",
+      "options": [
+        "agreeable",
+        "agreement",
+        "agree",
+        "agreeing"
+      ],
+      "correctAnswer": "agreeable",
       "explanation": {
-        "translation": "Sau khi phát hiện một lỗ hổng bảo mật chưa được vá, giám đốc an toàn thông tin đã khăng khăng yêu cầu rằng tất cả các đặc quyền cơ sở dữ liệu của nhân viên phải được thu hồi ngay lập tức cho đến khi tính toàn vẹn của hệ thống được xác minh.",
-        "keySignal": "Động từ <mark>insisted that</mark> đòi hỏi thể giả định, chủ ngữ <mark>all employee database privileges</mark> là đối tượng bị tác động (bị động).",
-        "rule": "Thể bị động của Mandative Subjunctive: S + insist + that + S + (should) + BE + V3/ed.",
-        "whyCorrect": "Chủ ngữ 'database privileges' (các đặc quyền truy cập) không thể tự thực hiện hành động 'revoke' mà phải được thu hồi (thể bị động). Trong mệnh đề Mandative Subjunctive, trợ động từ to be luôn giữ nguyên mẫu không chia là 'be', theo sau là quá khứ phân từ 'revoked'. Do đó đáp án là <span style=\"color: #22c55e; font-weight: bold;\">'be revoked'</span> (hoặc 'should be revoked').",
+        "translation": "Các nhà đàm phán đã thực hiện một vài thay đổi nhỏ đối với hợp đồng để làm cho các điều khoản trở nên dễ chấp nhận đối với cả hai bên.",
+        "keySignal": "make the terms ________ to both parties",
+        "rule": "Cấu trúc gây khiến/biến đổi trạng thái: make + Tân ngữ (O) + Tính từ (adj) (khiến cái gì trở nên như thế nào).",
+        "whyCorrect": "Theo cấu trúc 'make + O (the terms) + adj', cần một tính từ chỉ tính chất của các điều khoản. 'agreeable' (adj: dễ chịu, có thể chấp nhận được) đi với giới từ 'to' là chuẩn xác.",
         "distractorBreakdown": {
-          "are revoked": "Bẫy thì hiện tại: Mệnh đề Subjunctive không chia to be thành 'are' theo chủ ngữ số nhiều mà cố định là 'be'.",
-          "were revoked": "Bẫy hòa hợp thì: Thấy 'insisted' ở quá khứ nên chọn 'were revoked', nhưng Subjunctive mang tính phi thì (tenseless).",
-          "revoke": "Bẫy thể chủ động: Bỏ qua ý nghĩa bị động của chủ ngữ 'privileges'."
+          "agreement": "Danh từ (sự đồng ý/hợp đồng), không dùng trong cấu trúc 'make the terms + N + to' để miêu tả tính chất của 'terms'.",
+          "agree": "Động từ nguyên mẫu; nếu dùng 'make O + V' thì 'terms' (điều khoản) không thể tự thực hiện hành động 'agree'.",
+          "agreeing": "Dạng V-ing, không dùng để miêu tả tính chất dễ chấp nhận của danh từ chỉ vật 'terms'."
         }
-      }
+      },
+      "id": "ex_27"
     },
     {
-      "id": "ex_12",
-      "type": "cloze",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Providing precision welding to a ________ array of industries, Milestone Metalworks recently celebrated a century of service in Quebec.",
+      "options": [
+        "widely",
+        "widen",
+        "width",
+        "wide"
+      ],
+      "correctAnswer": "wide",
+      "explanation": {
+        "translation": "Cung cấp dịch vụ hàn chính xác cho nhiều ngành công nghiệp đa dạng, Milestone Metalworks gần đây đã kỷ niệm một thế kỷ phục vụ tại Quebec.",
+        "keySignal": "a ________ array of industries",
+        "rule": "Cấu trúc cụm danh từ: mạo từ (a) + Tính từ (adj) + Danh từ (array). Cụm cố định TOEIC: a wide array of (nhiều/đa dạng).",
+        "whyCorrect": "Cần tính từ đứng sau mạo từ 'a' để bổ nghĩa cho danh từ 'array'. 'wide' tạo thành cụm collocation phổ biến 'a wide array of' (một loạt đa dạng).",
+        "distractorBreakdown": {
+          "widely": "Trạng từ, không đứng giữa mạo từ 'a' và danh từ 'array' để bổ nghĩa cho danh từ.",
+          "widen": "Động từ (mở rộng), sai vị trí từ loại trong cụm danh từ 'a ... array'.",
+          "width": "Danh từ (chiều rộng), không hợp nghĩa khi ghép thành danh từ ghép 'width array'."
+        }
+      },
+      "id": "ex_28"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Hasin Fariz turned a study on the ________ effects of sleep into a best-selling book.",
+      "options": [
+        "favorable",
+        "favor",
+        "favors",
+        "favorably"
+      ],
+      "correctAnswer": "favorable",
+      "explanation": {
+        "translation": "Hasin Fariz đã chuyển thể một nghiên cứu về những tác động tích cực của giấc ngủ thành một cuốn sách bán chạy nhất.",
+        "keySignal": "the ________ effects of sleep",
+        "rule": "Mạo từ (the) + Tính từ (adj) + Danh từ (effects).",
+        "whyCorrect": "Giữa mạo từ 'the' và danh từ 'effects' cần một tính từ bổ nghĩa. 'favorable' (adj: thuận lợi, tích cực) là tính từ duy nhất trong 4 lựa chọn.",
+        "distractorBreakdown": {
+          "favor": "Danh từ hoặc động từ, không dùng làm tính từ bổ nghĩa cho 'effects' trong ngữ cảnh này.",
+          "favors": "Danh từ số nhiều hoặc động từ chia số ít, sai từ loại trước danh từ 'effects'.",
+          "favorably": "Trạng từ, không bổ nghĩa trực tiếp cho danh từ 'effects' sau mạo từ 'the'."
+        }
+      },
+      "id": "ex_29"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Chunto Consultancy Service recommended a _______ way of balancing the annual budget.",
+      "options": [
+        "succeed",
+        "success",
+        "successful",
+        "successfully"
+      ],
+      "correctAnswer": "successful",
+      "explanation": {
+        "translation": "Dịch vụ Tư vấn Chunto đã đề xuất một cách thức hiệu quả để cân bằng ngân sách hằng năm.",
+        "keySignal": "a _______ way",
+        "rule": "Cấu trúc cụm danh từ: mạo từ (a/an/the) + tính từ + danh từ.",
+        "whyCorrect": "Giữa mạo từ 'a' và danh từ 'way' cần một tính từ bổ nghĩa -> chọn 'successful'.",
+        "distractorBreakdown": {
+          "succeed": "Động từ nguyên mẫu, không đứng giữa mạo từ 'a' và danh từ 'way'.",
+          "success": "Danh từ, không phù hợp dùng bổ nghĩa trực tiếp cho 'way' trong cụm này.",
+          "successfully": "Trạng từ không dùng để bổ nghĩa trực tiếp cho danh từ 'way'."
+        }
+      },
+      "id": "ex_30"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Although the desk was slightly damaged during assembly, it is still _______",
+      "options": [
+        "function",
+        "functional",
+        "functionally",
+        "functioned"
+      ],
+      "correctAnswer": "functional",
+      "explanation": {
+        "translation": "Mặc dù chiếc bàn bị hư hỏng nhẹ trong quá trình lắp ráp, nó vẫn sử dụng được bình thường.",
+        "keySignal": "it is still _______",
+        "rule": "Sau động từ nối 'be' (is) cần tính từ làm bổ ngữ miêu tả tính chất chủ ngữ.",
+        "whyCorrect": "Sau động từ 'is' (và trạng từ 'still') cần một tính từ miêu tả trạng thái còn hoạt động tốt của chiếc bàn -> chọn 'functional'.",
+        "distractorBreakdown": {
+          "function": "Danh từ hoặc động từ nguyên mẫu, không phù hợp đứng sau 'is still' để miêu tả tính chất cái bàn.",
+          "functionally": "Trạng từ, không dùng làm bổ ngữ đứng sau động từ nối 'be'.",
+          "functioned": "Động từ quá khứ, không ghép sau 'is still' (cái bàn không tự vận hành ở dạng bị động)."
+        }
+      },
+      "id": "ex_31"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The digital advertising campaign has generated _______ interest in the clothing line.",
+      "options": [
+        "substance",
+        "substances",
+        "substantial",
+        "substantially"
+      ],
+      "correctAnswer": "substantial",
+      "explanation": {
+        "translation": "Chiến dịch quảng cáo kỹ thuật số đã tạo ra sự quan tâm đáng kể đối với dòng sản phẩm quần áo.",
+        "keySignal": "generated _______ interest",
+        "rule": "Trước danh từ (interest) cần một tính từ bổ nghĩa (Adj + N).",
+        "whyCorrect": "Trước danh từ không đếm được 'interest' cần tính từ để bổ nghĩa -> chọn 'substantial' (đáng kể).",
+        "distractorBreakdown": {
+          "substance": "Danh từ, không dùng bổ nghĩa trực tiếp cho danh từ không đếm được 'interest' trong ngữ cảnh này.",
+          "substances": "Danh từ số nhiều, sai ngữ pháp khi đứng trước danh từ 'interest'.",
+          "substantially": "Trạng từ không thể bổ nghĩa trực tiếp cho danh từ 'interest'."
+        }
+      },
+      "id": "ex_32"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The _______ Ladoff Building was constructed in 1923 and stood two stories tall.",
+      "options": [
+        "origin",
+        "originated",
+        "originally",
+        "original"
+      ],
+      "correctAnswer": "original",
+      "explanation": {
+        "translation": "Tòa nhà Ladoff ban đầu được xây dựng vào năm 1923 và cao hai tầng.",
+        "keySignal": "The _______ Ladoff Building",
+        "rule": "Mạo từ (The) + Tính từ + Cụm danh từ",
+        "whyCorrect": "Chỗ trống đứng giữa mạo từ 'The' và cụm danh từ 'Ladoff Building', cần một tính từ để bổ nghĩa cho danh từ. 'Original' (ban đầu, nguyên bản) phù hợp cả cấu trúc lẫn ý nghĩa lịch sử của tòa nhà.",
+        "distractorBreakdown": {
+          "origin": "Danh từ (nguồn gốc), không dùng ở đây để bổ nghĩa tính chất cho tên tòa nhà 'Ladoff Building'.",
+          "originated": "Động từ quá khứ/quá khứ phân từ (bắt nguồn từ), không mang nghĩa 'ban đầu/nguyên bản' trước tên tòa nhà.",
+          "originally": "Trạng từ (ban đầu), không đứng trực tiếp bổ nghĩa cho cụm danh từ 'Ladoff Building'."
+        }
+      },
+      "id": "ex_33"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Managers are encouraged to give their staff _______ feedback during the annual performance-review meetings.",
+      "options": [
+        "construction",
+        "constructively",
+        "constructive",
+        "constructing"
+      ],
+      "correctAnswer": "constructive",
+      "explanation": {
+        "translation": "Các quản lý được khuyến khích đưa ra phản hồi mang tính xây dựng cho nhân viên trong các cuộc họp đánh giá hiệu suất hằng năm.",
+        "keySignal": "give their staff _______ feedback",
+        "rule": "Tính từ + Danh từ (Adj đứng trước bổ nghĩa cho N)",
+        "whyCorrect": "Chỗ trống đứng ngay trước danh từ không đếm được 'feedback' (phản hồi), cần một tính từ bổ nghĩa. 'Constructive' (mang tính xây dựng) tạo thành cụm danh từ chuẩn 'constructive feedback'.",
+        "distractorBreakdown": {
+          "construction": "Danh từ (sự xây dựng), không phù hợp để ghép thành cụm danh từ với 'feedback' trong ngữ cảnh đánh giá nhân sự.",
+          "constructively": "Trạng từ (một cách xây dựng), không dùng để bổ nghĩa trực tiếp cho danh từ 'feedback'.",
+          "constructing": "Danh động từ/hiện tại phân từ (đang xây dựng), sai nghĩa khi kết hợp với 'feedback'."
+        }
+      },
+      "id": "ex_34"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "It is crucial that the newly designated trade representative <u>_______</u> (be) fully conversant with multilateral tariff frameworks before participating in the international trade negotiations.",
-      "options": [],
-      "correctAnswer": "be",
+      "prompt": "At the panel discussion, Ms. Yang made a _______ argument for environmentally responsible business practices.",
+      "options": [
+        "convince",
+        "convincing",
+        "convinced",
+        "convincingly"
+      ],
+      "correctAnswer": "convincing",
       "explanation": {
-        "translation": "Điều tối quan trọng là đại diện thương mại mới được chỉ định phải am hiểu tường tận các khuôn khổ thuế quan đa phương trước khi tham gia vào các cuộc đàm phán thương mại quốc tế.",
-        "keySignal": "Cấu trúc tính từ giả định <mark>It is crucial that</mark> kết hợp động từ to be trong ngoặc.",
-        "rule": "Mandative Subjunctive với to be: It is + crucial/vital + that + S + (should) + BE.",
-        "whyCorrect": "Trong thể giả định thức mệnh lệnh, động từ 'to be' cho mọi chủ ngữ (kể cả chủ ngữ số ít như 'the newly designated trade representative') đều cố định ở dạng nguyên thể không chia là <span style=\"color: #22c55e; font-weight: bold;\">'be'</span>.",
+        "translation": "Tại buổi thảo luận chuyên đề, bà Yang đã đưa ra một lập luận thuyết phục cho các hoạt động kinh doanh có trách nhiệm với môi trường.",
+        "keySignal": "made a _______ argument",
+        "rule": "a/an + Tính từ đuôi -ing (chỉ tính chất sự vật) + Danh từ",
+        "whyCorrect": "Giữa mạo từ 'a' và danh từ 'argument' (lập luận) cần một tính từ. Vì 'argument' là vật gây ra tác động 'khiến người khác tin/thuyết phục', ta dùng tính từ đuôi -ing là 'convincing' (có tính thuyết phục).",
         "distractorBreakdown": {
-          "is": "Bẫy hòa hợp chủ - vị: Nhìn thấy chủ ngữ số ít nên vội vàng chia 'is', quên mất tính phi thì của Subjunctive.",
-          "was": "Bẫy chia quá khứ: Thể giả định thức mệnh lệnh không dùng 'was'.",
-          "to be": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Sau 'that + S' không sử dụng dạng nguyên mẫu có 'to'."
+          "convince": "Động từ nguyên mẫu (thuyết phục), không đứng sau mạo từ 'a' để bổ nghĩa cho danh từ 'argument'.",
+          "convinced": "Bẫy tính từ đuôi -ed: 'convinced' mang nghĩa 'cảm thấy bị thuyết phục/tin chắc' (thường dùng cho người), không dùng cho vật 'argument' (lập luận).",
+          "convincingly": "Trạng từ, không thể đứng trực tiếp giữa mạo từ 'a' và danh từ 'argument' để bổ nghĩa cho danh từ."
         }
-      }
+      },
+      "id": "ex_35"
     },
     {
-      "id": "ex_13",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "The senior project coordinator wishes that the outsourced software engineering team <u>_______</u> (complete) the comprehensive penetration testing prior to last Monday's global product deployment.",
-      "options": [],
-      "correctAnswer": "had completed",
+      "prompt": "Ms. Kwon made it absolutely _______ that hiring decisions require her approval.",
+      "options": [
+        "clearing",
+        "clear",
+        "clearly",
+        "cleared"
+      ],
+      "correctAnswer": "clear",
       "explanation": {
-        "translation": "Điều phối viên dự án cấp cao ước gì đội ngũ kỹ sư phần mềm thuê ngoài đã hoàn thành việc kiểm thử xâm nhập toàn diện trước đợt triển khai sản phẩm toàn cầu vào thứ Hai tuần trước.",
-        "keySignal": "Động từ <mark>wishes that</mark> kết hợp cụm trạng từ chỉ mốc thời gian quá khứ xác định 'prior to last Monday's global product deployment'.",
-        "rule": "Câu ước giả định trái ngược với sự thật trong quá khứ: S + wish + (that) + S + HAD + V3/ed.",
-        "whyCorrect": "Sự việc triển khai sản phẩm đã diễn ra vào thứ Hai tuần trước và đội ngũ lập trình đã không hoàn thành kiểm thử trước thời điểm đó. Để bộc lộ sự tiếc nuối về một sự việc không thành trong quá khứ, động từ trong mệnh đề 'wish' bắt buộc phải lùi về Quá khứ hoàn thành: <span style=\"color: #22c55e; font-weight: bold;\">'had completed'</span>.",
+        "translation": "Bà Kwon đã nêu hoàn toàn rõ ràng rằng các quyết định tuyển dụng cần có sự phê duyệt của bà.",
+        "keySignal": "made it absolutely _______ that",
+        "rule": "make + it + (Trạng từ) + Tính từ + that-clause (cấu trúc tân ngữ giả)",
+        "whyCorrect": "Đây là cấu trúc cố định với tân ngữ giả 'it': 'make it + Adj + that + mệnh đề' (làm cho điều gì trở nên rõ ràng). 'Absolutely' là trạng từ chỉ mức độ đứng trước để bổ nghĩa cho tính từ 'clear'.",
         "distractorBreakdown": {
-          "completed": "Bẫy Quá khứ đơn: Nhầm lẫn giữa ước trái ngược hiện tại (Past Simple) và ước trái ngược quá khứ (Past Perfect).",
-          "would complete": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'would + V' chỉ dùng cho mong ước tương lai hoặc phàn nàn thói quen, không dùng cho sự việc đã qua trong quá khứ.",
-          "have completed": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì sau 'wish' không bao giờ dùng thì Hiện tại hoàn thành."
+          "clearing": "Danh động từ/hiện tại phân từ, không dùng làm bổ ngữ tân ngữ trong cấu trúc 'make it clear that'.",
+          "clearly": "Bẫy trạng từ: vì thấy có 'made' (động từ) và 'absolutely' (trạng từ) nên dễ chọn tiếp trạng từ, nhưng cấu trúc chuẩn là 'make + it + (Adv) + Adj + that...' (tính từ bổ nghĩa cho tân ngữ giả 'it').",
+          "cleared": "Quá khứ phân từ (được dọn sạch/được thông qua), không mang nghĩa 'làm rõ rằng' như tính từ 'clear'."
         }
-      }
+      },
+      "id": "ex_36"
     },
     {
-      "id": "ex_14",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "To uphold stringent environmental compliance standards, the chief manufacturing engineer would rather that the chemical processing facility <u>_______</u> (use) biodegradable solvents instead of hazardous petrochemical compounds.",
-      "options": [],
-      "correctAnswer": "used",
+      "prompt": "During negotiations, management appeared _______ to the idea of increasing the staff’s wages.",
+      "options": [
+        "agree",
+        "agreement",
+        "agreeable",
+        "agrees"
+      ],
+      "correctAnswer": "agreeable",
       "explanation": {
-        "translation": "Để tuân thủ các tiêu chuẩn tuân thủ môi trường nghiêm ngặt, kỹ sư trưởng sản xuất muốn cơ sở chế biến hóa chất sử dụng dung môi phân hủy sinh học thay vì các hợp chất hóa dầu độc hại.",
-        "keySignal": "Cấu trúc <mark>would rather that</mark> với 2 chủ ngữ khác nhau (<mark>engineer</mark> và <mark>facility</mark>) diễn tả định hướng, mong muốn ở hiện tại/tương lai.",
-        "rule": "Would rather với 2 chủ ngữ ở hiện tại: S1 + would rather (that) + S2 + V2/ed.",
-        "whyCorrect": "Kỹ sư trưởng mong muốn nhà máy thực hiện việc dùng dung môi sinh học ở thời điểm hiện tại và tương lai. Cấu trúc Would rather với 2 chủ ngữ yêu cầu lùi một thì về Quá khứ đơn, do đó động từ 'use' đổi thành <span style=\"color: #22c55e; font-weight: bold;\">'used'</span>.",
+        "translation": "Trong quá trình đàm phán, ban quản lý tỏ ra tán thành ý tưởng tăng lương cho nhân viên.",
+        "keySignal": "management appeared _______ to the idea",
+        "rule": "Linking verb (appear/seem/look) + Tính từ (agreeable to sth)",
+        "whyCorrect": "Động từ 'appear' ở đây là động từ nối (linking verb, nghĩa là 'có vẻ/tỏ ra'), theo sau cần một tính từ làm bổ ngữ cho chủ ngữ 'management'. Tính từ 'agreeable' đi với giới từ 'to' (agreeable to sth = tán thành/sẵn lòng đồng ý với điều gì).",
         "distractorBreakdown": {
-          "uses": "Bẫy thì hiện tại: Thấy chủ ngữ 'the facility' là số ít nên chia 'uses', nhưng Would rather 2 chủ ngữ không dùng thì Hiện tại đơn.",
-          "had used": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì ngữ cảnh không có mốc thời gian quá khứ để lùi về Quá khứ hoàn thành.",
-          "would use": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Không dùng 'would + V' ngay sau chủ ngữ thứ hai trong mệnh đề Would rather."
+          "agree": "Động từ nguyên mẫu, không đứng trực tiếp sau động từ nối 'appeared' (cấu trúc phải là 'appeared to agree' chứ không phải 'appeared agree').",
+          "agreement": "Danh từ (sự đồng ý/thỏa thuận), không thể đứng sau 'appeared' để miêu tả thái độ của ban quản lý và đi với giới từ 'to'.",
+          "agrees": "Động từ chia ngôi thứ ba số ít, không đứng ngay sau động từ đã chia thì 'appeared'."
         }
-      }
+      },
+      "id": "ex_37"
     },
     {
-      "id": "ex_15",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Considering that current network traffic consistently exceeds server bandwidth allocations, it is about time the IT infrastructure department <u>_______</u> (upgrade) the enterprise cloud architecture.",
-      "options": [],
-      "correctAnswer": "upgraded",
+      "prompt": "The survey data show that interns found the written training materials more _______ than the video.",
+      "options": [
+        "informing",
+        "information",
+        "informatively",
+        "informative"
+      ],
+      "correctAnswer": "informative",
       "explanation": {
-        "translation": "Xét thấy lưu lượng mạng hiện tại liên tục vượt quá phân bổ băng thông máy chủ, đã đến lúc bộ phận cơ sở hạ tầng CNTT phải nâng cấp kiến trúc đám mây của doanh nghiệp.",
-        "keySignal": "Cụm cấu trúc chỉ sự chậm trễ, thúc giục <mark>it is about time</mark> kết hợp chủ ngữ <mark>the IT infrastructure department</mark>.",
-        "rule": "Cấu trúc It is (about / high) time: It is about time + S + V2/ed.",
-        "whyCorrect": "Cấu trúc 'It is about time + S' mang hàm ý việc nâng cấp này lẽ ra đã phải hoàn thành từ trước đó rồi (thúc bách, chậm trễ). Quy tắc ngữ pháp chuẩn mực yêu cầu động từ theo sau chủ ngữ phải chia ở thì Quá khứ đơn, do đó 'upgrade' đổi thành <span style=\"color: #22c55e; font-weight: bold;\">'upgraded'</span>.",
+        "translation": "Dữ liệu khảo sát cho thấy các thực tập sinh nhận thấy tài liệu đào tạo bằng văn bản nhiều thông tin hữu ích hơn video.",
+        "keySignal": "found the written training materials more _______ than",
+        "rule": "Cấu trúc 'find + O + (more) + Adj (+ than ...)': nhận thấy cái gì có tính chất như thế nào.",
+        "whyCorrect": "'informative' là tính từ (cung cấp nhiều thông tin, bổ ích), đúng cấu trúc 'find + tân ngữ + tính từ so sánh hơn (more informative than)'.",
         "distractorBreakdown": {
-          "upgrades": "Bẫy Hiện tại đơn: Thấy 'it is about time' ở hiện tại nên vội chia 'upgrades', bỏ quên quy tắc lùi thì của cấu trúc này.",
-          "upgrade": "Bẫy Mandative Subjunctive: Nhầm lẫn cấu trúc It's time với thể giả định thức mệnh lệnh (vốn dùng V_bare).",
-          "has upgraded": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì: Không dùng Hiện tại hoàn thành trong cấu trúc It's time."
+          "informing": "Hiện tại phân từ / V-ing; không dùng dạng -ing này để miêu tả tính chất 'nhiều thông tin hữu ích' của tài liệu bằng tính từ 'informative'.",
+          "information": "Danh từ không đếm được ('thông tin'); không đứng sau 'more' trong cấu trúc 'find + O + adj' để bổ nghĩa cho 'materials'.",
+          "informatively": "Trạng từ ('một cách nhiều thông tin'); động từ 'find' ở đây đi với tân ngữ và tính từ bổ ngữ (find sth adj), không dùng trạng từ."
         }
-      }
+      },
+      "id": "ex_38"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "In spite of the recent failure of her juice bar franchise, Ms. Diaz remains _______ among investors for her early success with Diaz Café.",
+      "options": [
+        "respectful",
+        "respecting",
+        "respectably",
+        "respected"
+      ],
+      "correctAnswer": "respected",
+      "explanation": {
+        "translation": "Mặc dù thương hiệu quán nước ép của cô mới thất bại gần đây, cô Diaz vẫn được các nhà đầu tư kính trọng nhờ thành công ban đầu với Diaz Café.",
+        "keySignal": "remains _______ among investors for her early success",
+        "rule": "Sau động từ nối 'remain' cần tính từ; phân biệt tính từ '-ed' (chịu tác động: được kính trọng) với '-ful' (thể hiện thái độ: kính cẩn).",
+        "whyCorrect": "'respected' là tính từ dạng quá khứ phân từ mang nghĩa bị động ('được kính trọng/nể trọng'), phù hợp với cụm 'among investors for her early success'.",
+        "distractorBreakdown": {
+          "respectful": "Tính từ mang nghĩa chủ động ('tỏ ra kính trọng, lễ phép với ai đó'); không hợp với bối cảnh cô Diaz được giới đầu tư nể trọng.",
+          "respecting": "V-ing/giới từ ('tôn trọng / liên quan đến'); không diễn tả trạng thái bị động 'được kính trọng'.",
+          "respectably": "Trạng từ ('một cách đáng kính'); động từ nối 'remains' cần tính từ theo sau, không dùng trạng từ."
+        }
+      },
+      "id": "ex_39"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Jeralt, Inc. employees appreciate that telecommuting is _______ and very easy to arrange via an online scheduling system.",
+      "options": [
+        "permit",
+        "permitting",
+        "permission",
+        "permitted"
+      ],
+      "correctAnswer": "permitted",
+      "explanation": {
+        "translation": "Nhân viên của Jeralt, Inc. đánh giá cao việc làm việc từ xa được cho phép và rất dễ sắp xếp thông qua hệ thống đặt lịch trực tuyến.",
+        "keySignal": "telecommuting is _______ and very easy to arrange",
+        "rule": "Cấu trúc bị động / tính từ song song với 'and': 'is + V3/ed (Adj) and Adj'.",
+        "whyCorrect": "'permitted' là quá khứ phân từ/tính từ (được cho phép), hợp ngữ pháp bị động sau 'is' và song song với tính từ 'easy' qua liên từ 'and'.",
+        "distractorBreakdown": {
+          "permit": "Động từ nguyên mẫu hoặc danh từ ('giấy phép'); sau 'telecommuting is' cần tính từ/V3 mang nghĩa 'được cho phép', không phải 'là giấy phép'.",
+          "permitting": "V-ing; 'telecommuting' (việc làm từ xa) là sự việc bị tác động (được cho phép), không tự thực hiện hành động cho phép.",
+          "permission": "Danh từ ('sự cho phép'); sai nghĩa khi ghép 'làm việc từ xa là sự cho phép' và không song song với tính từ 'easy' phía sau 'and'."
+        }
+      },
+      "id": "ex_40"
     }
   ]
 }

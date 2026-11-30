@@ -91,12 +91,12 @@ final class GrammarUnitsProvider
 
 String _$grammarUnitsHash() => r'b56e45e1033b642d605553b12d2cbdf1f7da526c';
 
-/// Targeted single-unit provider for instant loading without waiting for all 36 units.
+/// Targeted single-unit provider for instant loading without waiting for all grammar units.
 
 @ProviderFor(grammarUnit)
 final grammarUnitProvider = GrammarUnitFamily._();
 
-/// Targeted single-unit provider for instant loading without waiting for all 36 units.
+/// Targeted single-unit provider for instant loading without waiting for all grammar units.
 
 final class GrammarUnitProvider
     extends
@@ -106,7 +106,7 @@ final class GrammarUnitProvider
           FutureOr<GrammarUnit?>
         >
     with $FutureModifier<GrammarUnit?>, $FutureProvider<GrammarUnit?> {
-  /// Targeted single-unit provider for instant loading without waiting for all 36 units.
+  /// Targeted single-unit provider for instant loading without waiting for all grammar units.
   GrammarUnitProvider._({
     required GrammarUnitFamily super.from,
     required String super.argument,
@@ -153,7 +153,7 @@ final class GrammarUnitProvider
 
 String _$grammarUnitHash() => r'3864c06788db9b2b7a6a9d5235f3525f922010cb';
 
-/// Targeted single-unit provider for instant loading without waiting for all 36 units.
+/// Targeted single-unit provider for instant loading without waiting for all grammar units.
 
 final class GrammarUnitFamily extends $Family
     with $FunctionalFamilyOverride<FutureOr<GrammarUnit?>, String> {
@@ -166,7 +166,7 @@ final class GrammarUnitFamily extends $Family
         isAutoDispose: false,
       );
 
-  /// Targeted single-unit provider for instant loading without waiting for all 36 units.
+  /// Targeted single-unit provider for instant loading without waiting for all grammar units.
 
   GrammarUnitProvider call(String unitId) =>
       GrammarUnitProvider._(argument: unitId, from: this);

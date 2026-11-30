@@ -1,375 +1,1713 @@
 {
-  "unitId": "unit-04-present-perfect-vs-continuous",
-  "title": "Unit 04: Present Perfect vs. Present Perfect Continuous (Hiện tại hoàn thành vs. Hiện tại hoàn thành tiếp diễn)",
-  "category": "tenses",
+  "unitId": "unit-04-personal-reflexive-pronouns",
+  "title": "Unit 04: Đại từ chỉ ngôi, Sở hữu & Phản thân (Pronouns)",
+  "category": "pronouns",
   "level": 1,
-  "coreConcept": "Tư duy cốt lõi của người bản xứ khi lựa chọn giữa <b>Hiện tại hoàn thành</b> và <b>Hiện tại hoàn thành tiếp diễn</b> nằm ở TRỌNG TÂM Ý ĐỊNH GIAO TIẾP (COMMUNICATIVE FOCUS): Tập trung vào SẢN PHẨM HOÀN TẤT / KẾT QUẢ (Result/Completion) hay TIẾN TRÌNH HÀNH ĐỘNG / DẤU VẾT THỰC TẾ (Activity/Duration/Process)?<br/><br/>1. <b>Hiện tại hoàn thành</b> (<b>Present Perfect</b> &mdash; The 'Result & Quantity' Mindset):<br/>- Tâm trí người nói hướng tới KẾT QUẢ ĐÃ ĐẠT ĐƯỢC hoặc SỐ LƯỢNG TÍCH LŨY tính đến hiện tại.<br/>- Trả lời cho các câu hỏi: 'How much?' (Bao nhiêu?), 'How many?' (Bao nhiêu cái?), 'How many times?' (Bao nhiêu lần?).<br/>- Nhấn mạnh tính trọn vẹn (<i>Completeness</i>): Hành động xem như đã xong, tạo ra một thành quả cụ thể.<br/>- <i>Ví dụ:</i> 'I have painted the living room.' &rarr; Trọng tâm: Căn phòng đã sơn xong, tường đã khô, thành quả có thể sử dụng được ngay.<br/>- <i>Ví dụ:</i> 'She has written five corporate reports today.' &rarr; Nhấn mạnh số lượng 5 bản báo cáo đã hoàn thành.<br/><br/>2. <b>Hiện tại hoàn thành tiếp diễn</b> (<b>Present Perfect Continuous</b> &mdash; The 'Process & Tangible Evidence' Mindset):<br/>- Tâm trí người nói hướng tới TIẾN TRÌNH CỦA HÀNH ĐỘNG (<i>Activity itself</i>) kéo dài liên tục từ quá khứ đến nay, hoặc DẤU VẾT HỆ QUẢ VỪA MỚI XẢY RA ở hiện tại.<br/>- Trả lời cho câu hỏi: 'How long?' (Trong bao lâu? &mdash; Nhấn mạnh tính bền bỉ, liên tục).<br/>- Không quan tâm hành động đã kết thúc hay chưa, chỉ tập trung vào sự tiêu tốn thời gian, công sức hoặc giải thích cho một trạng thái hiện tại (mệt mỏi, người dính bẩn, sân ướt).<br/>- <i>Ví dụ:</i> 'I have been painting the living room.' &rarr; Trọng tâm: Tôi đã dành hàng giờ để sơn phòng; có thể chưa sơn xong, nhưng hành động đó giải thích vì sao quần áo tôi dính đầy sơn và tôi đang kiệt sức.<br/>- <i>Ví dụ:</i> 'The ground is wet because it has been raining all morning.' &rarr; Cơn mưa kéo dài suốt buổi sáng để lại dấu vết mặt đất sũng nước ngay lúc này.<br/><br/>3. <b>Thử nghiệm so sánh trực diện</b> (<b>The Side-by-Side Test</b>):<br/>- 'I have read that financial report.' &rarr; Tôi đã đọc xong cuốn báo cáo đó rồi (Biết hết nội dung, hoàn thành mục tiêu).<br/>- 'I have been reading that financial report.' &rarr; Tôi đã và đang ngồi đọc cuốn báo cáo đó suốt từ nãy đến giờ (Nhấn mạnh hành động đọc tốn thời gian, chưa chắc đã đọc hết).",
-  "formulas": {
-    "presentPerfect": "<b>Khẳng định:</b> <code>S + have/has + V3/ed</code><br/><b>Phủ định:</b> <code>S + have/has + not (haven't/hasn't) + V3/ed</code><br/><b>Nghi vấn:</b> <code>Have/Has + S + V3/ed?</code>",
-    "presentPerfectContinuous": "<b>Khẳng định:</b> <code>S + have/has + been + V-ing</code><br/><b>Phủ định:</b> <code>S + have/has + not (haven't/hasn't) + been + V-ing</code><br/><b>Nghi vấn:</b> <code>Have/Has + S + been + V-ing?</code>"
+  "kind": "lesson",
+  "coreConcept": "<b>1. Vị trí cơ bản trong câu</b><br/>• Cấu trúc: <code>[SUBJECT + VERB + OBJECT]</code> (Chủ ngữ + Động từ + Tân ngữ).<br/><br/><b>2. Phân biệt Tính từ sở hữu và Đại từ sở hữu</b><br/>• <b>Tính từ sở hữu</b> (<code>my, your, his, her, its, our, their</code>) bắt buộc <b>+ NOUN (Danh từ)</b> phía sau.<br/>• <b>Đại từ sở hữu</b> (<code>mine, yours, his, hers, its, ours, theirs</code>) bản chất đã thay thế cho (Tính từ sở hữu + Danh từ), nên đứng một mình và <b>KHÔNG + NOUN</b> phía sau.<br/>• Lưu ý biến đổi hình thức: <code>my</code> → <code>mine</code>; <code>his</code> và <code>its</code> giữ nguyên ở cả hai cột; các từ còn lại thêm đuôi <code>-s</code> (<code>yours, hers, ours, theirs</code>).<br/><br/><b>3. Những đại từ đóng 2 vai trò</b><br/>• <b>YOU</b>: vừa làm <b>Đại từ nhân xưng làm Chủ ngữ</b>, vừa làm <b>Đại từ nhân xưng làm Tân ngữ</b>.<br/>• <b>IT</b>: vừa làm <b>Đại từ nhân xưng làm Chủ ngữ</b>, vừa làm <b>Đại từ nhân xưng làm Tân ngữ</b>.<br/>• <b>HER</b>: vừa làm <b>Đại từ nhân xưng làm Tân ngữ</b>, vừa làm <b>Tính từ sở hữu + NOUN (Danh từ)</b>.<br/>• <b>HIS</b>: vừa làm <b>Tính từ sở hữu + NOUN (Danh từ)</b>, vừa làm <b>Đại từ sở hữu</b> (đứng một mình, không có Noun theo sau).<br/>• <b>ITS</b>: vừa làm <b>Tính từ sở hữu + NOUN (Danh từ)</b>, vừa làm <b>Đại từ sở hữu</b> (đứng một mình, không có Noun theo sau).<br/><br/><b>4. Cách sử dụng Tính từ sở hữu nhấn mạnh sở hữu riêng</b><br/>• <i>Ví dụ:</i> <code>Finally, I can have my own house</code> = <code>Finally, I can have a house of my own</code> (Cuối cùng, tôi đã có được căn nhà của riêng mình).<br/><br/><b>5. Đại từ phản thân (Reflexive Pronouns)</b><br/>• Dùng với giới từ <code>by</code> để diễn đạt nghĩa <b>tự ai đó làm gì</b> (một mình, không cần ai giúp).<br/>• <i>Ví dụ:</i> <code>Mr. John will conduct the training sessions by himself.</code> (Ông John sẽ tự mình tiến hành buổi đào tạo.)",
+  "contrastMatrix": {
+    "left": {
+      "example": "This is <code>my</code> desk. (<code>my</code> + danh từ <code>desk</code>)",
+      "meaning": "Chỉ sự sở hữu, bắt buộc có danh từ theo sau.",
+      "nature": "Đứng trước danh từ (<code>Tính từ sở hữu + Noun</code>)",
+      "subtitle": "my, your, his, her, its, our, their",
+      "title": "Tính từ sở hữu (Possessive Adjectives)"
+    },
+    "right": {
+      "example": "This desk is <code>mine</code>. (đứng một mình, không có <code>desk</code> phía sau)",
+      "meaning": "Thay thế cho (Tính từ sở hữu + Danh từ) để tránh lặp từ.",
+      "nature": "Đứng một mình, KHÔNG có danh từ theo sau",
+      "subtitle": "mine, yours, his, hers, its, ours, theirs",
+      "title": "Đại từ sở hữu (Possessive Pronouns)"
+    }
   },
-  "actionVsStativeVerbs": "<b>QUY TẮC PHÂN BIỆT ĐỘNG TỪ CHỈ TRẠNG THÁI (STATIVE VERBS) VÀ ĐỘNG TỪ HÀNH ĐỘNG LINH HOẠT (FLEXIBLE VERBS):</b><br/><br/>1. <b>Nhóm động từ chỉ trạng thái (Stative Verbs) - TUYỆT ĐỐI KHÔNG CHIA TIẾP DIỄN</b>:<br/>• Bản chất: Diễn tả trạng thái nhận thức, sở hữu, cảm xúc hoặc giác quan vốn không có sự vận động thể chất và không thể kéo dài như một hành vi cơ bắp.<br/>• Danh mục tiêu biểu:<br/>&nbsp;&nbsp;↳ Nhận thức/Tâm trí: know, believe, understand, realize, recognize, remember, doubt, mean.<br/>&nbsp;&nbsp;↳ Sở hữu: have (khi mang nghĩa sở hữu), own, belong to, possess, contain, consist of.<br/>&nbsp;&nbsp;↳ Cảm xúc/Mong muốn: like, love, hate, prefer, wish, care.<br/>&nbsp;&nbsp;↳ Cảm giác/Đặc tính: seem, appear, sound, look (trông có vẻ), fit, suit.<br/>• QUY TẮC BẤT DI BẤT DỊCH: Dù câu có chứa các trạng từ chỉ độ dài liên tục như 'for 10 years', 'since 2015', hay 'all day long', các động từ này BẮT BUỘC PHẢI CHIA HIỆN TẠI HOÀN THÀNH ĐƠN (Present Perfect), CẤM dùng Present Perfect Continuous.<br/>&nbsp;&nbsp;↳ Ví dụ ĐÚNG: 'We have known each other for a decade.' (SAI: 'We have been knowing...').<br/>&nbsp;&nbsp;↳ Ví dụ ĐÚNG: 'This warehouse has belonged to the logistics company since 2010.' (SAI: '...has been belonging...').<br/><br/>2. <b>Nhóm động từ linh hoạt</b> (<b>Flexible Verbs: live, work, study, teach</b>):<br/>• Khi đi kèm 'since' hoặc 'for', 4 động từ này có thể dùng ở cả hai thì mà nghĩa cơ bản gần như tương đương nhau:<br/>&nbsp;&nbsp;↳ 'She has lived in London for five years.' ≈ 'She has been living in London for five years.'<br/>• Sự khác biệt tinh tế trong tư duy bản xứ:<br/>&nbsp;&nbsp;↳ Dùng Present Perfect ('has lived / has worked'): Nhấn mạnh tính lâu dài, ổn định, định cư lâu năm (Permanent situation).<br/>&nbsp;&nbsp;↳ Dùng Present Perfect Continuous ('has been living / has been working'): Nhấn mạnh tính tạm thời, ngắn hạn hoặc đang trải nghiệm tiến trình năng động (Temporary situation / ongoing active period).",
+  "formulas": {
+    "possessiveAdjVsPronoun": "<code>Tính từ sở hữu + Noun</code><br/><code>Đại từ sở hữu = Tính từ sở hữu + Noun (KHÔNG + Noun phía sau)</code>",
+    "possessiveOwn": "<code>Tính từ sở hữu + own + danh từ</code> (của riêng)<br/><code>= a/an/the + danh từ + of + tính từ sở hữu + own</code>",
+    "reflexiveBy": "<code>by + đại từ phản thân</code> (tự ai đó làm gì)"
+  },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Xuất hiện số lượng cụ thể (How much / How many / Số lần) nhưng lại chia thì Hiện tại hoàn thành tiếp diễn",
-      "exampleWrong": "The senior marketing manager has <u>been drafting</u> four press releases so far this afternoon.",
-      "exampleRight": "The senior marketing manager has <u>drafted</u> four press releases so far this afternoon.",
-      "note": "Khi câu nêu rõ số lượng sản phẩm hoàn thành cụ thể (four press releases, 50 pages, three emails, twice), hành động đã được đóng gói thành các đơn vị thành phẩm. Khi đó, BẮT BUỘC dùng Present Perfect. Cấm dùng Continuous vì bạn không thể cùng một lúc 'đang viết dở' 4 bài riêng biệt như một tiến trình đơn lẻ."
+      "trap": "Đặt Danh từ ngay sau Đại từ sở hữu (mine/yours/hers/ours/theirs + Noun)",
+      "exampleWrong": "This desk is <u>hers desk</u>, and that one is <u>mine desk</u>.",
+      "exampleRight": "This desk is <u>hers</u>, and that one is <u>my</u> desk.",
+      "note": "Đại từ sở hữu (mine, yours, hers, ours, theirs) không bao giờ đứng trước danh từ; trước danh từ bắt buộc dùng Tính từ sở hữu."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Dấu vết thực tế hiện tại rõ rệt (Tangible / Physical Evidence) nhưng chia thì Hiện tại hoàn thành đơn làm mất đi tính nguyên nhân của quá trình",
-      "exampleWrong": "Mark is panting heavily and his clothes are dirty because he has <u>repaired</u> the generator all morning.",
-      "exampleRight": "Mark is panting heavily and his clothes are dirty because he has <u>been repairing</u> the generator all morning.",
-      "note": "Khi mệnh đề trước cung cấp bằng chứng thể chất hiển nhiên ở hiện tại (quần áo lấm lem, thở dốc, mắt đỏ hoe, sàn nhà ướt đẫm) để hỏi 'Tại sao lại như vậy?', bản ngữ dùng Present Perfect Continuous để giải thích rằng chính 'tiến trình vận động liên tục vừa diễn ra' là thủ phạm tạo nên hiện trạng đó."
+      "trap": "Nhầm lẫn giữa 'its' (sở hữu) và 'it's' (it is)",
+      "exampleWrong": "<u>It's</u> branch is closed, and <u>its</u> reopening next week.",
+      "exampleRight": "<u>Its</u> branch is closed, and <u>it's</u> reopening next week.",
+      "note": "'Its' (không có dấu nháy) là tính từ sở hữu/đại từ sở hữu; 'It's' là viết tắt của 'It is' hoặc 'It has'."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Động từ kết thúc dứt điểm tức thì (Punctual / Achievement Verbs) bị gượng ép chia thì tiếp diễn",
-      "exampleWrong": "The dispatch team cannot deliver the parcel on time because the driver has <u>been losing</u> the warehouse key.",
-      "exampleRight": "The dispatch team cannot deliver the parcel on time because the driver has <u>lost</u> the warehouse key.",
-      "note": "Các động từ chỉ hành động xảy ra trong tích tắc, mang tính dứt điểm hoàn toàn (lose, find, break, drop, stop, finish, decide, buy) không có độ dài quá trình để kéo dài. Vì vậy, chúng không thể chia ở thì tiếp diễn khi diễn tả sự việc đã xong và để lại hậu quả, bắt buộc phải dùng Present Perfect."
+      "trap": "Dùng đại từ tân ngữ sau 'by' thay cho đại từ phản thân khi mang nghĩa 'tự ai đó'",
+      "exampleWrong": "Ms. Thanh finished the report <u>by her</u>.",
+      "exampleRight": "Ms. Thanh finished the report <u>by herself</u>.",
+      "note": "Nghĩa 'tự mình làm' phải dùng 'by + đại từ phản thân' (himself, herself, themselves...), không dùng đại từ tân ngữ."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Thấy 'for a long time' hoặc 'since' vội vàng chia tiếp diễn cho Động từ chỉ trạng thái (Stative Verbs)",
-      "exampleWrong": "Our corporate legal team has <u>been understanding</u> all clauses of the merger agreement since last week.",
-      "exampleRight": "Our corporate legal team has <u>understood</u> all clauses of the merger agreement since last week.",
-      "note": "Thí sinh thường bị đánh lừa bởi trạng ngữ thời gian kéo dài ('since last week', 'for months') mà quên mất rằng các động từ nhận thức, tri giác và sở hữu (understand, believe, belong, own, have) không bao giờ chấp nhận hình thái tiếp diễn."
+      "trap": "Dùng đại từ chủ ngữ ở vị trí tân ngữ sau động từ hoặc giới từ",
+      "exampleWrong": "The manager asked <u>she</u> to submit the report.",
+      "exampleRight": "The manager asked <u>her</u> to submit the report.",
+      "note": "Theo cấu trúc [SUBJECT + VERB + OBJECT], sau động từ phải dùng đại từ tân ngữ (me, him, her, us, them); lưu ý 'her' vừa làm tân ngữ vừa làm tính từ sở hữu (+ Noun)."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The Pangea Company will send _______ an email confirming receipt of the application.",
+      "options": [
+        "you",
+        "yourself",
+        "yourselves",
+        "your"
+      ],
+      "correctAnswer": "you",
+      "explanation": {
+        "translation": "Công ty Pangea sẽ gửi cho bạn một email xác nhận đã nhận được đơn ứng tuyển.",
+        "keySignal": "send + [O1 chỉ người] + an email [O2 chỉ vật]",
+        "rule": "Động từ <code>send</code> có 2 tân ngữ: <code>send + O (tân ngữ chỉ người) + O (vật)</code>, nên vị trí cần điền là đại từ tân ngữ <b>you</b>.",
+        "whyCorrect": "Cụm <i>an email</i> là tân ngữ trực tiếp phía sau, phía trước cần đại từ tân ngữ chỉ người nhận là <b>you</b> (gửi cho bạn một email).",
+        "distractorBreakdown": {
+          "yourself": "Đại từ phản thân chỉ dùng khi chủ ngữ và tân ngữ là cùng một người (<i>The Pangea Company</i> ≠ <i>you</i>).",
+          "yourselves": "Đại từ phản thân số nhiều, không khớp chủ ngữ câu.",
+          "your": "Tính từ sở hữu phải đi kèm danh từ ngay sau và không thể đứng kẹp giữa <code>send</code> và <code>an email</code>."
+        }
+      },
+      "id": "ex_01"
+    },
+    {
       "type": "choice",
       "difficulty": 1,
-      "prompt": "Our legal department <u>_______</u> three comprehensive employment contracts for the executive board so far this afternoon.",
+      "prompt": "Each year, the relationship between what people eat and the state of _______ health is more fully understood.",
       "options": [
-        "has finalized",
-        "has been finalizing",
-        "is finalizing",
-        "was finalized"
+        "they",
+        "their",
+        "theirs",
+        "them"
       ],
-      "correctAnswer": "has finalized",
+      "correctAnswer": "their",
       "explanation": {
-        "translation": "Phòng pháp chế của chúng tôi đã hoàn tất ba hợp đồng lao động toàn diện cho ban điều hành tính đến thời điểm chiều nay.",
-        "keySignal": "Cụm chỉ số lượng hoàn thành cụ thể <mark>three comprehensive employment contracts</mark> kết hợp với mốc tích lũy <mark>so far this afternoon</mark>.",
-        "rule": "Quy tắc số lượng hoàn tất (Completed Quantity / How many): Khi đề cập đến số lượng sản phẩm, tài liệu hoặc số lần cụ thể đã hoàn thành, bắt buộc dùng thì Hiện tại hoàn thành (Present Perfect), tuyệt đối không dùng thì tiếp diễn.",
-        "whyCorrect": "Hành động hoàn tất đã cho ra thành quả là 3 bản hợp đồng cụ thể tính đến nay, do đó chia <span style=\"color: #22c55e; font-weight: bold;\">'has finalized'</span>.",
+        "translation": "Mỗi năm, mối liên hệ giữa những gì mọi người ăn và tình trạng sức khỏe của họ càng được hiểu rõ hơn.",
+        "keySignal": "what people eat and the state of _______ health",
+        "rule": "Giới từ (of) + Tính từ sở hữu + Danh từ (health); đối chiếu chủ ngữ số nhiều \"people\" -> chọn \"their\".",
+        "whyCorrect": "Trước danh từ \"health\" cần một tính từ sở hữu để bổ nghĩa, tương ứng với danh từ số nhiều \"people\" ở phía trước nên chọn \"their\".",
         "distractorBreakdown": {
-          "optionB (has been finalizing)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> bẫy số lượng: Không dùng Present Perfect Continuous khi có con số thành phẩm cụ thể ('three contracts').",
-          "optionC (is finalizing)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì 'so far this afternoon' biểu thị kết quả tích lũy từ quá khứ đến nay, không dùng Hiện tại tiếp diễn cho hành động tại thời điểm nói.",
-          "optionD (was finalized)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc bị động và sai thì vì chủ ngữ 'Our legal department' là chủ thể thực hiện hành động hoàn tất hợp đồng."
+          "they": "Đại từ nhân xưng chủ ngữ, không thể đứng trước danh từ \"health\" làm bổ nghĩa sở hữu.",
+          "theirs": "Đại từ sở hữu, dùng độc lập thay cho \"tính từ sở hữu + danh từ\", không đứng trước danh từ \"health\".",
+          "them": "Đại từ tân ngữ, không có chức năng bổ nghĩa sở hữu trước danh từ."
         }
-      }
+      },
+      "id": "ex_02"
     },
     {
-      "id": "ex_02",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "The senior research scientist and her lab assistants <u>_______</u> each other's academic credentials since they co-founded the biotech institute.",
-      "options": [
-        "have respected",
-        "have been respecting",
-        "are respecting",
-        "respected"
-      ],
-      "correctAnswer": "have respected",
-      "explanation": {
-        "translation": "Nhà khoa học nghiên cứu cấp cao và các trợ lý phòng thí nghiệm của bà đã luôn tôn trọng năng lực học thuật của nhau kể từ khi họ đồng sáng lập viện công nghệ sinh học.",
-        "keySignal": "Động từ chỉ thái độ/tình cảm <mark>respect</mark> đi kèm mệnh đề thời gian <mark>since they co-founded...</mark>.",
-        "rule": "Stative Verbs (Động từ trạng thái): Các động từ chỉ thái độ, niềm tin và tình cảm như respect, know, trust không dùng ở dạng tiếp diễn. Khi có 'since + mốc quá khứ', bắt buộc chia Hiện tại hoàn thành đơn.",
-        "whyCorrect": "'Respect' ở đây là động từ trạng thái biểu thị sự tôn trọng lâu dài, đi với mốc 'since' nên chia <span style=\"color: #22c55e; font-weight: bold;\">'have respected'</span>. Chủ ngữ số nhiều ('scientist and her assistants') đi với trợ động từ 'have'.",
-        "distractorBreakdown": {
-          "optionB (have been respecting)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp vì 'respect' là stative verb, không chia ở thì Hiện tại hoàn thành tiếp diễn trong ngữ cảnh chuẩn mực.",
-          "optionC (are respecting)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì liên từ 'since' yêu cầu thì hoàn thành để nối quá khứ tới hiện tại, không dùng Hiện tại tiếp diễn.",
-          "optionD (respected)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Quá khứ đơn chỉ diễn tả sự việc đã chấm dứt hoàn toàn, không thể hiện mối quan hệ kéo dài từ khi thành lập tới nay."
-        }
-      }
-    },
-    {
-      "id": "ex_03",
       "type": "choice",
       "difficulty": 1,
-      "prompt": "Production has been temporarily halted because the central hydraulic press <u>_______</u> unexpectedly.",
+      "prompt": "An interview with author Tito Flores about _______ new book will be broadcast tonight.",
       "options": [
-        "has broken down",
-        "has been breaking down",
-        "is broken down",
-        "breaks down"
+        "himself",
+        "him",
+        "his",
+        "he"
       ],
-      "correctAnswer": "has broken down",
+      "correctAnswer": "his",
       "explanation": {
-        "translation": "Hoạt động sản xuất đã tạm thời bị ngưng lại vì máy ép thủy lực trung tâm bất ngờ bị hỏng hóc.",
-        "keySignal": "Cụm động từ tức thời <mark>break down</mark> (hỏng hóc) và trạng từ <mark>unexpectedly</mark> (bất ngờ), dẫn đến hậu quả hiện tại <mark>Production has been temporarily halted</mark>.",
-        "rule": "Punctual Verbs (Động từ tức thời / dứt điểm): Những động từ biểu thị biến cố xảy ra trong tích tắc như break down, stop, lose không có quá trình kéo dài. Khi để lại kết quả ở hiện tại, phải dùng Present Perfect.",
-        "whyCorrect": "Sự cố máy hỏng xảy ra dứt điểm và để lại hậu quả khiến sản xuất bị đình trệ, do đó dùng <span style=\"color: #22c55e; font-weight: bold;\">'has broken down'</span>.",
+        "translation": "Một cuộc phỏng vấn với tác giả Tito Flores về cuốn sách mới của ông ấy sẽ được phát sóng tối nay.",
+        "keySignal": "about _______ new book",
+        "rule": "Giới từ (about) + Tính từ sở hữu + (Tính từ) + Danh từ (new book) -> chọn \"his\" tương ứng với tác giả Tito Flores.",
+        "whyCorrect": "Sau giới từ \"about\" và trước cụm danh từ \"new book\" cần một tính từ sở hữu chỉ quyển sách của tác giả Tito Flores, nên chọn \"his\".",
         "distractorBreakdown": {
-          "optionB (has been breaking down)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> bản chất động từ: 'Break down' xảy ra trong khoảnh khắc, không thể 'đang diễn ra liên tục' trong thì hoàn thành tiếp diễn.",
-          "optionC (is broken down)": "Không tự nhiên trong văn phong mô tả biến cố vừa phát sinh dẫn đến hậu quả; thường dùng nội động từ thể hoàn thành 'has broken down'.",
-          "optionD (breaks down)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì câu diễn tả sự cố vừa xảy ra để lại hậu quả hiện tại, không phải thói quen lặp lại theo chu kỳ."
+          "himself": "Đại từ phản thân, không dùng đứng trước cụm danh từ \"new book\" để chỉ sở hữu.",
+          "him": "Đại từ tân ngữ, không thể đứng trước bổ nghĩa sở hữu cho cụm danh từ \"new book\".",
+          "he": "Đại từ chủ ngữ, không đứng trước danh từ để chỉ quyền sở hữu."
         }
-      }
+      },
+      "id": "ex_03"
     },
     {
-      "id": "ex_04",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "Ms. Henderson looks completely exhausted because she <u>_______</u> client feedback reports non-stop since dawn.",
+      "prompt": "The play’s rehearsal lasted four hours while the play _______ ran for only three hours.",
       "options": [
-        "has been reviewing",
-        "has been reviewed",
-        "is reviewing",
-        "reviews"
+        "themselves",
+        "them",
+        "itself",
+        "it"
       ],
-      "correctAnswer": "has been reviewing",
+      "correctAnswer": "itself",
       "explanation": {
-        "translation": "Cô Henderson trông hoàn toàn kiệt sức vì cô ấy đã xem xét các báo cáo phản hồi của khách hàng không ngừng nghỉ từ lúc rạng sáng.",
-        "keySignal": "Dấu vết hiện trạng thực tế <mark>looks completely exhausted</mark> kết hợp với cụm tiến trình <mark>non-stop since dawn</mark>.",
-        "rule": "Tangible Evidence & Duration: Khi một hành động diễn ra liên tục, tốn nhiều sức lực kéo dài từ quá khứ đến nay ('non-stop since dawn') và giải thích nguyên nhân cho hiện trạng kiệt sức, ta dùng Present Perfect Continuous.",
-        "whyCorrect": "Hành động xem xét báo cáo diễn ra liên tục là nguyên nhân trực tiếp khiến cô Henderson mệt mỏi ở hiện tại. Do đó, <span style=\"color: #22c55e; font-weight: bold;\">'has been reviewing'</span> là phương án chính xác nhất.",
+        "translation": "Buổi tổng duyệt của vở kịch kéo dài bốn tiếng trong khi bản thân vở kịch chỉ diễn ra trong ba tiếng.",
+        "keySignal": "while the play _______ ran for only three hours",
+        "rule": "Danh từ số ít chỉ vật (the play) + Đại từ phản thân nhấn mạnh (itself) đứng ngay sau chủ ngữ để nhấn mạnh \"chính bản thân vở kịch đó\".",
+        "whyCorrect": "Vị trí ngay sau chủ ngữ \"the play\" (danh từ số ít chỉ vật) và trước động từ \"ran\" cần một đại từ phản thân để nhấn mạnh đối lập với buổi tổng duyệt (\"rehearsal\"), nên dùng \"itself\".",
         "distractorBreakdown": {
-          "optionB (has been reviewed)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc bị động: Chủ ngữ 'Ms. Henderson' là người thực hiện hành động xem xét báo cáo.",
-          "optionC (is reviewing)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì cụm 'since dawn' (từ lúc rạng sáng) đòi hỏi thì hoàn thành, không thể dùng Hiện tại tiếp diễn thông thường.",
-          "optionD (reviews)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì Hiện tại đơn chỉ diễn tả sự thật hiển nhiên hoặc thói quen, không giải thích được trạng thái kiệt sức do quá trình làm việc liên tục."
+          "themselves": "Đại từ phản thân số nhiều, không khớp với danh từ số ít \"the play\".",
+          "them": "Đại từ tân ngữ số nhiều, không đứng sau danh từ số ít để nhấn mạnh.",
+          "it": "Đại từ chủ ngữ/tân ngữ thông thường, không dùng đứng ngay sau chủ ngữ \"the play\" để nhấn mạnh."
         }
-      }
+      },
+      "id": "ex_04"
     },
     {
-      "id": "ex_05",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "Over the past three weeks, the talent acquisition committee <u>_______</u> more than two hundred candidate dossiers for the vice-president role.",
+      "prompt": "The manager often leads new employees through the safety procedures _______",
       "options": [
-        "has screened",
-        "has been screening",
-        "is screening",
-        "was screened"
+        "her",
+        "herself",
+        "hers",
+        "she"
       ],
-      "correctAnswer": "has screened",
+      "correctAnswer": "herself",
       "explanation": {
-        "translation": "Trong ba tuần qua, hội đồng tuyển dụng nhân tài đã sàng lọc hơn hai trăm hồ sơ ứng viên cho vị trí phó chủ tịch.",
-        "keySignal": "Cụm số lượng thành phẩm hoàn tất <mark>more than two hundred candidate dossiers</mark> trong khoảng thời gian tích lũy <mark>Over the past three weeks</mark>.",
-        "rule": "Quy tắc hoàn thành số lượng (Result & Completed Count): Khi phát biểu tổng số lượng vật thể/hồ sơ đã xử lý hoàn chỉnh tính đến nay, bắt buộc dùng Present Perfect, cấm dùng thì tiếp diễn.",
-        "whyCorrect": "Hơn 200 hồ sơ đã được sàng lọc hoàn tất, tạo thành kết quả tích lũy rõ ràng. Động từ chia <span style=\"color: #22c55e; font-weight: bold;\">'has screened'</span>.",
+        "translation": "Người quản lý thường tự mình hướng dẫn nhân viên mới qua các quy trình an toàn.",
+        "keySignal": "The manager often leads new employees through the safety procedures _______",
+        "rule": "S (người, số ít) + V + O + Đại từ phản thân (ở cuối câu để nhấn mạnh chủ ngữ tự mình thực hiện hành động).",
+        "whyCorrect": "Mệnh đề đã hoàn chỉnh đầy đủ chủ ngữ, động từ và tân ngữ (\"leads new employees through the safety procedures\"), nên cuối câu cần đại từ phản thân \"herself\" để nhấn mạnh người quản lý tự thực hiện việc này.",
         "distractorBreakdown": {
-          "optionB (has been screening)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> bẫy số lượng: Không dùng Present Perfect Continuous khi tân ngữ chứa con số cụ thể đã hoàn thành ('more than two hundred dossiers').",
-          "optionC (is screening)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì cụm thời gian 'Over the past three weeks' kết nối từ quá khứ đến nay, không dùng thì Hiện tại tiếp diễn.",
-          "optionD (was screened)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc bị động và sai thì; chủ ngữ 'the talent acquisition committee' là chủ thể chủ động sàng lọc."
+          "her": "Tính từ sở hữu hoặc đại từ tân ngữ; câu đã có đủ tân ngữ \"new employees\" và phía sau không có danh từ.",
+          "hers": "Đại từ sở hữu, không dùng để nhấn mạnh chủ ngữ ở cuối câu.",
+          "she": "Đại từ nhân xưng chủ ngữ, không thể đứng ở cuối câu sau cụm động từ."
         }
-      }
+      },
+      "id": "ex_05"
     },
     {
-      "id": "ex_06",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr. Sweeney is most pleased when _______ press releases are published unedited.",
+      "options": [
+        "he",
+        "him",
+        "his",
+        "himself"
+      ],
+      "correctAnswer": "his",
+      "explanation": {
+        "translation": "Ông Sweeney hài lòng nhất khi các thông cáo báo chí của ông được đăng tải nguyên văn không chỉnh sửa.",
+        "keySignal": "when _______ press releases are published",
+        "rule": "Liên từ (when) + Tính từ sở hữu + Cụm danh từ (press releases) làm chủ ngữ -> chọn \"his\" theo chủ ngữ \"Mr. Sweeney\".",
+        "whyCorrect": "Chỗ trống đứng trước cụm danh từ \"press releases\" (các thông cáo báo chí), cần tính từ sở hữu \"his\" tương ứng với \"Mr. Sweeney\".",
+        "distractorBreakdown": {
+          "he": "Đại từ chủ ngữ, không đứng trước cụm danh từ \"press releases\" để chỉ sở hữu.",
+          "him": "Đại từ tân ngữ, không bổ nghĩa sở hữu cho danh từ.",
+          "himself": "Đại từ phản thân, không dùng thay thế cho tính từ sở hữu trước danh từ."
+        }
+      },
+      "id": "ex_06"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Since we had a recent rate change, expect _______ next electricity bill to be slightly lower.",
+      "options": [
+        "you",
+        "your",
+        "yourself",
+        "yours"
+      ],
+      "correctAnswer": "your",
+      "explanation": {
+        "translation": "Vì chúng tôi vừa điều chỉnh mức giá gần đây, hãy kỳ vọng hóa đơn tiền điện tiếp theo của bạn sẽ giảm nhẹ.",
+        "keySignal": "expect _______ next electricity bill",
+        "rule": "Động từ (expect) + Tính từ sở hữu + Cụm danh từ (next electricity bill).",
+        "whyCorrect": "Phía sau chỗ trống là cụm danh từ \"next electricity bill\", nên cần một tính từ sở hữu đứng trước để bổ nghĩa là \"your\".",
+        "distractorBreakdown": {
+          "you": "Đại từ nhân xưng, không bổ nghĩa sở hữu trực tiếp cho cụm danh từ \"next electricity bill\".",
+          "yourself": "Đại từ phản thân, không đứng trước danh từ để chỉ sở hữu.",
+          "yours": "Đại từ sở hữu, phải đứng độc lập và không đi kèm danh từ phía sau."
+        }
+      },
+      "id": "ex_07"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Budrow was promoted after _______ group recorded the highest revenue growth for the year.",
+      "options": [
+        "her",
+        "hers",
+        "herself",
+        "she"
+      ],
+      "correctAnswer": "her",
+      "explanation": {
+        "translation": "Bà Budrow đã được thăng chức sau khi nhóm của bà ghi nhận mức tăng trưởng doanh thu cao nhất trong năm.",
+        "keySignal": "after _______ group recorded",
+        "rule": "Liên từ (after) + Tính từ sở hữu + Danh từ (group) làm chủ ngữ mệnh đề phụ -> chọn \"her\" theo \"Ms. Budrow\".",
+        "whyCorrect": "Trước danh từ \"group\" (đóng vai trò chủ ngữ cho động từ \"recorded\") cần một tính từ sở hữu chỉ nhóm của bà Budrow, nên chọn \"her\".",
+        "distractorBreakdown": {
+          "hers": "Đại từ sở hữu, không đứng trước danh từ \"group\".",
+          "herself": "Đại từ phản thân, không làm định ngữ sở hữu trước danh từ.",
+          "she": "Đại từ chủ ngữ, không kết hợp trực tiếp trước danh từ \"group\"."
+        }
+      },
+      "id": "ex_08"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Use an alternative shipping firm if Greer Freight is unable to expedite delivery of _______ order.",
+      "options": [
+        "you",
+        "yours",
+        "your",
+        "yourself"
+      ],
+      "correctAnswer": "your",
+      "explanation": {
+        "translation": "Hãy sử dụng một đơn vị vận chuyển khác nếu Greer Freight không thể đẩy nhanh việc giao đơn hàng của bạn.",
+        "keySignal": "delivery of _______ order",
+        "rule": "Giới từ (of) + Tính từ sở hữu + Danh từ (order).",
+        "whyCorrect": "Sau giới từ \"of\" và trước danh từ đếm được số ít \"order\" cần một từ hạn định/tính từ sở hữu, nên chọn \"your\".",
+        "distractorBreakdown": {
+          "you": "Đại từ nhân xưng, không đứng trước danh từ đếm được số ít \"order\" để chỉ sở hữu.",
+          "yours": "Đại từ sở hữu, không thể đứng ngay trước danh từ \"order\".",
+          "yourself": "Đại từ phản thân, không dùng làm từ hạn định sở hữu trước danh từ."
+        }
+      },
+      "id": "ex_09"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Since arriving [A] at the regional branch this morning, the marketing coordinator [B] has been drafting [C] four official press releases for the product launch [D].",
+      "prompt": "Of the people who have publicly introduced _______ at the Carpentry Club meetings, about half are commercial contractors.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "their",
+        "their own",
+        "they",
+        "themselves"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "themselves",
       "explanation": {
-        "translation": "Kể từ khi đến chi nhánh khu vực sáng nay, điều phối viên tiếp thị đã soạn thảo bốn thông cáo báo chí chính thức cho buổi ra mắt sản phẩm.",
-        "keySignal": "Cụm từ chỉ số lượng thành phẩm cụ thể <mark>four official press releases</mark>.",
-        "rule": "Bẫy số lượng cụ thể: Khi câu nêu rõ số lượng thành phẩm hoàn tất (How many), bắt buộc dùng Hiện tại hoàn thành đơn (Present Perfect), không dùng thì tiếp diễn.",
-        "whyCorrect": "Phần gạch chân [C] 'has been drafting' sai vì tân ngữ là một con số cụ thể ('four press releases'). Phải sửa thành thì Hiện tại hoàn thành: 'has drafted'.",
+        "translation": "Trong số những người đã công khai tự giới thiệu bản thân tại các buổi họp của Câu lạc bộ Mộc, khoảng một nửa là các nhà thầu thương mại.",
+        "keySignal": "who have publicly introduced _______ at the Carpentry Club meetings",
+        "rule": "Khi chủ ngữ và tân ngữ cùng chỉ một đối tượng (những người tự giới thiệu chính mình), dùng đại từ phản thân làm tân ngữ sau ngoại động từ (introduce + oneself).",
+        "whyCorrect": "Động từ \"introduced\" cần tân ngữ chỉ chính những người đang nói đến (\"the people\" - số nhiều), nên phải dùng đại từ phản thân \"themselves\".",
         "distractorBreakdown": {
-          "A (Since arriving)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giảm mệnh đề trạng ngữ đồng chủ ngữ sau giới từ/liên từ 'since' (since S + arrived -> since arriving).",
-          "B (the marketing coordinator)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ làm chủ ngữ ngôi thứ ba số ít hòa hợp với động từ.",
-          "D (for the product launch)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ 'for' chỉ mục đích của các thông cáo báo chí."
+          "their": "Tính từ sở hữu, bắt buộc phải có danh từ theo sau, nhưng phía sau chỗ trống là giới từ \"at\".",
+          "their own": "Cụm tính từ sở hữu nhấn mạnh, cũng cần danh từ theo sau mới hoàn chỉnh.",
+          "they": "Đại từ chủ ngữ, không thể làm tân ngữ trực tiếp cho động từ \"introduced\"."
         }
-      }
+      },
+      "id": "ex_10"
     },
     {
-      "id": "ex_07",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Chef Daniels impresses customers with _______ sophisticated entrées.",
+      "options": [
+        "his",
+        "him",
+        "himself",
+        "he"
+      ],
+      "correctAnswer": "his",
+      "explanation": {
+        "translation": "Đầu bếp Daniels gây ấn tượng với thực khách bằng các món chính tinh tế của ông ấy.",
+        "keySignal": "with _______ sophisticated entrées",
+        "rule": "Giới từ (with) + Tính từ sở hữu + Cụm danh từ (sophisticated entrées) -> chọn \"his\" theo chủ ngữ \"Chef Daniels\".",
+        "whyCorrect": "Cụm danh từ \"sophisticated entrées\" cần một tính từ sở hữu đứng trước, tương ứng với \"Chef Daniels\" nên chọn \"his\". (Trong đáp án có dạng đại từ nam \"his\" mà không có \"her\", nên xác định ngay \"his\").",
+        "distractorBreakdown": {
+          "him": "Đại từ tân ngữ, không thể đứng trước cụm danh từ \"sophisticated entrées\" để chỉ sở hữu.",
+          "himself": "Đại từ phản thân, không dùng thay cho tính từ sở hữu trước danh từ.",
+          "he": "Đại từ chủ ngữ, không đứng sau giới từ \"with\" và trước danh từ."
+        }
+      },
+      "id": "ex_11"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Please direct all questions about _______ recent order to the customer care center.",
+      "options": [
+        "yours",
+        "your",
+        "yourself",
+        "you"
+      ],
+      "correctAnswer": "your",
+      "explanation": {
+        "translation": "Vui lòng chuyển mọi thắc mắc về đơn hàng gần đây của bạn đến trung tâm chăm sóc khách hàng.",
+        "keySignal": "about _______ recent order",
+        "rule": "Giới từ (about) + Tính từ sở hữu + Cụm danh từ (recent order).",
+        "whyCorrect": "Trước cụm danh từ \"recent order\" cần một tính từ sở hữu để xác định chủ sở hữu của đơn hàng, nên chọn \"your\".",
+        "distractorBreakdown": {
+          "yours": "Đại từ sở hữu, không đứng trước cụm danh từ \"recent order\".",
+          "yourself": "Đại từ phản thân, không bổ nghĩa sở hữu trước danh từ.",
+          "you": "Đại từ nhân xưng, không đứng trực tiếp trước danh từ đếm được số ít \"order\"."
+        }
+      },
+      "id": "ex_12"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Although [A] our compliance officers have been knowing [B] about the updated export regulations [C] for several months, they have not yet held a briefing [D].",
+      "prompt": "Sharik Pharmaceuticals will host a company picnic for _______ employees at Hain Park.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "them",
+        "its",
+        "itself",
+        "themselves"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "its",
       "explanation": {
-        "translation": "Mặc dù các cán bộ tuân thủ của chúng tôi đã biết về các quy định xuất khẩu mới được cập nhật trong nhiều tháng nay, họ vẫn chưa tổ chức một buổi phổ biến nào.",
-        "keySignal": "Động từ trạng thái tri thức <mark>know</mark> đi kèm khoảng thời gian <mark>for several months</mark>.",
-        "rule": "Bẫy Stative Verbs: Động từ chỉ nhận thức 'know' tuyệt đối không chia ở thể tiếp diễn dù có trạng từ chỉ khoảng thời gian kéo dài ('for several months').",
-        "whyCorrect": "Phần gạch chân [B] 'have been knowing' sai ngữ pháp cơ bản. Động từ 'know' chỉ trạng thái nhận thức, bắt buộc phải chia ở Hiện tại hoàn thành: 'have known'.",
+        "translation": "Công ty Dược phẩm Sharik sẽ tổ chức một buổi dã ngoại công ty cho nhân viên của mình tại Công viên Hain.",
+        "keySignal": "Sharik Pharmaceuticals will host ... for _______ employees",
+        "rule": "Tên công ty/tổ chức (kể cả có đuôi -s như Sharik Pharmaceuticals) luôn được tính là danh từ số ít -> dùng tính từ sở hữu \"its\" trước danh từ \"employees\".",
+        "whyCorrect": "Trước danh từ \"employees\" cần một tính từ sở hữu thay cho tên công ty \"Sharik Pharmaceuticals\". Dù có đuôi -s nhưng đây là một tổ chức (số ít), nên phải dùng \"its\".",
         "distractorBreakdown": {
-          "A (Although)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Liên từ chỉ sự nhượng bộ nối hai mệnh đề.",
-          "C (about the updated export regulations)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ bổ nghĩa cho động từ 'know', trong đó 'updated' là phân từ đóng vai trò tính từ.",
-          "D (held a briefing)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Kết hợp đúng với 'have not yet' tạo thành thì Hiện tại hoàn thành mang nghĩa phủ định (hold - held - held)."
+          "them": "Đại từ tân ngữ số nhiều, không đứng trước danh từ \"employees\" để chỉ sở hữu và cũng sai số ít.",
+          "itself": "Đại từ phản thân, không bổ nghĩa sở hữu trước danh từ \"employees\".",
+          "themselves": "Đại từ phản thân số nhiều, sai cả chức năng từ loại lẫn số (tên công ty là số ít)."
         }
-      }
+      },
+      "id": "ex_13"
     },
     {
-      "id": "ex_08",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr. Pierce requested that all employees meet in _______ office at noon.",
+      "options": [
+        "himself",
+        "his",
+        "him",
+        "he"
+      ],
+      "correctAnswer": "his",
+      "explanation": {
+        "translation": "Ông Pierce yêu cầu tất cả nhân viên họp tại văn phòng của ông ấy vào buổi trưa.",
+        "keySignal": "meet in _______ office at noon",
+        "rule": "Giới từ (in) + Tính từ sở hữu + Danh từ (office) -> chọn \"his\" theo chủ ngữ \"Mr. Pierce\".",
+        "whyCorrect": "Sau giới từ \"in\" và trước danh từ đếm được số ít \"office\" cần tính từ sở hữu \"his\" để chỉ văn phòng của ông Pierce.",
+        "distractorBreakdown": {
+          "himself": "Đại từ phản thân, không đứng trước danh từ \"office\" để chỉ sở hữu.",
+          "him": "Đại từ tân ngữ, không bổ nghĩa sở hữu trước danh từ.",
+          "he": "Đại từ chủ ngữ, không đứng sau giới từ \"in\" và trước danh từ."
+        }
+      },
+      "id": "ex_14"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Chu will explain how the factory workers can protect _______ equipment from damage.",
+      "options": [
+        "theirs",
+        "them",
+        "themselves",
+        "their"
+      ],
+      "correctAnswer": "their",
+      "explanation": {
+        "translation": "Bà Chu sẽ giải thích cách các công nhân nhà máy có thể bảo vệ thiết bị của họ khỏi hư hỏng.",
+        "keySignal": "the factory workers can protect _______ equipment",
+        "rule": "Động từ (protect) + Tính từ sở hữu + Danh từ (equipment); đối chiếu chủ ngữ số nhiều \"the factory workers\" -> chọn \"their\".",
+        "whyCorrect": "Trước danh từ \"equipment\" cần một tính từ sở hữu thay cho chủ ngữ số nhiều \"the factory workers\", nên chọn \"their\".",
+        "distractorBreakdown": {
+          "theirs": "Đại từ sở hữu, không đứng trước danh từ \"equipment\".",
+          "them": "Đại từ tân ngữ, không làm định ngữ sở hữu trước danh từ.",
+          "themselves": "Đại từ phản thân, không đứng trước danh từ để chỉ quyền sở hữu."
+        }
+      },
+      "id": "ex_15"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "For questions about your hotel reservation, please telephone _______ booking department at 555-0109.",
+      "options": [
+        "we",
+        "us",
+        "our",
+        "ourselves"
+      ],
+      "correctAnswer": "our",
+      "explanation": {
+        "translation": "Đối với các thắc mắc về việc đặt phòng khách sạn của bạn, vui lòng gọi cho bộ phận đặt phòng của chúng tôi theo số 555-0109.",
+        "keySignal": "telephone _______ booking department",
+        "rule": "Động từ (telephone) + Tính từ sở hữu + Cụm danh từ (booking department).",
+        "whyCorrect": "Chỗ trống nằm ngay trước cụm danh từ \"booking department\" (tân ngữ của động từ \"telephone\"), nên cần tính từ sở hữu \"our\". Tránh nhầm chọn tân ngữ \"us\" vì phía sau còn danh từ chính.",
+        "distractorBreakdown": {
+          "we": "Đại từ chủ ngữ, không đứng trước cụm danh từ \"booking department\".",
+          "us": "Đại từ tân ngữ, không thể bổ nghĩa sở hữu trước danh từ (bẫy vì đứng sau động từ \"telephone\").",
+          "ourselves": "Đại từ phản thân, không có danh từ theo sau dạng sở hữu."
+        }
+      },
+      "id": "ex_16"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Monday will be the best day for _______ to clean the carpet in the lobby.",
+      "options": [
+        "we",
+        "us",
+        "ours",
+        "ourselves"
+      ],
+      "correctAnswer": "us",
+      "explanation": {
+        "translation": "Thứ Hai sẽ là ngày thích hợp nhất để chúng ta giặt tấm thảm ở sảnh.",
+        "keySignal": "the best day for _______ to clean the carpet",
+        "rule": "Cấu trúc chủ ngữ giả/tính từ + danh từ + for + O (đại từ tân ngữ) + to V: sau giới từ \"for\" bắt buộc dùng đại từ tân ngữ \"us\".",
+        "whyCorrect": "Theo cấu trúc \"for + tân ngữ + to V\" (chỉ đối tượng thực hiện hành động \"to clean\"), ngay sau giới từ \"for\" phải dùng đại từ tân ngữ là \"us\".",
+        "distractorBreakdown": {
+          "we": "Đại từ chủ ngữ, không đứng sau giới từ \"for\".",
+          "ours": "Đại từ sở hữu (mang nghĩa cái của chúng tôi), không phù hợp nghĩa chỉ người thực hiện hành động sau \"for ... to V\".",
+          "ourselves": "Đại từ phản thân không dùng làm chủ ngữ logic trong cấu trúc \"for + O + to V\" khi câu không có chủ ngữ đồng quy chiếu \"we\"."
+        }
+      },
+      "id": "ex_17"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The new security camera adjusts _______ in such a way that it can record quality video at night.",
+      "options": [
+        "himself",
+        "oneself",
+        "itself",
+        "herself"
+      ],
+      "correctAnswer": "itself",
+      "explanation": {
+        "translation": "Camera an ninh mới tự điều chỉnh theo cách giúp nó có thể ghi lại video chất lượng vào ban đêm.",
+        "keySignal": "Chủ ngữ chỉ vật số ít \"The new security camera\" + ngoại động từ \"adjusts\"",
+        "rule": "Chủ ngữ và tân ngữ chỉ cùng một vật số ít -> dùng đại từ phản thân \"itself\".",
+        "whyCorrect": "Chủ ngữ là danh từ chỉ vật số ít \"The new security camera\" và hành động tác động ngược lại chính nó nên dùng \"itself\".",
+        "distractorBreakdown": {
+          "himself": "Đại từ phản thân chỉ nam giới số ít, không hợp với danh từ chỉ vật \"camera\".",
+          "oneself": "Đại từ phản thân chung đi với chủ ngữ \"one\", không dùng cho vật cụ thể.",
+          "herself": "Đại từ phản thân chỉ nữ giới số ít, không hợp với \"camera\"."
+        }
+      },
+      "id": "ex_18"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "As the IT office was already closed, Ms. Seo had to make the repairs to the copy machine _______.",
+      "options": [
+        "she",
+        "herself",
+        "hers",
+        "her"
+      ],
+      "correctAnswer": "herself",
+      "explanation": {
+        "translation": "Vì văn phòng CNTT đã đóng cửa, cô Seo đã phải tự mình sửa chữa máy photocopy.",
+        "keySignal": "Chủ ngữ \"Ms. Seo\" + mệnh đề đã đủ S-V-O kết thúc bằng chỗ trống",
+        "rule": "Đại từ phản thân đặt cuối câu để nhấn mạnh chủ ngữ tự mình thực hiện hành động.",
+        "whyCorrect": "Mệnh đề đã có đủ chủ ngữ và tân ngữ (\"the repairs\"), cần đại từ phản thân \"herself\" ứng với \"Ms. Seo\" để nhấn mạnh \"tự cô ấy làm\".",
+        "distractorBreakdown": {
+          "she": "Đại từ nhân xưng làm chủ ngữ, không đứng ở cuối câu sau tân ngữ.",
+          "hers": "Đại từ sở hữu (cái của cô ấy), sai chức năng ngữ pháp và nghĩa.",
+          "her": "Tân ngữ hoặc tính từ sở hữu, không dùng để nhấn mạnh ở cuối mệnh đề đã đủ tân ngữ."
+        }
+      },
+      "id": "ex_19"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Should the alarm fail to turn off when the authorization code is entered, contact _______ immediately.",
+      "options": [
+        "us",
+        "our",
+        "ours",
+        "ourselves"
+      ],
+      "correctAnswer": "us",
+      "explanation": {
+        "translation": "Nếu chuông báo động không tắt khi mã ủy quyền được nhập vào, hãy liên hệ với chúng tôi ngay lập tức.",
+        "keySignal": "Động từ câu mệnh lệnh \"contact\" + chỗ trống ở vị trí tân ngữ",
+        "rule": "Sau ngoại động từ cần đại từ tân ngữ khi đối tượng tác động khác với chủ ngữ.",
+        "whyCorrect": "\"contact\" là ngoại động từ cần một tân ngữ trực tiếp đứng sau, nên chọn đại từ tân ngữ \"us\" (liên hệ với chúng tôi).",
+        "distractorBreakdown": {
+          "our": "Tính từ sở hữu, bắt buộc phải có danh từ theo sau.",
+          "ours": "Đại từ sở hữu mang nghĩa \"cái của chúng tôi\", không hợp nghĩa sau \"contact\".",
+          "ourselves": "Đại từ phản thân không dùng vì chủ ngữ ngầm của câu mệnh lệnh là \"you\" (người nghe), khác đối tượng với \"chúng tôi\"."
+        }
+      },
+      "id": "ex_20"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Since they are without direct supervision, field managers are expected to be able to find solutions to simple problems by _______.",
+      "options": [
+        "them",
+        "they",
+        "themselves",
+        "their"
+      ],
+      "correctAnswer": "themselves",
+      "explanation": {
+        "translation": "Vì không có sự giám sát trực tiếp, các quản lý hiện trường được kỳ vọng có thể tự mình tìm ra giải pháp cho các vấn đề đơn giản.",
+        "keySignal": "Cụm \"by _______\" + chủ ngữ số nhiều \"field managers\"",
+        "rule": "Cấu trúc cố định: by + đại từ phản thân = tự mình làm (không có sự trợ giúp).",
+        "whyCorrect": "Chủ ngữ \"field managers\" là danh từ số nhiều nên đi với cụm \"by themselves\" mang nghĩa tự thân giải quyết.",
+        "distractorBreakdown": {
+          "them": "Đại từ tân ngữ, khi đi với \"by\" không tạo thành nghĩa \"tự mình làm\".",
+          "they": "Đại từ chủ ngữ, không đứng sau giới từ \"by\".",
+          "their": "Tính từ sở hữu, luôn cần danh từ theo sau."
+        }
+      },
+      "id": "ex_21"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Ms. Sign asked volunteers to help _______ with the employee fitness program.",
+      "options": [
+        "she",
+        "her",
+        "hers",
+        "herself"
+      ],
+      "correctAnswer": "her",
+      "explanation": {
+        "translation": "Bà Sign đã nhờ các tình nguyện viên giúp bà thực hiện chương trình rèn luyện sức khỏe cho nhân viên.",
+        "keySignal": "Động từ \"help\" (chủ thể là \"volunteers\") + đối tượng được giúp là \"Ms. Sign\"",
+        "rule": "Chủ thể thực hiện hành động và đối tượng nhận hành động khác nhau -> dùng đại từ tân ngữ.",
+        "whyCorrect": "Tình nguyện viên là người giúp và bà Sign là người được giúp (hai đối tượng khác nhau), nên sau \"help\" dùng tân ngữ \"her\".",
+        "distractorBreakdown": {
+          "she": "Đại từ chủ ngữ, không đứng làm tân ngữ sau động từ \"help\".",
+          "hers": "Đại từ sở hữu, sai chức năng ngữ pháp và nghĩa.",
+          "herself": "Đại từ phản thân không phù hợp vì chủ thể giúp là \"volunteers\" (số nhiều), khác với \"Ms. Sign\"."
+        }
+      },
+      "id": "ex_22"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Mr. Itomaho has had difficulty walking since the car accidents and often needs someone to accompany _______ when he goes out.",
+      "options": [
+        "himself",
+        "he",
+        "him",
+        "his"
+      ],
+      "correctAnswer": "him",
+      "explanation": {
+        "translation": "Ông Itomaho gặp khó khăn khi đi lại kể từ sau vụ tai nạn ô tô và thường cần ai đó đi cùng ông khi ra ngoài.",
+        "keySignal": "Ngoại động từ \"accompany\" (chủ thể \"someone\") + đối tượng \"Mr. Itomaho\"",
+        "rule": "Sau ngoại động từ, dùng đại từ tân ngữ khi đối tượng chịu tác động khác với chủ thể hành động.",
+        "whyCorrect": "Chủ thể đi cùng là \"someone\", người được đi cùng là ông Itomaho, nên sau \"accompany\" phải dùng đại từ tân ngữ \"him\".",
+        "distractorBreakdown": {
+          "himself": "Sai vì người thực hiện hành động \"accompany\" là \"someone\", không phải tự ông Itomaho đi cùng chính mình.",
+          "he": "Đại từ chủ ngữ, không thể đứng sau ngoại động từ \"accompany\".",
+          "his": "Tính từ/đại từ sở hữu, không đóng vai trò tân ngữ chỉ người đi cùng."
+        }
+      },
+      "id": "ex_23"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The expected interest rates seem low, but it can be assumed that _______ will fluctuate according to the current economic situation.",
+      "options": [
+        "they",
+        "them",
+        "their",
+        "themselves"
+      ],
+      "correctAnswer": "they",
+      "explanation": {
+        "translation": "Lãi suất dự kiến có vẻ thấp, nhưng có thể giả định rằng chúng sẽ biến động tùy theo tình hình kinh tế hiện tại.",
+        "keySignal": "Sau liên từ \"that\" và ngay trước động từ chia thì \"will fluctuate\"",
+        "rule": "Đứng trước động từ chia thì trong mệnh đề cần đại từ nhân xưng làm chủ ngữ.",
+        "whyCorrect": "Chỗ trống làm chủ ngữ cho động từ \"will fluctuate\" và thay thế cho danh từ số nhiều \"The expected interest rates\", nên chọn \"they\".",
+        "distractorBreakdown": {
+          "them": "Đại từ tân ngữ, không làm chủ ngữ cho động từ \"will fluctuate\".",
+          "their": "Tính từ sở hữu, thiếu danh từ đi kèm phía sau.",
+          "themselves": "Đại từ phản thân, không đứng làm chủ ngữ độc lập của mệnh đề."
+        }
+      },
+      "id": "ex_24"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Elaine delivered the farewell speech _______ at the senior vice president’s party.",
+      "options": [
+        "her",
+        "she",
+        "hers",
+        "herself"
+      ],
+      "correctAnswer": "herself",
+      "explanation": {
+        "translation": "Bà Elaine đã tự mình đọc bài phát biểu chia tay tại bữa tiệc của phó chủ tịch cấp cao.",
+        "keySignal": "Chủ ngữ \"Ms. Elaine\" + mệnh đề đã đủ S-V-O \"delivered the farewell speech\"",
+        "rule": "Đại từ phản thân đứng ngay sau tân ngữ để nhấn mạnh chính chủ ngữ tự thực hiện hành động.",
+        "whyCorrect": "Câu đã đầy đủ cấu trúc S-V-O, cần đại từ phản thân \"herself\" ứng với \"Ms. Elaine\" để nhấn mạnh đích thân bà phát biểu.",
+        "distractorBreakdown": {
+          "her": "Tân ngữ hoặc tính từ sở hữu, thừa thành phần câu và không có nghĩa nhấn mạnh.",
+          "she": "Đại từ chủ ngữ, không đặt ở vị trí sau tân ngữ.",
+          "hers": "Đại từ sở hữu, không dùng để nhấn mạnh chủ ngữ."
+        }
+      },
+      "id": "ex_25"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "I have not yet found time to go over the last quarter’s sales figures _______, but it has already been approved by the vice president.",
+      "options": [
+        "me",
+        "mine",
+        "myself",
+        "my"
+      ],
+      "correctAnswer": "myself",
+      "explanation": {
+        "translation": "Tôi vẫn chưa có thời gian tự mình xem qua số liệu bán hàng quý trước, nhưng nó đã được phó chủ tịch phê duyệt rồi.",
+        "keySignal": "Chủ ngữ \"I\" + cụm động từ đã đủ tân ngữ \"go over the last quarter’s sales figures\"",
+        "rule": "Đại từ phản thân đặt cuối mệnh đề để nhấn mạnh chủ ngữ tự mình làm việc gì.",
+        "whyCorrect": "Động từ \"go over\" đã có tân ngữ \"sales figures\", dùng \"myself\" tương ứng với \"I\" để nhấn mạnh việc tự bản thân xem xét.",
+        "distractorBreakdown": {
+          "me": "Đại từ tân ngữ, không thể thêm tân ngữ sau danh từ \"sales figures\".",
+          "mine": "Đại từ sở hữu mang nghĩa \"cái của tôi\", sai ngữ pháp và nghĩa.",
+          "my": "Tính từ sở hữu, bắt buộc phải có danh từ theo sau."
+        }
+      },
+      "id": "ex_26"
+    },
+    {
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "The logistics supervisor is furious [A] because the third-party courier [B] has been losing [C] the master key to the central distribution hub [D].",
+      "prompt": "We are currently recruiting for a packaging engineer for a client of _______ that is based in the Nashville, Tennessee area.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "we",
+        "us",
+        "our",
+        "ours"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "ours",
       "explanation": {
-        "translation": "Giám sát hậu cần đang vô cùng tức giận vì nhân viên chuyển phát bên thứ ba đã làm mất chìa khóa vạn năng dẫn vào trung tâm phân phối chính.",
-        "keySignal": "Động từ tức thời dứt điểm <mark>lose</mark> (làm mất) và hậu quả hiện tại <mark>is furious</mark> (đang tức giận).",
-        "rule": "Bẫy Punctual Verbs: Hành động làm mất đồ ('lose') là hành động xảy ra tức khắc tại một thời điểm, không có tính liên tục kéo dài. Để diễn tả một việc đã xảy ra gây hậu quả ở hiện tại, phải dùng Hiện tại hoàn thành đơn.",
-        "whyCorrect": "Phần gạch chân [C] 'has been losing' sai bản chất động từ. Không thể dùng thì tiếp diễn cho việc đánh mất đồ trong ngữ cảnh này. Cần sửa thành 'has lost'.",
+        "translation": "Chúng tôi hiện đang tuyển một kỹ sư đóng gói cho một khách hàng của chúng tôi có trụ sở tại khu vực Nashville, Tennessee.",
+        "keySignal": "a client of + [Đại từ sở hữu]",
+        "rule": "Cấu trúc sở hữu kép chuẩn TOEIC: <code>a / an / some / this + Danh từ + of + Đại từ sở hữu (mine / ours / theirs / ...)</code>.",
+        "whyCorrect": "<code>a client of ours</code> nghĩa là \"một trong những khách hàng của chúng tôi\" (= <i>one of our clients</i>).",
         "distractorBreakdown": {
-          "A (is furious)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Tính từ mô tả cảm xúc tức giận ở hiện tại của người giám sát.",
-          "B (the third-party courier)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ số ít làm chủ ngữ của mệnh đề nguyên nhân.",
-          "D (to the central distribution hub)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ 'key to somewhere' (chìa khóa mở nơi nào đó)."
+          "we": "Đại từ chủ ngữ không đứng sau giới từ <code>of</code>.",
+          "us": "Trong cấu trúc sở hữu kép <code>a/an + N + of + ...</code> để chỉ sở hữu tập hợp, TOEIC dùng đại từ sở hữu <b>ours</b> thay vì tân ngữ <i>us</i>.",
+          "our": "Tính từ sở hữu bắt buộc có danh từ đứng ngay sau, không thể đứng cuối cụm sau <code>of</code>."
         }
-      }
+      },
+      "id": "ex_27"
     },
     {
-      "id": "ex_09",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr. Elon will be away on business for three days, so just leave the Fidelity contract on _______ desk.",
+      "options": [
+        "his",
+        "he",
+        "himself",
+        "him"
+      ],
+      "correctAnswer": "his",
+      "explanation": {
+        "translation": "Ông Elon sẽ đi công tác trong ba ngày, vì vậy cứ để hợp đồng Fidelity trên bàn làm việc của ông ấy.",
+        "keySignal": "Danh từ \"desk\" đứng ngay sau chỗ trống + danh từ riêng nam \"Mr. Elon\"",
+        "rule": "Trước danh từ luôn cần một tính từ sở hữu để xác định quyền sở hữu.",
+        "whyCorrect": "Phía sau là danh từ \"desk\" nên cần tính từ sở hữu tương ứng với ông Elon là \"his\".",
+        "distractorBreakdown": {
+          "he": "Đại từ chủ ngữ, không thể đứng trước bổ nghĩa cho danh từ \"desk\".",
+          "himself": "Đại từ phản thân, không đóng vai trò sở hữu trước danh từ.",
+          "him": "Đại từ tân ngữ, không đứng trước danh từ để chỉ sự sở hữu."
+        }
+      },
+      "id": "ex_28"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Our 300 international delegates attended the reception yesterday, where _______ were served very delicious and expensive foods.",
+      "options": [
+        "them",
+        "they",
+        "their",
+        "themselves"
+      ],
+      "correctAnswer": "they",
+      "explanation": {
+        "translation": "300 đại biểu quốc tế của chúng tôi đã tham dự buổi tiệc chiêu đãi hôm qua, nơi họ được phục vụ những món ăn rất ngon và đắt tiền.",
+        "keySignal": "Sau trạng từ quan hệ \"where\" + động từ chia thì bị động \"were served\"",
+        "rule": "Sau \"where\" là mệnh đề hoàn chỉnh, trước động từ chia thì cần đại từ chủ ngữ.",
+        "whyCorrect": "Chỗ trống làm chủ ngữ cho động từ số nhiều \"were served\" và thay thế cho \"Our 300 international delegates\" -> chọn \"they\".",
+        "distractorBreakdown": {
+          "them": "Đại từ tân ngữ, không thể làm chủ ngữ trước động từ \"were served\".",
+          "their": "Tính từ sở hữu, thiếu danh từ theo sau.",
+          "themselves": "Đại từ phản thân, không dùng làm chủ ngữ chính của mệnh đề."
+        }
+      },
+      "id": "ex_29"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "We ask that all K-mart customers use this questionnaire to give _______ opinions about the quality of our merchandise.",
+      "options": [
+        "they",
+        "their",
+        "theirs",
+        "themselves"
+      ],
+      "correctAnswer": "their",
+      "explanation": {
+        "translation": "Chúng tôi đề nghị tất cả khách hàng của K-mart sử dụng bảng câu hỏi này để đóng góp ý kiến của họ về chất lượng hàng hóa của chúng tôi.",
+        "keySignal": "Danh từ số nhiều \"opinions\" ngay sau chỗ trống + chủ thể \"all K-mart customers\"",
+        "rule": "Trước danh từ (\"opinions\") cần dùng tính từ sở hữu.",
+        "whyCorrect": "Danh từ \"opinions\" cần tính từ sở hữu đứng trước để bổ nghĩa, tương ứng với danh từ số nhiều \"all K-mart customers\" là \"their\".",
+        "distractorBreakdown": {
+          "they": "Đại từ chủ ngữ, không đứng trước bổ nghĩa cho danh từ \"opinions\".",
+          "theirs": "Đại từ sở hữu, tự đứng một mình chứ không đứng trước danh từ.",
+          "themselves": "Đại từ phản thân, không dùng làm từ hạn định sở hữu trước danh từ."
+        }
+      },
+      "id": "ex_30"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr. Grant also reviewed the budget proposal _______ before forwarding it to the finance director for final approval.",
+      "options": [
+        "he",
+        "his",
+        "him",
+        "himself"
+      ],
+      "correctAnswer": "himself",
+      "explanation": {
+        "translation": "Ông Grant cũng đã tự mình xem xét đề xuất ngân sách trước khi chuyển nó cho giám đốc tài chính phê duyệt cuối cùng.",
+        "keySignal": "Chủ ngữ \"Mr. Grant\" + mệnh đề đã đủ S-V-O \"reviewed the budget proposal\"",
+        "rule": "Đại từ phản thân đứng sau tân ngữ để nhấn mạnh chính chủ ngữ tự thực hiện hành động.",
+        "whyCorrect": "Câu đã đủ chủ-vị-tân, dùng đại từ phản thân \"himself\" ứng với \"Mr. Grant\" để nhấn mạnh đích thân ông xem qua.",
+        "distractorBreakdown": {
+          "he": "Đại từ chủ ngữ, không đứng sau tân ngữ \"the budget proposal\".",
+          "his": "Tính từ/đại từ sở hữu, sai chức năng ngữ pháp ở cuối mệnh đề.",
+          "him": "Đại từ tân ngữ, thừa tân ngữ vì \"reviewed\" đã có \"the budget proposal\"."
+        }
+      },
+      "id": "ex_31"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The international hospitality group [A] has been owning [B] this prime waterfront resort [C] since the tourism sector was privatized [D].",
+      "prompt": "Ms. Greeley’s colleagues, who discovered that her birthday is on Thursday, are preparing a special celebration for _______.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "her",
+        "she",
+        "hers",
+        "herself"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "her",
       "explanation": {
-        "translation": "Tập đoàn khách sạn quốc tế đã sở hữu khu nghỉ dưỡng đắc địa ven bờ sông này kể từ khi ngành du lịch được tư nhân hóa.",
-        "keySignal": "Động từ chỉ quyền sở hữu <mark>own</mark> đi kèm mệnh đề mốc quá khứ <mark>since the tourism sector was privatized</mark>.",
-        "rule": "Stative Verbs of Possession: Các động từ chỉ quyền sở hữu như own, belong, possess không chia ở các thì tiếp diễn, kể cả khi có 'since' hoặc 'for'.",
-        "whyCorrect": "Phần gạch chân [B] 'has been owning' sai vì 'own' là động từ trạng thái sở hữu. Bắt buộc sửa thành thì Hiện tại hoàn thành: 'has owned'.",
+        "translation": "Các đồng nghiệp của cô Greeley, những người phát hiện sinh nhật cô ấy rơi vào thứ Năm, đang chuẩn bị một buổi tiệc mừng đặc biệt cho cô ấy.",
+        "keySignal": "Giới từ \"for\" ở cuối câu + chủ ngữ hành động là \"Ms. Greeley’s colleagues\"",
+        "rule": "Sau giới từ dùng đại từ tân ngữ; không dùng phản thân khi chủ ngữ khác với đối tượng tiếp nhận.",
+        "whyCorrect": "Người chuẩn bị là các đồng nghiệp, còn người được tổ chức cho là cô Greeley (khác chủ ngữ) nên sau giới từ \"for\" dùng tân ngữ \"her\".",
         "distractorBreakdown": {
-          "A (The international hospitality group)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ tập hợp số ít làm chủ ngữ.",
-          "C (this prime waterfront resort)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ làm tân ngữ trực tiếp chỉ khu nghỉ dưỡng đắc địa.",
-          "D (was privatized)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Thể bị động ở Quá khứ đơn đứng sau liên từ 'since' làm mốc thời gian."
+          "she": "Đại từ chủ ngữ, không thể đứng sau giới từ \"for\".",
+          "hers": "Đại từ sở hữu mang nghĩa \"cái của cô ấy\", không hợp nghĩa cho người nhận bữa tiệc.",
+          "herself": "Sai vì chủ ngữ thực hiện hành động là \"colleagues\" (số nhiều), khác đối tượng với bà Greeley."
         }
-      }
+      },
+      "id": "ex_32"
     },
     {
-      "id": "ex_10",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "After Ms. Jones receives all the customer evaluation forms, she will begin carefully reviewing _______.",
+      "options": [
+        "they",
+        "them",
+        "theirs",
+        "their"
+      ],
+      "correctAnswer": "them",
+      "explanation": {
+        "translation": "Sau khi cô Jones nhận được tất cả các phiếu đánh giá của khách hàng, cô ấy sẽ bắt đầu xem xét chúng một cách cẩn thận.",
+        "keySignal": "Sau ngoại động từ \"reviewing\" + vế trước nhắc đến \"all the customer evaluation forms\"",
+        "rule": "Sau ngoại động từ cần đại từ tân ngữ thay thế cho danh từ số nhiều đã đề cập.",
+        "whyCorrect": "\"reviewing\" là ngoại động từ cần tân ngữ; đại từ tân ngữ thay cho danh từ số nhiều \"the customer evaluation forms\" là \"them\".",
+        "distractorBreakdown": {
+          "they": "Đại từ chủ ngữ, không thể đứng làm tân ngữ sau động từ \"reviewing\".",
+          "theirs": "Đại từ sở hữu mang nghĩa \"cái của họ\", sai nghĩa.",
+          "their": "Tính từ sở hữu, thiếu danh từ theo sau."
+        }
+      },
+      "id": "ex_33"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The customer service manager should handle major complaints _______ rather than allowing junior representatives to deal with them.",
+      "options": [
+        "she",
+        "her",
+        "hers",
+        "herself"
+      ],
+      "correctAnswer": "herself",
+      "explanation": {
+        "translation": "Trưởng phòng dịch vụ khách hàng nên tự mình xử lý các khiếu nại lớn thay vì để các nhân viên cấp dưới giải quyết chúng.",
+        "keySignal": "Cụm \"handle major complaints _______ rather than...\" + \"The customer service manager\"",
+        "rule": "Đại từ phản thân đặt sau tân ngữ dùng để nhấn mạnh chính chủ ngữ tự làm (thay vì giao cho người khác).",
+        "whyCorrect": "Ngữ cảnh đối lập giữa việc người quản lý tự làm với việc giao cho cấp dưới, dựa vào các đáp án giới tính nữ thì \"herself\" là đáp án đúng.",
+        "distractorBreakdown": {
+          "she": "Đại từ chủ ngữ, không đặt sau tân ngữ \"major complaints\".",
+          "her": "Tân ngữ hoặc tính từ sở hữu, không phù hợp cấu trúc nhấn mạnh.",
+          "hers": "Đại từ sở hữu, sai chức năng từ loại và nghĩa."
+        }
+      },
+      "id": "ex_34"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The sales team led by Martha Yonders has already met their quota, but we still have not met _______.",
+      "options": [
+        "our",
+        "ours",
+        "us",
+        "ourselves"
+      ],
+      "correctAnswer": "ours",
+      "explanation": {
+        "translation": "Đội bán hàng do Martha Yonders dẫn đầu đã hoàn thành chỉ tiêu của họ, nhưng chúng tôi vẫn chưa đạt được chỉ tiêu của mình.",
+        "keySignal": "Vế đầu \"met their quota\" + vế sau \"we still have not met _______\"",
+        "rule": "Đại từ sở hữu = Tính từ sở hữu + Danh từ (đã xuất hiện trước đó) nhằm tránh lặp từ.",
+        "whyCorrect": "Chỗ trống thay thế cho cụm \"our quota\" (chỉ tiêu của chúng tôi), nên dùng đại từ sở hữu \"ours\".",
+        "distractorBreakdown": {
+          "our": "Tính từ sở hữu, không thể đứng một mình ở cuối câu mà thiếu danh từ theo sau.",
+          "us": "Đại từ tân ngữ, làm câu mang nghĩa sai là \"chưa gặp chúng tôi\".",
+          "ourselves": "Đại từ phản thân, sai nghĩa thành \"chưa gặp chính chúng tôi\"."
+        }
+      },
+      "id": "ex_35"
+    },
+    {
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "After nearly four hours [A] of heated debate, the board of directors [B] has been finally deciding [C] to approve the proposed corporate merger [D].",
+      "prompt": "Instead of buying a commercial bookkeeping system, the accountants of Haldenman Finance decided to design one of _______",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "their",
+        "they",
+        "their own",
+        "themselves"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "their own",
       "explanation": {
-        "translation": "Sau gần bốn giờ tranh luận sôi nổi, ban giám đốc cuối cùng đã quyết định thông qua thương vụ sáp nhập doanh nghiệp được đề xuất.",
-        "keySignal": "Trạng từ <mark>finally</mark> (cuối cùng) kết hợp với động từ mang tính dứt điểm đưa ra lựa chọn <mark>decide</mark>.",
-        "rule": "Achievement & Decision Verbs: Đưa ra quyết định ('decide') là một thời khắc chốt hạ dứt khoát, mang tính thành quả hoàn tất (Achievement), đặc biệt khi đi cùng 'finally'. Không dùng thể tiếp diễn.",
-        "whyCorrect": "Phần gạch chân [C] 'has been finally deciding' sai bản chất thời điểm của quyết định. Cần sửa thành thì Hiện tại hoàn thành: 'has finally decided'.",
+        "translation": "Thay vì mua một hệ thống kế toán thương mại, các kế toán viên của Haldenman Finance quyết định tự thiết kế một hệ thống của riêng họ.",
+        "keySignal": "design one of _______ (cụm 'of one's own')",
+        "rule": "of + tính từ sở hữu + own: của riêng ai đó (có thể dùng độc lập thay cho cụm danh từ).",
+        "whyCorrect": "Đại từ 'one' thay thế cho 'a bookkeeping system'. Cấu trúc 'one of their own' mang nghĩa 'một hệ thống của riêng họ', hợp cả ngữ pháp lẫn ngữ nghĩa.",
         "distractorBreakdown": {
-          "A (After nearly four hours)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ khoảng thời gian tranh luận kéo dài trước khi đi đến quyết định.",
-          "B (the board of directors)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ tập hợp chỉ ban giám đốc đi với trợ động từ 'has'.",
-          "D (to approve the proposed corporate merger)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc 'decide + to-infinitive', trong đó 'proposed' là tính từ quá khứ phân từ."
+          "their": "'Their' là tính từ sở hữu, bắt buộc phải có danh từ theo sau, không thể đứng một mình ở cuối câu.",
+          "they": "'They' là đại từ nhân xưng chủ ngữ, không thể đứng sau giới từ 'of'.",
+          "themselves": "'One of themselves' mang nghĩa 'một người trong số họ', sai về nghĩa vì 'one' ở đây thay thế cho 'a bookkeeping system'."
         }
-      }
+      },
+      "id": "ex_36"
     },
     {
-      "id": "ex_11",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 1,
-      "prompt": "The head maintenance technician's uniform is completely soaked in sweat because he <u>_______</u> (troubleshoot) the factory cooling system in the boiler room all afternoon.",
-      "options": [],
-      "correctAnswer": "has been troubleshooting",
+      "prompt": "Relative housing values have dropped more than 10 percent from _____ peak in the first half of the year.",
+      "options": [
+        "they",
+        "their",
+        "them",
+        "theirs"
+      ],
+      "correctAnswer": "their",
       "explanation": {
-        "translation": "Bộ đồng phục của kỹ thuật viên bảo trì trưởng ướt đẫm mồ hôi vì anh ấy đã xử lý sự cố hệ thống làm mát nhà máy trong phòng nồi hơi suốt cả buổi chiều.",
-        "keySignal": "Dấu vết thể chất hiện tại rõ mồn một <mark>uniform is completely soaked in sweat</mark> kết hợp với khoảng thời gian liên tục <mark>all afternoon</mark>.",
-        "rule": "Tangible Immediate Evidence: Khi câu nêu một dấu vết/hậu quả vật lý cụ thể ở hiện tại để giải thích cho một hành động kéo dài tốn sức lực, ta dùng thì Hiện tại hoàn thành tiếp diễn (Present Perfect Continuous).",
-        "whyCorrect": "Hành động khắc phục sự cố kéo dài suốt buổi chiều là nguyên nhân tạo ra tình trạng áo ướt đẫm mồ hôi. Chủ ngữ 'he' đi với <span style=\"color: #22c55e; font-weight: bold;\">'has been troubleshooting'</span>.",
+        "translation": "Giá trị nhà ở tương đối đã giảm hơn 10 phần trăm so với mức đỉnh của chúng trong nửa đầu năm.",
+        "keySignal": "from _____ peak (danh từ số ít sau chỗ trống) + chủ ngữ số nhiều Relative housing values",
+        "rule": "Tính từ sở hữu (Possessive Adjective) + Danh từ. Chủ ngữ số nhiều dùng their.",
+        "whyCorrect": "Sau giới từ from và trước danh từ peak cần một tính từ sở hữu quy chiếu về danh từ số nhiều Relative housing values, nên chọn their.",
         "distractorBreakdown": {
-          "has troubleshot (Hiện tại hoàn thành đơn)": "Kém chính xác vì không lột tả được bản chất tiến trình liên tục, vất vả tạo nên dấu vết áo ướt đẫm mồ hôi ở hiện tại.",
-          "is troubleshooting (Hiện tại tiếp diễn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì không kết hợp với khoảng thời gian kéo dài từ quá khứ đến nay ('all afternoon').",
-          "troubleshooted / troubleshot (Quá khứ đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì làm đứt đoạn mối liên hệ nguyên nhân - kết quả trực tiếp với hiện trạng 'is completely soaked'."
+          "they": "Đại từ nhân xưng chủ ngữ, không đứng trước danh từ để chỉ sở hữu.",
+          "them": "Đại từ tân ngữ, đứng sau động từ hoặc giới từ khi không có danh từ theo sau.",
+          "theirs": "Đại từ sở hữu, đứng độc lập thay thế cho cụm danh từ chứ không đứng trước danh từ peak."
         }
-      }
+      },
+      "id": "ex_37"
     },
     {
-      "id": "ex_12",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "Dr. Aris is a leading scholar on international arbitration and <u>_______</u> (publish) five peer-reviewed papers on maritime disputes this year.",
-      "options": [],
-      "correctAnswer": "has published",
-      "explanation": {
-        "translation": "Tiến sĩ Aris là một học giả hàng đầu về trọng tài quốc tế và đã xuất bản năm bài báo bình duyệt về các tranh chấp hàng hải trong năm nay.",
-        "keySignal": "Số lượng thành phẩm bài viết cụ thể <mark>five peer-reviewed papers</mark> trong khoảng thời gian chưa kết thúc <mark>this year</mark>.",
-        "rule": "Completed Count Rule: Khi nói về số lượng bài báo, cuốn sách, đơn hàng cụ thể đã hoàn thành trọn vẹn tính đến nay, bắt buộc dùng thì Hiện tại hoàn thành (Present Perfect), cấm dùng thì tiếp diễn.",
-        "whyCorrect": "Năm bài báo là thành quả hoàn chỉnh đã được xuất bản tính đến thời điểm hiện tại. Do chủ ngữ là 'Dr. Aris' (ngôi thứ ba số ít), đáp án chính xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'has published'</span>.",
-        "distractorBreakdown": {
-          "has been publishing (Hiện tại hoàn thành tiếp diễn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> bẫy số lượng: Không dùng tiếp diễn khi có số lượng thành phẩm cụ thể ('five papers').",
-          "published (Quá khứ đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì khung thời gian 'this year' vẫn chưa kết thúc và câu nói về thành tích tích lũy tính đến nay.",
-          "publishes (Hiện tại đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại đơn không dùng để báo cáo thành quả tích lũy được trong một khoảng thời gian."
-        }
-      }
-    },
-    {
-      "id": "ex_13",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "The historic botanical garden on the outskirts of the capital <u>_______</u> (belong) to the national conservation trust for more than seven decades.",
-      "options": [],
-      "correctAnswer": "has belonged",
-      "explanation": {
-        "translation": "Khu vườn thực vật lịch sử ở ngoại ô thủ đô đã thuộc về quỹ bảo tồn quốc gia trong hơn bảy thập kỷ qua.",
-        "keySignal": "Động từ chỉ quyền sở hữu <mark>belong to</mark> đi kèm khoảng thời gian <mark>for more than seven decades</mark>.",
-        "rule": "Stative Verbs of Ownership: 'Belong' là động từ trạng thái sở hữu, tuyệt đối không chia ở các thì tiếp diễn dù đi cùng khoảng thời gian rất dài ('for more than seven decades'). Bắt buộc dùng Hiện tại hoàn thành.",
-        "whyCorrect": "Chủ ngữ 'The historic botanical garden' là danh từ số ít, kết hợp với động từ trạng thái 'belong' tạo thành <span style=\"color: #22c55e; font-weight: bold;\">'has belonged'</span>.",
-        "distractorBreakdown": {
-          "has been belonging": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> lỗi nghiêm trọng vì 'belong' là động từ trạng thái (stative verb), không tồn tại dạng V-ing trong các thì tiếp diễn.",
-          "belonged (Quá khứ đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> nghĩa vì Quá khứ đơn ngụ ý khu vườn hiện nay không còn thuộc về quỹ bảo tồn nữa, trái ngược với ngữ cảnh kéo dài đến hiện tại.",
-          "belongs (Hiện tại đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại đơn không đi với cụm đo lường độ dài thời gian 'for more than seven decades'."
-        }
-      }
-    },
-    {
-      "id": "ex_14",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "Due to the unexpected surge in consumer complaints, our technical helpdesk specialists <u>_______</u> (answer) incoming phone calls non-stop since 7:30 AM.",
-      "options": [],
-      "correctAnswer": "have been answering",
-      "explanation": {
-        "translation": "Do lượng khiếu nại của người tiêu dùng tăng đột biến, các chuyên viên hỗ trợ kỹ thuật của chúng tôi đã trả lời các cuộc gọi đến không ngừng nghỉ từ 7:30 sáng.",
-        "keySignal": "Trạng từ chỉ tính liên tục không đứt quãng <mark>non-stop since 7:30 AM</mark> kết hợp với ngữ cảnh <mark>surge in complaints</mark>.",
-        "rule": "Unbroken Activity / Duration: Khi hành động diễn ra liên tục, dồn dập từ một mốc quá khứ đến hiện tại và hiện vẫn đang tiếp diễn mà không có kết quả số lượng cụ thể, thì Hiện tại hoàn thành tiếp diễn (Present Perfect Continuous) là lựa chọn tự nhiên và chính xác nhất.",
-        "whyCorrect": "Nhấn mạnh quá trình trả lời điện thoại diễn ra liên tục không ngừng ('non-stop'). Chủ ngữ 'specialists' là danh từ số nhiều, nên chia <span style=\"color: #22c55e; font-weight: bold;\">'have been answering'</span>.",
-        "distractorBreakdown": {
-          "have answered (Hiện tại hoàn thành đơn)": "Kém chính xác vì không làm nổi bật được tính chất liên tục, căng thẳng của hành động với trạng từ 'non-stop'.",
-          "are answering (Hiện tại tiếp diễn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì không thể kết hợp với mốc bắt đầu trong quá khứ 'since 7:30 AM'.",
-          "has been answering": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> lỗi hòa hợp chủ-vị vì chủ ngữ 'specialists' là số nhiều, phải dùng 'have'."
-        }
-      }
-    },
-    {
-      "id": "ex_15",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 1,
-      "prompt": "The lead forensic auditor cannot open the encrypted financial ledger right now because someone <u>_______</u> (misplace) the security authentication key.",
-      "options": [],
-      "correctAnswer": "has misplaced",
+      "prompt": "He testified that the other employees in _____ department habitually climbed the fence in order to get to work on time.",
+      "options": [
+        "himself",
+        "him",
+        "he",
+        "his"
+      ],
+      "correctAnswer": "his",
       "explanation": {
-        "translation": "Kiểm toán viên pháp lý trưởng hiện không thể mở sổ cái tài chính đã mã hóa vì ai đó đã để thất lạc khóa xác thực bảo mật.",
-        "keySignal": "Động từ tức thời <mark>misplace</mark> (để thất lạc) và hậu quả trực tiếp ở hiện tại <mark>cannot open... right now</mark>.",
-        "rule": "Punctual Verb & Present Result: Hành động để quên/thất lạc là hành động xảy ra dứt điểm trong khoảnh khắc, không có quá trình kéo dài. Khi để lại kết quả trực tiếp ở hiện tại, ta dùng thì Hiện tại hoàn thành đơn.",
-        "whyCorrect": "Hành động để thất lạc đã hoàn tất và gây ra hậu quả là hiện tại không mở được sổ cái. Đại từ bất định 'someone' đi với động từ số ít <span style=\"color: #22c55e; font-weight: bold;\">'has misplaced'</span>.",
+        "translation": "Ông ấy làm chứng rằng những nhân viên khác trong bộ phận của ông thường xuyên trèo rào để đi làm đúng giờ.",
+        "keySignal": "He testified ... in _____ department (danh từ department ngay sau chỗ trống)",
+        "rule": "Giới từ + Tính từ sở hữu + Danh từ. Chủ ngữ He tương ứng tính từ sở hữu his.",
+        "whyCorrect": "Trước danh từ department cần tính từ sở hữu chỉ bộ phận của He, nên his là đáp án đúng.",
         "distractorBreakdown": {
-          "has been misplacing": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> hoàn toàn về ngữ nghĩa: 'Misplace' là hành vi tức thời, không thể 'đang trong quá trình thất lạc liên tục' được.",
-          "misplaced (Quá khứ đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Quá khứ đơn xem sự việc đã kết thúc trong quá khứ, không diễn đạt được mối quan hệ nguyên nhân - kết quả trực tiếp với hiện tại ('right now').",
-          "have misplaced": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> lỗi ngữ pháp hòa hợp chủ-vị: Đại từ bất định 'someone' luôn nhận động từ số ít 'has'."
+          "himself": "Đại từ phản thân, không dùng làm tính từ sở hữu đứng trước danh từ department.",
+          "him": "Đại từ tân ngữ, không đứng trước danh từ để bổ nghĩa sở hữu.",
+          "he": "Đại từ nhân xưng chủ ngữ, không đứng sau giới từ và trước danh từ."
         }
-      }
+      },
+      "id": "ex_38"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Because his secretary had a doctor’s appointment that day, Chad had to finish the report by _____",
+      "options": [
+        "his",
+        "himself",
+        "he",
+        "him"
+      ],
+      "correctAnswer": "himself",
+      "explanation": {
+        "translation": "Vì thư ký của anh ấy có lịch hẹn bác sĩ vào ngày hôm đó, Chad phải tự mình hoàn thành bản báo cáo.",
+        "keySignal": "Chad had to finish the report by _____ (chủ ngữ Chad, cụm by + đại từ phản thân)",
+        "rule": "Cụm cố định: by + đại từ phản thân (by oneself) = tự mình làm (không có ai giúp).",
+        "whyCorrect": "Cần đại từ phản thân tương ứng với chủ ngữ nam số ít Chad để tạo cụm by himself (tự mình làm).",
+        "distractorBreakdown": {
+          "his": "Tính từ sở hữu cần danh từ theo sau, không đứng một mình sau giới từ by.",
+          "he": "Đại từ chủ ngữ, không đứng sau giới từ by.",
+          "him": "by him mang nghĩa do anh ấy tạo ra hoặc bên cạnh anh ấy, không diễn đạt nghĩa tự mình làm như by himself."
+        }
+      },
+      "id": "ex_39"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "WOLF Technology has decided that it is not in ______ best interest to merge with FOX Appliances.",
+      "options": [
+        "its",
+        "yours",
+        "his",
+        "ours"
+      ],
+      "correctAnswer": "its",
+      "explanation": {
+        "translation": "WOLF Technology đã quyết định rằng việc sáp nhập với FOX Appliances không mang lại lợi ích tốt nhất cho công ty.",
+        "keySignal": "WOLF Technology ... in ______ best interest",
+        "rule": "Cụm cố định: in one's best interest (vì lợi ích tốt nhất của ai/tổ chức nào). Danh từ công ty số ít dùng its.",
+        "whyCorrect": "Trước cụm danh từ best interest cần tính từ sở hữu quy chiếu về công ty WOLF Technology (số ít chỉ vật/tổ chức), nên chọn its.",
+        "distractorBreakdown": {
+          "yours": "Đại từ sở hữu ngôi thứ hai, vừa sai ngữ cảnh đối tượng (WOLF Technology) vừa không đứng trước cụm danh từ best interest.",
+          "his": "Tính từ sở hữu dùng cho người nam giới, không dùng cho tên công ty/tổ chức.",
+          "ours": "Đại từ sở hữu, không đứng trước cụm danh từ best interest và sai chủ thể quy chiếu."
+        }
+      },
+      "id": "ex_40"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Please email Ms. Matthews to let ______ know when you arrive in Birmingham",
+      "options": [
+        "she",
+        "her",
+        "herself",
+        "her own"
+      ],
+      "correctAnswer": "her",
+      "explanation": {
+        "translation": "Vui lòng gửi email cho bà Matthews để báo cho bà ấy biết khi bạn đến Birmingham.",
+        "keySignal": "email Ms. Matthews to let ______ know",
+        "rule": "Cấu trúc nhờ/cho phép: let + đại từ tân ngữ + V(nguyên mẫu).",
+        "whyCorrect": "Sau động từ let cần đại từ tân ngữ quy chiếu về Ms. Matthews (nữ, số ít), nên chọn her.",
+        "distractorBreakdown": {
+          "she": "Đại từ chủ ngữ, không đứng làm tân ngữ ngay sau động từ let.",
+          "herself": "Chủ ngữ ngầm của câu mệnh lệnh là you (người đọc), không trùng với Ms. Matthews nên không dùng đại từ phản thân.",
+          "her own": "Cụm tính từ sở hữu nhấn mạnh, thường đi kèm danh từ phía sau (hoặc sau giới từ on), không làm tân ngữ trong cấu trúc let O + V."
+        }
+      },
+      "id": "ex_41"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The newly launched mobile services will encourage our customers to check their purchase information ______",
+      "options": [
+        "they",
+        "them",
+        "theirs",
+        "themselves"
+      ],
+      "correctAnswer": "themselves",
+      "explanation": {
+        "translation": "Các dịch vụ di động mới ra mắt sẽ khuyến khích khách hàng của chúng tôi tự kiểm tra thông tin mua hàng của mình.",
+        "keySignal": "our customers to check their purchase information ______",
+        "rule": "Đại từ phản thân đặt cuối câu/mệnh đề để nhấn mạnh chủ thể tự mình thực hiện hành động (chính họ / tự họ).",
+        "whyCorrect": "Câu đã đủ S + V + O (our customers check their purchase information), vị trí cuối cần đại từ phản thân themselves để nhấn mạnh việc khách hàng tự kiểm tra.",
+        "distractorBreakdown": {
+          "they": "Đại từ chủ ngữ, không đứng cuối câu sau cụm động từ + tân ngữ.",
+          "them": "Đại từ tân ngữ không thể đứng ngay sau danh từ purchase information mà không có giới từ hay động từ tác động lên nó.",
+          "theirs": "Đại từ sở hữu, không phù hợp về chức năng ngữ pháp ở vị trí cuối mệnh đề này."
+        }
+      },
+      "id": "ex_42"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Swinton will return from vacation tomorrow, but the project-planning committee will not meet with ______ until next week.",
+      "options": [
+        "she",
+        "her",
+        "hers",
+        "herself"
+      ],
+      "correctAnswer": "her",
+      "explanation": {
+        "translation": "Bà Swinton sẽ trở về sau kỳ nghỉ vào ngày mai, nhưng ủy ban lập kế hoạch dự án sẽ không họp với bà ấy cho đến tuần tới.",
+        "keySignal": "Ms. Swinton ... committee will not meet with ______",
+        "rule": "Giới từ + Đại từ tân ngữ. Khi tân ngữ khác chủ ngữ của mệnh đề đó, không dùng đại từ phản thân.",
+        "whyCorrect": "Sau giới từ with cần một đại từ tân ngữ quy chiếu về Ms. Swinton (khác chủ ngữ committee), nên chọn her.",
+        "distractorBreakdown": {
+          "she": "Đại từ chủ ngữ, không đứng sau giới từ with.",
+          "hers": "Đại từ sở hữu (mang nghĩa cái của cô ấy), sai nghĩa khi nói gặp gỡ chính Ms. Swinton.",
+          "herself": "Chủ ngữ của mệnh đề sau là the project-planning committee (ủy ban), khác đối tượng với Ms. Swinton nên không dùng phản thân."
+        }
+      },
+      "id": "ex_43"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The owner of Sophie Amalie Repair strives to provide the best possible service to ________ customers",
+      "options": [
+        "he",
+        "his",
+        "him",
+        "himself"
+      ],
+      "correctAnswer": "his",
+      "explanation": {
+        "translation": "Chủ sở hữu của Sophie Amalie Repair luôn nỗ lực cung cấp dịch vụ tốt nhất có thể cho các khách hàng của mình.",
+        "keySignal": "The owner ... to ________ customers",
+        "rule": "Giới từ + Tính từ sở hữu + Danh từ. Chủ ngữ The owner tương ứng với his trong các đáp án cho sẵn.",
+        "whyCorrect": "Trước danh từ số nhiều customers cần một tính từ sở hữu quy chiếu về The owner, và trong 4 phương án chỉ có his là tính từ sở hữu.",
+        "distractorBreakdown": {
+          "he": "Đại từ chủ ngữ, không đứng trước danh từ customers để chỉ sở hữu.",
+          "him": "Đại từ tân ngữ, không bổ nghĩa sở hữu trước danh từ.",
+          "himself": "Đại từ phản thân, không dùng làm tính từ sở hữu đứng trước danh từ."
+        }
+      },
+      "id": "ex_44"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Employees have been asked to update _______ personal information",
+      "options": [
+        "theirs",
+        "their",
+        "them",
+        "they"
+      ],
+      "correctAnswer": "their",
+      "explanation": {
+        "translation": "Nhân viên đã được yêu cầu cập nhật thông tin cá nhân của họ.",
+        "keySignal": "Employees ... update _______ personal information",
+        "rule": "Tính từ sở hữu + (Tính từ) + Danh từ. Chủ ngữ số nhiều Employees tương ứng their.",
+        "whyCorrect": "Trước cụm danh từ personal information cần tính từ sở hữu quy chiếu về Employees, nên chọn their.",
+        "distractorBreakdown": {
+          "theirs": "Đại từ sở hữu, đứng độc lập và không đứng trước cụm danh từ personal information.",
+          "them": "Đại từ tân ngữ, không đứng trước danh từ để chỉ sở hữu.",
+          "they": "Đại từ chủ ngữ, không đứng trước cụm danh từ để bổ nghĩa."
+        }
+      },
+      "id": "ex_45"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "A policy you buy on ______ may be more expensive than group coverage, and you will have to qualify for it.",
+      "options": [
+        "yours",
+        "yourself",
+        "your own",
+        "you"
+      ],
+      "correctAnswer": "your own",
+      "explanation": {
+        "translation": "Một hợp đồng bảo hiểm mà bạn tự mua riêng lẻ có thể đắt hơn gói bảo hiểm theo nhóm, và bạn sẽ phải đáp ứng đủ điều kiện cho gói đó.",
+        "keySignal": "buy on ______ may be more expensive than group coverage",
+        "rule": "Cụm cố định: on one's own (tự mình, riêng lẻ, cá nhân - đối lập với theo nhóm group).",
+        "whyCorrect": "Sau giới từ on cần hoàn thành thành ngữ on your own (tự mình/riêng lẻ), tương ứng với chủ ngữ you của mệnh đề quan hệ you buy.",
+        "distractorBreakdown": {
+          "yours": "Đại từ sở hữu, không dùng trong cụm thành ngữ on one's own.",
+          "yourself": "Dùng by yourself (tự mình), không dùng on yourself với nghĩa tự mua cá nhân.",
+          "you": "Không tạo thành cụm cố định mang nghĩa cá nhân/tự túc sau giới từ on."
+        }
+      },
+      "id": "ex_46"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr. Grant left his email address so that the airline staff member could notify _____when his baggage was found.",
+      "options": [
+        "him",
+        "himself",
+        "he",
+        "his"
+      ],
+      "correctAnswer": "him",
+      "explanation": {
+        "translation": "Ông Grant đã để lại địa chỉ email để nhân viên hãng hàng không có thể thông báo cho ông ấy khi tìm thấy hành lý.",
+        "keySignal": "Mr. Grant ... airline staff member could notify _____",
+        "rule": "Ngoại động từ (notify) + Đại từ tân ngữ. Chỉ dùng đại từ phản thân khi chủ ngữ và tân ngữ là cùng một người.",
+        "whyCorrect": "Sau động từ notify cần đại từ tân ngữ quy chiếu về Mr. Grant (khác chủ ngữ the airline staff member), nên chọn him.",
+        "distractorBreakdown": {
+          "himself": "Chủ ngữ của mệnh đề chứa notify là the airline staff member, khác với Mr. Grant nên không dùng đại từ phản thân.",
+          "he": "Đại từ chủ ngữ, không làm tân ngữ ngay sau ngoại động từ notify.",
+          "his": "Tính từ sở hữu cần danh từ theo sau, không đứng một mình làm tân ngữ của notify."
+        }
+      },
+      "id": "ex_47"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "If you think you might wind up owing a lot of taxes for the year, ______ can increase the size of your year- end charitable donations to reduce your tax liability.",
+      "options": [
+        "your",
+        "you",
+        "yours",
+        "yourself"
+      ],
+      "correctAnswer": "you",
+      "explanation": {
+        "translation": "Nếu bạn nghĩ mình có thể sẽ nợ nhiều tiền thuế trong năm, bạn có thể tăng mức quyên góp từ thiện cuối năm để giảm nghĩa vụ thuế.",
+        "keySignal": "____ can increase",
+        "rule": "Cần đại từ nhân xưng làm chủ ngữ (S) đứng trước cụm động từ \"can increase\".",
+        "whyCorrect": "Vị trí trống đứng đầu mệnh đề chính và ngay trước động từ khuyết thiếu \"can increase\", nên cần một đại từ chủ ngữ là \"you\".",
+        "distractorBreakdown": {
+          "your": "Là tính từ sở hữu, bắt buộc phải có danh từ đi kèm phía sau, không thể đứng một mình làm chủ ngữ.",
+          "yours": "Là đại từ sở hữu (\"của bạn\"), không hợp nghĩa khi làm chủ ngữ thực hiện hành động \"increase\".",
+          "yourself": "Là đại từ phản thân, dùng làm tân ngữ hoặc nhấn mạnh, không đứng một mình làm chủ ngữ chính của mệnh đề."
+        }
+      },
+      "id": "ex_48"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "I spent an evening with Barry and found ______ to be a very agreeable man with a great business mind.",
+      "options": [
+        "he",
+        "his",
+        "him",
+        "himself"
+      ],
+      "correctAnswer": "him",
+      "explanation": {
+        "translation": "Tôi đã dành một buổi tối với Barry và nhận thấy anh ấy là một người rất dễ chịu với tư duy kinh doanh tuyệt vời.",
+        "keySignal": "I spent an evening with Barry and found ______ to be",
+        "rule": "find + O (đại từ tân ngữ) + to be...: nhận thấy ai đó như thế nào.",
+        "whyCorrect": "Sau động từ \"found\" cần một đại từ tân ngữ thay thế cho \"Barry\" (người khác với chủ ngữ \"I\"), nên chọn \"him\".",
+        "distractorBreakdown": {
+          "he": "Là đại từ chủ ngữ, không thể đứng sau ngoại động từ \"found\" để làm tân ngữ.",
+          "his": "Là tính từ sở hữu hoặc đại từ sở hữu, không phù hợp với cấu trúc \"find + O + to be...\".",
+          "himself": "Đại từ phản thân chỉ dùng khi chủ ngữ và tân ngữ là cùng một đối tượng; ở đây chủ ngữ là \"I\" còn tân ngữ là Barry."
+        }
+      },
+      "id": "ex_49"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The accountants were unable to produce a full report by the deadline, but promised that _______ would give a summary of the important notice",
+      "options": [
+        "their",
+        "themselves",
+        "they",
+        "theirs"
+      ],
+      "correctAnswer": "they",
+      "explanation": {
+        "translation": "Các kế toán viên không thể hoàn thành báo cáo đầy đủ đúng hạn, nhưng đã hứa rằng họ sẽ đưa ra bản tóm tắt thông báo quan trọng.",
+        "keySignal": "The accountants ... promised that _______ would give",
+        "rule": "Vị trí trước động từ chính ('would give') trong mệnh đề sau 'that' cần Đại từ nhân xưng làm chủ ngữ (I, you, we, they, he, she, it).",
+        "whyCorrect": "Cần đại từ chủ ngữ thay thế cho danh từ số nhiều 'The accountants' trước 'would give', nên chọn 'they'.",
+        "distractorBreakdown": {
+          "their": "Tính từ sở hữu bắt buộc phải có danh từ theo sau, không thể đứng làm chủ ngữ trước 'would give'.",
+          "themselves": "Đại từ phản thân không đứng đầu mệnh đề làm chủ ngữ thay cho danh từ số nhiều.",
+          "theirs": "Đại từ sở hữu mang nghĩa 'của họ', không thay thế được cho chủ ngữ chỉ người 'The accountants'."
+        }
+      },
+      "id": "ex_50"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "After years of saving, Ms. Riley was finally able to purchase _______ home in a popular suburb",
+      "options": [
+        "her own",
+        "she",
+        "herself",
+        "hers"
+      ],
+      "correctAnswer": "her own",
+      "explanation": {
+        "translation": "Sau nhiều năm tiết kiệm, cô Riley cuối cùng đã có thể mua ngôi nhà của riêng mình ở một vùng ngoại ô đông đúc.",
+        "keySignal": "Ms. Riley ... purchase _______ home",
+        "rule": "Trước danh từ ('home') cần Tính từ sở hữu (hoặc 'tính từ sở hữu + own' để nhấn mạnh sự sở hữu riêng).",
+        "whyCorrect": "'Home' là danh từ đằng sau chỗ trống nên cần dạng sở hữu bổ nghĩa; 'her own' nhấn mạnh 'của riêng cô ấy'.",
+        "distractorBreakdown": {
+          "she": "Đại từ chủ ngữ 'she' không thể đứng trực tiếp trước danh từ 'home' để bổ nghĩa sở hữu.",
+          "herself": "Đại từ phản thân không dùng như tính từ sở hữu trước danh từ 'home'.",
+          "hers": "Đại từ sở hữu đứng độc lập, không có danh từ theo sau (sai khi ghép thành 'hers home')."
+        }
+      },
+      "id": "ex_51"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "In order to finish the interviews, Ms. Asaki believes that _______ will need to stay in New York another day",
+      "options": [
+        "her",
+        "hers",
+        "herself",
+        "she"
+      ],
+      "correctAnswer": "she",
+      "explanation": {
+        "translation": "Để hoàn tất các buổi phỏng vấn, cô Asaki tin rằng cô ấy sẽ cần ở lại New York thêm một ngày nữa.",
+        "keySignal": "Ms. Asaki believes that _______ will need",
+        "rule": "Sau 'that' mở đầu mệnh đề danh ngữ và trước động từ 'will need' cần Đại từ nhân xưng chủ ngữ.",
+        "whyCorrect": "Chủ ngữ thay thế cho 'Ms. Asaki' (nữ, số ít) đứng trước 'will need' bắt buộc là 'she'.",
+        "distractorBreakdown": {
+          "her": "'Her' là đại từ tân ngữ hoặc tính từ sở hữu, không làm chủ ngữ đứng trước 'will need'.",
+          "hers": "'Hers' là đại từ sở hữu ('của cô ấy'), sai ngữ cảnh chủ thể thực hiện hành động cần ở lại.",
+          "herself": "Đại từ phản thân không đứng một mình làm chủ ngữ của mệnh đề."
+        }
+      },
+      "id": "ex_52"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "A recent study found that people who have long commutes spend more time on _______ mobile phones",
+      "options": [
+        "theirs",
+        "them",
+        "they",
+        "their"
+      ],
+      "correctAnswer": "their",
+      "explanation": {
+        "translation": "Một nghiên cứu gần đây phát hiện rằng những người phải đi làm xa dành nhiều thời gian hơn cho điện thoại di động của họ.",
+        "keySignal": "people ... on _______ mobile phones",
+        "rule": "Trước cụm danh từ ('mobile phones') cần Tính từ sở hữu (my, your, our, their, his, her, its).",
+        "whyCorrect": "Cụm danh từ 'mobile phones' cần tính từ sở hữu tương ứng với danh từ số nhiều 'people', chọn 'their'.",
+        "distractorBreakdown": {
+          "theirs": "Đại từ sở hữu đứng một mình, không đứng trước cụm danh từ 'mobile phones'.",
+          "them": "Đại từ tân ngữ không có chức năng sở hữu trước danh từ.",
+          "they": "Đại từ chủ ngữ không đứng trước danh từ để chỉ sự sở hữu."
+        }
+      },
+      "id": "ex_53"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The artist sent _______ best pieces to the gallery to be reviewed by the owner",
+      "options": [
+        "him",
+        "himself",
+        "his",
+        "he"
+      ],
+      "correctAnswer": "his",
+      "explanation": {
+        "translation": "Người nghệ sĩ đã gửi những tác phẩm xuất sắc nhất của mình đến phòng trưng bày để chủ phòng tranh xem xét.",
+        "keySignal": "The artist sent _______ best pieces",
+        "rule": "Trước cụm danh từ ('best pieces') cần Tính từ sở hữu phù hợp với chủ ngữ 'The artist'.",
+        "whyCorrect": "Chỗ trống đứng trước cụm danh từ 'best pieces', chỉ có tính từ sở hữu 'his' phù hợp.",
+        "distractorBreakdown": {
+          "him": "Đại từ tân ngữ không dùng trước cụm danh từ 'best pieces' để chỉ sở hữu.",
+          "himself": "Đại từ phản thân không đứng trước danh từ thay cho tính từ sở hữu.",
+          "he": "Đại từ chủ ngữ không thể bổ nghĩa trực tiếp cho cụm danh từ 'best pieces'."
+        }
+      },
+      "id": "ex_54"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Traditionally, health care practitioners are required to obtain licenses from the country where _______ practice",
+      "options": [
+        "themselves",
+        "theirs",
+        "their",
+        "they"
+      ],
+      "correctAnswer": "they",
+      "explanation": {
+        "translation": "Theo truyền thống, các chuyên viên y tế được yêu cầu phải có giấy phép từ quốc gia nơi họ hành nghề.",
+        "keySignal": "practitioners ... where _______ practice",
+        "rule": "Sau trạng từ quan hệ 'where' là một mệnh đề đầy đủ (S + V); đứng trước động từ 'practice' cần Đại từ chủ ngữ.",
+        "whyCorrect": "Cần đại từ chủ ngữ thay cho danh từ số nhiều 'health care practitioners' trước động từ 'practice', chọn 'they'.",
+        "distractorBreakdown": {
+          "themselves": "Đại từ phản thân không đứng làm chủ ngữ cho động từ 'practice'.",
+          "theirs": "Đại từ sở hữu không đóng vai trò chủ ngữ thực hiện hành động 'practice'.",
+          "their": "Tính từ sở hữu phải đi kèm danh từ theo sau, không đứng ngay trước động từ 'practice'."
+        }
+      },
+      "id": "ex_55"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Please instruct employees with questions concerning the new payroll policy to contact _______ or Ms. Sigh directly",
+      "options": [
+        "my",
+        "mine",
+        "me",
+        "I"
+      ],
+      "correctAnswer": "me",
+      "explanation": {
+        "translation": "Vui lòng hướng dẫn nhân viên có thắc mắc về chính sách tính lương mới liên hệ trực tiếp với tôi hoặc cô Sigh.",
+        "keySignal": "to contact _______ or Ms. Sigh",
+        "rule": "Sau ngoại động từ ('contact') cần Đại từ tân ngữ (me, you, us, them, him, her, it), kể cả khi nối bằng 'or'.",
+        "whyCorrect": "Chỗ trống là tân ngữ của động từ 'contact' (song song với 'Ms. Sigh'), do đó dùng đại từ tân ngữ 'me'.",
+        "distractorBreakdown": {
+          "my": "Tính từ sở hữu thiếu danh từ đi kèm phía sau.",
+          "mine": "Đại từ sở hữu mang nghĩa 'cái của tôi', sai nghĩa khi làm tân ngữ chỉ người nhận liên hệ của động từ 'contact'.",
+          "I": "Đại từ chủ ngữ không đứng sau ngoại động từ 'contact' để làm tân ngữ."
+        }
+      },
+      "id": "ex_56"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Mr. Yamata is prepared to assist Ms. Hahn's clients while _______ conducts a training seminar in New York",
+      "options": [
+        "hers",
+        "she",
+        "herself",
+        "her"
+      ],
+      "correctAnswer": "she",
+      "explanation": {
+        "translation": "Ông Yamata sẵn sàng hỗ trợ các khách hàng của cô Hahn trong khi cô ấy chủ trì hội thảo đào tạo tại New York.",
+        "keySignal": "while _______ conducts",
+        "rule": "Sau liên từ 'while' là một mệnh đề (S + V); vị trí trước động từ 'conducts' cần Đại từ chủ ngữ.",
+        "whyCorrect": "Động từ 'conducts' chia ngôi thứ 3 số ít và ngữ cảnh chỉ người chủ trì hội thảo là 'Ms. Hahn', nên chọn đại từ chủ ngữ 'she'.",
+        "distractorBreakdown": {
+          "hers": "Đại từ sở hữu không thay thế cho chủ ngữ thực hiện hành động 'conducts'.",
+          "herself": "Đại từ phản thân không dùng làm chủ ngữ đứng trước động từ 'conducts'.",
+          "her": "Đại từ tân ngữ/tính từ sở hữu không đứng làm chủ ngữ sau liên từ 'while'."
+        }
+      },
+      "id": "ex_57"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Ms. Iwata handed out copies of the agenda that _______ had printed for the meeting",
+      "options": [
+        "hers",
+        "her",
+        "she",
+        "herself"
+      ],
+      "correctAnswer": "she",
+      "explanation": {
+        "translation": "Cô Iwata đã phát các bản sao chương trình nghị sự mà cô ấy đã in cho cuộc họp.",
+        "keySignal": "Ms. Iwata ... that _______ had printed",
+        "rule": "Trong mệnh đề quan hệ có tân ngữ đứng trước ('that' thay cho 'copies of the agenda'), vị trí trước động từ 'had printed' cần Đại từ chủ ngữ.",
+        "whyCorrect": "Cần đại từ chủ ngữ thay thế cho 'Ms. Iwata' để thực hiện hành động 'had printed', nên chọn 'she'.",
+        "distractorBreakdown": {
+          "hers": "Đại từ sở hữu không thể làm chủ ngữ của động từ 'had printed'.",
+          "her": "Đại từ tân ngữ hoặc tính từ sở hữu không đứng trước động từ 'had printed' làm chủ ngữ.",
+          "herself": "Đại từ phản thân không đứng một mình làm chủ ngữ trong mệnh đề quan hệ."
+        }
+      },
+      "id": "ex_58"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The company travel agency often have flights available at prices that are lower than those you could obtain _______",
+      "options": [
+        "itself",
+        "himself",
+        "yourself",
+        "myself"
+      ],
+      "correctAnswer": "yourself",
+      "explanation": {
+        "translation": "Công ty du lịch của tập đoàn thường có sẵn các chuyến bay với mức giá thấp hơn mức giá mà tự bạn có thể tự mua được.",
+        "keySignal": "those you could obtain _______",
+        "rule": "Đại từ phản thân (myself, yourself, himself, itself...) dùng để nhấn mạnh cho chủ ngữ của chính mệnh đề chứa nó.",
+        "whyCorrect": "Chủ ngữ của mệnh đề quan hệ 'you could obtain _______' là 'you', nên đại từ phản thân nhấn mạnh phải là 'yourself' (tự bạn).",
+        "distractorBreakdown": {
+          "itself": "Đại từ phản thân ngôi thứ 3 số ít, khớp với 'agency' nhưng không khớp với chủ ngữ 'you' của động từ 'could obtain'.",
+          "himself": "Đại từ phản thân nam giới ngôi thứ 3 số ít, không tương ứng với chủ ngữ 'you'.",
+          "myself": "Đại từ phản thân ngôi thứ 1 số ít ('I'), không tương ứng với chủ ngữ 'you'."
+        }
+      },
+      "id": "ex_59"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Although the team members _______ were not available, the coach was happy to be interviewed.",
+      "options": [
+        "themselves",
+        "they",
+        "theirs",
+        "them"
+      ],
+      "correctAnswer": "themselves",
+      "explanation": {
+        "translation": "Mặc dù chính các thành viên trong đội không thể có mặt, huấn luyện viên vẫn rất vui lòng trả lời phỏng vấn.",
+        "keySignal": "the team members _______ were not available",
+        "rule": "Đại từ phản thân có thể đứng ngay sau danh từ/đại từ chủ ngữ để nhấn mạnh nghĩa 'chính ai đó'.",
+        "whyCorrect": "Cần đại từ phản thân số nhiều khớp với 'the team members' để nhấn mạnh nghĩa 'chính các thành viên', nên chọn 'themselves'.",
+        "distractorBreakdown": {
+          "they": "Đại từ nhân xưng chủ ngữ, đứng ngay sau chủ ngữ 'the team members' sẽ gây lặp chủ ngữ sai ngữ pháp.",
+          "theirs": "Đại từ sở hữu ('của họ'), không có chức năng nhấn mạnh đứng ngay sau danh từ chủ ngữ.",
+          "them": "Đại từ tân ngữ, không dùng để nhấn mạnh ngay sau chủ ngữ."
+        }
+      },
+      "id": "ex_60"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "All of the presenters at the marketing seminar introduced _______ to the audience before beginning to speak",
+      "options": [
+        "they",
+        "theirs",
+        "them",
+        "themselves"
+      ],
+      "correctAnswer": "themselves",
+      "explanation": {
+        "translation": "Tất cả các diễn giả tại hội thảo tiếp thị đều tự giới thiệu bản thân với khán giả trước khi bắt đầu phát biểu.",
+        "keySignal": "presenters ... introduced _______ to the audience",
+        "rule": "Khi chủ ngữ và tân ngữ chỉ cùng một đối tượng (hành động tác động lên chính mình), dùng đại từ phản thân làm tân ngữ.",
+        "whyCorrect": "Chủ ngữ 'All of the presenters' (số nhiều) thực hiện hành động tự giới thiệu chính mình, nên tân ngữ phải là đại từ phản thân 'themselves'.",
+        "distractorBreakdown": {
+          "they": "Đại từ chủ ngữ, không thể đứng ở vị trí tân ngữ sau ngoại động từ 'introduced'.",
+          "theirs": "Đại từ sở hữu (thay cho 'their + N'), sai chức năng và ngữ nghĩa sau 'introduced'.",
+          "them": "Đại từ tân ngữ chỉ đối tượng khác với chủ ngữ, trong khi ở đây người nói tự giới thiệu chính bản thân họ."
+        }
+      },
+      "id": "ex_61"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr.Kim went to Beijing by _______ for a digital media conference and met several potential client there",
+      "options": [
+        "he",
+        "him",
+        "his",
+        "himself"
+      ],
+      "correctAnswer": "himself",
+      "explanation": {
+        "translation": "Ông Kim đã một mình đến Bắc Kinh dự hội nghị truyền thông kỹ thuật số và đã gặp một số khách hàng tiềm năng tại đó.",
+        "keySignal": "Mr.Kim went to Beijing by _______",
+        "rule": "Cụm cố định 'by + đại từ phản thân' mang nghĩa 'một mình, tự mình' (tương đương 'alone').",
+        "whyCorrect": "Chủ ngữ là 'Mr. Kim' (nam giới, số ít) kết hợp cấu trúc 'by oneself' (một mình) nên chọn 'himself'.",
+        "distractorBreakdown": {
+          "he": "Đại từ chủ ngữ, không đứng sau giới từ 'by'.",
+          "him": "'By him' mang nghĩa 'bởi anh ấy' hoặc 'cạnh anh ấy', không mang nghĩa 'một mình'.",
+          "his": "Tính từ/đại từ sở hữu, không đi với 'by' để tạo thành ngữ nghĩa 'một mình'."
+        }
+      },
+      "id": "ex_62"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The administrator can provide customers with a customized website that allows users to update _______ personal information",
+      "options": [
+        "they",
+        "theirs",
+        "them",
+        "their own"
+      ],
+      "correctAnswer": "their own",
+      "explanation": {
+        "translation": "Quản trị viên có thể cung cấp cho khách hàng một trang web tùy chỉnh cho phép người dùng tự cập nhật thông tin cá nhân của riêng họ.",
+        "keySignal": "users to update _______ personal information",
+        "rule": "Trước danh từ hoặc cụm danh từ cần tính từ sở hữu (hoặc 'tính từ sở hữu + own') để biểu thị sự sở hữu.",
+        "whyCorrect": "Phía sau chỗ trống là cụm danh từ 'personal information' và đối tượng sở hữu là 'users' (số nhiều), nên dùng 'their own'.",
+        "distractorBreakdown": {
+          "they": "Đại từ chủ ngữ, không đứng trước cụm danh từ 'personal information' để chỉ sở hữu.",
+          "theirs": "Đại từ sở hữu đứng độc lập một mình, không đi kèm danh từ theo sau.",
+          "them": "Đại từ tân ngữ, không có chức năng bổ nghĩa sở hữu trước danh từ."
+        }
+      },
+      "id": "ex_63"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The landlord tenant law requires that tenants remove _______ belongings when vacating the rented residence",
+      "options": [
+        "them",
+        "they",
+        "their",
+        "themselves"
+      ],
+      "correctAnswer": "their",
+      "explanation": {
+        "translation": "Luật chủ nhà - người thuê quy định rằng người thuê nhà phải dọn sạch đồ đạc của họ khi trả lại nơi ở đã thuê.",
+        "keySignal": "tenants remove _______ belongings",
+        "rule": "Trước danh từ cần dùng tính từ sở hữu (my, your, his, her, its, our, their) chứ không dùng đại từ nhân xưng hay phản thân.",
+        "whyCorrect": "Trước danh từ 'belongings' cần tính từ sở hữu chỉ đối tượng 'tenants' (số nhiều), nên chọn 'their'.",
+        "distractorBreakdown": {
+          "them": "Đại từ tân ngữ, không dùng trước danh từ để chỉ sự sở hữu.",
+          "they": "Đại từ chủ ngữ, sai chức năng ngữ pháp trước danh từ 'belongings'.",
+          "themselves": "Đại từ phản thân, không dùng thay cho tính từ sở hữu trước danh từ."
+        }
+      },
+      "id": "ex_64"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Please return the books to the library by the indicated date so that other patrons can borrow _______ freely",
+      "options": [
+        "it",
+        "its own",
+        "them",
+        "themselves"
+      ],
+      "correctAnswer": "them",
+      "explanation": {
+        "translation": "Vui lòng trả sách cho thư viện đúng ngày quy định để những độc giả khác có thể mượn chúng một cách thoải mái.",
+        "keySignal": "return the books ... patrons can borrow _______",
+        "rule": "Đại từ tân ngữ (me, him, her, it, us, them) thay cho danh từ đứng trước khi làm tân ngữ và khác với chủ ngữ của mệnh đề.",
+        "whyCorrect": "Tân ngữ của 'borrow' thay thế cho danh từ số nhiều 'the books' ở mệnh đề trước, nên chọn đại từ tân ngữ số nhiều 'them'.",
+        "distractorBreakdown": {
+          "it": "Đại từ số ít, không thay thế được cho danh từ số nhiều 'the books'.",
+          "its own": "Cụm sở hữu số ít, vừa sai số ít/số nhiều vừa thiếu danh từ theo sau.",
+          "themselves": "Đại từ phản thân chỉ dùng khi tân ngữ trùng với chủ ngữ ('other patrons'), không thể thay cho 'the books'."
+        }
+      },
+      "id": "ex_65"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Since Ms. Huff's lecture dealt with the most controversial topic, the audience directed the majority of its questions to _______",
+      "options": [
+        "herself",
+        "hers",
+        "her",
+        "she"
+      ],
+      "correctAnswer": "her",
+      "explanation": {
+        "translation": "Vì bài giảng của cô Huff đề cập đến chủ đề gây tranh cãi nhất, khán giả đã hướng phần lớn câu hỏi về phía cô ấy.",
+        "keySignal": "the audience directed the majority of its questions to _______",
+        "rule": "Sau giới từ dùng đại từ tân ngữ; chỉ dùng đại từ phản thân nếu tân ngữ trùng với chủ ngữ của chính mệnh đề đó.",
+        "whyCorrect": "Sau giới từ 'to' cần đại từ tân ngữ chỉ 'Ms. Huff'. Do chủ ngữ mệnh đề này là 'the audience' (khác cô Huff) nên phải chọn 'her', không chọn 'herself'.",
+        "distractorBreakdown": {
+          "herself": "Bẫy phổ biến: chủ ngữ của mệnh đề chính là 'the audience', không phải 'Ms. Huff', nên không thể dùng đại từ phản thân.",
+          "hers": "Đại từ sở hữu ('cái của cô ấy'), sai nghĩa khi cần tân ngữ chỉ trực tiếp cô Huff sau giới từ 'to'.",
+          "she": "Đại từ chủ ngữ, không đứng sau giới từ 'to'."
+        }
+      },
+      "id": "ex_66"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Mr. Hawkins hoped that hiring the career coach would enable _______ to pursue certain goals.",
+      "options": [
+        "himself",
+        "him",
+        "his",
+        "he"
+      ],
+      "correctAnswer": "him",
+      "explanation": {
+        "translation": "Ông Hawkins hy vọng rằng việc thuê huấn luyện viên nghề nghiệp sẽ giúp ông theo đuổi được những mục tiêu nhất định.",
+        "keySignal": "hiring the career coach would enable _______ to pursue",
+        "rule": "Xác định đúng chủ ngữ của chính động từ chứa tân ngữ: trong mệnh đề danh ngữ 'that [hiring...] would enable O to V', chủ ngữ là 'hiring...' chứ không phải chủ ngữ câu ngoài.",
+        "whyCorrect": "Chủ ngữ trực tiếp của 'would enable' là 'hiring the career coach' (việc thuê huấn luyện viên), khác với 'Mr. Hawkins', nên tân ngữ chỉ ông Hawkins phải là 'him'.",
+        "distractorBreakdown": {
+          "himself": "Bẫy kinh điển: chủ ngữ của động từ 'would enable' là cụm danh động từ 'hiring the career coach', không phải 'Mr. Hawkins', nên không dùng đại từ phản thân.",
+          "his": "Tính từ/đại từ sở hữu, không làm tân ngữ trong cấu trúc 'enable + O + to V'.",
+          "he": "Đại từ chủ ngữ, không đứng ở vị trí tân ngữ sau 'enable'."
+        }
+      },
+      "id": "ex_67"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Modern fans of Mr. Montano's books may be surprised to learn that few of _______ were popular with critics upon release.",
+      "options": [
+        "theirs",
+        "their",
+        "them",
+        "themselves"
+      ],
+      "correctAnswer": "them",
+      "explanation": {
+        "translation": "Người hâm mộ hiện đại các cuốn sách của ông Montano có thể sẽ ngạc nhiên khi biết rằng rất ít cuốn trong số đó được giới phê bình ưa chuộng khi mới phát hành.",
+        "keySignal": "Mr. Montano's books ... few of _______ were popular",
+        "rule": "Cấu trúc 'lượng từ + of + đại từ tân ngữ' (few of them, most of them, some of them) dùng để thay cho danh từ số nhiều đã nhắc trước đó.",
+        "whyCorrect": "Sau 'few of' cần đại từ tân ngữ số nhiều thay cho 'Mr. Montano's books', nên chọn 'them'.",
+        "distractorBreakdown": {
+          "theirs": "Đại từ sở hữu ('những cuốn của họ'), không phù hợp khi cần thay thế trực tiếp cho cụm danh từ 'Mr. Montano's books'.",
+          "their": "Tính từ sở hữu, bắt buộc phải có danh từ theo sau.",
+          "themselves": "Đại từ phản thân, không dùng sau 'few of' để thay thế cho danh từ làm chủ ngữ."
+        }
+      },
+      "id": "ex_68"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The warehouse manager praised the members of the spinkler installation team for _______ skilled and careful work.",
+      "options": [
+        "they",
+        "them",
+        "theirs",
+        "their"
+      ],
+      "correctAnswer": "their",
+      "explanation": {
+        "translation": "Quản lý kho đã khen ngợi các thành viên của đội lắp đặt hệ thống phun nước chữa cháy vì công việc khéo léo và cẩn thận của họ.",
+        "keySignal": "the members ... for _______ skilled and careful work",
+        "rule": "Trước cụm danh từ ('tính từ + danh từ') luôn dùng tính từ sở hữu phù hợp với chủ thể sở hữu.",
+        "whyCorrect": "Phía sau chỗ trống là cụm danh từ 'skilled and careful work' thuộc về 'the members' (số nhiều), nên chọn tính từ sở hữu 'their'.",
+        "distractorBreakdown": {
+          "they": "Đại từ chủ ngữ, không đứng trước cụm danh từ để chỉ sở hữu.",
+          "them": "Đại từ tân ngữ, không làm định từ sở hữu trước danh từ 'work'.",
+          "theirs": "Đại từ sở hữu đứng độc lập, không đứng trước cụm danh từ 'skilled and careful work'."
+        }
+      },
+      "id": "ex_69"
     }
   ]
 }

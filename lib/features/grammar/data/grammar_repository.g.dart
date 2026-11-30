@@ -54,4 +54,4 @@ final class GrammarRepositoryProvider
   }
 }
 
-String _$grammarRepositoryHash() => r'f66a780ac8eeb22fe6032e65974a8cbe0e1e810f';
+String _$grammarRepositoryHash() => r'9691fb08271c25dcba0a3585002da1a7983b248e';

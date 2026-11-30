@@ -15,6 +15,7 @@ import 'package:flanki/features/grammar/ui/widgets/error_id_question_widget.dart
 import 'package:flanki/features/grammar/ui/widgets/explanation_sheet.dart';
 import 'package:flanki/features/grammar/ui/grammar_catalog_screen.dart';
 import 'package:flanki/features/grammar/ui/grammar_theory_screen.dart';
+import 'package:flanki/features/grammar/ui/widgets/grammar_cheatsheet_modal.dart';
 import 'package:flanki/features/grammar/ui/widgets/grammar_concept_card_view.dart';
 import 'package:flanki/features/grammar/ui/widgets/grammar_key_beautifier.dart';
 import 'package:flanki/core/widgets/rich_card_content.dart';
@@ -271,7 +272,9 @@ void main() {
           level: GrammarLevel.foundation,
           coreConcept:
               '<b>Hiện tại đơn</b> diễn tả chân lý:\n- Sự thật hiển nhiên',
-          formulas: {'presentSimple': 'Khẳng định: <code>S + V(s/es)</code>'},
+          formulas: {
+            'presentSimpleForm': 'Khẳng định: <code>S + V(s/es)</code>',
+          },
           commonTraps: [
             GrammarTrap(
               trap: 'Bẫy 1: <span style="color: #f59e0b;">Stative verb</span>',
@@ -292,6 +295,7 @@ void main() {
               grammarUnitsProvider.overrideWith((ref) async => [unit]),
               grammarUnitProvider(unit.unitId)
                   .overrideWith((ref) async => unit),
+              grammarRepositoryProvider.overrideWithValue(repo),
             ],
             child: wrapWithTheme(
               const GrammarTheoryScreen(unitId: 'test_unit_01'),
@@ -300,9 +304,12 @@ void main() {
         );
         await tester.pumpAndSettle();
 
-        expect(find.text('Present Simple vs Continuous'), findsOneWidget);
+        expect(find.text('Present Simple vs Continuous'), findsWidgets);
         expect(findRichText('Hiện tại đơn diễn tả chân lý'), findsOneWidget);
-        expect(findRichText('Hiện tại đơn (Present Simple)'), findsOneWidget);
+        expect(
+          findRichText('Công thức thì Hiện tại đơn (Present Simple)'),
+          findsOneWidget,
+        );
         expect(find.byType(RichCardContent), findsWidgets);
       },
     );
@@ -335,6 +342,7 @@ void main() {
               grammarUnitsProvider.overrideWith((ref) async => [unit]),
               grammarUnitProvider(unit.unitId)
                   .overrideWith((ref) async => unit),
+              grammarRepositoryProvider.overrideWithValue(repo),
             ],
             child: wrapWithTheme(
               const GrammarTheoryScreen(unitId: 'test_unit_01'),
@@ -377,6 +385,7 @@ void main() {
           overrides: [
             grammarUnitsProvider.overrideWith((ref) async => [unit]),
             grammarUnitProvider(unit.unitId).overrideWith((ref) async => unit),
+            grammarRepositoryProvider.overrideWithValue(repo),
           ],
           child: wrapWithTheme(
             const GrammarTheoryScreen(unitId: 'test_unit_01'),
@@ -387,9 +396,13 @@ void main() {
 
       // Mobile does NOT show desktop TOC card
       expect(find.text('Mục Lục Chuyên Đề'), findsNothing);
-      // Mobile renders Practice action button in AppBar instead of sticky bottom CTA
+      // Mobile renders Sticky Bottom Footer with 0/0 progress, Practice CTA & Bookmark toggle
+      expect(find.text('0/0'), findsOneWidget);
       expect(find.text('Luyện Tập'), findsOneWidget);
-      expect(find.text('Bắt Đầu Luyện Tập 15 Câu Ngay'), findsNothing);
+      expect(find.byIcon(LucideIcons.bookmark), findsOneWidget);
+      await tester.tap(find.byIcon(LucideIcons.bookmark));
+      await tester.pumpAndSettle();
+      expect(find.byIcon(LucideIcons.bookmarkCheck), findsOneWidget);
     });
 
     testWidgets(
@@ -427,6 +440,7 @@ void main() {
               grammarUnitsProvider.overrideWith((ref) async => [unit]),
               grammarUnitProvider(unit.unitId)
                   .overrideWith((ref) async => unit),
+              grammarRepositoryProvider.overrideWithValue(repo),
             ],
             child: wrapWithTheme(
               const GrammarTheoryScreen(unitId: 'test_unit_tabs'),
@@ -574,16 +588,16 @@ void main() {
 
     test('GrammarKeyBeautifier formats mapped keys and unmapped camelCase keys properly', () {
       expect(
-        GrammarKeyBeautifier.format('whenWhileRules'),
-        'Quy tắc kết hợp liên từ When, While & As',
+        GrammarKeyBeautifier.format('presentSimpleForm'),
+        'Công thức thì Hiện tại đơn (Present Simple)',
       );
       expect(
-        GrammarKeyBeautifier.format('pastHabitsAndStative'),
-        'Thói quen quá khứ (Used to / Would) & Động từ trạng thái',
+        GrammarKeyBeautifier.format('presentPerfectSince'),
+        'Cấu trúc phối thì với Since',
       );
       expect(
-        GrammarKeyBeautifier.format('pyramidTimeAndPlace'),
-        'Kim tự tháp không gian & thời gian (In - On - At)',
+        GrammarKeyBeautifier.format('irregularVerbsGuide'),
+        'Bảng Động từ Bất quy tắc (Irregular Verbs — 9 trang)',
       );
       expect(
         GrammarKeyBeautifier.format('unmappedSpecialSyntaxRule'),
@@ -595,14 +609,30 @@ void main() {
       'GrammarConceptCardView does not render hardcoded interactive widgets for any units',
       (tester) async {
         const unit02 = GrammarUnit(
-          unitId: 'unit-02-past-simple-vs-continuous',
-          title: 'Unit 02: Past Simple vs. Past Continuous',
+          unitId: 'unit-02-passive',
+          title: 'Unit 02: Passive Voice',
           category: GrammarCategory.tenses,
           level: GrammarLevel.foundation,
           coreConcept: 'Tư duy cốt lõi về tính trọn vẹn.\n\n1. Quá khứ đơn: Completed\n- Đã xong\n\n2. Quá khứ tiếp diễn: In progress\n- Đang diễn ra',
           formulas: {},
           commonTraps: [],
           extraGuides: {},
+          contrastMatrix: GrammarContrastData(
+            left: GrammarContrastAspectData(
+              title: 'Chủ động (Active)',
+              subtitle: 'Subject performs action',
+              nature: 'Chủ ngữ thực hiện hành động',
+              example: 'The manager signed the contract.',
+              meaning: 'Nhấn mạnh người thực hiện',
+            ),
+            right: GrammarContrastAspectData(
+              title: 'Bị động (Passive)',
+              subtitle: 'Subject receives action',
+              nature: 'Chủ ngữ chịu tác động',
+              example: 'The contract was signed.',
+              meaning: 'Nhấn mạnh đối tượng chịu tác động',
+            ),
+          ),
           exercises: [],
         );
 
@@ -644,6 +674,55 @@ void main() {
         // Theory accordion remains functional
         final accordionButton = find.text('Đọc chi tiết lý thuyết (2 mục)');
         expect(accordionButton, findsOneWidget);
+      },
+    );
+
+    testWidgets(
+      'GrammarConceptCardView parses Ms. Thanh bold-prefixed sections and shows contrastMatrix',
+      (tester) async {
+        const unit01Style = GrammarUnit(
+          unitId: 'unit-01-tenses',
+          title: 'Unit 01: Thì trong tiếng Anh (Tenses)',
+          category: GrammarCategory.tenses,
+          level: GrammarLevel.foundation,
+          coreConcept:
+              '<b>1. Nhóm thì Hiện tại (Present)</b><br/>- Hiện tại đơn: Chân lý.<br/><br/>'
+              '<b>2. Nhóm thì Quá khứ (Past)</b><br/>- Quá khứ đơn: Đã kết thúc.',
+          contrastMatrix: GrammarContrastData(
+            left: GrammarContrastAspectData(
+              title: 'Hiện tại đơn',
+              subtitle: 'Thói quen',
+              nature: 'Bền vững',
+              example: 'He works here.',
+              meaning: 'Lâu dài',
+            ),
+            right: GrammarContrastAspectData(
+              title: 'Hiện tại tiếp diễn',
+              subtitle: 'Tạm thời',
+              nature: 'Đang diễn ra',
+              example: 'He is working today.',
+              meaning: 'Ngắn hạn',
+            ),
+          ),
+          formulas: {},
+          commonTraps: [],
+          exercises: [],
+        );
+
+        await tester.pumpWidget(
+          wrapWithTheme(
+            const SingleChildScrollView(
+              child: GrammarConceptCardView(unit: unit01Style, isMobile: true),
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+
+        expect(
+          find.text('Bảng so sánh đối đầu (Quick Contrast)'),
+          findsOneWidget,
+        );
+        expect(find.text('Đọc chi tiết lý thuyết (2 mục)'), findsOneWidget);
       },
     );
 
@@ -1030,6 +1109,123 @@ void main() {
         expect(find.text('Chính xác! Rất tốt!'), findsOneWidget);
         expect(find.text('Câu Tiếp Theo'), findsOneWidget);
         expect(findRichText('Tôi đã về nhà hôm qua.'), findsOneWidget);
+      },
+    );
+
+    testWidgets(
+      'GrammarPracticeScreen hides listening transcript pre-submit and reveals it post-submit',
+      (tester) async {
+        const listeningUnit = GrammarUnit(
+          unitId: 'unit-16-listening-test',
+          title: 'Unit 16: Listening Part 2',
+          category: GrammarCategory.capstone,
+          level: GrammarLevel.foundation,
+          kind: GrammarUnitKind.listening,
+          coreConcept: 'Part 2',
+          formulas: {},
+          commonTraps: [],
+          exercises: [
+            GrammarExercise(
+              id: 'ex_01',
+              type: GrammarExerciseType.listening,
+              difficulty: GrammarDifficulty.recognition,
+              prompt: '',
+              options: ['A', 'B', 'C'],
+              correctAnswer: 'B',
+              audioUrl: 'toeic/foundation/audio/part2_test1.mp3',
+              transcript: 'Where is the finance folder? B. On the top shelf.',
+              explanation: GrammarExplanation(
+                translation: 'Thư mục tài chính ở đâu?',
+                keySignal: 'Where',
+                rule: 'WH-question địa điểm',
+                whyCorrect: 'B trả lời đúng địa điểm On the top shelf.',
+              ),
+            ),
+          ],
+        );
+
+        final container = ProviderContainer(
+          overrides: [grammarRepositoryProvider.overrideWithValue(repo)],
+        );
+        addTearDown(container.dispose);
+        final notifier = container.read(
+          grammarSessionNotifierProvider.notifier,
+        );
+        notifier.startUnitSession(listeningUnit);
+
+        await tester.pumpWidget(
+          UncontrolledProviderScope(
+            container: container,
+            child: wrapWithTheme(
+              const GrammarPracticeScreen(unitId: 'unit-16-listening-test'),
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+
+        expect(find.text('LUYỆN NGHE'), findsOneWidget);
+        expect(findRichText('Where is the finance folder?'), findsNothing);
+        expect(find.text('C'), findsWidgets);
+        expect(find.text('D'), findsNothing);
+
+        notifier.selectAnswer('B');
+        notifier.submitAnswer();
+        await tester.pumpAndSettle();
+
+        expect(find.text('Nội dung nghe (Transcript)'), findsOneWidget);
+        expect(findRichText('Where is the finance folder?'), findsOneWidget);
+      },
+    );
+
+    testWidgets(
+      'GrammarCheatsheetModal filters 4 reference tables and formulas live',
+      (tester) async {
+        const refUnit = GrammarUnit(
+          unitId: 'unit-01-tenses',
+          title: 'Unit 01: Thì trong tiếng Anh',
+          category: GrammarCategory.tenses,
+          level: GrammarLevel.foundation,
+          coreConcept: 'Core',
+          formulas: {
+            'presentSimpleForm': '<code>S + V(s/es)</code>',
+            'pastSimpleForm': '<code>S + V2/Ved</code>',
+          },
+          commonTraps: [],
+          extraGuides: {
+            'irregularVerbsGuide':
+                '<table><thead><tr><th>V1</th><th>V2</th><th>V3</th></tr></thead>'
+                '<tbody><tr><td>abide</td><td>abode</td><td>abode</td></tr>'
+                '<tr><td>arise</td><td>arose</td><td>arisen</td></tr></tbody></table>',
+          },
+          exercises: [],
+        );
+
+        await tester.pumpWidget(
+          wrapWithTheme(const GrammarCheatsheetModal(units: [refUnit])),
+        );
+        await tester.pumpAndSettle();
+
+        expect(find.text('Sổ tay Tra cứu Ngữ pháp'), findsOneWidget);
+        expect(findRichText('abide'), findsOneWidget);
+        expect(findRichText('arise'), findsWidgets);
+
+        await tester.enterText(find.byType(TextField), 'abide');
+        await tester.pumpAndSettle();
+        expect(findRichText('abide'), findsOneWidget);
+        expect(findRichText('arise'), findsNothing);
+
+        await tester.tap(find.text('Công thức & Bẫy'));
+        await tester.pumpAndSettle();
+        await tester.enterText(find.byType(TextField), 'V2/Ved');
+        await tester.pumpAndSettle();
+        expect(
+          find.text('Công thức thì Quá khứ đơn (Past Simple)'),
+          findsOneWidget,
+        );
+        expect(
+          find.text('Công thức thì Hiện tại đơn (Present Simple)'),
+          findsNothing,
+        );
       },
     );
   });

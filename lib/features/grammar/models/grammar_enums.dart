@@ -11,7 +11,9 @@ enum GrammarExerciseType {
   @JsonValue('error_id')
   errorId('error_id', 'Error Identification'),
   @JsonValue('cloze')
-  cloze('cloze', 'Fill in the Blank');
+  cloze('cloze', 'Fill in the Blank'),
+  @JsonValue('listening')
+  listening('listening', 'Listening');
 
   final String value;
   final String label;
@@ -26,6 +28,8 @@ enum GrammarExerciseType {
         return l10n.grammarTypeErrorId;
       case GrammarExerciseType.cloze:
         return l10n.grammarTypeCloze;
+      case GrammarExerciseType.listening:
+        return l10n.grammarTypeListening;
     }
   }
 
@@ -37,23 +41,37 @@ enum GrammarExerciseType {
   }
 }
 
+/// Grammar unit content classification
+@JsonEnum(valueField: 'value')
+enum GrammarUnitKind {
+  @JsonValue('lesson')
+  lesson('lesson'),
+  @JsonValue('listening')
+  listening('listening'),
+  @JsonValue('reference')
+  reference('reference');
+
+  final String value;
+  const GrammarUnitKind(this.value);
+}
+
 /// Academic proficiency levels
 @JsonEnum(valueField: 'value')
 enum GrammarLevel {
   @JsonValue(1)
-  foundation(1, 'Foundation', 'Level 1: Foundation (8)', AppColors.accentBlue),
+  foundation(1, 'Foundation', 'Level 1: Foundation', AppColors.accentBlue),
   @JsonValue(2)
   intermediate(
     2,
     'Intermediate',
-    'Level 2: Intermediate (17)',
+    'Level 2: Intermediate',
     AppColors.accentPurple,
   ),
   @JsonValue(3)
   advanced(
     3,
     'Advanced C1/C2',
-    'Level 3: Advanced C1/C2 (11)',
+    'Level 3: Advanced C1/C2',
     AppColors.accentOrange,
   );
 

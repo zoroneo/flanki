@@ -5,6 +5,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../core/extensions/responsive_extensions.dart';
 import '../../../core/theme/app_tokens.dart';
+import '../../../core/widgets/flanki_status_pill.dart';
 import '../models/exam_models.dart';
 import '../providers/exam_session_notifier.dart';
 import 'widgets/exam_audio_player_bar.dart';
@@ -19,8 +20,13 @@ import 'widgets/exam_timer_badge.dart';
 
 class ExamTakingScreen extends HookConsumerWidget {
   final String examId;
+  final List<ExamQuestionModel>? drillQuestions;
 
-  const ExamTakingScreen({super.key, required this.examId});
+  const ExamTakingScreen({
+    super.key,
+    required this.examId,
+    this.drillQuestions,
+  });
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -29,9 +35,15 @@ class ExamTakingScreen extends HookConsumerWidget {
     final notifier = ref.read(examSessionProvider.notifier);
 
     useEffect(() {
-      Future.microtask(() => notifier.initSession(examId));
+      Future.microtask(() {
+        if (drillQuestions != null) {
+          notifier.initWrongNotebookDrill(drillQuestions!);
+        } else {
+          notifier.initSession(examId);
+        }
+      });
       return null;
-    }, [examId]);
+    }, [examId, drillQuestions]);
 
     final question = ref.watch(
       examSessionProvider.select((s) => s.currentQuestion),
@@ -40,7 +52,12 @@ class ExamTakingScreen extends HookConsumerWidget {
     // When exam finishes, navigate to result screen
     ref.listen<ExamSessionState>(examSessionProvider, (prev, next) {
       if (next.isFinished && next.submission != null) {
-        context.pushReplacement('/exams/$examId/result');
+        context.pushReplacement(
+          '/exams/$examId/result',
+          extra: next.isDrillMode
+              ? (submission: next.submission!, questions: next.questions)
+              : null,
+        );
       }
     });
 
@@ -230,9 +247,11 @@ class ExamTakingScreen extends HookConsumerWidget {
                             ExamTakingDialogs.showConfirmExit(context),
                       ),
                     ),
-                    const Align(
+                    Align(
                       alignment: Alignment.center,
-                      child: ExamTimerBadge(),
+                      child: drillQuestions != null
+                          ? FlankiStatusPill(label: l10n.wrongNotebook)
+                          : const ExamTimerBadge(),
                     ),
                     Align(
                       alignment: Alignment.centerRight,

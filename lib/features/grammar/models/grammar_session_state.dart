@@ -12,6 +12,7 @@ abstract class GrammarSessionState with _$GrammarSessionState {
   const factory GrammarSessionState({
     GrammarUnit? unit,
     @Default([]) List<GrammarExercise> exercises,
+    @Default([]) List<String> exerciseUnitIds,
     @Default(0) int currentIndex,
     String? selectedAnswer,
     @Default({}) Map<String, String> userAnswers,

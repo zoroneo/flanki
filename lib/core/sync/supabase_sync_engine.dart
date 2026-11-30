@@ -6,12 +6,10 @@ import '../logging/error_logger.dart';
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:dio/dio.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../config/supabase_config.dart';
 import '../database/database_service.dart';
-import '../database/media_storage_service.dart';
 import '../models/exam_models.dart';
 import '../services/exam_media_helper.dart';
 import '../../l10n/generated/app_localizations.dart';
@@ -458,38 +456,9 @@ class SupabaseSyncEngine {
   }
 
   Future<void> _cacheExamMediaOffline(List<ExamQuestionModel> questions) async {
-    final keys = ExamMediaHelper.extractMediaKeys(questions).toList();
-    if (keys.isEmpty) return;
-    final dio = Dio();
-    try {
-      const batchSize = SupabaseConfig.defaultMediaConcurrentTransfers;
-      for (var i = 0; i < keys.length; i += batchSize) {
-        final batch = keys.sublist(i, (i + batchSize).clamp(0, keys.length));
-        await Future.wait(
-          batch.map((key) async {
-            if (ExamMediaHelper.resolveCachedFile(key) != null) return;
-            try {
-              final url = ExamMediaHelper.resolvePublicUrl(key);
-              final resp = await dio.get<List<int>>(
-                url,
-                options: Options(responseType: ResponseType.bytes),
-              );
-              final bytes = resp.data;
-              if (bytes != null && bytes.isNotEmpty) {
-                await MediaStorageService.instance.saveMediaFile(
-                  ExamMediaHelper.localCacheFilename(key),
-                  bytes,
-                );
-              }
-            } catch (_) {
-              // Best-effort offline media cache; UI falls back to network URL
-            }
-          }),
-        );
-      }
-    } finally {
-      dio.close();
-    }
+    await ExamMediaHelper.cacheMediaKeys(
+      ExamMediaHelper.extractMediaKeys(questions),
+    );
   }
 
   /// Executes a full synchronization cycle: Push local outbox -> Pull remote deltas.

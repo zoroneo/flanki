@@ -1,375 +1,1885 @@
 {
-  "unitId": "unit-06-past-perfect-vs-past-simple",
-  "title": "Unit 06: Past Perfect vs. Past Simple (Quá khứ hoàn thành vs. Quá khứ đơn)",
-  "category": "tenses",
+  "unitId": "unit-06-relative-clauses",
+  "title": "Unit 06: Mệnh đề quan hệ & Rút gọn (Relative Clauses)",
+  "category": "clauses",
   "level": 1,
-  "coreConcept": "Tư duy cốt lõi của người bản xứ khi lựa chọn giữa Quá khứ hoàn thành (Past Perfect) và Quá khứ đơn (Past Simple) bắt nguồn từ BẢN ĐỒ THỜI GIAN ĐA TẦNG (Multi-layered Timeline) và ĐIỂM QUY CHIẾU QUÁ KHỨ (Past Reference Point / Anchor):<br/><br/>1. <b>Past Perfect</b> (<b>Had + V3/ed)</b> &mdash; 'The Past before the Past' (Quá khứ trước quá khứ):<br/>- Bản chất: Diễn tả một hành động xảy ra và ĐÃ HOÀN TẤT TRỌN VẸN TRƯỚC một thời điểm hoặc trước một hành động khác trong quá khứ.<br/>- Nguyên lý điểm tựa (<i>The Anchor Principle</i>): Past Perfect <b>KHÔNG</b> THỂ đứng một mình một cách cô lập nếu không có một mốc quy chiếu trong quá khứ (<i>Past Anchor</i>). Người bản ngữ dùng 'had + V3/ed' để báo hiệu cho người nghe: 'Hãy lùi lại một bước nữa trong dòng thời gian, sự kiện này là tiền đề / nguyên nhân cho sự kiện quá khứ mà tôi sắp kể'.<br/>- <i>Ví dụ:</i> 'When I arrived at the station, the train had left.' &rarr; Điểm tựa là lúc tôi đến (arrived - Past Simple), còn đoàn tàu rời đi trước đó (had left - Past Perfect).<br/><br/>2. <b>Past Simple</b> (<b>V2/ed)</b> &mdash; 'The Primary Past & Narrative Sequence' (Quá khứ chính & Chuỗi tự sự nối tiếp):<br/>- Hành động xảy ra sau trong mối quan hệ trước &mdash; sau với Past Perfect.<br/>- Chuỗi hành động liên tiếp tự nhiên (Narrative Sequence: A &rarr; B &rarr; C): Khi người nói liệt kê các sự kiện diễn ra tuần tự theo dòng thời gian tự nhiên của câu chuyện, TẤT CẢ đều chia ở Quá khứ đơn (<i>Past Simple</i>), hoàn toàn không cần dùng Past Perfect. Bản ngữ chuộng sự tinh gọn, không lạm dụng Past Perfect khi thứ tự thời gian đã hiển nhiên.<br/>- <i>Ví dụ:</i> '<i>He entered the office, turned on the computer, and checked his email.</i>' &rarr; Chuỗi hành động A -> B -> C đều chia Past Simple<br/><br/>3. <b>Bảng so sánh trực quan tư duy bản xứ</b>:<br/>- 'I lost my keys yesterday.' (Past Simple: Kể lại một sự kiện xảy ra tại mốc thời gian xác định hôm qua).<br/>- 'I couldn't enter the house because I had lost my keys.' (Past Perfect: Giải thích nguyên nhân xảy ra trước việc không vào được nhà trong quá khứ).",
-  "formulas": {
-    "pastPerfect": "<b>Khẳng định:</b> <code>S + had + V3/ed</code><br/><b>Phủ định:</b> <code>S + had not (hadn't) + V3/ed</code><br/><b>Nghi vấn:</b> <code>Had + S + V3/ed?</code>",
-    "pastSimple": "<b>Khẳng định:</b> <code>S + V2/ed</code><br/><b>Phủ định:</b> <code>S + did not (didn't) + V_bare</code><br/><b>Nghi vấn:</b> <code>Did + S + V_bare?</code>"
+  "kind": "lesson",
+  "coreConcept": "<b>1. Phân loại từ nối trong Mệnh đề quan hệ:</b><br/>- <b>Relative Pronoun (Đại từ quan hệ):</b> <code>Who</code>, <code>Whom</code>, <code>Which</code>, <code>That</code>, <code>Whose</code>.<br/>- <b>Relative Adverb (Trạng từ quan hệ):</b> <code>Where</code>, <code>When</code>, <code>Why</code>.<br/>- <b>Conjunction (Từ nối):</b> <code>How</code>, <code>What</code>.<br/><br/><b>2. Đại từ quan hệ (Danh từ + Đại từ quan hệ):</b><br/>- <b>Làm Chủ ngữ (Subject):</b> chỉ vật dùng <code>which / that</code>; chỉ người dùng <code>who / that</code>.<br/>- <b>Làm Tân ngữ (Object):</b> chỉ vật dùng <code>which / that</code>; chỉ người dùng <code>whom / that</code>.<br/>- <b>Sở hữu <code>WHOSE</code> (nghĩa: của):</b> dùng cho cả <b>người</b> và <b>vật</b>, đứng giữa 2 danh từ (<code>N + whose + N</code>).<br/><br/><b>3. Quy tắc dùng <code>THAT</code>:</b><br/>- <b>2 trường hợp KHÔNG BAO GIỜ dùng <code>THAT</code>:</b> (1) Sau dấu phẩy (<code>,</code>); (2) Sau giới từ (<code>in, on, at, of, to...</code>).<br/>- <b>2 trường hợp ƯU TIÊN dùng <code>THAT</code>:</b> (1) Danh từ phía trước chỉ cả <b>người và vật</b>; (2) Cấu trúc <code>The + số thứ tự / so sánh nhất + Noun + that</code>.<br/><br/><b>4. Mệnh đề quan hệ rút gọn (Reduced Relative Clauses):</b><br/>- <b>Điều kiện:</b> Dùng động từ rút gọn khi câu đã có đầy đủ <b>Chủ ngữ + Động từ chính (S + V)</b>.<br/>- <b><code>V-ing</code> (Chủ động):</b> phía sau có <b>Danh từ / Tân ngữ</b>.<br/>- <b><code>V-ed</code> (Bị động):</b> phía sau là <b>Giới từ / Không có tân ngữ</b>.<br/><br/><b>5. Trạng từ quan hệ (Relative Adverbs):</b><br/>- <code>Why</code> (lý do): <code>The reason + why + S + V</code> / <code>That's why + S + V</code>.<br/>- <code>When</code> (thời gian): <code>N (thời gian: schedule, itinerary, timetable...) + when + S + V</code>.<br/>- <code>Where</code> (nơi chốn): <code>N (nơi chốn: hallway, corridor, city, downtown...) + where + S + V</code>.",
+  "contrastMatrix": {
+    "left": {
+      "example": "The man <b>helping</b> <u>the customer</u> is the manager.",
+      "meaning": "Nhân viên/người thực hiện hành động (chủ động), phía sau có danh từ làm tân ngữ trực tiếp.",
+      "nature": "Chủ động + Danh từ (Tân ngữ trực tiếp) theo sau",
+      "subtitle": "Rút gọn mệnh đề quan hệ chủ động",
+      "title": "V-ing (Present Participle)"
+    },
+    "right": {
+      "example": "The employees <b>concerned</b> <u>about</u> the policy can send inquiries.",
+      "meaning": "Chịu tác động hoặc ở trạng thái bị động, phía sau là giới từ hoặc hết câu (không có tân ngữ).",
+      "nature": "Bị động + Giới từ / Không có tân ngữ theo sau",
+      "subtitle": "Rút gọn mệnh đề quan hệ bị động",
+      "title": "V-ed (Past Participle)"
+    }
   },
-  "timeConnectorsAndStructures": "CÁC LIÊN TỪ VÀ CẤU TRÚC PHỐI THÌ THEN CHỐT TRONG CÁC KỲ THI TOEIC / THPTQG / IELTS:<br/><br/>1. <b>Nhóm liên từ thời gian kinh điển</b>:<br/>• By the time + S + V2/ed (Quá khứ đơn), S + had + V3/ed (Quá khứ hoàn thành)<br/>- <i>Ví dụ:</i> By the time the auditors arrived, the accountant had organized all receipts.<br/>• By + mốc thời gian quá khứ (by 2015, by 5 PM yesterday, by the end of last month), S + had + V3/ed<br/>- <i>Ví dụ:</i> By 2020, the corporation had expanded into five new overseas markets.<br/>• Before + S + V2/ed, S + had + V3/ed (hoặc: S + had + V3/ed + before + S + V2/ed)<br/>- <i>Ví dụ:</i> She had reviewed the portfolio carefully before she attended the client pitch.<br/>• After + S + had + V3/ed, S + V2/ed (hoặc: S + V2/ed + after + S + had + V3/ed)<br/>- <i>Ví dụ:</i> After the board had approved the budget, the project manager purchased the machinery.<br/>• When + S + V2/ed, S + had + V3/ed (Nhấn mạnh hành động A đã xong trước khi sự việc B xảy ra)<br/>- <i>Ví dụ:</i> When we reached the cinema, the premiere had already started.<br/>• Until / Till: S + hadn't + V3/ed + until + S + V2/ed (Mãi cho đến khi hành động B diễn ra thì hành động A mới xảy ra)<br/>- <i>Ví dụ:</i> The director hadn't realized the discrepancy until the internal audit team reported it.<br/><br/>2. <b>Cấu trúc ĐẢO NGỮ (Inversion) điểm 9-10 trong đề thi THPTQG & Tiếng Anh chuyên</b>:<br/>• Cấu trúc 1: Hardly / Scarcely / Barely + had + S + V3/ed + WHEN / BEFORE + S + V2/ed<br/><br/>Nghĩa: 'Ngay khi / Vừa mới... thì...'<br/>- <i>Ví dụ:</i> Hardly had the keynote speaker stepped onto the stage when the power went out.<br/>• Cấu trúc 2: No sooner + had + S + V3/ed + THAN + S + V2/ed<br/><br/>Nghĩa: 'Vừa mới... thì...'<br/>- <i>Ví dụ:</i> No sooner had the CEO announced the merger than the company's stock surged by 15%.<br/>• Lưu ý cốt lõi: Trợ động từ 'had' bắt buộc đảo lên trước chủ ngữ S, động từ chính giữ V3/ed; mệnh đề đi sau 'when/than' luôn chia ở Quá khứ đơn (Past Simple).",
+  "formulas": {
+    "relativePronounSubject": "<code>N (vật) + WHICH / THAT + V</code><br/><code>N (người) + WHO / THAT + V</code>",
+    "relativePronounObject": "<code>N (vật) + WHICH / THAT + S + V</code><br/><code>N (người) + WHOM / THAT + S + V</code>",
+    "noThatRules": "<code>KHÔNG DÙNG THAT: 1. Sau dấu phẩy (,) | 2. Sau giới từ</code>",
+    "preferThatRules": "<code>N (người và vật) + THAT</code><br/><code>The + số thứ tự / so sánh nhất + N + THAT</code>",
+    "whoseFormula": "<code>N (người / vật) + WHOSE + N</code> (nghĩa: của)",
+    "reducedRelativeClause": "<code>S + [V-ing + N/Tân ngữ (Chủ động)] + V chính</code><br/><code>S + [V-ed + Giới từ/Không có tân ngữ (Bị động)] + V chính</code>",
+    "relativeAdverbs": "<code>The reason + WHY + S + V</code><br/><code>N (thời gian) + WHEN + S + V</code><br/><code>N (nơi chốn) + WHERE + S + V</code>"
+  },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Máy móc chia Quá khứ hoàn thành sau Before/After mà quên mất chuỗi hành động kế tiếp tức thì (Immediate Sequence)",
-      "exampleWrong": "He <u>had locked</u> the entrance door before he <u>had walked</u> to his car.",
-      "exampleRight": "He <u>locked</u> the entrance door before he <u>walked</u> to his car.",
-      "note": "Khi hai hành động diễn ra liên tiếp ngay tức thì hoặc khi mối quan hệ thời gian đã hoàn toàn rõ ràng nhờ liên từ 'before' hoặc 'after', người bản ngữ có xu hướng dùng Quá khứ đơn (Past Simple) cho cả hai vế để tránh câu văn nặng nề. Past Perfect chỉ thực sự bắt buộc khi cần nhấn mạnh tính hoàn tất hoặc có khoảng cách thời gian đáng kể giữa hai sự kiện."
+      "trap": "Dùng THAT hoặc WHO sau dấu phẩy và giới từ",
+      "exampleWrong": "... the candidates, most of <u>who</u> / <u>that</u> are selected for the interview.",
+      "exampleRight": "... the candidates, most of <u>whom</u> are selected for the interview.",
+      "note": "Không bao giờ dùng THAT sau dấu phẩy hoặc sau giới từ. Sau giới từ (most of) phải dùng WHOM (chỉ người) hoặc WHICH (chỉ vật), không dùng WHO."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Nhầm lẫn giữa 'By the time' trong quá khứ vs. 'By the time' trong tương lai",
-      "exampleWrong": "By the time the delivery truck arrived yesterday, the logistics team <u>will have</u> unloaded the cargo.",
-      "exampleRight": "By the time the delivery truck arrived yesterday, the logistics team <u>had</u> unloaded the cargo.",
-      "note": "Rất nhiều thí sinh học vẹt cấu trúc 'By the time + hoàn thành' nhưng không chú ý thì của động từ trong mệnh đề phụ: Nếu sau <code>By the time</code> là Quá khứ đơn (arrived), mệnh đề chính bắt buộc chia Quá khứ hoàn thành (had unloaded); nếu sau <code>By the time</code> là Hiện tại đơn (arrives), mệnh đề chính phải chia Tương lai hoàn thành (will have unloaded)."
+      "trap": "Dư giới từ \"of\" trước WHOSE hoặc chọn nhầm OF WHICH / WHICH OF",
+      "exampleWrong": "I really like the house <u>of whose</u> / <u>of which</u> / <u>which of</u> structure is antique.",
+      "exampleRight": "I really like the house <u>whose</u> structure is antique.",
+      "note": "WHOSE tự mang nghĩa \"của\" cho cả người và vật, đứng giữa 2 danh từ (N + WHOSE + N). Không thêm \"of\" thành \"of whose\" và không dùng \"of which\" / \"which of\" chen giữa 2 danh từ."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Sai quy tắc đảo ngữ với 'No sooner... than' và 'Hardly... when'",
-      "exampleWrong": "No sooner <u>the</u> manager <u>had signed</u> the agreement <u>when</u> the partners requested a revision.",
-      "exampleRight": "No sooner <u>had the</u> manager <u>signed</u> the agreement <u>than</u> the partners requested a revision.",
-      "note": "Đây là bẫy xuất hiện với tần suất cực cao trong đề thi THPTQG. Lỗi sai gồm 2 dạng: (1) Quên đảo trợ động từ 'had' lên trước chủ ngữ ('No sooner the manager had...' là sai); (2) Nhầm lẫn cặp liên từ: 'No sooner' bắt buộc đi với 'THAN', còn 'Hardly / Scarcely' bắt buộc đi với <code>WHEN</code> (hoặc 'BEFORE')."
+      "trap": "Chọn động từ chia thì hoặc nhầm V-ing/V-ed trong mệnh đề quan hệ rút gọn",
+      "exampleWrong": "The employees <u>are concerned</u> / <u>concerning about</u> the updated insurance policy <u>can send</u> their inquiries.",
+      "exampleRight": "The employees <u>concerned about</u> the updated insurance policy <u>can send</u> their inquiries.",
+      "note": "Khi câu đã có đủ S + V chính (can send), không chọn động từ chia thì (are concerned). Sau chỗ trống là giới từ \"about\" (không có tân ngữ trực tiếp) nên chọn V-ed (concerned) mang nghĩa bị động thay vì V-ing."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Lạm dụng Past Perfect khi câu chỉ có một mốc thời gian quá khứ đơn lẻ mà không có điểm quy chiếu",
-      "exampleWrong": "In 2012, the multinational corporation <u>had opened</u> its first automated warehouse in Vietnam.",
-      "exampleRight": "In 2012, the multinational corporation <u>opened</u> its first automated warehouse in Vietnam.",
-      "note": "Nhiều học viên quan niệm sai lầm rằng 'sự việc xảy ra lâu rồi trong quá khứ thì chia Quá khứ hoàn thành'. Thực tế: Nếu câu chỉ có một mốc thời gian quá khứ đơn lẻ (in 2012, yesterday, two years ago) mà không có hành động hoặc mốc thời gian quá khứ thứ hai làm điểm tựa so sánh, BẮT BUỘC dùng Quá khứ đơn (Past Simple)."
+      "trap": "Nhầm lẫn giữa đại từ quan hệ \"which\" và trạng từ quan hệ \"where/when\"",
+      "exampleWrong": "The city <u>which I live</u> is very busy.",
+      "exampleRight": "The city <u>where I live</u> is very busy.",
+      "note": "Sau trạng từ quan hệ (where/when/why) phải là mệnh đề đầy đủ S + V. Nếu dùng đại từ quan hệ \"which\" thì phải có giới từ đi kèm (in which I live)."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
-      "prompt": "By the time the regional director arrived at the factory for the annual inspection, the production team <u>_______</u> all mandatory safety audits.",
-      "options": [
-        "had already completed",
-        "already completed",
-        "has already completed",
-        "was completing"
-      ],
-      "correctAnswer": "had already completed",
-      "explanation": {
-        "translation": "Vào thời điểm giám đốc khu vực đến nhà máy để thanh tra thường niên, đội sản xuất đã hoàn thành tất cả các cuộc kiểm toán an toàn bắt buộc.",
-        "keySignal": "Cụm liên từ <mark>By the time</mark> đi kèm mệnh đề quá khứ đơn <mark>the regional director arrived</mark>.",
-        "rule": "Cấu trúc: By the time + S + V2/ed, S + had + V3/ed. Hành động kiểm toán an toàn hoàn tất trước mốc giám đốc đến trong quá khứ.",
-        "whyCorrect": "Hành động 'hoàn thành kiểm toán' xảy ra và kết thúc trọn vẹn trước thời điểm 'giám đốc đến' (arrived), do đó bắt buộc chia Quá khứ hoàn thành <span style=\"color: #22c55e; font-weight: bold;\">'had already completed'</span>.",
-        "distractorBreakdown": {
-          "optionB (already completed)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì thiếu trợ động từ 'had', không diễn đạt được mối quan hệ thời gian 'xảy ra trước một mốc quá khứ'.",
-          "optionC (has already completed)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì dùng Hiện tại hoàn thành, trong khi điểm tựa thời gian 'arrived' nằm ở quá khứ.",
-          "optionD (was completing)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Quá khứ tiếp diễn diễn tả hành động đang diễn ra dở dang, mâu thuẫn với trạng từ 'already' (đã xong xuôi)."
-        }
-      }
-    },
-    {
-      "id": "ex_02",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "No sooner <u>_______</u> the revised contract terms than the foreign investors requested further clarification on the tax clauses.",
-      "options": [
-        "had the legal counsel finalized",
-        "the legal counsel had finalized",
-        "did the legal counsel finalize",
-        "has the legal counsel finalized"
-      ],
-      "correctAnswer": "had the legal counsel finalized",
-      "explanation": {
-        "translation": "Cố vấn pháp lý vừa mới hoàn tất các điều khoản hợp đồng sửa đổi thì các nhà đầu tư nước ngoài đã yêu cầu làm rõ thêm về các điều khoản thuế.",
-        "keySignal": "Cụm từ đứng đầu câu <mark>No sooner</mark> kết hợp với liên từ <mark>than</mark> ở mệnh đề sau.",
-        "rule": "Đảo ngữ với No sooner: No sooner + had + S + V3/ed + than + S + V2/ed (Vừa mới... thì...).",
-        "whyCorrect": "Khi 'No sooner' đứng đầu câu, trợ động từ 'had' phải đảo lên trước chủ ngữ 'the legal counsel', theo sau là V3 'finalized'.",
-        "distractorBreakdown": {
-          "optionB (the legal counsel had finalized)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì không thực hiện đảo ngữ trợ động từ 'had' lên trước chủ ngữ khi No sooner đứng đầu câu.",
-          "optionC (did the legal counsel finalize)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc ngữ pháp chuẩn; đảo ngữ thời gian 'vừa mới... thì...' bắt buộc dùng Quá khứ hoàn thành với 'had', không dùng trợ động từ 'did'.",
-          "optionD (has the legal counsel finalized)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì toàn bộ ngữ cảnh sự việc diễn ra trong quá khứ ('requested')."
-        }
-      }
-    },
-    {
-      "id": "ex_03",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "The cybersecurity firm discovered that an unauthorized entity <u>_______</u> the client database several hours before the anomaly detection alarm sounded.",
-      "options": [
-        "had breached",
-        "breached",
-        "has breached",
-        "was breaching"
-      ],
-      "correctAnswer": "had breached",
-      "explanation": {
-        "translation": "Công ty an ninh mạng phát hiện ra rằng một thực thể trái phép đã xâm nhập cơ sở dữ liệu khách hàng vài giờ trước khi chuông cảnh báo bất thường vang lên.",
-        "keySignal": "Mốc thời gian <mark>several hours before the anomaly detection alarm sounded</mark> kết hợp với động từ trần thuật <mark>discovered</mark> ở quá khứ đơn.",
-        "rule": "Hành động xảy ra trước một hành động khác trong quá khứ: S + had + V3/ed + before + S + V2/ed.",
-        "whyCorrect": "Vụ xâm nhập ('breached') xảy ra trước thời điểm chuông báo động kêu ('sounded') vài giờ, nên phải dùng Quá khứ hoàn thành <span style=\"color: #22c55e; font-weight: bold;\">'had breached'</span>.",
-        "distractorBreakdown": {
-          "optionB (breached)": "Kém chính xác vì không làm nổi bật được khoảng cách thời gian xảy ra trước ('several hours before') của sự cố an ninh đối với mốc phát hiện.",
-          "optionC (has breached)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì mốc quy chiếu 'discovered' và 'sounded' đều ở quá khứ đơn, không thể dùng thì Hiện tại hoàn thành.",
-          "optionD (was breaching)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì hành động xâm nhập đã hoàn tất và để lại hậu quả dữ liệu bị đánh cắp, không phải hành động đang kéo dài liên tục."
-        }
-      }
-    },
-    {
-      "id": "ex_04",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "Until the senior external auditor explained the newly introduced international standards, the finance team <u>_______</u> how to categorize the offshore revenue properly.",
-      "options": [
-        "had not known",
-        "was not knowing",
-        "has not known",
-        "would not know"
-      ],
-      "correctAnswer": "had not known",
-      "explanation": {
-        "translation": "Cho đến khi kiểm toán viên độc lập cấp cao giải thích các chuẩn mực quốc tế mới ban hành, đội ngũ tài chính vẫn chưa hề biết cách phân loại doanh thu hải ngoại một cách chuẩn xác.",
-        "keySignal": "Liên từ <mark>Until</mark> đứng đầu mệnh đề quá khứ đơn <mark>the senior external auditor explained</mark>.",
-        "rule": "Cấu trúc: Until + S + V2/ed, S + had not + V3/ed (Trước một thời điểm quá khứ, một trạng thái nhận thức chưa từng hoàn tất hoặc kéo dài liên tục).",
-        "whyCorrect": "Tình trạng 'chưa biết cách phân loại' kéo dài liên tục trong suốt giai đoạn trước khi được kiểm toán viên can thiệp giải thích, do đó dùng Quá khứ hoàn thành <span style=\"color: #22c55e; font-weight: bold;\">'had not known'</span> là chuẩn xác nhất.",
-        "distractorBreakdown": {
-          "optionB (was not knowing)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'know' là động từ trạng thái (stative verb), tuyệt đối không chia ở thì tiếp diễn.",
-          "optionC (has not known)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì điểm tựa thời gian 'explained' thuộc về quá khứ, không dùng Hiện tại hoàn thành.",
-          "optionD (would not know)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'would not know' diễn tả giả định hoặc tương lai trong quá khứ, không dùng để diễn đạt thực tế nhận thức trước một sự kiện."
-        }
-      }
-    },
-    {
-      "id": "ex_05",
-      "type": "choice",
-      "difficulty": 1,
-      "prompt": "Hardly had the keynote speaker stepped onto the podium <u>_______</u> the presentation screen experienced an unexpected blackout.",
+      "prompt": "A password _______ is provided to you by the registrar’s office will enable you to access some important student information.",
       "options": [
         "when",
-        "than",
-        "then",
-        "after"
+        "who",
+        "which",
+        "whom"
+      ],
+      "correctAnswer": "which",
+      "explanation": {
+        "translation": "Mật khẩu được văn phòng đăng ký cung cấp cho bạn sẽ cho phép bạn truy cập một số thông tin quan trọng của sinh viên.",
+        "keySignal": "A password _______ is provided (danh từ chỉ vật + động từ)",
+        "rule": "N (chỉ vật) + which + V...: đại từ quan hệ thay cho danh từ chỉ vật và làm chủ ngữ.",
+        "whyCorrect": "Tiền ngữ 'A password' chỉ vật và vị trí trống đứng ngay trước động từ 'is provided' để làm chủ ngữ cho mệnh đề quan hệ, nên chọn 'which'.",
+        "distractorBreakdown": {
+          "when": "'When' là trạng từ quan hệ chỉ thời gian và theo sau phải là một mệnh đề đủ chủ-vị, không làm chủ ngữ cho 'is provided'.",
+          "who": "'Who' chỉ dùng thay thế cho danh từ chỉ người, không dùng cho vật ('A password').",
+          "whom": "'Whom' dùng cho người và chỉ đóng vai trò làm tân ngữ, không làm chủ ngữ cho động từ 'is provided'."
+        }
+      },
+      "id": "ex_01"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "If coming from Salt Lake City, take the Bonneville Speedway, _______ is the first exit west of the rest area.",
+      "options": [
+        "what",
+        "which",
+        "where",
+        "who"
+      ],
+      "correctAnswer": "which",
+      "explanation": {
+        "translation": "Nếu đi từ Salt Lake City, hãy đi vào đường cao tốc Bonneville, nơi là lối ra đầu tiên ở phía tây khu vực dừng nghỉ.",
+        "keySignal": "the Bonneville Speedway, _______ is the first exit (sau dấu phẩy + động từ 'is')",
+        "rule": "N (vật/địa điểm), which + V...: mệnh đề quan hệ không xác định có đại từ quan hệ làm chủ ngữ.",
+        "whyCorrect": "Dù 'the Bonneville Speedway' là địa điểm, nhưng chỗ trống đóng vai trò làm chủ ngữ cho động từ 'is' ngay phía sau nên bắt buộc dùng 'which' thay vì 'where'.",
+        "distractorBreakdown": {
+          "what": "'What' không dùng làm đại từ quan hệ nối sau danh từ hay sau dấu phẩy.",
+          "where": "Bẫy địa điểm: sau 'where' phải là một mệnh đề đầy đủ S + V, không thể đứng trực tiếp trước động từ 'is' làm chủ ngữ.",
+          "who": "'Who' chỉ dùng thay thế cho danh từ chỉ người, không dùng cho địa danh/tên đường 'Bonneville Speedway'."
+        }
+      },
+      "id": "ex_02"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Unauthorized entry into the building is not permitted, except to guests _______ have obtained a special security pass.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "whom"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Việc vào tòa nhà trái phép bị nghiêm cấm, ngoại trừ những vị khách đã nhận được thẻ an ninh đặc biệt.",
+        "keySignal": "guests _______ have obtained (danh từ chỉ người + động từ)",
+        "rule": "N (chỉ người) + who + V...: đại từ quan hệ chỉ người làm chủ ngữ.",
+        "whyCorrect": "Tiền ngữ 'guests' là danh từ chỉ người và chỗ trống đứng trước động từ 'have obtained' làm chủ ngữ nên dùng 'who'.",
+        "distractorBreakdown": {
+          "whose": "'Whose' chỉ sự sở hữu và phải có danh từ đứng ngay sau nó, không đứng trước trợ động từ 'have obtained'.",
+          "which": "'Which' dùng thay thế cho vật, không dùng cho danh từ chỉ người 'guests'.",
+          "whom": "'Whom' chỉ làm tân ngữ, không làm chủ ngữ đứng trước động từ 'have obtained'."
+        }
+      },
+      "id": "ex_03"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Emma Jean, _______ was nominated for an Employee of the Month Award for her exceptional work performance, will deliver a speech.",
+      "options": [
+        "who",
+        "anyone",
+        "whom",
+        "which"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Emma Jean, người được đề cử giải Nhân viên của tháng nhờ hiệu suất làm việc xuất sắc, sẽ có bài phát biểu.",
+        "keySignal": "Emma Jean, _______ was nominated (tên người + dấu phẩy + động từ)",
+        "rule": "Tên riêng (chỉ người), who + V...: mệnh đề quan hệ không xác định chỉ người làm chủ ngữ.",
+        "whyCorrect": "Tiền ngữ 'Emma Jean' là tên người và chỗ trống làm chủ ngữ cho động từ 'was nominated', nên dùng 'who'.",
+        "distractorBreakdown": {
+          "anyone": "'Anyone' là đại từ bất định, không có chức năng nối mệnh đề quan hệ sau dấu phẩy.",
+          "whom": "'Whom' chỉ làm tân ngữ, không thể làm chủ ngữ đứng trước động từ 'was nominated'.",
+          "which": "'Which' thay thế cho vật, không dùng cho tên riêng chỉ người 'Emma Jean'."
+        }
+      },
+      "id": "ex_04"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Anyone _______ wishes to get the best deal from their shopping is advised to compare product features, prices and read customer reviews carefully.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "whom"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Bất kỳ ai muốn nhận được ưu đãi tốt nhất khi mua sắm được khuyên nên so sánh tính năng sản phẩm, giá cả và đọc kỹ đánh giá của khách hàng.",
+        "keySignal": "Anyone _______ wishes (đại từ chỉ người + động từ)",
+        "rule": "Anyone + who + V (số ít): bất kỳ ai mà...",
+        "whyCorrect": "'Anyone' là đại từ chỉ người và chỗ trống làm chủ ngữ cho động từ 'wishes' nên chọn 'who'.",
+        "distractorBreakdown": {
+          "whose": "'Whose' chỉ sở hữu và cần danh từ đi kèm phía sau, không đứng trực tiếp trước động từ 'wishes'.",
+          "which": "'Which' dùng cho vật, không dùng cho đại từ bất định chỉ người 'Anyone'.",
+          "whom": "'Whom' chỉ làm tân ngữ, không đứng làm chủ ngữ trước động từ 'wishes'."
+        }
+      },
+      "id": "ex_05"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "An investment _______ gradually increases in value over the years can be more profitable than a short-term one.",
+      "options": [
+        "that",
+        "they",
+        "what",
+        "when"
+      ],
+      "correctAnswer": "that",
+      "explanation": {
+        "translation": "Một khoản đầu tư tăng dần giá trị qua các năm có thể sinh lời nhiều hơn một khoản đầu tư ngắn hạn.",
+        "keySignal": "An investment _______ gradually increases (danh từ chỉ vật + trạng từ + động từ)",
+        "rule": "N (chỉ vật) + that + (Adv) + V...: dùng 'that' thay cho danh từ chỉ vật làm chủ ngữ trong mệnh đề quan hệ xác định.",
+        "whyCorrect": "'An investment' là danh từ chỉ vật, chỗ trống làm chủ ngữ cho động từ 'increases' trong mệnh đề quan hệ xác định nên dùng 'that'.",
+        "distractorBreakdown": {
+          "they": "'They' là đại từ nhân xưng, không thể nối hai mệnh đề có hai động từ chia thì ('increases' và 'can be') mà không có từ nối.",
+          "what": "'What' không dùng làm đại từ quan hệ đứng sau danh từ 'An investment'.",
+          "when": "'When' chỉ thời gian và cần mệnh đề S + V theo sau, không làm chủ ngữ cho động từ 'increases'."
+        }
+      },
+      "id": "ex_06"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The main artists _______ paintings are being sold at the Garrett Gallery are long-term residents of Sylvia Township.",
+      "options": [
+        "who",
+        "whose",
+        "their",
+        "they"
+      ],
+      "correctAnswer": "whose",
+      "explanation": {
+        "translation": "Các nghệ sĩ chính có tranh đang được bán tại Phòng trưng bày Garrett là những cư dân lâu năm của thị trấn Sylvia.",
+        "keySignal": "The main artists _______ paintings (N chỉ người + _____ + N thuộc sở hữu)",
+        "rule": "N1 + whose + N2 + V...: đại từ quan hệ sở hữu 'whose' mang nghĩa 'N2 của N1'.",
+        "whyCorrect": "Giữa danh từ chỉ người 'artists' và danh từ 'paintings' có quan hệ sở hữu (tranh của các nghệ sĩ) và cần đại từ quan hệ nối mệnh đề, nên chọn 'whose'.",
+        "distractorBreakdown": {
+          "who": "'Who' không đứng trực tiếp trước danh từ 'paintings' để chỉ sở hữu.",
+          "their": "'Their' là tính từ sở hữu, không có chức năng liên kết mệnh đề quan hệ (nếu dùng sẽ gây lỗi hai động từ chính 'are being sold' và 'are' không có từ nối).",
+          "they": "'They' là đại từ chủ ngữ, không kết hợp được với danh từ 'paintings' và không có chức năng nối mệnh đề."
+        }
+      },
+      "id": "ex_07"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Customers _______ wish to return merchandise within 7 days of purchase must present a valid receipt to the store.",
+      "options": [
+        "who",
+        "when",
+        "what",
+        "whom"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Khách hàng muốn đổi trả hàng hóa trong vòng 7 ngày kể từ ngày mua phải xuất trình hóa đơn hợp lệ cho cửa hàng.",
+        "keySignal": "Customers _______ wish (N chỉ người + động từ)",
+        "rule": "N (chỉ người) + who + V...: đại từ quan hệ chỉ người làm chủ ngữ.",
+        "whyCorrect": "Tiền ngữ 'Customers' chỉ người và chỗ trống đứng trước động từ 'wish' làm chủ ngữ nên dùng 'who'.",
+        "distractorBreakdown": {
+          "when": "'When' chỉ thời gian và không làm chủ ngữ cho động từ 'wish'.",
+          "what": "'What' không đứng sau danh từ 'Customers' để làm đại từ quan hệ.",
+          "whom": "'Whom' chỉ làm tân ngữ, không đứng làm chủ ngữ trước động từ 'wish'."
+        }
+      },
+      "id": "ex_08"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Those _______ experience complications with the new software are encouraged to bring this matter to Mr. Gruber’s attention in room 210.",
+      "options": [
+        "who",
+        "whom",
+        "which",
+        "whose"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Những người gặp trục trặc với phần mềm mới được khuyến khích báo cáo vấn đề này cho ông Gruber tại phòng 210.",
+        "keySignal": "Those _______ experience complications ... are encouraged",
+        "rule": "Those + who + V (số nhiều): những người mà...",
+        "whyCorrect": "'Those' ở đầu câu đóng vai trò đại từ chỉ người ('những người'), theo sau chỗ trống là động từ 'experience' nên cần đại từ quan hệ làm chủ ngữ 'who'.",
+        "distractorBreakdown": {
+          "whom": "'Whom' chỉ làm tân ngữ, không làm chủ ngữ trước động từ 'experience'.",
+          "which": "'Which' dùng cho vật, không dùng cho 'Those' mang nghĩa 'những người mà' trong ngữ cảnh công việc này.",
+          "whose": "'Whose' phải đi với danh từ phía sau để chỉ sở hữu, trong khi 'experience' ở đây là động từ số nhiều ('trải qua/gặp phải')."
+        }
+      },
+      "id": "ex_09"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "When looking into the “projected draft for construction of a new shopping mall, the supervisor asked _______ was in charge of electrical engineer.",
+      "options": [
+        "that",
+        "who",
+        "which",
+        "whom"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Khi xem xét bản dự thảo quy hoạch xây dựng trung tâm thương mại mới, người giám sát đã hỏi ai là người phụ trách kỹ thuật điện.",
+        "keySignal": "asked _______ was in charge of (sau động từ tường thuật + động từ 'was')",
+        "rule": "S + asked + who + V...: mệnh đề danh ngữ gián tiếp hỏi 'ai đã làm gì', trong đó 'who' làm chủ ngữ.",
+        "whyCorrect": "Sau động từ tường thuật 'asked' là một mệnh đề danh ngữ thiếu chủ ngữ chỉ người đứng trước 'was in charge of', nên dùng 'who'.",
+        "distractorBreakdown": {
+          "that": "Không dùng 'asked that was...' khi thiếu chủ ngữ; mệnh đề danh ngữ sau 'asked' cần đại từ nghi vấn làm chủ ngữ chỉ người.",
+          "which": "'Which' dùng cho vật hoặc lựa chọn trong phạm vi hẹp có danh từ đi kèm, không phù hợp với 'was in charge of' (chịu trách nhiệm - chỉ người).",
+          "whom": "'Whom' là tân ngữ, không thể làm chủ ngữ đứng ngay trước động từ 'was'."
+        }
+      },
+      "id": "ex_10"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Customers _______ purchase their orders from the website of Westminster Books receive an automatic discount of at least 10%.",
+      "options": [
+        "who",
+        "whom",
+        "whomever",
+        "whose"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Khách hàng mua đơn hàng từ trang web của Westminster Books sẽ tự động nhận được mức giảm giá ít nhất 10%.",
+        "keySignal": "Customers _______ purchase (N chỉ người + động từ)",
+        "rule": "N (chỉ người) + who + V...: đại từ quan hệ chỉ người làm chủ ngữ.",
+        "whyCorrect": "Tiền ngữ 'Customers' chỉ người và chỗ trống làm chủ ngữ cho động từ 'purchase' nên chọn 'who'.",
+        "distractorBreakdown": {
+          "whom": "'Whom' chỉ làm tân ngữ, không đứng làm chủ ngữ trước động từ 'purchase'.",
+          "whomever": "'Whomever' là đại từ quan hệ gộp làm tân ngữ, không đứng sau tiền ngữ 'Customers' và không làm chủ ngữ.",
+          "whose": "'Whose' chỉ sở hữu và đòi hỏi danh từ đứng ngay sau, không dùng trước động từ 'purchase'."
+        }
+      },
+      "id": "ex_11"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The head of the department _______ the banquet room for a party should submit a required form to the Catering Department.",
+      "options": [
+        "use",
+        "used",
+        "using",
+        "will use"
+      ],
+      "correctAnswer": "using",
+      "explanation": {
+        "translation": "Trưởng bộ phận sử dụng phòng tiệc cho buổi liên hoan cần nộp mẫu đơn yêu cầu cho Bộ phận Ẩm thực.",
+        "keySignal": "The head of the department _______ the banquet room ... should submit",
+        "rule": "Rút gọn mệnh đề quan hệ dạng chủ động: bỏ đại từ quan hệ và chia động từ dạng V-ing khi câu đã có động từ chính.",
+        "whyCorrect": "Câu đã có động từ chính 'should submit'. Chỗ trống là mệnh đề quan hệ rút gọn bổ nghĩa cho 'The head of the department' (who uses/is using the banquet room) mang nghĩa chủ động nên dùng 'using'.",
+        "distractorBreakdown": {
+          "use": "Câu đã có động từ chính 'should submit', không thể thêm một động từ chia thì 'use' mà không có đại từ quan hệ.",
+          "used": "Là dạng bị động, không hợp nghĩa vì 'trưởng bộ phận' chủ động sử dụng phòng tiệc ('using the banquet room').",
+          "will use": "Là động từ chia thì tương lai, gây lỗi hai động từ chính trong một câu đơn không có từ nối."
+        }
+      },
+      "id": "ex_12"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The expert _______ tonight’s talk about online marketing is very well-known.",
+      "options": [
+        "giving",
+        "who give",
+        "that giving",
+        "is"
+      ],
+      "correctAnswer": "giving",
+      "explanation": {
+        "translation": "Chuyên gia thực hiện buổi nói chuyện tối nay về tiếp thị trực tuyến là người rất nổi tiếng.",
+        "keySignal": "The expert _______ tonight’s talk ... is very well-known",
+        "rule": "Rút gọn mệnh đề quan hệ chủ động: N + V-ing (bỏ who/that và chuyển động từ sang V-ing) khi câu đã có động từ chính.",
+        "whyCorrect": "Câu đã có động từ chính 'is'. Chỗ trống rút gọn cho mệnh đề quan hệ chủ động ('who gives' / 'who is giving') nên dùng 'giving'.",
+        "distractorBreakdown": {
+          "who give": "Sai hòa hợp chủ-vị: tiền ngữ 'The expert' là số ít nên nếu dùng 'who' thì động từ phải là 'gives', không phải 'give'.",
+          "that giving": "Sai cấu trúc: sau đại từ quan hệ 'that' phải là động từ chia thì, không thể dùng trực tiếp V-ing ('giving').",
+          "is": "Câu đã có động từ chính 'is very well-known', nếu thêm 'is' nữa sẽ thừa động từ chính và sai nghĩa."
+        }
+      },
+      "id": "ex_13"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The speakers will be on the radio talk show _______ their views on energy issues in North America.",
+      "options": [
+        "introduced",
+        "introduce",
+        "introducing",
+        "introduces"
+      ],
+      "correctAnswer": "introducing",
+      "explanation": {
+        "translation": "Các diễn giả sẽ tham gia chương trình trò chuyện trên radio để giới thiệu quan điểm của họ về các vấn đề năng lượng ở Bắc Mỹ.",
+        "keySignal": "The speakers will be on the radio talk show _______ their views",
+        "rule": "Câu đã có động từ chính + V-ing + O: rút gọn mệnh đề / cụm phân từ hiện tại mang nghĩa chủ động.",
+        "whyCorrect": "Câu đã có động từ chính 'will be', phía sau chỗ trống có tân ngữ 'their views' chỉ hành động chủ động của các diễn giả nên dùng phân từ hiện tại 'introducing' để rút gọn.",
+        "distractorBreakdown": {
+          "introduced": "Mang nghĩa bị động, không phù hợp vì phía sau có tân ngữ trực tiếp 'their views' (họ chủ động giới thiệu quan điểm của mình).",
+          "introduce": "Câu đã có động từ chính 'will be', không thể đặt thêm động từ nguyên mẫu chia thì 'introduce' mà không có từ nối.",
+          "introduces": "Là động từ chia thì hiện tại đơn số ít, vừa sai ngữ pháp (thừa động từ chính) vừa sai số ít/nhiều với 'speakers'."
+        }
+      },
+      "id": "ex_14"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "A letter _______ by a copy of the press release was mailed to the public relations department yesterday.",
+      "options": [
+        "accompanied",
+        "accompanies",
+        "accompanying",
+        "will accompany"
+      ],
+      "correctAnswer": "accompanied",
+      "explanation": {
+        "translation": "Một lá thư được gửi kèm bản sao của thông cáo báo chí đã được gửi qua bưu điện đến phòng quan hệ công chúng vào hôm qua.",
+        "keySignal": "A letter _______ by a copy ... was mailed",
+        "rule": "Rút gọn mệnh đề quan hệ bị động: N + V3/ed (+ by ...) khi câu đã có động từ chính.",
+        "whyCorrect": "Câu đã có động từ chính 'was mailed'. Cụm rút gọn bổ nghĩa cho 'A letter' mang nghĩa bị động (dấu hiệu giới từ 'by' ngay sau chỗ trống) nên dùng quá khứ phân từ 'accompanied'.",
+        "distractorBreakdown": {
+          "accompanies": "Là động từ chia thì hiện tại đơn, thừa động từ chính vì câu đã có 'was mailed', đồng thời không hợp thì quá khứ ('yesterday').",
+          "accompanying": "Là dạng rút gọn chủ động, sai ngữ pháp và nghĩa vì phía sau có 'by a copy...' (bị động).",
+          "will accompany": "Là động từ chia thì tương lai, gây lỗi hai động từ chính trong câu và sai dấu hiệu bị động 'by'."
+        }
+      },
+      "id": "ex_15"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The new city hall, _____ is scheduled to be completed by the beginning of next year, is located in the center of the town.",
+      "options": [
+        "where",
+        "when",
+        "which",
+        "who"
+      ],
+      "correctAnswer": "which",
+      "explanation": {
+        "translation": "Tòa thị chính mới, công trình dự kiến hoàn thành vào đầu năm tới, nằm ở trung tâm thị trấn.",
+        "keySignal": "The new city hall, _____ is scheduled (danh từ chỉ vật/nơi chốn + dấu phẩy + động từ)",
+        "rule": "N (vật/địa điểm), which + V...: mệnh đề quan hệ không xác định dùng 'which' khi chỗ trống làm chủ ngữ cho động từ phía sau.",
+        "whyCorrect": "Dù 'city hall' là địa điểm nhưng chỗ trống đứng ngay trước động từ 'is scheduled' để làm chủ ngữ cho mệnh đề quan hệ không xác định, nên phải dùng 'which' chứ không dùng 'where'.",
+        "distractorBreakdown": {
+          "where": "Bẫy địa điểm: sau 'where' phải là một mệnh đề đủ S + V, không thể đứng trực tiếp làm chủ ngữ cho 'is scheduled'.",
+          "when": "'When' chỉ thời gian và cũng cần một mệnh đề S + V theo sau, không dùng cho danh từ chỉ công trình 'city hall'.",
+          "who": "'Who' chỉ dùng thay thế cho người, không dùng cho tòa nhà 'The new city hall'."
+        }
+      },
+      "id": "ex_16"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr. Liu will achieve his goal of utilizing Field Data technology, ______ will revolutionize the measurement programs.",
+      "options": [
+        "what",
+        "where",
+        "who",
+        "which"
+      ],
+      "correctAnswer": "which",
+      "explanation": {
+        "translation": "Ông Liu sẽ đạt được mục tiêu ứng dụng công nghệ Field Data, điều này sẽ cách mạng hóa các chương trình đo lường.",
+        "keySignal": "Field Data technology, ______ will revolutionize",
+        "rule": "Mệnh đề quan hệ không xác định (sau dấu phẩy) thay thế cho vật/sự việc làm chủ ngữ: dùng which (không dùng that).",
+        "whyCorrect": "Sau dấu phẩy, trước động từ will revolutionize cần đại từ quan hệ làm chủ ngữ thay thế cho danh từ chỉ vật Field Data technology, nên chọn which.",
+        "distractorBreakdown": {
+          "what": "what không dùng làm đại từ quan hệ đứng sau danh từ và dấu phẩy.",
+          "where": "Trạng từ quan hệ chỉ nơi chốn, phía sau phải là mệnh đề đủ S + V, còn ở đây thiếu chủ ngữ trước will revolutionize.",
+          "who": "Chỉ dùng thay thế cho người, không dùng cho công nghệ (technology) hay cả mệnh đề."
+        }
+      },
+      "id": "ex_17"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Tyler is a very talented artist ________ works are being displayed in an art gallery on First Avenue.",
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "correctAnswer": "whose",
+      "explanation": {
+        "translation": "Cô Tyler là một nghệ sĩ rất tài năng, các tác phẩm của cô đang được trưng bày tại một phòng triển lãm nghệ thuật trên Đại lộ First.",
+        "keySignal": "artist ________ works are being displayed",
+        "rule": "Danh từ (người/vật) + whose + Danh từ + V: đại từ quan hệ sở hữu (= của người/vật đó).",
+        "whyCorrect": "Chỗ trống nối giữa danh từ chỉ người artist và danh từ thuộc sở hữu works, nên phải dùng đại từ quan hệ sở hữu whose.",
+        "distractorBreakdown": {
+          "who": "who đóng vai trò chủ ngữ/tân ngữ, không thể nối trực tiếp trước danh từ works (các tác phẩm) để chỉ sở hữu.",
+          "whom": "Đại từ quan hệ làm tân ngữ, phía sau phải là mệnh đề S + V chứ không phải danh từ sở hữu + động từ.",
+          "which": "Dùng cho vật và không mang nghĩa sở hữu trước danh từ works."
+        }
+      },
+      "id": "ex_18"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "All advertisements must arrive a minimum of 15 days prior to the release date of the issue in ______ you wish it to be displayed.",
+      "options": [
+        "who",
+        "which",
+        "that",
+        "what"
+      ],
+      "correctAnswer": "which",
+      "explanation": {
+        "translation": "Tất cả các quảng cáo phải được gửi đến tối thiểu 15 ngày trước ngày phát hành của số báo mà bạn muốn quảng cáo xuất hiện trong đó.",
+        "keySignal": "the issue in ______ you wish it to be displayed",
+        "rule": "Giới từ + which (chỉ vật) / whom (chỉ người). Tuyệt đối không dùng Giới từ + that.",
+        "whyCorrect": "Sau giới từ in và quy chiếu về danh từ chỉ vật the issue, chỉ có thể dùng which.",
+        "distractorBreakdown": {
+          "who": "Chỉ dùng cho người, không dùng cho danh từ chỉ vật the issue (số báo/ấn phẩm).",
+          "that": "Đại từ quan hệ that không bao giờ đứng ngay sau giới từ (cấm dùng in that trong mệnh đề quan hệ).",
+          "what": "what không dùng làm đại từ quan hệ có tiền ngữ đứng trước (the issue)."
+        }
+      },
+      "id": "ex_19"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Earlier this month, Lyssa Roberts auditioned a number of candidates _______ submitted a detailed proposal to the Dakota Theater.",
+      "options": [
+        "since",
+        "how",
+        "who",
+        "where"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Đầu tháng này, Lyssa Roberts đã tuyển chọn một số ứng viên, những người đã nộp đề xuất chi tiết cho Nhà hát Dakota.",
+        "keySignal": "a number of candidates _______ submitted",
+        "rule": "Danh từ chỉ người + who + Động từ: đại từ quan hệ làm chủ ngữ cho động từ phía sau.",
+        "whyCorrect": "Trước động từ submitted cần đại từ quan hệ làm chủ ngữ thay thế cho danh từ chỉ người candidates, nên chọn who.",
+        "distractorBreakdown": {
+          "since": "Liên từ chỉ thời gian/nguyên nhân, phía sau phải là mệnh đề đủ chủ ngữ + động từ, nhưng sau chỗ trống thiếu chủ ngữ.",
+          "how": "Trạng từ nghi vấn/quan hệ chỉ cách thức, không làm chủ ngữ thay thế cho người (candidates).",
+          "where": "Trạng từ quan hệ chỉ nơi chốn, không thay thế cho danh từ chỉ người candidates và không làm chủ ngữ cho động từ submitted."
+        }
+      },
+      "id": "ex_20"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "______ acquires the valuable art collection will have paid a fortune for it at the auction.",
+      "options": [
+        "Who",
+        "Whom",
+        "Whose",
+        "Whoever"
+      ],
+      "correctAnswer": "Whoever",
+      "explanation": {
+        "translation": "Bất cứ ai mua được bộ sưu tập nghệ thuật giá trị này sẽ phải trả một khoản tiền khổng lồ cho nó tại buổi đấu giá.",
+        "keySignal": "______ acquires the valuable art collection will have paid ...",
+        "rule": "Đại từ quan hệ kép: Whoever + V (chia số ít) đóng vai trò làm chủ ngữ của mệnh đề chính (= Bất cứ ai mà...).",
+        "whyCorrect": "Cả cụm chỗ trống đến collection làm chủ ngữ cho động từ chính will have paid; cần đại từ quan hệ kép Whoever (bất cứ ai) để vừa làm chủ ngữ cho acquires vừa mở đầu mệnh đề danh ngữ.",
+        "distractorBreakdown": {
+          "Who": "Who chỉ dùng trong câu hỏi hoặc mệnh đề quan hệ có danh từ đứng trước, không dùng mở đầu mệnh đề danh ngữ với nghĩa bất kỳ ai.",
+          "Whom": "Dạng tân ngữ, không làm chủ ngữ cho động từ acquires trong mệnh đề danh ngữ.",
+          "Whose": "Mang nghĩa sở hữu và phải có danh từ đi ngay sau, không thể đứng ngay trước động từ acquires."
+        }
+      },
+      "id": "ex_21"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The Goodman Software employees ______ intend to undergo an interview for internal promotions have to apply today.",
+      "options": [
+        "which",
+        "who",
+        "what",
+        "when"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Những nhân viên của Goodman Software, những người dự định tham gia phỏng vấn để thăng chức nội bộ, phải nộp đơn ngay hôm nay.",
+        "keySignal": "The Goodman Software employees ______ intend",
+        "rule": "Danh từ chỉ người + who + V (đại từ quan hệ làm chủ ngữ thay thế cho người).",
+        "whyCorrect": "Tiền ngữ \"employees\" là danh từ chỉ người và phía sau là động từ \"intend\", nên cần đại từ quan hệ chỉ người làm chủ ngữ là \"who\".",
+        "distractorBreakdown": {
+          "which": "Chỉ dùng thay thế cho danh từ chỉ vật hoặc sự việc, không dùng cho người (employees).",
+          "what": "Là đại từ nghi vấn hoặc đại từ quan hệ không có tiền ngữ (\"cái mà\"), không đứng sau danh từ xác định để làm mệnh đề quan hệ.",
+          "when": "Là trạng từ quan hệ chỉ thời gian, không thể làm chủ ngữ cho động từ \"intend\"."
+        }
+      },
+      "id": "ex_22"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "It is the human resources manager ______ job is to evaluate or terminate the employee.",
+      "options": [
+        "whose",
+        "whom",
+        "what",
+        "when"
+      ],
+      "correctAnswer": "whose",
+      "explanation": {
+        "translation": "Chính giám đốc nhân sự là người có công việc đánh giá hoặc chấm dứt hợp đồng với nhân viên.",
+        "keySignal": "manager ______ job is",
+        "rule": "N (người/vật) + whose + N + V: đại từ quan hệ chỉ sự sở hữu.",
+        "whyCorrect": "Trước chỗ trống là danh từ chỉ người \"manager\", ngay sau chỗ trống là danh từ \"job\" thuộc sở hữu của người đó (\"job của manager\"), nên dùng \"whose\".",
+        "distractorBreakdown": {
+          "whom": "Thay thế cho tân ngữ chỉ người, sau \"whom\" phải là một mệnh đề hoàn chỉnh (S + V), không đứng trực tiếp trước danh từ như \"job\" để chỉ sở hữu.",
+          "what": "Không dùng làm đại từ quan hệ đứng sau danh từ chỉ người.",
+          "when": "Là trạng từ quan hệ chỉ thời gian, không phù hợp với danh từ chỉ người \"manager\"."
+        }
+      },
+      "id": "ex_23"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The building committee has narrowed down the list of contractors to those ____ bids are within the budget.",
+      "options": [
+        "who",
+        "which",
+        "whom",
+        "whose"
+      ],
+      "correctAnswer": "whose",
+      "explanation": {
+        "translation": "Ủy ban xây dựng đã thu hẹp danh sách các nhà thầu xuống còn những người có giá dự thầu nằm trong ngân sách.",
+        "keySignal": "to those ____ bids are",
+        "rule": "those (người) + whose + N + V: những người có (danh từ)...",
+        "whyCorrect": "\"those\" thay thế cho \"contractors\" (chỉ người) và \"bids\" (giá dự thầu) thuộc sở hữu của các nhà thầu đó, nên dùng đại từ quan hệ sở hữu \"whose\".",
+        "distractorBreakdown": {
+          "who": "Đóng vai trò chủ ngữ thay cho người, phía sau phải là động từ, không đứng trước danh từ \"bids\" để chỉ sở hữu.",
+          "which": "Thay thế cho vật làm chủ ngữ hoặc tân ngữ, không chỉ quan hệ sở hữu với danh từ \"bids\" đứng liền sau.",
+          "whom": "Làm tân ngữ chỉ người, sau \"whom\" phải là S + V, không ghép trực tiếp với danh từ \"bids\"."
+        }
+      },
+      "id": "ex_24"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The flight was delayed due to a thunderstorm ______ by some heavy rain.",
+      "options": [
+        "will accompany",
+        "accompanying",
+        "to accompany",
+        "accompanied"
+      ],
+      "correctAnswer": "accompanied",
+      "explanation": {
+        "translation": "Chuyến bay bị hoãn do một cơn giông kèm theo mưa lớn.",
+        "keySignal": "\"a thunderstorm ______ by some heavy rain\" (có \"by\" và câu đã có động từ chính \"was delayed\")",
+        "rule": "Rút gọn mệnh đề quan hệ dạng bị động (khi phía sau có \"by...\" và câu đã có động từ chính): bỏ đại từ quan hệ + to-be, giữ lại quá khứ phân từ (V3/ed).",
+        "whyCorrect": "\"accompanied\" là rút gọn của mệnh đề quan hệ bị động \"which was accompanied by some heavy rain\".",
+        "distractorBreakdown": {
+          "will accompany": "Câu đã có động từ chính \"was delayed\", không thêm một động từ chia thì nữa nếu không có liên từ hoặc đại từ quan hệ.",
+          "accompanying": "Hiện tại phân từ mang nghĩa chủ động, sai vì phía sau có \"by some heavy rain\" (dấu hiệu bị động).",
+          "to accompany": "To-V chỉ mục đích không phù hợp để bổ nghĩa cho danh từ \"a thunderstorm\" trong ngữ cảnh bị động \"by...\"."
+        }
+      },
+      "id": "ex_25"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "A team ______ of architects and engineers will go to the site to discuss strategies for expanding the factory.",
+      "options": [
+        "consists",
+        "will consist",
+        "consisting",
+        "to be consisted"
+      ],
+      "correctAnswer": "consisting",
+      "explanation": {
+        "translation": "Một nhóm gồm các kiến trúc sư và kỹ sư sẽ đến công trường để thảo luận các chiến lược mở rộng nhà máy.",
+        "keySignal": "A team ______ of ... will go to the site",
+        "rule": "Rút gọn mệnh đề quan hệ dạng chủ động: bỏ đại từ quan hệ và đưa động từ về V-ing (consisting of).",
+        "whyCorrect": "Câu đã có động từ chính là will go, chỗ trống bổ nghĩa cho A team nên cần rút gọn mệnh đề quan hệ (which consists of -> consisting of). Cụm consist of luôn mang nghĩa chủ động.",
+        "distractorBreakdown": {
+          "consists": "Động từ chia thì; câu đã có động từ chính will go và không có đại từ quan hệ nối.",
+          "will consist": "Động từ chia thì tương lai, gây lỗi hai động từ chính trong một câu đơn.",
+          "to be consisted": "Động từ consist of luôn dùng ở dạng chủ động (nội động từ), không chia bị động."
+        }
+      },
+      "id": "ex_26"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Remember there is other important information ______ within this document, so make sure to take the time to review the entire contents before the meeting.",
+      "options": [
+        "contain",
+        "contained",
+        "containing",
+        "container"
+      ],
+      "correctAnswer": "contained",
+      "explanation": {
+        "translation": "Hãy nhớ rằng còn có các thông tin quan trọng khác được chứa trong tài liệu này, vì vậy hãy dành thời gian xem lại toàn bộ nội dung trước cuộc họp.",
+        "keySignal": "there is other important information ______ within this document",
+        "rule": "Rút gọn mệnh đề quan hệ dạng bị động: danh từ + V3/ed (which is contained -> contained).",
+        "whyCorrect": "Mệnh đề đã có chủ ngữ giả there và động từ chính is. Cụm phía sau bổ nghĩa cho information với nghĩa bị động (được chứa trong tài liệu), nên dùng phân từ hai contained để rút gọn mệnh đề quan hệ.",
+        "distractorBreakdown": {
+          "contain": "Động từ nguyên mẫu chia thì, không thể đứng sau there is other important information.",
+          "containing": "Rút gọn chủ động, sai nghĩa vì thông tin được chứa trong tài liệu (bị động) chứ không tự chứa.",
+          "container": "Danh từ (vật chứa), sai chức năng ngữ pháp bổ nghĩa cho danh từ information."
+        }
+      },
+      "id": "ex_27"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "All employees ______ for any reasons must submit an official letter to Human Resources for recordkeeping purposes.",
+      "options": [
+        "resign",
+        "resigned",
+        "resigning",
+        "resignation"
+      ],
+      "correctAnswer": "resigning",
+      "explanation": {
+        "translation": "Tất cả nhân viên nghỉ việc vì bất kỳ lý do nào đều phải nộp thư chính thức cho phòng Nhân sự để lưu hồ sơ.",
+        "keySignal": "All employees ______ for any reasons must submit",
+        "rule": "Rút gọn mệnh đề quan hệ chủ động: N + (who/which + V) -> N + V-ing khi câu đã có động từ chính.",
+        "whyCorrect": "Câu đã có động từ chính là 'must submit'. Cụm '______ for any reasons' bổ nghĩa cho 'All employees' theo nghĩa chủ động ('who resign / who are resigning'), nên rút gọn thành 'resigning'.",
+        "distractorBreakdown": {
+          "resign": "Sai cấu trúc: động từ chia thì không thể đứng sau danh từ khi câu đã có động từ chính 'must submit' và không có đại từ quan hệ.",
+          "resigned": "Sai thể rút gọn: động từ 'resign' (nghỉ việc/từ chức) là hành động do nhân viên chủ động thực hiện, không rút gọn dạng bị động V3/ed.",
+          "resignation": "Sai từ loại: danh từ không thể nối trực tiếp sau 'All employees' mà không có giới từ hoặc đại từ quan hệ."
+        }
+      },
+      "id": "ex_28"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "_______ is interested in the preservation of endangered species is advised to read this book.",
+      "options": [
+        "Everyone",
+        "Those",
+        "Whoever",
+        "Who"
+      ],
+      "correctAnswer": "Whoever",
+      "explanation": {
+        "translation": "Bất cứ ai quan tâm đến việc bảo tồn các loài có nguy cơ tuyệt chủng đều được khuyên nên đọc cuốn sách này.",
+        "keySignal": "_______ is interested in ... is advised to read ...",
+        "rule": "Whoever (= Anyone who) + V1 + ... + V2: Mệnh đề danh từ làm chủ ngữ cho động từ chính của câu (V2).",
+        "whyCorrect": "Câu có hai động từ chia thì là 'is interested' và 'is advised'. Cần 'Whoever' (bất cứ ai) để gộp thành cụm chủ ngữ 'Whoever is interested in...' cho động từ chính 'is advised'.",
+        "distractorBreakdown": {
+          "Everyone": "'Everyone' là đại từ bất định, nếu dùng làm chủ ngữ thì câu sẽ bị thừa động từ chia thì ('is interested' và 'is advised' đều không có từ nối).",
+          "Those": "'Those' mang nghĩa số nhiều (không hợp động từ số ít 'is') và cũng thiếu đại từ quan hệ 'who' để nối hai động từ chia thì.",
+          "Who": "'Who' dùng trong câu hỏi hoặc mệnh đề danh từ gián tiếp (ai), không dùng làm đại từ quan hệ gộp mang nghĩa 'bất cứ ai' ở đầu câu như 'Whoever'."
+        }
+      },
+      "id": "ex_29"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The expert _______ spoke at last month’s seminar on environment has been nominated for a Flagler Prize",
+      "options": [
+        "whoever",
+        "when",
+        "wherever",
+        "who"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Chuyên gia đã phát biểu tại hội thảo về môi trường tháng trước đã được đề cử cho Giải thưởng Flagler.",
+        "keySignal": "The expert _______ spoke (tiền tố chỉ người + động từ)",
+        "rule": "who làm đại từ quan hệ thay thế cho danh từ chỉ người (The expert) và đóng vai trò chủ ngữ trong mệnh đề quan hệ.",
+        "whyCorrect": "Chỗ trống đứng ngay sau danh từ chỉ người The expert và trước động từ spoke, cần đại từ quan hệ làm chủ ngữ chỉ người là who.",
+        "distractorBreakdown": {
+          "whoever": "Nghĩa là \"bất kỳ ai\", đã bao hàm tiền tố chỉ người nên không đứng sau danh từ xác định The expert.",
+          "when": "Trạng từ quan hệ chỉ thời gian, không thay thế cho chủ ngữ chỉ người The expert.",
+          "wherever": "Liên từ chỉ nơi chốn (\"bất cứ nơi đâu\"), không làm đại từ quan hệ chỉ người."
+        }
+      },
+      "id": "ex_30"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The sequel to last year’s film Galactic Express made $400 million worldwide, _______ is more than the first movie earned",
+      "options": [
+        "this",
+        "what",
+        "whose",
+        "which"
+      ],
+      "correctAnswer": "which",
+      "explanation": {
+        "translation": "Phần tiếp theo của bộ phim Galactic Express năm ngoái đã thu về 400 triệu đô la trên toàn cầu, mức doanh thu cao hơn những gì bộ phim đầu tiên kiếm được.",
+        "keySignal": "$400 million worldwide, _______ is more than (sau dấu phẩy + động từ)",
+        "rule": "Sau dấu phẩy trong mệnh đề quan hệ không xác định, dùng which (không dùng that hay what) để thay thế cho vật, số tiền hoặc cả mệnh đề đứng trước.",
+        "whyCorrect": "Sau dấu phẩy là động từ is cần một đại từ quan hệ không xác định thay cho con số $400 million (hoặc cả sự việc phía trước), nên dùng which.",
+        "distractorBreakdown": {
+          "this": "Là đại từ chỉ định, không thể nối hai mệnh đề có động từ chia thì (made và is) chỉ bằng dấu phẩy.",
+          "what": "Không dùng sau dấu phẩy để làm đại từ quan hệ không xác định thay thế cho danh từ/mệnh đề đứng trước.",
+          "whose": "Đại từ quan hệ chỉ sở hữu, bắt buộc phải có danh từ theo sau (whose + N)."
+        }
+      },
+      "id": "ex_31"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The tour makes a brief stop at the Eaton Shopping Mall, _______ you may purchase dinner or a snack",
+      "options": [
+        "who",
+        "what",
+        "where",
+        "that"
+      ],
+      "correctAnswer": "where",
+      "explanation": {
+        "translation": "Chuyến tham quan có điểm dừng ngắn tại Trung tâm mua sắm Eaton, nơi bạn có thể mua bữa tối hoặc đồ ăn nhẹ.",
+        "keySignal": "at the Eaton Shopping Mall, _______ you may purchase dinner (nơi chốn + mệnh đề S-V-O đầy đủ)",
+        "rule": "where + mệnh đề đầy đủ (S + V + O) dùng để bổ nghĩa cho danh từ chỉ nơi chốn đứng trước (= at which).",
+        "whyCorrect": "Danh từ đứng trước là địa điểm (Eaton Shopping Mall) và mệnh đề sau đã đủ thành phần S-V-O (you may purchase dinner or a snack), nên cần trạng từ quan hệ chỉ nơi chốn where.",
+        "distractorBreakdown": {
+          "who": "Chỉ dùng cho người, không dùng cho địa điểm Eaton Shopping Mall.",
+          "what": "Không làm đại từ quan hệ thay thế cho danh từ đứng trước (Eaton Shopping Mall).",
+          "that": "Không dùng sau dấu phẩy trong mệnh đề quan hệ không xác định và không thay thế cho trạng ngữ chỉ nơi chốn khi thiếu giới từ."
+        }
+      },
+      "id": "ex_32"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Among the sales managers, _______ has the highest sales record by the end of this year will receive the distinguished R.F Fowler Award",
+      "options": [
+        "whose",
+        "someone",
+        "who",
+        "nobody"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Trong số các giám đốc bán hàng, người nào có doanh số cao nhất vào cuối năm nay sẽ nhận được Giải thưởng R.F Fowler danh giá.",
+        "keySignal": "_______ has ... will receive (hai động từ chia thì cần từ nối làm chủ ngữ)",
+        "rule": "Khi câu có hai động từ chia thì (has và will receive) nhưng chưa có từ nối, chỗ trống cần đại từ/từ nối mệnh đề danh ngữ làm chủ ngữ (dạng chuẩn là whoever = bất kỳ ai; trong 4 đáp án chỉ có who thực hiện vai trò nối mệnh đề).",
+        "whyCorrect": "Câu có hai động từ chia thì has và will receive nên không thể dùng someone hay nobody; whose lại thiếu danh từ đi kèm, do đó chỉ có who đóng được vai trò nối làm chủ ngữ cho cả hai động từ (tương đương nghĩa whoever trong ngữ cảnh này).",
+        "distractorBreakdown": {
+          "whose": "Phải có danh từ theo sau (whose + N), không thể đứng trực tiếp trước động từ has.",
+          "someone": "Là đại từ bất định thông thường, không có chức năng nối hai động từ chia thì (has và will receive) trong cùng một câu.",
+          "nobody": "Tương tự someone, không thể nối hai động từ chia thì lại với nhau và cũng sai nghĩa câu trao thưởng."
+        }
+      },
+      "id": "ex_33"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Be aware that candidates _______ applications are incomplete will not be considered for an interview",
+      "options": [
+        "who",
+        "whose",
+        "their",
+        "they"
+      ],
+      "correctAnswer": "whose",
+      "explanation": {
+        "translation": "Xin lưu ý rằng những ứng viên có hồ sơ ứng tuyển chưa hoàn chỉnh sẽ không được xem xét mời phỏng vấn.",
+        "keySignal": "candidates _______ applications are incomplete (N chỉ người + _______ + N)",
+        "rule": "Cấu trúc sở hữu trong mệnh đề quan hệ: N1 + whose + N2 (N2 thuộc sở hữu của N1).",
+        "whyCorrect": "Giữa candidates (ứng viên) và applications (hồ sơ ứng tuyển của họ) có quan hệ sở hữu, đồng thời cần đại từ quan hệ nối mệnh đề với động từ chính will not be considered, nên chọn whose.",
+        "distractorBreakdown": {
+          "who": "Thay cho chủ ngữ chỉ người, không đứng trực tiếp trước danh từ applications để chỉ sự sở hữu.",
+          "their": "Tính từ sở hữu thông thường không có chức năng nối mệnh đề, sẽ khiến câu thừa động từ chia thì (are và will not be considered).",
+          "they": "Đại từ nhân xưng không thể nối mệnh đề và cũng không bổ nghĩa sở hữu cho applications."
+        }
+      },
+      "id": "ex_34"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Zypo Properties has just signed a lease agreement with the law firm _______ offices are on the third floor.",
+      "options": [
+        "how",
+        "what",
+        "whose",
+        "wherever"
+      ],
+      "correctAnswer": "whose",
+      "explanation": {
+        "translation": "Zypo Properties vừa ký hợp đồng thuê với công ty luật có văn phòng nằm trên tầng ba.",
+        "keySignal": "the law firm _______ offices are (N1 + _______ + N2)",
+        "rule": "whose + danh từ dùng được cho cả tiền tố chỉ người, tổ chức (law firm) lẫn vật để diễn đạt ý sở hữu (\"của\").",
+        "whyCorrect": "offices (các văn phòng) thuộc về the law firm (công ty luật), nên cần đại từ quan hệ sở hữu whose đứng trước danh từ offices.",
+        "distractorBreakdown": {
+          "how": "Trạng từ chỉ cách thức, không thể đứng giữa danh từ law firm và danh từ offices để chỉ sở hữu.",
+          "what": "Không dùng để chỉ quan hệ sở hữu giữa hai danh từ law firm và offices.",
+          "wherever": "Mang nghĩa \"bất cứ nơi đâu\", không diễn đạt quan hệ sở hữu trước danh từ offices."
+        }
+      },
+      "id": "ex_35"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "There is a comprehensive list of celebrities _______ have appeared at the Love Affair",
+      "options": [
+        "which",
+        "where",
+        "who",
+        "what"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Có một danh sách đầy đủ các nhân vật nổi tiếng từng xuất hiện tại Love Affair.",
+        "keySignal": "celebrities _______ have appeared (danh từ chỉ người + động từ số nhiều)",
+        "rule": "Dùng who làm chủ ngữ trong mệnh đề quan hệ thay thế cho danh từ chỉ người đứng ngay trước nó (celebrities).",
+        "whyCorrect": "Tiền tố được bổ nghĩa là celebrities (người nổi tiếng, khớp với động từ số nhiều have appeared) và chỗ trống làm chủ ngữ nên chọn who.",
+        "distractorBreakdown": {
+          "which": "Chỉ dùng cho vật/sự việc, không thay thế cho danh từ chỉ người celebrities.",
+          "where": "Chỉ dùng cho nơi chốn và phải theo sau bởi mệnh đề đầy đủ S-V.",
+          "what": "Không dùng khi phía trước đã có danh từ làm tiền tố (celebrities)."
+        }
+      },
+      "id": "ex_36"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Five of the artists _______ work appears in the exhibition have won prizes in respected art competition",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "that"
+      ],
+      "correctAnswer": "whose",
+      "explanation": {
+        "translation": "Năm trong số các nghệ sĩ có tác phẩm xuất hiện tại triển lãm đã giành được giải thưởng trong cuộc thi nghệ thuật uy tín.",
+        "keySignal": "the artists _______ work appears (N chỉ người + _______ + N không đếm được + V số ít)",
+        "rule": "Dạng bẫy kinh điển: N1 (người) + whose + N2 (danh từ như work, design, report) + V (chia theo N2).",
+        "whyCorrect": "work ở đây là danh từ không đếm được (\"tác phẩm nghệ thuật\", đi với động từ số ít appears) thuộc sở hữu của the artists, nên bắt buộc dùng whose.",
+        "distractorBreakdown": {
+          "who": "Không biểu thị sở hữu trước danh từ work (who không đứng trực tiếp trước danh từ như thế trong mệnh đề quan hệ).",
+          "which": "Không dùng cho người (artists) và không mang nghĩa sở hữu trước work.",
+          "that": "Không có chức năng sở hữu trước danh từ work."
+        }
+      },
+      "id": "ex_37"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "That was the reason _______ he didn’t marry her",
+      "options": [
+        "when",
+        "where",
+        "why",
+        "which"
+      ],
+      "correctAnswer": "why",
+      "explanation": {
+        "translation": "Đó là lý do tại sao anh ấy đã không cưới cô ấy.",
+        "keySignal": "the reason _______ he didn’t marry her",
+        "rule": "Trạng từ quan hệ 'why' (= for which) đứng sau 'the reason', theo sau là mệnh đề hoàn chỉnh (S + V).",
+        "whyCorrect": "Trước chỗ trống là 'the reason' và phía sau là mệnh đề đầy đủ 'he didn’t marry her', nên chọn trạng từ quan hệ 'why'.",
+        "distractorBreakdown": {
+          "when": "Chỉ thời gian, không đi sau danh từ chỉ lý do 'the reason'.",
+          "where": "Chỉ nơi chốn, không phù hợp với tiền tố 'the reason'.",
+          "which": "Sau 'which' phải là mệnh đề thiếu chủ ngữ/tân ngữ (muốn đúng phải thêm giới từ 'for which')."
+        }
+      },
+      "id": "ex_38"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "This is the last time _______ I speak to you about this issue",
+      "options": [
+        "of which",
+        "whose",
+        "that",
+        "which"
+      ],
+      "correctAnswer": "that",
+      "explanation": {
+        "translation": "Đây là lần cuối cùng tôi nói chuyện với bạn về vấn đề này.",
+        "keySignal": "the last time _______ I speak to you",
+        "rule": "Sau cụm danh từ có số thứ tự 'the first / the last / the only', dùng 'that' (ở đây thay cho 'when') để nối với mệnh đề hoàn chỉnh.",
+        "whyCorrect": "Tiền tố là 'the last time' (chứa 'the last' + danh từ thời gian) và phía sau là mệnh đề đầy đủ 'I speak to you...', nên chọn 'that'.",
+        "distractorBreakdown": {
+          "of which": "Mang nghĩa sở hữu 'của cái mà', sai cấu trúc với mệnh đề chỉ thời gian phía sau.",
+          "whose": "Đại từ sở hữu bắt buộc theo sau bởi một danh từ (whose + N), không đứng trước đại từ 'I'.",
+          "which": "Không làm trạng ngữ chỉ thời gian được khi mệnh đề sau đã đủ thành phần (phải có giới từ 'at which')."
+        }
+      },
+      "id": "ex_39"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Bondi is the beautiful beach _______ I used to go sunbathing every summer when I was young",
+      "options": [
+        "when",
+        "where",
+        "which",
+        "why"
+      ],
+      "correctAnswer": "where",
+      "explanation": {
+        "translation": "Bondi là bãi biển xinh đẹp nơi tôi từng đi tắm nắng mỗi mùa hè khi còn nhỏ.",
+        "keySignal": "the beautiful beach _______ I used to go sunbathing",
+        "rule": "Trạng từ quan hệ 'where' (= in/on/at which) đứng sau danh từ chỉ nơi chốn và theo sau là mệnh đề hoàn chỉnh.",
+        "whyCorrect": "Trước chỗ trống là địa điểm 'the beautiful beach' và sau đó là mệnh đề đầy đủ 'I used to go sunbathing...', nên dùng 'where'.",
+        "distractorBreakdown": {
+          "when": "Thay cho danh từ chỉ thời gian, không dùng cho danh từ địa điểm 'beach'.",
+          "which": "Mệnh đề sau 'go sunbathing' là cụm nội động từ đã đủ nghĩa, không thiếu tân ngữ cho 'which' (nếu dùng phải là 'on/at which').",
+          "why": "Chỉ lý do (đi sau 'the reason'), không dùng cho nơi chốn."
+        }
+      },
+      "id": "ex_40"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "He talked about the books and the authors _______ inspired his ways of writing novels",
+      "options": [
+        "who",
+        "that",
+        "which",
+        "whom"
+      ],
+      "correctAnswer": "that",
+      "explanation": {
+        "translation": "Ông ấy đã nói về những cuốn sách và các tác giả đã truyền cảm hứng cho cách viết tiểu thuyết của mình.",
+        "keySignal": "the books and the authors _______ inspired",
+        "rule": "Khi tiền tố là cụm danh từ hỗn hợp gồm cả vật và người, bắt buộc dùng đại từ quan hệ 'that'.",
+        "whyCorrect": "Tiền tố gồm cả vật ('the books') và người ('the authors'), nên đại từ quan hệ duy nhất thay thế được cả hai làm chủ ngữ cho 'inspired' là 'that'.",
+        "distractorBreakdown": {
+          "who": "Chỉ thay cho người, không bao hàm được danh từ chỉ vật 'the books'.",
+          "which": "Chỉ thay cho vật, không bao hàm được danh từ chỉ người 'the authors'.",
+          "whom": "Chỉ làm tân ngữ thay cho người, không làm chủ ngữ trước động từ 'inspired' và không thay cho vật."
+        }
+      },
+      "id": "ex_41"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Dec 26th was the day _______ the terrible tsunami happened",
+      "options": [
+        "why",
+        "which",
+        "when",
+        "where"
       ],
       "correctAnswer": "when",
       "explanation": {
-        "translation": "Diễn giả chính vừa mới bước lên bục phát biểu thì màn hình trình chiếu bất ngờ gặp sự cố mất điện.",
-        "keySignal": "Cấu trúc đảo ngữ bắt đầu bằng <mark>Hardly had + S + V3/ed</mark>.",
-        "rule": "Cấu trúc tương quan cố định: Hardly / Scarcely + had + S + V3/ed + WHEN + S + V2/ed.",
-        "whyCorrect": "'Hardly had' bắt buộc đi liền với liên từ <span style=\"color: #22c55e; font-weight: bold;\">'when'</span> để kết nối với mệnh đề chỉ hành động xảy ra ngay sau đó.",
+        "translation": "Ngày 26 tháng 12 là ngày mà trận sóng thần kinh hoàng đã xảy ra.",
+        "keySignal": "the day _______ the terrible tsunami happened",
+        "rule": "Trạng từ quan hệ 'when' (= on/in/at which) dùng sau danh từ chỉ thời gian và đi kèm mệnh đề đầy đủ.",
+        "whyCorrect": "Trước chỗ trống là danh từ chỉ thời gian 'the day' và phía sau là mệnh đề hoàn chỉnh 'the terrible tsunami happened', nên chọn 'when'.",
         "distractorBreakdown": {
-          "optionB (than)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> liên từ vì 'than' chỉ kết hợp với 'No sooner' (No sooner... than).",
-          "optionC (then)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp vì 'then' là phó từ liên kết, không thể đóng vai trò liên từ phụ thuộc kết nối hai mệnh đề trong cấu trúc đảo ngữ.",
-          "optionD (after)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'after' làm vỡ cấu trúc đảo ngữ tương quan chuẩn 'Hardly... when'."
+          "why": "Dùng cho lý do, không đứng sau danh từ chỉ ngày 'the day'.",
+          "which": "Động từ 'happened' là nội động từ nên mệnh đề sau đã hoàn chỉnh; không dùng 'which' đứng một mình mà thiếu giới từ ('on which').",
+          "where": "Chỉ địa điểm/nơi chốn, không phù hợp với 'the day'."
         }
-      }
+      },
+      "id": "ex_42"
     },
     {
-      "id": "ex_06",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "By the time [A] the emergency response crew arrived at [B] the chemical plant, the hazardous solvent leak already contaminated [C] the main groundwater reservoir [D].",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Hemlin Corporation is looking for a sales representative _______ primary role will be expanding business in the northwest region.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "that",
+        "whose",
+        "who",
+        "which"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "whose",
       "explanation": {
-        "translation": "Vào thời điểm đội ứng phó khẩn cấp đến nhà máy hóa chất, vụ rò rỉ dung môi nguy hại đã làm ô nhiễm nguồn nước ngầm chính.",
-        "keySignal": "Mệnh đề <mark>By the time the emergency response crew arrived at...</mark> nằm ở Quá khứ đơn.",
-        "rule": "Quy tắc phối thì với 'By the time': Mệnh đề chính phải ở Quá khứ hoàn thành (had + V3/ed) để chỉ hành động hoàn tất trước.",
-        "whyCorrect": "Phần gạch chân [C] 'already contaminated' sai thì vì thiếu trợ động từ 'had'. Cần sửa thành 'had already contaminated'.",
+        "translation": "Hemlin Corporation đang tìm kiếm một đại diện bán hàng có vai trò chính là mở rộng kinh doanh tại khu vực tây bắc.",
+        "keySignal": "a sales representative _______ primary role will be",
+        "rule": "Cấu trúc sở hữu trong mệnh đề quan hệ: N1 + whose + N2 + V (N2 thuộc về N1).",
+        "whyCorrect": "Trước chỗ trống là 'a sales representative' và ngay sau là cụm danh từ 'primary role' (vai trò chính của người đó) làm chủ ngữ cho 'will be', nên chọn 'whose'.",
         "distractorBreakdown": {
-          "A (By the time)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Liên từ chỉ thời gian 'vào lúc/trước lúc' dùng làm mốc so sánh.",
-          "B (arrived at)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở Quá khứ đơn làm mốc thời gian trong quá khứ.",
-          "D (the main groundwater reservoir)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ hoàn chỉnh làm tân ngữ chỉ nguồn nước ngầm."
+          "that": "Không mang nghĩa sở hữu để nối 'representative' với 'primary role'.",
+          "who": "Chỉ làm chủ ngữ hoặc tân ngữ thay cho người, không đứng trước danh từ để chỉ sở hữu.",
+          "which": "Chỉ dùng cho vật và không có chức năng sở hữu trước danh từ."
         }
-      }
+      },
+      "id": "ex_43"
     },
     {
-      "id": "ex_07",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "No sooner the strategic planning committee had [A] announced the corporate restructuring than [B] the trade union representatives demanded [C] an emergency consultation [D].",
+      "prompt": "Bob is the kind of person to _______ you can talk about anything",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "who",
+        "whom",
+        "that",
+        "him"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "whom",
       "explanation": {
-        "translation": "Ủy ban hoạch định chiến lược vừa mới công bố việc tái cấu trúc doanh nghiệp thì các đại diện công đoàn đã yêu cầu một cuộc tham vấn khẩn cấp.",
-        "keySignal": "Cụm từ phủ định mang tính thời gian <mark>No sooner</mark> đứng đầu câu và liên từ <mark>than</mark> ở vế sau.",
-        "rule": "Bẫy đảo ngữ: Khi 'No sooner' đứng đầu câu, bắt buộc phải đảo trợ động từ 'had' lên trước chủ ngữ.",
-        "whyCorrect": "Phần gạch chân [A] 'the strategic planning committee had' vi phạm cấu trúc đảo ngữ. Cần sửa thành 'had the strategic planning committee'.",
+        "translation": "Bob là kiểu người mà bạn có thể tâm sự về bất cứ điều gì.",
+        "keySignal": "person to _______ you can talk",
+        "rule": "Khi giới từ đứng ngay trước đại từ quan hệ chỉ người, bắt buộc dùng 'whom' (giới từ + whom).",
+        "whyCorrect": "Giới từ 'to' (của cụm 'talk to') được đưa lên trước đại từ quan hệ thay cho danh từ chỉ người 'person', nên bắt buộc chọn 'whom'.",
         "distractorBreakdown": {
-          "B (than)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Liên từ tương quan chuẩn mực đi kèm với 'No sooner'.",
-          "C (demanded)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ ở Quá khứ đơn diễn tả hành động kế tiếp.",
-          "D (an emergency consultation)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ làm tân ngữ trực tiếp cho động từ 'demanded'."
+          "who": "Không đứng trực tiếp sau giới từ ('to') trong ngữ pháp chuẩn.",
+          "that": "Đại từ quan hệ 'that' không được đứng ngay sau giới từ (sai: 'to that').",
+          "him": "Là đại từ nhân xưng tân ngữ, không có chức năng nối hai mệnh đề với nhau."
         }
-      }
+      },
+      "id": "ex_44"
     },
     {
-      "id": "ex_08",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "By 2021 [A], the multinational telecommunications corporation has consolidated [B] all regional branch offices into [C] a centralized European headquarters [D].",
+      "prompt": "Jack has 3 brothers, all of _______ are married",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "who",
+        "whom",
+        "which",
+        "that"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "whom",
       "explanation": {
-        "translation": "Tính đến trước năm 2021, tập đoàn viễn thông đa quốc gia đã hợp nhất toàn bộ các văn phòng chi nhánh khu vực vào một trụ sở trung tâm tại châu Âu.",
-        "keySignal": "Cụm trạng ngữ thời gian <mark>By 2021</mark> (By + mốc năm trong quá khứ).",
-        "rule": "By + mốc thời gian quá khứ -> Động từ bắt buộc chia ở thì Quá khứ hoàn thành (Past Perfect), tuyệt đối không dùng Hiện tại hoàn thành.",
-        "whyCorrect": "Phần gạch chân [B] 'has consolidated' dùng thì Hiện tại hoàn thành là sai. Phải sửa thành Quá khứ hoàn thành: 'had consolidated'.",
+        "translation": "Jack có 3 người anh em trai, tất cả họ đều đã kết hôn.",
+        "keySignal": "3 brothers, all of _______ are married",
+        "rule": "Cấu trúc mệnh đề quan hệ có dấu phẩy và lượng từ: cụm lượng từ + of + whom (chỉ người) / which (chỉ vật).",
+        "whyCorrect": "Danh từ đứng trước là người ('3 brothers') và có giới từ 'of' trong cụm 'all of _______', nên đáp án bắt buộc là 'whom'.",
         "distractorBreakdown": {
-          "A (By 2021)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ 'by' kết hợp mốc năm quá khứ biểu thị thời hạn hoàn tất.",
-          "C (into)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chỉ sự chuyển đổi/sáp nhập đi kèm động từ 'consolidate... into'.",
-          "D (a centralized European headquarters)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ chỉ trụ sở châu Âu tập trung (headquarters có thể là danh từ số ít hoặc số nhiều)."
+          "who": "Không đứng sau giới từ 'of' trong cấu trúc cụm lượng từ + 'of' + đại từ quan hệ.",
+          "which": "Chỉ dùng thay thế cho danh từ chỉ vật, không dùng cho '3 brothers'.",
+          "that": "Không dùng sau giới từ và không dùng trong mệnh đề quan hệ có dấu phẩy."
         }
-      }
+      },
+      "id": "ex_45"
     },
     {
-      "id": "ex_09",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "Scarcely had [A] the newly appointed chief executive taken [B] office than [C] the board of directors initiated [D] an unforeseen fiscal audit.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "translation": "Tổng giám đốc điều hành mới được bổ nhiệm vừa mới nhậm chức thì hội đồng quản trị đã khởi xướng một cuộc kiểm toán tài chính bất thường.",
-        "keySignal": "Cấu trúc đảo ngữ bắt đầu bằng <mark>Scarcely had</mark>.",
-        "rule": "Bẫy liên từ tương quan: Scarcely / Hardly đi với 'WHEN' (hoặc 'BEFORE'), chỉ có 'No sooner' mới đi với 'THAN'.",
-        "whyCorrect": "Phần gạch chân [C] dùng 'than' là sai cấu trúc. Cần sửa thành 'when' (hoặc 'before').",
-        "distractorBreakdown": {
-          "A (Scarcely had)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Đảo trợ động từ 'had' lên trước chủ ngữ theo quy tắc đảo ngữ.",
-          "B (taken)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Dạng phân từ hai V3 của động từ 'take' trong cụm 'take office' (nhậm chức).",
-          "D (initiated)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở thì Quá khứ đơn cho hành động xảy ra tiếp theo sau liên từ 'when'."
-        }
-      }
-    },
-    {
-      "id": "ex_10",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "In 2018 [A], the biomedical enterprise had secured [B] an exclusive patent for an innovative therapeutic compound that transformed [C] oncological treatment protocols [D].",
+      "prompt": "For the purpose of increasing sales, Mendelbaum Electronics is giving a prize to _______ is the 100th person to buy a refrigerator.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "whichever",
+        "whose",
+        "whoever",
+        "whenever"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "whoever",
       "explanation": {
-        "translation": "Vào năm 2018, doanh nghiệp y sinh đã bảo hộ thành công bằng sáng chế độc quyền cho một hợp chất điều trị đột phá giúp thay đổi các phác đồ điều trị ung thư.",
-        "keySignal": "Mốc thời gian đơn lẻ xác định trong quá khứ <mark>In 2018</mark> mà không có bất kỳ mốc quá khứ thứ hai nào làm điểm tựa.",
-        "rule": "Bẫy lạm dụng Quá khứ hoàn thành: Khi câu chỉ có một mốc thời gian duy nhất trong quá khứ (In 2018), hành động xảy ra và chấm dứt tại mốc đó phải chia Quá khứ đơn (Past Simple), không được dùng Quá khứ hoàn thành.",
-        "whyCorrect": "Phần gạch chân [B] 'had secured' bị lạm dụng sai thì. Phải sửa thành Quá khứ đơn: 'secured'.",
+        "translation": "Nhằm mục đích tăng doanh số, Mendelbaum Electronics sẽ trao giải thưởng cho bất kỳ ai là người thứ 100 mua tủ lạnh.",
+        "keySignal": "giving a prize to _______ is the 100th person",
+        "rule": "Đại từ quan hệ ghép 'whoever' (= anyone who) mở đầu mệnh đề danh ngữ làm tân ngữ cho giới từ 'to' và kiêm luôn chủ ngữ cho động từ 'is'.",
+        "whyCorrect": "Sau giới từ 'to' cần một mệnh đề danh ngữ chỉ người ('bất kỳ ai là người thứ 100'), và chỗ trống phải làm chủ ngữ cho 'is', nên chọn 'whoever'.",
         "distractorBreakdown": {
-          "A (In 2018)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ mốc thời gian quá khứ xác định.",
-          "C (transformed)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ ở Quá khứ đơn trong mệnh đề quan hệ bổ nghĩa cho phát minh đã thay đổi y học.",
-          "D (oncological treatment protocols)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ chuyên ngành y khoa chỉ các phác đồ điều trị ung thư."
+          "whichever": "Nghĩa là 'bất kỳ cái nào' (chọn trong nhóm hữu hạn đã biết), không thay cho 'bất kỳ ai' trước 'is the 100th person'.",
+          "whose": "Bắt buộc có danh từ theo sau ngay lập tức (whose + N), không đứng trực tiếp trước động từ 'is'.",
+          "whenever": "Là từ nối thời gian ('bất cứ khi nào'), không thể làm chủ ngữ cho động từ 'is'."
         }
-      }
+      },
+      "id": "ex_46"
     },
     {
-      "id": "ex_11",
-      "type": "cloze",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "She is the most beautiful girl _______ I ever liked",
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "that"
+      ],
+      "correctAnswer": "that",
+      "explanation": {
+        "translation": "Cô ấy là cô gái xinh đẹp nhất mà tôi từng thích.",
+        "keySignal": "the most beautiful girl _______ I ever liked",
+        "rule": "Bắt buộc dùng 'that' khi danh từ tiền tố đi kèm tính từ/trạng từ so sánh nhất (the most..., the -est...).",
+        "whyCorrect": "Danh từ 'girl' có bổ ngữ so sánh nhất 'the most beautiful' đi kèm, nên đại từ quan hệ chuẩn nhất để chọn là 'that'.",
+        "distractorBreakdown": {
+          "who": "Sau hình thức so sánh nhất ưu tiên bắt buộc dùng 'that', và 'who' cũng không chuẩn ở vị trí tân ngữ của 'liked'.",
+          "whom": "Tuy là tân ngữ chỉ người nhưng khi tiền tố có so sánh nhất ('the most beautiful'), ngữ pháp TOEIC yêu cầu chọn 'that'.",
+          "whose": "Chỉ sở hữu và bắt buộc đứng trước danh từ, không đứng trước đại từ nhân xưng 'I'."
+        }
+      },
+      "id": "ex_47"
+    },
+    {
+      "type": "choice",
       "difficulty": 1,
-      "prompt": "By the time the lead architect submitted the finalized project blueprints, the construction contractor <u>_______</u> (already / erect) the primary structural pillars.",
-      "options": [],
-      "correctAnswer": "had already erected",
+      "prompt": "The second training session is for employees _______ responsibilities include processing payroll forms.",
+      "options": [
+        "whose",
+        "which",
+        "what",
+        "who"
+      ],
+      "correctAnswer": "whose",
       "explanation": {
-        "translation": "Vào thời điểm kiến trúc sư trưởng nộp bản thiết kế dự án hoàn chỉnh, nhà thầu thi công đã dựng xong các cột kết cấu chính.",
-        "keySignal": "Cụm liên từ <mark>By the time</mark> đi kèm động từ quá khứ đơn <mark>submitted</mark>.",
-        "rule": "By the time + S + V2/ed, S + had + (already) + V3/ed.",
-        "whyCorrect": "Việc dựng cột kết cấu hoàn tất trước mốc nộp bản thiết kế trong quá khứ, kết hợp với trạng từ 'already' nằm giữa trợ động từ và động từ chính, dạng đúng là <span style=\"color: #22c55e; font-weight: bold;\">'had already erected'</span>.",
+        "translation": "Buổi đào tạo thứ hai dành cho những nhân viên có trách nhiệm bao gồm việc xử lý các biểu mẫu bảng lương.",
+        "keySignal": "employees _______ responsibilities include",
+        "rule": "Dùng 'whose' giữa hai danh từ (N1 + whose + N2) để diễn đạt nghĩa sở hữu (N2 của N1).",
+        "whyCorrect": "Giữa danh từ chỉ người 'employees' và danh từ 'responsibilities' (trách nhiệm của các nhân viên) cần đại từ quan hệ sở hữu 'whose'.",
         "distractorBreakdown": {
-          "already erected": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì thiếu trợ động từ 'had', không diễn đạt được thì Quá khứ hoàn thành.",
-          "has already erected": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì dùng Hiện tại hoàn thành trong khi mốc đối chiếu 'submitted' thuộc về quá khứ.",
-          "was already erecting": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Quá khứ tiếp diễn chỉ hành động đang diễn ra dở dang, không phù hợp với ngữ cảnh đã hoàn tất trước mốc thời gian."
+          "which": "Chỉ dùng cho vật và không đứng trước danh từ để mang nghĩa sở hữu.",
+          "what": "Không đứng sau danh từ tiền tố ('employees') để bổ nghĩa cho danh từ đó.",
+          "who": "Chỉ làm chủ ngữ hoặc tân ngữ thay cho người, không đứng trước danh từ 'responsibilities' để chỉ sở hữu."
         }
-      }
+      },
+      "id": "ex_48"
     },
     {
-      "id": "ex_12",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "The compliance inspector discovered that the chemical refinery <u>_______</u> (accumulate) over thirty safety violations before the regulatory agency intervened.",
-      "options": [],
-      "correctAnswer": "had accumulated",
-      "explanation": {
-        "translation": "Thanh tra tuân thủ phát hiện ra rằng nhà máy lọc hóa chất đã tích lũy hơn ba mươi vi phạm an toàn trước khi cơ quan quản lý can thiệp.",
-        "keySignal": "Động từ <mark>discovered</mark> ở quá khứ đơn, cụm số lượng kết quả <mark>over thirty safety violations</mark> và mệnh đề <mark>before the regulatory agency intervened</mark>.",
-        "rule": "Hành động tích lũy số lượng thành phẩm/kết quả cụ thể hoàn tất trước một mốc quá khứ: S + had + V3/ed (quy tắc cấm thể tiếp diễn khi có số lượng cụ thể).",
-        "whyCorrect": "Hành động tích lũy vi phạm diễn ra và hoàn tất trước thời điểm can thiệp ('intervened') và bị phát hiện ('discovered'). Có số lượng cụ thể 'over thirty' nên bắt buộc chia Quá khứ hoàn thành đơn <span style=\"color: #22c55e; font-weight: bold;\">'had accumulated'</span>.",
-        "distractorBreakdown": {
-          "accumulated": "Kém chính xác vì không thể hiện được tính tiền đề và kết quả hoàn tất trước mốc can thiệp trong quá khứ.",
-          "has accumulated": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì toàn bộ sự việc đều được phát hiện và xử lý trong quá khứ.",
-          "had been accumulating": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> nguyên tắc kiểm định vì khi có số lượng cụ thể (over thirty safety violations), người bản ngữ bắt buộc dùng thì hoàn thành đơn, cấm dùng thì tiếp diễn."
-        }
-      }
-    },
-    {
-      "id": "ex_13",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "Hardly had the chief financial officer <u>_______</u> (conclude) the quarterly earnings briefing when several institutional investors began asking aggressive questions.",
-      "options": [],
-      "correctAnswer": "concluded",
-      "explanation": {
-        "translation": "Giám đốc tài chính vừa mới kết thúc buổi báo cáo kết quả kinh doanh quý thì một số nhà đầu tư tổ chức đã bắt đầu đặt ra những câu hỏi gay gắt.",
-        "keySignal": "Cấu trúc đảo ngữ <mark>Hardly had + S + V3/ed + when...</mark>. Trợ động từ <mark>had</mark> đã đứng trước chủ ngữ.",
-        "rule": "Sau trợ động từ 'had' trong cấu trúc đảo ngữ, động từ chính bắt buộc ở dạng Quá khứ phân từ (V3/ed).",
-        "whyCorrect": "Động từ 'conclude' là động từ có quy tắc, dạng V3 là <span style=\"color: #22c55e; font-weight: bold;\">'concluded'</span>.",
-        "distractorBreakdown": {
-          "conclude": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì để nguyên thể sau trợ động từ 'had'.",
-          "concluding": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì dùng dạng V-ing trong khi cấu trúc yêu cầu phân từ hai V3/ed.",
-          "was concluded": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì thừa động từ to be và làm biến đổi câu thành thể bị động vô nghĩa."
-        }
-      }
-    },
-    {
-      "id": "ex_14",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 1,
-      "prompt": "Before she <u>_______</u> (accept) the executive management position at the Zurich branch, Dr. Elena had consulted extensively with her senior academic advisors.",
-      "options": [],
-      "correctAnswer": "accepted",
+      "prompt": "Special holiday bonuses will be given to the salespeople _______ sales figures exceeded their annual goals.",
+      "options": [
+        "who",
+        "which",
+        "that",
+        "whose"
+      ],
+      "correctAnswer": "whose",
       "explanation": {
-        "translation": "Trước khi chấp nhận vị trí quản lý điều hành tại chi nhánh Zurich, Tiến sĩ Elena đã tham vấn kỹ lưỡng với các cố vấn học thuật cấp cao của mình.",
-        "keySignal": "Liên từ <mark>Before</mark> kết hợp mệnh đề chính đã chia Quá khứ hoàn thành <mark>Dr. Elena had consulted</mark>.",
-        "rule": "Cấu trúc: Before + S + V2/ed (Quá khứ đơn), S + had + V3/ed (Quá khứ hoàn thành).",
-        "whyCorrect": "Hành động tham vấn xảy ra trước (đã chia 'had consulted'), nên hành động xảy ra sau đứng ngay sau liên từ 'Before' phải chia ở thì Quá khứ đơn: <span style=\"color: #22c55e; font-weight: bold;\">'accepted'</span>.",
+        "translation": "Tiền thưởng dịp lễ đặc biệt sẽ được trao cho những nhân viên bán hàng có doanh số vượt mục tiêu hằng năm.",
+        "keySignal": "the salespeople _______ sales figures exceeded",
+        "rule": "Đại từ quan hệ sở hữu 'whose' đứng trước danh từ (N1 + whose + N2 + V) để chỉ N2 thuộc về N1.",
+        "whyCorrect": "Trước chỗ trống là 'the salespeople' và sau chỗ trống là cụm danh từ 'sales figures' (doanh số bán hàng của họ) làm chủ ngữ cho 'exceeded', nên chọn 'whose'.",
         "distractorBreakdown": {
-          "had accepted": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì mệnh đề đi sau 'Before' là mốc xảy ra sau, không được chia Quá khứ hoàn thành.",
-          "has accepted": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì ngữ cảnh sự việc hoàn toàn nằm trong quá khứ.",
-          "accepts": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì không hòa hợp với ngữ cảnh quá khứ của câu chuyện."
+          "who": "Không mang nghĩa sở hữu để nối 'salespeople' với 'sales figures'.",
+          "which": "Chỉ thay cho vật và không đứng trước danh từ chỉ sở hữu.",
+          "that": "Không có chức năng sở hữu để đứng trước cụm danh từ chủ ngữ 'sales figures'."
         }
-      }
+      },
+      "id": "ex_49"
     },
     {
-      "id": "ex_15",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "By 10:00 PM yesterday, the emergency disaster recovery team <u>_______</u> (restore) all disrupted core banking databases and verified data integrity across all nodes.",
-      "options": [],
-      "correctAnswer": "had restored",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Many readers state that the editorial page of the daily newspaper is more enlightening but admit that _______ they read first is the sports page",
+      "options": [
+        "who",
+        "what",
+        "which",
+        "whose"
+      ],
+      "correctAnswer": "what",
       "explanation": {
-        "translation": "Tính đến 10:00 tối hôm qua, đội ngũ khôi phục sau thảm họa khẩn cấp đã phục hồi toàn bộ cơ sở dữ liệu ngân hàng cốt lõi bị gián đoạn và xác minh tính toàn vẹn dữ liệu trên tất cả các nút.",
-        "keySignal": "Cụm trạng ngữ <mark>By 10:00 PM yesterday</mark> (By + mốc giờ trong quá khứ) song hành cùng động từ <mark>verified</mark> (rút gọn had verified).",
-        "rule": "By + mốc thời gian quá khứ -> Hành động hoàn tất trước mốc đó chia ở Quá khứ hoàn thành (had + V3/ed).",
-        "whyCorrect": "Hành động khôi phục dữ liệu đã xong xuôi trước thời điểm 10 giờ tối qua, do đó phải chia <span style=\"color: #22c55e; font-weight: bold;\">'had restored'</span>.",
+        "translation": "Nhiều độc giả cho rằng trang xã luận của tờ nhật báo mang tính khai sáng hơn nhưng thừa nhận rằng cái mà họ đọc đầu tiên là trang thể thao.",
+        "keySignal": "admit that _______ they read first is the sports page",
+        "rule": "Đại từ quan hệ kép 'what' (= the thing that / cái mà) mở đầu mệnh đề danh ngữ khi không có danh từ tiền tố phía trước.",
+        "whyCorrect": "Sau liên từ 'that' của 'admit' không có danh từ tiền tố nào; cả cụm '_______ they read first' đóng vai trò chủ ngữ cho động từ 'is' (= cái mà họ đọc đầu tiên), nên chọn 'what'.",
         "distractorBreakdown": {
-          "restored": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Quá khứ đơn không thể hiện được tính hoàn tất trước thời hạn 'By 10:00 PM yesterday'.",
-          "has restored": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì mốc thời gian 'yesterday' thuộc về quá khứ, không dùng Hiện tại hoàn thành.",
-          "was restoring": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Quá khứ tiếp diễn chỉ hành động đang diễn ra dở dang, mâu thuẫn với việc đã hoàn thành và đối chiếu với 'verified'."
+          "who": "Chỉ người, không hợp nghĩa với 'the sports page' và không mang nghĩa 'cái mà'.",
+          "which": "Cần danh từ tiền tố đứng trước để thay thế (hoặc mang nghĩa lựa chọn 'cái nào'), không dùng thay cho 'cái mà' khi thiếu tiền tố.",
+          "whose": "Phải có danh từ đứng ngay phía sau, không đứng trực tiếp trước đại từ 'they'."
         }
-      }
+      },
+      "id": "ex_50"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Matrix Mobility conducted a thorough financial audit of each of its regional offices, most of _______ recorded significant deficits within the last six months.",
+      "options": [
+        "they",
+        "all",
+        "what",
+        "which"
+      ],
+      "correctAnswer": "which",
+      "explanation": {
+        "translation": "Matrix Mobility đã tiến hành kiểm toán tài chính kỹ lưỡng đối với từng văn phòng khu vực của mình, phần lớn trong số đó ghi nhận thâm hụt đáng kể trong sáu tháng qua.",
+        "keySignal": "its regional offices, most of _______ recorded",
+        "rule": "Trong mệnh đề quan hệ có dấu phẩy và cụm lượng từ + 'of' (most of, some of...), dùng 'which' nếu danh từ tiền tố chỉ vật.",
+        "whyCorrect": "Thay thế cho danh từ chỉ vật 'regional offices' ngay sau dấu phẩy và giới từ 'of' ('most of which' = phần lớn các văn phòng đó), nên đáp án là 'which'.",
+        "distractorBreakdown": {
+          "they": "Là đại từ chủ ngữ, không đứng sau giới từ 'of' và không nối được hai mệnh đề sau dấu phẩy.",
+          "all": "Tạo thành 'most of all' (trạng từ) gây sai ngữ pháp và thiếu từ nối cho động từ 'recorded'.",
+          "what": "Không dùng trong mệnh đề quan hệ sau dấu phẩy để thay thế cho danh từ tiền tố đứng trước."
+        }
+      },
+      "id": "ex_51"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Luigi Mancini, _______ achievements as a player included winning a “Most Valuable Player” award, has been hired to coach the Ardshire Ravens.",
+      "options": [
+        "whichever",
+        "whose",
+        "who",
+        "his"
+      ],
+      "correctAnswer": "whose",
+      "explanation": {
+        "translation": "Luigi Mancini, người có những thành tích khi còn là cầu thủ bao gồm việc giành giải 'Cầu thủ giá trị nhất', đã được thuê làm huấn luyện viên cho đội Ardshire Ravens.",
+        "keySignal": "Luigi Mancini, _______ achievements ... included",
+        "rule": "Dùng 'whose' trước danh từ kể cả trong mệnh đề quan hệ không xác định (có dấu phẩy) để chỉ sở hữu.",
+        "whyCorrect": "Giữa tên riêng chỉ người 'Luigi Mancini' và danh từ 'achievements' cần đại từ quan hệ sở hữu 'whose' để mở đầu mệnh đề quan hệ không xác định.",
+        "distractorBreakdown": {
+          "whichever": "Mang nghĩa 'bất kỳ cái nào', không dùng để chỉ sở hữu của một người cụ thể sau dấu phẩy.",
+          "who": "Không mang nghĩa sở hữu nên không thể đứng trước danh từ 'achievements'.",
+          "his": "Là tính từ sở hữu, không có chức năng đại từ quan hệ để nối hai mệnh đề sau dấu phẩy."
+        }
+      },
+      "id": "ex_52"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Many people _______ were interviewed felt that they did not need a larger car",
+      "options": [
+        "which",
+        "whom",
+        "what",
+        "who"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Nhiều người được phỏng vấn cảm thấy rằng họ không cần một chiếc xe lớn hơn.",
+        "keySignal": "Many people _______ were interviewed",
+        "rule": "Đại từ quan hệ 'who' thay thế cho danh từ chỉ người và làm chủ ngữ đứng trước động từ của mệnh đề quan hệ.",
+        "whyCorrect": "Trước chỗ trống là danh từ chỉ người 'Many people' và sau đó là động từ 'were interviewed', nên cần đại từ quan hệ chủ ngữ chỉ người là 'who'.",
+        "distractorBreakdown": {
+          "which": "Chỉ dùng cho vật, không thay thế cho danh từ chỉ người 'Many people'.",
+          "whom": "Chỉ làm tân ngữ, không làm chủ ngữ đứng ngay trước động từ 'were interviewed'.",
+          "what": "Không dùng để thay thế cho danh từ tiền tố đứng trước."
+        }
+      },
+      "id": "ex_53"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "They are renovating the lobby of the building _______ the winning photographs will be exhibited next month",
+      "options": [
+        "how",
+        "why",
+        "what",
+        "where"
+      ],
+      "correctAnswer": "where",
+      "explanation": {
+        "translation": "Họ đang cải tạo sảnh của tòa nhà nơi những bức ảnh đoạt giải sẽ được trưng bày vào tháng tới.",
+        "keySignal": "the lobby of the building _______ the winning photographs will be exhibited",
+        "rule": "Trạng từ quan hệ 'where' đứng sau danh từ chỉ địa điểm và theo sau là mệnh đề hoàn chỉnh.",
+        "whyCorrect": "Tiền tố là nơi chốn 'the lobby of the building' và sau chỗ trống là mệnh đề bị động đã đầy đủ thành phần ('the winning photographs will be exhibited'), nên dùng 'where'.",
+        "distractorBreakdown": {
+          "how": "Chỉ cách thức, không đứng sau danh từ chỉ địa điểm 'lobby/building'.",
+          "why": "Chỉ lý do (dùng sau 'the reason'), không dùng cho nơi chốn.",
+          "what": "Không dùng sau danh từ tiền tố để bổ nghĩa cho địa điểm."
+        }
+      },
+      "id": "ex_54"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "A rise in energy prices will mostly affect businesses _______ energy consumption is high.",
+      "options": [
+        "its",
+        "which",
+        "whose",
+        "more"
+      ],
+      "correctAnswer": "whose",
+      "explanation": {
+        "translation": "Việc giá năng lượng tăng chủ yếu sẽ ảnh hưởng đến những doanh nghiệp có mức tiêu thụ năng lượng cao.",
+        "keySignal": "businesses _______ energy consumption is high",
+        "rule": "'whose' dùng được cho cả người lẫn vật/tổ chức để chỉ sở hữu theo mẫu N1 + whose + N2 + V.",
+        "whyCorrect": "Giữa 'businesses' và cụm danh từ 'energy consumption' (mức tiêu thụ năng lượng của các doanh nghiệp đó) cần đại từ quan hệ sở hữu 'whose'.",
+        "distractorBreakdown": {
+          "its": "Là tính từ sở hữu số ít (không khớp số nhiều 'businesses') và không nối được hai mệnh đề.",
+          "which": "Không có chức năng sở hữu để đứng trước chủ ngữ 'energy consumption'.",
+          "more": "Là từ chỉ lượng/so sánh, không thể nối mệnh đề quan hệ."
+        }
+      },
+      "id": "ex_55"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Dreyfus, _______ oversees the general operations at SDN Ads, will conduct a lecture series at Montana School of Advertising next month.",
+      "options": [
+        "whom",
+        "which",
+        "whose",
+        "who"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Bà Dreyfus, người giám sát các hoạt động chung tại SDN Ads, sẽ tổ chức một chuỗi bài giảng tại Trường Quảng cáo Montana vào tháng tới.",
+        "keySignal": "Ms. Dreyfus, _______ oversees",
+        "rule": "Trong mệnh đề quan hệ không xác định (có dấu phẩy), dùng 'who' làm chủ ngữ thay thế cho danh từ chỉ người.",
+        "whyCorrect": "Tiền tố là tên riêng chỉ người 'Ms. Dreyfus' và ngay sau chỗ trống là động từ 'oversees', nên chọn đại từ quan hệ chủ ngữ 'who'.",
+        "distractorBreakdown": {
+          "whom": "Chỉ làm tân ngữ, không làm chủ ngữ đứng ngay trước động từ 'oversees'.",
+          "which": "Chỉ thay thế cho vật hoặc cả mệnh đề, không thay thế cho người ('Ms. Dreyfus').",
+          "whose": "Bắt buộc theo sau bởi danh từ, không đứng trực tiếp trước động từ 'oversees'."
+        }
+      },
+      "id": "ex_56"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "_______ desiring to book time off must contact HR with their anticipated vacation days prior to June 30.",
+      "options": [
+        "Whoever",
+        "Much",
+        "Anyone",
+        "Another"
+      ],
+      "correctAnswer": "Anyone",
+      "explanation": {
+        "translation": "Bất kỳ ai muốn đặt lịch nghỉ phép phải liên hệ với bộ phận Nhân sự kèm số ngày nghỉ dự kiến trước ngày 30 tháng 6.",
+        "keySignal": "_______ desiring to book time off must contact HR",
+        "rule": "Đại từ bất định 'Anyone' đứng trước cụm rút gọn mệnh đề quan hệ chủ động V-ing ('Anyone [who is] desiring...'), khác với 'Whoever' phải đi kèm động từ chia thì.",
+        "whyCorrect": "Phía sau chỗ trống là phân từ hiện tại 'desiring' (dạng rút gọn của mệnh đề quan hệ 'who desires'), nên cần đại từ bất định 'Anyone' làm chủ ngữ được bổ nghĩa, không dùng 'Whoever'.",
+        "distractorBreakdown": {
+          "Whoever": "Sau 'Whoever' bắt buộc phải là động từ chia thì (ví dụ: 'Whoever desires'), không đứng trực tiếp trước rút gọn V-ing 'desiring'.",
+          "Much": "Dùng cho danh từ/sự việc không đếm được, không phù hợp nghĩa chỉ người ('desiring', 'their').",
+          "Another": "Mang nghĩa 'một người/cái khác nữa', không hợp ngữ cảnh thông báo chung của nhân sự đi kèm 'their'."
+        }
+      },
+      "id": "ex_57"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Chef Lind’s cookbook, _______ will be available next week, contains only dessert recipes.",
+      "options": [
+        "who",
+        "what",
+        "which",
+        "whose"
+      ],
+      "correctAnswer": "which",
+      "explanation": {
+        "translation": "Cuốn sách dạy nấu ăn của đầu bếp Lind, thứ sẽ ra mắt vào tuần tới, chỉ chứa các công thức món tráng miệng.",
+        "keySignal": "Chef Lind’s cookbook, _______ will be available",
+        "rule": "Trong mệnh đề quan hệ không xác định (sau dấu phẩy), dùng which để thay thế cho danh từ chỉ vật làm chủ ngữ.",
+        "whyCorrect": "Tiền tố đứng trước dấu phẩy là 'cookbook' (vật) và chỗ trống đóng vai trò chủ ngữ cho động từ 'will be available', nên dùng 'which'.",
+        "distractorBreakdown": {
+          "who": "Chỉ dùng thay thế cho danh từ chỉ người, không dùng cho vật (cookbook).",
+          "what": "Là đại từ quan hệ ghép (bao gồm cả tiền tố), không đứng sau dấu phẩy để bổ nghĩa cho danh từ đứng trước.",
+          "whose": "Là đại từ sở hữu, bắt buộc phải có danh từ đi ngay phía sau (whose + N), không đứng ngay trước động từ will be."
+        }
+      },
+      "id": "ex_58"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The user manual explains _______ the microwave oven can be disposed of properly to avoid harming the environment.",
+      "options": [
+        "how",
+        "whose",
+        "which",
+        "what"
+      ],
+      "correctAnswer": "how",
+      "explanation": {
+        "translation": "Sách hướng dẫn sử dụng giải thích cách xử lý lò vi sóng đúng quy định để tránh gây hại cho môi trường.",
+        "keySignal": "explains _______ the microwave oven can be disposed of properly",
+        "rule": "Sau động từ tường thuật (explains), dùng 'how + S + V' khi mệnh đề danh ngữ phía sau đã đầy đủ chủ ngữ và vị ngữ (câu bị động hoàn chỉnh) để chỉ cách thức.",
+        "whyCorrect": "Mệnh đề 'the microwave oven can be disposed of properly' đã hoàn chỉnh về ngữ pháp (chủ ngữ + bị động), không thiếu tân ngữ nên dùng trạng từ nghi vấn 'how' để chỉ cách thức.",
+        "distractorBreakdown": {
+          "whose": "Mang nghĩa sở hữu (của ai), phải đi kèm danh từ ngay sau và không nối hai mệnh đề hoàn chỉnh như vậy.",
+          "which": "Đại từ quan hệ/nghi vấn cần một danh từ làm tiền tố hoặc đóng vai trò chủ ngữ/tân ngữ còn thiếu trong mệnh đề sau.",
+          "what": "Cần một vị trí danh từ (chủ ngữ hoặc tân ngữ) bị khuyết trong mệnh đề sau, trong khi mệnh đề bị động phía sau đã đủ thành phần."
+        }
+      },
+      "id": "ex_59"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The investment products of Sunrise Financial, _______ clients are mostly young executives, have been highly profitable for many years.",
+      "options": [
+        "who",
+        "that",
+        "whose",
+        "which"
+      ],
+      "correctAnswer": "whose",
+      "explanation": {
+        "translation": "Các sản phẩm đầu tư của Sunrise Financial, công ty có khách hàng chủ yếu là các nhà điều hành trẻ, đã sinh lời cao trong nhiều năm.",
+        "keySignal": "Sunrise Financial, _______ clients are mostly young executives",
+        "rule": "Dùng đại từ quan hệ sở hữu 'whose + N' để chỉ sự sở hữu của danh từ đứng trước (cả người, tổ chức hoặc vật).",
+        "whyCorrect": "Ngay sau chỗ trống là danh từ 'clients' (khách hàng của Sunrise Financial), nên cần đại từ quan hệ chỉ sở hữu 'whose'.",
+        "distractorBreakdown": {
+          "who": "Phải đứng trước động từ (làm chủ ngữ) hoặc mệnh đề hoàn chỉnh (làm tân ngữ), không đứng trực tiếp trước danh từ 'clients' để chỉ sở hữu.",
+          "that": "Không được dùng 'that' trong mệnh đề quan hệ không xác định (sau dấu phẩy) và cũng không mang nghĩa sở hữu.",
+          "which": "Không thể ghép trực tiếp trước danh từ 'clients' mà không có giới từ hoặc động từ tách biệt; thiếu nghĩa sở hữu."
+        }
+      },
+      "id": "ex_60"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "It took some time for the manager to choose _______ office space to rent, as he had to consult his head office first.",
+      "options": [
+        "where",
+        "which",
+        "how",
+        "when"
+      ],
+      "correctAnswer": "which",
+      "explanation": {
+        "translation": "Người quản lý đã mất khá nhiều thời gian để chọn không gian văn phòng nào để thuê, vì ông ấy phải tham khảo ý kiến trụ sở chính trước.",
+        "keySignal": "choose _______ office space to rent",
+        "rule": "Dùng 'which + N + to V' (cụm danh từ nghi vấn rút gọn) với nghĩa 'chọn cái nào/loại nào trong các lựa chọn'.",
+        "whyCorrect": "Chỗ trống đứng ngay trước cụm danh từ 'office space' trong cấu trúc 'choose + wh-word + N + to V', chỉ có 'which' đóng vai trò từ hạn định nghi vấn ('không gian văn phòng nào').",
+        "distractorBreakdown": {
+          "where": "Là trạng từ nghi vấn chỉ nơi chốn, không thể đứng trực tiếp trước cụm danh từ 'office space' để bổ nghĩa.",
+          "how": "Là trạng từ nghi vấn chỉ cách thức, không đứng trực tiếp trước danh từ 'office space'.",
+          "when": "Là trạng từ nghi vấn chỉ thời gian, không phù hợp nghĩa và không bổ nghĩa trực tiếp cho danh từ 'office space'."
+        }
+      },
+      "id": "ex_61"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Refunds will be given to all customers _______ orders are damaged in shipping",
+      "options": [
+        "which",
+        "whose",
+        "who",
+        "those"
+      ],
+      "correctAnswer": "whose",
+      "explanation": {
+        "translation": "Tiền hoàn lại sẽ được gửi tới tất cả khách hàng có đơn hàng bị hư hỏng trong quá trình vận chuyển.",
+        "keySignal": "all customers _______ orders are damaged",
+        "rule": "Cấu trúc 'N (người/vật) + whose + N + V' dùng để nối hai mệnh đề có quan hệ sở hữu.",
+        "whyCorrect": "'orders' là danh từ thuộc sở hữu của 'customers' (đơn hàng của khách hàng), nên điền đại từ quan hệ sở hữu 'whose'.",
+        "distractorBreakdown": {
+          "which": "Không dùng cho người (customers) và không đứng trước danh từ 'orders' để biểu thị sở hữu.",
+          "who": "Thay thế cho người làm chủ ngữ/tân ngữ, không thể đứng ngay trước danh từ 'orders' để tạo quan hệ sở hữu.",
+          "those": "Là đại từ chỉ định, không có chức năng liên kết hai mệnh đề như đại từ quan hệ."
+        }
+      },
+      "id": "ex_62"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The Starmax Hotel renovated its restaurant in 2010 _______ two more chefs were hired",
+      "options": [
+        "that",
+        "what",
+        "who",
+        "when"
+      ],
+      "correctAnswer": "when",
+      "explanation": {
+        "translation": "Khách sạn Starmax đã cải tạo nhà hàng vào năm 2010, thời điểm mà hai đầu bếp nữa được tuyển dụng.",
+        "keySignal": "in 2010 _______ two more chefs were hired",
+        "rule": "Dùng trạng từ quan hệ 'when' sau danh từ/mốc thời gian khi mệnh đề phía sau đã hoàn chỉnh về ngữ pháp.",
+        "whyCorrect": "Tiền tố là mốc thời gian '2010' và mệnh đề 'two more chefs were hired' đã đầy đủ cấu trúc bị động, nên dùng trạng từ quan hệ 'when'.",
+        "distractorBreakdown": {
+          "that": "Mệnh đề sau 'two more chefs were hired' đã đủ thành phần (chủ ngữ + bị động), không thiếu chủ ngữ/tân ngữ cho 'that' thay thế (nếu muốn dùng đại từ phải có giới từ 'in which').",
+          "what": "Không dùng sau danh từ chỉ thời gian làm tiền tố (2010).",
+          "who": "Chỉ dùng thay thế cho người, không dùng cho mốc thời gian '2010'."
+        }
+      },
+      "id": "ex_63"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "_______ draws readers to the Willard Daily News is our commitment to fair and honest reporting.",
+      "options": [
+        "Something",
+        "What",
+        "Whom",
+        "Whoever"
+      ],
+      "correctAnswer": "What",
+      "explanation": {
+        "translation": "Điều thu hút độc giả đến với tờ Willard Daily News chính là cam kết của chúng tôi về việc đưa tin công bằng và trung thực.",
+        "keySignal": "_______ draws readers ... is our commitment",
+        "rule": "Mệnh đề danh ngữ bắt đầu bằng 'What + V...' (= The thing that...) đóng vai trò làm chủ ngữ số ít cho động từ chính (is) của câu.",
+        "whyCorrect": "Cả cụm 'What draws readers to the Willard Daily News' là mệnh đề danh ngữ làm chủ ngữ cho động từ 'is', và bên trong mệnh đề đó 'What' làm chủ ngữ cho 'draws'.",
+        "distractorBreakdown": {
+          "Something": "Nếu dùng 'Something' thì 'Something draws readers...' tạo thành một mệnh đề độc lập hoàn chỉnh, không thể làm chủ ngữ trực tiếp cho động từ 'is' phía sau mà thiếu 'that'.",
+          "Whom": "Là đại từ tân ngữ chỉ người, không thể đứng đầu câu làm chủ ngữ cho động từ 'draws'.",
+          "Whoever": "Mang nghĩa 'bất cứ ai' (chỉ người), không khớp với bổ ngữ chỉ sự vật/khái niệm 'our commitment' phía sau động từ 'is'."
+        }
+      },
+      "id": "ex_64"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Miyo Technologies encourages managers to take responsibility for _______ their teams produce",
+      "options": [
+        "them",
+        "that",
+        "what",
+        "whose"
+      ],
+      "correctAnswer": "what",
+      "explanation": {
+        "translation": "Miyo Technologies khuyến khích các nhà quản lý chịu trách nhiệm về những gì nhóm của họ tạo ra.",
+        "keySignal": "take responsibility for _______ their teams produce",
+        "rule": "Sau giới từ, dùng mệnh đề danh ngữ bắt đầu bằng 'what' (= the things that) khi động từ phía sau (produce) bị khuyết tân ngữ.",
+        "whyCorrect": "Giới từ 'for' cần tân ngữ và ngoại động từ 'produce' cũng thiếu tân ngữ, nên dùng 'what' (những gì mà) để làm tân ngữ cho cả hai.",
+        "distractorBreakdown": {
+          "them": "Là đại từ nhân xưng tân ngữ, không thể vừa làm tân ngữ cho giới từ 'for' vừa nối với mệnh đề 'their teams produce' phía sau.",
+          "that": "Không đứng trực tiếp sau giới từ 'for' khi không có danh từ tiền tố đứng trước.",
+          "whose": "Cần một danh từ đi ngay sau để chỉ sở hữu, trong khi 'their teams' đã có tính từ sở hữu 'their'."
+        }
+      },
+      "id": "ex_65"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The facility manager has the key to the storage room _______ the office supplies are kept",
+      "options": [
+        "where",
+        "how",
+        "when",
+        "why"
+      ],
+      "correctAnswer": "where",
+      "explanation": {
+        "translation": "Người quản lý cơ sở vật chất giữ chìa khóa phòng kho, nơi các vật tư văn phòng được cất giữ.",
+        "keySignal": "the storage room _______ the office supplies are kept",
+        "rule": "Dùng trạng từ quan hệ 'where' sau danh từ chỉ địa điểm khi mệnh đề phía sau đã hoàn chỉnh cấu trúc (S + V bị động).",
+        "whyCorrect": "'the storage room' là nơi chốn và mệnh đề 'the office supplies are kept' đã đủ chủ ngữ - vị ngữ, nên chọn 'where'.",
+        "distractorBreakdown": {
+          "how": "Chỉ cách thức, không dùng để bổ nghĩa cho danh từ chỉ địa điểm 'storage room'.",
+          "when": "Chỉ thời gian, không phù hợp với danh từ chỉ nơi chốn 'storage room'.",
+          "why": "Chỉ lý do (dùng sau 'reason'), không dùng sau 'storage room'."
+        }
+      },
+      "id": "ex_66"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The employee handbook has a section that tells users _______ can answer questions about their inquiries",
+      "options": [
+        "if",
+        "how",
+        "who",
+        "he"
+      ],
+      "correctAnswer": "who",
+      "explanation": {
+        "translation": "Sổ tay nhân viên có một mục cho người dùng biết ai có thể giải đáp các thắc mắc của họ.",
+        "keySignal": "tells users _______ can answer questions",
+        "rule": "Dùng 'who' mở đầu mệnh đề danh ngữ tân ngữ sau động từ (tell + O + who + V) khi mệnh đề sau thiếu chủ ngữ chỉ người.",
+        "whyCorrect": "Sau 'tells users' là một mệnh đề danh ngữ đang khuyết chủ ngữ ngay trước động từ 'can answer', nên dùng 'who'.",
+        "distractorBreakdown": {
+          "if": "Là liên từ (liệu rằng/nếu), cần đi với một mệnh đề có đủ chủ ngữ, không thể tự làm chủ ngữ cho 'can answer'.",
+          "how": "Là trạng từ nghi vấn chỉ cách thức, không thể làm chủ ngữ trực tiếp đứng trước động từ 'can answer'.",
+          "he": "Là đại từ nhân xưng, không có chức năng liên kết làm mệnh đề danh ngữ sau 'tells users' trong văn phong chuẩn TOEIC (tạo lỗi ghép câu không từ nối)."
+        }
+      },
+      "id": "ex_67"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Employees at Venin Corporation _______ by this repair project will be requested to use the public parking lot during the renovation period",
+      "options": [
+        "affected",
+        "affecting",
+        "having affected",
+        "have affected"
+      ],
+      "correctAnswer": "affected",
+      "explanation": {
+        "translation": "Các nhân viên tại Tập đoàn Venin bị ảnh hưởng bởi dự án sửa chữa này sẽ được yêu cầu sử dụng bãi đỗ xe công cộng trong thời gian tu sửa.",
+        "keySignal": "Employees ... _______ by this repair project will be requested",
+        "rule": "Rút gọn mệnh đề quan hệ dạng bị động (khi câu đã có động từ chính 'will be requested' và sau chỗ trống có 'by...'): bỏ đại từ quan hệ và 'be', chỉ giữ lại V3/ed.",
+        "whyCorrect": "Câu đã có vị ngữ chính 'will be requested', nên chỗ trống là mệnh đề quan hệ rút gọn mang nghĩa bị động (do có 'by this repair project'), dùng quá khứ phân từ 'affected'.",
+        "distractorBreakdown": {
+          "affecting": "Hiện tại phân từ mang nghĩa chủ động, không hợp vì đi kèm cụm tác nhân bị động 'by this repair project'.",
+          "having affected": "Phân từ hoàn thành chủ động, sai nghĩa bị động ('được/bị ảnh hưởng bởi...').",
+          "have affected": "Động từ chia thì chính; câu đã có động từ chính 'will be requested', nếu chọn sẽ gây lỗi hai động từ chính không có từ nối."
+        }
+      },
+      "id": "ex_68"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "The stock clerk has to ensure that all of the merchandise _______ in the store is placed on the right shelves.",
+      "options": [
+        "are selling",
+        "will sell",
+        "being sold",
+        "have sold"
+      ],
+      "correctAnswer": "being sold",
+      "explanation": {
+        "translation": "Nhân viên kho phải đảm bảo rằng toàn bộ hàng hóa đang được bày bán trong cửa hàng đều được đặt đúng kệ.",
+        "keySignal": "all of the merchandise _______ in the store is placed",
+        "rule": "Khi mệnh đề đã có động từ chính chia thì (is placed), phần bổ nghĩa đứng sau danh từ là mệnh đề quan hệ rút gọn. Mang nghĩa bị động tiếp diễn -> dùng being + V3/ed (rút gọn của which is being sold).",
+        "whyCorrect": "Trong mệnh đề sau that, động từ chính đã là \"is placed\", nên chỗ trống phải là dạng rút gọn mệnh đề quan hệ bị động để bổ nghĩa cho merchandise -> being sold (= which is being sold).",
+        "distractorBreakdown": {
+          "are selling": "Động từ chính chia thì số nhiều, sai vì trong mệnh đề đã có động từ chính \"is placed\" và chủ ngữ merchandise không đếm được.",
+          "will sell": "Động từ chính chia thì tương lai chủ động, làm câu bị thừa động từ chính và sai nghĩa bị động.",
+          "have sold": "Động từ chính chia thì hiện tại hoàn thành chủ động, sai cả cấu trúc (thừa động từ) lẫn hòa hợp chủ-vị."
+        }
+      },
+      "id": "ex_69"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "The first customer _______ the café’s reward book with one hundred stickers will receive a free coffee mug.",
+      "options": [
+        "fills",
+        "is filling",
+        "to fill",
+        "filled"
+      ],
+      "correctAnswer": "to fill",
+      "explanation": {
+        "translation": "Vị khách hàng đầu tiên điền đủ một trăm nhãn dán vào sổ tích điểm của quán cà phê sẽ nhận được một chiếc cốc cà phê miễn phí.",
+        "keySignal": "The first customer _______ the café’s reward book ... will receive",
+        "rule": "Khi danh từ đứng sau số thứ tự (the first, the second, the last, the only...), mệnh đề quan hệ bổ nghĩa được rút gọn thành \"to V\" (chủ động) hoặc \"to be V3/ed\" (bị động).",
+        "whyCorrect": "Câu đã có động từ chính \"will receive\". Sau \"The first customer\" rút gọn mệnh đề quan hệ mang nghĩa chủ động (vì có tân ngữ the café's reward book) phải dùng to V: to fill.",
+        "distractorBreakdown": {
+          "fills": "Động từ chia thì hiện tại đơn, sai vì câu đã có động từ chính \"will receive\".",
+          "is filling": "Động từ chia thì hiện tại tiếp diễn, làm câu thừa động từ chính.",
+          "filled": "Dạng quá khứ hoặc rút gọn bị động, sai vì phía sau có tân ngữ \"the café’s reward book\" nên cần nghĩa chủ động."
+        }
+      },
+      "id": "ex_70"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "As part of its expansion, Skymate will be offering daily flights to Vietnam, and Myanmar _______ in October.",
+      "options": [
+        "begins",
+        "was begun",
+        "beginning",
+        "begin"
+      ],
+      "correctAnswer": "beginning",
+      "explanation": {
+        "translation": "Như một phần của kế hoạch mở rộng, Skymate sẽ cung cấp các chuyến bay hằng ngày tới Việt Nam và Myanmar, bắt đầu từ tháng Mười.",
+        "keySignal": "will be offering daily flights to Vietnam, and Myanmar _______ in October",
+        "rule": "Cụm phân từ \"beginning + mốc thời gian\" (bắt đầu từ...) dùng để bổ sung thời điểm khởi đầu cho cả sự việc phía trước, tránh bẫy chọn động từ chia thì theo danh từ đứng liền trước.",
+        "whyCorrect": "Vietnam và Myanmar cùng là tân ngữ của \"flights to\", không phải chủ ngữ cho một mệnh đề mới. Chỗ trống cần phân từ \"beginning\" (bắt đầu từ tháng 10) để bổ nghĩa cho kế hoạch bay.",
+        "distractorBreakdown": {
+          "begins": "Bẫy hòa hợp chủ-vị: dễ tưởng Myanmar là chủ ngữ của begins, nhưng về nghĩa quốc gia Myanmar không thể \"bắt đầu vào tháng 10\", và hai danh từ Vietnam, Myanmar đều là tân ngữ của giới từ to.",
+          "was begun": "Bị động quá khứ đơn, sai nghĩa và sai thì vì câu đang nói về kế hoạch mở rộng tương lai (will be offering).",
+          "begin": "Động từ nguyên mẫu/số nhiều, không hợp cấu trúc ngữ pháp ở cuối mệnh đề."
+        }
+      },
+      "id": "ex_71"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The streets _______ Hilton Inn were not passable to vehicles yesterday due to a flood brought by heavy rains.",
+      "options": [
+        "surrounds",
+        "surrounded",
+        "surrounding",
+        "surround"
+      ],
+      "correctAnswer": "surrounding",
+      "explanation": {
+        "translation": "Các con đường bao quanh khách sạn Hilton Inn đã không thể cho xe cộ đi qua vào hôm qua do trận ngập lụt từ mưa lớn.",
+        "keySignal": "The streets _______ Hilton Inn were not passable",
+        "rule": "Câu đã có động từ chính (were). Động từ bổ nghĩa trực tiếp sau danh từ chủ ngữ là rút gọn mệnh đề quan hệ: có tân ngữ phía sau -> chọn V-ing (chủ động).",
+        "whyCorrect": "Động từ chính của câu là \"were\", nên chỗ trống là rút gọn mệnh đề quan hệ của \"which surrounded Hilton Inn\". Vì mang nghĩa chủ động (có tân ngữ Hilton Inn), ta dùng surrounding.",
+        "distractorBreakdown": {
+          "surrounds": "Động từ chia thì hiện tại đơn số ít, không hòa hợp với The streets và làm câu thừa động từ chính (đã có were).",
+          "surrounded": "Quá khứ phân từ (bị động) hoặc quá khứ đơn; sai vì sau chỗ trống có tân ngữ \"Hilton Inn\" (các con đường bao quanh khách sạn -> chủ động) và câu đã có động từ chính were.",
+          "surround": "Động từ chia thì hiện tại đơn số nhiều, không thể làm động từ chính thứ hai trong câu khi thiếu đại từ quan hệ."
+        }
+      },
+      "id": "ex_72"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Simply Organic sells both local and foreign farm produce, including fresh tomatoes _______ from Italy.",
+      "options": [
+        "imports",
+        "importing",
+        "imported",
+        "import"
+      ],
+      "correctAnswer": "imported",
+      "explanation": {
+        "translation": "Simply Organic bán cả nông sản trong nước và nước ngoài, bao gồm cà chua tươi được nhập khẩu từ Ý.",
+        "keySignal": "fresh tomatoes _______ from Italy",
+        "rule": "Rút gọn mệnh đề quan hệ bị động: bỏ đại từ quan hệ và 'be', giữ lại quá khứ phân từ V3/ed.",
+        "whyCorrect": "Cụm đầy đủ là 'fresh tomatoes which are imported from Italy'; rút gọn dạng bị động giữ lại V3/ed là 'imported'.",
+        "distractorBreakdown": {
+          "imports": "Động từ chia thì hiện tại đơn, không thể đứng sau danh từ mà thiếu đại từ quan hệ.",
+          "importing": "Phân từ hiện tại mang nghĩa chủ động, không hợp vì cà chua 'được nhập khẩu'.",
+          "import": "Động từ nguyên mẫu không đóng vai trò bổ nghĩa cho danh từ đứng trước."
+        }
+      },
+      "id": "ex_73"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Reservations _______ through phone and email should be recorded in the restaurant database every day.",
+      "options": [
+        "will book",
+        "booked",
+        "are booked",
+        "booking"
+      ],
+      "correctAnswer": "booked",
+      "explanation": {
+        "translation": "Các lượt đặt chỗ được thực hiện qua điện thoại và email nên được ghi lại vào cơ sở dữ liệu của nhà hàng mỗi ngày.",
+        "keySignal": "Reservations _______ ... should be recorded",
+        "rule": "Khi câu đã có động từ chính, cụm bổ nghĩa ngay sau chủ ngữ là mệnh đề quan hệ rút gọn; dùng V3/ed cho nghĩa bị động.",
+        "whyCorrect": "Câu đã có động từ chính 'should be recorded'. Cần rút gọn mệnh đề quan hệ bị động '(which are) booked' để bổ nghĩa cho 'Reservations'.",
+        "distractorBreakdown": {
+          "will book": "Câu đã có động từ chính 'should be recorded', không thể thêm động từ chia thì nếu thiếu đại từ quan hệ.",
+          "are booked": "Dạng bị động chia thì đầy đủ sẽ gây lỗi thừa động từ chính trong câu.",
+          "booking": "V-ing mang nghĩa chủ động, không hợp vì đặt chỗ 'được đặt' qua điện thoại/email."
+        }
+      },
+      "id": "ex_74"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Hospital staff members _______ on the night shift must be provided with adequate sleep rooms where they can rest during break times.",
+      "options": [
+        "work",
+        "are working",
+        "have worked",
+        "working"
+      ],
+      "correctAnswer": "working",
+      "explanation": {
+        "translation": "Nhân viên bệnh viện làm việc ca đêm phải được cung cấp phòng ngủ đạt chuẩn để họ có thể nghỉ ngơi trong giờ giải lao.",
+        "keySignal": "Hospital staff members _______ on the night shift must be provided",
+        "rule": "Rút gọn mệnh đề quan hệ chủ động: bỏ đại từ quan hệ và 'be', chuyển động từ thành V-ing.",
+        "whyCorrect": "Động từ chính của câu là 'must be provided'. Cụm 'who work / who are working on the night shift' được rút gọn chủ động thành 'working'.",
+        "distractorBreakdown": {
+          "work": "Động từ chia thì hiện tại sẽ trùng lắp với động từ chính 'must be provided'.",
+          "are working": "Động từ chia thì tiếp diễn đầy đủ gây lỗi hai động từ chính trong cùng mệnh đề.",
+          "have worked": "Động từ chia thì hiện tại hoàn thành không thể làm cụm rút gọn bổ nghĩa danh từ."
+        }
+      },
+      "id": "ex_75"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Unfortunately, the mail-in date on the customer’s rebate had long since expired, _______ it useless.",
+      "options": [
+        "rendering",
+        "had rendered",
+        "has rendered",
+        "have rendering"
+      ],
+      "correctAnswer": "rendering",
+      "explanation": {
+        "translation": "Thật không may, hạn gửi thư trên phiếu hoàn tiền của khách hàng đã hết hạn từ lâu, khiến nó trở nên vô giá trị.",
+        "keySignal": "... had long since expired, _______ it useless.",
+        "rule": "Mệnh đề phân từ chỉ kết quả đứng sau dấu phẩy (thay cho ', which rendered ...'): dùng V-ing mang nghĩa chủ động.",
+        "whyCorrect": "Phía trước dấu phẩy là mệnh đề hoàn chỉnh; phía sau không có liên từ nên dùng phân từ hiện tại 'rendering' để rút gọn mệnh đề chỉ kết quả ('render + O + adj': làm cho cái gì trở nên thế nào).",
+        "distractorBreakdown": {
+          "had rendered": "Động từ chia thì quá khứ hoàn thành thiếu liên từ hoặc đại từ quan hệ nối hai mệnh đề.",
+          "has rendered": "Động từ chia thì hiện tại hoàn thành không thể nối sau dấu phẩy khi không có từ nối.",
+          "have rendering": "Sai hoàn toàn cấu trúc ngữ pháp tiếng Anh."
+        }
+      },
+      "id": "ex_76"
     }
   ]
 }

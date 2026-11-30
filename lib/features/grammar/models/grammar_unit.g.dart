@@ -6,6 +6,43 @@ part of 'grammar_unit.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
+GrammarContrastAspectData _$GrammarContrastAspectDataFromJson(
+  Map<String, dynamic> json,
+) => GrammarContrastAspectData(
+  title: json['title'] as String? ?? '',
+  subtitle: json['subtitle'] as String? ?? '',
+  nature: json['nature'] as String? ?? '',
+  example: json['example'] as String? ?? '',
+  meaning: json['meaning'] as String? ?? '',
+);
+
+Map<String, dynamic> _$GrammarContrastAspectDataToJson(
+  GrammarContrastAspectData instance,
+) => <String, dynamic>{
+  'title': instance.title,
+  'subtitle': instance.subtitle,
+  'nature': instance.nature,
+  'example': instance.example,
+  'meaning': instance.meaning,
+};
+
+GrammarContrastData _$GrammarContrastDataFromJson(Map<String, dynamic> json) =>
+    GrammarContrastData(
+      left: GrammarContrastAspectData.fromJson(
+        json['left'] as Map<String, dynamic>,
+      ),
+      right: GrammarContrastAspectData.fromJson(
+        json['right'] as Map<String, dynamic>,
+      ),
+    );
+
+Map<String, dynamic> _$GrammarContrastDataToJson(
+  GrammarContrastData instance,
+) => <String, dynamic>{
+  'left': instance.left.toJson(),
+  'right': instance.right.toJson(),
+};
+
 GrammarUnit _$GrammarUnitFromJson(Map<String, dynamic> json) => GrammarUnit(
   unitId: json['unitId'] as String? ?? '',
   title: json['title'] as String? ?? '',
@@ -19,7 +56,19 @@ GrammarUnit _$GrammarUnitFromJson(Map<String, dynamic> json) => GrammarUnit(
     json['level'],
     unknownValue: GrammarLevel.foundation,
   ),
+  kind:
+      $enumDecodeNullable(
+        _$GrammarUnitKindEnumMap,
+        json['kind'],
+        unknownValue: GrammarUnitKind.lesson,
+      ) ??
+      GrammarUnitKind.lesson,
   coreConcept: json['coreConcept'] as String? ?? '',
+  contrastMatrix: json['contrastMatrix'] == null
+      ? null
+      : GrammarContrastData.fromJson(
+          json['contrastMatrix'] as Map<String, dynamic>,
+        ),
   formulas:
       (json['formulas'] as Map<String, dynamic>?)?.map(
         (k, e) => MapEntry(k, e as String),
@@ -48,7 +97,9 @@ Map<String, dynamic> _$GrammarUnitToJson(GrammarUnit instance) =>
       'title': instance.title,
       'category': _$GrammarCategoryEnumMap[instance.category]!,
       'level': _$GrammarLevelEnumMap[instance.level]!,
+      'kind': _$GrammarUnitKindEnumMap[instance.kind]!,
       'coreConcept': instance.coreConcept,
+      'contrastMatrix': instance.contrastMatrix?.toJson(),
       'formulas': instance.formulas,
       'commonTraps': instance.commonTraps.map((e) => e.toJson()).toList(),
       'exercises': instance.exercises.map((e) => e.toJson()).toList(),
@@ -88,4 +139,10 @@ const _$GrammarLevelEnumMap = {
   GrammarLevel.foundation: 1,
   GrammarLevel.intermediate: 2,
   GrammarLevel.advanced: 3,
+};
+
+const _$GrammarUnitKindEnumMap = {
+  GrammarUnitKind.lesson: 'lesson',
+  GrammarUnitKind.listening: 'listening',
+  GrammarUnitKind.reference: 'reference',
 };

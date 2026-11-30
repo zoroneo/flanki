@@ -1,376 +1,1053 @@
 {
-  "unitId": "unit-02-past-simple-vs-continuous",
-  "title": "Unit 02: Past Simple vs. Past Continuous (Quá khứ đơn vs. Quá khứ tiếp diễn)",
-  "category": "tenses",
+  "unitId": "unit-02-passive-voice",
+  "title": "Unit 02: Câu bị động (Passive Voice)",
+  "category": "voice",
   "level": 1,
-  "coreConcept": "Tư duy cốt lõi của người bản xứ khi lựa chọn giữa <b>Quá khứ đơn</b> và <b>Quá khứ tiếp diễn</b> không dựa vào việc dịch nghĩa từng từ, mà dựa vào góc nhìn về tính trọn vẹn (completion) và khung hình thời gian (time frame):<br/><br/>1. <b>Quá khứ đơn</b> (<b>Completed & Terminated</b> &mdash; Khối sự kiện trọn vẹn, đã đóng lại):<br/>- Người bản xứ nhìn nhận hành động như một <b>'gói sự kiện đã hoàn tất'</b> (<i>packaged event</i>). Hành động đã bắt đầu, diễn ra và kết thúc 100% trong quá khứ tại một thời điểm hoặc khoảng thời gian xác định, không còn diễn tiến và không còn liên hệ trực tiếp đến hiện tại.<br/>- Được sử dụng để miêu tả một <b>sự thật lịch sử</b>, một trạng thái trong quá khứ, hoặc một chuỗi các hành động liên tiếp theo trục thời gian (Narrative sequence: Hành động A xong &rarr; Hành động B xảy ra &rarr; Hành động C nối tiếp).<br/>- <i>Ví dụ:</i> 'We finalized the contract yesterday.' &rarr; Sự việc ký kết đã hoàn tất dứt điểm vào ngày hôm qua<br/><br/>2. <b>Quá khứ tiếp diễn</b> (<b>In-progress Background</b> &mdash; Đoạn phim quay chậm, hành động nền đang dang dở):<br/>- Người bản xứ <b>'phóng to'</b> (<i>zoom in</i>) vào ngay giữa quá trình của một hành động tại một thời điểm cụ thể trong quá khứ. Tại thời điểm được đề cập, hành động đang diễn ra, chưa kết thúc (<i>Unfinished / In progress</i>).<br/>- Thì này không nhấn mạnh kết quả hay sự hoàn tất, mà nhấn mạnh <b>tính diễn tiến</b>, thường được dùng để tạo <b>bức tranh phông nền</b> (<i>Background scenery</i>) cho các sự kiện khác xảy ra hoặc xen vào.<br/>- <i>Ví dụ:</i> 'At 10:00 AM yesterday, the auditor was reviewing the invoices.' &rarr; Tại đúng 10 giờ sáng hôm qua, hành động kiểm tra hóa đơn đang diễn ra ở lưng chừng, chưa kết thúc<br/><br/>3. <b>Sự đối lập thị giác</b> (<b>Snapshot vs. Movie Clip</b>):<br/>- <b>Past Simple:</b> Ảnh chụp khoảnh khắc (Snapshot) &mdash; Đóng khung toàn bộ hành động như một mốc thời gian hoàn tất trọn vẹn.<br/>- <b>Past Continuous:</b> Đoạn phim đang phát (Video clip) &mdash; Đưa người nghe/người đọc bước vào không gian nơi hành động đang chuyển động dang dở.",
-  "formulas": {
-    "pastSimple": "<b>Khẳng định:</b> <code>S + V-ed / V2</code><br/><b>Phủ định:</b> <code>S + did not (didn't) + V_bare</code><br/><b>Nghi vấn:</b> <code>Did + S + V_bare? (Động từ To Be: S + was/were</code><br/><b>Phủ định:</b> <code>was/were not</code><br/><b>Nghi vấn:</b> <code>Was/Were + S...?)</code>",
-    "pastContinuous": "<b>Khẳng định:</b> <code>S + was/were + V-ing</code><br/><b>Phủ định:</b> <code>S + was/were + not (wasn't/weren't) + V-ing</code><br/><b>Nghi vấn:</b> <code>Was/Were + S + V-ing?</code>"
+  "kind": "lesson",
+  "coreConcept": "<b>1. Bản chất & Công thức cốt lõi:</b><br/>Cấu trúc cốt lõi của thể bị động luôn là <code>BE + V3/Ved</code> (trong đó động từ <i>be</i> chia theo thì tương ứng của câu).<br/><br/><b>2. Phân loại 2 nhóm thì Bị động:</b><br/>- <b>Nhóm I — Bị động thì Đơn:</b> Dùng <code>BE + V3/Ved</code> (Hiện tại đơn, Quá khứ đơn, Tương lai đơn, Hiện tại hoàn thành, Quá khứ hoàn thành, Tương lai hoàn thành — các thì hoàn thành có thêm <b>BEEN</b> trước V3/Ved).<br/>- <b>Nhóm II — Bị động thì Tiếp diễn:</b> Chèn thêm <b>BEING</b> trước <code>V3/Ved</code> (<code>BE + BEING + V3/Ved</code>).<br/><br/><b>3. Cách nhận biết Chủ động vs. Bị động (mẹo TOEIC):</b><br/>- <b>V chủ động + Object</b> (phía sau <b>có</b> Tân ngữ). Ví dụ: <code>A man is purchasing an item.</code><br/>- <b>V bị động</b> (phía sau <b>không có</b> Tân ngữ). Ví dụ: <code>An item is being purchased.</code><br/><br/><b>4. Thành phần theo sau động từ bị động:</b><br/>- Theo sau bởi tác nhân (<code>by</code>): <code>BE + V3/Ved + by somebody/something</code>. Ví dụ: <code>A renovation project has been postponed by the CEO's decision.</code><br/>- Theo sau bởi <code>to V</code> hoặc cụm giới từ: <code>BE + V3/Ved + to V / giới từ + something</code>. Ví dụ: <code>I am allowed to telecommute as long as I can finish all remaining tasks on time.</code>",
+  "contrastMatrix": {
+    "left": {
+      "example": "A man is purchasing an item.",
+      "meaning": "Một người đàn ông đang mua một món đồ (phía sau động từ có tân ngữ 'an item').",
+      "nature": "Chủ ngữ thực hiện hành động; phía sau động từ CÓ Tân ngữ (Object).",
+      "subtitle": "V chủ động + Object",
+      "title": "Thể Chủ động (Active Voice)"
+    },
+    "right": {
+      "example": "An item is being purchased by a customer.",
+      "meaning": "Một món đồ đang được mua bởi một khách hàng (phía sau không có tân ngữ trực tiếp).",
+      "nature": "Chủ ngữ chịu tác động của hành động; phía sau động từ KHÔNG có Tân ngữ (thường theo sau bởi by / to V / giới từ).",
+      "subtitle": "BE + (BEING) + V3/Ved",
+      "title": "Thể Bị động (Passive Voice)"
+    }
   },
-  "whenWhileRules": "<b>QUY TẮC KẾT HỢP VỚI LIÊN TỪ WHEN, WHILE VÀ AS:</b><br/><br/>1. <b>Hành động đang diễn ra thì có hành động khác xen vào</b> (<b>Interrupted Action</b>):<br/>• Hành động dài làm phông nền (Background action - đang diễn ra) chia ở QUÁ KHỨ TIẾP DIỄN.<br/>• Hành động ngắn, đột ngột xen ngang (Interruption) chia ở QUÁ KHỨ ĐƠN.<br/>• Công thức kinh điển:<br/>&nbsp;&nbsp;↳ <code>S + was/were + V-ing + WHEN + S + V2/ed</code><br/>&nbsp;&nbsp;↳ <code>WHILE / AS + S + was/were + V-ing, S + V2/ed</code><br/>- <i>Ví dụ:</i> 'The emergency fire alarm suddenly sounded (Past Simple) while the board members were discussing (Past Continuous) the annual budget.'<br/><br/>2. <b>Hai hành động diễn ra song song cùng lúc trong quá khứ</b> (<b>Parallel Actions</b>):<br/>• Cả hai hành động đều kéo dài độc lập trong cùng một khoảng thời gian quá khứ mà không cắt ngang nhau.<br/>• Cả hai vế đều chia ở QUÁ KHỨ TIẾP DIỄN (thường đi kèm liên từ 'While').<br/>• Công thức: WHILE + S1 + was/were + V-ing, S2 + was/were + V-ing.<br/>- <i>Ví dụ:</i> 'While the technical team was updating the database, the customer service agents were responding to support inquiries.'<br/><br/>3. <b>Chuỗi hành động liên tiếp xảy ra nối tiếp nhau</b> (<b>Consecutive / Sequential Actions</b>):<br/>• Khi một hành động xảy ra ngay lập tức sau hành động kia (Hành động 1 xong &rarr; Hành động 2 nối tiếp tức thì, thường mang tính phản xạ hoặc trình tự thủ tục), CẢ HAI VẾ ĐỀU CHIA QUÁ KHỨ ĐƠN, dù câu có liên từ 'When' hay 'As soon as'.<br/>• Công thức: WHEN / AS SOON AS + S + V2/ed, S + V2/ed.<br/>- <i>Ví dụ:</i> 'When the executive received the urgent notification, she immediately called the department head.' (TUYỆT ĐỐI KHÔNG dùng 'was receiving' hay 'was calling' vì đây là chuỗi hành vi kế tiếp ngay lập tức).<br/><br/>4. <b>Dạng rút gọn mệnh đề trạng ngữ với While/When</b> (<b>Reduced Adverbial Clauses</b>):<br/>• Khi hai mệnh đề có CÙNG CHỦ NGỮ, có thể rút gọn chủ ngữ và trợ động từ 'to be':<br/>&nbsp;&nbsp;↳ <code>While + V-ing (chủ động): 'While reviewing the quarterly financial records, Mr. Green detected several discrepancies.' (= While he was reviewing...)</code><br/>&nbsp;&nbsp;↳ <code>When + V-ed / PII (bị động): 'When questioned by the internal investigators, the supervisor explained the protocol.' (= When he was questioned...)</code>",
-  "pastHabitsAndStative": "<b>THÓI QUEN TRONG QUÁ KHỨ VÀ QUY TẮC ĐỘNG TỪ TRẠNG THÁI (STATIVE VERBS):</b><br/><br/>1. <b>PHÂN BIỆT 'USED TO' VS. 'WOULD' VS. 'BE/GET USED TO'</b>:<br/>• 'Used to + V_bare': Diễn tả thói quen hành vi LẪN trạng thái tĩnh trong quá khứ đã CHẤM DỨT HOÀN TOÀN ở hiện tại (Past habits & Past states).<br/>- <i>Ví dụ:</i> 'Our logistics enterprise used to have an office in Singapore.' (Đúng) | 'He used to commute by train.' (Đúng)<br/>• 'Would + V_bare': CHỈ dùng cho hành động lặp đi lặp lại trong quá khứ mang tính hoài niệm (Past repeated actions). TUYỆT ĐỐI KHÔNG DÙNG 'would' cho động từ trạng thái tĩnh (Stative verbs như have, be, live, know, own, belong, seem).<br/>- <i>Ví dụ:</i> 'Every Friday afternoon, our former manager would treat the team to coffee.' (Đúng - hành động lặp lại) | 'He would own a sports car.' (SAI NGUYÊN TẮC -> phải dùng 'He used to own...').<br/>• 'Be / Get used to + V-ing / Noun': Mang nghĩa 'đã quen / đang dần quen với điều gì' (Sự quen thuộc, thích nghi). 'To' ở đây là giới từ, bắt buộc theo sau là V-ing hoặc danh từ, có thể chia ở bất kỳ thì nào (hiện tại, quá khứ, tương lai).<br/>- <i>Ví dụ:</i> 'She was used to working sixty hours a week.' (Cô ấy đã quen với việc làm việc 60 giờ/tuần).<br/>• Cảnh giác cấu trúc bị động: S (vật) + be used to + V_bare = được sử dụng để làm gì ('This software is used to encrypt confidential emails').<br/><br/>2. <b>STATIVE VERBS TRONG QUÁ KHỨ</b>:<br/>• Nhóm động từ mô tả cảm xúc (want, need, prefer), nhận thức/trí nhớ (know, believe, understand, realize, recognize, remember), giác quan (hear, see, smell, taste), sở hữu (have, own, belong to, possess) hoặc đặc tính tĩnh (seem, appear, consist of).<br/>• NGUYÊN TẮC BẤT BIẾN: Động từ trạng thái KHÔNG BAO GIỜ được chia ở thì Quá khứ tiếp diễn (không tồn tại: was knowing, was wanting, was belonging), ngay cả khi câu có mốc thời gian cụ thể trong quá khứ (at 9 PM yesterday) hoặc nằm trong mệnh đề có liên từ 'While'.<br/>- <i>Ví dụ:</i> 'At that exact moment, the inspector knew (KHÔNG DÙNG was knowing) the report was forged.' | 'While the firm owned (KHÔNG DÙNG was owning) the patent...'",
+  "formulas": {
+    "passiveSimple": "<code>BE + V3/Ved</code>",
+    "passiveContinuous": "<code>BE + <b>BEING</b> + V3/Ved</code>",
+    "passiveFollowers": "<code>BE + V3/Ved + by somebody/something</code><br/><code>BE + V3/Ved + to V / giới từ + something</code>",
+    "passivePresentSimple": "<code>S + <b>am/is/are</b> + V3/Ved</code>",
+    "passivePresentPerfect": "<code>S + <b>have/has + been</b> + V3/Ved</code>",
+    "passivePastSimple": "<code>S + <b>was/were</b> + V3/Ved</code>",
+    "passivePastPerfect": "<code>S + <b>had + been</b> + V3/Ved</code>",
+    "passiveFutureSimple": "<code>S + <b>will be</b> + V3/Ved</code>",
+    "passiveFuturePerfect": "<code>S + <b>will have + been</b> + V3/Ved</code>",
+    "passivePresentContinuous": "<code>S + <b>am/is/are + being</b> + V3/Ved</code>",
+    "passivePresentPerfectContinuous": "<code>S + <b>have/has + been + being</b> + V3/Ved</code>",
+    "passivePastContinuous": "<code>S + <b>was/were + being</b> + V3/Ved</code>",
+    "passivePastPerfectContinuous": "<code>S + <b>had + been + being</b> + V3/Ved</code>",
+    "passiveFutureContinuous": "<code>S + <b>will be + being</b> + V3/Ved</code>",
+    "passiveFuturePerfectContinuous": "<code>S + <b>will have + been + being</b> + V3/Ved</code>"
+  },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Nhầm lẫn giữa Hành động cắt ngang và Chuỗi hành động liên tiếp nối tiếp nhau với liên từ 'When'",
-      "exampleWrong": "When the facility manager <u>was noticing</u> the chemical leak, he immediately <u>was pressing</u> the emergency shutdown button.",
-      "exampleRight": "When the facility manager <u>noticed</u> the chemical leak, he immediately <u>pressed</u> the emergency shutdown button.",
-      "note": "Nhiều thí sinh học vẹt công thức <code>When + Past Simple, Past Continuous</code> nên thấy liên từ <code>When</code> là vội vàng chọn thì tiếp diễn. Tuy nhiên, khi một hành động kích hoạt hành động tiếp theo xảy ra ngay lập tức (nhìn thấy sự cố &rarr; bấm nút ngắt khẩn cấp ngay lập tức, thường có các phó từ như 'immediately, promptly, at once, right away'), CẢ HAI ĐỘNG TỪ BẮT BUỘC CHIA QUÁ KHỨ ĐƠN."
+      "trap": "Quên BEEN trong bị động của các thì hoàn thành (have/has/had/will have + been + V3/Ved)",
+      "exampleWrong": "The contract <u>has signed</u> by both parties.",
+      "exampleRight": "The contract <u>has been signed</u> by both parties.",
+      "note": "Thì hoàn thành bị động bắt buộc phải có BEEN trước V3/Ved; thiếu been sẽ biến thành câu chủ động sai nghĩa."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Bị 'mốc thời gian cụ thể trong quá khứ' đánh lừa chia Quá khứ tiếp diễn cho Động từ chỉ trạng thái (Stative Verbs)",
-      "exampleWrong": "At precisely 8:30 PM yesterday, the operations director <u>was understanding</u> the root cause of the system failure.",
-      "exampleRight": "At precisely 8:30 PM yesterday, the operations director <u>understood</u> the root cause of the system failure.",
-      "note": "Mốc thời gian cụ thể trong quá khứ ('at 8:30 PM yesterday') là dấu hiệu nhận biết của Quá khứ tiếp diễn, NHƯNG quy tắc động từ chỉ trạng thái (Stative Verbs như understand, realize, know, believe, own) có cấp độ ưu tiên cao nhất. Vì trạng thái nhận thức không thể chia dạng tiếp diễn, động từ bắt buộc phải chia ở Quá khứ đơn."
+      "trap": "Quên BEING trong bị động của thì tiếp diễn hoặc nhầm sang V-ing chủ động",
+      "exampleWrong": "The new system <u>is testing</u> right now.",
+      "exampleRight": "The new system <u>is being tested</u> right now.",
+      "note": "Thì tiếp diễn bị động phải có BEING giữa be và V3/Ved; nếu thiếu being dễ thành thì đơn hoặc V-ing chủ động."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Sử dụng 'Would + V' thay cho 'Used to + V' với động từ trạng thái chỉ sở hữu hoặc tình trạng cũ",
-      "exampleWrong": "Before the conglomerate was restructured last decade, our subsidiary <u>would</u> belong to an independent European holding group.",
-      "exampleRight": "Before the conglomerate was restructured last decade, our subsidiary <u>used to</u> belong to an independent European holding group.",
-      "note": "'Would + V' chỉ được sử dụng cho các hành vi lặp đi lặp lại trong quá khứ mang tính hồi tưởng (như 'we would visit the plant every quarter'). Với các động từ trạng thái tĩnh chỉ quyền sở hữu, bản chất, vị trí (belong to, own, have, be, live), bắt buộc phải dùng 'used to + V', tuyệt đối không được dùng <code>would</code>."
+      "trap": "Dùng sai dạng động từ sau BE trong câu bị động",
+      "exampleWrong": "The report was <u>wrote</u> by the manager.",
+      "exampleRight": "The report was <u>written</u> by the manager.",
+      "note": "Cấu trúc bị động luôn phải dùng phân từ quá khứ (V3/Ved), không dùng V2 hoặc động từ nguyên mẫu."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Nhầm lẫn giữa 'Be used to + V-ing' (đã quen với việc gì) và Thể bị động 'Be used to + V_bare' (được sử dụng để làm gì)",
-      "exampleWrong": "The high-precision optical sensors in the laboratory were used to <u>detecting</u> microscopic defects in the manufactured glass panels.",
-      "exampleRight": "The high-precision optical sensors in the laboratory were used to <u>detect</u> microscopic defects in the manufactured glass panels.",
-      "note": "Khi chủ ngữ là đồ vật, máy móc, công cụ ('The sensors, The machinery, The software'), cấu trúc <code>be used to</code> là dạng bị động của động từ 'use' (được sử dụng vào mục đích gì &rarr; S + be used + to V_bare). Cấu trúc 'be used to + V-ing' chỉ dùng khi chủ ngữ là con người hoặc sinh vật quen với một thói quen hoặc môi trường sống."
+      "trap": "Chia động từ chủ động khi phía sau không có Tân ngữ (Object)",
+      "exampleWrong": "An item <u>is purchasing</u> by a customer.",
+      "exampleRight": "An item <u>is being purchased</u> by a customer.",
+      "note": "Phía sau chỗ trống không có Object (chỉ có cụm giới từ 'by...') nên động từ phải chia bị động; với thì tiếp diễn bắt buộc giữ 'being'."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
-      "prompt": "While the finance director <u>_______</u> the quarterly expenditure report, the building's emergency fire alarm suddenly sounded.",
+      "prompt": "The headmaster has decided that three lecture halls ____ in our school next semester.",
       "options": [
-        "was reviewing",
-        "reviewed",
-        "reviews",
-        "has reviewed"
+        "will build",
+        "will be built",
+        "are being built",
+        "will be building"
       ],
-      "correctAnswer": "was reviewing",
+      "correctAnswer": "will be built",
       "explanation": {
-        "translation": "Trong khi giám đốc tài chính đang xem xét báo cáo chi tiêu hàng quý, chuông báo cháy khẩn cấp của tòa nhà đột ngột vang lên.",
-        "keySignal": "Liên từ <mark>While</mark> mở đầu mệnh đề phụ chỉ hành động kéo dài làm nền, kết hợp với hành động cắt ngang chia Quá khứ đơn <mark>suddenly sounded</mark>.",
-        "rule": "Cấu trúc hành động bị cắt ngang trong quá khứ: While + S + was/were + V-ing (hành động nền đang diễn ra), S + V2/ed (hành động ngắn đột ngột xen vào).",
-        "whyCorrect": "Hành động xem xét báo cáo là tiến trình kéo dài đang diễn ra làm phông nền (was reviewing) thì bị hành động chuông báo cháy kêu (sounded) đột ngột xen vào. Chủ ngữ 'the finance director' là số ít nên dùng <span style=\"color: #22c55e; font-weight: bold;\">'was reviewing'</span>.",
+        "translation": "Hiệu trưởng đã quyết định rằng ba giảng đường sẽ được xây dựng tại trường của chúng ta vào học kỳ tới.",
+        "keySignal": "next semester; chủ ngữ vật \"three lecture halls\"",
+        "rule": "Bị động thì tương lai đơn: will + be + V3/ed.",
+        "whyCorrect": "Có trạng từ chỉ tương lai \"next semester\" và chủ ngữ là vật (\"three lecture halls\" - được xây) nên chọn bị động tương lai đơn \"will be built\".",
         "distractorBreakdown": {
-          "optionB (reviewed)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Quá khứ đơn không thể hiện được tính chất hành động nền đang diễn ra dang dở khi có sự việc khác cắt ngang.",
-          "optionC (reviews)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì toàn bộ ngữ cảnh nằm trong quá khứ ('sounded'), không thể dùng Hiện tại đơn.",
-          "optionD (has reviewed)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại hoàn thành không dùng trong cấu trúc hành động bị cắt ngang trong quá khứ với liên từ 'While'."
+          "will build": "Dạng chủ động, sai nghĩa vì \"three lecture halls\" (ba giảng đường) không thể tự xây dựng.",
+          "are being built": "Thì hiện tại tiếp diễn, không khớp với dấu hiệu tương lai \"next semester\".",
+          "will be building": "Thì tương lai tiếp diễn ở dạng chủ động, sai ngữ nghĩa bị động."
         }
-      }
+      },
+      "id": "ex_01"
     },
     {
-      "id": "ex_02",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "When Ms. Reynolds <u>_______</u> the confidential internal audit report on her desk, she immediately notified the compliance officer.",
-      "options": [
-        "discovered",
-        "was discovering",
-        "has discovered",
-        "had been discovering"
-      ],
-      "correctAnswer": "discovered",
-      "explanation": {
-        "translation": "Khi cô Reynolds phát hiện bản báo cáo kiểm toán nội bộ mật trên bàn làm việc, cô ấy đã lập tức thông báo cho chuyên viên tuân thủ.",
-        "keySignal": "Phó từ phản ứng tức thì <mark>immediately</mark> kết hợp với động từ vị ngữ vế chính <mark>notified</mark>.",
-        "rule": "Chuỗi hành động liên tiếp nối tiếp nhau trong quá khứ: Khi một hành động xảy ra dẫn đến một hành động khác diễn ra ngay lập tức (phản xạ tức thì), cả hai vế đều chia ở Quá khứ đơn (When + S + V2/ed, S + V2/ed).",
-        "whyCorrect": "Hành động phát hiện báo cáo và hành động thông báo xảy ra liên tiếp, không có hành động nào làm nền kéo dài cho hành động nào. Do đó, động từ bắt buộc chia Quá khứ đơn: <span style=\"color: #22c55e; font-weight: bold;\">'discovered'</span>.",
-        "distractorBreakdown": {
-          "optionB (was discovering)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'discover' là hành động khoảnh khắc (instantaneous action), không thể kéo dài làm nền như một quá trình tiếp diễn trong ngữ cảnh này.",
-          "optionC (has discovered)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì mệnh đề chính chia Quá khứ đơn ('notified'), không thể phối hợp với Hiện tại hoàn thành.",
-          "optionD (had been discovering)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì Quá khứ hoàn thành tiếp diễn nhấn mạnh tính liên tục kéo dài trước một thời điểm, không phù hợp với hành vi phát hiện tức thời."
-        }
-      }
-    },
-    {
-      "id": "ex_03",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "Throughout the afternoon conference, while the technical team was setting up the audio-visual equipment, the keynote speakers <u>_______</u> their opening remarks backstage.",
-      "options": [
-        "were rehearsing",
-        "rehearsed",
-        "rehearse",
-        "have rehearsed"
-      ],
-      "correctAnswer": "were rehearsing",
-      "explanation": {
-        "translation": "Suốt buổi hội nghị chiều, trong khi đội kỹ thuật đang lắp đặt thiết bị nghe nhìn, các diễn giả chính đang diễn tập bài phát biểu khai mạc ở hậu trường.",
-        "keySignal": "Cụm thời gian kéo dài <mark>Throughout the afternoon conference</mark>, liên từ <mark>while</mark> và mệnh đề song song <mark>was setting up</mark>.",
-        "rule": "Hai hành động diễn ra song song đồng thời trong quá khứ (Parallel Actions): While + S1 + was/were + V-ing, S2 + was/were + V-ing.",
-        "whyCorrect": "Cả hai hành động lắp đặt thiết bị và diễn tập bài nói đều diễn ra đồng thời suốt buổi chiều mà không cắt ngang nhau. Chủ ngữ 'the keynote speakers' là danh từ số nhiều, do đó động từ chia <span style=\"color: #22c55e; font-weight: bold;\">'were rehearsing'</span>.",
-        "distractorBreakdown": {
-          "optionB (rehearsed)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Quá khứ đơn chỉ coi hành động như một sự kiện đã đóng gói trọn vẹn, làm mất đi sắc thái song hành đang diễn tiến của hai hoạt động song song.",
-          "optionC (rehearse)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì nghiêm trọng vì bối cảnh xảy ra trong quá khứ ('was setting up').",
-          "optionD (have rehearsed)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại hoàn thành không dùng để mô tả một hành động đang tiếp diễn song song trong quá khứ."
-        }
-      }
-    },
-    {
-      "id": "ex_04",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "Before the firm went fully digital last year, Mr. Davis <u>_______</u> a personal archive of over five hundred printed reference manuals in his office.",
-      "options": [
-        "used to own",
-        "would own",
-        "was owning",
-        "is used to owning"
-      ],
-      "correctAnswer": "used to own",
-      "explanation": {
-        "translation": "Trước khi công ty chuyển đổi số hoàn toàn vào năm ngoái, ông Davis từng sở hữu một kho lưu trữ cá nhân gồm hơn 500 cuốn sổ tay tham khảo in trong văn phòng của mình.",
-        "keySignal": "Mốc thời gian quá khứ đã chấm dứt <mark>Before the firm went fully digital last year</mark> và động từ chỉ trạng thái sở hữu <mark>own</mark>.",
-        "rule": "'Used to + V_bare' diễn tả trạng thái trong quá khứ đã chấm dứt hoàn toàn. 'Would' tuyệt đối không đi với động từ chỉ trạng thái (Stative verbs).",
-        "whyCorrect": "'Own' là động từ trạng thái tĩnh chỉ quyền sở hữu tài sản. Để diễn tả một trạng thái từng tồn tại trong quá khứ nhưng nay không còn nữa, phương án chính xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'used to own'</span>.",
-        "distractorBreakdown": {
-          "optionB (would own)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> nguyên tắc ngữ pháp: 'Would + V' chỉ dùng cho hành động thể chất lặp đi lặp lại trong quá khứ, cấm kỵ dùng với Stative verbs như own, have, belong, be.",
-          "optionC (was owning)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'own' là động từ chỉ trạng thái sở hữu vĩnh viễn, không tồn tại ở thì tiếp diễn trong tiếng Anh chuẩn.",
-          "optionD (is used to owning)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cả về thì lẫn ý nghĩa: cấu trúc này chỉ thói quen quen thuộc ở hiện tại (is used to + V-ing), mâu thuẫn hoàn toàn với ngữ cảnh quá khứ đã kết thúc."
-        }
-      }
-    },
-    {
-      "id": "ex_05",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "At precisely 10:00 AM yesterday, the regional auditors <u>_______</u> that the discrepancies in the inventory ledger were caused by a clerical error.",
-      "options": [
-        "realized",
-        "were realizing",
-        "have realized",
-        "had realized"
-      ],
-      "correctAnswer": "realized",
-      "explanation": {
-        "translation": "Vào đúng 10 giờ sáng hôm qua, các kiểm toán viên khu vực đã nhận ra rằng sự sai lệch trong sổ cái hàng tồn kho là do lỗi hành chính văn phòng gây ra.",
-        "keySignal": "Động từ trạng thái nhận thức trí tuệ <mark>realize</mark> kết hợp thời điểm xác định trong quá khứ <mark>At precisely 10:00 AM yesterday</mark>.",
-        "rule": "Động từ trạng thái chỉ nhận thức (realize, know, understand, notice) không bao giờ được chia ở các thì tiếp diễn, bất chấp việc câu có mốc thời gian cụ thể.",
-        "whyCorrect": "Dù câu có trạng từ thời gian chính xác 'At precisely 10:00 AM yesterday' (dấu hiệu thường gặp của thì tiếp diễn), nhưng 'realize' là một Stative Verb chỉ khoảnh khắc nhận thức, bắt buộc phải chia ở Quá khứ đơn: <span style=\"color: #22c55e; font-weight: bold;\">'realized'</span>.",
-        "distractorBreakdown": {
-          "optionB (were realizing)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì rơi vào bẫy Stative Verb: động từ 'realize' không chia ở dạng tiếp diễn.",
-          "optionC (have realized)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì có mốc thời gian quá khứ xác định ('yesterday'), tuyệt đối không dùng Hiện tại hoàn thành.",
-          "optionD (had realized)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Quá khứ hoàn thành chỉ dùng khi có một hành động khác trong quá khứ làm mốc so sánh trước-sau, không dùng cho câu đơn chỉ một sự việc tại thời điểm xác định."
-        }
-      }
-    },
-    {
-      "id": "ex_06",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "While the project manager [A] was organizing the transition team, she [B] was knowing that the tight project deadline [C] would require considerable overtime [D] from all staff.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "translation": "Trong khi người quản lý dự án đang tổ chức đội chuyển giao, cô ấy biết rằng thời hạn dự án gấp rút sẽ đòi hỏi làm thêm giờ đáng kể từ toàn bộ nhân viên.",
-        "keySignal": "Động từ chỉ trạng thái tri thức/nhận thức: <mark>know</mark>.",
-        "rule": "Stative Verbs (động từ chỉ trạng thái) như 'know, believe, understand' không bao giờ được chia ở thì tiếp diễn trong tiếng Anh tiêu chuẩn.",
-        "whyCorrect": "Phần gạch chân [B] 'was knowing' là sai ngữ pháp nghiêm trọng. 'Know' là động từ trạng thái nhận thức, bắt buộc phải sửa thành dạng Quá khứ đơn: 'knew'.",
-        "distractorBreakdown": {
-          "A (was organizing)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Hành động tổ chức đội ngũ là hành động thể chất kéo dài làm nền cho mệnh đề 'While', chia Quá khứ tiếp diễn hoàn toàn chuẩn xác.",
-          "C (would require)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Dạng quá khứ trong tương lai (future in the past) sau động từ tường thuật ở quá khứ.",
-          "D (from)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chuẩn xác đi sau động từ require something from somebody."
-        }
-      }
-    },
-    {
-      "id": "ex_07",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "When the lead technician [A] was hearing the strange vibration [B] from the server rack, he [C] promptly shut down the main power generator [D] to prevent hardware damage.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "translation": "Khi kỹ thuật viên trưởng nghe thấy tiếng rung bất thường từ tủ máy chủ, anh ấy đã nhanh chóng tắt máy phát điện chính để ngăn ngừa hư hỏng phần cứng.",
-        "keySignal": "Động từ tri giác thụ động <mark>hear</mark> và hành động phản xạ dứt khoát kế tiếp <mark>promptly shut down</mark>.",
-        "rule": "Thứ nhất, 'hear' là động từ giác quan thụ động không dùng ở thì tiếp diễn khi mang nghĩa tiếp nhận âm thanh. Thứ hai, đây là chuỗi hành động phản ứng tức thì (nghe thấy âm thanh -> tắt máy phát điện ngay), nên mệnh đề 'When' bắt buộc chia Quá khứ đơn.",
-        "whyCorrect": "Phần gạch chân [A] 'was hearing' sai vì vừa vi phạm quy tắc động từ tri giác, vừa vi phạm quy tắc chuỗi hành động phản xạ tức thì. Cần sửa thành 'heard'.",
-        "distractorBreakdown": {
-          "B (from)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chỉ nguồn gốc xuất phát của âm thanh rung lắc.",
-          "C (promptly shut down)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Phó từ 'promptly' bổ nghĩa chính xác cho động từ quá khứ 'shut down' (dạng V2 của shut là shut).",
-          "D (to prevent)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ nguyên mẫu chỉ mục đích (infinitive of purpose)."
-        }
-      }
-    },
-    {
-      "id": "ex_08",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "The international logistics corporation [A] was used to operate independent regional hubs before it [B] consolidated all overseas operations [C] into a unified [D] global network.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "translation": "Tập đoàn hậu cần quốc tế từng vận hành các trung tâm khu vực độc lập trước khi hợp nhất toàn bộ hoạt động ở nước ngoài vào một mạng lưới toàn cầu thống nhất.",
-        "keySignal": "Mệnh đề thời gian trong quá khứ: <mark>before it consolidated all overseas operations...</mark>.",
-        "rule": "Phân biệt thói quen/tình trạng quá khứ đã chấm dứt ('used to + V_bare') và sự quen thuộc ('be used to + V-ing').",
-        "whyCorrect": "Phần gạch chân [A] 'was used to operate' bị sai cấu trúc. Ngữ cảnh câu nói về một tình trạng trong quá khứ đã chấm dứt sau khi tập đoàn tái cơ cấu, do đó cấu trúc đúng là 'used to + V_bare'. Cần sửa 'was used to operate' thành 'used to operate'. (Nếu dùng 'was used to' thì động từ phải là 'operating' mang nghĩa 'đã quen với việc...', hoàn toàn vô nghĩa trong bối cảnh lịch sử doanh nghiệp).",
-        "distractorBreakdown": {
-          "B (consolidated)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia Quá khứ đơn chỉ sự kiện đã hoàn tất sau liên từ 'before'.",
-          "C (into)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chuẩn xác đi sau động từ hợp nhất (consolidate something into something).",
-          "D (global)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Tính từ bổ nghĩa cho danh từ 'network'."
-        }
-      }
-    },
-    {
-      "id": "ex_09",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "Dr. Jenkins [A] was delivering his keynote presentation on renewable energy [B] when the conference hall's [C] backup power system [D] was abruptly failing.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "translation": "Tiến sĩ Jenkins đang trình bày bài phát biểu khai mạc về năng lượng tái tạo thì hệ thống điện dự phòng của hội trường bất ngờ bị hỏng.",
-        "keySignal": "Cấu trúc hành động bị cắt ngang với liên từ <mark>when</mark> và phó từ chỉ tính đột ngột <mark>abruptly</mark>.",
-        "rule": "Trong cấu trúc hành động bị cắt ngang: Hành động nền đang diễn ra chia Quá khứ tiếp diễn (was delivering), còn hành động đột ngột xen ngang cắt đứt tiến trình phải chia ở Quá khứ đơn (Past Simple).",
-        "whyCorrect": "Phần gạch chân [D] 'was abruptly failing' là sai vì sự cố hỏng hóc điện lưới là một sự kiện ngắn, đột ngột cắt ngang bài phát biểu. Do đó, động từ bắt buộc phải chia ở Quá khứ đơn: 'abruptly failed'.",
-        "distractorBreakdown": {
-          "A (was delivering)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Quá khứ tiếp diễn mô tả bài thuyết trình đang diễn ra làm phông nền.",
-          "B (when)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Liên từ chỉ thời điểm nối mệnh đề hành động xen vào.",
-          "C (backup power system)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ hoàn chỉnh làm chủ ngữ của mệnh đề phụ."
-        }
-      }
-    },
-    {
-      "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "The automated [A] optical scanners [B] in the distribution warehouse [C] were used to tracking outbound parcel shipments [D] during the peak holiday rush.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "translation": "Các máy quét quang học tự động trong kho phân phối đã được sử dụng để theo dõi các lô hàng bưu kiện xuất kho trong đợt cao điểm ngày lễ.",
-        "keySignal": "Chủ ngữ là đồ vật/thiết bị máy móc vô tri: <mark>The automated optical scanners</mark>.",
-        "rule": "Khi chủ ngữ là công cụ/vật dụng vô tri, cấu trúc 'be used to' mang nghĩa bị động: 'được sử dụng để làm gì' (S + be used + to V_bare). Cấu trúc 'be used to + V-ing' chỉ áp dụng cho người quen với việc gì.",
-        "whyCorrect": "Phần gạch chân [C] 'were used to tracking' sai bản chất vì máy quét quang học không thể 'có thói quen quen với việc theo dõi', mà chúng 'được sử dụng ĐỂ theo dõi'. Bắt buộc phải sửa thành 'were used to track'.",
-        "distractorBreakdown": {
-          "A (optical scanners)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ chỉ thiết bị công nghệ làm chủ ngữ số nhiều.",
-          "B (in the distribution warehouse)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ địa điểm chính xác.",
-          "D (during)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chỉ khoảng thời gian diễn ra sự việc."
-        }
-      }
-    },
-    {
-      "id": "ex_11",
-      "type": "cloze",
       "difficulty": 1,
-      "prompt": "The senior marketing manager <u>_______</u> (draft) the official press release when the CEO phoned to announce the unexpected corporate acquisition.",
-      "options": [],
-      "correctAnswer": "was drafting",
+      "prompt": "In our hospital, patients ____ every morning.",
+      "options": [
+        "are examined",
+        "were examining",
+        "have examined",
+        "can examine"
+      ],
+      "correctAnswer": "are examined",
       "explanation": {
-        "translation": "Trưởng phòng tiếp thị cấp cao đang soạn thảo thông cáo báo chí chính thức thì tổng giám đốc gọi điện thông báo thương vụ mua lại doanh nghiệp bất ngờ.",
-        "keySignal": "Liên từ <mark>when</mark> kết hợp mệnh đề hành động xen ngang chia Quá khứ đơn <mark>the CEO phoned</mark>.",
-        "rule": "Hành động đang diễn ra trong quá khứ làm nền bị một hành động khác xen ngang: S + was/were + V-ing + when + S + V2/ed.",
-        "whyCorrect": "Hành động soạn thảo thông cáo báo chí đang diễn tiến dang dở tại thời điểm cuộc điện thoại cắt ngang xảy ra. Chủ ngữ 'The senior marketing manager' là ngôi thứ ba số ít, do đó đáp án chuẩn xác là <span style=\"color: #22c55e; font-weight: bold;\">'was drafting'</span>.",
+        "translation": "Tại bệnh viện của chúng tôi, bệnh nhân được thăm khám vào mỗi buổi sáng.",
+        "keySignal": "every morning; chủ ngữ \"patients\"",
+        "rule": "Bị động thì hiện tại đơn (chỉ lịch trình, thói quen lặp lại): am/is/are + V3/ed.",
+        "whyCorrect": "\"Every morning\" là dấu hiệu thì hiện tại đơn chỉ thói quen hằng ngày; chủ ngữ số nhiều \"patients\" chịu tác động của hành động khám bệnh nên dùng bị động \"are examined\".",
         "distractorBreakdown": {
-          "drafted (Quá khứ đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Quá khứ đơn không phản ánh được tính chất dang dở, làm nền của sự việc trước khi bị cuộc gọi xen vào.",
-          "is drafting (Hiện tại tiếp diễn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì toàn bộ sự việc xảy ra trong quá khứ ('phoned').",
-          "had drafted (Quá khứ hoàn thành)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì nếu đã soạn xong trước khi gọi thì không tạo ra mối quan hệ cắt ngang tiến trình công việc."
+          "were examining": "Thì quá khứ tiếp diễn chủ động, sai cả thì (có \"every morning\") lẫn dạng (bệnh nhân được khám).",
+          "have examined": "Dạng chủ động thì hiện tại hoàn thành, sai nghĩa và không hợp thói quen \"every morning\".",
+          "can examine": "Dạng chủ động, sai nghĩa vì bệnh nhân là đối tượng được bác sĩ khám."
         }
-      }
+      },
+      "id": "ex_02"
     },
     {
-      "id": "ex_12",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "When the courier arrived unexpectedly at the headquarters, Mr. Harrison and his foreign associate <u>_______</u> (have) a working lunch in the private dining lounge.",
-      "options": [],
-      "correctAnswer": "were having",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The theory of relativity ____ by Einstein, who was a famous physicist.",
+      "options": [
+        "was developed",
+        "developed",
+        "is developed",
+        "develops"
+      ],
+      "correctAnswer": "was developed",
       "explanation": {
-        "translation": "Khi nhân viên chuyển phát bất ngờ đến trụ sở chính, ông Harrison và đối tác nước ngoài của ông đang có bữa trưa làm việc trong phòng ăn riêng.",
-        "keySignal": "Mệnh đề chỉ hành động cắt ngang <mark>When the courier arrived unexpectedly</mark> kết hợp động từ lưỡng tính <mark>have a working lunch</mark> (ăn trưa - hành động vật lý).",
-        "rule": "Khi 'HAVE' được dùng trong các cụm từ chỉ hoạt động ăn uống, trải nghiệm (have lunch, have breakfast, have a meeting), nó là Dynamic Verb (động từ hành động) và hoàn toàn được chia ở thì tiếp diễn để diễn tả hành vi đang diễn ra.",
-        "whyCorrect": "Bữa trưa làm việc đang diễn ra thì người giao hàng tới. Chủ ngữ 'Mr. Harrison and his foreign associate' là chủ ngữ ghép số nhiều (hai người), do đó dạng tiếp diễn tương ứng là <span style=\"color: #22c55e; font-weight: bold;\">'were having'</span>.",
+        "translation": "Thuyết tương đối được phát triển bởi Einstein, người từng là một nhà vật lý nổi tiếng.",
+        "keySignal": "by Einstein; who was a famous physicist",
+        "rule": "Bị động thì quá khứ đơn: was/were + V3/ed (+ by tác nhân).",
+        "whyCorrect": "Có cụm \"by Einstein\" chỉ bị động và mệnh đề quan hệ dùng quá khứ \"was\" nên chia bị động quá khứ đơn số ít \"was developed\" cho chủ ngữ \"The theory of relativity\".",
         "distractorBreakdown": {
-          "was having": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> lỗi hòa hợp chủ-vị nghiêm trọng vì chủ ngữ là hai người ('Mr. Harrison and his associate' -> số nhiều).",
-          "had (Quá khứ đơn)": "Kém chính xác vì không nhấn mạnh được tiến trình đang diễn ra dang dở tại thời điểm người chuyển phát đến.",
-          "are having (Hiện tại tiếp diễn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì mốc thời gian phụ thuộc vào quá khứ ('arrived')."
+          "developed": "Dạng chủ động, sai nghĩa vì phía sau có \"by Einstein\" (bởi Einstein).",
+          "is developed": "Thì hiện tại đơn, không khớp với mốc quá khứ (\"who was a famous physicist\").",
+          "develops": "Vừa sai thì hiện tại đơn, vừa sai dạng chủ động."
         }
-      }
+      },
+      "id": "ex_03"
     },
     {
-      "id": "ex_13",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "As soon as the emergency siren sounded throughout the factory complex, all assembly line workers <u>_______</u> (evacuate) the manufacturing floor immediately.",
-      "options": [],
-      "correctAnswer": "evacuated",
-      "explanation": {
-        "translation": "Ngay khi còi báo động khẩn cấp vang lên khắp khu liên hợp nhà máy, toàn bộ công nhân dây chuyền lắp ráp đã sơ tán khỏi sàn sản xuất ngay lập tức.",
-        "keySignal": "Liên từ chỉ trình tự nối tiếp tức thời <mark>As soon as</mark> và phó từ phản xạ tức thì <mark>immediately</mark>.",
-        "rule": "Khi hai hành động xảy ra nối tiếp nhau ngay lập tức theo chuỗi quan hệ nguyên nhân - phản ứng tức thời, cả hai vế bắt buộc chia ở Quá khứ đơn (Past Simple).",
-        "whyCorrect": "Hành động sơ tán xảy ra ngay sau khi còi hú theo quy trình an toàn khẩn cấp, không phải một hành động nền đang diễn ra từ trước. Động từ có quy tắc 'evacuate' chia ở Quá khứ đơn là <span style=\"color: #22c55e; font-weight: bold;\">'evacuated'</span>.",
-        "distractorBreakdown": {
-          "were evacuating (Quá khứ tiếp diễn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì làm biến đổi ngữ nghĩa thành 'công nhân đang sơ tán sẵn rồi thì còi mới kêu', mâu thuẫn với liên từ 'As soon as' và phó từ 'immediately'.",
-          "evacuate (Hiện tại đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì vế đầu chia Quá khứ đơn ('sounded').",
-          "had evacuated (Quá khứ hoàn thành)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> logic vì công nhân không thể sơ tán trước khi còi báo động vang lên."
-        }
-      }
-    },
-    {
-      "id": "ex_14",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "While the chief systems architect was debugging the core database script, the quality assurance engineers <u>_______</u> (conduct) comprehensive load testing.",
-      "options": [],
-      "correctAnswer": "were conducting",
-      "explanation": {
-        "translation": "Trong khi kiến trúc sư hệ thống trưởng đang gỡ lỗi tập lệnh cơ sở dữ liệu cốt lõi, các kỹ sư đảm bảo chất lượng đang tiến hành kiểm thử tải toàn diện.",
-        "keySignal": "Liên từ <mark>While</mark> đứng đầu câu và mệnh đề song song ở thì quá khứ tiếp diễn: <mark>was debugging</mark>.",
-        "rule": "Hai hành động diễn ra song song cùng lúc trong quá khứ (Parallel Actions): While + S1 + was/were + V-ing, S2 + was/were + V-ing.",
-        "whyCorrect": "Cả hai công việc kỹ thuật đều diễn ra đồng thời trong cùng một khoảng thời gian làm việc mà không làm gián đoạn nhau. Chủ ngữ 'the quality assurance engineers' là danh từ số nhiều, vì vậy động từ chia <span style=\"color: #22c55e; font-weight: bold;\">'were conducting'</span>.",
-        "distractorBreakdown": {
-          "conducted (Quá khứ đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Kém tự nhiên</span> vì phá vỡ cấu trúc song hành của hai hoạt động kỹ thuật đang chạy song song trong cùng khung giờ.",
-          "was conducting": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> hòa hợp chủ-vị vì chủ ngữ 'engineers' là số nhiều, không thể đi với 'was'.",
-          "are conducting (Hiện tại tiếp diễn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì mệnh đề phụ chia ở Quá khứ tiếp diễn ('was debugging')."
-        }
-      }
-    },
-    {
-      "id": "ex_15",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "During the entire merger evaluation in 2022, none of the senior partners realized that the proprietary software <u>_______</u> (belong) to an external research consortium.",
-      "options": [],
-      "correctAnswer": "belonged",
+      "prompt": "After the car crash last night, all the injured ____ to the hospital in an ambulance.",
+      "options": [
+        "was rushing",
+        "were rushed",
+        "was rushed",
+        "were rushing"
+      ],
+      "correctAnswer": "were rushed",
       "explanation": {
-        "translation": "Trong suốt quá trình đánh giá sáp nhập vào năm 2022, không ai trong số các đối tác cấp cao nhận ra rằng phần mềm độc quyền từng thuộc về một tập đoàn nghiên cứu bên ngoài.",
-        "keySignal": "Mốc thời gian quá khứ <mark>in 2022</mark>, động từ <mark>realized</mark> và động từ chỉ trạng thái quyền sở hữu <mark>belong to</mark>.",
-        "rule": "'Belong to' là động từ chỉ trạng thái sở hữu (Stative Verb), tuyệt đối không bao giờ chia ở các thì tiếp diễn dưới bất kỳ hình thức nào.",
-        "whyCorrect": "Dù quá trình đánh giá kéo dài trong suốt năm 2022 ('During the entire merger evaluation'), nhưng vì 'belong to' là Stative Verb biểu thị mối quan hệ sở hữu tĩnh, động từ bắt buộc phải chia ở Quá khứ đơn có quy tắc: <span style=\"color: #22c55e; font-weight: bold;\">'belonged'</span>.",
+        "translation": "Sau vụ tai nạn xe hơi tối qua, tất cả những người bị thương đã được đưa khẩn cấp đến bệnh viện bằng xe cứu thương.",
+        "keySignal": "last night; all the injured; to the hospital in an ambulance",
+        "rule": "Cấu trúc \"the + tính từ\" (the injured) chỉ một nhóm người nên luôn chia động từ số nhiều; kết hợp bị động quá khứ đơn: were + V3/ed.",
+        "whyCorrect": "\"Last night\" xác định thì quá khứ; \"all the injured\" chỉ tập hợp những người bị thương nên chia số nhiều \"were\", và họ được đưa đi cấp cứu nên dùng bị động \"were rushed\".",
         "distractorBreakdown": {
-          "was belonging (Quá khứ tiếp diễn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> lỗi nghiêm trọng về bản chất Stative Verbs: 'belong' không bao giờ tồn tại ở dạng V-ing tiếp diễn.",
-          "belongs (Hiện tại đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì toàn bộ chuỗi sự kiện được đặt trong khung thời gian quá khứ năm 2022 ('in 2022', 'realized').",
-          "had belonged (Quá khứ hoàn thành)": "Không cần thiết và kém tự nhiên trong mệnh đề danh ngữ phụ thuộc khi trạng thái sở hữu tồn tại song hành với thời điểm nhận thức."
+          "was rushing": "Sai cả số ít (\"was\") lẫn dạng chủ động; người bị thương không tự lái xe cấp cứu đi.",
+          "was rushed": "Sai hòa hợp chủ-vị; cụm \"the injured\" (những người bị thương) mang nghĩa số nhiều nên không dùng \"was\".",
+          "were rushing": "Sai dạng chủ động; ngữ cảnh tai nạn là người bị thương được đưa khẩn cấp tới bệnh viện."
         }
-      }
+      },
+      "id": "ex_04"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Carbon dioxide____ as one of the main contributors to the greenhouse effect.",
+      "options": [
+        "had identified",
+        "has been identified",
+        "has identified",
+        "had been identified"
+      ],
+      "correctAnswer": "has been identified",
+      "explanation": {
+        "translation": "Khí carbon dioxide đã được xác định là một trong những tác nhân chính gây ra hiệu ứng nhà kính.",
+        "keySignal": "Carbon dioxide ____ as one of the main contributors",
+        "rule": "Cấu trúc bị động: be identified as + N (được xác định là...). Dùng hiện tại hoàn thành bị động (has been + V3/ed) cho kết quả nghiên cứu đến hiện tại.",
+        "whyCorrect": "Chủ ngữ \"Carbon dioxide\" là danh từ không đếm được (số ít) và chịu tác động của động từ \"identify\" (được xác định là), câu không có mốc quá khứ nào để lùi về quá khứ hoàn thành nên chọn \"has been identified\".",
+        "distractorBreakdown": {
+          "had identified": "Dạng chủ động thì quá khứ hoàn thành, sai cả ngữ nghĩa bị động lẫn thì (không có mốc quá khứ).",
+          "has identified": "Dạng chủ động, sai nghĩa vì khí CO2 không thể tự xác định chính nó.",
+          "had been identified": "Thì quá khứ hoàn thành dùng cho hành động trước một mốc quá khứ khác; câu này diễn tả nhận định khoa học còn giá trị ở hiện tại."
+        }
+      },
+      "id": "ex_05"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "English and French -------- in Canada.",
+      "options": [
+        "are speaking",
+        "were spoken",
+        "are spoken",
+        "speak"
+      ],
+      "correctAnswer": "are spoken",
+      "explanation": {
+        "translation": "Tiếng Anh và tiếng Pháp được sử dụng làm ngôn ngữ nói tại Canada.",
+        "keySignal": "English and French ... in Canada",
+        "rule": "Bị động thì hiện tại đơn diễn tả sự thật hiển nhiên: S (số nhiều) + are + V3/ed.",
+        "whyCorrect": "Câu nêu sự thật hiển nhiên ở hiện tại nên dùng hiện tại đơn; chủ ngữ kép \"English and French\" (số nhiều) là ngôn ngữ được nói nên dùng bị động \"are spoken\".",
+        "distractorBreakdown": {
+          "are speaking": "Dạng chủ động tiếp diễn, ngôn ngữ không thể tự nói.",
+          "were spoken": "Thì quá khứ đơn, sai vì đây là sự thật hiển nhiên ở hiện tại.",
+          "speak": "Dạng chủ động, sai nghĩa vì tiếng Anh và tiếng Pháp được người dân nói."
+        }
+      },
+      "id": "ex_06"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The payments on new houses should ____ within 10 days of the date of the contract",
+      "options": [
+        "receive",
+        "received",
+        "to receive",
+        "be received"
+      ],
+      "correctAnswer": "be received",
+      "explanation": {
+        "translation": "Các khoản thanh toán cho nhà mới cần được nhận trong vòng 10 ngày kể từ ngày ký hợp đồng.",
+        "keySignal": "The payments ... should ____ within 10 days",
+        "rule": "Bị động với động từ khuyết thiếu (Modal Verbs): Modal + be + V3/ed.",
+        "whyCorrect": "Chủ ngữ \"The payments\" là vật (được nhận) và phía trước có động từ khuyết thiếu \"should\" nên sau đó phải điền \"be + V3/ed\" là \"be received\".",
+        "distractorBreakdown": {
+          "receive": "Dạng chủ động, khoản thanh toán (\"payments\") không thể tự nhận mà phải được nhận.",
+          "received": "Sau động từ khuyết thiếu \"should\" không thể dùng trực tiếp V-ed mà thiếu \"be\".",
+          "to receive": "Sau động từ khuyết thiếu \"should\" chỉ dùng động từ nguyên mẫu không \"to\"."
+        }
+      },
+      "id": "ex_07"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Travel expenses should be ____ no later than 30 calendar days after returning from a business trip.",
+      "options": [
+        "submit",
+        "submits",
+        "submitted",
+        "submissions"
+      ],
+      "correctAnswer": "submitted",
+      "explanation": {
+        "translation": "Chi phí công tác cần được nộp chậm nhất là 30 ngày theo lịch sau khi trở về từ chuyến công tác.",
+        "keySignal": "Travel expenses should be ____ no later than 30 calendar days",
+        "rule": "Bị động với động từ khuyết thiếu: should + be + V3/ed.",
+        "whyCorrect": "Chủ ngữ \"Travel expenses\" (chi phí công tác) phải được nộp lên, đã có sẵn \"should be\" phía trước nên chỉ cần điền phân từ hai \"submitted\" để hoàn thành thể bị động.",
+        "distractorBreakdown": {
+          "submit": "Động từ nguyên mẫu; sau \"should be\" để tạo câu bị động phải dùng V3/ed, không dùng V0.",
+          "submits": "Động từ chia ngôi số ít hiện tại đơn, sai cấu trúc sau \"should be\".",
+          "submissions": "Danh từ số nhiều, sai ngữ nghĩa vì chi phí đi lại phải được nộp (\"be submitted\"), không phải là các bản nộp."
+        }
+      },
+      "id": "ex_08"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "All students at Tay Bac university ......... to wear uniforms on Monday.",
+      "options": [
+        "are asked",
+        "ask",
+        "asked",
+        "have been asked"
+      ],
+      "correctAnswer": "are asked",
+      "explanation": {
+        "translation": "Tất cả sinh viên tại Đại học Tây Bắc được yêu cầu mặc đồng phục vào thứ Hai.",
+        "keySignal": "All students ... to wear uniforms on Monday",
+        "rule": "Cấu trúc bị động hiện tại đơn với động từ yêu cầu: S + am/is/are + asked + to V (được yêu cầu làm gì).",
+        "whyCorrect": "Câu diễn tả quy định thường lệ của trường nên dùng hiện tại đơn; chủ ngữ số nhiều \"All students\" đi với cấu trúc bị động \"are asked to V\" (được yêu cầu làm gì).",
+        "distractorBreakdown": {
+          "ask": "Dạng chủ động, sai nghĩa vì sinh viên là đối tượng được nhà trường yêu cầu (\"ask sb to V\").",
+          "asked": "Nếu chia quá khứ đơn chủ động thì sai nghĩa; nếu dùng phân từ V3 thì thiếu động từ to-be.",
+          "have been asked": "Thì hiện tại hoàn thành không phù hợp bằng hiện tại đơn khi nói về nội quy cố định vào thứ Hai hằng tuần."
+        }
+      },
+      "id": "ex_09"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Since no more information ____, the game will probably not come out this year or even next year.",
+      "options": [
+        "releases",
+        "is released",
+        "is releasing",
+        "will release"
+      ],
+      "correctAnswer": "is released",
+      "explanation": {
+        "translation": "Vì không có thêm thông tin nào được công bố, trò chơi có lẽ sẽ không ra mắt trong năm nay hoặc thậm chí năm sau.",
+        "keySignal": "Since no more information ____, the game will probably not come out",
+        "rule": "Danh từ không đếm được (information) chia động từ số ít. Mệnh đề phụ chỉ lý do ở hiện tại dùng bị động hiện tại đơn: is + V3/ed.",
+        "whyCorrect": "\"Information\" là danh từ không đếm được (chia số ít) và là vật (được công bố/phát hành), nên trong mệnh đề hiện tại dùng bị động \"is released\".",
+        "distractorBreakdown": {
+          "releases": "Dạng chủ động, \"information\" (thông tin) không thể tự phát hành.",
+          "is releasing": "Thì hiện tại tiếp diễn chủ động, sai nghĩa bị động.",
+          "will release": "Vừa sai dạng chủ động, vừa thừa thì tương lai trong mệnh đề chỉ lý do đi cùng mệnh đề chính ở tương lai."
+        }
+      },
+      "id": "ex_10"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "We are pleased to announce that the eagerly anticipated tablet computer brochure ____ on our website.",
+      "options": [
+        "has launched",
+        "has been launched",
+        "launch",
+        "is launching"
+      ],
+      "correctAnswer": "has been launched",
+      "explanation": {
+        "translation": "Chúng tôi hân hạnh thông báo rằng cuốn tài liệu giới thiệu máy tính bảng được mong đợi từ lâu đã được ra mắt trên trang web của chúng tôi.",
+        "keySignal": "tablet computer brochure ____ on our website",
+        "rule": "Bị động thì hiện tại hoàn thành: has/have + been + V3/ed (thông báo sự việc vừa mới hoàn thành tính đến hiện tại).",
+        "whyCorrect": "Chủ ngữ chính là danh từ số ít chỉ vật \"brochure\" (được ra mắt trên website), kết hợp thông báo kết quả ở hiện tại nên dùng bị động hiện tại hoàn thành \"has been launched\".",
+        "distractorBreakdown": {
+          "has launched": "Dạng chủ động, sai nghĩa vì \"brochure\" (tài liệu giới thiệu) không thể tự ra mắt.",
+          "launch": "Dạng chủ động số nhiều nguyên mẫu, sai cả hòa hợp chủ-vị lẫn thể bị động.",
+          "is launching": "Dạng hiện tại tiếp diễn chủ động, không hợp ngữ nghĩa với chủ ngữ vật \"brochure\"."
+        }
+      },
+      "id": "ex_11"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Note that the hotel's pool and pool deck ____ until construction on them is completed later this month.",
+      "options": [
+        "will close",
+        "will be closed",
+        "have closed",
+        "close"
+      ],
+      "correctAnswer": "will be closed",
+      "explanation": {
+        "translation": "Xin lưu ý rằng hồ bơi và khu vực quanh hồ bơi của khách sạn sẽ được đóng cửa cho đến khi việc thi công hoàn tất vào cuối tháng này.",
+        "keySignal": "until construction on them is completed later this month",
+        "rule": "Bị động thì tương lai đơn: will + be + V3/ed (diễn tả trạng thái bị đóng cửa trong tương lai cho đến khi việc thi công hoàn tất).",
+        "whyCorrect": "Mệnh đề thời gian chỉ tương lai \"later this month\" đòi hỏi mệnh đề chính chia tương lai đơn, kết hợp nghĩa bị động (hồ bơi được/bị đóng cửa để sửa chữa) nên chọn \"will be closed\".",
+        "distractorBreakdown": {
+          "will close": "Dạng chủ động; xét theo ngữ cảnh sửa chữa (\"construction on them\"), hồ bơi sẽ bị đóng cửa chứ không tự đóng.",
+          "have closed": "Thì hiện tại hoàn thành chủ động, không khớp với mốc tương lai \"later this month\".",
+          "close": "Thì hiện tại đơn chủ động, sai cả thì tương lai lẫn thể bị động."
+        }
+      },
+      "id": "ex_12"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "All employees ____ to turn off the lights when exciting a vacant room to conserve electricity.",
+      "options": [
+        "are asked",
+        "ask",
+        "have asked",
+        "are asking"
+      ],
+      "correctAnswer": "are asked",
+      "explanation": {
+        "translation": "Tất cả nhân viên được yêu cầu tắt đèn khi rời khỏi phòng trống để tiết kiệm điện.",
+        "keySignal": "All employees ____ to turn off the lights",
+        "rule": "Bị động hiện tại đơn diễn tả quy định chung: S (số nhiều) + are + asked + to V.",
+        "whyCorrect": "Câu nêu quy định chung tại nơi làm việc nên chia hiện tại đơn; chủ ngữ số nhiều \"All employees\" nhận yêu cầu nên dùng cấu trúc bị động \"are asked\".",
+        "distractorBreakdown": {
+          "ask": "Dạng chủ động, sai nghĩa vì nhân viên là người được yêu cầu tắt đèn (\"are asked to turn off\").",
+          "have asked": "Dạng chủ động thì hiện tại hoàn thành, sai nghĩa của cấu trúc \"be asked to V\".",
+          "are asking": "Dạng tiếp diễn chủ động, sai nghĩa vì nhân viên nhận chỉ thị từ công ty."
+        }
+      },
+      "id": "ex_13"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "In the wake of increasing food poisoning, many consumers have turned to vegetables ______ organically.",
+      "options": [
+        "that grows",
+        "that are grown",
+        "that will grow",
+        "that have grown"
+      ],
+      "correctAnswer": "that are grown",
+      "explanation": {
+        "translation": "Trước tình trạng ngộ độc thực phẩm gia tăng, nhiều người tiêu dùng đã chuyển sang dùng các loại rau được trồng theo phương pháp hữu cơ.",
+        "keySignal": "vegetables ______ organically",
+        "rule": "Danh từ chỉ vật/sản phẩm (vegetables) làm tiền ngữ cho mệnh đề quan hệ + trạng từ chỉ cách thức (organically) -> dùng thể bị động (be + V3/ed) và chia động từ số nhiều theo danh từ chính.",
+        "whyCorrect": "Tiền ngữ \"vegetables\" là danh từ số nhiều chỉ đối tượng được con người canh tác (\"trồng theo phương pháp hữu cơ\"), nên động từ trong mệnh đề quan hệ phải ở dạng bị động số nhiều \"that are grown\".",
+        "distractorBreakdown": {
+          "that grows": "Sai cả hòa hợp chủ-vị (\"vegetables\" số nhiều không đi với \"grows\") lẫn thể chủ động.",
+          "that will grow": "Sai thể chủ động và thì tương lai; rau được trồng hữu cơ chứ không tự trồng.",
+          "that have grown": "Sai thể chủ động; \"vegetables\" là đối tượng chịu tác động của việc trồng trọt."
+        }
+      },
+      "id": "ex_14"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The patients ______ with the new drug showed better signs of recovery than those receiving conventional medicine.",
+      "options": [
+        "who treated",
+        "who have treated",
+        "who is treated",
+        "who are being treated"
+      ],
+      "correctAnswer": "who are being treated",
+      "explanation": {
+        "translation": "Những bệnh nhân đang được điều trị bằng loại thuốc mới cho thấy dấu hiệu hồi phục tốt hơn so với những người dùng thuốc thông thường.",
+        "keySignal": "The patients ______ with the new drug",
+        "rule": "Chủ ngữ chỉ đối tượng tiếp nhận (The patients) + with + phương pháp/thuốc -> chia thể bị động (be + V3/ed) và hòa hợp số nhiều với \"patients\".",
+        "whyCorrect": "Danh từ số nhiều \"The patients\" (các bệnh nhân) là đối tượng được điều trị bằng thuốc mới (\"with the new drug\"), nên cần động từ bị động ở dạng số nhiều là \"who are being treated\".",
+        "distractorBreakdown": {
+          "who treated": "Sai thể chủ động; bệnh nhân không phải là người tự điều trị bằng thuốc mới mà là đối tượng được điều trị.",
+          "who have treated": "Sai thể chủ động (hiện tại hoàn thành chủ động).",
+          "who is treated": "Sai hòa hợp chủ-vị; danh từ đứng trước \"The patients\" ở dạng số nhiều nên không thể dùng \"is\"."
+        }
+      },
+      "id": "ex_15"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The price of our multi-steel cable has been _______ by 40%, from 3.55$ to $2.30 per meter.",
+      "options": [
+        "reduce",
+        "reducing",
+        "reduced",
+        "reduction"
+      ],
+      "correctAnswer": "reduced",
+      "explanation": {
+        "translation": "Giá cáp đa lõi thép của chúng tôi đã được giảm 40%, từ 3,55 đô la xuống còn 2,30 đô la mỗi mét.",
+        "keySignal": "The price ... has been _______ by 40%",
+        "rule": "Câu bị động thì hiện tại hoàn thành: S (vật) + has/have been + V3/ed (+ by + mức chênh lệch).",
+        "whyCorrect": "Chủ ngữ The price chịu tác động giảm giá và theo sau là by 40%, nên cần phân từ hai reduced để tạo câu bị động.",
+        "distractorBreakdown": {
+          "reduce": "Động từ nguyên mẫu, không đi sau has been.",
+          "reducing": "Tạo thành thì hiện tại hoàn thành tiếp diễn (chủ động), nhưng giá cả (The price) không thể tự giảm và phía sau không có tân ngữ trực tiếp.",
+          "reduction": "Danh từ, không hợp nghĩa với chủ ngữ The price (giá cả không phải là sự cắt giảm) và sau có giới từ by 40%."
+        }
+      },
+      "id": "ex_16"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The botanical garden _____ on the south side of the island and can easily be found on any map.",
+      "options": [
+        "is located",
+        "locates",
+        "locating",
+        "was locating"
+      ],
+      "correctAnswer": "is located",
+      "explanation": {
+        "translation": "Vườn bách thảo nằm ở phía nam của hòn đảo và có thể dễ dàng tìm thấy trên bất kỳ bản đồ nào.",
+        "keySignal": "The botanical garden _____ on the south side ... and can easily be found",
+        "rule": "be located in/on/at...: tọa lạc tại... (câu bị động dùng ở hiện tại đơn để diễn tả vị trí cố định).",
+        "whyCorrect": "Chủ ngữ là địa điểm (\"The botanical garden\"), không có tân ngữ sau chỗ trống và song song với động từ hiện tại \"can... be found\", nên dùng bị động hiện tại đơn \"is located\".",
+        "distractorBreakdown": {
+          "locates": "Động từ \"locate\" (đặt vị trí) là ngoại động từ; khi nói một địa điểm \"tọa lạc tại đâu\" phải dùng bị động.",
+          "locating": "Chỉ là V-ing, thiếu trợ động từ \"be\" nên không thể làm động từ chính chia thì cho chủ ngữ \"The botanical garden\".",
+          "was locating": "Sai cả về thể (chủ động) lẫn thì (quá khứ tiếp diễn), không phù hợp với sự thật hiển nhiên ở hiện tại (\"can easily be found\")."
+        }
+      },
+      "id": "ex_17"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "At a retirement dinner last week, Kenichi Tatsumi _____ for his 30 years of service to the Range Engineering Group.",
+      "options": [
+        "honored",
+        "had honored",
+        "to be honored",
+        "was honored"
+      ],
+      "correctAnswer": "was honored",
+      "explanation": {
+        "translation": "Tại bữa tiệc chia tay nghỉ hưu tuần trước, Kenichi Tatsumi đã được vinh danh vì 30 năm cống hiến cho Tập đoàn Kỹ thuật Range.",
+        "keySignal": "last week, Kenichi Tatsumi _____ for his 30 years of service",
+        "rule": "Dấu hiệu quá khứ đơn (\"last week\") + không có tân ngữ sau chỗ trống -> chia bị động quá khứ đơn (was/were + V3/ed).",
+        "whyCorrect": "Thời điểm \"last week\" xác định thì quá khứ đơn, đồng thời chủ ngữ Kenichi Tatsumi là đối tượng được vinh danh (sau chỗ trống là giới từ \"for\", không có tân ngữ), nên chọn bị động \"was honored\".",
+        "distractorBreakdown": {
+          "honored": "Dạng chủ động (vinh danh ai đó), nhưng phía sau không có tân ngữ mà chủ ngữ là người được nhận vinh danh.",
+          "had honored": "Sai cả thể (chủ động) và thì (quá khứ hoàn thành không cần thiết khi chỉ có một mốc \"last week\").",
+          "to be honored": "Là cụm động từ nguyên mẫu, không làm động từ chính chia thì cho câu."
+        }
+      },
+      "id": "ex_18"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Students offered to study in Malaysia _____ to possess a passport with validity dates that cover the period of study.",
+      "options": [
+        "require",
+        "requires",
+        "are required",
+        "has required"
+      ],
+      "correctAnswer": "are required",
+      "explanation": {
+        "translation": "Những sinh viên được mời sang học tại Malaysia được yêu cầu phải có hộ chiếu có thời hạn hiệu lực bao phủ toàn bộ thời gian học.",
+        "keySignal": "Students [offered to study in Malaysia] _____ to possess",
+        "rule": "Nhận diện rút gọn mệnh đề quan hệ \"offered to study in Malaysia\" bổ nghĩa cho \"Students\" (số nhiều); kết hợp cấu trúc bị động \"be required to V\" (được yêu cầu làm gì).",
+        "whyCorrect": "Chủ ngữ chính của câu là danh từ số nhiều \"Students\" (\"offered to study in Malaysia\" chỉ là phần rút gọn mệnh đề quan hệ bổ nghĩa). Về nghĩa, sinh viên bị động \"được yêu cầu\" có hộ chiếu, nên chọn \"are required\".",
+        "distractorBreakdown": {
+          "require": "Mang nghĩa chủ động (\"yêu cầu ai đó\"), sai ngữ nghĩa vì sinh viên là đối tượng \"được yêu cầu/bắt buộc\" phải có hộ chiếu.",
+          "requires": "Sai cả thể (chủ động) lẫn hòa hợp chủ-vị (chủ ngữ \"Students\" là số nhiều).",
+          "has required": "Sai cả thể (chủ động) lẫn chia động từ số ít (\"has\" không hợp với \"Students\")."
+        }
+      },
+      "id": "ex_19"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The parking area behind the Cluster Building will remain closed until the south and west side of the parking lots are all ________",
+      "options": [
+        "take",
+        "took",
+        "taking",
+        "taken"
+      ],
+      "correctAnswer": "taken",
+      "explanation": {
+        "translation": "Khu vực đỗ xe phía sau Tòa nhà Cluster sẽ tiếp tục đóng cửa cho đến khi phía nam và phía tây của các bãi đỗ xe đều đã kín chỗ.",
+        "keySignal": "the south and west side of the parking lots are all ________",
+        "rule": "S (vật) + be + V3/ed (câu bị động); \"be taken\" nghĩa là đã có người sử dụng/chiếm chỗ.",
+        "whyCorrect": "Sau \"are all\" và chủ ngữ là vật (\"side of the parking lots\") không có tân ngữ phía sau, cần quá khứ phân từ \"taken\" để tạo thành thể bị động (đã bị chiếm hết chỗ).",
+        "distractorBreakdown": {
+          "take": "Động từ nguyên mẫu không đi trực tiếp sau động từ \"are\" trong câu bị động.",
+          "took": "Động từ quá khứ đơn (V2) không đứng sau động từ \"to be\" (\"are\").",
+          "taking": "Dạng chủ động tiếp diễn không hợp nghĩa (bãi đỗ xe không thể tự \"lấy\", mà phải \"bị chiếm hết/lấp đầy\")."
+        }
+      },
+      "id": "ex_20"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "A new list of employee phone numbers will ______ on the intranet next Wednesday.",
+      "options": [
+        "post",
+        "to be posted",
+        "posts",
+        "be posted"
+      ],
+      "correctAnswer": "be posted",
+      "explanation": {
+        "translation": "Một danh sách số điện thoại nhân viên mới sẽ được đăng tải trên mạng nội bộ vào thứ Tư tới.",
+        "keySignal": "Chủ ngữ chỉ vật \"A new list of employee phone numbers\" + \"will ______\"",
+        "rule": "Sau động từ khuyết thiếu (will, can, must, should...) dùng động từ nguyên mẫu; chủ ngữ chỉ vật không tự thực hiện hành động -> dùng bị động: will + be + V3/ed.",
+        "whyCorrect": "\"be posted\" tạo thành cấu trúc bị động tương lai \"will be posted\", hợp nghĩa với chủ ngữ \"A new list\" và đúng ngữ pháp sau \"will\".",
+        "distractorBreakdown": {
+          "post": "Mang nghĩa chủ động, không hợp với chủ ngữ chỉ vật \"A new list of employee phone numbers\" (danh sách phải được đăng tải).",
+          "to be posted": "Sau động từ khuyết thiếu \"will\" phải dùng động từ nguyên mẫu không \"to\", thừa \"to\".",
+          "posts": "Động từ chia -s không thể đi sau động từ khuyết thiếu \"will\"."
+        }
+      },
+      "id": "ex_21"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Miniature World consumers are surveyed once a year to ensure that they _____ with the company’s line of products",
+      "options": [
+        "will have satisfied",
+        "are satisfied",
+        "were satisfied",
+        "will satisfy"
+      ],
+      "correctAnswer": "are satisfied",
+      "explanation": {
+        "translation": "Khách hàng của Miniature World được khảo sát mỗi năm một lần để đảm bảo rằng họ hài lòng với dòng sản phẩm của công ty.",
+        "keySignal": "\"are surveyed once a year\" + \"they _____ with\"",
+        "rule": "Cụm cố định mang nghĩa bị động/trạng thái: be satisfied with (hài lòng với); kết hợp dấu hiệu tần suất \"once a year\" (hiện tại đơn) -> chia \"are satisfied\".",
+        "whyCorrect": "\"are satisfied\" chia thì hiện tại đơn (khớp \"are surveyed once a year\") và đúng cấu trúc \"be satisfied with\".",
+        "distractorBreakdown": {
+          "will have satisfied": "Sai cả thì (tương lai hoàn thành) lẫn thể (chủ động, thiếu tân ngữ cho satisfy).",
+          "were satisfied": "Thì quá khứ đơn không khớp với ngữ cảnh thói quen định kỳ ở hiện tại (\"are surveyed once a year\").",
+          "will satisfy": "Dạng chủ động sai cấu trúc và sai nghĩa; \"hài lòng với\" phải dùng bị động/tính từ \"be satisfied with\"."
+        }
+      },
+      "id": "ex_22"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The amount of assistance you may receive is ________ through a standard needs assessment",
+      "options": [
+        "determined",
+        "determines",
+        "determine",
+        "determination"
+      ],
+      "correctAnswer": "determined",
+      "explanation": {
+        "translation": "Mức hỗ trợ bạn có thể nhận được được xác định thông qua một cuộc đánh giá nhu cầu tiêu chuẩn.",
+        "keySignal": "\"The amount of assistance ... is ________ through\"",
+        "rule": "Cấu trúc câu bị động thì hiện tại đơn: S (vật) + is/are + V3/ed (+ trạng ngữ phương tiện \"through...\").",
+        "whyCorrect": "\"determined\" là quá khứ phân từ (V3/ed) ghép với \"is\" tạo thành thể bị động (\"được xác định\").",
+        "distractorBreakdown": {
+          "determines": "Động từ chia -s không thể đứng ngay sau động từ to-be \"is\".",
+          "determine": "Động từ nguyên mẫu không đứng ngay sau \"is\".",
+          "determination": "Danh từ (\"sự quyết tâm/xác định\") không hợp nghĩa sau \"is\" với chủ ngữ \"The amount of assistance\" và giới từ \"through\"."
+        }
+      },
+      "id": "ex_23"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Visitors ______ to show their passport or photo identification whenever they have to check-in a hotel.",
+      "options": [
+        "requests",
+        "are requested",
+        "to request",
+        "requesting"
+      ],
+      "correctAnswer": "are requested",
+      "explanation": {
+        "translation": "Du khách được yêu cầu xuất trình hộ chiếu hoặc giấy tờ tùy thân có ảnh bất cứ khi nào họ phải làm thủ tục nhận phòng khách sạn.",
+        "keySignal": "Visitors ______ to show ... whenever they have to check-in",
+        "rule": "Chủ ngữ số nhiều + bị động hiện tại đơn (are + V3/ed) + to V: được yêu cầu làm gì.",
+        "whyCorrect": "Chủ ngữ Visitors (số nhiều) là đối tượng tiếp nhận hành động yêu cầu (được yêu cầu xuất trình...) và mệnh đề chính đang thiếu động từ chia thì, nên dùng bị động hiện tại đơn are requested.",
+        "distractorBreakdown": {
+          "requests": "Sai cả thể (chủ động) và số (chia số ít không hợp với chủ ngữ số nhiều Visitors).",
+          "to request": "Động từ nguyên mẫu có to, không làm động từ chính chia thì cho câu.",
+          "requesting": "V-ing đứng một mình thiếu trợ động từ be, không làm động từ chính của câu."
+        }
+      },
+      "id": "ex_24"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "A special sale on stationery _______ on the Write Things Web site yesterday.",
+      "options": [
+        "was announced",
+        "announced",
+        "was announcing",
+        "to announce"
+      ],
+      "correctAnswer": "was announced",
+      "explanation": {
+        "translation": "Một đợt giảm giá đặc biệt cho văn phòng phẩm đã được thông báo trên trang web Write Things vào ngày hôm qua.",
+        "keySignal": "A special sale ... _______ ... yesterday",
+        "rule": "Quá khứ đơn bị động (was/were + V3/ed) với dấu hiệu yesterday và chủ ngữ vật số ít.",
+        "whyCorrect": "Chủ ngữ A special sale là danh từ số ít chỉ sự việc/chương trình (được thông báo -> bị động) và có trạng từ thời gian quá khứ yesterday, nên chọn was announced.",
+        "distractorBreakdown": {
+          "announced": "Thể chủ động; chủ ngữ A special sale là vật không thể tự thông báo.",
+          "was announcing": "Thể chủ động tiếp diễn, sai nghĩa với chủ ngữ vật A special sale.",
+          "to announce": "Động từ nguyên mẫu có to, không làm động từ chính chia thì cho câu."
+        }
+      },
+      "id": "ex_25"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Huyn is reviewing the training manual to see if updates _______.",
+      "options": [
+        "have need",
+        "needing",
+        "are needed",
+        "to be needed"
+      ],
+      "correctAnswer": "are needed",
+      "explanation": {
+        "translation": "Cô Huyn đang xem lại sổ tay đào tạo để kiểm tra xem các bản cập nhật có cần thiết hay không.",
+        "keySignal": "to see if updates _______",
+        "rule": "Mệnh đề danh ngữ sau if cần động từ chia thì; chủ ngữ vật số nhiều updates dùng bị động are needed.",
+        "whyCorrect": "Trong mệnh đề phụ sau if (liệu rằng), chủ ngữ số nhiều updates (các bản cập nhật) cần một động từ chính chia thì ở thể bị động, nên chọn are needed.",
+        "distractorBreakdown": {
+          "have need": "Sai cấu trúc; updates là vật nên không thể tự có nhu cầu (chủ động) mà phải là được cần đến.",
+          "needing": "V-ing đứng một mình thiếu trợ động từ, không thể làm động từ chính cho mệnh đề if updates _______.",
+          "to be needed": "Động từ nguyên mẫu có to, không chia thì cho mệnh đề phụ if."
+        }
+      },
+      "id": "ex_26"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Your order cannot _______ until we have received full payment.",
+      "options": [
+        "to process",
+        "be processed",
+        "being processed",
+        "has processed"
+      ],
+      "correctAnswer": "be processed",
+      "explanation": {
+        "translation": "Đơn hàng của bạn không thể được xử lý cho đến khi chúng tôi nhận được thanh toán đầy đủ.",
+        "keySignal": "Your order cannot _______",
+        "rule": "Bị động với động từ khuyết thiếu: modal verb (can/cannot/will/must...) + be + V3/ed.",
+        "whyCorrect": "Sau động từ khuyết thiếu cannot phải là động từ nguyên mẫu không to. Chủ ngữ Your order (đơn hàng) là vật chịu tác động nên dùng dạng bị động be processed.",
+        "distractorBreakdown": {
+          "to process": "Động từ nguyên mẫu có to không đi sau động từ khuyết thiếu cannot, đồng thời sai thể chủ động.",
+          "being processed": "Sau động từ khuyết thiếu cannot phải là động từ nguyên mẫu không to, không dùng V-ing.",
+          "has processed": "Động từ chia thì hiện tại hoàn thành không đứng sau cannot và sai thể bị động."
+        }
+      },
+      "id": "ex_27"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Written permission must _______ before using Thavor Corporation’s logo.",
+      "options": [
+        "to obtain",
+        "obtain",
+        "obtaining",
+        "be obtained"
+      ],
+      "correctAnswer": "be obtained",
+      "explanation": {
+        "translation": "Phải xin phép bằng văn bản trước khi sử dụng logo của Tập đoàn Thavor.",
+        "keySignal": "Written permission must _______ before using",
+        "rule": "Động từ khuyết thiếu bị động: S (vật) + modal (must/can/should/will) + be + V3/ed.",
+        "whyCorrect": "Chủ ngữ chỉ vật 'Written permission' không thể tự thực hiện hành động xin phép, cần chia bị động với động từ khuyết thiếu 'must': must be obtained.",
+        "distractorBreakdown": {
+          "to obtain": "Sai dạng động từ: sau động từ khuyết thiếu 'must' phải dùng động từ nguyên mẫu không 'to'.",
+          "obtain": "Sai thể: mang nghĩa chủ động, trong khi chủ ngữ 'Written permission' (sự cho phép bằng văn bản) phải được xin/cấp chứ không tự thực hiện hành động.",
+          "obtaining": "Sai dạng động từ: V-ing không đứng trực tiếp sau động từ khuyết thiếu 'must'."
+        }
+      },
+      "id": "ex_28"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The color of the new chairs was not ______ on the invoice",
+      "options": [
+        "specify",
+        "specified",
+        "specifying",
+        "specification"
+      ],
+      "correctAnswer": "specified",
+      "explanation": {
+        "translation": "Màu sắc của những chiếc ghế mới đã không được ghi rõ trên hóa đơn.",
+        "keySignal": "The color ... was not ______ on the invoice",
+        "rule": "Câu bị động thì quá khứ đơn với chủ ngữ chỉ vật: S + was/were (not) + V3/ed.",
+        "whyCorrect": "Chủ ngữ 'The color' chịu tác động của hành động 'ghi rõ/chỉ định', cần phân từ II 'specified' để tạo câu bị động 'was not specified'.",
+        "distractorBreakdown": {
+          "specify": "Động từ nguyên mẫu, không dùng sau 'was not' trong câu bị động.",
+          "specifying": "Dạng V-ing mang nghĩa chủ động, không hợp nghĩa với chủ ngữ chỉ vật 'The color of the new chairs'.",
+          "specification": "Danh từ (thông số kỹ thuật), không phù hợp ngữ nghĩa và cấu trúc với cụm 'on the invoice' bằng bị động 'was not specified'."
+        }
+      },
+      "id": "ex_29"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "At the office, you will be ______ for your personal ID card, which will include your name, photo, and ID number.",
+      "options": [
+        "photographed",
+        "photography",
+        "photographs",
+        "photograph"
+      ],
+      "correctAnswer": "photographed",
+      "explanation": {
+        "translation": "Tại văn phòng, bạn sẽ được chụp ảnh để làm thẻ ID cá nhân, thẻ này sẽ bao gồm tên, ảnh và mã số ID của bạn.",
+        "keySignal": "you will be ______ for your personal ID card",
+        "rule": "Câu bị động thì tương lai đơn: S + will be + V3/ed.",
+        "whyCorrect": "Chủ ngữ 'you' là đối tượng được chụp ảnh, cần phân từ II 'photographed' để hoàn thành dạng bị động 'will be photographed'.",
+        "distractorBreakdown": {
+          "photography": "Danh từ (nhiếp ảnh), không hợp cấu trúc sau 'will be' với chủ ngữ 'you'.",
+          "photographs": "Danh từ số nhiều hoặc động từ chia thì hiện tại đơn, sai cấu trúc sau 'will be'.",
+          "photograph": "Động từ nguyên mẫu hoặc danh từ đếm được số ít, không dùng sau 'will be' trong câu bị động."
+        }
+      },
+      "id": "ex_30"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The motorway _______ in 1986.",
+      "options": [
+        "finished",
+        "has finished",
+        "finishes",
+        "was finished"
+      ],
+      "correctAnswer": "was finished",
+      "explanation": {
+        "translation": "Tuyến đường cao tốc đã được hoàn thành vào năm 1986.",
+        "keySignal": "The motorway; in 1986",
+        "rule": "Chủ ngữ chỉ vật không tự thực hiện hành động + mốc thời gian quá khứ xác định ('in + năm') -> chia Bị động Quá khứ đơn (was/were + V3/ed).",
+        "whyCorrect": "'The motorway' là chủ ngữ bị tác động và 'in 1986' là mốc quá khứ xác định nên bắt buộc dùng bị động quá khứ đơn 'was finished'.",
+        "distractorBreakdown": {
+          "finished": "Sai thể chủ động vì chủ ngữ 'The motorway' (đường cao tốc) là vật, không thể tự hoàn thành chính nó.",
+          "has finished": "Sai cả thể (chủ động) lẫn thì (hiện tại hoàn thành không đi với mốc quá khứ xác định 'in 1986').",
+          "finishes": "Sai cả thể chủ động và thì hiện tại đơn so với mốc năm quá khứ 'in 1986'."
+        }
+      },
+      "id": "ex_31"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Last month, Fred Garland _______ to the city council to replace a member who stepped down",
+      "options": [
+        "is electing",
+        "was elected",
+        "elects",
+        "elected"
+      ],
+      "correctAnswer": "was elected",
+      "explanation": {
+        "translation": "Tháng trước, Fred Garland đã được bầu vào hội đồng thành phố để thay thế một thành viên vừa từ chức.",
+        "keySignal": "Last month, Fred Garland _______ to the city council",
+        "rule": "Có mốc thời gian quá khứ xác định (Last month) và không có tân ngữ trực tiếp sau động từ -> chia quá khứ đơn bị động (was/were + V3/ed).",
+        "whyCorrect": "'Last month' xác định thì quá khứ đơn, và sau chỗ trống là cụm giới từ 'to the city council' (không có tân ngữ) nên phải dùng bị động 'was elected'.",
+        "distractorBreakdown": {
+          "is electing": "Sai cả thì (hiện tại tiếp diễn trái với 'Last month') và sai thể (chủ động trong khi không có tân ngữ).",
+          "elects": "Thì hiện tại đơn chủ động, sai mốc thời gian 'Last month' và thiếu tân ngữ.",
+          "elected": "Thể chủ động quá khứ đơn, thiếu tân ngữ phía sau (Fred Garland được bầu, chứ không tự bầu ai)."
+        }
+      },
+      "id": "ex_32"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Seasonal sporting equipment and used items _______ in the apartment complex’s basement.",
+      "options": [
+        "can be stored",
+        "should store",
+        "are storing",
+        "stored"
+      ],
+      "correctAnswer": "can be stored",
+      "explanation": {
+        "translation": "Các thiết bị thể thao theo mùa và đồ dùng đã qua sử dụng có thể được cất giữ dưới tầng hầm của khu căn hộ.",
+        "keySignal": "equipment and used items _______ in the ... basement",
+        "rule": "Chủ ngữ chỉ vật + chỗ trống không có tân ngữ trực tiếp phía sau (chỉ có cụm giới từ chỉ nơi chốn) -> chia thể bị động (modal + be + V3/ed).",
+        "whyCorrect": "Chủ ngữ là đồ vật ('equipment and used items') và phía sau không có tân ngữ, nên bắt buộc chia bị động 'can be stored'.",
+        "distractorBreakdown": {
+          "should store": "Thể chủ động, sai ngữ nghĩa vì chủ ngữ là đồ vật ('equipment and items') không thể tự thực hiện hành động cất giữ và phía sau không có tân ngữ.",
+          "are storing": "Hiện tại tiếp diễn thể chủ động, sai tương tự vì thiếu tân ngữ và chủ ngữ là vật.",
+          "stored": "Quá khứ đơn thể chủ động, không phù hợp về nghĩa vì thiết bị phải 'được cất giữ'."
+        }
+      },
+      "id": "ex_33"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "As of today, special bins for the disposal of used batteries _______ in front of all of the city’s public libraries.",
+      "options": [
+        "have been placed",
+        "placed",
+        "will place",
+        "is being placed"
+      ],
+      "correctAnswer": "have been placed",
+      "explanation": {
+        "translation": "Tính đến hôm nay, các thùng chứa đặc biệt để bỏ pin đã qua sử dụng đã được đặt trước tất cả các thư viện công cộng của thành phố.",
+        "keySignal": "As of today, special bins ... _______ in front of",
+        "rule": "Chủ ngữ số nhiều chỉ vật + không có tân ngữ phía sau chỗ trống -> chọn động từ chia số nhiều ở thể bị động (have been placed). Cụm \"As of today\" (tính đến hôm nay) thường đi với hiện tại hoàn thành.",
+        "whyCorrect": "Chủ ngữ chính là special bins (số nhiều) và sau chỗ trống là cụm giới từ \"in front of...\" (không có tân ngữ), nên động từ phải chia số nhiều ở thể bị động: have been placed.",
+        "distractorBreakdown": {
+          "placed": "Chia ở dạng chủ động quá khứ đơn, thiếu tân ngữ đi kèm nên sai cấu trúc.",
+          "will place": "Chia ở dạng chủ động tương lai đơn, sai vì chủ ngữ special bins là vật chịu tác động (được đặt).",
+          "is being placed": "Động từ số ít (is), không hòa hợp với chủ ngữ số nhiều special bins."
+        }
+      },
+      "id": "ex_34"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The statue that was unveiled in a ceremony yesterday _______ by an ancient Roman sculpture",
+      "options": [
+        "inspired",
+        "to be inspired",
+        "was inspired",
+        "inspiring"
+      ],
+      "correctAnswer": "was inspired",
+      "explanation": {
+        "translation": "Bức tượng được khánh thành trong một buổi lễ hôm qua được lấy cảm hứng từ một tác phẩm điêu khắc La Mã cổ đại.",
+        "keySignal": "The statue (that was unveiled ... yesterday) _______ by an ancient Roman sculpture",
+        "rule": "Câu cần động từ chính chia thì cho chủ ngữ số ít The statue. Có dấu hiệu \"yesterday\" (quá khứ) và \"by + tác nhân\" (bị động) -> dùng quá khứ đơn bị động (was/were + V3/ed).",
+        "whyCorrect": "Mệnh đề \"that was unveiled...\" chỉ là mệnh đề quan hệ bổ nghĩa cho The statue. Câu đang thiếu động từ chính cho The statue, lại có yesterday và by nên chọn was inspired.",
+        "distractorBreakdown": {
+          "inspired": "Dạng chủ động quá khứ đơn, sai vì phía sau có cụm \"by an ancient Roman sculpture\" chỉ tác nhân bị động.",
+          "to be inspired": "Động từ nguyên mẫu có to, không thể làm động từ chính chia thì cho chủ ngữ The statue.",
+          "inspiring": "Hiện tại phân từ, không phải động từ chính chia thì cho câu."
+        }
+      },
+      "id": "ex_35"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Next time that we buy furniture, I propose selecting chairs and desks that can _______ to a variety of heights.",
+      "options": [
+        "raising",
+        "raise",
+        "be raised",
+        "being raised"
+      ],
+      "correctAnswer": "be raised",
+      "explanation": {
+        "translation": "Lần tới khi chúng ta mua nội thất, tôi đề xuất chọn những chiếc ghế và bàn có thể được nâng lên ở nhiều độ cao khác nhau.",
+        "keySignal": "chairs and desks that can _______ to a variety of heights",
+        "rule": "Sau động từ khuyết thiếu (can, may, will, should...) luôn là V nguyên mẫu. Chủ ngữ là vật chịu tác động nên dùng bị động: modal + be + V3/ed.",
+        "whyCorrect": "Sau can cần động từ nguyên mẫu, đồng thời đại từ quan hệ that thay cho chairs and desks (vật) và không có tân ngữ phía sau nên dùng bị động: be raised.",
+        "distractorBreakdown": {
+          "raising": "Dạng V-ing không đi trực tiếp sau động từ khuyết thiếu can.",
+          "raise": "Dạng nguyên mẫu chủ động, sai vì chairs and desks không thể tự nâng lên mà phải được điều chỉnh nâng lên.",
+          "being raised": "Dạng V-ing bị động, sai cấu trúc vì sau can phải là động từ nguyên mẫu không to."
+        }
+      },
+      "id": "ex_36"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Allen easily _______ the red suitcase as hers when airport security officers showed it to her.",
+      "options": [
+        "identified",
+        "is identified",
+        "have been identified",
+        "was identified"
+      ],
+      "correctAnswer": "identified",
+      "explanation": {
+        "translation": "Cô Allen dễ dàng nhận ra chiếc vali màu đỏ là của mình khi các nhân viên an ninh sân bay đưa nó cho cô xem.",
+        "keySignal": "Ms. Allen easily _______ the red suitcase ... when ... officers showed it",
+        "rule": "Phía sau chỗ trống có tân ngữ trực tiếp (the red suitcase) -> dùng thể chủ động. Có mệnh đề thời gian quá khứ (when ... showed) -> chia quá khứ đơn chủ động.",
+        "whyCorrect": "Chủ ngữ Ms. Allen thực hiện hành động nhận ra tân ngữ \"the red suitcase\" trong quá khứ (cùng lúc với \"showed\"), nên chọn động từ chủ động quá khứ đơn: identified.",
+        "distractorBreakdown": {
+          "is identified": "Bị động hiện tại đơn, sai cả thể (vì có tân ngữ the red suitcase) và sai thì (lệch với showed ở quá khứ).",
+          "have been identified": "Bị động hiện tại hoàn thành số nhiều, không hòa hợp chủ ngữ số ít Ms. Allen và sai thể.",
+          "was identified": "Bị động quá khứ đơn, sai vì Ms. Allen là người thực hiện hành động nhận diện chiếc vali (có tân ngữ phía sau)."
+        }
+      },
+      "id": "ex_37"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "In business terms, a company’s furniture, equipment, and real estate properties _______ to as fixed assets.",
+      "options": [
+        "refer",
+        "referred",
+        "are referred",
+        "have referred"
+      ],
+      "correctAnswer": "are referred",
+      "explanation": {
+        "translation": "Theo thuật ngữ kinh doanh, nội thất, thiết bị và bất động sản của một công ty được gọi là tài sản cố định.",
+        "keySignal": "furniture, equipment, and real estate properties _______ to as fixed assets",
+        "rule": "Cụm cố định: refer to A as B (gọi A là B) -> dạng bị động là: A be referred to as B (A được gọi là B). Chủ ngữ nhiều thành phần nối bằng \"and\" chia động từ số nhiều.",
+        "whyCorrect": "Chủ ngữ gồm nhiều danh từ nối bằng \"and\" (số nhiều) và cấu trúc bị động của cụm \"refer to ... as ...\" là \"be referred to as ...\", lại nêu định nghĩa chung nên chia hiện tại đơn bị động: are referred.",
+        "distractorBreakdown": {
+          "refer": "Thì hiện tại đơn chủ động; các tài sản này không tự \"gọi\" mà \"được gọi là\" tài sản cố định.",
+          "referred": "Thì quá khứ đơn chủ động, sai thể bị động và không phù hợp khi nêu định nghĩa chung trong kinh doanh.",
+          "have referred": "Thì hiện tại hoàn thành chủ động, sai cả thể bị động lẫn cấu trúc định nghĩa."
+        }
+      },
+      "id": "ex_38"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The annual report revealed that Green Hands’s projects are _______ largely by banks and other institutions.",
+      "options": [
+        "funding",
+        "funded",
+        "fund",
+        "funds"
+      ],
+      "correctAnswer": "funded",
+      "explanation": {
+        "translation": "Báo cáo thường niên tiết lộ rằng các dự án của Green Hands phần lớn được tài trợ bởi các ngân hàng và các tổ chức khác.",
+        "keySignal": "are _______ largely by banks",
+        "rule": "Câu bị động thì hiện tại đơn: am/is/are + V3/ed (+ by + tác nhân).",
+        "whyCorrect": "Sau 'are' và trước 'by banks' (tác nhân bị động) cần quá khứ phân từ V3/ed để tạo thể bị động -> 'funded'.",
+        "distractorBreakdown": {
+          "funding": "Dạng chủ động (are funding), sai vì có 'by banks' và không có tân ngữ phía sau.",
+          "fund": "Động từ nguyên mẫu không đứng trực tiếp sau 'are'.",
+          "funds": "Động từ chia số ít không thể kết hợp sau trợ động từ 'are'."
+        }
+      },
+      "id": "ex_39"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Henry Davidson, from the quality assurance department, _______ Best Team Leader by his superiors and coworkers twice over the past year.",
+      "options": [
+        "is voting",
+        "have been voting",
+        "has been voted",
+        "had voted"
+      ],
+      "correctAnswer": "has been voted",
+      "explanation": {
+        "translation": "Henry Davidson, thuộc bộ phận đảm bảo chất lượng, đã được cấp trên và đồng nghiệp bình chọn là Trưởng nhóm Xuất sắc nhất hai lần trong suốt năm qua.",
+        "keySignal": "Henry Davidson ... by his superiors ... twice over the past year",
+        "rule": "'by + tác nhân' dùng thể bị động; 'over the past year' + số lần ('twice') dùng thì hiện tại hoàn thành; chủ ngữ số ít dùng 'has been + V3/ed'.",
+        "whyCorrect": "Chủ ngữ 'Henry Davidson' là số ít, có 'by his superiors' (bị động) và 'twice over the past year' (hiện tại hoàn thành) -> chọn 'has been voted'.",
+        "distractorBreakdown": {
+          "is voting": "Thể chủ động và sai thì so với 'by his superiors' và 'twice over the past year'.",
+          "have been voting": "Sai hòa hợp chủ-vị ('Henry Davidson' số ít không đi với 'have') và sai thể chủ động.",
+          "had voted": "Sai thì (không có mốc quá khứ đối chiếu) và sai thể chủ động."
+        }
+      },
+      "id": "ex_40"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Sookie Choi’s latest children’s book is being _______ by Chung-He Park.",
+      "options": [
+        "illustrating",
+        "illustrated",
+        "illustration",
+        "illustrates"
+      ],
+      "correctAnswer": "illustrated",
+      "explanation": {
+        "translation": "Cuốn sách thiếu nhi mới nhất của Sookie Choi đang được minh họa bởi Chung-He Park.",
+        "keySignal": "is being _______ by Chung-He Park",
+        "rule": "is/am/are + being + V3/ed (Câu bị động thì hiện tại tiếp diễn)",
+        "whyCorrect": "Cụm 'is being _______ by...' là dấu hiệu điển hình của thì hiện tại tiếp diễn ở thể bị động (chủ ngữ 'book' là vật chịu tác động). Cần điền quá khứ phân từ (V3/ed) là 'illustrated' (được minh họa).",
+        "distractorBreakdown": {
+          "illustrating": "Nếu chọn V-ing ('is being illustrating') sẽ tạo thành cấu trúc tiếp diễn kép sai ngữ pháp và sai nghĩa bị động với 'by Chung-He Park'.",
+          "illustration": "Danh từ (hình minh họa), không đi trong cấu trúc bị động tiếp diễn 'is being + V3/ed'.",
+          "illustrates": "Động từ chia thì hiện tại đơn, không đứng sau 'is being'."
+        }
+      },
+      "id": "ex_41"
     }
   ]
 }

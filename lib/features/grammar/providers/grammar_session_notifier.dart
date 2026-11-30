@@ -42,6 +42,7 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
     state = GrammarSessionState(
       unit: unit,
       exercises: unit.exercises,
+      exerciseUnitIds: List.filled(unit.exercises.length, unit.unitId),
       currentIndex: 0,
       startTime: DateTime.now(),
       questionStartTime: DateTime.now(),
@@ -52,12 +53,35 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
   void startGhostSession(
     List<GrammarExercise> ghostExercises, {
     GrammarUnit? unit,
+    List<String>? unitIds,
   }) {
+    final resolvedUnitIds =
+        unitIds ??
+        (unit != null
+            ? List.filled(ghostExercises.length, unit.unitId)
+            : const <String>[]);
     state = GrammarSessionState(
       unit: unit,
       exercises: ghostExercises,
+      exerciseUnitIds: resolvedUnitIds,
       currentIndex: 0,
       isGhostChallenge: true,
+      startTime: DateTime.now(),
+      questionStartTime: DateTime.now(),
+    );
+  }
+
+  /// Start cross-unit review session for Ghost or FSRS Due questions
+  void startCrossUnitSession(
+    List<({String unitId, GrammarExercise exercise})> items, {
+    required bool isGhostChallenge,
+  }) {
+    state = GrammarSessionState(
+      unit: null,
+      exercises: items.map((e) => e.exercise).toList(),
+      exerciseUnitIds: items.map((e) => e.unitId).toList(),
+      currentIndex: 0,
+      isGhostChallenge: isGhostChallenge,
       startTime: DateTime.now(),
       questionStartTime: DateTime.now(),
     );
@@ -101,9 +125,20 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
       updatedGhostQueue.add(current);
     }
 
-    // Schedule review via FSRS
-    final unitId = state.unit?.unitId ?? GrammarConstants.globalReviewUnitId;
-    await _applyFsrsUpdate(unitId, current.id, isRight, answer);
+    // Schedule review via FSRS (resolve exact source unitId even in cross-unit sessions)
+    final unitId =
+        state.unit?.unitId ??
+        (state.currentIndex < state.exerciseUnitIds.length
+            ? state.exerciseUnitIds[state.currentIndex]
+            : null) ??
+        GrammarConstants.globalReviewUnitId;
+    await _applyFsrsUpdate(
+      unitId,
+      current.id,
+      isRight,
+      answer,
+      isRemediation: state.isGhostChallenge && state.unit != null,
+    );
 
     state = state.copyWith(
       userAnswers: updatedAnswers,
@@ -137,9 +172,21 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
   void startGhostChallenge() {
     if (state.ghostChallengeQueue.isEmpty) return;
 
+    final queueUnitIds = <String>[];
+    for (final q in state.ghostChallengeQueue) {
+      final idx = state.exercises.indexOf(q);
+      final uid =
+          state.unit?.unitId ??
+          (idx >= 0 && idx < state.exerciseUnitIds.length
+              ? state.exerciseUnitIds[idx]
+              : GrammarConstants.globalReviewUnitId);
+      queueUnitIds.add(uid);
+    }
+
     state = GrammarSessionState(
       unit: state.unit,
       exercises: List.from(state.ghostChallengeQueue),
+      exerciseUnitIds: queueUnitIds,
       currentIndex: 0,
       isGhostChallenge: true,
       startTime: DateTime.now(),
@@ -152,7 +199,7 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
     if (state.unit != null) {
       startUnitSession(state.unit!);
     } else if (state.exercises.isNotEmpty) {
-      startGhostSession(state.exercises);
+      startGhostSession(state.exercises, unitIds: state.exerciseUnitIds);
     }
   }
 
@@ -160,8 +207,9 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
     String unitId,
     String exerciseId,
     bool isCorrect,
-    String userAnswer,
-  ) async {
+    String userAnswer, {
+    bool isRemediation = false,
+  }) async {
     final now = DateTime.now().toUtc();
     final existing =
         _repository.getProgress(unitId, exerciseId) ??
@@ -170,6 +218,21 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
           exerciseId: exerciseId,
           updatedAt: now,
         );
+
+    if (isRemediation) {
+      // End-of-session remediation clears active Ghost flag when answered right,
+      // scheduling a 24h verification review without artificially inflating stability.
+      final updated = existing.copyWith(
+        due: isCorrect ? now.add(const Duration(hours: 24)) : now,
+        lastStudied: now,
+        isGhost: !isCorrect,
+        isCompleted: true,
+        lastUserAnswer: userAnswer,
+        updatedAt: now,
+      );
+      await _repository.saveProgress(updated);
+      return;
+    }
 
     final rating = isCorrect ? ReviewRating.good : ReviewRating.again;
 

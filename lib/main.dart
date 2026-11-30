@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:cupertino_ui/cupertino_ui.dart'
     show GlobalCupertinoLocalizations;
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart'
     show GlobalWidgetsLocalizations;
 import 'package:material_ui/material_ui.dart' as m;
@@ -360,16 +361,25 @@ class FlankiApp extends ConsumerWidget {
                     builder: (context) {
                       final isDark =
                           Theme.of(context).brightness == Brightness.dark;
-                      return m.Theme(
-                        data: m.ThemeData(
-                          extensions: [
-                            isDark
-                                ? AppColorsExtension.dark
-                                : AppColorsExtension.light,
-                          ],
-                        ),
-                        child: AppLifecycleManager(
-                          child: child ?? const SizedBox.shrink(),
+                      return AnnotatedRegion<SystemUiOverlayStyle>(
+                        value:
+                            (isDark
+                                    ? SystemUiOverlayStyle.light
+                                    : SystemUiOverlayStyle.dark)
+                                .copyWith(
+                                  statusBarColor: AppColors.transparent,
+                                ),
+                        child: m.Theme(
+                          data: m.ThemeData(
+                            extensions: [
+                              isDark
+                                  ? AppColorsExtension.dark
+                                  : AppColorsExtension.light,
+                            ],
+                          ),
+                          child: AppLifecycleManager(
+                            child: child ?? const SizedBox.shrink(),
+                          ),
                         ),
                       );
                     },

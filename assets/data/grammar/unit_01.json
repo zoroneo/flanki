@@ -1,375 +1,1776 @@
 {
-  "unitId": "unit-01-present-simple-vs-continuous",
-  "title": "Unit 01: Present Simple vs. Present Continuous (Hiện tại đơn vs. Hiện tại tiếp diễn)",
+  "unitId": "unit-01-tenses",
+  "title": "Unit 01: Thì trong tiếng Anh (Tenses)",
   "category": "tenses",
   "level": 1,
-  "coreConcept": "Tư duy cốt lõi của người bản xứ khi lựa chọn giữa <b>Hiện tại đơn</b> và <b>Hiện tại tiếp diễn</b> không nằm ở các mẹo máy móc, mà nằm ở <b>góc nhìn về tính bền vững và sự trọn vẹn của hành động</b>:<br/><br/>1. <b>Hiện tại đơn</b> (<b>Fact / Permanent / Routine</b> &mdash; Trạng thái tĩnh, bền vững, quy luật):<br/>- Người bản xứ nhìn sự việc như một <b>chân lý hiển nhiên</b>, đặc tính cố định hoặc thói quen lặp đi lặp lại vô hạn định.<br/>- Hành động <b>KHÔNG</b> bị giới hạn bởi khung thời gian cụ thể ngay lúc nói.<br/>- <i>Ví dụ:</i> '<i>I live in Hanoi</i>' &rarr; ngầm định nơi cư trú lâu dài/vĩnh viễn (<i>permanent state</i>).<br/><br/>2. <b>Hiện tại tiếp diễn</b> (<b>Temporary / In-progress / Trend</b> &mdash; Trạng thái động, tạm thời, đang dang dở):<br/>- Người bản xứ nhìn hành động như một tiến trình đang xảy ra ở lưng chừng (chưa hoàn tất), mang tính <b>chuyển tiếp</b>, <b>tạm thời</b> hoặc <b>xu hướng biến thiên</b>.<br/>- <i>Ví dụ:</i> '<i>I am living in Hanoi for a few months</i>' &rarr; chỉ sự cư trú ngắn hạn, tạm thời (<i>temporary situation</i>), bản chất người đó sống ở nơi khác.<br/><br/>3. <b>Sự đối lập bản chất:</b><br/>- <b>Present Simple:</b> Xem xét toàn bộ vòng đời của hành động như một sự thật khách quan (<i>Tổng quát &mdash; General</i>).<br/>- <b>Present Continuous:</b> Phóng to vào ngay tâm điểm của hành động đang diễn tiến, nhấn mạnh tính tạm thời hoặc thay đổi (<i>Cụ thể & Động &mdash; Dynamic</i>).",
-  "formulas": {
-    "presentSimple": "<b>Khẳng định:</b> <code>S + V(s/es)</code><br/><b>Phủ định:</b> <code>S + do/does + not + V_bare</code><br/><b>Nghi vấn:</b> <code>(Wh-) + do/does + S + V_bare?</code><br/><i>(Đối với Be: <code>S + am/is/are + Complement</code>)</i>",
-    "presentContinuous": "<b>Khẳng định:</b> <code>S + am/is/are + V-ing</code><br/><b>Phủ định:</b> <code>S + am/is/are + not + V-ing</code><br/><b>Nghi vấn:</b> <code>(Wh-) + am/is/are + S + V-ing?</code>"
+  "kind": "lesson",
+  "coreConcept": "<b>1. Nhóm thì Hiện tại (Present)</b><br/>- <b>Hiện tại đơn:</b> Diễn tả sự thật hiển nhiên, thói quen (<i>always, usually, often, sometimes, seldom, rarely, never...</i>) hoặc hành động tương lai trong mệnh đề thời gian.<br/>- <b>Hiện tại tiếp diễn:</b> Việc <i>đang xảy ra</i> hoặc kế hoạch sắp xếp trước (<i>now, right now, at the moment, at present, gradually</i>).<br/>- <b>Hiện tại hoàn thành:</b> Việc xảy ra trong quá khứ (không rõ thời điểm) kéo dài hoặc còn kết quả ở hiện tại (<i>since, for, just, yet, already, recently/lately, so far/up to now, before/ever/never, in/for/during/over + the past/last + khoảng thời gian, số lần</i>).<br/>- <b>Hiện tại hoàn thành tiếp diễn:</b> Nhấn mạnh tính liên tục từ quá khứ qua hiện tại hướng tới tương lai (<i>+ for + khoảng thời gian</i>).<br/><br/><b>2. Nhóm thì Quá khứ (Past)</b><br/>- <b>Quá khứ đơn:</b> Đã xảy ra và chấm dứt hoàn toàn tại mốc xác định (<i>yesterday, ago, last..., in + năm quá khứ</i>).<br/>- <b>Quá khứ tiếp diễn:</b> Đang xảy ra tại giờ cụ thể (<i>at + giờ</i> quá khứ), 2 việc song song (<i>While</i>), hoặc việc đang diễn ra (<i>While + QKTD</i>) bị việc khác xen vào (<i>When + QKĐ</i>).<br/>- <b>Quá khứ hoàn thành:</b> Việc xảy ra <i>trước</i> một việc khác trong quá khứ (<i>By the time / Before / When + QKĐ, QKHT</i>). Thêm <code>for + khoảng thời gian</code> → dùng <b>Quá khứ hoàn thành tiếp diễn</b>.<br/><br/><b>3. Nhóm thì Tương lai (Future)</b><br/>- <b>Tương lai đơn:</b> Việc sẽ xảy ra trong tương lai (<i>in + thời gian, tomorrow, next...</i>).<br/>- <b>Tương lai tiếp diễn:</b> Đang xảy ra tại thời điểm cụ thể (<i>at + giờ / at this time + tương lai</i>).<br/>- <b>Tương lai hoàn thành:</b> Xảy ra <i>trước</i> một việc khác trong tương lai (<i>By the time / Before + HTĐ, TLHT</i>). Thêm <code>for + khoảng thời gian</code> → dùng <b>Tương lai hoàn thành tiếp diễn</b>.<br/><br/><b>4. Quy tắc thực chiến Ms. Thanh</b><br/>- <b>Quy tắc chữ \"khi\":</b> Vế sau liên từ thời gian (<code>when</code>, <code>while</code>, <code>as soon as</code>, <code>before</code>, <code>after</code>, <code>until</code>, <code>by the time</code>) ở tương lai <b>không</b> dùng <code>will</code> mà phải chia <b>Hiện tại đơn</b>.<br/>- <b>Động từ trạng thái:</b> Các từ như <code>be, like, know, own, understand</code> không chia thì tiếp diễn.",
+  "contrastMatrix": {
+    "left": {
+      "example": "She watched TV yesterday.",
+      "meaning": "Cô ấy đã xem TV hôm qua (hành động đã kết thúc, có mốc thời gian xác định rõ).",
+      "nature": "Hành động đã xảy ra và chấm dứt hoàn toàn tại thời điểm xác định rõ trong quá khứ (yesterday, ago, last..., in + năm quá khứ).",
+      "subtitle": "S + V2/ed | S + was / were",
+      "title": "Quá khứ đơn (Past Simple)"
+    },
+    "right": {
+      "example": "We have expanded our market over the last five years.",
+      "meaning": "Chúng tôi đã mở rộng thị trường trong 5 năm qua (tính từ quá khứ đến hiện tại).",
+      "nature": "Hành động xảy ra trong quá khứ (không rõ mốc thời điểm), kéo dài đến hiện tại hoặc để lại kết quả ở hiện tại (since, for, so far, over the last/past + thời gian).",
+      "subtitle": "S + have / has + V3/ed",
+      "title": "Hiện tại hoàn thành (Present Perfect)"
+    }
   },
-  "stativeVerbsGuide": "<b>STATIVE VERBS</b> (Động từ chỉ trạng thái) là nhóm động từ mô tả cảm xúc, nhận thức, giác quan, quyền sở hữu hoặc mối quan hệ tĩnh &mdash; <b>KHÔNG MIÊU TẢ HÀNH ĐỘNG VẬT LÝ CÓ THỂ BẬT/TẮT</b>.<br/><br/><b>Quy tắc bất biến:</b> Khi biểu đạt <b>TRẠNG THÁI TĨNH</b>, động từ <b>KHÔNG bao giờ được chia ở các thì tiếp diễn</b> (không có dạng V-ing). Tuy nhiên, một số động từ lưỡng tính (Dual Verbs) có thể dùng ở cả hai thì nhưng <b>nghĩa hoàn toàn thay đổi</b>:<br/><br/><b>1. THINK:</b><br/>• <b>Stative (Đơn):</b> '<i>I think that product is overpriced.</i>' &rarr; Quan điểm, ý kiến cá nhân (= believe/in my opinion). Không chia tiếp diễn.<br/>• <b>Dynamic (Tiếp diễn):</b> '<i>I am thinking about quitting my job.</i>' &rarr; Não bộ đang cân nhắc, suy tính một phương án (= considering/deliberating).<br/><br/><b>2. HAVE:</b><br/>• <b>Stative (Đơn):</b> '<i>Mr. Robert has three apartments in District 1.</i>' &rarr; Sở hữu quyền tài sản (= possess/own). <b>Tuyệt đối không dùng 'is having'.</b><br/>• <b>Dynamic (Tiếp diễn):</b> '<i>The CEO is having lunch with clients.</i>' &rarr; Biểu đạt trải nghiệm, ăn uống, hành vi cụ thể (= eating, experiencing).<br/><br/><b>3. SEE:</b><br/>• <b>Stative (Đơn):</b> '<i>I see what you mean.</i>' &rarr; Nhận thức/thấu hiểu (= understand) hoặc năng lực thị giác tự nhiên.<br/>• <b>Dynamic (Tiếp diễn):</b> '<i>The doctor is seeing a patient right now.</i>' &rarr; Gặp gỡ theo lịch hẹn (= meeting) hoặc hẹn hò (= dating).<br/><br/><b>4. TASTE & SMELL:</b><br/>• <b>Stative (Đơn):</b> '<i>The soup tastes delicious.</i>' &rarr; Đặc tính của vật toát ra (Chủ ngữ là vật: mang vị/mùi thế nào).<br/>• <b>Dynamic (Tiếp diễn):</b> '<i>The chef is tasting the sauce.</i>' &rarr; Thao tác nếm/ngửi có chủ đích của con người.<br/><br/><b>5. LOOK & FEEL:</b><br/>• '<i>You look / are looking great today</i>' (Cả hai đều được chấp nhận khi nhận xét ngoại hình tạm thời).<br/>• '<i>He looks like his father</i>' (Đặc điểm cố định &rarr; <b>bắt buộc dùng thì đơn</b>).<br/>• '<i>I feel tired</i>' (Trạng thái cảm giác) vs. '<i>The doctor is feeling the pulse</i>' (Hành động sờ/khám vật lý).",
+  "formulas": {
+    "presentSimpleForm": "<code>S + V0 / V(s/es)</code> hoặc <code>S + am / is / are</code>",
+    "presentSimpleFutureTimeClause": "<code>[As soon as / Before / After / When / While / Until] + S + V(Hiện tại đơn), S + will + V0</code>",
+    "presentContinuousForm": "<code>S + am / is / are + V-ing</code>",
+    "presentPerfectForm": "<code>S + have / has + V3/ed</code>",
+    "presentPerfectSince": "<code>S + have/has + V3/ed + since + mốc thời gian / S + V2/ed (Quá khứ đơn)</code>",
+    "presentPerfectContinuousForm": "<code>S + have / has + been + V-ing</code>",
+    "pastSimpleForm": "<code>S + V2/ed</code> hoặc <code>S + was / were</code>",
+    "pastContinuousForm": "<code>S + was / were + V-ing</code>",
+    "pastContinuousInterruption": "<code>When + S + V2/ed</code> (hành động xen vào) | <code>While + S + was/were + V-ing</code> (hành động đang xảy ra)",
+    "pastPerfectForm": "<code>S + had + V3/ed</code>",
+    "pastPerfectByTheTime": "<code>By the time (= Before / When) + S + V2/ed (Quá khứ đơn), S + had + V3/ed</code>",
+    "pastPerfectContinuousForm": "<code>S + had + been + V-ing</code>",
+    "futureSimpleForm": "<code>S + will + V0</code>",
+    "futureContinuousForm": "<code>S + will + be + V-ing</code>",
+    "futurePerfectForm": "<code>S + will + have + V3/ed</code>",
+    "futurePerfectByTheTime": "<code>By the time (= Before / When) + S + V0/V(s/es) (Hiện tại đơn), S + will + have + V3/ed</code>",
+    "futurePerfectContinuousForm": "<code>S + will + have + been + V-ing</code>"
+  },
   "commonTraps": [
     {
-      "trap": "Bẫy 1: 'Always' kết hợp Hiện tại tiếp diễn để <b>phàn nàn / bực mình</b>",
-      "exampleWrong": "My roommate <u>always forgets</u> to lock the front door, which drives me crazy every single night.",
-      "exampleRight": "My roommate <u>is always forgetting</u> to lock the front door, which drives me crazy every single night.",
-      "note": "Thông thường <code>always</code> là dấu hiệu của Hiện tại đơn (thói quen). Tuy nhiên, trong đề thi nâng cao, khi người nói muốn bày tỏ <b>sự khó chịu, bực tức</b> trước hành động tiêu cực lặp đi lặp lại quá mức chấp nhận, công thức bắt buộc là: <code>S + be + always/constantly/forever + V-ing</code>."
+      "trap": "Dùng will sau liên từ thời gian (as soon as, when, before, after, while, until, by the time)",
+      "exampleWrong": "By the time she <u>will get</u> back next month, he will have worked here.",
+      "exampleRight": "By the time she <u>gets</u> back next month, he will have worked here.",
+      "note": "Vế sau các liên từ thời gian chứa nghĩa \"khi\" (when, while, as soon as, before, after, until, by the time) dù diễn tả tương lai vẫn không được dùng will mà phải chia Hiện tại đơn."
     },
     {
-      "trap": "Bẫy 2: Chia tiếp diễn cho <b>Stative Verbs</b> thể hiện sở hữu hoặc nhận thức",
-      "exampleWrong": "Our corporate legal team <u>is understanding</u> the new international trade compliance regulations completely.",
-      "exampleRight": "Our corporate legal team <u>understands</u> the new international trade compliance regulations completely.",
-      "note": "Các động từ như <code>understand, know, believe, belong to, own, possess, need, realize, recognize</code> chỉ trạng thái tri thức/sở hữu cố định. Đề thi thường chèn trạng từ chỉ thời gian như <code>currently</code> hoặc <code>at the moment</code> để đánh lừa thí sinh chia thì tiếp diễn. Dù có <code>currently</code>, nếu là động từ chỉ nhận thức thì vẫn <b>BẮT BUỘC dùng Hiện tại đơn</b>."
+      "trap": "Chia Quá khứ đơn với cụm in/for/during/over + the past/last + khoảng thời gian",
+      "exampleWrong": "We <u>expanded</u> our market <u>over the last five years</u>.",
+      "exampleRight": "We <u>have expanded</u> our market <u>over the last five years</u>.",
+      "note": "Cụm in/for/during/over + the past/last + khoảng thời gian diễn tả quãng thời gian kéo dài tới hiện tại, bắt buộc chia Hiện tại hoàn thành, không chia Quá khứ đơn."
     },
     {
-      "trap": "Bẫy 3: <b>Lịch trình cố định</b> mang ý nghĩa tương lai nhưng phải chia Hiện tại đơn",
-      "exampleWrong": "The express train to Tokyo <u>will leave</u> at 8:15 AM tomorrow according to the published schedule.",
-      "exampleRight": "The express train to Tokyo <u>leaves</u> at 8:15 AM tomorrow according to the published schedule.",
-      "note": "Khi nói về thời gian biểu, lịch trình tàu xe, máy bay, lịch chiếu phim, hoặc chương trình hội nghị đã ấn định cố định (<i>timetables / official itineraries</i>), người bản xứ dùng <b>Hiện tại đơn</b> dù hành động xảy ra vào <code>tomorrow</code>, <code>next week</code>. Đề thi TOEIC Part 5 cực kỳ hay khai thác bẫy này giữa <code>leaves</code> và <code>will leave</code>."
+      "trap": "Dùng Hiện tại hoàn thành khi câu đã có mốc thời gian quá khứ xác định rõ",
+      "exampleWrong": "She <u>has watched</u> TV <u>yesterday</u>.",
+      "exampleRight": "She <u>watched</u> TV <u>yesterday</u>.",
+      "note": "Khi câu có mốc thời gian xác định rõ và đã chấm dứt trong quá khứ (yesterday, ago, last + time, in + năm quá khứ), bắt buộc chia Quá khứ đơn."
     },
     {
-      "trap": "Bẫy 4: <b>Hiện tượng / Xu hướng biến thiên</b> tạm thời trong kinh doanh (Trends & Changing situations)",
-      "exampleWrong": "The price of commercial raw materials <u>rises steadily</u> this quarter due to severe inflation.",
-      "exampleRight": "The price of commercial raw materials <u>is rising steadily</u> this quarter due to severe inflation.",
-      "note": "Khi miêu tả một xu hướng biến động đang diễn ra trên thị trường với các động từ như <code>increase, decrease, rise, drop, change, grow</code> đi kèm <code>this month / this quarter / these days / gradually / steadily</code>, phải dùng <b>Hiện tại tiếp diễn</b> để nhấn mạnh quá trình biến thiên động, không được dùng Hiện tại đơn."
+      "trap": "Chia thì tiếp diễn cho động từ chỉ trạng thái (stative verbs)",
+      "exampleWrong": "She <u>has been knowing</u> the director for 10 years.",
+      "exampleRight": "She <u>has known</u> the director for 10 years.",
+      "note": "Động từ chỉ trạng thái, nhận thức, sở hữu (be, like, know, own, understand, belong, have...) không dùng ở thì tiếp diễn dù có for + khoảng thời gian."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Since the computer ____ it has made considerable changes to our daily life.",
+      "options": [
+        "invented",
+        "was invented",
+        "is invented",
+        "has invented"
+      ],
+      "correctAnswer": "was invented",
+      "explanation": {
+        "translation": "Kể từ khi máy tính được phát minh, nó đã tạo ra những thay đổi đáng kể đối với đời sống hằng ngày của chúng ta.",
+        "keySignal": "Since + S + V (quá khứ đơn), S + has/have + V3; chủ ngữ vật \"the computer\"",
+        "rule": "Cấu trúc phối hợp thì: Since + QKĐ, HTHT. Câu bị động quá khứ đơn: was/were + V3/ed.",
+        "whyCorrect": "Sau \"Since\" chỉ mốc thời gian trong quá khứ cần dùng thì quá khứ đơn, kết hợp chủ ngữ \"the computer\" (số ít, chỉ vật) chịu tác động của hành động nên dùng bị động \"was invented\".",
+        "distractorBreakdown": {
+          "invented": "Thiếu trợ động từ bị động (chủ ngữ \"the computer\" là vật, không thể tự phát minh).",
+          "is invented": "Sai thì; trong mệnh đề \"Since\" đi với mệnh đề chính chia hiện tại hoàn thành (\"has made\"), động từ sau \"Since\" phải chia quá khứ đơn.",
+          "has invented": "Vừa sai thì sau \"Since\", vừa sai dạng chủ động."
+        }
+      },
+      "id": "ex_01"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The flight attendant reminded the man that smoking ____ there.",
+      "options": [
+        "was not allowed",
+        "is not allowed",
+        "not to allow",
+        "not allow"
+      ],
+      "correctAnswer": "was not allowed",
+      "explanation": {
+        "translation": "Tiếp viên hàng không đã nhắc người đàn ông rằng việc hút thuốc không được phép tại đó.",
+        "keySignal": "reminded ... that smoking ____ there",
+        "rule": "Phối hợp thì trong câu tường thuật: Động từ chính ở quá khứ (reminded) thì động từ trong mệnh đề \"that\" lùi về quá khứ; kết hợp bị động: was/were (not) + V3/ed.",
+        "whyCorrect": "Động từ tường thuật \"reminded\" chia ở quá khứ nên động từ trong mệnh đề \"that\" phải lùi thì về quá khứ; chủ ngữ \"smoking\" (số ít) không được phép nên chọn bị động \"was not allowed\".",
+        "distractorBreakdown": {
+          "is not allowed": "Không lùi thì theo động từ tường thuật quá khứ \"reminded\".",
+          "not to allow": "Cụm to-V phủ định không thể làm động từ chính chia thì trong mệnh đề \"that\".",
+          "not allow": "Thiếu trợ động từ, sai ngữ pháp hoàn toàn trong mệnh đề danh ngữ sau \"that\"."
+        }
+      },
+      "id": "ex_02"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "By the time Mr. Greenfield returns from his business trip, the company's new policy _______________",
+      "options": [
+        "was decided",
+        "will be deciding",
+        "had decided",
+        "will have been decided"
+      ],
+      "correctAnswer": "will have been decided",
+      "explanation": {
+        "translation": "Trước lúc ông Greenfield trở về từ chuyến công tác, chính sách mới của công ty sẽ đã được quyết định xong.",
+        "keySignal": "By the time Mr. Greenfield returns ..., the company's new policy",
+        "rule": "Phối hợp thì kinh điển TOEIC: By the time + S + V (hiện tại đơn), S + will have (been) + V3/ed (tương lai hoàn thành).",
+        "whyCorrect": "Cấu trúc \"By the time + S + V (hiện tại đơn)\" luôn đi với mệnh đề chính chia tương lai hoàn thành diễn tả hành động hoàn tất trước một mốc tương lai; chủ ngữ vật \"policy\" (được quyết định) nên chọn bị động \"will have been decided\".",
+        "distractorBreakdown": {
+          "was decided": "Thì quá khứ đơn, sai phối hợp thì với mệnh đề \"By the time + hiện tại đơn (returns)\".",
+          "will be deciding": "Thì tương lai tiếp diễn chủ động, sai cả nghĩa bị động (\"new policy\") lẫn thì hoàn thành trước mốc tương lai.",
+          "had decided": "Thì quá khứ hoàn thành chỉ đi với \"By the time + quá khứ đơn\", ở đây \"returns\" chia hiện tại đơn, và câu cần thể bị động."
+        }
+      },
+      "id": "ex_03"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "\"The maintenance people didn't remove the chairs from the ballroom\". \"Don't worry. They _____ them before the dance begins\".",
+      "options": [
+        "will have been moved",
+        "will have moved",
+        "were moved",
+        "moved"
+      ],
+      "correctAnswer": "will have moved",
+      "explanation": {
+        "translation": "\"Nhân viên bảo trì đã chưa dọn ghế ra khỏi phòng khiêu vũ.\" \"Đừng lo. Họ sẽ dọn xong chúng trước khi buổi khiêu vũ bắt đầu.\"",
+        "keySignal": "They _____ them before the dance begins",
+        "rule": "before + S + V (hiện tại đơn) chỉ mốc tương lai -> mệnh đề chính dùng Tương lai hoàn thành (will have + V3/ed); có tân ngữ trực tiếp \"them\" sau chỗ trống -> dùng thể chủ động.",
+        "whyCorrect": "Cụm \"before the dance begins\" (chia hiện tại đơn mang nghĩa tương lai) báo hiệu hành động hoàn tất trước một thời điểm tương lai, nên dùng thì tương lai hoàn thành. Vì có tân ngữ \"them\" đi sau và chủ ngữ \"They\" chỉ người thực hiện hành động, cần dạng chủ động \"will have moved\".",
+        "distractorBreakdown": {
+          "will have been moved": "Sai thể bị động; chủ ngữ \"They\" (nhân viên bảo trì) là người thực hiện hành động và phía sau có tân ngữ \"them\" (những chiếc ghế).",
+          "were moved": "Sai thì quá khứ đơn bị động; ngữ cảnh là lời hứa trong tương lai trước khi buổi khiêu vũ bắt đầu (\"before the dance begins\").",
+          "moved": "Sai thì quá khứ đơn; hành động chưa diễn ra (\"didn't remove\" ở câu trước) và mốc đối chiếu là tương lai."
+        }
+      },
+      "id": "ex_04"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The Gravy Company will be _____ its new variety of flavored potato chips in the winter catalog.",
+      "options": [
+        "introduce",
+        "introducing",
+        "introduces",
+        "introduced"
+      ],
+      "correctAnswer": "introducing",
+      "explanation": {
+        "translation": "Công ty Gravy sẽ giới thiệu dòng sản phẩm khoai tây chiên tẩm vị mới trong danh mục mùa đông.",
+        "keySignal": "will be _____ its new variety (có tân ngữ trực tiếp phía sau)",
+        "rule": "Thì tương lai tiếp diễn (Future Continuous) thể chủ động: will be + V-ing (+ O).",
+        "whyCorrect": "Sau will be và phía sau có tân ngữ trực tiếp its new variety nên phải chia dạng chủ động tương lai tiếp diễn will be introducing.",
+        "distractorBreakdown": {
+          "introduce": "Động từ nguyên mẫu không đứng ngay sau trợ động từ will be.",
+          "introduces": "Động từ chia ngôi thứ ba số ít ở hiện tại đơn, sai cấu trúc sau will be.",
+          "introduced": "Dạng bị động (will be V3/ed), nhưng phía sau có tân ngữ trực tiếp its new variety nên câu mang nghĩa chủ động."
+        }
+      },
+      "id": "ex_05"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Due to a rise in exchange rates, we will be _____ product prices as of next month.",
+      "options": [
+        "increasing",
+        "increase",
+        "increases",
+        "increased"
+      ],
+      "correctAnswer": "increasing",
+      "explanation": {
+        "translation": "Do tỷ giá hối đoái tăng, chúng tôi sẽ tăng giá sản phẩm kể từ tháng tới.",
+        "keySignal": "we will be _____ product prices as of next month",
+        "rule": "will be + V-ing (Thì tương lai tiếp diễn) diễn tả hành động sẽ đang diễn ra hoặc kế hoạch chắc chắn trong tương lai; có tân ngữ phía sau nên chia chủ động.",
+        "whyCorrect": "Sau \"will be\" chỉ có thể là V-ing (tương lai tiếp diễn chủ động) hoặc V3/ed (bị động). Vì phía sau có tân ngữ \"product prices\" nên phải dùng dạng chủ động \"increasing\".",
+        "distractorBreakdown": {
+          "increase": "Động từ nguyên mẫu không đi trực tiếp sau \"will be\".",
+          "increases": "Động từ chia ngôi thứ 3 số ít không đứng sau trợ động từ \"will be\".",
+          "increased": "Sẽ tạo thành cấu trúc bị động \"will be increased\", nhưng phía sau có tân ngữ trực tiếp \"product prices\" nên câu phải ở dạng chủ động."
+        }
+      },
+      "id": "ex_06"
+    },
+    {
       "type": "choice",
       "difficulty": 1,
-      "prompt": "Although Mr. Tanaka usually <u>_______</u> from home on Fridays, he is attending an emergency board meeting at headquarters today.",
+      "prompt": "Lance Williams, reporter for the San Francisco Chronicle, _____ sports stories on the use of steroids by professional athletes in 2009.",
       "options": [
-        "works",
-        "is working",
+        "writes",
+        "write",
+        "wrote",
+        "written"
+      ],
+      "correctAnswer": "wrote",
+      "explanation": {
+        "translation": "Lance Williams, phóng viên của tờ San Francisco Chronicle, đã viết các bài báo thể thao về việc sử dụng steroid của các vận động viên chuyên nghiệp vào năm 2009.",
+        "keySignal": "Lance Williams, ..., _____ sports stories ... in 2009",
+        "rule": "in + năm trong quá khứ (in 2009) -> chia thì Quá khứ đơn (V2/ed).",
+        "whyCorrect": "Câu có mốc thời gian quá khứ rõ ràng \"in 2009\" và cần động từ chính cho chủ ngữ \"Lance Williams\", nên dùng thì quá khứ đơn \"wrote\".",
+        "distractorBreakdown": {
+          "writes": "Thì hiện tại đơn, sai khi câu có mốc thời gian quá khứ xác định \"in 2009\".",
+          "write": "Động từ nguyên mẫu không phù hợp với chủ ngữ số ít \"Lance Williams\" và sai thì quá khứ.",
+          "written": "Quá khứ phân từ (V3) không thể đứng một mình làm động từ chính của câu."
+        }
+      },
+      "id": "ex_07"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The minimum hourly wage approved by the board of directors ______ as planned starting on September 1.",
+      "options": [
+        "has been implemented",
+        "to implement",
+        "had implemented",
+        "will be implemented"
+      ],
+      "correctAnswer": "will be implemented",
+      "explanation": {
+        "translation": "Mức lương tối thiểu theo giờ được hội đồng quản trị phê duyệt sẽ được áp dụng theo kế hoạch bắt đầu từ ngày 1 tháng 9.",
+        "keySignal": "\"approved by...\" (rút gọn mệnh đề quan hệ) + \"as planned starting on September 1\"",
+        "rule": "Khi câu đã có cụm rút gọn quá khứ phân từ bổ nghĩa cho chủ ngữ, động từ chính phải chia thì; dựa vào mốc kế hoạch tương lai (\"as planned starting on...\") và chủ ngữ là vật để chọn tương lai đơn bị động (will be + V3/ed).",
+        "whyCorrect": "\"will be implemented\" chia thì tương lai đơn (khớp \"as planned starting on September 1\") và ở dạng bị động (hợp với chủ ngữ chỉ vật \"The minimum hourly wage\").",
+        "distractorBreakdown": {
+          "has been implemented": "Thì hiện tại hoàn thành diễn tả việc đã xảy ra, mâu thuẫn với mốc thời gian tương lai \"starting on September 1\" và cụm \"as planned\".",
+          "to implement": "Động từ nguyên mẫu có \"to\" không thể làm động từ chính chia thì cho câu.",
+          "had implemented": "Sai cả thì (quá khứ hoàn thành) lẫn thể (chủ động, trong khi \"mức lương tối thiểu\" phải được áp dụng)."
+        }
+      },
+      "id": "ex_08"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "From 11 P.M. on May 3 to 8:00 A.M. on May 4, the online purchasing system ______ while we complete maintenance for the launch of the updated version.",
+      "options": [
+        "will be suspended",
+        "was suspended",
+        "is suspended",
+        "to suspend"
+      ],
+      "correctAnswer": "will be suspended",
+      "explanation": {
+        "translation": "Từ 11 giờ tối ngày 3 tháng 5 đến 8 giờ sáng ngày 4 tháng 5, hệ thống mua hàng trực tuyến sẽ bị tạm ngưng trong khi chúng tôi hoàn tất bảo trì cho việc ra mắt phiên bản cập nhật.",
+        "keySignal": "\"From 11 P.M. on May 3 to 8:00 A.M. on May 4\" + \"while we complete maintenance\"",
+        "rule": "Trong câu thông báo lịch trình sắp tới có mệnh đề thời gian \"while + hiện tại đơn\", mệnh đề chính chia tương lai đơn; chủ ngữ chỉ vật nên dùng thể bị động (will be + V3/ed).",
+        "whyCorrect": "\"will be suspended\" diễn tả hành động bị động sẽ diễn ra trong khoảng thời gian thông báo, phối hợp chuẩn với mệnh đề trạng ngữ chỉ thời gian \"while we complete...\".",
+        "distractorBreakdown": {
+          "was suspended": "Thì quá khứ đơn không khớp với mệnh đề \"while we complete...\" đang ở hiện tại đơn mang nghĩa kế hoạch sắp diễn ra.",
+          "is suspended": "Thông báo lịch tạm ngưng vào khung giờ cụ thể sắp tới kết hợp \"while we complete...\" ưu tiên thì tương lai đơn thay vì hiện tại đơn.",
+          "to suspend": "Động từ nguyên mẫu có \"to\" không thể làm động từ chính cho chủ ngữ \"the online purchasing system\"."
+        }
+      },
+      "id": "ex_09"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Sanders ______ a formal contract to hire Ms. Collin as an assistant to support her work last week.",
+      "options": [
+        "sign",
+        "signs",
+        "signed",
+        "has signed"
+      ],
+      "correctAnswer": "signed",
+      "explanation": {
+        "translation": "Tuần trước, cô Sanders đã ký một hợp đồng chính thức để thuê cô Collin làm trợ lý hỗ trợ công việc của mình.",
+        "keySignal": "\"last week\"",
+        "rule": "Dấu hiệu thời gian xác định trong quá khứ (last week, yesterday, ago...) bắt buộc chia thì quá khứ đơn (V2/ed).",
+        "whyCorrect": "\"signed\" chia ở thì quá khứ đơn, khớp chính xác với mốc thời gian \"last week\".",
+        "distractorBreakdown": {
+          "sign": "Động từ nguyên mẫu/số nhiều sai cả thì quá khứ lẫn hòa hợp với chủ ngữ số ít \"Ms. Sanders\".",
+          "signs": "Chia thì hiện tại đơn, mâu thuẫn với trạng từ chỉ quá khứ \"last week\".",
+          "has signed": "Thì hiện tại hoàn thành không đi kèm mốc thời gian xác định hoàn toàn trong quá khứ như \"last week\"."
+        }
+      },
+      "id": "ex_10"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The pressure of intense international competition ______ to many changes in the business community since last year.",
+      "options": [
+        "have been led",
+        "have led",
+        "has led",
+        "was led"
+      ],
+      "correctAnswer": "has led",
+      "explanation": {
+        "translation": "Áp lực từ sự cạnh tranh quốc tế gay gắt đã dẫn đến nhiều thay đổi trong cộng đồng doanh nghiệp kể từ năm ngoái.",
+        "keySignal": "Chủ ngữ chính số ít \"The pressure\" (trước \"of\") + \"since last year\"",
+        "rule": "Cụm danh từ dạng N1 + of + N2 lấy N1 (\"The pressure\" - số ít) làm chủ ngữ chính; dấu hiệu \"since + mốc quá khứ\" bắt buộc chia thì hiện tại hoàn thành; \"lead to\" dùng ở thể chủ động.",
+        "whyCorrect": "\"has led\" chia thì hiện tại hoàn thành (khớp \"since last year\"), chia số ít (khớp \"The pressure\") và đúng thể chủ động của cụm \"lead to\".",
+        "distractorBreakdown": {
+          "have been led": "Sai cả hòa hợp chủ-vị (dùng \"have\" cho chủ ngữ số ít \"The pressure\") lẫn thể bị động (cụm \"lead to + N\" dùng chủ động).",
+          "have led": "Bẫy chủ-vị: danh từ chính là \"The pressure\" (số ít đứng trước \"of\"), không chia \"have\" theo \"competition\" hay câu sau.",
+          "was led": "Sai cả thì (quá khứ đơn không đi với \"since last year\") lẫn thể bị động."
+        }
+      },
+      "id": "ex_11"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Over the past ten years, Bellworth Medical Clinic _______ Atlan Protection officers for all security needs.",
+      "options": [
+        "is hiring",
+        "were hiring",
+        "has hired",
+        "was hired"
+      ],
+      "correctAnswer": "has hired",
+      "explanation": {
+        "translation": "Trong suốt mười năm qua, Phòng khám Y khoa Bellworth đã thuê các nhân viên của Atlan Protection cho mọi nhu cầu an ninh.",
+        "keySignal": "Over the past ten years, Bellworth Medical Clinic _______ Atlan Protection officers",
+        "rule": "Over the past + khoảng thời gian là dấu hiệu chuẩn của thì hiện tại hoàn thành (has/have + V3/ed).",
+        "whyCorrect": "Cụm Over the past ten years diễn tả hành động kéo dài từ quá khứ đến hiện tại nên dùng hiện tại hoàn thành. Chủ ngữ là một phòng khám (số ít) và có tân ngữ phía sau nên dùng chủ động has hired.",
+        "distractorBreakdown": {
+          "is hiring": "Hiện tại tiếp diễn không đi với mốc thời gian kéo dài từ quá khứ đến hiện tại Over the past ten years.",
+          "were hiring": "Quá khứ tiếp diễn không hợp dấu hiệu Over the past ten years và sai hòa hợp số ít với chủ ngữ phòng khám.",
+          "was hired": "Thể bị động quá khứ đơn; câu có tân ngữ phía sau (officers) nên phải dùng thể chủ động."
+        }
+      },
+      "id": "ex_12"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Belden Hospital’s chief of staff meets regularly with the staff to ensure that procedures _______ correctly.",
+      "options": [
+        "would have performed",
+        "to be performed",
+        "had been performed",
+        "are being performed"
+      ],
+      "correctAnswer": "are being performed",
+      "explanation": {
+        "translation": "Trưởng phòng nhân sự của Bệnh viện Belden họp định kỳ với nhân viên để đảm bảo rằng các quy trình đang được thực hiện một cách chính xác.",
+        "keySignal": "meets regularly ... to ensure that procedures _______ correctly",
+        "rule": "Phối hợp thì hiện tại (meets regularly -> thì hiện tại) kết hợp bị động cho chủ ngữ vật số nhiều procedures.",
+        "whyCorrect": "Động từ chính meets ở thì hiện tại đơn diễn tả thói quen định kỳ, nên mệnh đề mục đích phía sau cũng chia ở hiện tại. Chủ ngữ procedures (các quy trình) mang nghĩa bị động nên chọn hiện tại tiếp diễn bị động are being performed.",
+        "distractorBreakdown": {
+          "would have performed": "Thể chủ động và dùng dạng điều kiện loại 3 quá khứ, không khớp bối cảnh hiện tại của meets regularly.",
+          "to be performed": "Nguyên mẫu có to, không làm động từ chính chia thì cho mệnh đề that procedures _______.",
+          "had been performed": "Thì quá khứ hoàn thành, lệch thì với động từ chính ở hiện tại đơn meets regularly."
+        }
+      },
+      "id": "ex_13"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The grocery store _______ vegetables from out of town until local prices went down last month.",
+      "options": [
+        "is buying",
+        "will be buying",
+        "has been buying",
+        "had been buying"
+      ],
+      "correctAnswer": "had been buying",
+      "explanation": {
+        "translation": "Cửa hàng tạp hóa đã liên tục mua rau củ từ ngoài tỉnh cho đến khi giá địa phương giảm xuống vào tháng trước.",
+        "keySignal": "until local prices went down last month",
+        "rule": "Quá khứ hoàn thành tiếp diễn (had been V-ing) diễn tả hành động xảy ra liên tục trước một mốc thời gian hoặc hành động khác trong quá khứ.",
+        "whyCorrect": "Hành động mua rau xảy ra kéo dài liên tục cho đến trước thời điểm giá giảm trong quá khứ (went down last month), nên bắt buộc lùi về quá khứ hoàn thành tiếp diễn had been buying.",
+        "distractorBreakdown": {
+          "is buying": "Thì hiện tại tiếp diễn, không phù hợp bối cảnh quá khứ went down last month.",
+          "will be buying": "Thì tương lai tiếp diễn, sai mốc thời gian quá khứ last month.",
+          "has been buying": "Hiện tại hoàn thành tiếp diễn chỉ sự việc kéo dài tới hiện tại, không khớp với việc giá đã giảm vào tháng trước."
+        }
+      },
+      "id": "ex_14"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "After the team meeting next week, Ms. Li _______ whether the project deadline needs to be changed.",
+      "options": [
+        "to decide",
+        "deciding",
+        "will decide",
+        "has decided"
+      ],
+      "correctAnswer": "will decide",
+      "explanation": {
+        "translation": "Sau cuộc họp nhóm vào tuần tới, bà Li sẽ quyết định liệu hạn chót của dự án có cần được thay đổi hay không.",
+        "keySignal": "next week, Ms. Li _______ whether",
+        "rule": "Thì tương lai đơn: dấu hiệu thời gian tương lai (next week/month/year, tomorrow) dùng 'will + V0'.",
+        "whyCorrect": "Cụm trạng ngữ chỉ thời gian tương lai 'next week' yêu cầu động từ chính chia ở thì tương lai đơn: 'will decide'.",
+        "distractorBreakdown": {
+          "to decide": "Sai cấu trúc: to-V không thể làm động từ chính chia thì cho chủ ngữ 'Ms. Li'.",
+          "deciding": "Sai cấu trúc: V-ing đứng một mình không thể làm động từ chính của mệnh đề.",
+          "has decided": "Sai thì: thì hiện tại hoàn thành không đi với mốc thời gian tương lai 'next week'."
+        }
+      },
+      "id": "ex_15"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "He _______ to New York three times this year.",
+      "options": [
+        "was",
+        "had been",
+        "is",
+        "has been"
+      ],
+      "correctAnswer": "has been",
+      "explanation": {
+        "translation": "Anh ấy đã đến New York ba lần trong năm nay.",
+        "keySignal": "three times this year",
+        "rule": "Thì Hiện tại hoàn thành (has/have + V3/ed) diễn tả số lần lặp lại của hành động tính đến hiện tại hoặc trong khoảng thời gian chưa kết thúc ('this year').",
+        "whyCorrect": "'has been' chia đúng thì Hiện tại hoàn thành với chủ ngữ số ít 'He' và dấu hiệu 'three times this year'.",
+        "distractorBreakdown": {
+          "was": "Quá khứ đơn dùng cho mốc thời gian đã chấm dứt hoàn toàn, không hợp với 'three times this year'.",
+          "had been": "Quá khứ hoàn thành cần một mốc hoặc hành động quá khứ khác làm điểm tựa.",
+          "is": "Hiện tại đơn không đi với 'to New York' để diễn tả trải nghiệm/số lần đã đi."
+        }
+      },
+      "id": "ex_16"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "My parents first _______ each other at the Olympic Games in 1982.",
+      "options": [
+        "meet",
+        "have met",
+        "met",
+        "had meet"
+      ],
+      "correctAnswer": "met",
+      "explanation": {
+        "translation": "Bố mẹ tôi gặp nhau lần đầu tại Thế vận hội năm 1982.",
+        "keySignal": "in 1982",
+        "rule": "Thì Quá khứ đơn (V2/ed) dùng cho hành động đã xảy ra và kết thúc tại mốc thời gian xác định trong quá khứ ('in + năm').",
+        "whyCorrect": "'met' là dạng quá khứ đơn chuẩn của 'meet', khớp với mốc thời gian 'in 1982'.",
+        "distractorBreakdown": {
+          "meet": "Hiện tại đơn sai vì sự việc đã xảy ra ở mốc quá khứ 'in 1982'.",
+          "have met": "Hiện tại hoàn thành không đi với mốc thời gian xác định trong quá khứ như 'in 1982'.",
+          "had meet": "Sai cấu trúc ngữ pháp: sau 'had' phải là phân từ V3 'met', không phải 'meet'."
+        }
+      },
+      "id": "ex_17"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "When I came to visit her last night, she _______ a bath.",
+      "options": [
+        "is having",
+        "was having",
+        "had",
+        "has"
+      ],
+      "correctAnswer": "was having",
+      "explanation": {
+        "translation": "Khi tôi đến thăm cô ấy tối qua, cô ấy đang tắm.",
+        "keySignal": "When I came ... last night",
+        "rule": "Hành động đang diễn ra tại một thời điểm quá khứ khi hành động khác ('came') xen vào chia Quá khứ tiếp diễn (was/were + V-ing).",
+        "whyCorrect": "'was having' diễn tả hành động đang diễn ra liên tục lúc 'I came' trong quá khứ.",
+        "distractorBreakdown": {
+          "is having": "Hiện tại tiếp diễn sai thì so với mốc 'last night' và động từ 'came'.",
+          "had": "Quá khứ đơn diễn tả hành động nối tiếp hoặc hoàn tất, không diễn tả hành động đang diễn ra khi hành động khác xen vào.",
+          "has": "Hiện tại đơn sai thì hoàn toàn trong ngữ cảnh kể chuyện quá khứ 'last night'."
+        }
+      },
+      "id": "ex_18"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Wait here until I _______ back.",
+      "options": [
+        "came",
+        "will come",
+        "am coming",
+        "come"
+      ],
+      "correctAnswer": "come",
+      "explanation": {
+        "translation": "Hãy đợi ở đây cho đến khi tôi quay lại.",
+        "keySignal": "Wait here until I _______ back.",
+        "rule": "Trong mệnh đề trạng ngữ chỉ thời gian (sau until, when, as soon as...), dùng Hiện tại đơn thay cho Tương lai đơn để chỉ hành động trong tương lai.",
+        "whyCorrect": "'come' là Hiện tại đơn phù hợp quy tắc mệnh đề thời gian sau 'until'.",
+        "distractorBreakdown": {
+          "came": "Quá khứ đơn sai vì câu mệnh lệnh 'Wait here' hướng tới hiện tại/tương lai.",
+          "will come": "Bẫy phổ biến: mệnh đề trạng ngữ chỉ thời gian bắt đầu bằng 'until' không dùng 'will'.",
+          "am coming": "Hiện tại tiếp diễn không dùng thay cho hiện tại đơn trong mẫu mệnh lệnh 'until + S + V' này."
+        }
+      },
+      "id": "ex_19"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The Second World War _______ in 1939.",
+      "options": [
+        "started",
+        "starts",
+        "has started",
+        "start"
+      ],
+      "correctAnswer": "started",
+      "explanation": {
+        "translation": "Chiến tranh thế giới thứ hai bắt đầu vào năm 1939.",
+        "keySignal": "in 1939",
+        "rule": "Sự kiện đã xảy ra tại thời điểm xác định trong quá khứ ('in + năm') bắt buộc chia Quá khứ đơn (V2/ed).",
+        "whyCorrect": "'started' chia Quá khứ đơn khớp với mốc lịch sử 'in 1939'.",
+        "distractorBreakdown": {
+          "starts": "Hiện tại đơn không dùng cho sự kiện lịch sử có mốc năm quá khứ 'in 1939'.",
+          "has started": "Hiện tại hoàn thành không đi kèm mốc thời gian quá khứ xác định 'in 1939'.",
+          "start": "Sai cả thì quá khứ lẫn hòa hợp chủ ngữ số ít 'The Second World War'."
+        }
+      },
+      "id": "ex_20"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "He _______ ill for a long time before he _______ in 1990.",
+      "options": [
+        "had been / died",
+        "has been / died",
+        "is / dies",
+        "was / had died"
+      ],
+      "correctAnswer": "had been / died",
+      "explanation": {
+        "translation": "Ông ấy đã bị bệnh một thời gian dài trước khi qua đời vào năm 1990.",
+        "keySignal": "for a long time before ... in 1990",
+        "rule": "Trong hai hành động quá khứ nối bằng 'before': hành động xảy ra trước dùng Quá khứ hoàn thành (had + V3/ed), hành động xảy ra sau dùng Quá khứ đơn (V2/ed).",
+        "whyCorrect": "'had been' diễn tả tình trạng kéo dài trước thời điểm 'died' năm 1990.",
+        "distractorBreakdown": {
+          "has been / died": "Không phối hợp Hiện tại hoàn thành với mốc quá khứ 'in 1990'.",
+          "is / dies": "Hiện tại đơn sai hoàn toàn với mốc quá khứ 'in 1990'.",
+          "was / had died": "Đảo ngược thứ tự thời gian: việc bị bệnh xảy ra trước khi mất, nên vế trước mới chia Quá khứ hoàn thành."
+        }
+      },
+      "id": "ex_21"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Wait here until I _______ you.",
+      "options": [
+        "call",
+        "will call",
+        "am going to call",
+        "am calling"
+      ],
+      "correctAnswer": "call",
+      "explanation": {
+        "translation": "Hãy đợi ở đây cho đến khi tôi gọi bạn.",
+        "keySignal": "Wait here until I _______ you.",
+        "rule": "Mệnh đề chỉ thời gian (until, before, after, when...) không dùng thì tương lai mà dùng Hiện tại đơn.",
+        "whyCorrect": "'call' là Hiện tại đơn chuẩn sau 'until' trong ngữ cảnh chờ đợi ở tương lai.",
+        "distractorBreakdown": {
+          "will call": "Không chia thì Tương lai đơn (will) trong mệnh đề trạng ngữ chỉ thời gian bắt đầu bằng 'until'.",
+          "am going to call": "Không dùng dạng tương lai gần trong mệnh đề thời gian sau 'until'.",
+          "am calling": "Hiện tại tiếp diễn không dùng để chỉ điều kiện mốc thời gian hoàn thành sau 'until' ở câu mệnh lệnh."
+        }
+      },
+      "id": "ex_22"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "We _______ as soon as you have finished your work.",
+      "options": [
+        "will go",
+        "go",
+        "went",
+        "have gone"
+      ],
+      "correctAnswer": "will go",
+      "explanation": {
+        "translation": "Chúng tôi sẽ đi ngay khi bạn làm xong việc.",
+        "keySignal": "as soon as you have finished",
+        "rule": "Công thức phối hợp thì tương lai: Mệnh đề chính (Tương lai đơn: will + V) + as soon as + Mệnh đề thời gian (Hiện tại đơn / Hiện tại hoàn thành).",
+        "whyCorrect": "'will go' diễn tả hành động tương lai xảy ra ngay sau khi hành động 'have finished' hoàn tất.",
+        "distractorBreakdown": {
+          "go": "Mệnh đề chính diễn tả hành động sẽ xảy ra ở tương lai sau khi việc kia hoàn tất, cần 'will go' thay vì Hiện tại đơn.",
+          "went": "Quá khứ đơn mâu thuẫn với Hiện tại hoàn thành 'have finished' trong mệnh đề thời gian.",
+          "have gone": "Mệnh đề chính không dùng Hiện tại hoàn thành để chỉ quyết định/hành động sắp diễn ra sau 'as soon as'."
+        }
+      },
+      "id": "ex_23"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "While I _______ TV last night, a mouse ran across the room.",
+      "options": [
+        "was watching",
+        "am watching",
+        "watched",
+        "watch"
+      ],
+      "correctAnswer": "was watching",
+      "explanation": {
+        "translation": "Trong lúc tôi đang xem TV tối qua, một con chuột chạy ngang qua phòng.",
+        "keySignal": "While ... last night, a mouse ran",
+        "rule": "Sau 'While' diễn tả hành động đang diễn ra trong quá khứ thì hành động khác ('ran') xen vào, dùng Quá khứ tiếp diễn (was/were + V-ing).",
+        "whyCorrect": "'was watching' diễn tả hành động nền đang diễn ra tối qua.",
+        "distractorBreakdown": {
+          "am watching": "Hiện tại tiếp diễn sai mốc thời gian 'last night'.",
+          "watched": "Sau 'while' cần nhấn mạnh hành động đang diễn ra liên tục khi con chuột chạy ngang qua.",
+          "watch": "Hiện tại đơn sai cả về mốc quá khứ lẫn cấu trúc hành động đang diễn ra sau 'while'."
+        }
+      },
+      "id": "ex_24"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "I _______ the book by the time you come tonight.",
+      "options": [
+        "will be finishing",
+        "have finished",
+        "will have finished",
+        "finished"
+      ],
+      "correctAnswer": "will have finished",
+      "explanation": {
+        "translation": "Tôi sẽ đọc xong cuốn sách trước lúc bạn đến tối nay.",
+        "keySignal": "by the time you come tonight",
+        "rule": "Cụm 'by the time + S + V (hiện tại đơn)' kèm mốc tương lai ('tonight') là dấu hiệu chuẩn của thì Tương lai hoàn thành (will have + V3/ed).",
+        "whyCorrect": "'will have finished' diễn tả hành động hoàn tất trước một mốc thời gian trong tương lai.",
+        "distractorBreakdown": {
+          "will be finishing": "Tương lai tiếp diễn chỉ hành động đang diễn ra tại thời điểm tương lai, không diễn tả sự hoàn tất trước mốc 'by the time'.",
+          "have finished": "Hiện tại hoàn thành không diễn tả hành động hoàn tất trước một mốc trong tương lai ('tonight').",
+          "finished": "Quá khứ đơn mâu thuẫn với trạng từ tương lai 'tonight'."
+        }
+      },
+      "id": "ex_25"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Television _______ very popular since 1950s.",
+      "options": [
+        "has been",
+        "was",
+        "had been",
+        "is"
+      ],
+      "correctAnswer": "has been",
+      "explanation": {
+        "translation": "Truyền hình đã trở nên rất phổ biến kể từ thập niên 1950.",
+        "keySignal": "since 1950s",
+        "rule": "'since + mốc thời gian quá khứ' là dấu hiệu nhận biết kinh điển của thì Hiện tại hoàn thành (has/have + V3/ed).",
+        "whyCorrect": "'has been' diễn tả trạng thái bắt đầu từ thập niên 1950 và còn tiếp diễn đến hiện tại.",
+        "distractorBreakdown": {
+          "was": "Quá khứ đơn không đi với 'since' khi sự việc vẫn tiếp tục đến hiện tại.",
+          "had been": "Quá khứ hoàn thành thiếu mốc thời gian quá khứ đối chiếu.",
+          "is": "Hiện tại đơn không dùng với 'since + mốc quá khứ' để chỉ khoảng thời gian kéo dài từ quá khứ tới nay."
+        }
+      },
+      "id": "ex_26"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "I _______ TV while my father _______ a newspaper last night.",
+      "options": [
+        "am watching / was reading",
+        "was watching / was reading",
+        "am watching / is reading",
+        "was watching / is reading"
+      ],
+      "correctAnswer": "was watching / was reading",
+      "explanation": {
+        "translation": "Tôi đang xem TV trong khi bố tôi đang đọc báo tối qua.",
+        "keySignal": "while ... last night",
+        "rule": "Hai hành động xảy ra song song, đồng thời trong quá khứ nối với nhau bằng 'while' đều chia thì Quá khứ tiếp diễn (was/were + V-ing).",
+        "whyCorrect": "Cả hai hành động xem TV và đọc báo diễn ra cùng lúc vào tối qua nên đều chia 'was watching' và 'was reading'.",
+        "distractorBreakdown": {
+          "am watching / was reading": "Lệch thì: vế trước dùng hiện tại tiếp diễn dù có mốc 'last night'.",
+          "am watching / is reading": "Cả hai vế đều chia hiện tại tiếp diễn, sai với 'last night'.",
+          "was watching / is reading": "Lệch thì: vế sau chia hiện tại tiếp diễn dù cùng xảy ra 'last night'."
+        }
+      },
+      "id": "ex_27"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Don't go anywhere until I _______ back.",
+      "options": [
+        "came",
+        "have come",
+        "come",
+        "will come"
+      ],
+      "correctAnswer": "come",
+      "explanation": {
+        "translation": "Đừng đi đâu cho đến khi tôi quay lại nhé.",
+        "keySignal": "Don't go anywhere until I _______ back.",
+        "rule": "Trong mệnh đề thời gian bắt đầu bằng 'until', không chia thì tương lai mà dùng Hiện tại đơn để chỉ hành động sắp diễn ra.",
+        "whyCorrect": "'come' là thì Hiện tại đơn chuẩn ngữ pháp trong mệnh đề thời gian sau 'until'.",
+        "distractorBreakdown": {
+          "came": "Quá khứ đơn sai vì câu mệnh lệnh 'Don't go anywhere' ở hiện tại/tương lai.",
+          "have come": "Hiện tại hoàn thành nhấn mạnh kết quả hoàn tất xong xuôi trước một mốc khác, không tự nhiên trong cụm cố định 'until I come back'.",
+          "will come": "Không dùng 'will' trong mệnh đề trạng ngữ chỉ thời gian bắt đầu bằng 'until'."
+        }
+      },
+      "id": "ex_28"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "She didn't tell me the reason why she _______ to school the day before.",
+      "options": [
+        "didn't come",
+        "hadn't come",
+        "wouldn't come",
+        "doesn't come"
+      ],
+      "correctAnswer": "hadn't come",
+      "explanation": {
+        "translation": "Cô ấy đã không nói cho tôi biết lý do tại sao hôm trước cô ấy không đi học.",
+        "keySignal": "didn't tell ... the day before",
+        "rule": "Hành động xảy ra trước một hành động khác trong quá khứ (đặc biệt khi đi với 'the day before' trong câu gián tiếp) chia Quá khứ hoàn thành (had + V3/ed).",
+        "whyCorrect": "'hadn't come' thể hiện đúng hành động vắng mặt ngày hôm trước xảy ra trước thời điểm kể lại 'didn't tell'.",
+        "distractorBreakdown": {
+          "didn't come": "Dấu hiệu 'the day before' cho thấy câu mang tính tường thuật gián tiếp, sự việc không đi học xảy ra trước lúc 'didn't tell' nên lùi về Quá khứ hoàn thành.",
+          "wouldn't come": "'wouldn't' diễn tả tương lai trong quá khứ, trái với trạng từ quá khứ 'the day before'.",
+          "doesn't come": "Hiện tại đơn sai thì hoàn toàn trong ngữ cảnh quá khứ."
+        }
+      },
+      "id": "ex_29"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The house caught fire while they _______.",
+      "options": [
+        "are sleeping",
+        "have slept",
+        "were sleeping",
+        "sleep"
+      ],
+      "correctAnswer": "were sleeping",
+      "explanation": {
+        "translation": "Ngôi nhà bốc cháy trong khi họ đang ngủ.",
+        "keySignal": "caught fire while",
+        "rule": "Hành động đang diễn ra trong quá khứ (sau 'while') khi bị hành động khác ('caught fire') cắt ngang chia Quá khứ tiếp diễn (was/were + V-ing).",
+        "whyCorrect": "'were sleeping' khớp thì quá khứ với 'caught' và diễn tả đúng hành động đang diễn ra với chủ ngữ 'they'.",
+        "distractorBreakdown": {
+          "are sleeping": "Hiện tại tiếp diễn không khớp với động từ quá khứ 'caught fire'.",
+          "have slept": "Hiện tại hoàn thành sai thì và không diễn tả trạng thái đang diễn ra tại lúc cháy nhà.",
+          "sleep": "Hiện tại đơn sai mốc thời gian quá khứ."
+        }
+      },
+      "id": "ex_30"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "There _______ no rule about the movement of traffic before the Pope came to visit Paris.",
+      "options": [
+        "has been",
+        "was",
+        "had been",
+        "is"
+      ],
+      "correctAnswer": "had been",
+      "explanation": {
+        "translation": "Trước khi Giáo hoàng đến thăm Paris thì chưa từng có quy định nào về luồng giao thông.",
+        "keySignal": "before the Pope came",
+        "rule": "Trạng thái/hành động tồn tại trước một mốc hoặc hành động quá khứ ('before + V2/ed') chia Quá khứ hoàn thành (had + V3/ed).",
+        "whyCorrect": "'had been' diễn tả đúng tình trạng kéo dài trước thời điểm 'came'.",
+        "distractorBreakdown": {
+          "has been": "Hiện tại hoàn thành không dùng cho trạng thái trước một mốc quá khứ 'before the Pope came'.",
+          "was": "Khi nhấn mạnh một trạng thái tồn tại trước một sự kiện quá khứ xác định ('before + S + V2/ed'), chuẩn ngữ pháp dùng Quá khứ hoàn thành.",
+          "is": "Hiện tại đơn sai thì so với sự kiện quá khứ 'came'."
+        }
+      },
+      "id": "ex_31"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "It is the largest ship I _______",
+      "options": [
+        "had seen",
+        "saw",
+        "have ever seen",
+        "see"
+      ],
+      "correctAnswer": "have ever seen",
+      "explanation": {
+        "translation": "Đây là con tàu lớn nhất mà tôi từng thấy.",
+        "keySignal": "It is the largest ship I _______",
+        "rule": "Cấu trúc kinh điển: 'It/This is + the + so sánh nhất + N + (that) S + have/has (ever) + V3/ed'.",
+        "whyCorrect": "'have ever seen' khớp chuẩn với mẫu câu so sánh nhất ở hiện tại 'It is the largest...'.",
+        "distractorBreakdown": {
+          "had seen": "Quá khứ hoàn thành sai vì mệnh đề chính đang ở hiện tại ('It is').",
+          "saw": "Quá khứ đơn không diễn tả trải nghiệm tính từ trước tới nay trong mẫu so sánh nhất hiện tại.",
+          "see": "Hiện tại đơn không dùng trong cấu trúc trải nghiệm 'the + so sánh nhất + S + have/has (ever) + V3/ed'."
+        }
+      },
+      "id": "ex_32"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "How _______ since we _______ school?",
+      "options": [
+        "will you / left",
+        "are you / left",
+        "have you been / had left",
+        "have you been / left"
+      ],
+      "correctAnswer": "have you been / left",
+      "explanation": {
+        "translation": "Bạn dạo này thế nào kể từ khi chúng ta rời trường?",
+        "keySignal": "since we _______ school",
+        "rule": "Cấu trúc chuẩn với 'since': Mệnh đề chính (Hiện tại hoàn thành) + since + Mệnh đề thời gian (Quá khứ đơn).",
+        "whyCorrect": "'have you been' chia Hiện tại hoàn thành ở mệnh đề chính và 'left' chia Quá khứ đơn sau 'since'.",
+        "distractorBreakdown": {
+          "will you / left": "Không dùng Tương lai đơn với 'since' chỉ khoảng thời gian từ quá khứ đến hiện tại.",
+          "are you / left": "Không dùng Hiện tại đơn với 'since' trong cấu trúc hỏi khoảng thời gian kéo dài tới hiện tại.",
+          "have you been / had left": "Sau 'since' chỉ mốc sự kiện bắt đầu trong quá khứ dùng Quá khứ đơn, không dùng Quá khứ hoàn thành."
+        }
+      },
+      "id": "ex_33"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The light went out while I _______ dinner.",
+      "options": [
+        "has",
+        "was having",
+        "am having",
+        "had"
+      ],
+      "correctAnswer": "was having",
+      "explanation": {
+        "translation": "Đèn tắt khi tôi đang ăn tối.",
+        "keySignal": "went out (QKĐ) + while",
+        "rule": "Thì Quá khứ tiếp diễn (was/were + V-ing) diễn tả hành động đang xảy ra trong quá khứ thì có hành động khác (Quá khứ đơn) xen vào, thường đi với 'while' hoặc 'when'.",
+        "whyCorrect": "Hành động 'ăn tối' đang diễn ra liên tục trong quá khứ thì sự việc 'đèn tắt' (went out) bất ngờ xen vào, nên chia Quá khứ tiếp diễn 'was having'.",
+        "distractorBreakdown": {
+          "has": "Chia thì Hiện tại đơn ngôi thứ ba số ít, sai chủ ngữ 'I' và sai mốc thời gian quá khứ 'went out'.",
+          "am having": "Chia thì Hiện tại tiếp diễn, không hòa hợp với động từ quá khứ 'went out'.",
+          "had": "Chia thì Quá khứ đơn, không diễn tả hành động đang diễn ra tại thời điểm đèn tắt."
+        }
+      },
+      "id": "ex_34"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "This is the house that Jack _______ three years ago.",
+      "options": [
+        "was building",
+        "builds",
+        "had built",
+        "built"
+      ],
+      "correctAnswer": "built",
+      "explanation": {
+        "translation": "Đây là ngôi nhà mà Jack đã xây cách đây ba năm.",
+        "keySignal": "three years ago",
+        "rule": "Thì Quá khứ đơn (V2/ed) dùng cho hành động đã xảy ra và kết thúc hoàn toàn tại một thời điểm xác định trong quá khứ (ago, yesterday, last...).",
+        "whyCorrect": "Cụm 'three years ago' chỉ thời điểm đã chấm dứt trong quá khứ, nên động từ trong mệnh đề quan hệ phải chia Quá khứ đơn 'built'.",
+        "distractorBreakdown": {
+          "was building": "Thì Quá khứ tiếp diễn không dùng với mốc thời gian xác định kết thúc trong quá khứ 'three years ago' khi không có hành động xen vào.",
+          "builds": "Thì Hiện tại đơn không phù hợp với trạng từ quá khứ 'three years ago'.",
+          "had built": "Thì Quá khứ hoàn thành cần một hành động hoặc mốc quá khứ khác làm điểm đối chiếu xảy ra sau đó."
+        }
+      },
+      "id": "ex_35"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "He _______ the effects of radiation when he suddenly died",
+      "options": [
+        "was studying",
+        "studied",
+        "had been studying",
+        "has studied"
+      ],
+      "correctAnswer": "was studying",
+      "explanation": {
+        "translation": "Ông ấy đang nghiên cứu tác động của bức xạ thì đột ngột qua đời.",
+        "keySignal": "when he suddenly died",
+        "rule": "Khi một hành động đang diễn ra trong quá khứ thì có sự việc khác bất ngờ xen vào (when + QKĐ), hành động đang diễn ra chia Quá khứ tiếp diễn (was/were + V-ing).",
+        "whyCorrect": "Cụm 'when he suddenly died' là sự kiện đột ngột xen vào quá trình đang thực hiện, nên động từ chính chia Quá khứ tiếp diễn 'was studying'.",
+        "distractorBreakdown": {
+          "studied": "Thì Quá khứ đơn không thể hiện được tính chất đang diễn ra của việc nghiên cứu ngay lúc ông ấy qua đời.",
+          "had been studying": "Thì Quá khứ hoàn thành tiếp diễn thường đi kèm khoảng thời gian (for...) để nhấn mạnh quá trình trước một mốc quá khứ, không dùng cho sự việc đang dang dở bị cắt ngang đột ngột.",
+          "has studied": "Thì Hiện tại hoàn thành không hòa hợp với mốc quá khứ 'when he suddenly died'."
+        }
+      },
+      "id": "ex_36"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "We _______ Mary since last Saturday.",
+      "options": [
+        "don't see",
+        "hadn't seen",
+        "didn't see",
+        "haven't seen"
+      ],
+      "correctAnswer": "haven't seen",
+      "explanation": {
+        "translation": "Chúng tôi đã không gặp Mary kể từ thứ Bảy tuần trước.",
+        "keySignal": "since last Saturday",
+        "rule": "Thì Hiện tại hoàn thành (have/has + V3/ed) đi với 'since + mốc thời gian quá khứ' để diễn tả sự việc bắt đầu trong quá khứ và kéo dài đến hiện tại.",
+        "whyCorrect": "Có dấu hiệu 'since last Saturday' kéo dài tới hiện tại, chủ ngữ 'We' nên chọn Hiện tại hoàn thành 'haven't seen'.",
+        "distractorBreakdown": {
+          "don't see": "Thì Hiện tại đơn không diễn tả hành động kéo dài từ quá khứ đến hiện tại với 'since'.",
+          "hadn't seen": "Thì Quá khứ hoàn thành dùng cho sự việc tính đến một mốc trong quá khứ, câu này không có mốc quá khứ làm chuẩn.",
+          "didn't see": "Thì Quá khứ đơn chỉ hành động đã dứt điểm trong quá khứ, không đi với 'since + mốc quá khứ' để nói tới hiện tại."
+        }
+      },
+      "id": "ex_37"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Everyone was sleeping when the enemy _______",
+      "options": [
+        "had attacked",
+        "attacked",
+        "was attacking",
+        "attacking"
+      ],
+      "correctAnswer": "attacked",
+      "explanation": {
+        "translation": "Mọi người đang ngủ thì kẻ địch tấn công.",
+        "keySignal": "was sleeping when",
+        "rule": "Cấu trúc hành động đang diễn ra (Quá khứ tiếp diễn) + when + hành động ngắn xen vào (Quá khứ đơn).",
+        "whyCorrect": "Mệnh đề chính đã chia Quá khứ tiếp diễn 'was sleeping', hành động xen vào sau 'when' chia Quá khứ đơn 'attacked'.",
+        "distractorBreakdown": {
+          "had attacked": "Thì Quá khứ hoàn thành diễn tả hành động xảy ra trước một mốc quá khứ khác, ngược trình tự với việc mọi người đang ngủ thì địch tấn công.",
+          "was attacking": "Không dùng hai thì tiếp diễn ở đây vì việc tấn công là hành động ngắn xen vào giấc ngủ.",
+          "attacking": "Dạng V-ing đứng một mình thiếu trợ động từ nên không làm động từ chính của mệnh đề 'when'."
+        }
+      },
+      "id": "ex_38"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "She _______ the piano since she _______ ten years old.",
+      "options": [
+        "played / was",
+        "has played / has been",
+        "has played / was",
+        "had played / was"
+      ],
+      "correctAnswer": "has played / was",
+      "explanation": {
+        "translation": "Cô ấy đã chơi đàn piano từ khi cô ấy mười tuổi.",
+        "keySignal": "since (liên từ chỉ thời gian)",
+        "rule": "Công thức chuẩn với 'since': S + Hiện tại hoàn thành (have/has + V3/ed) + since + S + Quá khứ đơn (V2/ed).",
+        "whyCorrect": "Mệnh đề trước 'since' diễn tả hành động kéo dài đến hiện tại chia 'has played', mệnh đề sau 'since' là mốc khởi đầu trong quá khứ chia 'was'.",
+        "distractorBreakdown": {
+          "played / was": "Mệnh đề chính không thể chia Quá khứ đơn khi có 'since' nối từ quá khứ tới hiện tại.",
+          "has played / has been": "Mệnh đề sau 'since' mang nghĩa mốc thời gian khởi đầu nên phải chia Quá khứ đơn, không chia Hiện tại hoàn thành.",
+          "had played / was": "Thì Quá khứ hoàn thành không dùng trong cấu trúc 'HTHT + since + QKĐ' khi không có ngữ cảnh quá khứ khác."
+        }
+      },
+      "id": "ex_39"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Up to now, I _______ a lot of information about her.",
+      "options": [
+        "learnt",
+        "would learn",
+        "learn",
+        "have learnt"
+      ],
+      "correctAnswer": "have learnt",
+      "explanation": {
+        "translation": "Cho đến nay, tôi đã biết được rất nhiều thông tin về cô ấy.",
+        "keySignal": "Up to now",
+        "rule": "Các cụm từ 'up to now', 'so far', 'until now' (cho đến nay) là dấu hiệu đặc trưng của thì Hiện tại hoàn thành (have/has + V3/ed).",
+        "whyCorrect": "Trạng ngữ 'Up to now' yêu cầu thì Hiện tại hoàn thành với chủ ngữ 'I' là 'have learnt'.",
+        "distractorBreakdown": {
+          "learnt": "Thì Quá khứ đơn chỉ dùng cho việc đã kết thúc hẳn trong quá khứ, không đi với 'Up to now'.",
+          "would learn": "Diễn tả tương lai trong quá khứ hoặc giả định, sai ngữ cảnh hiện tại của 'Up to now'.",
+          "learn": "Thì Hiện tại đơn diễn tả thói quen/sự thật, không diễn tả kết quả tích lũy đến nay."
+        }
+      },
+      "id": "ex_40"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "I _______ my writing by 3 o'clock next Monday.",
+      "options": [
+        "will finish",
+        "finish",
+        "will have finished",
+        "finished"
+      ],
+      "correctAnswer": "will have finished",
+      "explanation": {
+        "translation": "Tôi sẽ hoàn thành bài viết của mình trước 3 giờ thứ Hai tới.",
+        "keySignal": "by 3 o'clock next Monday",
+        "rule": "Cấu trúc 'by + mốc thời gian trong tương lai' (trước/tính đến thời điểm đó) đi với thì Tương lai hoàn thành (will have + V3/ed).",
+        "whyCorrect": "Có cụm 'by 3 o'clock next Monday' chỉ sự hoàn tất trước một mốc tương lai, nên chia Tương lai hoàn thành 'will have finished'.",
+        "distractorBreakdown": {
+          "will finish": "Thì Tương lai đơn không nhấn mạnh tính hoàn tất trước một mốc thời gian tương lai như cấu trúc 'by + mốc tương lai'.",
+          "finish": "Thì Hiện tại đơn không dùng cho mốc thời gian tương lai 'next Monday' ở mệnh đề chính.",
+          "finished": "Thì Quá khứ đơn sai hoàn toàn về mốc thời gian 'next Monday'."
+        }
+      },
+      "id": "ex_41"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "By next Christmas, I _______ for Mr. Smith for six years.",
+      "options": [
+        "will have been working",
+        "will be working",
+        "will work",
+        "have been working"
+      ],
+      "correctAnswer": "will have been working",
+      "explanation": {
+        "translation": "Tính đến Giáng sinh tới, tôi sẽ đã làm việc cho ông Smith được sáu năm.",
+        "keySignal": "By next Christmas + for six years",
+        "rule": "Khi câu vừa có 'by + mốc thời gian tương lai' vừa có 'for + khoảng thời gian' để nhấn mạnh tính liên tục, dùng thì Tương lai hoàn thành tiếp diễn (will have been + V-ing).",
+        "whyCorrect": "Kết hợp giữa mốc giới hạn tương lai 'By next Christmas' và thời lượng liên tục 'for six years' đòi hỏi thì Tương lai hoàn thành tiếp diễn 'will have been working'.",
+        "distractorBreakdown": {
+          "will be working": "Thì Tương lai tiếp diễn chỉ diễn tả việc đang làm tại một thời điểm, không diễn tả tổng khoảng thời gian 'for six years' tính đến mốc tương lai.",
+          "will work": "Thì Tương lai đơn không kết hợp với cấu trúc 'By + mốc tương lai ... for + khoảng thời gian'.",
+          "have been working": "Thì Hiện tại hoàn thành tiếp diễn tính đến hiện tại, không khớp với mốc tương lai 'By next Christmas'."
+        }
+      },
+      "id": "ex_42"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "By the age of 25 last year, he _______ two famous novels.",
+      "options": [
+        "had written",
+        "has written",
+        "writes",
+        "wrote"
+      ],
+      "correctAnswer": "had written",
+      "explanation": {
+        "translation": "Tính đến năm 25 tuổi vào năm ngoái, anh ấy đã viết được hai cuốn tiểu thuyết nổi tiếng.",
+        "keySignal": "By the age of 25 last year",
+        "rule": "Cụm 'by + mốc thời gian trong quá khứ' (tính đến trước thời điểm đó) là dấu hiệu của thì Quá khứ hoàn thành (had + V3/ed).",
+        "whyCorrect": "Cụm 'By the age of 25 last year' là mốc thời gian trong quá khứ, diễn tả thành tích hoàn tất tính đến thời điểm đó nên chia Quá khứ hoàn thành 'had written'.",
+        "distractorBreakdown": {
+          "has written": "Thì Hiện tại hoàn thành sai vì câu có mốc thời gian đã qua 'last year'.",
+          "writes": "Thì Hiện tại đơn sai thời gian quá khứ 'last year'.",
+          "wrote": "Thì Quá khứ đơn chỉ kể lại việc xảy ra ở thời điểm đó, không diễn đạt nghĩa hoàn tất trước một mốc quá khứ ('by + mốc quá khứ')."
+        }
+      },
+      "id": "ex_43"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "After I _______ lunch, I looked for my bag.",
+      "options": [
+        "have had",
+        "had had",
+        "had",
+        "was having"
+      ],
+      "correctAnswer": "had had",
+      "explanation": {
+        "translation": "Sau khi ăn trưa xong, tôi đi tìm cái túi của mình.",
+        "keySignal": "After + ... , looked (QKĐ)",
+        "rule": "Cấu trúc nối hai hành động quá khứ: After + S + Quá khứ hoàn thành (had + V3/ed), S + Quá khứ đơn (V2/ed).",
+        "whyCorrect": "Việc ăn trưa xảy ra và hoàn tất trước hành động tìm túi ('looked'), theo công thức chuẩn sau 'After' chia Quá khứ hoàn thành 'had had'.",
+        "distractorBreakdown": {
+          "have had": "Thì Hiện tại hoàn thành không hòa hợp với mệnh đề chính chia Quá khứ đơn 'looked'.",
+          "had": "Trong bài thi chuẩn, khi có cả QKHT và QKĐ sau 'After' để phân định rõ hành động xảy ra trước một hành động quá khứ khác, ưu tiên chọn QKHT 'had had'.",
+          "was having": "Thì Quá khứ tiếp diễn không phù hợp vì hành động ăn trưa đã kết thúc trước khi tìm túi ('After')."
+        }
+      },
+      "id": "ex_44"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The man got out of the car, _______ round to the back and opened the door.",
+      "options": [
+        "walk",
+        "walking",
+        "walks",
+        "walked"
+      ],
+      "correctAnswer": "walked",
+      "explanation": {
+        "translation": "Người đàn ông bước ra khỏi xe, đi vòng ra phía sau và mở cửa.",
+        "keySignal": "got out ..., _______ ... and opened",
+        "rule": "Các hành động xảy ra liên tiếp nhau trong quá khứ được chia song song ở thì Quá khứ đơn (V2/ed).",
+        "whyCorrect": "Ba hành động 'got out', 'walked', và 'opened' nối tiếp nhau theo cấu trúc song song ở thì Quá khứ đơn.",
+        "distractorBreakdown": {
+          "walk": "Động từ nguyên mẫu không hòa hợp thì với chuỗi động từ quá khứ 'got out' và 'opened'.",
+          "walking": "Dạng V-ing không chia thì, phá vỡ cấu trúc song song của các động từ chính nối bằng 'and'.",
+          "walks": "Thì Hiện tại đơn không đồng nhất với chuỗi sự việc đã xảy ra ở quá khứ."
+        }
+      },
+      "id": "ex_45"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "I _______ in Hanoi before I moved to HCM City.",
+      "options": [
+        "had been living",
+        "had lived",
+        "have lived",
+        "have been living"
+      ],
+      "correctAnswer": "had lived",
+      "explanation": {
+        "translation": "Tôi đã sống ở Hà Nội trước khi chuyển vào TP.HCM.",
+        "keySignal": "before I moved (QKĐ)",
+        "rule": "Cấu trúc chuẩn với 'before' trong quá khứ: S + Quá khứ hoàn thành (had + V3/ed) + before + S + Quá khứ đơn (V2/ed).",
+        "whyCorrect": "Hành động sống ở Hà Nội xảy ra trước mốc quá khứ 'moved' và không có dấu hiệu nhấn mạnh thời lượng liên tục, nên chọn Quá khứ hoàn thành đơn 'had lived'.",
+        "distractorBreakdown": {
+          "had been living": "Thì Quá khứ hoàn thành tiếp diễn dùng khi nhấn mạnh quá trình kéo dài hoặc có cụm chỉ thời lượng (for...), còn ở đây chỉ nêu sự việc hoàn tất trước khi chuyển đi.",
+          "have lived": "Thì Hiện tại hoàn thành không hòa hợp với hành động quá khứ 'moved'.",
+          "have been living": "Thì Hiện tại hoàn thành tiếp diễn sai mốc thời gian quá khứ của mệnh đề 'before I moved'."
+        }
+      },
+      "id": "ex_46"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "She _______ the painting when I came.",
+      "options": [
+        "painted",
+        "has been painting",
+        "was painting",
+        "has painted"
+      ],
+      "correctAnswer": "was painting",
+      "explanation": {
+        "translation": "Cô ấy đang vẽ bức tranh khi tôi đến.",
+        "keySignal": "when I came (QKĐ)",
+        "rule": "Hành động đang diễn ra tại thời điểm một hành động khác xảy ra trong quá khứ (when + QKĐ) chia thì Quá khứ tiếp diễn (was/were + V-ing).",
+        "whyCorrect": "Khi tôi đến ('when I came'), hành động vẽ tranh đang diễn ra tại thời điểm đó nên chia Quá khứ tiếp diễn 'was painting'.",
+        "distractorBreakdown": {
+          "painted": "Thì Quá khứ đơn làm câu thành hai hành động nối tiếp, không diễn đạt được cảnh cô ấy đang vẽ dở thì tôi đến.",
+          "has been painting": "Thì Hiện tại hoàn thành tiếp diễn không đi với mệnh đề thời gian quá khứ 'when I came'.",
+          "has painted": "Thì Hiện tại hoàn thành sai hòa hợp thì với động từ quá khứ 'came'."
+        }
+      },
+      "id": "ex_47"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "It's an hour since he _______, so he must be at the office now.",
+      "options": [
+        "is leaving",
+        "was leaving",
+        "has left",
+        "left"
+      ],
+      "correctAnswer": "left",
+      "explanation": {
+        "translation": "Đã một tiếng kể từ lúc anh ấy rời đi rồi, nên giờ chắc anh ấy đang ở văn phòng.",
+        "keySignal": "It's an hour since",
+        "rule": "Cấu trúc cố định: It is + khoảng thời gian + since + S + Quá khứ đơn (V2/ed) (đã bao lâu kể từ khi ai đó làm gì).",
+        "whyCorrect": "Áp dụng công thức 'It's + thời gian + since + S + V2/ed', động từ cần chia ở Quá khứ đơn là 'left'.",
+        "distractorBreakdown": {
+          "is leaving": "Thì Hiện tại tiếp diễn sai ngữ pháp và ngữ nghĩa sau 'since' vì việc rời đi đã xảy ra cách đây một tiếng.",
+          "was leaving": "Thì Quá khứ tiếp diễn không dùng để chỉ thời điểm bắt đầu sau 'since' trong cấu trúc 'It is + thời gian + since'.",
+          "has left": "Sau 'since' trong cấu trúc tính mốc thời gian phải chia Quá khứ đơn, không dùng Hiện tại hoàn thành."
+        }
+      },
+      "id": "ex_48"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "He _______ up his mind yet.",
+      "options": [
+        "hasn't made",
+        "didn't make",
+        "wasn't making",
+        "wasn't make"
+      ],
+      "correctAnswer": "hasn't made",
+      "explanation": {
+        "translation": "Anh ấy vẫn chưa đưa ra quyết định.",
+        "keySignal": "yet (cuối câu phủ định)",
+        "rule": "Trạng từ 'yet' (vẫn chưa) đặt cuối câu phủ định hoặc nghi vấn là dấu hiệu đặc trưng của thì Hiện tại hoàn thành (have/has not + V3/ed).",
+        "whyCorrect": "Có 'yet' ở cuối câu phủ định với chủ ngữ 'He', chia Hiện tại hoàn thành phủ định 'hasn't made'.",
+        "distractorBreakdown": {
+          "didn't make": "Trong tiếng Anh chuẩn và bài thi TOEIC, trạng từ 'yet' ở cuối câu phủ định đi với thì Hiện tại hoàn thành, không chọn Quá khứ đơn.",
+          "wasn't making": "Thì Quá khứ tiếp diễn không dùng với trạng từ 'yet'.",
+          "wasn't make": "Sai hoàn toàn cấu trúc ngữ pháp vì 'wasn't' không đi trực tiếp với động từ nguyên mẫu 'make'."
+        }
+      },
+      "id": "ex_49"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "By the end of next year, George _______ English for two years.",
+      "options": [
+        "will learn",
+        "will have learned",
+        "would learn",
+        "has learned"
+      ],
+      "correctAnswer": "will have learned",
+      "explanation": {
+        "translation": "Tính đến cuối năm sau, George sẽ đã học tiếng Anh được hai năm.",
+        "keySignal": "By the end of next year + for two years",
+        "rule": "Cụm 'By + mốc thời gian tương lai' kết hợp 'for + khoảng thời gian' dùng thì Tương lai hoàn thành (will have + V3/ed).",
+        "whyCorrect": "Dấu hiệu 'By the end of next year' xác định điểm kết thúc ở tương lai, nên dùng Tương lai hoàn thành 'will have learned'.",
+        "distractorBreakdown": {
+          "will learn": "Thì Tương lai đơn không thể hiện sự hoàn tất tính đến một mốc thời gian trong tương lai ('By the end of next year').",
+          "would learn": "Thì tương lai trong quá khứ không phù hợp với mốc thời gian thực tế ở tương lai 'next year'.",
+          "has learned": "Thì Hiện tại hoàn thành chỉ tính đến hiện tại, không phù hợp với mốc 'By the end of next year'."
+        }
+      },
+      "id": "ex_50"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Tom and Mary _______ for Vietnam tomorrow.",
+      "options": [
+        "have left",
+        "leaving",
+        "leave",
+        "are leaving"
+      ],
+      "correctAnswer": "are leaving",
+      "explanation": {
+        "translation": "Ngày mai Tom và Mary sẽ lên đường đi Việt Nam.",
+        "keySignal": "tomorrow + động từ di chuyển 'leave'",
+        "rule": "Thì Hiện tại tiếp diễn (am/is/are + V-ing) được dùng để diễn tả một kế hoạch, dự định chắc chắn trong tương lai gần, đặc biệt phổ biến với các động từ di chuyển (go, come, leave, arrive).",
+        "whyCorrect": "Diễn tả kế hoạch khởi hành đã được sắp xếp của hai người vào ngày mai ('tomorrow'), dùng Hiện tại tiếp diễn 'are leaving'.",
+        "distractorBreakdown": {
+          "have left": "Thì Hiện tại hoàn thành không dùng với trạng từ chỉ tương lai 'tomorrow'.",
+          "leaving": "Thiếu trợ động từ 'are' nên không tạo thành động từ chính hoàn chỉnh cho câu.",
+          "leave": "Thì Hiện tại đơn chỉ dùng cho lịch trình cố định của phương tiện/tổ chức (tàu, xe, chuyến bay), còn kế hoạch cá nhân của 'Tom and Mary' dùng Hiện tại tiếp diễn."
+        }
+      },
+      "id": "ex_51"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "I _______ this film twice.",
+      "options": [
+        "have seen",
+        "will see",
+        "saw",
+        "see"
+      ],
+      "correctAnswer": "have seen",
+      "explanation": {
+        "translation": "Tôi đã xem bộ phim này hai lần rồi.",
+        "keySignal": "twice (số lần trải nghiệm)",
+        "rule": "Thì Hiện tại hoàn thành (have/has + V3/ed) dùng để nói về kinh nghiệm, trải nghiệm hoặc số lần làm việc gì tính đến hiện tại (once, twice, three times, several times).",
+        "whyCorrect": "Trạng từ 'twice' chỉ số lần đã trải nghiệm cho đến hiện tại mà không nêu mốc quá khứ cụ thể, nên chia Hiện tại hoàn thành 'have seen'.",
+        "distractorBreakdown": {
+          "will see": "Thì Tương lai đơn không phù hợp với việc kể lại số lần đã trải nghiệm 'twice'.",
+          "saw": "Thì Quá khứ đơn dùng khi có thời điểm quá khứ xác định; khi chỉ nêu số lần trải nghiệm không rõ lúc nào thì dùng Hiện tại hoàn thành.",
+          "see": "Thì Hiện tại đơn diễn tả thói quen lặp lại thường xuyên, không dùng với số lần trải nghiệm tích lũy 'twice'."
+        }
+      },
+      "id": "ex_52"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "She _______ a lot of new books.",
+      "options": [
+        "has just bought",
+        "had just bought",
+        "bought",
+        "buys"
+      ],
+      "correctAnswer": "has just bought",
+      "explanation": {
+        "translation": "Cô ấy vừa mới mua rất nhiều sách mới.",
+        "keySignal": "just (vừa mới)",
+        "rule": "Trạng từ 'just' (vừa mới xảy ra) đứng giữa trợ động từ và phân từ hai (have/has + just + V3/ed) là dấu hiệu chuẩn của thì Hiện tại hoàn thành.",
+        "whyCorrect": "Câu không có mốc quá khứ khác và dùng trạng từ 'just' để chỉ hành động vừa mới diễn ra gần hiện tại, nên chia Hiện tại hoàn thành 'has just bought'.",
+        "distractorBreakdown": {
+          "had just bought": "Thì Quá khứ hoàn thành cần có một mốc hoặc hành động quá khứ khác xảy ra sau đó làm điểm đối chiếu.",
+          "bought": "Khi đi với trạng từ 'just' (vừa mới) mà không có mốc quá khứ đi kèm, ngữ pháp chuẩn TOEIC dùng Hiện tại hoàn thành.",
+          "buys": "Thì Hiện tại đơn chỉ thói quen, không kết hợp với trạng từ 'just' mang nghĩa 'vừa mới xong'."
+        }
+      },
+      "id": "ex_53"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "By next month, I _______ my first novel.",
+      "options": [
+        "am going to finish",
+        "will have finished",
+        "finish",
+        "will finish"
+      ],
+      "correctAnswer": "will have finished",
+      "explanation": {
+        "translation": "Tính đến tháng tới, tôi sẽ hoàn thành xong cuốn tiểu thuyết đầu tay của mình.",
+        "keySignal": "By next month",
+        "rule": "By + mốc thời gian tương lai -> chia thì Tương lai hoàn thành (will have + V3/ed) để diễn tả hành động hoàn tất trước thời điểm đó.",
+        "whyCorrect": "Cụm 'By next month' là dấu hiệu kinh điển của thì tương lai hoàn thành, chọn 'will have finished'.",
+        "distractorBreakdown": {
+          "am going to finish": "Tương lai gần diễn tả dự định sắp tới, không nhấn mạnh sự hoàn tất trước một mốc thời gian tương lai như 'By next month'.",
+          "finish": "Thì hiện tại đơn dùng cho thói quen hoặc lịch trình cố định, sai về mốc thời gian tương lai hoàn thành.",
+          "will finish": "Thì tương lai đơn thiếu ý nhấn mạnh hành động đã hoàn thành tính đến trước thời điểm 'next month'."
+        }
+      },
+      "id": "ex_54"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Phong _______ at the university so far.",
+      "options": [
         "has worked",
-        "worked"
+        "worked",
+        "had worked",
+        "was working"
       ],
-      "correctAnswer": "works",
+      "correctAnswer": "has worked",
       "explanation": {
-        "translation": "Mặc dù ông Tanaka thường làm việc tại nhà vào các ngày thứ Sáu, hôm nay ông ấy đang tham dự một cuộc họp hội đồng quản trị khẩn cấp tại trụ sở chính.",
-        "keySignal": "Trạng từ tần suất <mark>usually</mark> đi kèm thói quen định kỳ <mark>on Fridays</mark> (vào các ngày thứ Sáu hàng tuần).",
-        "rule": "Hiện tại đơn dùng để diễn tả thói quen, tập quán hoặc hành vi lặp đi lặp lại đều đặn theo chu kỳ.",
-        "whyCorrect": "Vế câu diễn tả thói quen cố định thường nhật (usually ... on Fridays) đối lập với hành động tạm thời bất thường hôm nay (he is attending ... today), do đó động từ chính phải chia ở Hiện tại đơn ngôi thứ ba số ít: <span style=\"color: #22c55e; font-weight: bold;\">'works'</span>.",
+        "translation": "Cho đến nay, Phong đã làm việc tại trường đại học.",
+        "keySignal": "so far",
+        "rule": "Trạng từ 'so far' (cho đến nay) đi với thì Hiện tại hoàn thành (has/have + V3/ed).",
+        "whyCorrect": "Dấu hiệu 'so far' chỉ khoảng thời gian từ quá khứ kéo dài đến hiện tại; chủ ngữ 'Phong' số ít nên chia 'has worked'.",
         "distractorBreakdown": {
-          "optionB (is working)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại tiếp diễn chỉ dùng cho hành động tạm thời hoặc đang diễn ra, mâu thuẫn với thói quen 'usually on Fridays'.",
-          "optionC (has worked)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại hoàn thành nhấn mạnh kết quả hoặc trải nghiệm tính đến hiện tại, không dùng cho lịch trình đều đặn có 'usually'.",
-          "optionD (worked)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Quá khứ đơn chỉ hành động đã kết thúc hoàn toàn trong quá khứ, không phản ánh thói quen vẫn tiếp diễn ở hiện tại."
+          "worked": "Thì quá khứ đơn diễn tả việc đã chấm dứt hoàn toàn trong quá khứ, trái với 'so far'.",
+          "had worked": "Thì quá khứ hoàn thành cần một mốc hoặc hành động khác xảy ra trong quá khứ làm điểm tựa.",
+          "was working": "Thì quá khứ tiếp diễn dùng cho hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ."
         }
-      }
+      },
+      "id": "ex_55"
     },
     {
-      "id": "ex_02",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "The marketing department <u>_______</u> a customized promotional campaign for our premium clients this week.",
+      "prompt": "What _______ during the last few weeks?",
       "options": [
-        "develops",
-        "is developing",
-        "have developed",
-        "develop"
+        "were you doing",
+        "did you do",
+        "have you been doing",
+        "had you been doing"
       ],
-      "correctAnswer": "is developing",
+      "correctAnswer": "have you been doing",
       "explanation": {
-        "translation": "Bộ phận tiếp thị đang phát triển một chiến dịch quảng bá được thiết kế riêng cho các khách hàng cao cấp của chúng tôi trong tuần này.",
-        "keySignal": "Cụm trạng từ chỉ thời gian tạm thời <mark>this week</mark> (trong tuần này).",
-        "rule": "Hiện tại tiếp diễn diễn tả một dự án hoặc hành động tạm thời diễn ra trong một khoảng thời gian giới hạn quanh thời điểm nói (around the present time).",
-        "whyCorrect": "'This week' biểu thị một khoảng thời gian tạm thời, chưa hoàn tất. Chủ ngữ 'The marketing department' là danh từ tập hợp số ít chỉ một bộ phận, nên dạng tiếp diễn tương ứng là <span style=\"color: #22c55e; font-weight: bold;\">'is developing'</span>.",
+        "translation": "Bạn đã làm gì suốt mấy tuần vừa qua vậy?",
+        "keySignal": "during the last few weeks",
+        "rule": "Cụm 'during/in the last/past + khoảng thời gian' diễn tả khoảng thời gian kéo dài đến hiện tại -> dùng Hiện tại hoàn thành hoặc Hiện tại hoàn thành tiếp diễn.",
+        "whyCorrect": "'During the last few weeks' nối quá khứ gần với hiện tại, chọn 'have you been doing' để nhấn mạnh quá trình liên tục.",
         "distractorBreakdown": {
-          "optionA (develops)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại đơn ám chỉ hành động thường trực, bất biến hoặc diễn ra quanh năm, không phù hợp với dự án ngắn hạn giới hạn trong 'this week'.",
-          "optionC (have developed)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> về cả thì và hòa hợp chủ-vị: chủ ngữ 'The marketing department' là số ít (phải dùng 'has' nếu chia hoàn thành) và thì này không nhấn mạnh tiến độ công việc đang chạy trong tuần này.",
-          "optionD (develop)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> về ngữ pháp vì chủ ngữ 'The marketing department' là danh từ số ít, động từ không thể để nguyên mẫu không chia."
+          "were you doing": "Thì quá khứ tiếp diễn chỉ hành động tại một thời điểm quá khứ, không dùng với 'during the last few weeks' kéo dài tới hiện tại.",
+          "did you do": "Thì quá khứ đơn dùng cho sự việc đã kết thúc hẳn trong quá khứ, không gắn với hiện tại.",
+          "had you been doing": "Thì quá khứ hoàn thành tiếp diễn dùng để diễn tả việc kéo dài trước một mốc quá khứ, không có mốc quá khứ ở đây."
         }
-      }
+      },
+      "id": "ex_56"
     },
     {
-      "id": "ex_03",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "Dr. Evans firmly <u>_______</u> that the proposed corporate merger will benefit both companies in the long term.",
-      "options": [
-        "is believing",
-        "believes",
-        "are believing",
-        "believe"
-      ],
-      "correctAnswer": "believes",
-      "explanation": {
-        "translation": "Tiến sĩ Evans tin tưởng vững chắc rằng thương vụ sáp nhập doanh nghiệp được đề xuất sẽ mang lại lợi ích lâu dài cho cả hai công ty.",
-        "keySignal": "Động từ trạng thái chỉ niềm tin/nhận thức <mark>believe</mark> kết hợp trạng từ chỉ mức độ kiên định <mark>firmly</mark>.",
-        "rule": "Stative Verbs chỉ niềm tin, ý kiến, nhận thức cá nhân (believe, think, know, understand) KHÔNG BAO GIỜ chia ở các thì tiếp diễn.",
-        "whyCorrect": "'Believe' là động từ trạng thái biểu thị niềm tin nội tâm cố định. Chủ ngữ 'Dr. Evans' là danh từ số ít (ngôi thứ ba số ít), do đó dạng đúng duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'believes'</span>.",
-        "distractorBreakdown": {
-          "optionA (is believing)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> nguyên tắc Stative Verbs: 'believe' không tồn tại ở dạng V-ing tiếp diễn trong tiếng Anh tiêu chuẩn.",
-          "optionC (are believing)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cả về quy tắc Stative Verbs lẫn hòa hợp chủ-vị ('Dr. Evans' là số ít không thể đi với trợ động từ 'are').",
-          "optionD (believe)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> hòa hợp chủ-vị vì chủ ngữ 'Dr. Evans' là ngôi thứ 3 số ít, động từ bắt buộc phải thêm đuôi '-s'."
-        }
-      }
-    },
-    {
-      "id": "ex_04",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "According to the official conference itinerary, the opening keynote address <u>_______</u> tomorrow at precisely 09:00 AM.",
-      "options": [
-        "begins",
-        "is beginning",
-        "began",
-        "will have begun"
-      ],
-      "correctAnswer": "begins",
-      "explanation": {
-        "translation": "Theo lịch trình hội nghị chính thức, bài diễn văn khai mạc bắt đầu vào lúc 9:00 đúng sáng mai.",
-        "keySignal": "Cụm <mark>According to the official conference itinerary</mark> (Theo lịch trình hội nghị chính thức) kết hợp mốc giờ cụ thể <mark>at precisely 09:00 AM</mark>.",
-        "rule": "Hiện tại đơn được dùng để diễn tả các sự kiện diễn ra trong tương lai nhưng được ấn định theo thời gian biểu, lịch trình cố định hoặc chương trình chính thức (Official Schedule/Timetable).",
-        "whyCorrect": "Bài phát biểu được cố định theo chương trình hội nghị đã ban hành. Với lịch trình công cộng/chính thức, người bản xứ dùng Hiện tại đơn ngôi thứ ba số ít: <span style=\"color: #22c55e; font-weight: bold;\">'begins'</span>.",
-        "distractorBreakdown": {
-          "optionB (is beginning)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại tiếp diễn dùng cho kế hoạch/sắp xếp cá nhân (personal arrangements), không dùng cho sự kiện cố định theo thời gian biểu chính thức của tổ chức/hội nghị.",
-          "optionC (began)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'tomorrow' chỉ mốc thời gian trong tương lai, không thể dùng thì Quá khứ đơn.",
-          "optionD (will have begun)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Tương lai hoàn thành diễn tả hành động sẽ hoàn tất trước một thời điểm khác trong tương lai, không dùng để nêu mốc giờ bắt đầu của một sự kiện."
-        }
-      }
-    },
-    {
-      "id": "ex_05",
       "type": "choice",
       "difficulty": 1,
-      "prompt": "Why are you calling a private taxi? You know that Brian <u>_______</u> to give colleagues a ride if they ask politely.",
+      "prompt": "Up to now, the teacher _______ our class five tests.",
       "options": [
-        "never refuses",
-        "is never refusing",
-        "never refuse",
-        "is refusing never"
+        "has given",
+        "had given",
+        "gives",
+        "is giving"
       ],
-      "correctAnswer": "never refuses",
+      "correctAnswer": "has given",
       "explanation": {
-        "translation": "Tại sao bạn lại gọi taxi riêng thế? Bạn thừa biết là Brian chưa bao giờ từ chối cho đồng nghiệp đi nhờ xe nếu họ hỏi một cách lịch sự mà.",
-        "keySignal": "Trạng từ tần suất <mark>never</mark> và cấu trúc nêu sự thật về tính cách/thói quen của một người: <mark>You know that Brian...</mark>.",
-        "rule": "Hiện tại đơn dùng để chỉ bản tính, thói quen thường trực hoặc quy luật ứng xử của một người. Vị trí trạng từ tần suất: đứng trước động từ thường.",
-        "whyCorrect": "Hành động từ chối/không từ chối ở đây là một nguyên tắc sống, đặc điểm tính cách bất biến của Brian. Chủ ngữ 'Brian' là số ít nên động từ chia 'refuses', trạng từ 'never' đứng trước: <span style=\"color: #22c55e; font-weight: bold;\">'never refuses'</span>.",
+        "translation": "Cho đến nay, giáo viên đã cho lớp chúng tôi làm năm bài kiểm tra.",
+        "keySignal": "Up to now; five tests",
+        "rule": "'Up to now' (cho đến bây giờ) + số lượng kết quả ('five tests') -> dùng Hiện tại hoàn thành (has/have + V3/ed).",
+        "whyCorrect": "Cụm 'Up to now' và kết quả 'five tests' yêu cầu thì hiện tại hoàn thành; chủ ngữ 'the teacher' số ít dùng 'has given'.",
         "distractorBreakdown": {
-          "optionB (is never refusing)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại tiếp diễn không dùng để mô tả một đặc tính/thói quen ổn định và tích cực của một cá nhân.",
-          "optionC (never refuse)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> lỗi hòa hợp chủ-vị: Chủ ngữ 'Brian' là ngôi thứ ba số ít nên động từ bắt buộc phải chia đuôi '-s' ('refuses').",
-          "optionD (is refusing never)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> trật tự từ nghiêm trọng (trạng từ 'never' không bao giờ đứng sau V-ing) và sai thì."
+          "had given": "Thì quá khứ hoàn thành sai vì 'Up to now' gắn với mốc hiện tại, không phải quá khứ.",
+          "gives": "Thì hiện tại đơn chỉ thói quen lặp lại, không đi với cụm chỉ mốc tích lũy 'Up to now'.",
+          "is giving": "Thì hiện tại tiếp diễn chỉ hành động ngay lúc nói, không phù hợp với tổng kết 'five tests' từ trước đến nay."
         }
-      }
+      },
+      "id": "ex_57"
     },
     {
-      "id": "ex_06",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Our chief technology officer [A] is believing that the [B] newly installed security software [C] provides adequate protection against emerging cyber [D] threats.",
+      "prompt": "He is tired because he _______ all day.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "had worked",
+        "worked",
+        "has been working",
+        "was working"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "has been working",
       "explanation": {
-        "translation": "Giám đốc công nghệ của chúng tôi tin rằng phần mềm bảo mật mới được cài đặt cung cấp sự bảo vệ đầy đủ trước các mối đe dọa an ninh mạng mới nổi.",
-        "keySignal": "Động từ chỉ niềm tin/nhận thức trí tuệ: <mark>believe</mark>.",
-        "rule": "Động từ trạng thái (Stative Verbs) như 'believe' không bao giờ được dùng ở thì tiếp diễn trong cấu trúc diễn đạt niềm tin hoặc quan điểm.",
-        "whyCorrect": "Phần gạch chân [A] 'is believing' vi phạm quy tắc động từ chỉ trạng thái nhận thức. Cần sửa thành 'believes' để hòa hợp với chủ ngữ số ít 'Our chief technology officer'.",
+        "translation": "Anh ấy đang mệt vì đã làm việc suốt cả ngày.",
+        "keySignal": "is tired; all day",
+        "rule": "Kết quả ở hiện tại ('is tired') do một hành động kéo dài liên tục ('all day') gây ra -> dùng Hiện tại hoàn thành tiếp diễn (has/have been + V-ing).",
+        "whyCorrect": "Động từ chính 'is' ở hiện tại kết hợp với 'all day' chỉ quá trình kéo dài đến hiện tại, chọn 'has been working'.",
         "distractorBreakdown": {
-          "B (newly installed)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Trạng từ 'newly' bổ nghĩa cho phân từ quá khứ đóng vai trò tính từ 'installed' để bổ nghĩa cho danh từ 'software'.",
-          "C (provides)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia Hiện tại đơn số ít hòa hợp với chủ ngữ số ít 'security software' (sự thật hiển nhiên về tính năng).",
-          "D (threats)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ số nhiều đếm được đi sau tính từ 'cyber' để tạo thành cụm danh từ chuẩn xác."
+          "had worked": "Thì quá khứ hoàn thành không khớp với vế kết quả ở hiện tại 'He is tired'.",
+          "worked": "Thì quá khứ đơn chỉ sự việc đã qua, không thể hiện tính liên tục suốt cả ngày dẫn tới trạng thái mệt hiện tại.",
+          "was working": "Thì quá khứ tiếp diễn không liên kết nguyên nhân - kết quả với hiện tại đơn 'is tired'."
         }
-      }
+      },
+      "id": "ex_58"
     },
     {
-      "id": "ex_07",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "At the moment, our research department [A] conducts an extensive feasibility study to [B] determine whether our factory [C] can transition to solar energy [D] cost-effectively.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "translation": "Hiện tại, bộ phận nghiên cứu của chúng tôi đang tiến hành một nghiên cứu khả thi sâu rộng để xác định xem nhà máy của chúng tôi có thể chuyển đổi sang năng lượng mặt trời một cách hiệu quả về mặt chi phí hay không.",
-        "keySignal": "Cụm trạng từ thời gian đứng đầu câu: <mark>At the moment</mark> (Ngay lúc này / Hiện thời).",
-        "rule": "'At the moment' là dấu hiệu đặc trưng tuyệt đối của thì Hiện tại tiếp diễn, mô tả hành động đang diễn ra ngay tại thời điểm nói.",
-        "whyCorrect": "Phần gạch chân [A] chia 'conducts' (Hiện tại đơn) là sai vì xung đột với dấu hiệu 'At the moment'. Phải sửa thành 'is conducting' để thể hiện hoạt động nghiên cứu đang diễn ra trong hiện tại.",
-        "distractorBreakdown": {
-          "B (determine)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ nguyên mẫu có 'to' (infinitive of purpose: to determine) chỉ mục đích của cuộc nghiên cứu.",
-          "C (can transition)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ khiếm khuyết 'can' đi kèm động từ nguyên thể 'transition' trong mệnh đề danh ngữ phụ thuộc 'whether...'.",
-          "D (cost-effectively)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Trạng từ ghép hợp lệ bổ nghĩa cho động từ 'transition'."
-        }
-      }
-    },
-    {
-      "id": "ex_08",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "The executive chef [A] is tasting the mushroom soup [B] right now to verify whether it [C] is tasting too salty for [D] the banquet guests.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "translation": "Bếp trưởng điều hành đang nếm món súp nấm ngay lúc này để kiểm tra xem nó có vị quá mặn đối với các thực khách dự tiệc hay không.",
-        "keySignal": "Liên từ <mark>whether</mark>, chủ ngữ <mark>it</mark> (chỉ món súp nấm) và tính từ <mark>too salty</mark>.",
-        "rule": "Động từ 'taste' có hai cách dùng: Khi chủ ngữ là NGƯỜI thực hiện hành động nếm -> Dynamic (được dùng tiếp diễn: 'is tasting'). Khi chủ ngữ là VẬT mang vị giác nào đó đi kèm tính từ -> Linking/Stative verb (bắt buộc dùng thì đơn: 'tastes').",
-        "whyCorrect": "Phần gạch chân [C] 'is tasting' sai bản chất vì chủ ngữ là 'it' (món súp), mô tả hương vị của món ăn (trạng thái tĩnh), không phải hành động nếm của con người. Phải sửa thành 'tastes'.",
-        "distractorBreakdown": {
-          "A (is tasting)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Chủ ngữ là 'The executive chef' (con người) đang thực hiện hành vi nếm có chủ đích, đi kèm 'right now' nên dùng Hiện tại tiếp diễn hoàn toàn chuẩn xác.",
-          "B (right now)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Trạng từ chỉ thời gian bổ nghĩa cho hành động đang diễn ra của người đầu bếp.",
-          "D (the banquet guests)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ làm tân ngữ sau giới từ 'for'."
-        }
-      }
-    },
-    {
-      "id": "ex_09",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "The express shuttle bus connecting [A] Terminal 1 and Terminal 2 [B] is departing every fifteen minutes, so international transit passengers [C] rarely have to wait [D] long.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "translation": "Xe buýt trung chuyển tốc hành kết nối Nhà ga 1 và Nhà ga 2 khởi hành cứ mỗi 15 phút một chuyến, vì vậy hành khách quá cảnh quốc tế hiếm khi phải chờ đợi lâu.",
-        "keySignal": "Cụm trạng từ tần suất chu kỳ: <mark>every fifteen minutes</mark> (cứ mỗi 15 phút).",
-        "rule": "Lịch trình phương tiện giao thông công cộng vận hành theo chu kỳ cố định bắt buộc phải dùng thì Hiện tại đơn, không dùng thì tiếp diễn.",
-        "whyCorrect": "Phần gạch chân [B] 'is departing' là sai vì đây là tần suất lặp lại theo thời gian biểu cố định của xe buýt ('every fifteen minutes'). Phải sửa thành 'departs' (Hiện tại đơn số ít hòa hợp với 'The express shuttle bus').",
-        "distractorBreakdown": {
-          "A (Terminal 1 and Terminal 2)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ riêng chỉ hai địa điểm kết nối với nhau bằng liên từ 'and'.",
-          "C (rarely have to wait)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Trạng từ tần suất 'rarely' đứng trước động từ bán khiếm khuyết 'have to' đi kèm động từ nguyên thể 'wait'.",
-          "D (long)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: 'Long' đóng vai trò là trạng từ chỉ thời lượng đứng sau động từ 'wait'."
-        }
-      }
-    },
-    {
-      "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "Mr. Henderson [A] owns several successful retail branches across the province and [B] is currently having [C] a modern warehouse facility [D] in the industrial park.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "translation": "Ông Henderson sở hữu nhiều chi nhánh bán lẻ thành công trên khắp tỉnh và hiện có một cơ sở nhà kho hiện đại trong khu công nghiệp.",
-        "keySignal": "Động từ <mark>have</mark> đi kèm tân ngữ sở hữu <mark>a modern warehouse facility</mark> (một cơ sở nhà kho).",
-        "rule": "Khi động từ 'HAVE' mang nghĩa sở hữu tài sản (= possess/own), nó là động từ chỉ trạng thái (Stative Verb) và KHÔNG ĐƯỢC chia ở thì tiếp diễn, bất chấp việc có trạng từ 'currently'.",
-        "whyCorrect": "Phần gạch chân [B] 'is currently having' là bẫy kinh điển. Dù có 'currently', nhưng vì 'have' ở đây mang nghĩa sở hữu bất động sản chứ không phải hành động ăn uống hay trải nghiệm, nên bắt buộc phải sửa thành 'currently has'.",
-        "distractorBreakdown": {
-          "A (owns)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Hiện tại đơn chỉ quyền sở hữu vĩnh viễn, hòa hợp với chủ ngữ số ít 'Mr. Henderson'.",
-          "C (a modern warehouse facility)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ đơn có mạo từ 'a' + tính từ 'modern' + danh từ ghép 'warehouse facility'.",
-          "D (in the industrial park)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ nơi chốn chính xác."
-        }
-      }
-    },
-    {
-      "id": "ex_11",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 1,
-      "prompt": "Please lower your voice while passing the boardroom; the human resources manager <u>_______</u>_ (interview) a shortlisted candidate.",
-      "options": [],
-      "correctAnswer": "is interviewing",
+      "prompt": "She _______ in the departure lounge for a long time.",
+      "options": [
+        "waits",
+        "is waiting",
+        "was waiting",
+        "has waited"
+      ],
+      "correctAnswer": "has waited",
       "explanation": {
-        "translation": "Vui lòng nói nhỏ khi đi ngang qua phòng họp; trưởng phòng nhân sự đang phỏng vấn một ứng viên trong danh sách rút gọn.",
-        "keySignal": "Mệnh đề mệnh lệnh cảnh báo hành vi tức thời: <mark>Please lower your voice while passing...</mark>.",
-        "rule": "Các câu mệnh lệnh (Look!, Listen!, Please be quiet!, Please lower your voice) cho thấy hành động ở mệnh đề tiếp theo đang diễn ra ngay lúc nói, bắt buộc dùng Hiện tại tiếp diễn.",
-        "whyCorrect": "Hành vi phỏng vấn đang diễn ra ngay tại thời điểm người nói nhắc nhở nói nhỏ. Chủ ngữ 'the human resources manager' là số ít, động từ hành động là 'interview' -> chia thành <span style=\"color: #22c55e; font-weight: bold;\">'is interviewing'</span>.",
+        "translation": "Cô ấy đã đợi ở phòng chờ khởi hành một thời gian dài rồi.",
+        "keySignal": "for a long time",
+        "rule": "'For + khoảng thời gian' không có mốc quá khứ đi kèm -> ưu tiên chia Hiện tại hoàn thành (has/have + V3/ed).",
+        "whyCorrect": "Dấu hiệu 'for a long time' diễn tả hành động bắt đầu từ quá khứ và kéo dài đến hiện tại; chủ ngữ 'She' chia 'has waited'.",
         "distractorBreakdown": {
-          "interviews (Hiện tại đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì không diễn tả được tính chất đang diễn ra tức thời của sự việc khiến người khác phải giữ trật tự.",
-          "interviewed (Quá khứ đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì nếu cuộc phỏng vấn đã hoàn tất thì không cần phải yêu cầu người khác hạ giọng ngay lúc này.",
-          "has interviewed (Hiện tại hoàn thành)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì thì này chỉ kết quả của hành động đã xong, mâu thuẫn với bối cảnh đang cần giữ yên tĩnh."
+          "waits": "Thì hiện tại đơn không dùng để diễn tả khoảng thời gian kéo dài 'for a long time' tính đến hiện tại.",
+          "is waiting": "Thì hiện tại tiếp diễn chỉ hành động tại thời điểm nói, không kết hợp với 'for + khoảng thời gian'.",
+          "was waiting": "Thì quá khứ tiếp diễn dùng khi có mốc hoặc hành động quá khứ khác xen vào, không tự đứng với 'for a long time' nếu thiếu ngữ cảnh quá khứ."
         }
-      }
+      },
+      "id": "ex_59"
     },
     {
-      "id": "ex_12",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 1,
-      "prompt": "Pure water <u>_______</u>_ (boil) at 100 degrees Celsius under standard atmospheric pressure.",
-      "options": [],
-      "correctAnswer": "boils",
+      "prompt": "I hope you _______ more carefully in the future.",
+      "options": [
+        "write",
+        "wrote",
+        "would write",
+        "will write"
+      ],
+      "correctAnswer": "will write",
       "explanation": {
-        "translation": "Nước tinh khiết sôi ở 100 độ C dưới áp suất khí quyển tiêu chuẩn.",
-        "keySignal": "Quy luật vật lý tự nhiên: <mark>at 100 degrees Celsius under standard atmospheric pressure</mark>.",
-        "rule": "Hiện tại đơn là thì duy nhất được dùng để diễn tả quy luật tự nhiên, sự thật khoa học hiển nhiên (Universal truths / Scientific facts).",
-        "whyCorrect": "'Pure water' là danh từ không đếm được (tính là ngôi thứ ba số ít). Hiện tượng nước sôi ở 100 độ C là chân lý khoa học vĩnh cửu, do đó động từ bắt buộc chia ở Hiện tại đơn thêm '-s': <span style=\"color: #22c55e; font-weight: bold;\">'boils'</span>.",
+        "translation": "Tôi hy vọng bạn sẽ viết cẩn thận hơn trong tương lai.",
+        "keySignal": "I hope; in the future",
+        "rule": "Động từ 'hope' ở hiện tại + dấu hiệu tương lai 'in the future' -> mệnh đề sau dùng Tương lai đơn (will + V-nguyên mẫu).",
+        "whyCorrect": "Cụm 'in the future' chỉ thời điểm tương lai và 'I hope' ở hiện tại nên chia 'will write'.",
         "distractorBreakdown": {
-          "is boiling (Hiện tại tiếp diễn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'is boiling' chỉ một ấm nước/nồi nước cụ thể đang sôi trên bếp lúc này, không diễn đạt chân lý khoa học khái quát.",
-          "boiled (Quá khứ đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì chân lý khoa học không thuộc về riêng quá khứ mà luôn đúng ở mọi thời đại.",
-          "will boil (Tương lai đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì đây không phải là dự đoán tương lai mà là một đặc tính vật lý sẵn có."
+          "write": "Thì hiện tại đơn không phù hợp với ngữ cảnh mong muốn hướng về tương lai có 'in the future'.",
+          "wrote": "Thì quá khứ đơn mâu thuẫn hoàn toàn với cụm 'in the future'.",
+          "would write": "'Would' dùng trong câu tường thuật quá khứ hoặc điều kiện loại 2, không đi sau 'I hope' ở hiện tại."
         }
-      }
+      },
+      "id": "ex_60"
     },
     {
-      "id": "ex_13",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "I <u>_______</u>_ (think) about applying for the regional marketing director position in Tokyo, but I haven't reached a final decision yet.",
-      "options": [],
-      "correctAnswer": "am thinking",
+      "prompt": "She _______ English before she came to England.",
+      "options": [
+        "had studied",
+        "studied",
+        "would study",
+        "studies"
+      ],
+      "correctAnswer": "had studied",
       "explanation": {
-        "translation": "Tôi đang cân nhắc về việc nộp đơn ứng tuyển vào vị trí giám đốc tiếp thị khu vực tại Tokyo, nhưng tôi vẫn chưa đưa ra quyết định cuối cùng.",
-        "keySignal": "Vế chỉ sự việc đang đắn đo chưa ngã ngũ: <mark>but I haven't reached a final decision yet</mark> kết hợp giới từ <mark>about</mark>.",
-        "rule": "Khi 'think' đi kèm giới từ 'about/of' mang nghĩa suy ngẫm, cân nhắc, tính toán một kế hoạch (mental process/considering), nó là động từ hành động (Dynamic verb) và được phép chia ở thì Hiện tại tiếp diễn.",
-        "whyCorrect": "Người nói không nêu quan điểm 'nghĩ rằng...' (stative: think that), mà đang trong quá trình cân nhắc một quyết định nghề nghiệp (dynamic process). Với chủ ngữ 'I', dạng tiếp diễn là <span style=\"color: #22c55e; font-weight: bold;\">'am thinking'</span>.",
+        "translation": "Cô ấy đã học tiếng Anh trước khi đến nước Anh.",
+        "keySignal": "before she came",
+        "rule": "Hai hành động trong quá khứ nối bằng 'before': hành động xảy ra trước chia Quá khứ hoàn thành (had + V3/ed), hành động xảy ra sau chia Quá khứ đơn.",
+        "whyCorrect": "Việc học tiếng Anh xảy ra trước thời điểm quá khứ 'came', do đó chia quá khứ hoàn thành 'had studied'.",
         "distractorBreakdown": {
-          "think (Hiện tại đơn)": "Không chuẩn xác trong ngữ cảnh này: 'I think' thường dùng để đưa ra ý kiến/quan điểm ('I think it's good'), trong khi ở đây đang diễn tả quá trình trăn trở nội tâm chưa dứt.",
-          "thought (Quá khứ đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì việc cân nhắc vẫn đang diễn ra ('haven't reached a final decision yet'), chưa chấm dứt trong quá khứ.",
-          "have thought (Hiện tại hoàn thành)": "Kém tự nhiên so với 'am thinking' vì vế sau nhấn mạnh sự chưa dứt khoát của một tiến trình tư duy đang chạy ở hiện tại."
+          "studied": "Quá khứ đơn không làm rõ thứ tự xảy ra trước so với hành động 'came' trong câu có 'before'.",
+          "would study": "'Would + V' diễn tả tương lai trong quá khứ (xảy ra sau), ngược nghĩa với 'before'.",
+          "studies": "Thì hiện tại đơn không hòa hợp với động từ quá khứ 'came'."
         }
-      }
+      },
+      "id": "ex_61"
     },
     {
-      "id": "ex_14",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "Due to ongoing global supply chain disruptions, international freight shipping rates <u>_______</u>_ (rise) steadily this quarter.",
-      "options": [],
-      "correctAnswer": "are rising",
-      "explanation": {
-        "translation": "Do sự gián đoạn chuỗi cung ứng toàn cầu đang tiếp diễn, cước vận chuyển hàng hóa quốc tế đang tăng đều đặn trong quý này.",
-        "keySignal": "Trạng từ xu hướng <mark>steadily</mark> (đều đặn) đi kèm khung thời gian biến động <mark>this quarter</mark> (trong quý này).",
-        "rule": "Hiện tại tiếp diễn được dùng để mô tả một xu hướng biến thiên, thay đổi dần dần trên thị trường (Trends and changing situations) đi kèm các động từ như rise, fall, grow, increase.",
-        "whyCorrect": "Chủ ngữ 'international freight shipping rates' là danh từ số nhiều. Hành động giá cước tăng là một xu thế biến động tạm thời trong quý này, do đó động từ bắt buộc chia ở Hiện tại tiếp diễn: <span style=\"color: #22c55e; font-weight: bold;\">'are rising'</span>.",
-        "distractorBreakdown": {
-          "rise (Hiện tại đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại đơn chỉ quy luật bất biến hoặc chân lý cố định, không phản ánh được xu hướng biến thiên tạm thời của thị trường trong 'this quarter'.",
-          "rose (Quá khứ đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'this quarter' và 'ongoing disruptions' cho thấy xu hướng tăng vẫn đang tiếp diễn ở hiện tại, chưa chấm dứt.",
-          "have risen (Hiện tại hoàn thành)": "Không phù hợp bằng thì tiếp diễn khi có trạng từ chỉ tiến trình tiếp diễn 'steadily'."
-        }
-      }
-    },
-    {
-      "id": "ex_15",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "Our department director is extremely frustrated because the external software vendor <u>_______</u>_ (always / miss) critical project deadlines without prior notification.",
-      "options": [],
-      "correctAnswer": "is always missing",
+      "prompt": "Before you asked, the letter _______.",
+      "options": [
+        "has been written",
+        "was written",
+        "had been written",
+        "had written"
+      ],
+      "correctAnswer": "had been written",
       "explanation": {
-        "translation": "Giám đốc bộ phận của chúng tôi vô cùng bực bội vì nhà cung cấp phần mềm bên ngoài luôn trễ các hạn chót quan trọng của dự án mà không thông báo trước.",
-        "keySignal": "Cảm xúc tiêu cực bực tức <mark>is extremely frustrated</mark> kết hợp trạng từ <mark>always</mark> và hành vi tiêu cực <mark>miss critical project deadlines</mark>.",
-        "rule": "Cấu trúc đặc biệt: S + be + always/constantly/forever + V-ing dùng để diễn đạt sự phàn nàn, khó chịu, bực mình trước một hành động tiêu cực lặp đi lặp lại quá nhiều lần (Complaints and irritation).",
-        "whyCorrect": "Ngữ cảnh thể hiện rõ sự bực tức của giám đốc ('is extremely frustrated'). Chủ ngữ 'the external software vendor' là ngôi thứ ba số ít, kết hợp với trạng từ 'always' tạo thành: <span style=\"color: #22c55e; font-weight: bold;\">'is always missing'</span>.",
+        "translation": "Trước khi bạn hỏi thì bức thư đã được viết xong rồi.",
+        "keySignal": "Before you asked; the letter",
+        "rule": "Hành động hoàn tất trước một mốc quá khứ ('Before + S + V2/ed') kết hợp chủ ngữ chỉ vật -> chia Quá khứ hoàn thành bị động (had been + V3/ed).",
+        "whyCorrect": "Cần kết hợp cả 2 bước: xảy ra trước 'asked' -> quá khứ hoàn thành, và 'the letter' là vật -> bị động, suy ra 'had been written'.",
         "distractorBreakdown": {
-          "always misses (Hiện tại đơn)": "Tuy đúng về ngữ pháp cơ bản nhưng chỉ nêu thói quen trung tính, hoàn toàn triệt tiêu sắc thái phàn nàn/bực tức mãnh liệt mà câu văn đã định hình sẵn qua cụm 'extremely frustrated'.",
-          "always missed (Quá khứ đơn)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì trạng thái bực mình của giám đốc đang ở hiện tại ('is extremely frustrated'), sự việc vẫn đang tiếp diễn gây nhức nhối.",
-          "has always missed (Hiện tại hoàn thành)": "Không diễn tả được sắc thái nhấn mạnh tính chất gây phiền toái tức thì như cấu trúc 'is always missing'."
+          "has been written": "Thì hiện tại hoàn thành không hòa hợp với mốc quá khứ 'Before you asked'.",
+          "was written": "Thì quá khứ đơn không thể hiện rõ việc bức thư đã viết xong hoàn toàn trước lúc 'you asked'.",
+          "had written": "Bẫy chủ động: chủ ngữ 'the letter' là vật, không thể tự viết nên phải chia bị động."
         }
-      }
+      },
+      "id": "ex_62"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Up to the present, Nam _______ good work in his class.",
+      "options": [
+        "did",
+        "has done",
+        "does",
+        "had done"
+      ],
+      "correctAnswer": "has done",
+      "explanation": {
+        "translation": "Cho đến hiện tại, Nam vẫn học tập tốt trong lớp.",
+        "keySignal": "Up to the present",
+        "rule": "Cụm 'Up to the present' (cho đến hiện tại) là dấu hiệu của thì Hiện tại hoàn thành (has/have + V3/ed).",
+        "whyCorrect": "'Up to the present' tương đương 'so far / up to now', chủ ngữ 'Nam' số ít nên chia 'has done'.",
+        "distractorBreakdown": {
+          "did": "Thì quá khứ đơn chỉ việc đã kết thúc, sai với dấu hiệu 'Up to the present'.",
+          "does": "Thì hiện tại đơn không diễn tả sự tích lũy từ quá khứ đến hiện tại.",
+          "had done": "Thì quá khứ hoàn thành dùng trước một mốc quá khứ, trái với 'the present'."
+        }
+      },
+      "id": "ex_63"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "At the orientation, trainees should listen attentively while the representative from headquarters _______ our corporate value.",
+      "options": [
+        "described",
+        "has described",
+        "describe",
+        "is describing"
+      ],
+      "correctAnswer": "is describing",
+      "explanation": {
+        "translation": "Tại buổi định hướng, các học viên nên lắng nghe chăm chú trong khi đại diện từ trụ sở chính đang trình bày về giá trị cốt lõi của công ty.",
+        "keySignal": "should listen attentively while the representative ... _______",
+        "rule": "Sau liên từ 'while' trong ngữ cảnh hiện tại (should listen), dùng thì hiện tại tiếp diễn (is/are + V-ing) để diễn tả hành động đang diễn ra song song.",
+        "whyCorrect": "Chủ ngữ 'the representative' là số ít và hành động diễn ra song song với 'should listen' sau 'while', nên chọn hiện tại tiếp diễn 'is describing'.",
+        "distractorBreakdown": {
+          "described": "Thì quá khứ đơn, lệch thì so với câu mệnh lệnh/khuyên nhủ ở hiện tại ('should listen').",
+          "has described": "Thì hiện tại hoàn thành diễn tả hành động đã xong, không hợp ngữ cảnh diễn ra song song với liên từ 'while ... should listen attentively'.",
+          "describe": "Động từ nguyên mẫu/số nhiều, sai hòa hợp chủ-vị với chủ ngữ số ít 'the representative'."
+        }
+      },
+      "id": "ex_64"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The IT director has assured us that the technicians _______ the system repairs by this time tomorrow.",
+      "options": [
+        "will have finished",
+        "have finished",
+        "are finishing",
+        "were finishing"
+      ],
+      "correctAnswer": "will have finished",
+      "explanation": {
+        "translation": "Giám đốc CNTT đã cam đoan với chúng tôi rằng các kỹ thuật viên sẽ hoàn tất việc sửa chữa hệ thống vào giờ này ngày mai.",
+        "keySignal": "by this time tomorrow",
+        "rule": "Dấu hiệu 'by + mốc thời gian trong tương lai' (by this time tomorrow) dùng thì Tương lai hoàn thành (will have + V3/ed).",
+        "whyCorrect": "Cụm 'by this time tomorrow' là dấu hiệu đặc trưng của thì Tương lai hoàn thành, diễn tả hành động hoàn tất trước một thời điểm xác định trong tương lai.",
+        "distractorBreakdown": {
+          "have finished": "Thì hiện tại hoàn thành, không khớp với mốc thời gian tương lai 'by this time tomorrow'.",
+          "are finishing": "Thì hiện tại tiếp diễn, không diễn tả hành động hoàn tất trước một mốc tương lai có 'by'.",
+          "were finishing": "Thì quá khứ tiếp diễn, sai hoàn toàn về mốc thời gian tương lai."
+        }
+      },
+      "id": "ex_65"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Because the warranty _______ already, the store is not obligated to replace the product",
+      "options": [
+        "is expiring",
+        "will expire",
+        "expires",
+        "has expired"
+      ],
+      "correctAnswer": "has expired",
+      "explanation": {
+        "translation": "Vì bảo hành đã hết hạn rồi, cửa hàng không có nghĩa vụ phải thay thế sản phẩm.",
+        "keySignal": "already, the store is not obligated",
+        "rule": "Trạng từ 'already' kết hợp với kết quả ở hiện tại (is not obligated) là dấu hiệu của thì Hiện tại hoàn thành (has/have + V3/ed).",
+        "whyCorrect": "'already' kết hợp với mệnh đề chính ở hiện tại ('is not obligated') yêu cầu thì hiện tại hoàn thành 'has expired'.",
+        "distractorBreakdown": {
+          "is expiring": "Hiện tại tiếp diễn mang nghĩa 'đang sắp hết hạn', không đi với 'already' và mâu thuẫn với vế sau (cửa hàng không có nghĩa vụ đổi).",
+          "will expire": "Thì tương lai đơn, không dùng với 'already' trong ngữ cảnh đã hết hiệu lực ở hiện tại.",
+          "expires": "Thì hiện tại đơn không diễn tả sự việc đã hoàn tất với trạng từ 'already' để tạo kết quả ở hiện tại."
+        }
+      },
+      "id": "ex_66"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Since acquiring the land on Taylor Avenue 5 years ago, the proprietor _______ multiple offers to sell it.",
+      "options": [
+        "had been receiving",
+        "will receive",
+        "has received",
+        "to receive"
+      ],
+      "correctAnswer": "has received",
+      "explanation": {
+        "translation": "Kể từ khi mua mảnh đất trên Đại lộ Taylor cách đây 5 năm, người chủ sở hữu đã nhận được nhiều lời đề nghị bán lại nó.",
+        "keySignal": "Since acquiring the land ... 5 years ago",
+        "rule": "Cấu trúc 'Since + mốc thời gian / V-ing (quá khứ), S + has/have + V3/ed' (Thì hiện tại hoàn thành).",
+        "whyCorrect": "Mệnh đề trạng ngữ bắt đầu bằng 'Since + mốc thời gian quá khứ' là dấu hiệu chuẩn của thì hiện tại hoàn thành 'has received'.",
+        "distractorBreakdown": {
+          "had been receiving": "Thì quá khứ hoàn thành tiếp diễn, không dùng với 'Since + mốc quá khứ' khi không có một mốc/hành động quá khứ thứ hai làm điểm kết thúc.",
+          "will receive": "Thì tương lai đơn, không đi với mệnh đề thời gian 'Since ... 5 years ago'.",
+          "to receive": "Động từ nguyên mẫu có 'to', không thể làm động từ chính chia thì cho chủ ngữ 'the proprietor'."
+        }
+      },
+      "id": "ex_67"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Several times in the past year, production at the Nettsald _______ by easily preventable machine breakdowns.",
+      "options": [
+        "was delaying",
+        "has been delayed",
+        "would have delayed",
+        "can be delayed"
+      ],
+      "correctAnswer": "has been delayed",
+      "explanation": {
+        "translation": "Nhiều lần trong năm qua, hoạt động sản xuất tại Nettsald đã bị trì hoãn bởi các sự cố hỏng máy hoàn toàn có thể phòng tránh được.",
+        "keySignal": "Several times in the past year, ... _______ by ... machine breakdowns",
+        "rule": "Cụm \"Several times in the past year\" (nhiều lần trong năm qua) diễn tả sự việc lặp lại kéo dài đến hiện tại -> dùng thì hiện tại hoàn thành; kết hợp \"by + tác nhân\" -> bị động (has/have been + V3/ed).",
+        "whyCorrect": "Dấu hiệu \"Several times in the past year\" yêu cầu thì hiện tại hoàn thành, và \"by ... breakdowns\" yêu cầu bị động với chủ ngữ không đếm được production -> has been delayed.",
+        "distractorBreakdown": {
+          "was delaying": "Quá khứ tiếp diễn chủ động, sai vì có \"by ... machine breakdowns\" đòi hỏi thể bị động.",
+          "would have delayed": "Dạng chủ động của câu điều kiện loại 3, không phù hợp ngữ cảnh và thiếu bị động.",
+          "can be delayed": "Động từ khuyết thiếu chỉ khả năng chung chung, không khớp mốc thời gian lặp lại trong quá khứ đến hiện tại \"Several times in the past year\"."
+        }
+      },
+      "id": "ex_68"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "By the time the workers arrived to repair the store’s roof, a large amount of merchandise _______",
+      "options": [
+        "has damaged",
+        "had been damaged",
+        "will be damaged",
+        "is damaged"
+      ],
+      "correctAnswer": "had been damaged",
+      "explanation": {
+        "translation": "Vào thời điểm các công nhân đến để sửa mái cửa hàng, một lượng lớn hàng hóa đã bị hư hại.",
+        "keySignal": "By the time the workers arrived ..., a large amount of merchandise _______",
+        "rule": "Cấu trúc \"By the time + S + V2/ed (quá khứ đơn), S + had + V3/ed (quá khứ hoàn thành)\" diễn tả hành động đã hoàn tất trước một thời điểm trong quá khứ. Mang nghĩa bị động dùng had been + V3/ed.",
+        "whyCorrect": "Mệnh đề \"By the time ... arrived\" là mốc quá khứ, nên hành động hàng hóa bị hư hại xảy ra trước đó phải dùng quá khứ hoàn thành bị động: had been damaged.",
+        "distractorBreakdown": {
+          "has damaged": "Thì hiện tại hoàn thành chủ động, sai cả thì (lệch với arrived ở quá khứ) và sai thể chủ động.",
+          "will be damaged": "Thì tương lai đơn bị động, không khớp với mốc quá khứ \"arrived\".",
+          "is damaged": "Thì hiện tại đơn bị động, không diễn tả hành động xảy ra trước một mốc quá khứ."
+        }
+      },
+      "id": "ex_69"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The waste segregation policy was an important ordinance that the government _______ to reduce non-biodegradable waste in the city.",
+      "options": [
+        "implementing",
+        "implements",
+        "implement",
+        "implemented"
+      ],
+      "correctAnswer": "implemented",
+      "explanation": {
+        "translation": "Chính sách phân loại rác thải là một sắc lệnh quan trọng mà chính phủ đã triển khai nhằm giảm rác thải không phân hủy sinh học trong thành phố.",
+        "keySignal": "was an important ordinance that the government _______",
+        "rule": "Trong mệnh đề quan hệ \"that + S + V\", động từ phải chia thì hòa hợp với chủ ngữ và mạch thời gian của mệnh đề chính (quá khứ đơn \"was\").",
+        "whyCorrect": "Mệnh đề quan hệ thiếu động từ chính cho chủ ngữ the government. Vì mệnh đề chính chia quá khứ đơn (was), hành động triển khai sắc lệnh đó cũng đã xảy ra trong quá khứ -> implemented.",
+        "distractorBreakdown": {
+          "implementing": "Hiện tại phân từ, không thể làm động từ chính chia thì cho chủ ngữ the government trong mệnh đề quan hệ.",
+          "implements": "Thì hiện tại đơn, không hợp với bối cảnh quá khứ (was an important ordinance) chỉ chính sách đã được ban hành.",
+          "implement": "Động từ nguyên mẫu/số nhiều, không hòa hợp với chủ ngữ số ít the government."
+        }
+      },
+      "id": "ex_70"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Crimson Paper Corporation _______ notebooks and other supplies in the upcoming seminar.",
+      "options": [
+        "will be providing",
+        "provided",
+        "has been providing",
+        "will have been provided"
+      ],
+      "correctAnswer": "will be providing",
+      "explanation": {
+        "translation": "Tập đoàn Crimson Paper sẽ cung cấp sổ tay và các vật dụng khác trong buổi hội thảo sắp tới.",
+        "keySignal": "in the upcoming seminar + notebooks and other supplies",
+        "rule": "Sự kiện sắp tới (upcoming) dùng thì tương lai; phía sau chỗ trống có tân ngữ trực tiếp nên bắt buộc dùng thể chủ động.",
+        "whyCorrect": "'in the upcoming seminar' chỉ tương lai và chủ ngữ 'Crimson Paper Corporation' thực hiện hành động cung cấp 'notebooks...', nên chọn thì tương lai tiếp diễn chủ động 'will be providing'.",
+        "distractorBreakdown": {
+          "provided": "Thì quá khứ đơn, trái ngược với dấu hiệu tương lai 'in the upcoming seminar'.",
+          "has been providing": "Thì hiện tại hoàn thành tiếp diễn không phù hợp với sự kiện sắp diễn ra.",
+          "will have been provided": "Thể bị động, không hợp vì phía sau có tân ngữ trực tiếp 'notebooks and other supplies'."
+        }
+      },
+      "id": "ex_71"
     }
-  ]
+  ],
+  "irregularVerbsGuide": "<b>Bảng động từ bất quy tắc tiếng Anh: abide – do (Trang 3–5)</b><br/><table><thead><tr><th>Infinitive (Nguyên thể)</th><th>Past (Quá khứ)</th><th>Past participle (Quá khứ phân từ)</th><th>Nghĩa</th></tr></thead><tbody><tr><td>abide</td><td>abode</td><td>abode</td><td>Trú ngụ, chịu đựng</td></tr><tr><td>arise</td><td>arose</td><td>arisen</td><td>Nổi dậy, nổi lên</td></tr><tr><td>awake</td><td>awoke</td><td>awoke, awaked</td><td>Tỉnh dậy, đánh thức</td></tr><tr><td>be</td><td>was, were</td><td>been</td><td>Thì, là, ở, bị được</td></tr><tr><td>bear</td><td>bore</td><td>borne, born</td><td>Mang, chịu đựng, sinh đẻ</td></tr><tr><td>beat</td><td>beat</td><td>beaten</td><td>Đánh</td></tr><tr><td>become</td><td>became</td><td>become</td><td>Thành, trở nên</td></tr><tr><td>befall</td><td>befell</td><td>befallen</td><td>Xảy tới</td></tr><tr><td>begin</td><td>began</td><td>begun</td><td>Bắt đầu</td></tr><tr><td>Behold</td><td>beheld</td><td>beheld</td><td>Ngắm, nhìn</td></tr><tr><td>bend</td><td>bent</td><td>bent</td><td>Uốn cong</td></tr><tr><td>bereave</td><td>bereft</td><td>bereft</td><td>Lấy đi, tước đoạt</td></tr><tr><td>bespeak</td><td>bespoke</td><td>bespoken</td><td>Đặt trước, giữ trước</td></tr><tr><td>beseech</td><td>besought</td><td>besought</td><td>Van xin</td></tr><tr><td>bet</td><td>bet</td><td>bet</td><td>Đánh cuộc, cá</td></tr><tr><td>bid</td><td>bade</td><td>bid, bidden</td><td>Ra lênh</td></tr><tr><td>bind</td><td>bound</td><td>bound</td><td>Buộc, là dính vào</td></tr><tr><td>bite</td><td>bit</td><td>bit, bitten</td><td>Cắn</td></tr><tr><td>bleed</td><td>bled</td><td>bled</td><td>Chảy máu</td></tr><tr><td>blow</td><td>blew</td><td>blown</td><td>Thổi</td></tr><tr><td>break</td><td>broke</td><td>broken</td><td>Làm vỡ, bẻ gãy</td></tr><tr><td>breed</td><td>bred</td><td>bred</td><td>Nuôi nấng</td></tr><tr><td>bring</td><td>brought</td><td>brought</td><td>Mang lại, đem lại</td></tr><tr><td>build</td><td>built</td><td>built</td><td>Xây dựng</td></tr><tr><td>burn</td><td>burnt</td><td>burnt</td><td>Đốt cháy</td></tr><tr><td>burst</td><td>burst</td><td>burst</td><td>Nổ</td></tr><tr><td>buy</td><td>bought</td><td>bought</td><td>Mua</td></tr><tr><td>cast</td><td>cast</td><td>cast</td><td>Liệng, ném, quăng</td></tr><tr><td>catch</td><td>caught</td><td>caught</td><td>Bắt, chụp được</td></tr><tr><td>chide</td><td>chid</td><td>chidden</td><td>Quở mắng</td></tr><tr><td>choose</td><td>chose</td><td>chosen</td><td>Lựa chọn</td></tr><tr><td>cleave</td><td>clove, cleft</td><td>cloven, chleft</td><td>Chẻ ra, tách ra</td></tr><tr><td>cling</td><td>clung</td><td>clung</td><td>Bám, quyến luyến</td></tr><tr><td>clothe</td><td>clad</td><td>clad</td><td>Mặc, bận quần áo</td></tr><tr><td>come</td><td>came</td><td>come</td><td>Đến</td></tr><tr><td>cost</td><td>cost</td><td>cost</td><td>Trị giá</td></tr><tr><td>creep</td><td>crept</td><td>crept</td><td>Bò</td></tr><tr><td>crow</td><td>crew</td><td>crowed</td><td>Gáy, gà gáy</td></tr><tr><td>cut</td><td>cut</td><td>cut</td><td>Cắt</td></tr><tr><td>deal</td><td>dealt</td><td>dealt</td><td>Giao thiệp, chia bài</td></tr><tr><td>dig</td><td>dug</td><td>dug</td><td>Đào</td></tr><tr><td>do</td><td>did</td><td>done</td><td>Làm</td></tr></tbody></table><br/><br/><b>Bảng Động Từ Bất Quy Tắc (Phần 2: D – S)</b><br/><table><thead><tr><th>V1 (Nguyên mẫu)</th><th>V2 (Quá khứ đơn)</th><th>V3 (Quá khứ phân từ)</th><th>Nghĩa tiếng Việt</th></tr></thead><tbody><tr><td>draw</td><td>drew</td><td>drawn</td><td>Kéo, vẽ</td></tr><tr><td>dream</td><td>dreamt</td><td>dreamt</td><td>Mơ, mộng</td></tr><tr><td>drink</td><td>drank</td><td>drunk</td><td>Uống</td></tr><tr><td>drive</td><td>drove</td><td>driven</td><td>Đưa, lái xe</td></tr><tr><td>dwell</td><td>dwelt</td><td>dwelt</td><td>Ở, trú ngụ</td></tr><tr><td>eat</td><td>ate</td><td>eaten</td><td>Ăn</td></tr><tr><td>fall</td><td>fell</td><td>fallen</td><td>Ngã, rơi</td></tr><tr><td>feed</td><td>fed</td><td>fed</td><td>Nuôi, cho ăn</td></tr><tr><td>feel</td><td>felt</td><td>felt</td><td>Cảm thấy</td></tr><tr><td>fight</td><td>fought</td><td>fought</td><td>Đánh, chiến đấu</td></tr><tr><td>find</td><td>found</td><td>found</td><td>Tìm thấy, bắt gặp</td></tr><tr><td>flee</td><td>fled</td><td>fled</td><td>Chạy trốn</td></tr><tr><td>fling</td><td>flung</td><td>flung</td><td>Ném, quăng</td></tr><tr><td>fly</td><td>flew</td><td>flown</td><td>Bay</td></tr><tr><td>forbear</td><td>forbore</td><td>forborne</td><td>Kiêng cữ, nhịn</td></tr><tr><td>forbid</td><td>forbade</td><td>forbidden</td><td>Cấm</td></tr><tr><td>foresee</td><td>foresaw</td><td>foreseen</td><td>Tiên tri, thấy trước</td></tr><tr><td>foretell</td><td>foretold</td><td>foretold</td><td>Tiên đoán</td></tr><tr><td>forget</td><td>forgot</td><td>forgotten</td><td>Quên</td></tr><tr><td>forgive</td><td>forgave</td><td>forgiven</td><td>Tha thứ</td></tr><tr><td>forsake</td><td>forsook</td><td>forsaken</td><td>Bỏ rơi, từ bỏ</td></tr><tr><td>forswear</td><td>forswore</td><td>forsworn</td><td>Thề bỏ</td></tr><tr><td>freeze</td><td>froze</td><td>frozen</td><td>Đông lại, đóng băng</td></tr><tr><td>get</td><td>got</td><td>got, gotten</td><td>Được, trở nên</td></tr><tr><td>gild</td><td>gilt</td><td>gilt</td><td>Mạ vàng</td></tr><tr><td>gird</td><td>girt</td><td>girt</td><td>Quấn xung quanh, thắt</td></tr><tr><td>give</td><td>gave</td><td>given</td><td>Cho, tặng</td></tr><tr><td>go</td><td>went</td><td>gone</td><td>Đi</td></tr><tr><td>grind</td><td>ground</td><td>ground</td><td>Xay, nghiền nhỏ</td></tr><tr><td>grow</td><td>grew</td><td>grown</td><td>Lớn lên, mọc</td></tr><tr><td>hang</td><td>hung</td><td>hung</td><td>Treo</td></tr><tr><td>have</td><td>had</td><td>had</td><td>Có</td></tr><tr><td>hear</td><td>heard</td><td>heard</td><td>Nghe</td></tr><tr><td>heave</td><td>hove</td><td>hove</td><td>Nhấc lên, nâng lên</td></tr><tr><td>hew</td><td>hewed</td><td>hewn</td><td>Gọt đẽo</td></tr><tr><td>hide</td><td>hid</td><td>hid, hidden</td><td>Ẩn, trốn</td></tr><tr><td>hit</td><td>hit</td><td>hit</td><td>Đụng chạm, đánh</td></tr><tr><td>hold</td><td>held</td><td>held</td><td>Cầm, giữ</td></tr><tr><td>hurt</td><td>hurt</td><td>hurt</td><td>Làm đau, làm hại</td></tr><tr><td>inlay</td><td>inlaid</td><td>inlaid</td><td>Khảm, cẩn</td></tr><tr><td>keep</td><td>kept</td><td>kept</td><td>Giữ</td></tr><tr><td>kneel</td><td>knelt</td><td>knelt</td><td>Quỳ gối</td></tr><tr><td>knit</td><td>knit</td><td>knit</td><td>Đan</td></tr><tr><td>know</td><td>knew</td><td>known</td><td>Biết</td></tr><tr><td>lade</td><td>laded</td><td>laden</td><td>Chất, chở, gánh</td></tr><tr><td>lead</td><td>led</td><td>led</td><td>Dẫn dắt, lãnh đạo</td></tr><tr><td>lay</td><td>laid</td><td>laid</td><td>Để, đặt, đẻ trứng</td></tr><tr><td>lean</td><td>leant</td><td>leant</td><td>Dựa vào</td></tr><tr><td>leap</td><td>leapt</td><td>leapt</td><td>Nhảy</td></tr><tr><td>learn</td><td>learnt</td><td>learnt</td><td>Học, được tin</td></tr><tr><td>leave</td><td>left</td><td>left</td><td>Bỏ lại, rời khỏi</td></tr><tr><td>lend</td><td>lent</td><td>lent</td><td>Cho vay</td></tr><tr><td>let</td><td>let</td><td>let</td><td>Hãy để, cho phép</td></tr><tr><td>lie</td><td>lay</td><td>lain</td><td>Nằm dài ra</td></tr><tr><td>light</td><td>lit</td><td>lit</td><td>Đốt, thắp (đèn)</td></tr><tr><td>lose</td><td>lost</td><td>lost</td><td>Mất, đánh mất</td></tr><tr><td>make</td><td>made</td><td>made</td><td>Làm, chế tạo</td></tr><tr><td>mean</td><td>meant</td><td>meant</td><td>Có nghĩa, muốn nói</td></tr><tr><td>meet</td><td>met</td><td>met</td><td>Gặp</td></tr><tr><td>mistake</td><td>mistook</td><td>mistaken</td><td>Lầm lẫn</td></tr><tr><td>mislead</td><td>misled</td><td>misled</td><td>Dẫn lạc đường</td></tr><tr><td>mow</td><td>mowed</td><td>mown</td><td>Cắt (cỏ)</td></tr><tr><td>outdo</td><td>outdid</td><td>outdone</td><td>Vượt lên, làm hơn</td></tr><tr><td>outgo</td><td>outwent</td><td>outgone</td><td>Vượt quá, lấn</td></tr><tr><td>overcast</td><td>overcast</td><td>overcast</td><td>Làm mờ, làm khuất</td></tr><tr><td>overcome</td><td>overcame</td><td>overcome</td><td>Vượt lên, trấn áp</td></tr><tr><td>overdo</td><td>overdid</td><td>overdone</td><td>Làm thái quá</td></tr><tr><td>overdrive</td><td>overdrove</td><td>overdriven</td><td>Bắt làm quá</td></tr><tr><td>overhear</td><td>overheard</td><td>overheard</td><td>Nghe lỏm, chợt nghe</td></tr><tr><td>overspread</td><td>overspread</td><td>overspread</td><td>Lan ra, phủ khắp</td></tr><tr><td>overhang</td><td>overhung</td><td>overhung</td><td>Dựng xiên, nhô ra</td></tr><tr><td>overrun</td><td>overran</td><td>overrun</td><td>Tràn ngập</td></tr><tr><td>overtake</td><td>overtook</td><td>overtaken</td><td>Bắt kịp</td></tr><tr><td>overthrow</td><td>overthrew</td><td>overthrown</td><td>Lật đổ</td></tr><tr><td>pay</td><td>paid</td><td>paid</td><td>Trả tiền</td></tr><tr><td>put</td><td>put</td><td>put</td><td>Đặt, để</td></tr><tr><td>read</td><td>read</td><td>read</td><td>Đọc</td></tr><tr><td>rend</td><td>rent</td><td>rent</td><td>Xé, làm rách</td></tr><tr><td>rid</td><td>rid</td><td>rid</td><td>Vứt bỏ</td></tr><tr><td>ride</td><td>rode</td><td>ridden</td><td>Cưỡi (ngựa), đi xe</td></tr><tr><td>ring</td><td>rang</td><td>rung</td><td>Rung chuông</td></tr><tr><td>rise</td><td>rose</td><td>risen</td><td>Mọc lên, tăng lên</td></tr><tr><td>rive</td><td>rived</td><td>riven</td><td>Chẻ, tách</td></tr><tr><td>rot</td><td>rotted</td><td>rotten</td><td>Thối, mục nát</td></tr><tr><td>run</td><td>ran</td><td>run</td><td>Chạy</td></tr><tr><td>saw</td><td>sawed</td><td>sawn</td><td>Cưa</td></tr><tr><td>say</td><td>said</td><td>said</td><td>Nói</td></tr><tr><td>see</td><td>saw</td><td>seen</td><td>Thấy</td></tr><tr><td>seek</td><td>sought</td><td>sought</td><td>Tìm kiếm</td></tr><tr><td>sell</td><td>sold</td><td>sold</td><td>Bán</td></tr><tr><td>send</td><td>sent</td><td>sent</td><td>Gửi, phái đi</td></tr><tr><td>set</td><td>set</td><td>set</td><td>Để, đặt, lập nên</td></tr><tr><td>shake</td><td>shook</td><td>shaken</td><td>Lắc, lay, rũ</td></tr><tr><td>shear</td><td>sheared</td><td>shorn</td><td>Gọt, cắt (lông cừu)</td></tr><tr><td>shed</td><td>shed</td><td>shed</td><td>Đổ, tràn ra</td></tr><tr><td>shine</td><td>shone</td><td>shone</td><td>Chiếu sáng</td></tr><tr><td>shoe</td><td>shod</td><td>shod</td><td>Đóng móng ngựa</td></tr><tr><td>shoot</td><td>shot</td><td>shot</td><td>Bắn, phóng mạnh</td></tr><tr><td>show</td><td>showed</td><td>shown</td><td>Chỉ, trỏ</td></tr><tr><td>shred</td><td>shred</td><td>shred</td><td>Băm, chặt nhỏ</td></tr><tr><td>shrink</td><td>shrank</td><td>shrunk</td><td>Rút lại, co</td></tr><tr><td>shrive</td><td>shrove</td><td>shriven</td><td>Xưng tội</td></tr><tr><td>shut</td><td>shut</td><td>shut</td><td>Đóng lại</td></tr><tr><td>sing</td><td>sang</td><td>sung</td><td>Hát</td></tr><tr><td>sink</td><td>sank</td><td>sunk</td><td>Đắm, chìm, nhận chìm</td></tr><tr><td>sit</td><td>sat</td><td>sat</td><td>Ngồi</td></tr><tr><td>slay</td><td>slew</td><td>slain</td><td>Giết</td></tr><tr><td>sleep</td><td>slept</td><td>slept</td><td>Ngủ</td></tr><tr><td>slide</td><td>slid</td><td>slid</td><td>Lướt, trượt, trơn</td></tr><tr><td>slink</td><td>slunk</td><td>slunk</td><td>Chuồn đi</td></tr><tr><td>sling</td><td>slung</td><td>slung</td><td>Ném, liệng, bắn ná</td></tr><tr><td>slit</td><td>slit</td><td>slit</td><td>Bổ đôi, chẻ ra</td></tr><tr><td>smell</td><td>smelt</td><td>smelt</td><td>Ngửi thấy</td></tr><tr><td>smite</td><td>smote, smit</td><td>smitten</td><td>Đánh, đâm đá</td></tr><tr><td>sow</td><td>sowed</td><td>sown</td><td>Gieo hạt</td></tr></tbody></table><br/><br/><b>Bảng Động Từ Bất Quy Tắc (speak – wear)</b><br/><table><thead><tr><th>V1 (Nguyên mẫu)</th><th>V2 (Quá khứ)</th><th>V3 (Quá khứ phân từ)</th><th>Nghĩa tiếng Việt</th></tr></thead><tbody><tr><td>speak</td><td>spoke</td><td>spoken</td><td>Nói, xướng ngôn</td></tr><tr><td>speed</td><td>sped</td><td>sped</td><td>Làm nhanh</td></tr><tr><td>spell</td><td>spelt</td><td>spelt</td><td>Đánh vần</td></tr><tr><td>spend</td><td>spent</td><td>spent</td><td>Tiêu xài</td></tr><tr><td>spill</td><td>spilt</td><td>spilt</td><td>Đổ vãi</td></tr><tr><td>spin</td><td>spun</td><td>spun</td><td>Kéo sợi</td></tr><tr><td>spit</td><td>spat</td><td>spat</td><td>Nhổ, khạc</td></tr><tr><td>split</td><td>split</td><td>split</td><td>Bổ, xẻ, chẻ, tách</td></tr><tr><td>spread</td><td>spread</td><td>spread</td><td>Trải ra, làm tràn</td></tr><tr><td>spring</td><td>sprang</td><td>sprung</td><td>Nhảy, nẩy lên</td></tr><tr><td>stand</td><td>stood</td><td>stood</td><td>Đứng</td></tr><tr><td>steal</td><td>stole</td><td>stolen</td><td>Ăn trộm, cắp</td></tr><tr><td>stick</td><td>stuck</td><td>stuck</td><td>Dán, dính</td></tr><tr><td>sting</td><td>stung</td><td>stung</td><td>Châm, đốt</td></tr><tr><td>stink</td><td>stank</td><td>stank</td><td>Hôi, có mùi hôi</td></tr><tr><td>stride</td><td>strode</td><td>stridden</td><td>Đi bước dài</td></tr><tr><td>strike</td><td>struck</td><td>struck</td><td>Đánh, va vào</td></tr><tr><td>string</td><td>strung</td><td>strung</td><td>Xỏ dây</td></tr><tr><td>strive</td><td>strove</td><td>striven</td><td>Cố gắng, nỗ lực</td></tr><tr><td>swear</td><td>swore</td><td>sworn</td><td>Thề</td></tr><tr><td>sweat</td><td>sweat</td><td>sweat</td><td>Ra mồ hôi</td></tr><tr><td>sweep</td><td>swept</td><td>swept</td><td>Quét</td></tr><tr><td>swell</td><td>swelled</td><td>swollen</td><td>Phồng lên, sưng</td></tr><tr><td>swim</td><td>swam</td><td>swum</td><td>Bơi lội</td></tr><tr><td>swing</td><td>swung</td><td>swung</td><td>Đánh đu</td></tr><tr><td>take</td><td>took</td><td>taken</td><td>Lấy</td></tr><tr><td>teach</td><td>taught</td><td>taught</td><td>Dạy</td></tr><tr><td>tear</td><td>tore</td><td>torn</td><td>Làm rách, xé</td></tr><tr><td>tell</td><td>told</td><td>told</td><td>Nói, kể lại, bảo</td></tr><tr><td>think</td><td>thought</td><td>thought</td><td>Nghĩ, tưởng</td></tr><tr><td>thrive</td><td>throve</td><td>thriven</td><td>Thịnh vượng</td></tr><tr><td>throw</td><td>threw</td><td>thrown</td><td>Ném, liệng, quăng</td></tr><tr><td>thrust</td><td>thrust</td><td>thrust</td><td>Đẩy, nhét vào</td></tr><tr><td>tread</td><td>trod</td><td>trodden</td><td>Dẫm đạp, giày xéo</td></tr><tr><td>unbend</td><td>unbent</td><td>unbent</td><td>Dàn ra, duỗi thẳng</td></tr><tr><td>undergo</td><td>underwent</td><td>undergone</td><td>Chịu đựng, trải qua</td></tr><tr><td>understand</td><td>understood</td><td>understood</td><td>Hiểu</td></tr><tr><td>undo</td><td>undid</td><td>undone</td><td>Tháo, cởi, phá bỏ</td></tr><tr><td>upset</td><td>upset</td><td>upset</td><td>Lật đổ, lộn ngược, buồn phiền</td></tr><tr><td>wake</td><td>woke</td><td>woken</td><td>Thức tỉnh</td></tr><tr><td>wear</td><td>wore</td><td>worn</td><td>Mang, mặc, đeo</td></tr></tbody></table>"
 }

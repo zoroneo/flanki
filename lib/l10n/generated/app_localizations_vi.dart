@@ -1279,6 +1279,9 @@ class AppLocalizationsVi extends AppLocalizations {
   String get grammarSectionDistractors => 'Phân tích bẫy (Distractors)';
 
   @override
+  String get grammarSectionTranscript => 'Nội dung nghe (Transcript)';
+
+  @override
   String get grammarNextQuestion => 'Câu Tiếp Theo';
 
   @override
@@ -1319,6 +1322,9 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get grammarTypeCloze => 'ĐIỀN TỪ';
+
+  @override
+  String get grammarTypeListening => 'LUYỆN NGHE';
 
   @override
   String get grammarLevelFoundation => 'Cơ bản';
@@ -2523,4 +2529,60 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get examHidePassage => 'Thu gọn';
+
+  @override
+  String wrongDrillStartCta(int count) {
+    return 'Ôn tập ngay $count câu chưa thuộc';
+  }
+
+  @override
+  String wrongRepeatCount(int count) {
+    return 'Sai $count lần';
+  }
+
+  @override
+  String get wrongMoveToReviewingAction => 'Chuyển Đang ôn';
+
+  @override
+  String get wrongAllFilterLabel => 'Tất cả';
+
+  @override
+  String get wrongSidebarCategoryTitle => 'Phân loại câu hỏi';
+
+  @override
+  String wrongSidebarPendingCount(int pending, int total) {
+    return '$pending / $total cần ôn';
+  }
+
+  @override
+  String get wrongSidebarTopExamLabel => 'Sai nhiều nhất';
+
+  @override
+  String get wrongSidebarLastReviewLabel => 'Lần ôn gần nhất';
+
+  @override
+  String get wrongSidebarAllQuestionsLabel => 'Tất cả câu';
+
+  @override
+  String wrongQuestionNumberSuffix(String examTitle, int number) {
+    return '$examTitle · Câu $number';
+  }
+
+  @override
+  String get grammarCheatsheetButton => 'Tra cứu nhanh';
+
+  @override
+  String get grammarCheatsheetTitle => 'Sổ tay Tra cứu Ngữ pháp';
+
+  @override
+  String get grammarCheatsheetTabTables => '4 Bảng vàng';
+
+  @override
+  String get grammarCheatsheetTabFormulas => 'Công thức & Bẫy';
+
+  @override
+  String get grammarCheatsheetSearchHint => 'Tìm động từ, cặp từ, công thức...';
+
+  @override
+  String get grammarCheatsheetNoMatches => 'Không tìm thấy mục phù hợp.';
 }

@@ -1,378 +1,997 @@
 {
-  "unitId": "unit-09-conditionals",
-  "title": "Unit 09: Conditionals (Câu điều kiện Loại 0, 1, 2, 3 và Điều kiện hỗn hợp - Mixed Conditionals)",
-  "category": "conditionals",
-  "level": 2,
-  "coreConcept": "Tư duy cốt lõi của người bản xứ về Câu điều kiện không nằm ở việc học thuộc các công thức toán học khô khan, mà nằm ở việc định vị mệnh đề trên PHỔ XÁC SUẤT VÀ TÍNH THỰC TẾ (Reality vs. Hypothetical Spectrum). Người bản ngữ sử dụng hình thái của động từ (tense and mood) như một tín hiệu tâm lý để thông báo cho người nghe biết tình huống đang nói là một sự thật khách quan, một khả năng có thật ở tương lai, hay chỉ là một giả định hư cấu trong tâm tưởng:<br/><br/>1. Type 0 &mdash; Chân lý khách quan và Quy luật bất biến (Scientific Fact & Certainty &mdash; 100%): Diễn tả các quy luật tự nhiên, hiện tượng vật lý, chân lý khoa học hoặc phản xạ tự động. Nếu tiền đề A xảy ra thì kết quả B chắc chắn 100% phát sinh. Ở loại này, liên từ 'If' hoàn toàn tương đương với 'When' hoặc 'Whenever'.<br/><br/>2. Type 1 &mdash; Tình huống thực tế và Khả dĩ trong tương lai (Real & Likely Future &mdash; 50-90%): Đặt ra một điều kiện hoàn toàn có thể xảy ra trong đời thực ở hiện tại hoặc tương lai, dẫn đến một kết quả hoặc hành động dự kiến. Đây là dạng thức phổ biến nhất trong đàm phán hợp đồng, kế hoạch kinh doanh và thông cáo nội bộ.<br/><br/>3. Type 2 &mdash; Giả định phi thực tế ở hiện tại hoặc tương lai (Unreal Present/Future &mdash; 0%): Người nói lùi một thì (sang Quá khứ đơn) không phải để nói về quá khứ, mà để tạo ra một 'khoảng cách tâm lý' (Psychological Distance) nhằm báo hiệu: 'Điều này hoàn toàn trái ngược với thực tế ở hiện tại hoặc gần như không tưởng ở tương lai'. Thể giả định (Subjunctive Mood) quy định dùng 'were' cho mọi ngôi nhằm nhấn mạnh tính phi thực tế của tình huống giả định.<br/><br/>4. Type 3 &mdash; Giả định phi thực tế trong quá khứ (Unreal Past / Regret & Criticism &mdash; 0%): Sự việc trong quá khứ ĐÃ HOÀN TẤT VÀ KHÔNG THỂ THAY ĐỔI. Người bản ngữ lùi thêm một thì nữa (Quá khứ hoàn thành &mdash; Past Perfect) để hình dung về một kịch bản quá khứ thay thế, thường dùng để bộc lộ sự tiếc nuối (regret), bài học xương máu (lessons learned), hoặc lời trách móc (criticism) đối với một sai lầm đã xảy ra.<br/><br/>5. <b>Mixed Conditionals - Điều kiện hỗn hợp</b> (<b>Bẻ gãy tính đối xứng thời gian</b>):<br/>- Trong giao tiếp thực tế và văn bản chuyên môn, nguyên nhân và kết quả không phải lúc nào cũng cùng nằm trong một khung thời gian. Mixed Conditionals ra đời để liên kết hai mốc thời gian khác biệt:<br/>&nbsp;&nbsp;• <code>Dạng phổ biến (Past cause &rarr; Present result): Một hành động hoặc sai sót trong quá khứ để lại hậu quả trực tiếp kéo dài đến tận hiện tại (Mệnh đề If loại 3: If + had + V3/ed; Mệnh đề chính loại 2: S + would/could + V_bare [now/today/currently]).</code><br/>&nbsp;&nbsp;• <code>Dạng bản chất (Present permanent trait &rarr; Past result): Một bản chất, phẩm chất, năng lực cố hữu ở hiện tại đã chi phối hành vi hoặc quyết định trong quá khứ (Mệnh đề If loại 2: If + were/V2; Mệnh đề chính loại 3: S + would/could + have + V3/ed).</code>",
-  "formulas": {
-    "type0": "CÔNG THỨC & QUY TẮC CÂU ĐIỀU KIỆN LOẠI 0 (FACTS & CERTAINTY):<br/>1. <b><b><b>Cấu trúc:</b> </b> </b><br/>- If / When / Whenever + S + V(s/es) [Present Simple], S + V(s/es) [Present Simple]<br/>2. <b><b><b>Bản chất tư duy:</b> </b> </b><br/>- Diễn tả sự thật hiển nhiên, chân lý khoa học, quy luật vận hành của máy móc hoặc thói quen tất yếu. Không dùng 'will' ở mệnh đề chính vì kết quả không phụ thuộc vào ý chí chủ quan hay khả năng tương lai mà là phản xạ tất định.<br/>3. <b><b><b>Ví dụ chuyên môn:</b> </b> </b><br/>- If the core server temperature exceeds 80 degrees Celsius, the automatic cooling mechanism initiates immediately.<br/>- (Khi nhiệt độ máy chủ vượt quá 80 độ C, cơ chế làm mát tự động sẽ lập tức kích hoạt.)",
-    "type1": "CÔNG THỨC & QUY TẮC CÂU ĐIỀU KIỆN LOẠI 1 (REAL & FUTURE POSSIBILITY):<br/>1. <b><b><b>Cấu trúc chuẩn:</b> </b> </b><br/>- If + S + V(s/es) [Present Simple], S + will / can / may / should + V_bare<br/>2. <b><b><b>Các biến thể nâng cao thường gặp trong đề thi:</b> </b> </b><br/>- Dạng mệnh lệnh thức: If + S + V(s/es), (please) + V_bare! (Ví dụ: If you experience any system latency, please restart your terminal).<br/>- Dạng giảm mức độ xác suất: Dùng 'may / might' thay vì 'will' để thể hiện sự không chắc chắn (30-50%).<br/>- Dạng nhấn mạnh khả năng thấp nhưng vẫn có thể xảy ra: If + S + should + V_bare... (mang nghĩa: Nếu chẳng may...).<br/>3. <b><b><b>Ví dụ thương mại:</b> </b> </b><br/>- If the prospective overseas client signs the procurement agreement before Friday, our production department will accelerate the dispatch schedule.<br/>- (Nếu khách hàng tiềm năng ở nước ngoài ký thỏa thuận mua sắm trước thứ Sáu, bộ phận sản xuất của chúng tôi sẽ đẩy nhanh tiến độ xuất xưởng.)",
-    "type2": "CÔNG THỨC & QUY TẮC CÂU ĐIỀU KIỆN LOẠI 2 (HYPOTHETICAL PRESENT/FUTURE):<br/>1. <b><b><b>Cấu trúc chuẩn:</b> </b> </b><br/>- If + S + V2/ed (To be: WERE cho tất cả các ngôi), S + would / could / might + V_bare<br/>2. <b><b><b>Tư duy về 'Were' (Thể giả định - Subjunctive Mood):</b> </b> </b><br/>- Trong văn phong chuẩn mực (Academic, TOEIC, IELTS, hợp đồng pháp lý), 'were' là dạng thức duy nhất được công nhận cho mọi chủ ngữ (kể cả I, he, she, it) ở mệnh đề điều kiện để phân biệt rạch ròi giữa 'sự thật quá khứ' và 'giả định phi thực tế hiện tại'.<br/>3. <b><b><b>Ví dụ chiến lược:</b> </b> </b><br/>- If our enterprise had access to unlimited venture capital, we would acquire the struggling regional competitor immediately (Thực tế: Doanh nghiệp không có vốn vô hạn).<br/>- (Nếu doanh nghiệp chúng tôi tiếp cận được nguồn vốn mạo hiểm không giới hạn, chúng tôi sẽ thâu tóm đối thủ cạnh tranh đang gặp khó khăn ngay lập tức.)",
-    "type3": "CÔNG THỨC & QUY TẮC CÂU ĐIỀU KIỆN LOẠI 3 (UNREAL PAST / REGRET):<br/>1. <b>Cấu trúc chuẩn:</b> <br/><b>Thể chủ động:</b> <code>If + S + had + V3/ed, S + would / could / might + HAVE + V3/ed</code><br/><b>Thể bị động:</b> <code>If + S + had been + V3/ed, S + would / could / might + HAVE BEEN + V3/ed</code><br/>2. <b>Bản chất tư duy:</b> <br/>- Sự việc đã diễn ra xong xuôi trong quá khứ và kết quả tiêu cực đã thành hình. Mệnh đề này dùng để phân tích nguyên nhân gốc rễ (Root-cause analysis), thể hiện sự ân hận hoặc phân định trách nhiệm sau các sự cố nghiệp vụ.<br/>3. <b>Ví dụ kiểm toán:</b> <br/>- If the internal auditor had cross-referenced the transaction logs thoroughly last month, the fraudulent expense claims would have been intercepted.<br/>- (Nếu kiểm toán viên nội bộ đối chiếu kỹ lưỡng các nhật ký giao dịch vào tháng trước, các yêu cầu thanh toán chi phí gian lận đã bị chặn đứng kịp thời.)",
-    "mixed": "CÔNG THỨC & BẢN CHẤT CÂU ĐIỀU KIỆN HỖN HỢP (MIXED CONDITIONALS):<br/>1. <b><b><b>Dạng 1 (Nguyên nhân Quá khứ -> Kết quả Hiện tại [Type 3 + Type 2] - Chiếm 85% đề thi):</b> </b> </b><br/>- Cấu trúc: If + S + had + V3/ed, S + would / could / might + V_bare<br/>- Dấu hiệu nhận biết: Mệnh đề chính xuất hiện các trạng từ chỉ thời gian ở hiện tại như: now, today, currently, at present, right now.<br/>- Ví dụ: If the operations director had renewed our software security license last week, our servers would not be vulnerable to malware attacks right now.<br/>- (Nếu giám đốc vận hành đã gia hạn bản quyền bảo mật phần mềm tuần trước thì hệ thống máy chủ của chúng ta hiện giờ đã không dễ bị tấn công bởi mã độc.)<br/>2. <b><b><b>Dạng 2 (Bản chất Hiện tại -> Kết quả Quá khứ [Type 2 + Type 3]):</b> </b> </b><br/>- Cấu trúc: If + S + V2/ed (were), S + would / could / might + HAVE + V3/ed<br/>- Bản chất: Giả định về một thuộc tính, tính cách hoặc năng lực thường trực của chủ ngữ ở hiện tại đã ảnh hưởng đến quyết định/sự việc đã xảy ra trong quá khứ.<br/>- Ví dụ: If Dr. Evans were not such an exceptionally meticulous researcher, he would have overlooked the subtle discrepancy in the clinical data during yesterday's trial.<br/>- (Nếu Tiến sĩ Evans không phải là một nhà nghiên cứu vô cùng tỉ mỉ như hiện nay, ông ấy chắc hẳn đã bỏ sót sự sai lệch tinh vi trong dữ liệu lâm sàng suốt buổi thử nghiệm hôm qua.)"
+  "unitId": "unit-09-word-form-nouns",
+  "title": "Unit 09: Từ loại — Danh từ (Word Form: Nouns)",
+  "category": "word_formation",
+  "level": 1,
+  "kind": "lesson",
+  "coreConcept": "<b>1. Các đuôi nhận biết Danh từ (Noun)</b><br/>• <b>Danh từ chỉ người:</b> <code>-er</code> (<i>owner</i>), <code>-or</code> (<i>doctor</i>), <code>-ist</code> (<i>artist</i>), <code>-ee</code> (<i>employee</i>), <code>-ant</code> (<i>assistant</i>). Lưu ý phân biệt <code>-er/-or</code> (người thực hiện) với <code>-ee</code> (người nhận hành động).<br/>• <b>Danh từ chỉ vật / khái niệm:</b> <code>-ment</code> (<i>department</i>), <code>-sion</code> (<i>division</i>), <code>-ance</code> (<i>performance</i>), <code>-ness</code> (<i>business</i>), <code>-ty</code> (<i>beauty</i>), <code>-ship</code> (<i>friendship</i>), <code>-sis</code> (<i>analysis</i>), <code>-ism</code> (<i>criticism</i>).<br/><br/><b>2. 3 dấu hiệu vị trí điển hình trước Danh từ</b><br/>• <b>Sở hữu cách + Noun:</b> Sau <code>'s</code> hoặc <code>s'</code> bắt buộc điền Danh từ (<i>the catering director’s <b>obligation</b></i>).<br/>• <b>ĐTSL (Định từ số lượng) + Noun:</b> Sau <i>little, much, many, few, some, all...</i> là Danh từ (<i>little <b>deliberation</b></i> — lưu ý <i>little + danh từ không đếm được</i>).<br/>• <b>Mạo từ + Noun:</b> Sau <i>a, an, the</i> là Danh từ; phải xét động từ chia phía sau để chọn số ít, số nhiều hay không đếm được (<i>The <b>images</b> ... are</i>; <i>all the <b>correspondence</b> that has been sent</i>).<br/><br/><b>3. Các vị trí khác của Danh từ trong câu TOEIC</b><br/>• <b>Chủ ngữ (Subject):</b> Đứng đầu câu trước cụm giới từ bổ nghĩa và động từ chính (<i><b>Attendance</b> at the annual technology conference is mandatory...</i>).<br/>• <b>Sau Tính từ (<code>Adj + Noun</code>):</b> <i>significant <b>improvements</b></i>.<br/>• <b>Tân ngữ của Ngoại động từ (<code>Verb + Noun</code>):</b> <i>obtain <b>certification</b></i>, <i>record <b>attendance</b></i>.<br/>• <b>Danh từ ghép (<code>Noun + Noun</code>):</b> Kết hợp tạo cụm danh từ hoàn chỉnh (<i>employee <b>individuality</b></i>).<br/><br/><b>4. Phân biệt Danh từ với Trạng từ &amp; V-ing</b><br/>• <b><code>V + Cụm Noun + Adv</code>:</b> Khi cụm <code>V + Noun</code> đã đủ nghĩa, cần từ bổ nghĩa cách thức cho động từ ở cuối câu thì dùng <b>Adv</b> (<i>carry eight people <b>comfortably</b></i>, <i>complete their tasks <b>safely</b></i>).<br/>• <b>Sau Giới từ:</b> Có thể là <b>Noun</b> hoặc <b>V-ing</b>; nếu phía sau chỗ trống có tân ngữ (cụm danh từ đi kèm) thì bắt buộc chọn <b>V-ing</b> (<i>in charge of <b>improving</b> the organization of records</i>).",
+  "contrastMatrix": {
+    "left": {
+      "example": "in charge of the <b>improvement</b> of records",
+      "meaning": "Đứng một mình sau giới từ hoặc nối với danh từ khác qua giới từ (<i>of</i>) hay cấu trúc <code>Noun + Noun</code>",
+      "nature": "Không nhận thêm cụm danh từ làm tân ngữ trực tiếp phía sau",
+      "subtitle": "Đứng làm chủ ngữ, tân ngữ hoặc sau mạo từ / sở hữu cách / ĐTSL / giới từ",
+      "title": "Danh từ thuần (Noun)"
+    },
+    "right": {
+      "example": "in charge of <b>improving</b> the organization of records",
+      "meaning": "Diễn tả hành động tác động trực tiếp lên cụm danh từ đứng ngay sau nó",
+      "nature": "Giữ chức năng ngoại động từ, bắt buộc có tân ngữ đi kèm phía sau",
+      "subtitle": "Dùng sau giới từ khi phía sau còn cụm danh từ làm tân ngữ",
+      "title": "Danh động từ (V-ing)"
+    }
   },
-  "inversionAndAlternatives": "HỆ THỐNG ĐẢO NGỮ (INVERSION) VÀ CÁC LIÊN TỪ THAY THẾ 'IF':<br/><br/>1. <b>ĐẢO NGỮ CÂU ĐIỀU KIỆN</b> (<b>Formal Inversion - Bỏ 'If', đưa trợ động từ lên trước chủ ngữ</b>):<br/>• Loại 1 (Dùng Should): Should + S + V_bare, S + will / can / please + V_bare<br/>&nbsp;&nbsp;↳ Tư duy: Dùng trong thư tín thương mại, hợp đồng để thể hiện sự trang trọng, lịch sự tối đa. Động từ theo sau chủ ngữ luôn ở dạng nguyên thể không chia.<br/>&nbsp;&nbsp;↳ Ví dụ: Should you require further technical clarification regarding the blueprint, please contact our lead architect.<br/>• Loại 2 (Dùng Were):<br/>&nbsp;&nbsp;↳ <code>Với To be: Were + S + Adj / Noun, S + would + V_bare (Ví dụ: Were he our regional manager, he would reorganize the sales force).</code><br/>&nbsp;&nbsp;↳ <code>Với Động từ thường: Were + S + TO + V_bare, S + would + V_bare (BẮT BUỘC có 'TO', tuyệt đối không đảo 'Did + S + V').</code><br/>&nbsp;&nbsp;↳ Ví dụ: Were the board of directors to reject the merger proposal, the executive committee would draft an alternative roadmap.<br/>• Loại 3 (Dùng Had): Had + S + (not) + V3/ed, S + would / could + have + V3/ed<br/>&nbsp;&nbsp;↳ Tư duy: Cực kỳ phổ biến trong TOEIC Part 5/6 và văn bản học thuật để tăng tính trang trọng khi tường trình sự cố.<br/>&nbsp;&nbsp;↳ Ví dụ: Had the logistics supervisor confirmed the consignment dimensions in advance, the freight surcharge would not have been incurred.<br/><br/>2. <b>CÁC CỤM TỪ VÀ LIÊN TỪ THAY THẾ 'IF'</b>:<br/>• Unless (= If... not): Trừ khi, nếu không. Bản thân 'Unless' đã mang sẵn tính phủ định, tuyệt đối không dùng phủ định kép phía sau.<br/>• Provided that / Providing that / As long as / So long as: Miễn là, với điều kiện là (nhấn mạnh tính ràng buộc tiên quyết của điều kiện).<br/>&nbsp;&nbsp;↳ Ví dụ: We will proceed with the contract signing provided that all intellectual property clauses are finalized.<br/>• In case / In the event that: Phòng khi, phòng trường hợp. Diễn tả hành động chuẩn bị trước để đề phòng một tình huống có thể xảy ra (Khác với 'If' là tình huống xảy ra rồi mới thực hiện hành động ứng phó).<br/>&nbsp;&nbsp;↳ Ví dụ: Please carry the emergency satellite phone in case cellular reception fails in the mountain valley.<br/>• But for / Without (+ Noun / V-ing): Nếu không vì, nếu không nhờ có. Tương đương với 'If it were not for' (hiện tại) hoặc 'If it had not been for' (quá khứ).<br/>&nbsp;&nbsp;↳ Ví dụ: But for the emergency intervention of the cybersecurity team, the entire corporate database would have been irreversibly corrupted.",
+  "formulas": {
+    "nounSuffixesPerson": "<code>-er</code> (<i>owner</i>), <code>-or</code> (<i>doctor</i>), <code>-ist</code> (<i>artist</i>), <code>-ee</code> (<i>employee</i>), <code>-ant</code> (<i>assistant</i>)",
+    "nounSuffixesThing": "<code>-ment</code> (<i>department</i>), <code>-sion</code> (<i>division</i>), <code>-ance</code> (<i>performance</i>), <code>-ness</code> (<i>business</i>), <code>-ty</code> (<i>beauty</i>), <code>-ship</code> (<i>friendship</i>), <code>-sis</code> (<i>analysis</i>), <code>-ism</code> (<i>criticism</i>)",
+    "nounPositionDeterminers": "<code>Sở hữu cách ('s / s') + Noun</code> | <code>ĐTSL (little, many, few, all...) + Noun</code> | <code>Mạo từ (a / an / the) + Noun</code>",
+    "nounPositionSyntax": "<code>Chủ ngữ (Noun) + (Cụm giới từ) + Verb chính</code> | <code>Adj + Noun</code> | <code>Ngoại động từ + Noun</code>",
+    "nounCompoundVsAdv": "<code>Noun + Noun</code> (<i>employee individuality</i>) | <code>Verb + Cụm Noun + Adv</code> (<i>carry eight people comfortably</i>)",
+    "prepositionNounVsVing": "<code>Giới từ + Noun</code> (không có tân ngữ sau) | <code>Giới từ + V-ing + Tân ngữ (Cụm Noun)</code> (<i>in charge of improving the organization</i>)"
+  },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Dùng mệnh đề phủ định phía sau liên từ 'Unless' (Lỗi phủ định kép làm sai lệch logic)",
-      "exampleWrong": "The municipal council will withhold the environmental certification unless the chemical manufacturing facility <u>does not install</u> state-of-the-art particulate filters.",
-      "exampleRight": "The municipal council will withhold the environmental certification unless the chemical manufacturing facility <u>installs</u> state-of-the-art particulate filters.",
-      "note": "Bản thân liên từ 'Unless' đã có nghĩa là 'If... not' (trừ phi/nếu không). Do đó, mệnh đề theo sau 'Unless' luôn phải ở thể khẳng định. Nếu dùng phủ định 'does not install', câu sẽ tạo thành phủ định kép ('Trừ khi nhà máy KHÔNG lắp... thì hội đồng sẽ từ chối cấp phép'), hoàn toàn trái ngược với ý định diễn đạt trong kinh doanh và hành chính."
+      "trap": "Nhầm lẫn chọn Danh từ thuần thay vì V-ing sau giới từ khi có tân ngữ phía sau",
+      "exampleWrong": "Ms. Turner is in charge of <u>improvement</u> the organization of records.",
+      "exampleRight": "Ms. Turner is in charge of <u>improving</u> the organization of records.",
+      "note": "Sau giới từ (<i>of</i>), nếu phía sau vẫn còn cụm danh từ làm tân ngữ (<i>the organization of records</i>) thì không chọn danh từ thuần (<i>improvement</i>) mà phải chọn <code>V-ing</code> (<i>improving</i>) để giữ chức năng ngoại động từ."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Nhầm lẫn giữa Câu điều kiện hỗn hợp (Past cause -> Present result) và Loại 3 thuần túy khi có trạng từ hiện tại",
-      "exampleWrong": "If the civil engineering contractor had rectified the foundation defects during initial construction last year, the residential skyscraper would <u>have been</u> completely structurally sound today.",
-      "exampleRight": "If the civil engineering contractor had rectified the foundation defects during initial construction last year, the residential skyscraper would <u>be</u> completely structurally sound today.",
-      "note": "Thí sinh thường có phản xạ rập khuôn: hễ thấy mệnh đề If chia 'had + V3/ed' là lập tức chọn 'would have + V3/ed' ở mệnh đề chính. Tuy nhiên, đề thi TOEIC và THPTQG thường gài các trạng từ chỉ thời gian ở hiện tại như 'today', <code>now</code>, <code>currently</code>, 'at present'. Khi đó, mệnh đề chính bắt buộc phải dùng cấu trúc Điều kiện hỗn hợp: 'would + V_bare' để diễn tả thực trạng hiện tại bắt nguồn từ quá khứ."
+      "trap": "Chọn nhầm danh từ số ít và danh từ số nhiều / không đếm được sau mạo từ The / all the",
+      "exampleWrong": "The <u>image</u> in the brochure <u>are</u> an accurate representation.",
+      "exampleRight": "The <u>images</u> in the brochure <u>are</u> an accurate representation.",
+      "note": "Khi có từ 2 đáp án là Danh từ, không chỉ nhìn mạo từ <i>The</i> hay <i>all the</i> phía trước mà phải xét động từ chia theo sau (<i>are</i> → số nhiều; <i>has been sent</i> → số ít / không đếm được như <i>correspondence</i>)."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Đảo ngữ Loại 2 với động từ thường mượn trợ động từ 'Did' thay vì 'Were + S + to-V'",
-      "exampleWrong": "<u>Did</u> the international consortium <u>dissolve</u> its exclusive distribution partnership, our retail revenue would experience an immediate forty percent decline.",
-      "exampleRight": "<u>Were</u> the international consortium <u>to dissolve</u> its exclusive distribution partnership, our retail revenue would experience an immediate forty percent decline.",
-      "note": "Rất nhiều người học nhầm tưởng quy tắc đảo ngữ câu nghi vấn (mượn trợ động từ 'Did') có thể áp dụng cho câu điều kiện loại 2. Quy tắc chuẩn hóa duy nhất của đảo ngữ loại 2 với động từ thường là: 'Were + S + TO + V_bare'. Cấu trúc 'Did + S + V' hoàn toàn không tồn tại trong ngữ pháp câu điều kiện."
+      "trap": "Nhầm tính từ (-ory) hoặc động từ với danh từ sau sở hữu cách ('s) và định từ số lượng (little)",
+      "exampleWrong": "the catering director’s <u>obligatory</u> / required little <u>deliberate</u>",
+      "exampleRight": "the catering director’s <u>obligation</u> / required little <u>deliberation</u>",
+      "note": "Thấy sở hữu cách (<code>'s</code>) hoặc định từ số lượng (<i>little, many, few, all...</i>) phải chọn Danh từ gốc (<code>-tion</code>), tránh bị bẫy bởi tính từ (<code>-ory</code>) hoặc động từ nguyên mẫu. Lưu ý <i>little + danh từ không đếm được</i>."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Lẫn lộn bản chất mục đích giữa liên từ 'In case' (Chuẩn bị phòng ngừa) và 'If' (Điều kiện tuần tự)",
-      "exampleWrong": "The chief risk officer has deployed redundant server mirrors across three data centers <u>if</u> the primary facility undergoes an unforeseen catastrophic hardware failure.",
-      "exampleRight": "The chief risk officer has deployed redundant server mirrors across three data centers <u>in case</u> the primary facility undergoes an unforeseen catastrophic hardware failure.",
-      "note": "Hãy phân biệt chiều hướng hành động: 'In case' được dùng khi hành động chuẩn bị được thực hiện TRƯỚC để phòng ngừa một rủi ro trong tương lai (Hành động có trước, sự cố có sau). Ngược lại, 'If' chỉ một điều kiện tuần tự: sự việc xảy ra TRƯỚC rồi hành động mới được kích hoạt theo sau."
+      "trap": "Thấy danh từ đứng trước liền chọn Adj/Noun thay vì Adv bổ nghĩa động từ, hoặc nhầm nghĩa đuôi -er/-or và -ee",
+      "exampleWrong": "The vehicle can carry eight people <u>comfortable</u>. / <u>employer</u> = nhân viên",
+      "exampleRight": "The vehicle can carry eight people <u>comfortably</u>. / <u>employer</u> (người thuê) vs <u>employee</u> (nhân viên)",
+      "note": "Khi cụm <code>V + Noun</code> đã đủ nghĩa (<i>carry eight people</i>), từ cần điền sau tân ngữ phải là trạng từ (<i>comfortably</i>) bổ nghĩa cho động từ, không dùng tính từ hay danh từ ghép. Đồng thời phân biệt rõ cặp đuôi chỉ người chủ động (<code>-er/-or</code>) và người nhận hành động (<code>-ee</code>)."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "<u>_______</u> any technical malfunction occur during the digital banking platform migration tonight, on-call software engineers must notify the emergency response team immediately.",
+      "prompt": "Please reserve Conference Room 3 so that we can practice our sales ______ in advance of the client visit.",
       "options": [
-        "Should",
-        "If",
-        "Were",
-        "Had"
+        "presentation",
+        "presentable",
+        "presenter",
+        "presented"
       ],
-      "correctAnswer": "Should",
+      "correctAnswer": "presentation",
       "explanation": {
-        "translation": "Nếu chẳng may xảy ra bất kỳ sự cố kỹ thuật nào trong quá trình chuyển đổi nền tảng ngân hàng số vào tối nay, các kỹ sư phần mềm trực ca phải thông báo ngay cho đội ứng phó khẩn cấp.",
-        "keySignal": "Chủ ngữ số ít <mark>any technical malfunction</mark> nhưng động từ theo sau là nguyên mẫu không chia <mark>occur</mark> (không có đuôi -s/-es).",
-        "rule": "Đảo ngữ câu điều kiện Loại 1: Should + S + V_bare, S + modal/imperative + V_bare.",
-        "whyCorrect": "Vì chủ ngữ là số ít mà động từ ở dạng nguyên thể 'occur', đây là dấu hiệu đặc trưng của đảo ngữ loại 1 với <span style=\"color: #22c55e; font-weight: bold;\">'Should'</span>. Khi dùng <span style=\"color: #22c55e; font-weight: bold;\">'Should'</span>, câu mang sắc thái trang trọng, lịch sự và ngụ ý 'nếu chẳng may xảy ra'.",
+        "translation": "Vui lòng đặt Phòng họp 3 để chúng tôi có thể luyện tập bài thuyết trình bán hàng trước chuyến thăm của khách hàng.",
+        "keySignal": "practice our sales ______ in advance",
+        "rule": "Cụm danh từ & Phân biệt danh từ chỉ vật/người: Tính từ sở hữu + N1 + N2 (N2 là danh từ chính hợp nghĩa tân ngữ).",
+        "whyCorrect": "Sau tính từ sở hữu 'our' và danh từ bổ nghĩa 'sales', cần danh từ chỉ vật làm tân ngữ cho động từ 'practice' -> 'sales presentation' (bài thuyết trình bán hàng).",
         "distractorBreakdown": {
-          "If": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì nếu dùng 'If' với chủ ngữ số ít 'any technical malfunction' ở thì Hiện tại đơn thì động từ bắt buộc phải chia thêm 's' thành 'occurs'.",
-          "Were": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì đảo ngữ loại 2 với động từ thường bắt buộc phải có 'to-infinitive' ('Were any technical malfunction to occur').",
-          "Had": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì đảo ngữ loại 3 yêu cầu động từ ở dạng quá khứ phân từ V3/ed ('Had any technical malfunction occurred')."
+          "presentable": "Sai từ loại: tính từ (chỉn chu, coi được) không thể làm danh từ chính sau 'our sales'.",
+          "presenter": "Sai nghĩa danh từ: 'presenter' là người thuyết trình, không hợp nghĩa với động từ 'practice' (luyện tập bài thuyết trình bán hàng).",
+          "presented": "Sai từ loại: động từ V2/ed hoặc phân từ không đứng cuối cụm danh từ 'our sales ______' làm tân ngữ cho 'practice'."
         }
-      }
+      },
+      "id": "ex_01"
     },
     {
-      "id": "ex_02",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "If the corporate board of directors <u>_______</u> a comprehensive feasibility study before launching the overseas expansion, the firm would not have incurred millions of dollars in operational debt.",
+      "prompt": "Call Klinter Associates today to schedule an initial ______ with one of our experienced attorneys.",
       "options": [
-        "had conducted",
-        "conducted",
-        "would conduct",
-        "have conducted"
+        "consultant",
+        "consultation",
+        "consulted",
+        "consults"
       ],
-      "correctAnswer": "had conducted",
+      "correctAnswer": "consultation",
       "explanation": {
-        "translation": "Nếu ban giám đốc công ty đã tiến hành một nghiên cứu tính khả thi toàn diện trước khi triển khai mở rộng ra nước ngoài, doanh nghiệp đã không phải gánh chịu hàng triệu đô la nợ vận hành.",
-        "keySignal": "Mệnh đề chính sử dụng cấu trúc điều kiện loại 3: <mark>would not have incurred</mark> (would have + V3/ed) kết hợp cụm thời gian quá khứ <mark>before launching the overseas expansion</mark>.",
-        "rule": "Câu điều kiện Loại 3 (Unreal Past): If + S + had + V3/ed, S + would/could + have + V3/ed.",
-        "whyCorrect": "Sự việc mở rộng kinh doanh và thua lỗ đã xảy ra trong quá khứ. Để đưa ra một giả định trái ngược với quá khứ, mệnh đề If bắt buộc phải chia ở thì Quá khứ hoàn thành <span style=\"color: #22c55e; font-weight: bold;\">'had conducted'</span>.",
+        "translation": "Hãy gọi cho Klinter Associates ngay hôm nay để lên lịch một buổi tư vấn ban đầu với một trong những luật sư giàu kinh nghiệm của chúng tôi.",
+        "keySignal": "schedule an initial ______ with one of our experienced attorneys",
+        "rule": "Vị trí danh từ & Phân biệt N chỉ sự việc và N chỉ người: a/an + Adj + N (đếm được số ít).",
+        "whyCorrect": "Sau mạo từ 'an' và tính từ 'initial', cần một danh từ đếm được số ít chỉ sự việc đi với động từ 'schedule' (lên lịch) -> 'consultation' (buổi tư vấn).",
         "distractorBreakdown": {
-          "conducted": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì đây là thì Quá khứ đơn của loại 2, chỉ dùng để giả định trái ngược với hiện tại và phải đi với 'would + V_bare' ở mệnh đề chính.",
-          "would conduct": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì tuyệt đối không sử dụng 'would + V' trong mệnh đề điều kiện (If-clause).",
-          "have conducted": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì thì Hiện tại hoàn thành không dùng trong mệnh đề điều kiện giả định quá khứ."
+          "consultant": "Sai nghĩa danh từ: 'consultant' là chuyên gia tư vấn (chỉ người), không dùng với cụm 'schedule an initial ... with one of our experienced attorneys'.",
+          "consulted": "Sai từ loại: động từ/phân từ không đứng làm danh từ chính sau 'an initial'.",
+          "consults": "Sai từ loại: động từ chia ngôi thứ ba số ít không đứng sau mạo từ và tính từ 'an initial'."
         }
-      }
+      },
+      "id": "ex_02"
     },
     {
-      "id": "ex_03",
-      "type": "choice",
-      "difficulty": 3,
-      "prompt": "If the laboratory technician had not accidentally contaminated the synthesis culture yesterday, our biomedical research team <u>_______</u> the final patent application today.",
-      "options": [
-        "would finalize",
-        "would have finalized",
-        "will finalize",
-        "had finalized"
-      ],
-      "correctAnswer": "would finalize",
-      "explanation": {
-        "translation": "Nếu kỹ thuật viên phòng thí nghiệm không vô tình làm nhiễm bẩn mẫu cấy tổng hợp ngày hôm qua, thì nhóm nghiên cứu y sinh của chúng tôi hôm nay đã đang hoàn tất đơn đăng ký bằng sáng chế cuối cùng rồi.",
-        "keySignal": "Mệnh đề If có <mark>had not accidentally contaminated</mark> đi kèm mốc thời gian quá khứ <mark>yesterday</mark>, trong khi mệnh đề chính có trạng từ thời gian hiện tại <mark>today</mark>.",
-        "rule": "Câu điều kiện hỗn hợp (Mixed Conditional: Past cause -> Present result): If + S + had + V3/ed, S + would / could + V_bare.",
-        "whyCorrect": "Hành động làm hỏng mẫu thử diễn ra trong quá khứ (yesterday), nhưng kết quả bị chậm tiến độ lại ảnh hưởng trực tiếp đến ngày hôm nay (today). Do đó mệnh đề chính phải dùng 'would + V_bare' (<span style=\"color: #22c55e; font-weight: bold;\">'would finalize'</span>).",
-        "distractorBreakdown": {
-          "would have finalized": "Bẫy kinh điển: Thí sinh chọn theo phản xạ loại 3 thuần túy mà bỏ qua trạng từ 'today' ở cuối câu.",
-          "will finalize": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì đây là dạng của câu điều kiện loại 1 (có thật ở tương lai), không thể kết hợp với mệnh đề If giả định quá khứ.",
-          "had finalized": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp vì mệnh đề chính không thể dùng thì Quá khứ hoàn thành độc lập mà không có trợ động từ khiếm khuyết (would/could)."
-        }
-      }
-    },
-    {
-      "id": "ex_04",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "All confidential client records will be permanently expunged from the cloud storage archive within thirty days <u>_______</u> the account holder explicitly requests data preservation in writing.",
+      "prompt": "Before he steps down as CFO of Hardin Furniture in July, Mr. Grady will play an active role in choosing his ______.",
       "options": [
-        "unless",
-        "provided that",
-        "in case",
-        "as long as"
+        "successor",
+        "succeeds",
+        "succeeding",
+        "success"
       ],
-      "correctAnswer": "unless",
+      "correctAnswer": "successor",
       "explanation": {
-        "translation": "Tất cả hồ sơ bảo mật của khách hàng sẽ bị xóa vĩnh viễn khỏi kho lưu trữ đám mây trong vòng ba mươi ngày trừ khi chủ tài khoản yêu cầu bảo lưu dữ liệu bằng văn bản một cách rõ ràng.",
-        "keySignal": "Mệnh đề kết quả <mark>will be permanently expunged</mark> (sẽ bị xóa vĩnh viễn) mang tính bất lợi, đối lập logic với điều kiện ngoại lệ <mark>the account holder explicitly requests data preservation</mark> (yêu cầu bảo lưu).",
-        "rule": "Liên từ thay thế 'If': Unless = If... not (Trừ khi, ngoại trừ trường hợp).",
-        "whyCorrect": "'Unless' tạo ra mối quan hệ điều kiện mang tính ngoại lệ: Hồ sơ sẽ tự động bị tiêu hủy, ngoại trừ trường hợp duy nhất là có đơn yêu cầu giữ lại.",
+        "translation": "Trước khi rời vị trí Giám đốc Tài chính của Hardin Furniture vào tháng Bảy, ông Grady sẽ đóng vai trò tích cực trong việc lựa chọn người kế nhiệm của mình.",
+        "keySignal": "steps down as CFO ... choosing his ______",
+        "rule": "Vị trí danh từ & Phân biệt nghĩa danh từ: Tính từ sở hữu (his/her/their) + N (xét ngữ cảnh chỉ người hay vật/trừu tượng).",
+        "whyCorrect": "Sau tính từ sở hữu 'his' cần danh từ. Dựa vào ngữ cảnh 'steps down as CFO' (từ chức CFO), ông Grady giúp chọn 'người kế nhiệm' -> 'successor'.",
         "distractorBreakdown": {
-          "provided that": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> logic ngữ nghĩa: 'Provided that' có nghĩa là 'miễn là' (hồ sơ bị xóa miễn là khách hàng yêu cầu bảo lưu -> phi lý).",
-          "in case": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'in case' có nghĩa là 'phòng khi' (hồ sơ bị xóa phòng khi khách hàng yêu cầu -> hoàn toàn sai về mặt quy trình bảo mật).",
-          "as long as": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì đồng nghĩa với 'provided that' (miễn là), làm đảo ngược logic của câu quy định bảo mật."
+          "succeeds": "Sai từ loại: động từ chia thì không đứng sau tính từ sở hữu 'his'.",
+          "succeeding": "Sai từ loại/nghĩa: không tạo thành danh từ hợp nghĩa sau 'choosing his'.",
+          "success": "Sai nghĩa danh từ: 'success' là sự thành công, không phù hợp với ngữ cảnh từ chức CFO và chọn người thay thế."
         }
-      }
+      },
+      "id": "ex_03"
     },
     {
-      "id": "ex_05",
       "type": "choice",
       "difficulty": 3,
-      "prompt": "<u>_______</u> the multinational pharmaceutical conglomerate to lower the retail price of its patented medication, thousands of low-income patients would gain immediate access to vital treatment.",
+      "prompt": "The Owenberg Fresh Air Society uses sensors placed around the city to carry out pollution ______.",
       "options": [
-        "Were",
-        "Should",
-        "Had",
-        "Did"
+        "monitor",
+        "monitors",
+        "monitored",
+        "monitoring"
       ],
-      "correctAnswer": "Were",
+      "correctAnswer": "monitoring",
       "explanation": {
-        "translation": "Nếu tập đoàn dược phẩm đa quốc gia chịu hạ giá bán lẻ của loại thuốc được cấp bằng sáng chế, hàng ngàn bệnh nhân có thu nhập thấp sẽ ngay lập tức tiếp cận được phương pháp điều trị mang tính sống còn.",
-        "keySignal": "Cấu trúc sau khoảng trống gồm chủ ngữ <mark>the multinational pharmaceutical conglomerate</mark> đi liền với động từ nguyên mẫu có <mark>to</mark> (<mark>to lower</mark>) và mệnh đề chính có <mark>would gain</mark>.",
-        "rule": "Đảo ngữ câu điều kiện Loại 2 với động từ thường: Were + S + TO + V_bare, S + would + V_bare.",
-        "whyCorrect": "Khi đảo ngữ câu điều kiện loại 2 với động từ thường, ngữ pháp chuẩn hóa bắt buộc phải dùng trợ động từ giả định <span style=\"color: #22c55e; font-weight: bold;\">'Were'</span> kết hợp cấu trúc 'to-infinitive'.",
+        "translation": "Hiệp hội Không khí Sạch Owenberg sử dụng các cảm biến đặt khắp thành phố để tiến hành việc giám sát ô nhiễm.",
+        "keySignal": "to carry out pollution ______",
+        "rule": "Danh từ ghép chỉ hoạt động: N + V-ing (danh từ không đếm được chỉ quá trình/hoạt động, như 'pollution monitoring').",
+        "whyCorrect": "Động từ 'carry out' (tiến hành/thực hiện) cần tân ngữ là danh từ chỉ hoạt động. 'monitoring' là danh từ không đếm được chỉ hoạt động giám sát, tạo thành cụm danh từ 'pollution monitoring' (giám sát ô nhiễm).",
         "distractorBreakdown": {
-          "Should": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì đảo ngữ loại 1 với 'Should' chỉ đi với động từ nguyên thể không 'to' (Should + S + lower).",
-          "Had": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì đảo ngữ loại 3 với 'Had' đòi hỏi quá khứ phân từ V3/ed (Had + S + lowered) và mệnh đề chính phải là 'would have gained'.",
-          "Did": "Bẫy kinh điển: Sai nghiêm trọng vì tiếng Anh không bao giờ mượn trợ động từ 'Did' để tạo đảo ngữ câu điều kiện loại 2."
+          "monitor": "Sai ngữ pháp danh từ đếm được: 'monitor' (màn hình/người giám sát) là danh từ đếm được số ít, không đứng trần không mạo từ và không hợp nghĩa 'carry out pollution...'.",
+          "monitors": "Sai nghĩa: 'monitors' nghĩa là các màn hình hoặc thiết bị giám sát, không phù hợp làm tân ngữ cho 'carry out' (tiến hành).",
+          "monitored": "Sai từ loại: động từ/quá khứ phân từ không đứng sau danh từ 'pollution' làm tân ngữ cho 'carry out'."
         }
-      }
+      },
+      "id": "ex_04"
     },
     {
-      "id": "ex_06",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "The environmental protection agency will suspend [A] the industrial processing plant's operational license unless [B] the facility management does not implement [C] the mandated water purification system by [D] the end of the fiscal quarter.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "translation": "Cơ quan bảo vệ môi trường sẽ đình chỉ giấy phép hoạt động của nhà máy chế biến công nghiệp trừ khi ban quản lý cơ sở triển khai hệ thống lọc nước bắt buộc trước cuối quý tài chính.",
-        "keySignal": "Liên từ <mark>unless</mark> ở vị trí [B] kết hợp với mệnh đề phủ định <mark>does not implement</mark> ở vị trí [C].",
-        "rule": "Bẫy phủ định kép với 'Unless': 'Unless' tương đương 'If not', do đó mệnh đề theo sau bắt buộc phải ở thể khẳng định.",
-        "whyCorrect": "Vị trí [C] sai vì tạo ra lỗi phủ định kép vô lý ('Trừ khi ban quản lý KHÔNG triển khai thì sẽ bị đình chỉ'). Phải sửa 'does not implement' thành dạng khẳng định thì Hiện tại đơn: 'implements'.",
-        "distractorBreakdown": {
-          "A (will suspend)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Mệnh đề chính của câu điều kiện loại 1 dùng 'will + V_bare' để diễn tả biện pháp chế tài chắc chắn xảy ra.",
-          "B (unless)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Liên từ chỉ điều kiện mang tính ngoại trừ hoàn toàn phù hợp trong văn bản pháp quy.",
-          "D (by)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ 'by' mang nghĩa 'trước/chậm nhất vào thời điểm' kết hợp mốc thời gian 'the end of the fiscal quarter'."
-        }
-      }
-    },
-    {
-      "id": "ex_07",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "If the municipal transit authority had secured [A] the government infrastructure grant five years ago, the metropolitan railway system would have operated [B] at full operational efficiency currently [C] without continuous delays [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "translation": "Nếu cơ quan giao thông đô thị nhận được khoản trợ cấp cơ sở hạ tầng của chính phủ cách đây năm năm, thì hệ thống đường sắt vùng đô thị hiện tại đã đang vận hành với hiệu suất tối đa mà không bị chậm trễ liên tục.",
-        "keySignal": "Mệnh đề If giả định quá khứ <mark>five years ago</mark> (<mark>had secured</mark>), nhưng mệnh đề chính lại có trạng từ chỉ thời gian hiện tại <mark>currently</mark> ở vị trí [C].",
-        "rule": "Câu điều kiện hỗn hợp (Past cause -> Present result): If + S + had + V3/ed, S + would + V_bare (kết hợp với now/currently).",
-        "whyCorrect": "Vị trí [B] dùng 'would have operated' (Loại 3 thuần túy) là sai vì mâu thuẫn trực tiếp với trạng từ 'currently' chỉ hiện trạng. Phải sửa thành câu điều kiện hỗn hợp: 'would operate' (hoặc 'would be operating').",
-        "distractorBreakdown": {
-          "A (had secured)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Thì Quá khứ hoàn thành trong mệnh đề If giả định sự việc trái ngược với quá khứ 5 năm trước.",
-          "C (currently)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Trạng từ chỉ thời gian ở hiện tại làm mốc tham chiếu cho hệ quả hiện thời.",
-          "D (delays)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ số nhiều chỉ những lần trì hoãn sau giới từ 'without'."
-        }
-      }
-    },
-    {
-      "id": "ex_08",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "Did [A] the regional logistics supplier to terminate [B] its exclusive freight distribution contract without advance notice, our central assembly plant would encounter [C] catastrophic operational disruptions [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "translation": "Nếu nhà cung cấp dịch vụ vận cần khu vực chấm dứt hợp đồng phân phối hàng hóa độc quyền mà không thông báo trước, nhà máy lắp ráp trung tâm của chúng tôi sẽ gặp phải sự gián đoạn vận hành thảm khốc.",
-        "keySignal": "Đầu câu dùng trợ động từ <mark>Did</mark> ở vị trí [A] nhưng phía sau lại là cấu trúc <mark>to terminate</mark> [B] và mệnh đề chính có <mark>would encounter</mark> [C].",
-        "rule": "Đảo ngữ câu điều kiện Loại 2 với động từ thường: Were + S + TO + V_bare (tuyệt đối không dùng 'Did').",
-        "whyCorrect": "Vị trí [A] sai nghiêm trọng do áp dụng nhầm cấu trúc câu hỏi nghi vấn 'Did' vào câu điều kiện. Để kết hợp với 'to terminate', bắt buộc phải sửa 'Did' thành 'Were'.",
-        "distractorBreakdown": {
-          "B (to terminate)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc to-infinitive bắt buộc đi kèm theo sau 'Were' trong đảo ngữ loại 2.",
-          "C (would encounter)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Mệnh đề chính chuẩn xác của câu điều kiện loại 2: would + V_bare.",
-          "D (disruptions)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ số nhiều chỉ các sự cố gián đoạn sau tính từ 'catastrophic operational'."
-        }
-      }
-    },
-    {
-      "id": "ex_09",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "The facility engineering department has installed [A] dual redundant electrical generators across [B] the server complex if [C] the municipal utility grid suffers [D] a prolonged power outage.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "translation": "Bộ phận kỹ thuật cơ sở hạ tầng đã lắp đặt các máy phát điện dự phòng kép trên toàn khu phức hợp máy chủ phòng khi lưới điện của công ty điện lực thành phố bị mất điện kéo dài.",
-        "keySignal": "Hành động ở mệnh đề trước đã hoàn thành (<mark>has installed</mark> - đã lắp đặt sẵn), phục vụ cho mục đích phòng bị rủi ro mất điện trong tương lai.",
-        "rule": "Phân biệt 'In case' (Phòng khi - hành động chuẩn bị làm trước) vs. 'If' (Nếu - điều kiện xảy ra rồi mới làm).",
-        "whyCorrect": "Vị trí [C] dùng 'if' là sai logic thực tế, vì kỹ sư không thể đợi đến khi mất điện ('if the grid suffers') rồi mới đi lắp máy phát điện. Việc lắp đặt máy phát là hành động chủ động đề phòng rủi ro, do đó phải sửa 'if' thành 'in case'.",
-        "distractorBreakdown": {
-          "A (has installed)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Thì Hiện tại hoàn thành diễn tả hành động chuẩn bị cơ sở vật chất đã hoàn tất và kết quả còn lưu lại.",
-          "B (across)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chỉ không gian 'rải rác khắp/trên toàn bộ' khuôn viên máy chủ.",
-          "D (suffers)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở thì Hiện tại đơn sau liên từ chỉ điều kiện/phòng ngừa."
-        }
-      }
-    },
-    {
-      "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "If the corporate compliance officer was [A] cognizant of the accounting irregularities taking [B] place within the procurement division, she would initiate [C] a formal internal audit without delay [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "translation": "Nếu nhân viên tuân thủ của tập đoàn nhận thức được những bất thường về kế toán đang diễn ra trong bộ phận mua sắm, cô ấy chắc chắn sẽ khởi động một cuộc kiểm toán nội bộ chính thức không chút chậm trễ.",
-        "keySignal": "Mệnh đề chính dùng <mark>would initiate</mark> (điều kiện loại 2 giả định hiện tại) kết hợp với văn phong pháp chế chuyên nghiệp.",
-        "rule": "Thể giả định (Subjunctive Mood) trong câu điều kiện Loại 2: Động từ 'To be' bắt buộc dùng 'were' cho tất cả các ngôi trong ngữ cảnh học thuật và đề thi chuẩn hóa.",
-        "whyCorrect": "Vị trí [A] dùng 'was' là văn phong giao tiếp thông tục, không đạt tiêu chuẩn ngữ pháp chính quy của các kỳ thi quốc tế (TOEIC/IELTS/THPTQG). Bắt buộc phải sửa 'was' thành 'were'.",
-        "distractorBreakdown": {
-          "B (taking)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Hiện tại phân từ rút gọn mệnh đề quan hệ chủ động ('which are taking place').",
-          "C (would initiate)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc vị ngữ chuẩn mực của mệnh đề chính câu điều kiện loại 2.",
-          "D (without delay)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Thành ngữ giới từ mang nghĩa 'ngay lập tức, không chút trì hoãn'."
-        }
-      }
-    },
-    {
-      "id": "ex_11",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "Had the senior structural engineer <u>_______</u> (inspect) the concrete foundation pillars thoroughly prior to the hurricane, the disastrous collapse of the warehouse would have been entirely averted.",
-      "options": [],
-      "correctAnswer": "inspected",
-      "explanation": {
-        "translation": "Nếu kỹ sư kết cấu cấp cao kiểm tra kỹ lưỡng các trụ móng bê tông trước cơn bão, sự sụp đổ thảm khốc của nhà kho đã hoàn toàn có thể được ngăn chặn.",
-        "keySignal": "Đầu câu bắt đầu bằng trợ động từ <mark>Had</mark>, sau chủ ngữ <mark>the senior structural engineer</mark> là vị trí của động từ, mệnh đề chính dùng <mark>would have been entirely averted</mark>.",
-        "rule": "Đảo ngữ câu điều kiện Loại 3: Had + S + (not) + V3/ed, S + would have + V3/ed.",
-        "whyCorrect": "Đây là cấu trúc đảo ngữ loại 3. Trợ động từ 'Had' đã được đảo lên đầu câu, do đó động từ trong ngoặc 'inspect' bắt buộc phải chuyển sang dạng Quá khứ phân từ (V3/ed) là <span style=\"color: #22c55e; font-weight: bold;\">'inspected'</span>.",
-        "distractorBreakdown": {
-          "inspect": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì sau trợ động từ 'Had' trong đảo ngữ loại 3 không bao giờ dùng động từ nguyên thể.",
-          "been inspected": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể bị động vì chủ ngữ 'the senior structural engineer' (kỹ sư) là chủ thể trực tiếp thực hiện hành động kiểm tra.",
-          "had inspected": "Bẫy thừa từ: Sai vì trợ động từ 'Had' đã được đảo ra đầu câu nên không lặp lại 'had' ở vị trí này."
-        }
-      }
-    },
-    {
-      "id": "ex_12",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "If our chief executive officer <u>_______</u> (not be) so exceptionally risk-averse, our technology enterprise could secure a leading market share in artificial intelligence right now.",
-      "options": [],
-      "correctAnswer": "were not",
-      "explanation": {
-        "translation": "Nếu tổng giám đốc điều hành của chúng ta không quá e ngại rủi ro như hiện nay, doanh nghiệp công nghệ của chúng ta hiện giờ đã có thể chiếm lĩnh thị phần dẫn đầu trong lĩnh vực trí tuệ nhân tạo.",
-        "keySignal": "Mệnh đề chính dùng <mark>could secure</mark> kết hợp trạng từ thời gian hiện tại <mark>right now</mark> để chỉ tình trạng thực tế trái ngược hiện tại.",
-        "rule": "Câu điều kiện Loại 2 với thể giả định: If + S + were not + Adj, S + could/would + V_bare.",
-        "whyCorrect": "Giả định trái ngược với tính cách/bản chất hiện tại của CEO. Trong câu điều kiện loại 2, động từ 'to be' ở thể phủ định chuẩn mực bắt buộc phải là <span style=\"color: #22c55e; font-weight: bold;\">'were not'</span> (hoặc viết tắt 'weren't').",
-        "distractorBreakdown": {
-          "was not": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> tiêu chuẩn học thuật vì câu điều kiện loại 2 yêu cầu thể giả định 'were' cho mọi ngôi.",
-          "had not been": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'had not been' là của loại 3 (giả định quá khứ), mâu thuẫn với việc miêu tả tính cách thường trực ở hiện tại và trạng từ 'right now'.",
-          "is not": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'is not' thuộc loại 1, không diễn tả được giả định trái ngược với thực tế hiển nhiên ở hiện tại."
-        }
-      }
-    },
-    {
-      "id": "ex_13",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "If the macroeconomic research unit had anticipated the sharp currency devaluation during the last fiscal quarter, our international import firm <u>_______</u> (not suffer) acute cash-flow shortages at present.",
-      "options": [],
-      "correctAnswer": "would not suffer",
-      "explanation": {
-        "translation": "Nếu bộ phận nghiên cứu kinh tế vĩ mô lường trước được sự mất giá mạnh của đồng tiền trong quý tài chính vừa qua, công ty nhập khẩu quốc tế của chúng tôi hiện tại đã không phải chịu cảnh thiếu hụt dòng tiền nghiêm trọng.",
-        "keySignal": "Mệnh đề If có <mark>had anticipated</mark> đi kèm thời gian quá khứ <mark>during the last fiscal quarter</mark>, trong khi mệnh đề chính có trạng từ hiện tại <mark>at present</mark>.",
-        "rule": "Câu điều kiện hỗn hợp (Past cause -> Present result): If + S + had + V3/ed, S + would + (not) + V_bare.",
-        "whyCorrect": "Nguyên nhân xảy ra trong quá khứ (không dự báo được tỷ giá) nhưng kết quả tiêu cực đang diễn ra ở hiện tại ('at present'). Do đó, động từ trong ngoặc ở mệnh đề chính phải chia theo điều kiện hỗn hợp: <span style=\"color: #22c55e; font-weight: bold;\">'would not suffer'</span> (chấp nhận cả 'would not be suffering').",
-        "distractorBreakdown": {
-          "would not have suffered": "Bẫy kinh điển: Chia theo câu điều kiện loại 3 thuần túy mà bỏ qua trạng từ 'at present'.",
-          "will not suffer": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì đây là cấu trúc loại 1, không thể đi với mệnh đề điều kiện quá khứ hoàn thành.",
-          "did not suffer": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì mệnh đề chính của câu điều kiện không bao giờ dùng thì Quá khứ đơn trực thuyết."
-        }
-      }
-    },
-    {
-      "id": "ex_14",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 1,
-      "prompt": "The investment consortium will release the subsequent installment of capital provided that the clinical research startup <u>_______</u> (meet) all regulatory safety criteria next month.",
-      "options": [],
-      "correctAnswer": "meets",
+      "prompt": "The powerful ______ provided y the Yarov-A coat’s fabric will make sure you stay warm in the world’s coldest places.",
+      "options": [
+        "protected",
+        "protects",
+        "protectively",
+        "protection"
+      ],
+      "correctAnswer": "protection",
       "explanation": {
-        "translation": "Tập đoàn đầu tư sẽ giải ngân đợt vốn tiếp theo với điều kiện là công ty khởi nghiệp nghiên cứu lâm sàng đáp ứng tất cả các tiêu chí an toàn theo quy định vào tháng tới.",
-        "keySignal": "Mệnh đề chính dùng <mark>will release</mark> (thì Tương lai đơn) và liên từ điều kiện <mark>provided that</mark>.",
-        "rule": "Câu điều kiện Loại 1 với các liên từ thay thế: S + will + V_bare + provided that + S + V(s/es) [Present Simple].",
-        "whyCorrect": "Trong câu điều kiện loại 1, mệnh đề sau liên từ 'provided that' phải chia ở thì Hiện tại đơn. Chủ ngữ 'the clinical research startup' là danh từ số ít ngôi thứ ba, nên động từ 'meet' thêm 's' thành <span style=\"color: #22c55e; font-weight: bold;\">'meets'</span>.",
+        "translation": "Sự bảo vệ mạnh mẽ được mang lại bởi chất liệu vải của áo khoác Yarov-A sẽ đảm bảo bạn luôn ấm áp ở những nơi lạnh nhất thế giới.",
+        "keySignal": "The powerful ______ provided",
+        "rule": "Vị trí danh từ làm chủ ngữ: The + Adj + N + (cụm phân từ rút gọn) + V chính.",
+        "whyCorrect": "Sau mạo từ 'The' và tính từ 'powerful', cần một danh từ chính làm chủ ngữ cho động từ 'will make sure' -> 'protection' (sự bảo vệ).",
         "distractorBreakdown": {
-          "will meet": "Bẫy thì tương lai: Mệnh đề chỉ thời gian/điều kiện trong tiếng Anh tuyệt đối không dùng 'will'.",
-          "met": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì thì Quá khứ đơn chỉ dùng cho câu điều kiện loại 2 giả định phi thực tế.",
-          "meet": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> lỗi hòa hợp chủ - vị vì chủ ngữ 'the startup' là số ít, động từ bắt buộc phải chia đuôi 's'."
+          "protected": "Sai từ loại: tính từ/phân từ không làm danh từ chính sau 'The powerful'.",
+          "protects": "Sai từ loại: động từ chia thì không đứng sau mạo từ và tính từ 'The powerful'.",
+          "protectively": "Sai từ loại: trạng từ không đứng sau tính từ 'powerful' để làm chủ ngữ."
         }
-      }
+      },
+      "id": "ex_05"
     },
     {
-      "id": "ex_15",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Should the overseas commercial client <u>_______</u> (decide) to renegotiate the licensing terms tomorrow, our legal counsel will arrange an emergency consultation immediately.",
-      "options": [],
-      "correctAnswer": "decide",
+      "prompt": "Smart-Tekk, Inc. makes educational toys that help young children gain ______ with scientific concepts.",
+      "options": [
+        "familiarly",
+        "familiarity",
+        "familiarized",
+        "more familiar"
+      ],
+      "correctAnswer": "familiarity",
       "explanation": {
-        "translation": "Nếu chẳng may khách hàng thương mại ở nước ngoài quyết định đàm phán lại các điều khoản cấp phép vào ngày mai, cố vấn pháp lý của chúng tôi sẽ thu xếp một cuộc hội đàm khẩn cấp ngay lập tức.",
-        "keySignal": "Trợ động từ <mark>Should</mark> đứng đầu câu đảo ngữ loại 1 và chủ ngữ số ít <mark>the overseas commercial client</mark>.",
-        "rule": "Đảo ngữ câu điều kiện Loại 1: Should + S + V_bare, S + will + V_bare.",
-        "whyCorrect": "Trong cấu trúc đảo ngữ loại 1 với 'Should', động từ theo sau chủ ngữ luôn ở dạng NGUYÊN THỂ KHÔNG CHIA (bare infinitive) bất kể chủ ngữ là số ít hay số nhiều. Vì vậy đáp án chính xác là <span style=\"color: #22c55e; font-weight: bold;\">'decide'</span>.",
+        "translation": "Smart-Tekk, Inc. sản xuất đồ chơi giáo dục giúp trẻ nhỏ làm quen với các khái niệm khoa học.",
+        "keySignal": "help young children gain ______ with scientific concepts",
+        "rule": "Vị trí danh từ làm tân ngữ: ngoại động từ (gain) + N (+ giới từ 'with').",
+        "whyCorrect": "Sau ngoại động từ 'gain' (đạt được/có được) cần danh từ làm tân ngữ, kết hợp thành cụm 'gain familiarity with' (làm quen/nắm bắt sự quen thuộc với) -> 'familiarity'.",
         "distractorBreakdown": {
-          "decides": "Bẫy hòa hợp chủ - vị: Rất nhiều thí sinh thấy chủ ngữ số ít 'the overseas commercial client' nên vội vàng chia 'decides', quên mất quy tắc nguyên thể sau trợ động từ 'Should'.",
-          "decided": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì dạng quá khứ không dùng trong đảo ngữ loại 1.",
-          "to decide": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì sau modal verb 'Should' không dùng động từ nguyên mẫu có 'to'."
+          "familiarly": "Sai từ loại: trạng từ không làm tân ngữ cho ngoại động từ 'gain'.",
+          "familiarized": "Sai từ loại: động từ/phân từ không làm tân ngữ cho động từ 'gain'.",
+          "more familiar": "Sai từ loại: tính từ so sánh hơn không làm tân ngữ sau ngoại động từ 'gain'."
         }
-      }
+      },
+      "id": "ex_06"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The evening’s dance ______ was made possible with support from Taglet’s Emporium",
+      "options": [
+        "presented",
+        "presents",
+        "presenting",
+        "presentation"
+      ],
+      "correctAnswer": "presentation",
+      "explanation": {
+        "translation": "Buổi biểu diễn khiêu vũ tối nay đã có thể diễn ra nhờ sự hỗ trợ từ cửa hàng Taglet’s Emporium.",
+        "keySignal": "The evening’s dance ______ was made possible",
+        "rule": "Cấu trúc cụm danh từ làm chủ ngữ đứng trước động từ chính 'was made': Sở hữu cách + (N bổ nghĩa) + Danh từ chính.",
+        "whyCorrect": "Chỗ trống là danh từ chính của cụm chủ ngữ 'The evening’s dance ______' đứng trước động từ 'was made', và 'presentation' (màn trình diễn) hợp nghĩa nhất.",
+        "distractorBreakdown": {
+          "presented": "Động từ chia thì quá khứ hoặc phân từ II, không đứng làm danh từ chính trong cụm chủ ngữ.",
+          "presents": "Động từ chia ngôi thứ ba số ít hoặc danh từ số nhiều mang nghĩa 'món quà', không hợp cấu trúc và ngữ nghĩa.",
+          "presenting": "Dạng V-ing/phân từ hiện tại, không dùng thay cho danh từ gốc 'presentation' (buổi biểu diễn/trình diễn) trong cụm danh từ này."
+        }
+      },
+      "id": "ex_07"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Liao Uniform Services has been a leading ______ of medical apparel for more than 3 years.",
+      "options": [
+        "supplies",
+        "supplying",
+        "supplier",
+        "supplied"
+      ],
+      "correctAnswer": "supplier",
+      "explanation": {
+        "translation": "Liao Uniform Services là nhà cung cấp hàng đầu về trang phục y tế trong hơn 3 năm qua.",
+        "keySignal": "a leading ______ of medical apparel",
+        "rule": "Cụm danh từ sau mạo từ 'a': a + Adj (leading) + N đếm được số ít; khi có giới từ 'of' theo sau và chủ ngữ là công ty, chọn danh từ chỉ đối tượng cung cấp.",
+        "whyCorrect": "Sau 'a leading' cần danh từ đếm được số ít chỉ đơn vị/nhà cung cấp phù hợp với chủ ngữ 'Liao Uniform Services', nên chọn 'supplier'.",
+        "distractorBreakdown": {
+          "supplies": "Danh từ số nhiều chỉ vật tư/nguồn cung, không thể đi sau mạo từ số ít 'a' và không chỉ đơn vị/công ty.",
+          "supplying": "Dạng V-ing/tính từ, không phù hợp làm danh từ chính sau 'a leading ... of'.",
+          "supplied": "Động từ quá khứ hoặc phân từ II, sai từ loại tại vị trí danh từ."
+        }
+      },
+      "id": "ex_08"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Konixer Printers is conducting a thorough ______ of current requests for equipment upgrades.",
+      "options": [
+        "evaluate",
+        "evaluation",
+        "evaluator",
+        "evaluative"
+      ],
+      "correctAnswer": "evaluation",
+      "explanation": {
+        "translation": "Konixer Printers đang tiến hành một cuộc đánh giá kỹ lưỡng các yêu cầu nâng cấp thiết bị hiện tại.",
+        "keySignal": "conducting a thorough ______ of current requests",
+        "rule": "Cụm danh từ sau mạo từ 'a' và tính từ 'thorough': a + Adj + Noun; phân biệt danh từ chỉ sự việc (-tion) và danh từ chỉ người (-or) theo ngữ cảnh.",
+        "whyCorrect": "Sau 'a thorough' cần danh từ số ít chỉ hành động/quá trình đi với 'conducting', nên chọn 'evaluation' (sự đánh giá).",
+        "distractorBreakdown": {
+          "evaluate": "Động từ nguyên mẫu, không thể đứng sau 'a thorough' làm danh từ chính.",
+          "evaluator": "Danh từ chỉ người (người đánh giá), không hợp nghĩa với động từ 'conducting' (tiến hành).",
+          "evaluative": "Tính từ, thiếu danh từ chính sau cụm 'a thorough ... of'."
+        }
+      },
+      "id": "ex_09"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "David Goss has had more than 10 years of experience as a creative _____ for JSU",
+      "options": [
+        "consult",
+        "consulted",
+        "consultant",
+        "consultation"
+      ],
+      "correctAnswer": "consultant",
+      "explanation": {
+        "translation": "David Goss đã có hơn 10 năm kinh nghiệm làm chuyên gia tư vấn sáng tạo cho JSU.",
+        "keySignal": "David Goss ... as a creative _____ for JSU",
+        "rule": "Sau 'as + a + Adj' khi nói về vai trò nghề nghiệp của một người, cần chọn danh từ chỉ người (-ant/-er/-or).",
+        "whyCorrect": "Chỗ trống chỉ nghề nghiệp của 'David Goss' sau 'as a creative', nên chọn danh từ chỉ người 'consultant' (chuyên gia tư vấn).",
+        "distractorBreakdown": {
+          "consult": "Động từ nguyên mẫu, sai từ loại sau 'a creative'.",
+          "consulted": "Động từ quá khứ hoặc phân từ II, không làm danh từ chính sau 'a creative'.",
+          "consultation": "Danh từ chỉ sự việc (sự tư vấn/buổi tham vấn), không phù hợp khi nói về nghề nghiệp của chủ ngữ chỉ người 'David Goss'."
+        }
+      },
+      "id": "ex_10"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "York Development Corporation marked the ________ of the Ford Road office complex with a ribbon-cutting ceremony.",
+      "options": [
+        "opens",
+        "opened",
+        "opening",
+        "openly"
+      ],
+      "correctAnswer": "opening",
+      "explanation": {
+        "translation": "Tập đoàn York Development đã đánh dấu lễ khai trương khu phức hợp văn phòng Ford Road bằng một buổi lễ cắt băng khánh thành.",
+        "keySignal": "marked the ________ of the Ford Road office complex",
+        "rule": "Mạo từ (the) + Danh từ (N) + Giới từ (of).",
+        "whyCorrect": "Cần một danh từ đứng sau mạo từ \"the\" và trước giới từ \"of\" để làm tân ngữ cho \"marked\" -> \"opening\" là danh từ mang nghĩa \"lễ khai trương/sự mở cửa\".",
+        "distractorBreakdown": {
+          "opens": "Động từ chia thì hiện tại đơn ngôi thứ ba số ít, không thể đứng sau mạo từ \"the\".",
+          "opened": "Động từ quá khứ hoặc quá khứ phân từ, không phù hợp cấu trúc \"the + N + of\".",
+          "openly": "Trạng từ, không thể làm tân ngữ đứng sau mạo từ \"the\"."
+        }
+      },
+      "id": "ex_11"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "No one without a pass will be granted ________ to the conference.",
+      "options": [
+        "admission",
+        "admitted",
+        "is admitting",
+        "to admit"
+      ],
+      "correctAnswer": "admission",
+      "explanation": {
+        "translation": "Không ai không có thẻ ra vào sẽ được cấp quyền vào dự hội nghị.",
+        "keySignal": "will be granted ________ to the conference",
+        "rule": "Bị động với động từ 2 tân ngữ: S + be granted + Danh từ (N) + to ...",
+        "whyCorrect": "Động từ \"grant\" ở thể bị động \"will be granted\" giữ lại tân ngữ trực tiếp là một danh từ -> \"admission\" (quyền vào cửa/tham dự).",
+        "distractorBreakdown": {
+          "admitted": "Động từ quá khứ/quá khứ phân từ, không thể làm tân ngữ đứng sau động từ bị động \"will be granted\".",
+          "is admitting": "Cụm động từ chia thì hiện tại tiếp diễn, sai hoàn toàn cấu trúc sau \"will be granted\".",
+          "to admit": "Động từ nguyên mẫu có \"to\", sai cấu trúc vì \"grant something to someone\" (bị động: be granted + Danh từ)."
+        }
+      },
+      "id": "ex_12"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "When the bank president retired, the common ________ was that the vice president would take over",
+      "options": [
+        "assume",
+        "assumption",
+        "assuming",
+        "assumable"
+      ],
+      "correctAnswer": "assumption",
+      "explanation": {
+        "translation": "Khi chủ tịch ngân hàng nghỉ hưu, nhận định chung là phó chủ tịch sẽ tiếp quản vị trí đó.",
+        "keySignal": "the common ________ was that",
+        "rule": "Mạo từ (the) + Tính từ (common) + Danh từ (N) + Động từ (was).",
+        "whyCorrect": "Sau mạo từ \"the\" và tính từ \"common\", trước động từ chính \"was\" cần một danh từ số ít làm chủ ngữ -> chọn \"assumption\" (giả định/nhận định).",
+        "distractorBreakdown": {
+          "assume": "Động từ nguyên mẫu, không thể làm chủ ngữ sau \"the common\" và trước \"was\".",
+          "assuming": "Hiện tại phân từ/giới từ (giả sử rằng), không đóng vai trò danh từ chủ ngữ phù hợp sau \"the common\".",
+          "assumable": "Tính từ (có thể giả định), thiếu danh từ chính làm chủ ngữ cho động từ \"was\"."
+        }
+      },
+      "id": "ex_13"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Company Vice President Astrid Barretto had no ________ to being considered for the position of CEO.",
+      "options": [
+        "objected",
+        "objects",
+        "objecting",
+        "objection"
+      ],
+      "correctAnswer": "objection",
+      "explanation": {
+        "translation": "Phó Chủ tịch công ty Astrid Barretto không phản đối việc được cân nhắc cho vị trí Giám đốc điều hành.",
+        "keySignal": "had no ________ to being considered",
+        "rule": "Cụm cố định: have no + Danh từ (objection) + to + V-ing (không phản đối việc gì).",
+        "whyCorrect": "Sau từ hạn định \"no\" cần một danh từ, kết hợp cụm cố định \"have no objection to + V-ing\" (không phản đối việc gì) -> chọn \"objection\".",
+        "distractorBreakdown": {
+          "objected": "Động từ quá khứ/quá khứ phân từ, không thể đứng sau từ hạn định phủ định \"no\".",
+          "objects": "Danh từ số nhiều nghĩa là \"đồ vật/mục tiêu\" (hoặc động từ chia số ít), sai nghĩa và không đúng cụm cố định \"have no objection to\".",
+          "objecting": "Danh động từ, không dùng trong cụm cố định \"have no objection to + V-ing\"."
+        }
+      },
+      "id": "ex_14"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Survey ________ analyze the layout of a land area above and below ground level.",
+      "options": [
+        "technicians",
+        "technical",
+        "technically",
+        "technicality"
+      ],
+      "correctAnswer": "technicians",
+      "explanation": {
+        "translation": "Các kỹ thuật viên khảo sát phân tích địa hình của một khu đất trên và dưới mặt đất.",
+        "keySignal": "Survey ________ analyze",
+        "rule": "Danh từ chỉ người số nhiều (N-s) kết hợp danh từ đứng trước tạo cụm danh từ làm chủ ngữ cho động từ chia ở dạng số nhiều (analyze).",
+        "whyCorrect": "technicians là danh từ chỉ người số nhiều, tạo cụm Survey technicians làm chủ ngữ hợp nghĩa và khớp với động từ số nhiều analyze.",
+        "distractorBreakdown": {
+          "technical": "Tính từ, không thể đứng một mình làm chủ ngữ trước động từ analyze.",
+          "technically": "Trạng từ, không làm chủ ngữ được.",
+          "technicality": "Danh từ trừu tượng số ít (chi tiết kỹ thuật), không thực hiện hành động analyze và không hòa hợp với động từ số nhiều analyze."
+        }
+      },
+      "id": "ex_15"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "New emissions standards have forced Rider Auto to modify the process of engine ________.",
+      "options": [
+        "construction",
+        "constructed",
+        "constructive",
+        "construct"
+      ],
+      "correctAnswer": "construction",
+      "explanation": {
+        "translation": "Các tiêu chuẩn khí thải mới đã buộc Rider Auto phải điều chỉnh quy trình chế tạo động cơ.",
+        "keySignal": "the process of engine ________",
+        "rule": "Sau giới từ (of) là cụm danh từ; vị trí cuối cụm danh từ cần danh từ chính (N + N).",
+        "whyCorrect": "construction là danh từ ghép với engine thành cụm danh từ engine construction đứng sau giới từ of.",
+        "distractorBreakdown": {
+          "constructed": "Động từ V2/ed hoặc tính từ phân từ, không làm danh từ chính sau giới từ of.",
+          "constructive": "Tính từ, thiếu danh từ đi sau nếu đặt vào vị trí cuối cụm danh từ.",
+          "construct": "Động từ nguyên mẫu, không đứng sau giới từ of và danh từ engine."
+        }
+      },
+      "id": "ex_16"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "A record number of appliance ________ came into the Port of Reece last month.",
+      "options": [
+        "shipments",
+        "shipment",
+        "shipping",
+        "shipped"
+      ],
+      "correctAnswer": "shipments",
+      "explanation": {
+        "translation": "Một số lượng kỷ lục các lô hàng thiết bị gia dụng đã cập Cảng Reece vào tháng trước.",
+        "keySignal": "A record number of appliance ________",
+        "rule": "Cấu trúc A (record) number of + N đếm được số nhiều (N-s/es).",
+        "whyCorrect": "shipments là danh từ đếm được số nhiều, kết hợp với appliance thành appliance shipments sau A record number of.",
+        "distractorBreakdown": {
+          "shipment": "Danh từ đếm được số ít, sai ngữ pháp sau cụm chỉ số lượng A record number of.",
+          "shipping": "Danh từ không đếm được (việc vận chuyển) hoặc V-ing, không dùng sau A record number of vốn đòi hỏi danh từ đếm được số nhiều.",
+          "shipped": "Động từ V2/ed hoặc tính từ phân từ, thiếu danh từ chính cho cụm chủ ngữ."
+        }
+      },
+      "id": "ex_17"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The judges for this year’s screenplay competition include ________ from Hanovi Studios.",
+      "options": [
+        "represents",
+        "represented",
+        "representatives",
+        "representative"
+      ],
+      "correctAnswer": "representatives",
+      "explanation": {
+        "translation": "Ban giám khảo cho cuộc thi viết kịch bản năm nay bao gồm các đại diện đến từ Hanovi Studios.",
+        "keySignal": "include ________ from Hanovi Studios",
+        "rule": "Danh từ đếm được khi làm tân ngữ không có mạo từ a/an/the hoặc từ hạn định đi kèm phải chia ở dạng số nhiều (N-s).",
+        "whyCorrect": "representatives là danh từ chỉ người đếm được số nhiều, đứng sau động từ include mà không cần mạo từ.",
+        "distractorBreakdown": {
+          "represents": "Động từ chia ngôi thứ 3 số ít, không làm tân ngữ cho động từ include.",
+          "represented": "Động từ V2/ed hoặc phân từ, thiếu danh từ làm tân ngữ cho include.",
+          "representative": "Danh từ đếm được số ít, không thể đứng một mình không có mạo từ (a/the) làm tân ngữ sau include."
+        }
+      },
+      "id": "ex_18"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Please congratulate Alan Schmit, a ________ of the Leadership Award in Nursing at Knoll Hospital.",
+      "options": [
+        "won",
+        "wins",
+        "winning",
+        "winner"
+      ],
+      "correctAnswer": "winner",
+      "explanation": {
+        "translation": "Hãy chúc mừng Alan Schmit, người đoạt Giải thưởng Lãnh đạo ngành Điều dưỡng tại Bệnh viện Knoll.",
+        "keySignal": "Alan Schmit, a ________ of",
+        "rule": "Sau mạo từ (a) và trước giới từ (of) là danh từ đếm được số ít (N).",
+        "whyCorrect": "winner là danh từ chỉ người đếm được số ít đứng sau mạo từ a, làm cụm đồng vị ngữ giải thích cho Alan Schmit.",
+        "distractorBreakdown": {
+          "won": "Động từ V2/ed, không đứng sau mạo từ a.",
+          "wins": "Động từ chia ngôi thứ 3 số ít hoặc danh từ số nhiều, không đi sau mạo từ số ít a.",
+          "winning": "Hiện tại phân từ/tính từ, thiếu danh từ chính sau mạo từ a."
+        }
+      },
+      "id": "ex_19"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Most of the manufacturing sector has reported higher profits as a result of the trade ________.",
+      "options": [
+        "agreement",
+        "agreeing",
+        "agreeably",
+        "agrees"
+      ],
+      "correctAnswer": "agreement",
+      "explanation": {
+        "translation": "Phần lớn ngành sản xuất đã báo cáo lợi nhuận cao hơn nhờ vào hiệp định thương mại.",
+        "keySignal": "the trade ________",
+        "rule": "Sau mạo từ (the) và danh từ bổ nghĩa (trade) cần danh từ chính (N) hoàn thành cụm danh từ ghép.",
+        "whyCorrect": "agreement là danh từ ghép với trade thành cụm danh từ cố định the trade agreement (hiệp định thương mại).",
+        "distractorBreakdown": {
+          "agreeing": "V-ing/danh động từ, không ghép với danh từ trade sau mạo từ the thành cụm danh từ cố định.",
+          "agreeably": "Trạng từ, không thể đứng cuối làm danh từ chính cho cụm the trade ________.",
+          "agrees": "Động từ chia ngôi thứ 3 số ít, sai vị trí trong cụm danh từ sau mạo từ the."
+        }
+      },
+      "id": "ex_20"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "World Fish Supply delivers the freshest fish possible thanks to innovative ________ and shipping methods.",
+      "options": [
+        "preserves",
+        "preserved",
+        "preserve",
+        "preservation"
+      ],
+      "correctAnswer": "preservation",
+      "explanation": {
+        "translation": "World Fish Supply cung cấp nguồn cá tươi nhất có thể nhờ các phương pháp bảo quản và vận chuyển tiên tiến.",
+        "keySignal": "innovative ________ and shipping methods",
+        "rule": "Tính từ (innovative) + Danh từ (N1) + and + Danh từ (N2) cùng bổ nghĩa cho danh từ chính (methods) theo cấu trúc song song.",
+        "whyCorrect": "Sau tính từ 'innovative' cần danh từ làm danh từ phụ bổ nghĩa cho 'methods', đồng thời song song với 'shipping' qua liên từ 'and'. 'preservation' (n: sự bảo quản) là đáp án chính xác.",
+        "distractorBreakdown": {
+          "preserves": "Động từ chia số ít hoặc danh từ số nhiều nghĩa là 'mứt/khu bảo tồn', không hợp cấu trúc danh từ ghép chỉ phương pháp.",
+          "preserved": "Động từ V2/V-ed hoặc phân từ quá khứ, không song song với danh từ 'shipping' trong cụm danh từ ghép.",
+          "preserve": "Động từ nguyên mẫu, không đứng sau tính từ 'innovative' để bổ nghĩa cho 'methods'."
+        }
+      },
+      "id": "ex_21"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Lasner Electronics’ staff have extensive ________ of current hardware systems.",
+      "options": [
+        "know",
+        "known",
+        "knowledge",
+        "knowledgeable"
+      ],
+      "correctAnswer": "knowledge",
+      "explanation": {
+        "translation": "Nhân viên của Lasner Electronics có kiến thức sâu rộng về các hệ thống phần cứng hiện hành.",
+        "keySignal": "have extensive ________ of",
+        "rule": "Động từ (have) + Tính từ (extensive) + Danh từ (N) + Giới từ (of).",
+        "whyCorrect": "Sau tính từ 'extensive' và trước giới từ 'of' cần một danh từ đóng vai trò tân ngữ của 'have'. 'knowledge' (n: kiến thức) là danh từ duy nhất phù hợp.",
+        "distractorBreakdown": {
+          "know": "Động từ nguyên mẫu, không thể đứng sau tính từ 'extensive' làm tân ngữ cho 'have'.",
+          "known": "Phân từ hai (V3/ed) hoặc tính từ (được biết đến), không làm danh từ chính trước giới từ 'of'.",
+          "knowledgeable": "Tính từ (am hiểu), thiếu danh từ chính làm tân ngữ sau động từ 'have' và tính từ 'extensive'."
+        }
+      },
+      "id": "ex_22"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Ms. Villanueva has extensive experience in corporate ________ and budgeting.",
+      "options": [
+        "financially",
+        "financed",
+        "financial",
+        "finance"
+      ],
+      "correctAnswer": "finance",
+      "explanation": {
+        "translation": "Bà Villanueva có kinh nghiệm sâu rộng trong lĩnh vực tài chính doanh nghiệp và lập ngân sách.",
+        "keySignal": "in corporate ________ and budgeting",
+        "rule": "Giới từ (in) + Tính từ (corporate) + Danh từ (N) + and + Danh từ/Danh động từ (budgeting).",
+        "whyCorrect": "Sau giới từ 'in' và tính từ 'corporate' cần một danh từ chính song song với 'budgeting'. 'finance' (n: tài chính) tạo thành cụm 'corporate finance' (tài chính doanh nghiệp).",
+        "distractorBreakdown": {
+          "financially": "Trạng từ, không thể đứng sau tính từ 'corporate' và song song với danh từ/danh động từ 'budgeting'.",
+          "financed": "Động từ V2/ed hoặc tính từ bị động, không làm tân ngữ sau giới từ 'in'.",
+          "financial": "Tính từ, không thể ghép hai tính từ 'corporate financial' đứng một mình trước 'and budgeting' mà thiếu danh từ."
+        }
+      },
+      "id": "ex_23"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Please include the serial number of your product in any ________ with the customer service department.",
+      "options": [
+        "corresponds",
+        "correspondingly",
+        "correspondence",
+        "correspondent"
+      ],
+      "correctAnswer": "correspondence",
+      "explanation": {
+        "translation": "Vui lòng ghi rõ số sê-ri sản phẩm của bạn trong bất kỳ thư từ trao đổi nào với bộ phận dịch vụ khách hàng.",
+        "keySignal": "in any ________ with",
+        "rule": "Từ hạn định (any) + Danh từ không đếm được hoặc số nhiều. Phân biệt danh từ chỉ vật/sự việc (correspondence) và danh từ chỉ người (correspondent).",
+        "whyCorrect": "Sau 'any' cần danh từ; xét nghĩa câu cần danh từ không đếm được chỉ 'thư từ/sự liên lạc trao đổi' nên chọn 'correspondence', loại bẫy danh từ chỉ người 'correspondent'.",
+        "distractorBreakdown": {
+          "corresponds": "Động từ chia ngôi thứ 3 số ít, không đứng sau từ hạn định 'any'.",
+          "correspondingly": "Trạng từ, không làm tân ngữ sau giới từ 'in' và từ hạn định 'any'.",
+          "correspondent": "Bẫy danh từ cùng gốc: 'correspondent' là danh từ đếm được chỉ người (phóng viên/người trao đổi thư), không hợp nghĩa 'bất kỳ thư từ/trao đổi nào' với phòng CSKH."
+        }
+      },
+      "id": "ex_24"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The ________ to review plans to replace the Tronton Bridge will be scheduled soon.",
+      "options": [
+        "heard",
+        "hears",
+        "hearing",
+        "hear"
+      ],
+      "correctAnswer": "hearing",
+      "explanation": {
+        "translation": "Phiên điều trần nhằm xem xét các kế hoạch thay thế cầu Tronton sẽ sớm được lên lịch.",
+        "keySignal": "The ________ to review plans ... will be scheduled",
+        "rule": "Mạo từ (The) + Danh từ (N) làm chủ ngữ trước cụm động từ (will be scheduled).",
+        "whyCorrect": "Sau mạo từ 'The' và trước động từ chính 'will be scheduled' cần một danh từ làm chủ ngữ. Trong TOEIC, 'hearing' vừa là V-ing vừa là danh từ mang nghĩa 'phiên điều trần/buổi họp lấy ý kiến'.",
+        "distractorBreakdown": {
+          "heard": "Động từ V2/V3, không thể làm danh từ chính đứng sau mạo từ 'The' và trước 'to review'.",
+          "hears": "Động từ chia ngôi thứ 3 số ít, sai vị trí chủ ngữ sau mạo từ 'The'.",
+          "hear": "Động từ nguyên mẫu, không thể đứng sau mạo từ 'The' làm chủ ngữ của câu."
+        }
+      },
+      "id": "ex_25"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Jesper Associates currently has ________ with 26 different food suppliers.",
+      "options": [
+        "contradicting",
+        "contracts",
+        "contractor",
+        "contract"
+      ],
+      "correctAnswer": "contracts",
+      "explanation": {
+        "translation": "Jesper Associates hiện có các hợp đồng với 26 nhà cung cấp thực phẩm khác nhau.",
+        "keySignal": "has ________ with 26 different food suppliers",
+        "rule": "Động từ (has) + Danh từ làm tân ngữ; danh từ đếm được ở dạng số nhiều không cần mạo từ khi mang nghĩa chung chung.",
+        "whyCorrect": "Sau ngoại động từ 'has' cần một danh từ làm tân ngữ. Vì không có mạo từ 'a/an' và đi với 26 nhà cung cấp, danh từ đếm được phải ở dạng số nhiều là 'contracts'.",
+        "distractorBreakdown": {
+          "contradicting": "V-ing của động từ 'contradict' (mâu thuẫn), sai cả từ loại lẫn ngữ nghĩa sau 'has'.",
+          "contractor": "Danh từ đếm được số ít (nhà thầu), thiếu mạo từ 'a/the' và sai nghĩa khi nói 'có hợp đồng với 26 nhà cung cấp'.",
+          "contract": "Danh từ đếm được số ít, không thể đứng một mình sau 'has' mà thiếu mạo từ 'a/the' hoặc từ hạn định."
+        }
+      },
+      "id": "ex_26"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The Klassin Group’s booth at the Liberty Architecture Expo has garnered much ________",
+      "options": [
+        "interest",
+        "interests",
+        "interested",
+        "interesting"
+      ],
+      "correctAnswer": "interest",
+      "explanation": {
+        "translation": "Gian hàng của Tập đoàn Klassin tại Triển lãm Kiến trúc Liberty đã thu hút được nhiều sự quan tâm.",
+        "keySignal": "has garnered much ________",
+        "rule": "Lượng từ (much) + Danh từ không đếm được (uncountable noun).",
+        "whyCorrect": "Sau lượng từ 'much' bắt buộc dùng danh từ không đếm được. 'interest' (n: sự quan tâm, chú ý) là danh từ không đếm được phù hợp nhất.",
+        "distractorBreakdown": {
+          "interests": "Danh từ số nhiều, không đi sau lượng từ 'much' (chỉ dùng với danh từ không đếm được).",
+          "interested": "Tính từ đuôi -ed, thiếu danh từ chính sau lượng từ 'much'.",
+          "interesting": "Tính từ đuôi -ing, thiếu danh từ chính sau lượng từ 'much'."
+        }
+      },
+      "id": "ex_27"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Before the updated design can go into ________, it must be approved by management.",
+      "options": [
+        "product",
+        "producer",
+        "productive",
+        "production"
+      ],
+      "correctAnswer": "production",
+      "explanation": {
+        "translation": "Trước khi thiết kế cập nhật có thể được đưa vào sản xuất, nó phải được ban quản lý phê duyệt.",
+        "keySignal": "go into ________",
+        "rule": "Sau giới từ \"into\" cần một danh từ; phân biệt nghĩa các danh từ cùng gốc từ trong cụm cố định \"go into production\" (đi vào sản xuất).",
+        "whyCorrect": "\"production\" (sự sản xuất) là danh từ không đếm được phù hợp nhất để tạo thành cụm cố định TOEIC \"go into production\" (bắt đầu được sản xuất).",
+        "distractorBreakdown": {
+          "product": "Danh từ đếm được mang nghĩa \"sản phẩm\" (thường cần mạo từ hoặc số nhiều), không hợp cụm \"go into ___\".",
+          "producer": "Danh từ chỉ người/đơn vị \"nhà sản xuất\", sai nghĩa trong ngữ cảnh đưa thiết kế vào sản xuất.",
+          "productive": "Tính từ mang nghĩa \"có năng suất, hiệu quả\", không đứng sau giới từ \"into\"."
+        }
+      },
+      "id": "ex_28"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Despite ________ that Legend Air would perform poorly with the entry of cheaper competition, it posted strong second quarter earnings.",
+      "options": [
+        "predicted",
+        "predictable",
+        "predicts",
+        "predictions"
+      ],
+      "correctAnswer": "predictions",
+      "explanation": {
+        "translation": "Bất chấp những dự đoán rằng Legend Air sẽ hoạt động kém hiệu quả khi có sự tham gia của đối thủ giá rẻ hơn, hãng vẫn công bố doanh thu quý II mạnh mẽ.",
+        "keySignal": "Despite ________ that Legend Air would perform poorly",
+        "rule": "Giới từ \"Despite\" + danh từ/cụm danh từ (N + mệnh đề \"that...\" đóng vai trò giải thích nội dung cho danh từ đó).",
+        "whyCorrect": "\"predictions\" là danh từ số nhiều (những dự đoán), đứng sau giới từ \"Despite\" và đi kèm mệnh đề đồng vị \"that Legend Air would perform poorly\".",
+        "distractorBreakdown": {
+          "predicted": "Động từ quá khứ/quá khứ phân từ, không đứng sau giới từ \"Despite\".",
+          "predictable": "Tính từ (có thể đoán trước), không thể đứng một mình sau giới từ \"Despite\".",
+          "predicts": "Động từ chia ngôi thứ 3 số ít, sai loại từ sau giới từ \"Despite\"."
+        }
+      },
+      "id": "ex_29"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Exceptional service is what sets our hotels apart from those of our ________",
+      "options": [
+        "compete",
+        "competing",
+        "competitive",
+        "competitors"
+      ],
+      "correctAnswer": "competitors",
+      "explanation": {
+        "translation": "Dịch vụ xuất sắc là yếu tố giúp các khách sạn của chúng tôi nổi bật hơn so với khách sạn của các đối thủ cạnh tranh.",
+        "keySignal": "those of our ________",
+        "rule": "Sau tính từ sở hữu (our) cần một danh từ; trong so sánh đối chiếu giữa hai đối tượng cùng loại (\"our hotels\" vs \"those of our competitors\"), dùng danh từ chỉ đối thủ.",
+        "whyCorrect": "\"competitors\" là danh từ số nhiều (các đối thủ cạnh tranh), phù hợp đứng sau tính từ sở hữu \"our\" và tương ứng với \"those\" (= hotels).",
+        "distractorBreakdown": {
+          "compete": "Động từ nguyên mẫu (cạnh tranh), không đứng sau tính từ sở hữu \"our\".",
+          "competing": "Tính từ/phân từ (đang cạnh tranh), thiếu danh từ chính phía sau \"our\".",
+          "competitive": "Tính từ (có tính cạnh tranh), không thể làm danh từ chính sau \"our\"."
+        }
+      },
+      "id": "ex_30"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "This booklet is intended to inform drivers of _______ on bridge travel for oversized vehicles.",
+      "options": [
+        "restricts",
+        "restricting",
+        "restrictive",
+        "restrictions"
+      ],
+      "correctAnswer": "restrictions",
+      "explanation": {
+        "translation": "Cuốn sổ tay nhỏ này nhằm thông báo cho các tài xế về những hạn chế khi lưu thông qua cầu đối với các phương tiện quá khổ.",
+        "keySignal": "inform drivers of _______ on bridge travel",
+        "rule": "Sau giới từ (of) và trước cụm giới từ (on...) cần một danh từ làm tân ngữ (inform sb of + N).",
+        "whyCorrect": "Sau giới từ 'of' cần danh từ làm tân ngữ (và 'restrict' là danh từ đếm được nên ở dạng số nhiều không cần mạo từ) -> chọn 'restrictions'.",
+        "distractorBreakdown": {
+          "restricts": "Động từ chia ngôi thứ 3 số ít, không làm tân ngữ sau giới từ 'of'.",
+          "restricting": "Danh động từ cần có tân ngữ đi kèm phía sau; ở đây sau chỗ trống là giới từ 'on'.",
+          "restrictive": "Tính từ không thể đứng một mình sau giới từ 'of' khi không có danh từ theo sau."
+        }
+      },
+      "id": "ex_31"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Local shop owners are invited to the _______ of Clyde Bank’s downtown branch.",
+      "options": [
+        "open",
+        "opened",
+        "opening",
+        "openly"
+      ],
+      "correctAnswer": "opening",
+      "explanation": {
+        "translation": "Các chủ cửa hàng địa phương được mời đến dự lễ khai trương chi nhánh trung tâm của Ngân hàng Clyde.",
+        "keySignal": "to the _______ of Clyde Bank’s downtown branch",
+        "rule": "Cấu trúc cụm danh từ: the + N + of (danh từ đứng giữa mạo từ 'the' và giới từ 'of').",
+        "whyCorrect": "Giữa mạo từ 'the' và giới từ 'of' bắt buộc phải là danh từ; 'opening' là danh từ mang nghĩa 'lễ khai trương / sự mở cửa'.",
+        "distractorBreakdown": {
+          "open": "Tính từ hoặc động từ nguyên mẫu, không đứng sau mạo từ 'the' và trước giới từ 'of' để làm danh từ chính.",
+          "opened": "Động từ V2/ed hoặc tính từ, không đứng sau 'the' để làm danh từ.",
+          "openly": "Trạng từ không đứng ở vị trí danh từ sau 'the'."
+        }
+      },
+      "id": "ex_32"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Hiring an _______ for Ms. Tsai must be our top priority, as her workload has increased.",
+      "options": [
+        "assist",
+        "assistant",
+        "assisted",
+        "assistance"
+      ],
+      "correctAnswer": "assistant",
+      "explanation": {
+        "translation": "Việc thuê một trợ lý cho bà Tsai phải là ưu tiên hàng đầu của chúng ta, vì khối lượng công việc của bà ấy đã tăng lên.",
+        "keySignal": "Hiring an _______ for Ms. Tsai",
+        "rule": "a/an + Danh từ đếm được số ít (chỉ người/vật phù hợp ngữ cảnh)",
+        "whyCorrect": "Sau mạo từ 'an' (chưa có danh từ phía sau) và động từ 'Hiring' (thuê mướn) cần một danh từ đếm được số ít chỉ người bắt đầu bằng nguyên âm. 'Assistant' (trợ lý) đáp ứng cả ngữ pháp lẫn ngữ nghĩa.",
+        "distractorBreakdown": {
+          "assist": "Động từ nguyên mẫu (hỗ trợ) hoặc danh từ không phổ biến trong ngữ cảnh này; sau 'an' cần danh từ đếm được số ít chỉ người.",
+          "assisted": "Động từ chia quá khứ hoặc tính từ/phân từ quá khứ, không đứng làm tân ngữ chính sau mạo từ 'an' khi thiếu danh từ theo sau.",
+          "assistance": "Bẫy danh từ quen thuộc: 'assistance' (sự hỗ trợ) là danh từ không đếm được nên không đi sau mạo từ 'an' và không hợp nghĩa 'thuê ai đó'."
+        }
+      },
+      "id": "ex_33"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Neither of the _______ in the debate was willing to take a stand on the riverfront development controversy.",
+      "options": [
+        "politicians",
+        "politicize",
+        "political",
+        "politically"
+      ],
+      "correctAnswer": "politicians",
+      "explanation": {
+        "translation": "Không ai trong số các chính trị gia tham gia cuộc tranh luận sẵn lòng bày tỏ quan điểm về tranh cãi phát triển khu vực ven sông.",
+        "keySignal": "Neither of the _______ in the debate",
+        "rule": "Neither of + the + Danh từ đếm được số nhiều",
+        "whyCorrect": "Cụm 'Neither of the + N (số nhiều)' đòi hỏi một danh từ đếm được số nhiều đóng vai trò đối tượng được lựa chọn. 'Politicians' (các chính trị gia) là danh từ số nhiều duy nhất và phù hợp với ngữ cảnh 'debate' (cuộc tranh luận).",
+        "distractorBreakdown": {
+          "politicize": "Động từ (chính trị hóa), không thể đứng sau cụm 'Neither of the'.",
+          "political": "Tính từ (thuộc chính trị), đứng sau 'the' khi thiếu danh từ chính phía sau ('in the debate' là cụm giới từ).",
+          "politically": "Trạng từ (về mặt chính trị), không thể làm danh từ sau 'Neither of the'."
+        }
+      },
+      "id": "ex_34"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Our _______ is responsible for performing quality-control reviews during production.",
+      "options": [
+        "divided",
+        "division",
+        "divisive",
+        "dividing"
+      ],
+      "correctAnswer": "division",
+      "explanation": {
+        "translation": "Bộ phận của chúng tôi chịu trách nhiệm thực hiện các đợt kiểm tra kiểm soát chất lượng trong quá trình sản xuất.",
+        "keySignal": "Our _______ is responsible",
+        "rule": "Tính từ sở hữu (Our) + Danh từ số ít (làm chủ ngữ cho 'is')",
+        "whyCorrect": "Chỗ trống đứng sau tính từ sở hữu 'Our' và làm chủ ngữ cho động từ số ít 'is', nên cần một danh từ đếm được số ít. 'Division' (bộ phận, phòng ban) khớp hoàn toàn về ngữ pháp và nghĩa doanh nghiệp.",
+        "distractorBreakdown": {
+          "divided": "Động từ quá khứ/phân từ (được chia), không thể làm chủ ngữ sau tính từ sở hữu 'Our'.",
+          "divisive": "Tính từ (gây chia rẽ), không đứng độc lập làm chủ ngữ sau 'Our' trước động từ 'is'.",
+          "dividing": "Hiện tại phân từ/danh động từ (việc phân chia), không hợp nghĩa bằng danh từ chỉ bộ phận 'division' đi với 'responsible for'."
+        }
+      },
+      "id": "ex_35"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Mr. Wagner will arrange the schedule of events for the _______ of the flagship store.",
+      "options": [
+        "opening",
+        "openness",
+        "openly",
+        "opens"
+      ],
+      "correctAnswer": "opening",
+      "explanation": {
+        "translation": "Ông Wagner sẽ sắp xếp lịch trình các sự kiện cho lễ khai trương của cửa hàng chủ lực.",
+        "keySignal": "for the _______ of the flagship store",
+        "rule": "the + Danh từ + of (chỉ sự kiện/hành động phù hợp ngữ cảnh)",
+        "whyCorrect": "Sau mạo từ 'the' và trước cụm giới từ 'of the flagship store' cần một danh từ. Trong hai danh từ cho sẵn, 'opening' mang nghĩa 'lễ khai trương/sự mở cửa', phù hợp hoàn toàn với ngữ cảnh sắp xếp lịch sự kiện cho cửa hàng.",
+        "distractorBreakdown": {
+          "openness": "Bẫy đồng gốc danh từ: 'openness' nghĩa là 'sự cởi mở/thẳng thắn', không hợp nghĩa khi nói về cửa hàng chủ lực ('lễ khai trương').",
+          "openly": "Trạng từ (một cách công khai), không đứng giữa 'the' và giới từ 'of'.",
+          "opens": "Động từ chia ngôi thứ ba số ít, không đứng sau mạo từ 'the'."
+        }
+      },
+      "id": "ex_36"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "After careful consideration, Mr. Marsh’s reasons for requesting a deadline _______ were insufficient.",
+      "options": [
+        "extension",
+        "extended",
+        "extendable",
+        "extensions"
+      ],
+      "correctAnswer": "extension",
+      "explanation": {
+        "translation": "Sau khi cân nhắc kỹ lưỡng, các lý do xin gia hạn thời hạn chót của ông Marsh là chưa đủ thuyết phục.",
+        "keySignal": "a deadline _______",
+        "rule": "Cụm danh từ ghép 'a + N1 + N2': N1 ('deadline') bổ nghĩa cho danh từ chính N2, và N2 phải ở dạng số ít vì đi với mạo từ 'a'.",
+        "whyCorrect": "'extension' là danh từ đếm được số ít, ghép với 'deadline' tạo thành cụm 'a deadline extension' (việc gia hạn thời hạn), khớp với mạo từ 'a'.",
+        "distractorBreakdown": {
+          "extended": "Tính từ hoặc động từ V-ed ('được gia hạn'); vị trí sau 'a deadline' cần một danh từ chính làm tân ngữ cho 'requesting'.",
+          "extendable": "Tính từ ('có thể gia hạn'); thiếu danh từ chính sau mạo từ 'a'.",
+          "extensions": "Danh từ số nhiều; sai vì phía trước có mạo từ số ít 'a' (a deadline ___)."
+        }
+      },
+      "id": "ex_37"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "An email notification about an upcoming series of training sessions was sent to _______.",
+      "options": [
+        "recruiter",
+        "recruits",
+        "recruit",
+        "recruiting"
+      ],
+      "correctAnswer": "recruits",
+      "explanation": {
+        "translation": "Một thông báo qua email về chuỗi các buổi đào tạo sắp tới đã được gửi đến các nhân viên mới tuyển.",
+        "keySignal": "was sent to _______",
+        "rule": "Sau giới từ 'to' cần danh từ; danh từ đếm được nếu không có mạo từ (a/an/the) hoặc từ hạn định thì bắt buộc phải dùng dạng số nhiều.",
+        "whyCorrect": "'recruits' là danh từ đếm được số nhiều (những người mới được tuyển dụng), đứng được độc lập sau giới từ 'to' mà không cần mạo từ và khớp nghĩa nhận thông báo đào tạo.",
+        "distractorBreakdown": {
+          "recruiter": "Danh từ đếm được số ít ('nhà tuyển dụng'); sai ngữ pháp vì đứng một mình không có mạo từ/từ hạn định và không hợp ngữ cảnh nhận email đào tạo.",
+          "recruit": "Danh từ đếm được số ít ('tân binh/nhân viên mới') hoặc động từ; nếu là danh từ số ít thì không thể đứng trơ trọi sau 'to' mà thiếu 'a/the'.",
+          "recruiting": "Danh động từ/tính từ ('việc tuyển dụng'); email thông báo được gửi tới con người chứ không gửi tới hành động tuyển dụng."
+        }
+      },
+      "id": "ex_38"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "In preparation for their stay in Japan, the JFLT program provides its participants with 50 hours of Japanese language _______",
+      "options": [
+        "instruction",
+        "instructed",
+        "instructive",
+        "instructors"
+      ],
+      "correctAnswer": "instruction",
+      "explanation": {
+        "translation": "Để chuẩn bị cho thời gian lưu trú tại Nhật Bản, chương trình JFLT cung cấp cho học viên 50 giờ đào tạo tiếng Nhật.",
+        "keySignal": "50 hours of Japanese language _______",
+        "rule": "Sau 'số lượng + hours of + danh từ bổ nghĩa (language)' cần danh từ chỉ hoạt động/lĩnh vực không đếm được.",
+        "whyCorrect": "'instruction' là danh từ không đếm được (sự giảng dạy, đào tạo), kết hợp tự nhiên thành '50 hours of Japanese language instruction'.",
+        "distractorBreakdown": {
+          "instructed": "Động từ V-ed/phân từ; sau cụm '50 hours of Japanese language' cần danh từ chính.",
+          "instructive": "Tính từ ('mang tính chỉ dẫn/bổ ích'); thiếu danh từ chính sau giới từ 'of'.",
+          "instructors": "Danh từ chỉ người số nhiều ('giảng viên'); không hợp nghĩa với đơn vị thời gian '50 hours of' (50 giờ giảng dạy, không phải 50 giờ giảng viên)."
+        }
+      },
+      "id": "ex_39"
     }
-  ]
+  ],
+  "nounVerbDualListGuide": "<b>Những từ vừa làm Động từ (Verb) & Danh từ (Noun) trong TOEIC (1–49)</b><br/><table><thead><tr><th>STT</th><th>Từ vựng</th><th>Danh từ (Noun)</th><th>Động từ (Verb)</th></tr></thead><tbody><tr><td>1</td><td>Access</td><td>sự truy cập</td><td>truy cập/tiếp cận</td></tr><tr><td>2</td><td>Act</td><td>hành động/đạo luật</td><td>hành động</td></tr><tr><td>3</td><td>Aim</td><td>mục tiêu</td><td>nhắm đến</td></tr><tr><td>4</td><td>Answer</td><td>câu trả lời</td><td>trả lời</td></tr><tr><td>5</td><td>Address</td><td>địa chỉ/bài diễn văn</td><td>giải quyết</td></tr><tr><td>6</td><td>Alert</td><td>sự báo động</td><td>báo động</td></tr><tr><td>7</td><td>Auction</td><td>sự đấu giá</td><td>đấu giá</td></tr><tr><td>8</td><td>Balance</td><td>sự cân bằng</td><td>cân bằng</td></tr><tr><td>9</td><td>Ban</td><td>sự cấm đoán</td><td>cấm đoán</td></tr><tr><td>10</td><td>Bank</td><td>ngân hàng</td><td>gửi tiền vào ngân hàng</td></tr><tr><td>11</td><td>Bargain</td><td>sự mặc cả</td><td>mặc cả</td></tr><tr><td>12</td><td>Benefit</td><td>lợi ích</td><td>giúp ích</td></tr><tr><td>13</td><td>Block</td><td>khối/sự trở ngại</td><td>làm trở ngại</td></tr><tr><td>14</td><td>Blow</td><td>ngọn gió</td><td>thổi</td></tr><tr><td>15</td><td>Box</td><td>hộp</td><td>bỏ vào hộp</td></tr><tr><td>16</td><td>Break</td><td>giờ giải lao</td><td>làm gián đoạn</td></tr><tr><td>17</td><td>Broadcast</td><td>buổi phát thanh</td><td>phát thanh</td></tr><tr><td>18</td><td>Buy</td><td>sự mua</td><td>mua</td></tr><tr><td>19</td><td>Battle</td><td>cuộc chiến đấu</td><td>chiến đấu</td></tr><tr><td>20</td><td>Bear</td><td>con gấu</td><td>làm cho sụt giá</td></tr><tr><td>21</td><td>Bend</td><td>chỗ rẽ</td><td>uốn cong/làm cong</td></tr><tr><td>22</td><td>Bleach</td><td>chất tẩy trắng</td><td>tẩy trắng</td></tr><tr><td>23</td><td>Bloom</td><td>hoa</td><td>ra hoa</td></tr><tr><td>24</td><td>Board</td><td>bàn/mạn thuyền</td><td>lên tàu</td></tr><tr><td>25</td><td>Bother</td><td>sự lo lắng</td><td>lo lắng</td></tr><tr><td>26</td><td>Breach</td><td>sự vi phạm</td><td>vi phạm</td></tr><tr><td>27</td><td>Breed</td><td>dòng dõi</td><td>gây giống</td></tr><tr><td>28</td><td>Brush</td><td>bàn chải</td><td>chải/quét</td></tr><tr><td>29</td><td>Burn</td><td>vết bỏng</td><td>cháy/bỏng</td></tr><tr><td>30</td><td>Cake</td><td>bánh ngọt</td><td>đóng kết</td></tr><tr><td>31</td><td>Camp</td><td>chỗ cắm trại</td><td>cắm trại</td></tr><tr><td>32</td><td>Catch</td><td>sự bắt</td><td>bắt lấy</td></tr><tr><td>33</td><td>Challenge</td><td>sự thử thách</td><td>thách thức</td></tr><tr><td>34</td><td>Cheat</td><td>sự gian lận</td><td>gian lận</td></tr><tr><td>35</td><td>Cheer</td><td>sự vui vẻ/sự cổ vũ</td><td>vui/mừng</td></tr><tr><td>36</td><td>Claim</td><td>sự yêu sách</td><td>đòi</td></tr><tr><td>37</td><td>Cloud</td><td>đám mây</td><td>mây che</td></tr><tr><td>38</td><td>Coach</td><td>huấn luyện viên</td><td>huấn luyện</td></tr><tr><td>39</td><td>Contrast</td><td>sự trái ngược</td><td>làm trái ngược</td></tr><tr><td>40</td><td>Cook</td><td>đầu bếp</td><td>nấu</td></tr><tr><td>41</td><td>Copy</td><td>bản sao</td><td>sao chép</td></tr><tr><td>42</td><td>Count</td><td>sự đếm/sự tính</td><td>đếm/tính</td></tr><tr><td>43</td><td>Crack</td><td>sự nứt/sự vỡ</td><td>nứt/vỡ</td></tr><tr><td>44</td><td>Crush</td><td>sự nghiền/chen chúc</td><td>nghiền/chen chúc</td></tr><tr><td>45</td><td>Cut</td><td>vết cắt</td><td>cắt</td></tr><tr><td>46</td><td>Call</td><td>cuộc gọi</td><td>gọi</td></tr><tr><td>47</td><td>Care</td><td>sự chăm sóc</td><td>chăm sóc</td></tr><tr><td>48</td><td>Cause</td><td>nguyên nhân</td><td>gây ra</td></tr><tr><td>49</td><td>Change</td><td>sự thay đổi</td><td>thay đổi</td></tr></tbody></table><br/><br/><b>Những từ cùng đóng vai trò làm Động từ - Danh từ trong TOEIC (Mục 50–184)</b><br/><table><thead><tr><th>STT</th><th>Từ vựng</th><th>Nghĩa Danh từ (N)</th><th>Nghĩa Động từ (V)</th></tr></thead><tbody><tr><td>50</td><td>Charge</td><td>giá tiền</td><td>tính giá</td></tr><tr><td>51</td><td>Check</td><td>sự kiểm tra</td><td>kiểm tra</td></tr><tr><td>52</td><td>Clip</td><td>cái cặp/cái kẹp</td><td>rút ngắn</td></tr><tr><td>53</td><td>Clue</td><td>manh mối</td><td>cung cấp manh mối</td></tr><tr><td>54</td><td>Color</td><td>màu sắc</td><td>tô màu</td></tr><tr><td>55</td><td>Comfort</td><td>sự an ủi</td><td>an ủi</td></tr><tr><td>56</td><td>Control</td><td>sự điều khiển</td><td>điều khiển</td></tr><tr><td>57</td><td>Cost</td><td>chi phí</td><td>trị giá</td></tr><tr><td>58</td><td>Cover</td><td>vỏ bọc</td><td>bao trùm/bao bọc</td></tr><tr><td>59</td><td>Crash</td><td>sự rơi</td><td>đâm sầm xuống</td></tr><tr><td>60</td><td>Credit</td><td>tín dụng</td><td>công nhận</td></tr><tr><td>61</td><td>Cure</td><td>việc chữa bệnh/việc điều trị</td><td>chữa bệnh/điều trị</td></tr><tr><td>62</td><td>Curve</td><td>đường cong/đường vòng</td><td>uốn cong/bẻ cong</td></tr><tr><td>63</td><td>Cycle</td><td>chu kỳ</td><td>quay vòng theo chu kỳ</td></tr><tr><td>64</td><td>Dance</td><td>sự nhảy múa</td><td>nhảy múa</td></tr><tr><td>65</td><td>Delay</td><td>sự trì hoãn</td><td>trì hoãn</td></tr><tr><td>66</td><td>Demand</td><td>nhu cầu</td><td>yêu cầu</td></tr><tr><td>67</td><td>Dial</td><td>mặt đồng hồ</td><td>quay số</td></tr><tr><td>68</td><td>Dislike</td><td>sự không thích</td><td>không thích</td></tr><tr><td>69</td><td>Dive</td><td>sự lặn</td><td>lặn</td></tr><tr><td>70</td><td>Dock</td><td>bến tàu</td><td>cập bến</td></tr><tr><td>71</td><td>Doubt</td><td>sự nghi ngờ</td><td>nghi ngờ</td></tr><tr><td>72</td><td>Draw</td><td>sự lôi kéo</td><td>vẽ/lôi kéo</td></tr><tr><td>73</td><td>Dress</td><td>quần áo</td><td>ăn mặc</td></tr><tr><td>74</td><td>Drink</td><td>đồ uống</td><td>uống</td></tr><tr><td>75</td><td>Dust</td><td>bụi</td><td>quét bụi</td></tr><tr><td>76</td><td>Damage</td><td>sự hư hại</td><td>hư hại</td></tr><tr><td>77</td><td>Deal</td><td>sự giao dịch</td><td>giao dịch</td></tr><tr><td>78</td><td>Decrease</td><td>sự giảm</td><td>giảm</td></tr><tr><td>79</td><td>Design</td><td>bản thiết kế</td><td>thiết kế</td></tr><tr><td>80</td><td>Die</td><td>con xúc xắc</td><td>hy sinh</td></tr><tr><td>81</td><td>Display</td><td>sự trưng bày</td><td>trưng bày</td></tr><tr><td>82</td><td>Double</td><td>lượng gấp đôi</td><td>gấp đôi</td></tr><tr><td>83</td><td>Drain</td><td>sự rút hết</td><td>rút hết</td></tr><tr><td>84</td><td>Dream</td><td>mơ ước</td><td>ước mơ</td></tr><tr><td>85</td><td>Drill</td><td>máy khoan</td><td>khoan</td></tr><tr><td>86</td><td>Drive</td><td>cuộc đi xe</td><td>lái xe</td></tr><tr><td>87</td><td>Dump</td><td>đống rác</td><td>đổ rác</td></tr><tr><td>88</td><td>Dye</td><td>thuốc nhuộm</td><td>nhuộm</td></tr><tr><td>89</td><td>End</td><td>sự kết thúc</td><td>kết thúc</td></tr><tr><td>90</td><td>Esteem</td><td>sự quý trọng</td><td>quý trọng</td></tr><tr><td>91</td><td>Exchange</td><td>sự trao đổi</td><td>trao đổi</td></tr><tr><td>92</td><td>Exhibit</td><td>cuộc triển lãm</td><td>triển lãm</td></tr><tr><td>93</td><td>Eye</td><td>mắt</td><td>quan sát</td></tr><tr><td>94</td><td>Email</td><td>thư điện tử</td><td>gửi thư điện tử</td></tr><tr><td>95</td><td>Escape</td><td>sự trốn thoát</td><td>trốn thoát</td></tr><tr><td>96</td><td>Estimate</td><td>sự ước lượng</td><td>ước lượng</td></tr><tr><td>97</td><td>Excuse</td><td>lời xin lỗi</td><td>xin lỗi</td></tr><tr><td>98</td><td>Experience</td><td>kinh nghiệm</td><td>trải qua</td></tr><tr><td>99</td><td>Face</td><td>khuôn mặt</td><td>đối mặt</td></tr><tr><td>100</td><td>Favor</td><td>sự thiên vị</td><td>thiên vị</td></tr><tr><td>101</td><td>Fear</td><td>sự e ngại</td><td>e ngại</td></tr><tr><td>102</td><td>Fight</td><td>chuyến bay</td><td>bay</td></tr><tr><td>103</td><td>Fill</td><td>sự làm đầy</td><td>làm đầy</td></tr><tr><td>104</td><td>Finish</td><td>sự kết thúc</td><td>kết thúc</td></tr><tr><td>105</td><td>Fix</td><td>sự sửa chữa</td><td>sửa chữa</td></tr><tr><td>106</td><td>Flash</td><td>ánh sáng loé lên</td><td>loé lên</td></tr><tr><td>107</td><td>Flood</td><td>lũ lụt</td><td>tràn ngập</td></tr><tr><td>108</td><td>Flow</td><td>dòng chảy</td><td>chảy</td></tr><tr><td>109</td><td>Fly</td><td>sự bay</td><td>bay</td></tr><tr><td>110</td><td>Fool</td><td>người bị lừa gạt</td><td>lừa gạt</td></tr><tr><td>111</td><td>Form</td><td>dạng/mẫu</td><td>hình thành</td></tr><tr><td>112</td><td>Freeze</td><td>sự đông lạnh</td><td>đóng băng</td></tr><tr><td>113</td><td>Function</td><td>chức năng</td><td>hoạt động</td></tr><tr><td>114</td><td>Fall</td><td>sự rơi</td><td>rơi</td></tr><tr><td>115</td><td>Fax</td><td>bản fax</td><td>gửi dưới hình thức fax</td></tr><tr><td>116</td><td>Feel</td><td>cảm giác</td><td>cảm thấy</td></tr><tr><td>117</td><td>File</td><td>hồ sơ/tài liệu</td><td>sắp xếp</td></tr><tr><td>118</td><td>Film</td><td>phim</td><td>quay thành phim</td></tr><tr><td>119</td><td>Fish</td><td>cá</td><td>đánh cá</td></tr><tr><td>120</td><td>Float</td><td>cái phao</td><td>nổi</td></tr><tr><td>121</td><td>Flower</td><td>hoa</td><td>nở hoa</td></tr><tr><td>122</td><td>Fold</td><td>nếp gấp</td><td>gấp</td></tr><tr><td>123</td><td>Force</td><td>sự bắt buộc</td><td>bắt buộc</td></tr><tr><td>124</td><td>Frame</td><td>khung hình</td><td>dựng khung</td></tr><tr><td>125</td><td>Garden</td><td>vườn</td><td>làm vườn</td></tr><tr><td>126</td><td>Grill</td><td>vỉ</td><td>nướng</td></tr><tr><td>127</td><td>Guarantee</td><td>sự cam đoan</td><td>cam đoan</td></tr><tr><td>128</td><td>Guess</td><td>sự đoán</td><td>đoán</td></tr><tr><td>129</td><td>Gaze</td><td>cái nhìn chằm chằm</td><td>nhìn chằm chằm</td></tr><tr><td>130</td><td>Glue</td><td>keo hồ</td><td>dán bằng hồ</td></tr><tr><td>131</td><td>Grease</td><td>mỡ</td><td>bôi mỡ</td></tr><tr><td>132</td><td>Grip</td><td>sự nắm chặt</td><td>nắm chặt</td></tr><tr><td>133</td><td>Guard</td><td>người bảo vệ</td><td>bảo vệ</td></tr><tr><td>134</td><td>Guide</td><td>người chỉ dẫn/sự chỉ dẫn</td><td>chỉ dẫn</td></tr><tr><td>135</td><td>Hammer</td><td>búa</td><td>đóng bằng búa</td></tr><tr><td>136</td><td>Handle</td><td>cán/tay cầm</td><td>cầm/đối xử</td></tr><tr><td>137</td><td>Harness</td><td>bộ yên cương ngựa</td><td>đóng yên cương ngựa</td></tr><tr><td>138</td><td>Head</td><td>phần đầu</td><td>hướng đến</td></tr><tr><td>139</td><td>Heat</td><td>sức nóng</td><td>làm nóng</td></tr><tr><td>140</td><td>Hide</td><td>da sống</td><td>trốn</td></tr><tr><td>141</td><td>Hike</td><td>cuộc đi bộ đường dài</td><td>đi bộ đường dài</td></tr><tr><td>142</td><td>Hold</td><td>sự nắm giữ</td><td>nắm giữ/tổ chức</td></tr><tr><td>143</td><td>Hope</td><td>niềm hy vọng</td><td>hy vọng</td></tr><tr><td>144</td><td>Hug</td><td>cái ôm chặt</td><td>ôm chặt</td></tr><tr><td>145</td><td>Hunt</td><td>cuộc đi săn</td><td>săn bắn</td></tr><tr><td>146</td><td>Hand</td><td>sự trao tay</td><td>trao tay</td></tr><tr><td>147</td><td>Harm</td><td>sự thiệt hại</td><td>làm hại</td></tr><tr><td>148</td><td>Hate</td><td>sự căm ghét</td><td>căm ghét</td></tr><tr><td>149</td><td>Help</td><td>sự giúp đỡ</td><td>giúp đỡ</td></tr><tr><td>150</td><td>Highlight</td><td>điểm nổi bật</td><td>làm nổi bật</td></tr><tr><td>151</td><td>Hit</td><td>cú đánh</td><td>đánh</td></tr><tr><td>152</td><td>Hop</td><td>bước nhảy lò cò</td><td>nhảy lò cò</td></tr><tr><td>153</td><td>Hose</td><td>ống vòi</td><td>lắp vòi</td></tr><tr><td>154</td><td>Humor</td><td>sự hài hước</td><td>làm vừa lòng</td></tr><tr><td>155</td><td>Hurry</td><td>sự vội vàng</td><td>vội vàng</td></tr><tr><td>156</td><td>Ice</td><td>băng/kem</td><td>làm đóng băng</td></tr><tr><td>157</td><td>Influence</td><td>sự ảnh hưởng</td><td>ảnh hưởng</td></tr><tr><td>158</td><td>Interest</td><td>sự quan tâm</td><td>quan tâm</td></tr><tr><td>159</td><td>Impact</td><td>sự tác động</td><td>tác động</td></tr><tr><td>160</td><td>Increase</td><td>sự gia tăng</td><td>tăng</td></tr><tr><td>161</td><td>Iron</td><td>bài ủi</td><td>ủi</td></tr><tr><td>162</td><td>Jail</td><td>nhà tù</td><td>bỏ tù</td></tr><tr><td>163</td><td>Joke</td><td>lời nói đùa</td><td>nói đùa</td></tr><tr><td>164</td><td>Jump</td><td>bước nhảy</td><td>nhảy</td></tr><tr><td>165</td><td>Jam</td><td>sự kẹp chặt</td><td>kẹp chặt</td></tr><tr><td>166</td><td>Judge</td><td>quan toà/thẩm phán</td><td>xét xử</td></tr><tr><td>167</td><td>Keep</td><td>sự giữ lại</td><td>giữ</td></tr><tr><td>168</td><td>Knock</td><td>cú va chạm</td><td>va chạm</td></tr><tr><td>169</td><td>Kick</td><td>cú đá</td><td>đá</td></tr><tr><td>170</td><td>Knit</td><td>quần áo đan bằng len</td><td>đan len</td></tr><tr><td>171</td><td>Knot</td><td>gút/nơ</td><td>thắt nơ</td></tr><tr><td>172</td><td>Label</td><td>nhãn</td><td>ghi nhãn</td></tr><tr><td>173</td><td>Last</td><td>người cuối/lần cuối</td><td>kéo dài</td></tr><tr><td>174</td><td>Lead</td><td>sự lãnh đạo</td><td>lãnh đạo</td></tr><tr><td>175</td><td>Level</td><td>mức độ</td><td>san bằng</td></tr><tr><td>176</td><td>Lie</td><td>sự lừa dối</td><td>nằm nghỉ/nói dối</td></tr><tr><td>177</td><td>Light</td><td>đèn/ánh sáng</td><td>chiếu sáng</td></tr><tr><td>178</td><td>Link</td><td>sự liên kết</td><td>liên kết</td></tr><tr><td>179</td><td>Loan</td><td>tiền cho vay</td><td>cho vay</td></tr><tr><td>180</td><td>Look</td><td>cái nhìn</td><td>nhìn</td></tr><tr><td>181</td><td>Land</td><td>đất</td><td>hạ cánh</td></tr><tr><td>182</td><td>Laugh</td><td>tiếng cười</td><td>cười</td></tr><tr><td>183</td><td>Leap</td><td>sự nhảy</td><td>nhảy qua</td></tr><tr><td>184</td><td>License</td><td>giấy phép</td><td>cho phép</td></tr></tbody></table><br/><br/><b>Những từ cùng đóng vai trò làm Động từ - Danh từ trong TOEIC (185–309)</b><br/><table><thead><tr><th>STT</th><th>Từ vựng</th><th>Nghĩa Danh từ (N)</th><th>Nghĩa Động từ (V)</th></tr></thead><tbody><tr><td>185</td><td>Lift</td><td>sự nhấc lên</td><td>nhấc lên</td></tr><tr><td>186</td><td>Limit</td><td>sự giới hạn</td><td>giới hạn</td></tr><tr><td>187</td><td>Load</td><td>vật chở</td><td>chất/chở</td></tr><tr><td>188</td><td>Lock</td><td>móc khoá</td><td>khoá</td></tr><tr><td>189</td><td>Love</td><td>tình yêu</td><td>yêu</td></tr><tr><td>190</td><td>Mail</td><td>thư từ</td><td>gửi qua bưu điện</td></tr><tr><td>191</td><td>Mark</td><td>dấu</td><td>đánh dấu</td></tr><tr><td>192</td><td>Mate</td><td>bạn đời</td><td>giao phối</td></tr><tr><td>193</td><td>Mean</td><td>trung bình</td><td>có nghĩa là</td></tr><tr><td>194</td><td>Mine</td><td>mỏ</td><td>đào/khai thác</td></tr><tr><td>195</td><td>Mistake</td><td>lỗi</td><td>phạm sai lầm</td></tr><tr><td>196</td><td>Move</td><td>sự di chuyển</td><td>di chuyển</td></tr><tr><td>197</td><td>Make</td><td>sự chế tạo</td><td>làm/chế tạo</td></tr><tr><td>198</td><td>March</td><td>cuộc diễu hành</td><td>diễu hành</td></tr><tr><td>199</td><td>Match</td><td>diêm/trận đấu</td><td>đối chọi/phù hợp</td></tr><tr><td>200</td><td>Matter</td><td>vấn đề</td><td>có ý nghĩa</td></tr><tr><td>201</td><td>Measure</td><td>sự đo lường</td><td>đo lường</td></tr><tr><td>202</td><td>Mind</td><td>ý kiến/ý nghĩ</td><td>để ý</td></tr><tr><td>203</td><td>Miss</td><td>sự bỏ lỡ</td><td>bỏ lỡ</td></tr><tr><td>204</td><td>Mug</td><td>ly nước</td><td>diễn cường điệu</td></tr><tr><td>205</td><td>Nail</td><td>móng tay/cái đinh</td><td>đóng đinh</td></tr><tr><td>206</td><td>Need</td><td>nhu cầu</td><td>cần</td></tr><tr><td>207</td><td>Notch</td><td>mức độ</td><td>đánh dấu để ghi nhớ</td></tr><tr><td>208</td><td>Notice</td><td>thông cáo</td><td>chú ý</td></tr><tr><td>209</td><td>Name</td><td>tên</td><td>đặt tên</td></tr><tr><td>210</td><td>Nest</td><td>tổ/ổ</td><td>làm tổ</td></tr><tr><td>211</td><td>Note</td><td>lời ghi chú</td><td>ghi chú</td></tr><tr><td>212</td><td>Number</td><td>con số</td><td>đếm</td></tr><tr><td>213</td><td>Object</td><td>mục tiêu/đồ vật</td><td>phản đối</td></tr><tr><td>214</td><td>Oil</td><td>dầu</td><td>tra dầu/bôi dầu</td></tr><tr><td>215</td><td>Offer</td><td>lời đề nghị</td><td>đề nghị</td></tr><tr><td>216</td><td>Order</td><td>thứ/bậc</td><td>đặt hàng</td></tr><tr><td>217</td><td>Pack</td><td>hộp</td><td>gói</td></tr><tr><td>218</td><td>Park</td><td>công viên</td><td>đỗ xe</td></tr><tr><td>219</td><td>Pass</td><td>sự thi đỗ</td><td>thi đỗ</td></tr><tr><td>210</td><td>Pay</td><td>tiền lương</td><td>thanh toán</td></tr><tr><td>211</td><td>Permit</td><td>sự cho phép</td><td>cho phép</td></tr><tr><td>212</td><td>Photograph</td><td>ảnh</td><td>chụp ảnh</td></tr><tr><td>213</td><td>Plan</td><td>kế hoạch</td><td>lên kế hoạch</td></tr><tr><td>214</td><td>Plant</td><td>máy móc/thiết bị/thực vật</td><td>trồng/gieo</td></tr><tr><td>215</td><td>Point</td><td>điểm</td><td>chỉ/trỏ</td></tr><tr><td>216</td><td>Practice</td><td>sự luyện tập</td><td>luyện tập</td></tr><tr><td>217</td><td>Present</td><td>quà biếu/hiện tại</td><td>trình bày</td></tr><tr><td>218</td><td>Protest</td><td>sự phản đối</td><td>phản đối</td></tr><tr><td>219</td><td>Push</td><td>sự xô đẩy</td><td>đẩy</td></tr><tr><td>220</td><td>Paint</td><td>bức tranh</td><td>quét sơn</td></tr><tr><td>221</td><td>Part</td><td>phần</td><td>tách ra</td></tr><tr><td>222</td><td>Paste</td><td>bột nhão</td><td>dán</td></tr><tr><td>223</td><td>Pause</td><td>sự tạm ngưng</td><td>tạm ngưng</td></tr><tr><td>224</td><td>Pedal</td><td>bàn đạp</td><td>đạp</td></tr><tr><td>225</td><td>Phone</td><td>điện thoại</td><td>gọi điện thoại</td></tr><tr><td>226</td><td>Pick</td><td>sự lựa chọn</td><td>chọn</td></tr><tr><td>227</td><td>Place</td><td>địa điểm</td><td>đặt/để</td></tr><tr><td>228</td><td>Plane</td><td>máy bay</td><td>làm bằng phẳng</td></tr><tr><td>229</td><td>Play</td><td>vở kịch/trận đấu</td><td>chơi</td></tr><tr><td>230</td><td>Plug</td><td>nút</td><td>nút lại/chặn lại</td></tr><tr><td>231</td><td>Post</td><td>thư</td><td>gửi thư</td></tr><tr><td>232</td><td>Praise</td><td>lời ca ngợi</td><td>khen ngợi</td></tr><tr><td>233</td><td>Process</td><td>quy trình</td><td>xử lý</td></tr><tr><td>234</td><td>Promise</td><td>lời hứa</td><td>hứa</td></tr><tr><td>235</td><td>Pull</td><td>sự kéo</td><td>kéo</td></tr><tr><td>236</td><td>Punch</td><td>cú đấm</td><td>đấm</td></tr><tr><td>237</td><td>Question</td><td>câu hỏi</td><td>chất vấn</td></tr><tr><td>238</td><td>Quiz</td><td>kỳ thi vấn đáp</td><td>thi</td></tr><tr><td>239</td><td>Race</td><td>cuộc chạy đua</td><td>chạy đua</td></tr><tr><td>240</td><td>Raise</td><td>sự tăng lên</td><td>tăng</td></tr><tr><td>241</td><td>Reason</td><td>lý do</td><td>suy luận</td></tr><tr><td>242</td><td>Repair</td><td>sự sửa chữa</td><td>sửa chữa</td></tr><tr><td>243</td><td>Report</td><td>bản báo cáo</td><td>báo cáo</td></tr><tr><td>244</td><td>Rock</td><td>đá</td><td>rung chuyển</td></tr><tr><td>245</td><td>Row</td><td>hàng/dãy</td><td>chèo thuyền</td></tr><tr><td>246</td><td>Rule</td><td>luật lệ</td><td>ra lệnh</td></tr><tr><td>247</td><td>Rain</td><td>cơn mưa</td><td>mưa</td></tr><tr><td>248</td><td>Reach</td><td>tầm với</td><td>với tới</td></tr><tr><td>249</td><td>Record</td><td>hồ sơ</td><td>ghi chép</td></tr><tr><td>250</td><td>Rent</td><td>sự thuê mướn</td><td>thuê mướn</td></tr><tr><td>251</td><td>Reply</td><td>sự phản hồi</td><td>phản hồi</td></tr><tr><td>252</td><td>Request</td><td>lời yêu cầu</td><td>yêu cầu</td></tr><tr><td>253</td><td>Ring</td><td>vòng</td><td>đeo vòng</td></tr><tr><td>254</td><td>Risk</td><td>rủi ro</td><td>liều</td></tr><tr><td>255</td><td>Roll</td><td>sự lăn tròn</td><td>cuộn</td></tr><tr><td>256</td><td>Ruin</td><td>sự đổ nát</td><td>tan nát</td></tr><tr><td>257</td><td>Run</td><td>sự chạy</td><td>chạy</td></tr><tr><td>258</td><td>Sail</td><td>cánh buồm</td><td>đi thuyền buồm</td></tr><tr><td>259</td><td>Saw</td><td>cái cưa</td><td>cưa</td></tr><tr><td>260</td><td>Scratch</td><td>sự gãi/sự cào</td><td>gãi/cào</td></tr><tr><td>261</td><td>Search</td><td>sự tìm kiếm</td><td>t tìm kiếm</td></tr><tr><td>262</td><td>Sense</td><td>cảm giác</td><td>có cảm giác</td></tr><tr><td>263</td><td>Shape</td><td>hình dạng</td><td>tạo thành hình</td></tr><tr><td>264</td><td>Shelter</td><td>chỗ che chở</td><td>che chở</td></tr><tr><td>265</td><td>Shop</td><td>cửa hàng</td><td>đi mua hàng</td></tr><tr><td>266</td><td>Sign</td><td>dấu hiệu</td><td>đăng ký</td></tr><tr><td>267</td><td>Silence</td><td>sự im lặng</td><td>làm cho ai im lặng</td></tr><tr><td>268</td><td>Sip</td><td>sự nhấp nháp</td><td>nhấp nháp</td></tr><tr><td>269</td><td>Sketch</td><td>bản phác thảo</td><td>phác thảo</td></tr><tr><td>270</td><td>Slice</td><td>lát mỏng</td><td>cắt lát mỏng</td></tr><tr><td>271</td><td>Slip</td><td>sự sơ suất</td><td>thoát/tuột ra khỏi</td></tr><tr><td>272</td><td>Smile</td><td>nụ cười</td><td>cười</td></tr><tr><td>273</td><td>Smoke</td><td>khói</td><td>bốc khói</td></tr><tr><td>274</td><td>Snow</td><td>tuyết</td><td>tuyết rơi</td></tr><tr><td>275</td><td>Span</td><td>nhịp cầu/chiều dài</td><td>bắc qua/kéo dài qua</td></tr><tr><td>276</td><td>Spray</td><td>cành nhỏ</td><td>xịt</td></tr><tr><td>277</td><td>Stamp</td><td>con dấu</td><td>đóng dấu</td></tr><tr><td>278</td><td>Star</td><td>ngôi sao</td><td>dán sao/xuất sắc</td></tr><tr><td>279</td><td>State</td><td>trạng thái</td><td>phát biểu/tuyên bố</td></tr><tr><td>280</td><td>Step</td><td>bước</td><td>bước đi</td></tr><tr><td>281</td><td>Stop</td><td>sự dừng lại</td><td>dừng lại</td></tr><tr><td>282</td><td>Storm</td><td>cơn bão</td><td>mạnh/dữ dội</td></tr><tr><td>283</td><td>Struggle</td><td>sự đấu tranh</td><td>đấu tranh</td></tr><tr><td>284</td><td>Stuff</td><td>thứ/món/đồ đạc</td><td>nhồi</td></tr><tr><td>285</td><td>Suit</td><td>trang phục</td><td>thích hợp với</td></tr><tr><td>286</td><td>Support</td><td>sự hỗ trợ</td><td>hỗ trợ</td></tr><tr><td>287</td><td>Surprise</td><td>sự ngạc nhiên</td><td>ngạc nhiên</td></tr><tr><td>288</td><td>Sand</td><td>cát</td><td>rải cát</td></tr><tr><td>289</td><td>Season</td><td>mùa</td><td>làm dịu bớt</td></tr><tr><td>290</td><td>Share</td><td>sự chia sẻ</td><td>chia sẻ</td></tr><tr><td>291</td><td>Shock</td><td>cú sốc</td><td>làm căm phẫn</td></tr><tr><td>292</td><td>Show</td><td>sự trưng bày</td><td>trưng bày/bày tỏ</td></tr><tr><td>293</td><td>Signal</td><td>dấu hiệu</td><td>ra hiệu</td></tr><tr><td>294</td><td>Slide</td><td>sự trượt</td><td>trượt</td></tr><tr><td>295</td><td>Smell</td><td>khứu giác</td><td>ngửi</td></tr><tr><td>296</td><td>Snack</td><td>bữa ăn vội vàng</td><td>ăn vội vàng</td></tr><tr><td>297</td><td>Sound</td><td>âm thanh</td><td>nghe</td></tr><tr><td>298</td><td>Spot</td><td>dấu</td><td>làm đốm</td></tr><tr><td>299</td><td>Stain</td><td>vết bẩn</td><td>gây vết</td></tr><tr><td>300</td><td>Stand</td><td>sự đứng yên</td><td>đứng</td></tr><tr><td>301</td><td>Store</td><td>cửa hàng</td><td>cất giữ</td></tr><tr><td>302</td><td>Stress</td><td>áp lực</td><td>căng thẳng/nhấn mạnh</td></tr><tr><td>303</td><td>Study</td><td>nghiên cứu</td><td>học</td></tr><tr><td>304</td><td>Supply</td><td>nguồn cung cấp</td><td>cung cấp</td></tr><tr><td>305</td><td>Swap</td><td>sự trao đổi</td><td>trao đổi</td></tr><tr><td>306</td><td>Taste</td><td>vị</td><td>nếm</td></tr><tr><td>307</td><td>Test</td><td>sự kiểm tra</td><td>kiểm tra</td></tr><tr><td>308</td><td>Thunder</td><td>tiếng sét</td><td>nổi sấm</td></tr><tr><td>309</td><td>Tie</td><td>dây cột</td><td>cột</td></tr></tbody></table><br/><br/><b>Những từ cùng đóng vai trò làm Động từ - Danh từ trong TOEIC (310–353)</b><br/><table><thead><tr><th>STT</th><th>Từ vựng</th><th>Nghĩa danh từ (N)</th><th>Nghĩa động từ (V)</th></tr></thead><tbody><tr><td>310</td><td>Tip</td><td>lời khuyên</td><td>cho tiền quà</td></tr><tr><td>311</td><td>Toast</td><td>cuốc rượu chúc mừng</td><td>nâng cốc chúc mừng</td></tr><tr><td>312</td><td>Tour</td><td>chuyến đi du lịch</td><td>đi du lịch</td></tr><tr><td>313</td><td>Trace</td><td>vết tích</td><td>lần theo</td></tr><tr><td>314</td><td>Trade</td><td>thương mại/sự buôn bán</td><td>buôn bán</td></tr><tr><td>315</td><td>Transport</td><td>phương tiện</td><td>vận tải</td></tr><tr><td>316</td><td>Travel</td><td>du lịch</td><td>đi du lịch</td></tr><tr><td>317</td><td>Trust</td><td>sự tin cậy</td><td>tin cậy</td></tr><tr><td>318</td><td>Turn</td><td>lượt</td><td>trở nên</td></tr><tr><td>319</td><td>Type</td><td>loại</td><td>phân loại</td></tr><tr><td>320</td><td>Talk</td><td>cuộc trò chuyện</td><td>nói chuyện</td></tr><tr><td>321</td><td>Tear</td><td>nước mắt</td><td>kéo mạnh/giật</td></tr><tr><td>322</td><td>Telephone</td><td>điện thoại</td><td>gọi điện thoại</td></tr><tr><td>323</td><td>Thought</td><td>ý nghĩ/tư tưởng</td><td>suy nghĩ</td></tr><tr><td>324</td><td>Time</td><td>thời gian</td><td>tính giờ</td></tr><tr><td>325</td><td>Tire</td><td>lốp xe</td><td>mệt mỏi</td></tr><tr><td>326</td><td>Touch</td><td>sự chạm</td><td>chạm</td></tr><tr><td>327</td><td>Track</td><td>dấu/vết</td><td>theo dấu vết</td></tr><tr><td>328</td><td>Train</td><td>tàu hoả</td><td>đào tạo</td></tr><tr><td>329</td><td>Trap</td><td>cạm bẫy</td><td>bẫy</td></tr><tr><td>330</td><td>Treat</td><td>đối đãi</td><td>buổi chiêu đãi</td></tr><tr><td>331</td><td>Trim</td><td>sự cắt tỉa</td><td>xén tỉa</td></tr><tr><td>332</td><td>Use</td><td>sự sử dụng</td><td>sử dụng</td></tr><tr><td>333</td><td>Vacuum</td><td>máy hút bụi</td><td>hút bụi</td></tr><tr><td>334</td><td>Visit</td><td>sự thăm viếng</td><td>viếng thăm</td></tr><tr><td>335</td><td>Vote</td><td>sự bầu cử</td><td>biểu quyết</td></tr><tr><td>336</td><td>Value</td><td>giá trị</td><td>định giá</td></tr><tr><td>337</td><td>Voice</td><td>tiếng/giọng nói</td><td>bày tỏ/nói lên</td></tr><tr><td>338</td><td>Wake</td><td>sự thức tỉnh</td><td>thức giấc</td></tr><tr><td>339</td><td>Water</td><td>nước</td><td>tưới</td></tr><tr><td>340</td><td>Wear</td><td>quần áo</td><td>mặc quần áo</td></tr><tr><td>341</td><td>Whisper</td><td>tiếng nói thầm</td><td>nói thầm</td></tr><tr><td>342</td><td>Wire</td><td>dây</td><td>buộc bằng dây sắt</td></tr><tr><td>343</td><td>Work</td><td>công việc</td><td>làm việc</td></tr><tr><td>344</td><td>Wrap</td><td>đồ khoác ngoài</td><td>gói</td></tr><tr><td>345</td><td>Walk</td><td>sự đi bộ</td><td>đi bộ</td></tr><tr><td>346</td><td>Watch</td><td>đồng hồ</td><td>xem</td></tr><tr><td>347</td><td>Wave</td><td>sóng</td><td>gợn sóng/vẫy</td></tr><tr><td>348</td><td>Whistle</td><td>sự huýt sáo</td><td>huýt sáo</td></tr><tr><td>349</td><td>Wink</td><td>cử chỉ nháy mắt ra hiệu</td><td>nháy mắt</td></tr><tr><td>350</td><td>Wish</td><td>sự ước mong</td><td>hy vọng</td></tr><tr><td>351</td><td>Worry</td><td>sự lo lắng</td><td>lo lắng</td></tr><tr><td>352</td><td>Yield</td><td>lợi tức</td><td>làm ra/mang lại</td></tr><tr><td>353</td><td>Zone</td><td>khu vực</td><td>chia thành khu vực</td></tr></tbody></table>"
 }

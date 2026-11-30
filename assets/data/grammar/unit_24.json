@@ -1,38 +1,56 @@
 {
-  "unitId": "unit-24-causative-verbs",
-  "title": "Unit 24: Causative Verbs (Động từ cầu khiến: Have, Make, Let, Get, Help)",
-  "category": "causative_verbs",
-  "level": 2,
-  "coreConcept": "Tư duy bản xứ về Động từ Cầu khiến (Causative Verbs) trong tiếng Anh học thuật và môi trường làm việc chuyên nghiệp (TOEIC 900+ / IELTS 8.0+ / THPTQG Chuyên) phản ánh cơ chế tác động quyền lực, phân công trách nhiệm và ủy thác hành vi. Để nắm vững toàn diện chuyên đề này và giải quyết triệt để các bẫy khảo thí, người học cần làm chủ 4 TRỤ CỘT CỐT LÕI:<br/><br/>1. <b>BẢN CHẤT CÚ PHÁP VÀ MỨC ĐỘ CƯỠNG CHẾ / THỰC THI</b> (<b>DEGREE OF AGENCY, AUTHORITY & COERCION</b>):<br/>- Causative verbs diễn đạt việc một chủ thể (<i>Subject</i>) <b>KHÔNG</b> trực tiếp thực hiện hành động, mà tác động, ủy thác, bắt buộc, cho phép hoặc thuyết phục một tác nhân khác (<i>Agent</i>) thực hiện hành động đó vì lợi ích hoặc theo ý chí của chủ thể.<br/>- Phân tầng cấp độ quyền lực và sắc thái tác động từ cao xuống thấp:<br/>&nbsp;&nbsp;• MAKE (Cưỡng chế / Bắt buộc tuyệt đối &mdash; Coercion / Compulsion): Chủ thể sử dụng thẩm quyền hoặc áp lực tuyệt đối khiến người khác buộc phải làm việc gì, đối tượng bị tác động không có quyền lựa chọn hay từ chối ('The CEO made the directors resign after the audit scandal').<br/>&nbsp;&nbsp;• HAVE (Ủy thác / Giao việc theo hợp đồng hoặc thẩm quyền chuyên môn &mdash; Professional Delegation / Authorization): Giao phó nhiệm vụ dựa trên bổn phận, trách nhiệm chức vụ hoặc hợp đồng dịch vụ trả phí ('The enterprise had the external auditor inspect the financial records').<br/>&nbsp;&nbsp;• GET (Thuyết phục / Vận động vượt qua trở ngại &mdash; Persuasion / Overcoming Resistance): Dùng sự thuyết phục, thương lượng, khích lệ hoặc nỗ lực kiên trì để khiến ai đó đồng ý làm việc gì ('The project manager got the engineering team to approve the accelerated timeline').<br/>&nbsp;&nbsp;• LET (Cho phép / Bật đèn xanh / Không ngăn cản &mdash; Permission / Non-obstruction): Không tạo rào cản, cấp quyền hoặc tạo điều kiện cho hành động diễn ra theo ý muốn của đối tượng ('The compliance supervisor let the team leave early before the holiday').<br/>&nbsp;&nbsp;• HELP (Hỗ trợ / Trợ lực &mdash; Assistance): Đóng vai trò xúc tác, giảm bớt độ khó để người khác hoàn thành mục tiêu ('The new algorithmic tool helped the analysts (to) identify anomalies faster').<br/><br/>2. <b>HỆ THỐNG CÔNG THỨC CHỦ ĐỘNG</b> (<b>ACTIVE CAUSATIVES</b>):<br/>- Nhóm đi với Động từ Nguyên mẫu Không To (Bare Infinitive &mdash; V_bare):<br/>&nbsp;&nbsp;• <code>MAKE: S + make + Person + BARE INFINITIVE (Bắt ai làm gì)</code><br/>&nbsp;&nbsp;• <code>HAVE: S + have + Person + BARE INFINITIVE (Nhờ / thuê / giao việc cho ai làm gì)</code><br/>&nbsp;&nbsp;• <code>LET: S + let + Person + BARE INFINITIVE (Cho phép ai làm gì)</code><br/>- Nhóm BẮT BUỘC có Giới từ 'TO' (<i>To-Infinitive</i>):<br/>&nbsp;&nbsp;• <code>GET: S + get + Person + TO-INFINITIVE (Thuyết phục thành công ai làm gì &mdash; *Lưu ý cốt tử: 'Get' chủ động BẮT BUỘC có 'TO'*).</code><br/>- Nhóm Linh hoạt (Cả Bare Infinitive và To-Infinitive):<br/>&nbsp;&nbsp;• <code>HELP: S + help + Person + (TO) BARE INFINITIVE (Cả 'help sb do' và 'help sb to do' đều đúng; tiếng Anh-Mỹ ưu tiên dùng V_bare).</code><br/><br/>3. <b>HỆ THỐNG CÔNG THỨC BỊ ĐỘNG</b> (<b>PASSIVE CAUSATIVES</b>):<br/>- Khi đối tượng sau động từ cầu khiến là ĐỒ VẬT / DỰ ÁN / TÀI LIỆU chịu sự tác động, cấu trúc rút gọn về dạng Bị động hoàn tất:<br/>&nbsp;&nbsp;• <code>CÔNG THỨC CHUẨN: S + HAVE / GET + Something + PAST PARTICIPLE (V3/P2)</code><br/>&nbsp;&nbsp;• Ví dụ: 'The corporation had the contract reviewed by legal counsel.' / 'We need to get the server upgraded immediately.'<br/>- Ý NGHĨA NGOẠI LỆ CỦA PASSIVE CAUSATIVE (<i>ADVERSATIVE / ACCIDENTAL PASSIVE</i>):<br/>&nbsp;&nbsp;• Diễn tả rủi ro, tai nạn, sự cố tổn thất ngoài ý muốn xảy đến với chủ thể (chủ thể không thuê mướn ai gây hại cho mình mà là nạn nhân của sự việc).<br/>&nbsp;&nbsp;• Ví dụ: 'The brokerage firm had its core database breached by state-sponsored hackers during the weekend.' (Công ty bị tin tặc xâm nhập dữ liệu cốt lõi).<br/><br/>4. <b>BẪY CHUYỂN ĐỔI BỊ ĐỘNG VỚI 'MAKE' VÀ 'LET' TRONG BÀI THI</b> (<b>CRITICAL PASSIVE TRAPS</b>):<br/>- Bẫy Bị động của 'MAKE' (<i>Passive Make Trap</i>):<br/>&nbsp;&nbsp;• Ở thể chủ động, 'make' nhận V_bare ('They made him resign').<br/>&nbsp;&nbsp;• <code>Tuy nhiên, khi chuyển sang THỂ BỊ ĐỘNG, tiếng Anh bắt buộc phải KHÔI PHỤC 'TO' &rarr; S + be made + TO-INFINITIVE ('He was made to resign by the board of directors').</code><br/>- Bẫy Bị động của 'LET' (<i>Passive Let Replacement Trap</i>):<br/>&nbsp;&nbsp;• 'Let' rất hiếm khi dùng ở thể bị động trực tiếp trong văn phong chuẩn hóa (*The intern was let leave early* là phi chuẩn mực trong đề thi ETS/IELTS).<br/>&nbsp;&nbsp;• <code>Người bản ngữ BẮT BUỘC chuyển sang dùng: S + BE ALLOWED / PERMITTED + TO-INFINITIVE ('The intern was permitted to leave early'). Ngoại lệ duy nhất trong khẩu ngữ cố định là thành ngữ 'be let go' mang nghĩa giảm nói tránh của việc bị sa thải.</code>",
+  "unitId": "unit-24-inversion-and-cleft",
+  "title": "Unit 24: Đảo ngữ phủ định & Câu chẻ (Negative Inversion & Cleft)",
+  "category": "inversion",
+  "level": 3,
+  "kind": "lesson",
+  "coreConcept": "Trong đề TOEIC Part 5/6 mức điểm cao, <b>Đảo ngữ phủ định</b> và <b>Câu chẻ</b> đều dùng để <b>nhấn mạnh trọng tâm thông điệp</b> trong văn bản thương mại trang trọng, nhưng vận hành theo hai cơ chế trật tự từ trái ngược nhau.<br/><br/>1. <b>Đảo ngữ phủ định (Negative Inversion)</b>:<br/>Khi trạng từ hoặc cụm từ mang nghĩa phủ định/giới hạn đứng đầu câu (<i>Never, Seldom, Rarely, Little, Not only, Under no circumstances, On no account</i>), mệnh đề chính phải đảo theo công thức nghi vấn: <code>Từ phủ định + Trợ động từ (do/does/did/have/has/had/be/Modal) + S + V</code>. Ví dụ: <i>Seldom <code>have we seen</code> such rapid cost reduction.</i><br/><br/>2. <b>Đảo ngữ trễ ở vế chính (Not until &amp; Only + Cụm/Mệnh đề)</b>:<br/>Với các cụm mở đầu hai vế như <code>Not until</code>, <code>Only after</code>, <code>Only when</code>, <code>Only if</code>, <code>Only by + V-ing</code>, phần điều kiện/thời gian đi kèm ngay sau chúng <b>giữ nguyên trật tự thuận</b>; việc đảo ngữ <code>Aux + S + V</code> chỉ thực hiện ở <b>mệnh đề chính phía sau</b>. Ví dụ: <i>Only after the audit closed <code>did the board release</code> the report.</i><br/><br/>3. <b>Cặp đảo ngữ tức thời (No sooner ... than / Hardly ... when)</b>:<br/>Diễn tả sự việc B xảy ra ngay lập tức sau sự việc A trong quá khứ: vế đầu dùng Quá khứ hoàn thành đảo ngữ (<code>had + S + V3/ed</code>), vế sau chia Quá khứ đơn. Ghi nhớ cặp cố định: <code>No sooner ... than</code> và <code>Hardly / Scarcely / Barely ... when</code>.<br/><br/>4. <b>Câu chẻ nhấn mạnh (Cleft Sentences)</b>:<br/>Câu chẻ dùng để gọi tên trực diện đối tượng hoặc yếu tố cần làm nổi bật mà <b>không đảo ngữ</b>:<br/>• <b>It-cleft:</b> <code>It is/was + [Trọng tâm: Người/Vật/Thời gian/Địa điểm] + that (hoặc who cho người) + S + V</code>. Luôn ưu tiên dùng <code>that</code> cho cụm trạng ngữ thời gian/nơi chốn, không thay bằng <code>when/where</code>.<br/>• <b>Wh-cleft &amp; All-cleft:</b> <code>What + S + V + is/was + Trọng tâm</code> và <code>All (that) + S + V + is/was + Trọng tâm</code>. Cả mệnh đề <code>What/All</code> làm chủ ngữ luôn đi với động từ nối số ít (<code>is / was</code>).",
+  "contrastMatrix": {
+    "left": {
+      "example": "<code>Never have we missed</code> a quarterly shipment deadline.",
+      "meaning": "Nhấn mạnh sắc thái phủ định, hiếm gặp hoặc giới hạn điều kiện; bắt buộc đưa trợ động từ lên trước chủ ngữ (<code>Aux + S + V</code>) tại mệnh đề chính.",
+      "nature": "Đảo <code>Aux + S + V</code> để nhấn mạnh phủ định hoặc điều kiện duy nhất",
+      "subtitle": "Đảo trợ động từ lên trước chủ ngữ",
+      "title": "Đảo ngữ Phủ định (Negative Inversion)"
+    },
+    "right": {
+      "example": "<code>It was the logistics team that</code> resolved the customs delay.",
+      "meaning": "Tách riêng một đối tượng (chủ ngữ, tân ngữ, thời gian, nơi chốn) để đặt vào tiêu điểm sau <code>It is/was</code>; mệnh đề sau <code>that</code> giữ nguyên trật tự thuận <code>S + V</code>, không đảo ngữ.",
+      "nature": "Chẻ câu thành 2 vế với <code>that</code> để làm nổi bật trọng tâm, giữ nguyên <code>S + V</code>",
+      "subtitle": "Không đảo ngữ, luôn nối bằng <code>that</code>",
+      "title": "Câu chẻ Nhấn mạnh (It-Cleft / Wh-Cleft)"
+    }
+  },
   "formulas": {
-    "activeCausatives": "BẢNG TỔNG HỢP ĐỘNG TỪ CẦU KHIẾN CHỦ ĐỘNG (ACTIVE CAUSATIVE FORMULAS):\n\n| Động từ<br/>Bản chất Quyền lực<br/>Công thức Bắt buộc<br/>Ví dụ Chuẩn mực Môi trường Công sở |\n| :---<br/>:---<br/>:---<br/>:--- |\n| 1. MAKE<br/>Cưỡng chế, ép buộc (Coercion)<br/>S + make + Person + V_bare<br/>The regulatory authority made the investment fund liquidate its high-risk holdings. |\n| 2. HAVE<br/>Phân công, thuê mướn (Professional Delegation)<br/>S + have + Person + V_bare<br/>The chief technology officer had the senior architect audit the security protocols. |\n| 3. LET<br/>Cho phép, không ngăn cản (Permission)<br/>S + let + Person + V_bare<br/>The department head let the visiting research fellow inspect the cleanroom facility. |\n| 4. GET<br/>Thuyết phục, vận động (Persuasion / Effort)<br/>S + get + Person + TO-V (Bắt buộc có TO)<br/>The executive committee got the labor union to sign the revised wage agreement. |\n| 5. HELP<br/>Hỗ trợ, trợ lực (Assistance)<br/>S + help + Person + (to) V_bare<br/>The automation software helped the accounting team reconcile balance sheets faster. |",
-    "passiveCausatives": "BẢNG CÔNG THỨC CẦU KHIẾN BỊ ĐỘNG VÀ Ý NGHĨA RỦI RO (PASSIVE CAUSATIVES & ADVERSITY):<br/>1. <b><b><b>Ý nghĩa Nhờ vả / Thuê mướn Dịch vụ Hoàn tất (Service Procurement):</b> </b> </b><br/>- Cấu trúc: S + HAVE / GET + Something (Tân ngữ vật) + PAST PARTICIPLE (V3/P2) + (by Agent)<br/>+ Ví dụ với HAVE: The pharmaceutical conglomerate had the clinical trial results verified by an independent panel.<br/>+ Ví dụ với GET: The logistics firm must get the freight manifest approved before maritime customs clearance.<br/>2. <b><b><b>Ý nghĩa Tai nạn / Sự cố Tổn thất ngoài ý muốn (Adversative / Accidental Passive):</b> </b> </b><br/>- Diễn tả biến cố bất lợi mà chủ thể phải gánh chịu do hành vi của bên thứ ba gây ra:<br/>+ Cấu trúc: S + HAVE + Something + V3/P2<br/>+ Ví dụ: The financial institution had several dormant accounts compromised during the coordinated cyberattack.<br/>+ Ví dụ: The traveler had his passport stolen at the crowded international transit terminal.",
-    "passiveMakeAndLet": "QUY TẮC BIẾN ĐỔI BỊ ĐỘNG ĐẶC BIỆT CỦA 'MAKE' VÀ 'LET' (PASSIVE TRANSFORMATION OF MAKE & LET):<br/>1. <b>Quy tắc Bị động của Động từ 'MAKE':</b> <br/><b>Thể chủ động:</b> <code>S + make + O + V_bare ('The judge made the defendant testify under oath.')</code><br/><b>Thể bị động:</b> <code>S (O cũ) + BE MADE + TO-INFINITIVE ('The defendant was made to testify under oath by the judge.')</code><br/>- LƯU Ý BẮT BUỘC: Khi 'make' chuyển sang bị động, giới từ 'TO' phải xuất hiện trở lại. Tuyệt đối không dùng *was made testify*.<br/>2. <b>Quy tắc Bị động Thay thế của Động từ 'LET':</b> <br/><b>Thể chủ động:</b> <code>S + let + O + V_bare ('The security team let the delegates enter the plenary hall.')</code><br/><b>Thể bị động chuẩn hóa:</b> <code>'Let' không dùng ở bị động thông thường (*The delegates were let enter* -> HOÀN TOÀN SAI).</code><br/>- CHUYỂN THÀNH: S + BE ALLOWED / PERMITTED + TO-INFINITIVE<br/>+ Chuẩn mực: 'The delegates were permitted / allowed to enter the plenary hall.'"
+    "negativeAdverbsInversion": "<b>Công thức:</b> <code>Từ phủ định + Aux (do/does/did/have/has/had/Modal/be) + S + V</code><br/>• <b>Nhóm trạng từ:</b> <i>Never, Seldom, Rarely, Little, Not once, Nowhere, Under no circumstances, On no account</i>.<br/>• <i>Ví dụ:</i> <code>Under no circumstances must staff disclose</code> client credentials.<br/>• <i>Lưu ý:</i> Khi mượn <code>do / does / did</code>, động từ chính bắt buộc trả về <code>V-bare</code>.",
+    "correlativeNegativeInversion": "<b>1. Vừa mới ... thì:</b><br/>• <code>No sooner + had + S + V3/ed + than + S + V2/ed</code><br/>• <code>Hardly / Scarcely / Barely + had + S + V3/ed + when + S + V2/ed</code><br/><b>2. Không những ... mà còn:</b><br/>• <code>Not only + Aux + S + V, but + S + also + V</code><br/>• <i>Ví dụ:</i> <code>Not only did revenue rise</code>, but operating costs also fell.",
+    "onlyAndNotUntilInversion": "<b>Nguyên tắc:</b> Vế điều kiện/thời gian giữ nguyên <code>S + V</code>; <b>chỉ đảo ngữ ở mệnh đề chính</b>.<br/>• <code>Not until + Cụm/Mệnh đề + Aux + S + V</code><br/>• <code>Only after / Only when / Only if + Mệnh đề + Aux + S + V</code><br/>• <code>Only by + V-ing / N + Aux + S + V</code><br/>• <i>Ví dụ:</i> Only by cutting overhead <code>can we stay</code> profitable.",
+    "cleftSentences": "<b>1. It-Cleft (Nhấn mạnh trực tiếp — KHÔNG đảo ngữ):</b><br/>• <code>It is/was + Trọng tâm + that (hoặc who cho người) + S + V</code><br/>• Luôn dùng <code>that</code> cho cụm thời gian/nơi chốn, không dùng <code>when/where</code>.<br/><b>2. Wh-Cleft &amp; All-Cleft:</b><br/>• <code>What + S + V + is/was (số ít) + Trọng tâm</code><br/>• <code>All (that) + S + V + is/was (số ít) + Trọng tâm</code>"
   },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Bẫy nhầm lẫn dạng thức động từ giữa 'GET' chủ động vs. 'HAVE' chủ động ('Get sb to-V' vs. 'Have sb V_bare')",
-      "exampleWrong": "To expedite the compliance review, the internal audit director got the forensic team <u>submit</u> an emergency memorandum by noon.",
-      "exampleRight": "To expedite the compliance review, the internal audit director got the forensic team <u>to submit</u> an emergency memorandum by noon.",
-      "note": "Học viên Việt Nam và thí sinh TOEIC thường coi 'have' và 'get' là hoàn toàn tương đương nên chia động từ giống nhau (*got sb submit* hoặc *had sb to submit*). Quy tắc cốt tử: 'HAVE' chủ động đi với V_bare (have sb do sth), trong khi 'GET' chủ động BẮT BUỘC phải có 'TO' (get sb TO do sth)."
+      "trap": "Đảo ngữ nhầm vào mệnh đề phụ ngay sau <code>Not until / Only after</code> thay vì mệnh đề chính",
+      "exampleWrong": "Not until <u>was the external audit completed</u> the board approved the dividend.",
+      "exampleRight": "Not until the external audit was completed <u>did the board approve</u> the dividend.",
+      "note": "<b>Bẫy 1 — Đảo ngữ nhầm vế trong <code>Not until</code> và <code>Only after / Only when</code>:</b> Nhiều thí sinh thấy từ phủ định đứng đầu liền đảo ngay mệnh đề phụ phía sau nó. Nguyên tắc thép: phần sau <code>Not until / Only after / Only when</code> giữ trật tự thuận <code>S + V</code>, chỉ đảo ngữ ở <b>mệnh đề chính phía sau</b>."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Bẫy Bị động của 'MAKE' (Quên khôi phục 'TO' khi gặp dạng 'be made')",
-      "exampleWrong": "During the intense congressional hearing, the tech executive was made <u>disclose</u> the proprietary algorithm's source code.",
-      "exampleRight": "During the intense congressional hearing, the tech executive was made <u>to disclose</u> the proprietary algorithm's source code.",
-      "note": "Rất nhiều thí sinh học thuộc lòng quy tắc 'make + V_bare' trong thể chủ động, nên khi gặp đề thi ở thể bị động 'was made' vẫn quán tính chọn V_bare (*was made disclose*). Quy tắc bắt buộc: Khi chuyển sang bị động, 'make' phải đi kèm 'to-infinitive' (be made TO disclose)."
+      "trap": "Giữ nguyên trật tự <code>S + V</code> sau trạng từ phủ định hoặc chia đuôi <code>-s/-ed</code> sau <code>do/does/did</code>",
+      "exampleWrong": "Seldom <u>the regional office receives</u> complaints from corporate clients.",
+      "exampleRight": "Seldom <u>does the regional office receive</u> complaints from corporate clients.",
+      "note": "<b>Bẫy 2 — Quên đảo trợ động từ hoặc chia sai động từ chính:</b> Khi đảo ngữ với động từ thường ở Hiện tại đơn hoặc Quá khứ đơn, phải mượn <code>do / does / did</code> đặt trước chủ ngữ và trả động từ chính về <code>V-bare</code> (không thêm <code>-s</code> hay <code>-ed</code>)."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Bẫy Thể Bị động Causative với Tân ngữ Vật ('Have/Get sth done' bị chọn nhầm thành V_bare hoặc V-ing)",
-      "exampleWrong": "Prior to the public offering, the board of directors had the intellectual property valuation <u>certify</u> by a Big Four accounting firm.",
-      "exampleRight": "Prior to the public offering, the board of directors had the intellectual property valuation <u>certified</u> by a Big Four accounting firm.",
-      "note": "Thí sinh nhìn thấy động từ 'had' liền vội vã chọn ngay động từ nguyên mẫu V_bare mà không chú ý đến tân ngữ đứng giữa. Ở đây tân ngữ là danh từ chỉ vật/khái niệm 'the intellectual property valuation' (bản định giá sở hữu trí tuệ) - đối tượng chịu sự tác động, do đó bắt buộc phải dùng quá khứ phân từ V3/P2: have something DONE (certified)."
+      "trap": "Nhầm lẫn cặp liên từ <code>No sooner ... when</code> hoặc <code>Hardly ... than</code>",
+      "exampleWrong": "No sooner had the CFO presented the forecast <u>when</u> investors reacted positively.",
+      "exampleRight": "No sooner had the CFO presented the forecast <u>than</u> investors reacted positively.",
+      "note": "<b>Bẫy 3 — Đánh tráo cặp liên từ thời gian <code>No sooner ... than</code> và <code>Hardly / Scarcely ... when</code>:</b> <code>No sooner</code> là dạng so sánh hơn nên bắt buộc đi với <code>than</code>; bộ ba <code>Hardly / Scarcely / Barely</code> bắt buộc đi với <code>when</code> (hoặc <code>before</code>). Đề TOEIC rất hay trộn hai cặp này."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Bẫy Thể Bị động của 'LET' (Dùng *was let + V_bare* trong văn phong trang trọng thay vì *was allowed/permitted to-V*)",
-      "exampleWrong": "After the multi-factor security credentials were confirmed, the visiting auditor was <u>let</u> inspect the classified server room.",
-      "exampleRight": "After the multi-factor security credentials were confirmed, the visiting auditor was <u>permitted to</u> inspect the classified server room.",
-      "note": "Trong các đề thi học thuật và chuẩn hóa quốc tế (ETS TOEIC, IELTS, SAT), người bản xứ không chấp nhận cấu trúc bị động trực tiếp của 'let' với động từ nguyên mẫu (*was let inspect*). Cấu trúc chuẩn mực duy nhất để diễn đạt việc được cho phép làm gì là 'be allowed / permitted to-V'."
+      "trap": "Dùng <code>where</code> hoặc <code>when</code> trong câu chẻ <code>It is/was ... that</code>",
+      "exampleWrong": "It was at the Singapore branch <u>where</u> the regional summit took place.",
+      "exampleRight": "It was at the Singapore branch <u>that</u> the regional summit took place.",
+      "note": "<b>Bẫy 4 — Dùng <code>where / when / which</code> thay cho <code>that</code> trong Câu chẻ <code>It-cleft</code>:</b> Thí sinh hay bị phản xạ mệnh đề quan hệ thấy địa điểm chọn <code>where</code>, thấy thời gian chọn <code>when</code>. Trong câu chẻ chuẩn TOEIC, thành phần nhấn mạnh là cụm trạng từ thời gian, địa điểm hay phương thức đều nối bằng <code>that</code>."
     }
   ],
   "exercises": [
@@ -40,334 +58,479 @@
       "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
-      "prompt": "To guarantee regulatory compliance before the fiscal year-end, the chief financial officer had the external auditor <u>_______</u> the off-balance-sheet transactions.",
+      "prompt": "Seldom <u>_______</u> such strong quarterly growth across all regional divisions.",
       "options": [
-        "examine",
-        "to examine",
-        "examined",
-        "examining"
+        "have we achieved",
+        "we have achieved",
+        "did we achieved",
+        "we achieved"
       ],
-      "correctAnswer": "examine",
+      "correctAnswer": "have we achieved",
       "explanation": {
-        "translation": "Để đảm bảo tuân thủ các quy định trước khi kết thúc năm tài chính, giám đốc tài chính đã yêu cầu kiểm toán viên độc lập kiểm tra các giao dịch ngoài bảng cân đối kế toán.",
-        "keySignal": "Cấu trúc cầu khiến chủ động với động từ <mark>had</mark> và tân ngữ chỉ người <mark>the external auditor</mark> (người trực tiếp thực hiện hành động kiểm tra).",
-        "rule": "Quy tắc Causative Verb với 'HAVE' ở thể chủ động: S + have + Person + BARE INFINITIVE (V_bare). Cấu trúc diễn đạt việc ủy thác, phân công chuyên môn.",
-        "whyCorrect": "<span style=\"color: #22c55e; font-weight: bold;\">'examine'</span> là động từ nguyên mẫu không to (bare infinitive), phù hợp tuyệt đối với công thức [had + Person + V_bare].",
+        "translation": "Hiếm khi chúng ta đạt được mức tăng trưởng theo quý mạnh mẽ như vậy trên tất cả các chi nhánh khu vực.",
+        "keySignal": "Trạng từ mang nghĩa phủ định <mark>Seldom</mark> đứng đầu câu.",
+        "rule": "Đảo ngữ với trạng từ tần suất phủ định: <code>Seldom + Trợ động từ (have/has/do/does/did) + S + V</code>.",
+        "whyCorrect": "<b>have we achieved</b> đảo đúng trợ động từ <code>have</code> lên trước chủ ngữ <code>we</code>, giữ phân từ <code>achieved</code> phía sau theo thì Hiện tại hoàn thành.",
         "distractorBreakdown": {
-          "to examine": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: 'Have' ở thể chủ động không đi với to-infinitive (*had sb to examine* là sai; đây là công thức của 'get sb to do sth').",
-          "examined": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể: 'examined' (V3/ed) chỉ dùng trong thể bị động khi tân ngữ là vật chịu tác động (have sth done). Ở đây tân ngữ là kiểm toán viên thực hiện hành động chủ động.",
-          "examining": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> dạng: 'Have' trong ngữ pháp chuẩn hóa ETS/IELTS không kết hợp với V-ing để diễn tả hành vi cầu khiến hoặc ủy thác công việc."
+          "we have achieved": "Thiếu đảo ngữ: Sau trạng từ phủ định <code>Seldom</code> đứng đầu câu bắt buộc phải đưa trợ động từ <code>have</code> lên trước chủ ngữ <code>we</code>.",
+          "did we achieved": "Sai dạng động từ: Sau trợ động từ <code>did</code> chỉ dùng động từ nguyên mẫu <code>achieve</code>, không dùng V-ed <code>achieved</code>.",
+          "we achieved": "Thiếu đảo ngữ: Không đưa trợ động từ <code>did</code> lên trước chủ ngữ <code>we</code> sau <code>Seldom</code>."
         }
       }
     },
     {
       "id": "ex_02",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "After hours of complex negotiations, the chief information security officer finally got the third-party cloud vendor <u>_______</u> the critical encryption protocols.",
+      "difficulty": 1,
+      "prompt": "Never <u>_______</u> proprietary client records on unencrypted personal devices.",
       "options": [
-        "to upgrade",
-        "upgrade",
-        "upgraded",
-        "upgrading"
+        "should staff store",
+        "staff should store",
+        "should store staff",
+        "do staff storing"
       ],
-      "correctAnswer": "to upgrade",
+      "correctAnswer": "should staff store",
       "explanation": {
-        "translation": "Sau nhiều giờ đàm phán phức tạp, giám đốc an ninh thông tin cuối cùng đã thuyết phục được nhà cung cấp dịch vụ đám mây bên thứ ba nâng cấp các giao thức mã hóa quan trọng.",
-        "keySignal": "Động từ <mark>got</mark> kết hợp với tân ngữ chỉ đối tượng tác động <mark>the third-party cloud vendor</mark> và sắc thái thuyết phục/vận động kiên trì.",
-        "rule": "Quy tắc Causative Verb với 'GET' ở thể chủ động: S + get + Person + TO-INFINITIVE (to-V). Khác với make, have, let, động từ 'get' ở thể chủ động BẮT BUỘC phải dùng to-infinitive.",
-        "whyCorrect": "<span style=\"color: #22c55e; font-weight: bold;\">'to upgrade'</span> tuân thủ chính xác công thức chủ động duy nhất của 'get' [got + Person + to-V].",
+        "translation": "Nhân viên tuyệt đối không bao giờ được lưu trữ hồ sơ khách hàng độc quyền trên các thiết bị cá nhân chưa mã hóa.",
+        "keySignal": "Trạng từ phủ định <mark>Never</mark> đứng ở đầu câu mệnh lệnh/quy định công sở.",
+        "rule": "Đảo ngữ với động từ khuyết thiếu: <code>Never + Modal (should/must/may) + S + V-bare</code>.",
+        "whyCorrect": "<b>should staff store</b> tuân thủ chuẩn công thức đảo ngữ <code>Never + should + S (staff) + V-bare (store)</code>.",
         "distractorBreakdown": {
-          "upgrade": "Bẫy kinh điển: Thí sinh quen dùng V_bare với have/make/let nên chọn nhầm 'upgrade'. Với 'get', V_bare là lỗi ngữ pháp tuyệt đối.",
-          "upgraded": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể: Nhà cung cấp đám mây là chủ thể trực tiếp thực hiện nâng cấp, không phải đối tượng bị nâng cấp.",
-          "upgrading": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> văn phong: Cấu trúc 'get sb V-ing' chỉ mang tính khẩu ngữ diễn đạt việc làm ai đó bắt đầu hành động một cách vội vã, không chuẩn mực trong văn phong quản trị công nghệ chuyên nghiệp."
+          "staff should store": "Thiếu đảo ngữ: <code>Never</code> đứng đầu câu đòi hỏi đưa động từ khuyết thiếu <code>should</code> lên trước chủ ngữ <code>staff</code>.",
+          "should store staff": "Sai trật tự từ: Trong đảo ngữ, chỉ đưa trợ động từ/modal lên trước chủ ngữ, động từ chính <code>store</code> phải đứng sau chủ ngữ <code>staff</code>.",
+          "do staff storing": "Sai dạng động từ: Sau trợ động từ <code>do</code> phải dùng nguyên mẫu <code>store</code>, không dùng V-ing <code>storing</code>."
         }
       }
     },
     {
       "id": "ex_03",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "Before submitting the breakthrough oncology drug candidate for FDA evaluation, the pharmaceutical firm had all clinical trial data <u>_______</u> by an independent bioethics committee.",
+      "difficulty": 1,
+      "prompt": "It was the senior operations analyst <u>_______</u> identified the recurring billing discrepancy.",
       "options": [
-        "verified",
-        "verify",
-        "to verify",
-        "verifying"
+        "that",
+        "what",
+        "which",
+        "whom"
       ],
-      "correctAnswer": "verified",
+      "correctAnswer": "that",
       "explanation": {
-        "translation": "Trước khi đệ trình ứng viên thuốc ung thư đột phá để FDA đánh giá, công ty dược phẩm đã yêu cầu toàn bộ dữ liệu thử nghiệm lâm sàng phải được thẩm định bởi một hội đồng đạo đức sinh học độc lập.",
-        "keySignal": "Tân ngữ đứng sau động từ <mark>had</mark> là <mark>all clinical trial data</mark> (danh từ chỉ vật/dữ liệu tiếp nhận hành vi thẩm định).",
-        "rule": "Quy tắc Passive Causative: S + HAVE / GET + Something + PAST PARTICIPLE (V3/P2). Diễn tả việc một sự vật/tài liệu được hoàn tất hoặc kiểm định bởi bên thứ ba.",
-        "whyCorrect": "<span style=\"color: #22c55e; font-weight: bold;\">'verified'</span> là quá khứ phân từ (Past Participle), hoàn thiện cấu trúc bị động [had + all clinical trial data + verified].",
+        "translation": "Chính chuyên viên phân tích vận hành cấp cao là người đã phát hiện ra sự sai lệch hóa đơn lặp đi lặp lại.",
+        "keySignal": "Cấu trúc câu chẻ <mark>It was + [Người] + ___ + V</mark> nhấn mạnh chủ thể hành động.",
+        "rule": "Câu chẻ nhấn mạnh chủ ngữ: <code>It is/was + S (Người/Vật) + that (hoặc who cho người) + V</code>.",
+        "whyCorrect": "<b>that</b> hoàn thiện chính xác cấu trúc câu chẻ <code>It was ... that</code> để nhấn mạnh chủ ngữ chỉ người đóng vai trò thực hiện hành động <code>identified</code>.",
         "distractorBreakdown": {
-          "verify": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể: 'verify' là động từ nguyên mẫu chỉ dùng khi tân ngữ là chủ thể thực hiện hành động. Bản thân dữ liệu thử nghiệm không thể tự kiểm chứng.",
-          "to verify": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Cấu trúc bị động của 'have' không bao giờ sử dụng to-infinitive.",
-          "verifying": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể và chức năng: 'verifying' mang nghĩa chủ động, không phản ánh được tính chất bị động của dữ liệu được ủy ban thẩm định."
+          "what": "Sai chức năng: <code>What</code> không đứng sau danh từ chỉ người <code>the senior operations analyst</code> để làm từ nối trong câu chẻ <code>It-cleft</code>.",
+          "which": "Sai đối tượng: <code>Which</code> không dùng thay thế cho danh từ chỉ người (<code>analyst</code>) và không phải liên từ chuẩn của câu chẻ.",
+          "whom": "Sai vai trò ngữ pháp: Chỗ trống làm chủ ngữ cho động từ <code>identified</code>, trong khi <code>whom</code> chỉ dùng làm tân ngữ."
         }
       }
     },
     {
       "id": "ex_04",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "Following the exhaustive antitrust inquiry, the telecommunications conglomerate was made <u>_______</u> its monopolized regional fiber-optic network.",
+      "difficulty": 1,
+      "prompt": "No sooner had the board ratified the acquisition <u>_______</u> the integration task force began operations.",
       "options": [
-        "to divest",
-        "divest",
-        "divesting",
-        "divested"
+        "than",
+        "when",
+        "that",
+        "then"
       ],
-      "correctAnswer": "to divest",
+      "correctAnswer": "than",
       "explanation": {
-        "translation": "Sau cuộc điều tra chống độc quyền toàn diện, tập đoàn viễn thông đã bị buộc phải thoái vốn khỏi mạng lưới cáp quang khu vực đang bị độc quyền của mình.",
-        "keySignal": "Cấu trúc bị động của động từ <mark>make</mark>: <mark>was made</mark> (bị ép buộc/buộc phải làm gì).",
-        "rule": "Quy tắc Bị động của 'MAKE': Khi chuyển sang thể bị động, động từ 'make' BẮT BUỘC phải đi với to-infinitive: S + be made + TO-INFINITIVE. (Chủ động dùng V_bare, nhưng bị động bắt buộc có TO).",
-        "whyCorrect": "<span style=\"color: #22c55e; font-weight: bold;\">'to divest'</span> khôi phục giới từ 'to' theo đúng nguyên tắc bị động của động từ cầu khiến 'make'.",
+        "translation": "Ngay khi hội đồng quản trị phê chuẩn thương vụ mua lại thì nhóm đặc nhiệm sáp nhập đã bắt đầu triển khai hoạt động.",
+        "keySignal": "Cấu trúc đảo ngữ ở vế đầu bắt đầu bằng <mark>No sooner had + S + V3/ed</mark>.",
+        "rule": "Cặp cấu trúc đảo ngữ tức thời cố định: <code>No sooner + had + S + V3/ed + than + S + V2/ed</code>.",
+        "whyCorrect": "<b>than</b> là liên từ bắt buộc đi cặp với <code>No sooner</code> để nối hai hành động xảy ra nối tiếp tức thì.",
         "distractorBreakdown": {
-          "divest": "Bẫy thí sinh 90%: Quen thuộc với cấu trúc chủ động 'make sb do sth' nên vội vã chọn V_bare 'divest'. Ở thể bị động 'was made', dùng V_bare là sai ngữ pháp.",
-          "divesting": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> dạng: 'Be made' không kết hợp với V-ing để chỉ hành động bị cưỡng chế thực thi.",
-          "divested": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cú pháp: 'was made divested' tạo thành cấu trúc bị động kép phi lý và sai ngữ pháp."
+          "when": "Nhầm cặp liên từ: <code>when</code> đi với <code>Hardly / Scarcely / Barely</code>, không đi với <code>No sooner</code>.",
+          "that": "Sai liên từ: <code>No sooner</code> là cấu trúc so sánh hơn nên bắt buộc đi với <code>than</code>, không dùng <code>that</code>.",
+          "then": "Bẫy chính tả/từ loại: <code>then</code> là trạng từ (\"sau đó\"), không phải liên từ so sánh <code>than</code> đi cặp với <code>No sooner</code>."
         }
       }
     },
     {
       "id": "ex_05",
       "type": "choice",
-      "difficulty": 3,
-      "prompt": "Due to an unpatched zero-day vulnerability in the legacy payment gateway, the investment bank had its central transaction records <u>_______</u> during the coordinated cyberattack.",
+      "difficulty": 1,
+      "prompt": "What our regional sales offices urgently require <u>_______</u> a unified customer relationship platform.",
       "options": [
-        "compromised",
-        "compromise",
-        "to compromise",
-        "compromising"
+        "is",
+        "are",
+        "were",
+        "being"
       ],
-      "correctAnswer": "compromised",
+      "correctAnswer": "is",
       "explanation": {
-        "translation": "Do một lỗ hổng zero-day chưa được vá trong cổng thanh toán cũ, ngân hàng đầu tư đã bị xâm nhập các hồ sơ giao dịch trung tâm trong cuộc tấn công mạng có phối hợp.",
-        "keySignal": "Ngữ cảnh tai nạn/sự cố an ninh mạng bất lợi: <mark>had its central transaction records</mark> (bị xâm nhập/tổn thất dữ liệu).",
-        "rule": "Quy tắc Adversative / Accidental Passive Causative: Cấu trúc [S + have + Something + V3/P2] còn được dùng để diễn tả việc chủ thể gặp phải tai nạn, rủi ro hoặc tổn thất do bên thứ ba gây ra ngoài ý muốn.",
-        "whyCorrect": "<span style=\"color: #22c55e; font-weight: bold;\">'compromised'</span> (bị xâm nhập, bị tổn hại) là dạng quá khứ phân từ V3/ed biểu thị tình trạng dữ liệu hồ sơ giao dịch bị tin tặc tấn công thành công.",
+        "translation": "Điều mà các văn phòng kinh doanh khu vực của chúng ta đang khẩn cấp cần đến là một nền tảng quản trị quan hệ khách hàng thống nhất.",
+        "keySignal": "Câu chẻ Wh-cleft mở đầu bằng <mark>What our regional sales offices urgently require</mark> làm chủ ngữ và bổ ngữ số ít <mark>a unified ... platform</mark>.",
+        "rule": "Câu chẻ Wh-cleft: <code>[What + S + V] + is/was (luôn số ít) + Trọng tâm</code>.",
+        "whyCorrect": "<b>is</b> là động từ nối số ít khớp với chủ ngữ mệnh đề <code>What ... require</code> ở thì Hiện tại đơn và danh từ số ít <code>a unified customer relationship platform</code>.",
         "distractorBreakdown": {
-          "compromise": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể: 'compromise' là động từ nguyên mẫu, không thể đi với tân ngữ vật chịu thiệt hại.",
-          "to compromise": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Passive causative của 'have' không dùng to-infinitive.",
-          "compromising": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ nghĩa: 'compromising' là hiện tại phân từ mang nghĩa chủ động hoặc tính từ chỉ tính chất gây tổn hại/thỏa hiệp, không thể hiện hành vi dữ liệu bị xâm nhập."
+          "are": "Bẫy hòa hợp chủ-vị: Danh từ <code>offices</code> nằm bên trong mệnh đề phụ <code>What ... require</code>; chủ ngữ chính của câu là cả mệnh đề danh từ nên động từ chính phải chia số ít.",
+          "were": "Sai thì và số ít/nhiều: Động từ trong mệnh đề phụ là hiện tại <code>urgently require</code> và bổ ngữ phía sau là số ít <code>a unified platform</code>, không dùng <code>were</code>.",
+          "being": "Thiếu động từ chính chia thì: Câu sẽ trở thành mảnh câu không có động từ chính hoàn chỉnh nếu dùng <code>being</code>."
         }
       }
     },
     {
       "id": "ex_06",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "To minimize [A] operational disruption during the migration, the infrastructure lead got the database engineers conduct [B] comprehensive stress tests [C] across all production servers [D].",
+      "prompt": "Not only <u>_______</u> the production quota ahead of schedule, but the plant also reduced material waste by 12 percent.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "did the team exceed",
+        "the team exceeded",
+        "did the team exceeded",
+        "exceeded the team"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "did the team exceed",
       "explanation": {
-        "translation": "Để giảm thiểu sự gián đoạn vận hành trong quá trình chuyển đổi, trưởng nhóm cơ sở hạ tầng đã thuyết phục các kỹ sư cơ sở dữ liệu thực hiện các bài kiểm tra áp lực toàn diện trên tất cả các máy chủ sản xuất.",
-        "keySignal": "Động từ <mark>got</mark> kết hợp với tân ngữ chỉ người <mark>the database engineers</mark> ở mệnh đề chính.",
-        "rule": "Quy tắc 'GET' chủ động: Động từ cầu khiến 'get' ở thể chủ động bắt buộc phải dùng to-infinitive: [get + Person + TO-INFINITIVE]. Đề bài dùng bare infinitive 'conduct' là sai quy tắc.",
-        "whyCorrect": "Vị trí [B] sai nghiêm trọng về cú pháp động từ cầu khiến. Cần sửa [B] 'conduct' thành 'to conduct' (got the database engineers to conduct).",
+        "translation": "Đội ngũ không chỉ vượt định mức sản lượng trước thời hạn mà nhà máy còn giảm được 12% lượng phế liệu vật tư.",
+        "keySignal": "Liên từ phủ định <mark>Not only</mark> đứng đầu câu và động từ vế sau <mark>reduced</mark> chia Quá khứ đơn.",
+        "rule": "Đảo ngữ với <code>Not only ... but also</code>: <code>Not only + Aux + S + V, but + S + also + V</code>.",
+        "whyCorrect": "<b>did the team exceed</b> đảo đúng trợ động từ quá khứ <code>did</code> lên trước <code>the team</code> và giữ nguyên mẫu <code>exceed</code>, đồng bộ thì quá khứ với <code>reduced</code>.",
         "distractorBreakdown": {
-          "A (minimize)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: To-infinitive đứng đầu câu chỉ mục đích hành động (để giảm thiểu rủi ro vận hành).",
-          "C (comprehensive stress tests)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ làm tân ngữ trực tiếp cho động từ 'conduct'.",
-          "D (across all production servers)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ phạm vi trên toàn bộ các máy chủ môi trường thật."
+          "the team exceeded": "Thiếu đảo ngữ: <code>Not only</code> đứng đầu câu bắt buộc phải đảo trợ động từ lên trước chủ ngữ.",
+          "did the team exceeded": "Sai dạng động từ: Đã mượn trợ động từ <code>did</code> thì động từ chính phải trả về nguyên mẫu <code>exceed</code>, không giữ đuôi <code>-ed</code>.",
+          "exceeded the team": "Sai cơ chế đảo ngữ: Ngoại động từ thường <code>exceed</code> không tự đảo lên trước chủ ngữ, mà phải mượn trợ động từ <code>did</code>."
         }
       }
     },
     {
       "id": "ex_07",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "During the congressional hearing [A] on market manipulation, the hedge fund executive was made testify [B] under oath regarding [C] the algorithmic trading anomalies [D].",
+      "prompt": "Hardly had the finance director stepped into the conference room <u>_______</u> the teleconference with Tokyo commenced.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "when",
+        "than",
+        "then",
+        "while"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "when",
       "explanation": {
-        "translation": "Trong phiên điều trần của quốc hội về thao túng thị trường, giám đốc điều hành quỹ phòng hộ đã bị buộc phải làm chứng hữu thệ liên quan đến những bất thường trong giao dịch thuật toán.",
-        "keySignal": "Cấu trúc bị động <mark>was made</mark> đứng trước động từ <mark>testify</mark>.",
-        "rule": "Quy tắc Bị động của 'MAKE': Khi động từ 'make' ở thể bị động, động từ theo sau BẮT BUỘC phải ở dạng to-infinitive: S + be made + TO-V. Tuyệt đối không dùng bare infinitive sau 'be made'.",
-        "whyCorrect": "Vị trí [B] sai vì thiếu 'to'. Cần sửa [B] 'was made testify' thành 'was made to testify'.",
+        "translation": "Giám đốc tài chính vừa mới bước vào phòng họp thì cuộc họp trực tuyến với văn phòng Tokyo đã bắt đầu.",
+        "keySignal": "Cấu trúc mở đầu bằng <mark>Hardly had + S + V3/ed</mark>.",
+        "rule": "Cặp cấu trúc đảo ngữ tức thời: <code>Hardly / Scarcely / Barely + had + S + V3/ed + when + S + V2/ed</code>.",
+        "whyCorrect": "<b>when</b> là liên từ chuẩn bắt buộc đi cặp với <code>Hardly</code> để nối với mệnh đề Quá khứ đơn <code>the teleconference ... commenced</code>.",
         "distractorBreakdown": {
-          "A (During the congressional hearing)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ thời gian và bối cảnh sự kiện pháp lý.",
-          "C (regarding)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ trang trọng đồng nghĩa với 'concerning' hoặc 'about'.",
-          "D (algorithmic trading anomalies)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ chỉ các hiện tượng bất thường trong giao dịch thuật toán."
+          "than": "Nhầm cặp liên từ: <code>than</code> chỉ đi với <code>No sooner</code>, không đi với <code>Hardly</code>.",
+          "then": "Sai từ loại: <code>then</code> là trạng từ chỉ trình tự, không có chức năng liên từ nối hai mệnh đề trong cấu trúc <code>Hardly ... when</code>.",
+          "while": "Sai sắc thái và công thức: <code>while</code> diễn tả hai hành động song song kéo dài, không phải cặp cấu trúc cố định với <code>Hardly had</code>."
         }
       }
     },
     {
       "id": "ex_08",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "After the multi-factor biometric authentication [A] was successfully validated [B], the visiting researcher was let inspect [C] the high-containment biosafety laboratory [D].",
+      "prompt": "Under no circumstances <u>_______</u> confidential merger documents with external consultants without a signed NDA.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "may employees share",
+        "employees may share",
+        "may share employees",
+        "do employees shared"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "may employees share",
       "explanation": {
-        "translation": "Sau khi xác thực sinh trắc học đa yếu tố được xác nhận thành công, nghiên cứu viên thỉnh giảng đã được phép kiểm tra phòng thí nghiệm an toàn sinh học cấp độ bảo vệ cao.",
-        "keySignal": "Cụm động từ bị động <mark>*was let inspect*</mark> ở vị trí [C].",
-        "rule": "Quy tắc Bị động của 'LET': 'Let' không được dùng trong thể bị động thông thường trong tiếng Anh chuẩn mực khảo thí (*was let inspect* là hoàn toàn sai). Bắt buộc phải thay bằng: [be allowed / permitted + TO-INFINITIVE].",
-        "whyCorrect": "Vị trí [C] sai quy tắc bị động của 'let'. Cần sửa [C] 'was let inspect' thành 'was permitted to inspect' hoặc 'was allowed to inspect'.",
+        "translation": "Trong bất kỳ hoàn cảnh nào, nhân viên cũng không được phép chia sẻ tài liệu sáp nhập mật với cố vấn bên ngoài khi chưa có thỏa thuận bảo mật đã ký.",
+        "keySignal": "Cụm giới từ phủ định tuyệt đối <mark>Under no circumstances</mark> đứng đầu câu.",
+        "rule": "Đảo ngữ với cụm phủ định: <code>Under no circumstances + Modal (may/must/should) + S + V-bare</code>.",
+        "whyCorrect": "<b>may employees share</b> áp dụng đúng đảo ngữ <code>Modal (may) + S (employees) + V-bare (share)</code> sau <code>Under no circumstances</code>.",
         "distractorBreakdown": {
-          "A (multi-factor biometric authentication)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ kỹ thuật an ninh làm chủ ngữ của mệnh đề phụ.",
-          "B (was successfully validated)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ bị động ở thì quá khứ đơn kết hợp trạng từ 'successfully'.",
-          "D (high-containment biosafety laboratory)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ khoa học làm tân ngữ trực tiếp của động từ 'inspect'."
+          "employees may share": "Thiếu đảo ngữ: Cụm giới từ phủ định <code>Under no circumstances</code> đứng đầu câu bắt buộc phải đảo <code>may</code> lên trước <code>employees</code>.",
+          "may share employees": "Sai trật tự từ: Động từ chính <code>share</code> phải đứng sau chủ ngữ <code>employees</code>, không đứng liền sau <code>may</code>.",
+          "do employees shared": "Sai dạng động từ: Sau <code>do</code> không được dùng V-ed <code>shared</code>, hơn nữa sắc thái cấm đoán trang trọng cần động từ khuyết thiếu <code>may</code>."
         }
       }
     },
     {
       "id": "ex_09",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "In order to streamline [A] the annual supply chain renegotiations, the procurement director had each international supplier to submit [B] an itemized cost projection [C] prior to the formal symposium [D].",
+      "prompt": "Little <u>_______</u> that the supplier's bankruptcy would stall assembly lines for three consecutive weeks.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "did management anticipate",
+        "management anticipated",
+        "had anticipated management",
+        "did management anticipated"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "did management anticipate",
       "explanation": {
-        "translation": "Nhằm tinh giản quá trình tái đàm phán chuỗi cung ứng hàng năm, giám đốc mua sắm đã yêu cầu từng nhà cung cấp quốc tế nộp một bản dự phóng chi phí chi tiết trước hội nghị chuyên đề chính thức.",
-        "keySignal": "Động từ <mark>had</mark> đi kèm tân ngữ chỉ người/đối tác <mark>each international supplier</mark> và động từ ở vị trí [B].",
-        "rule": "Quy tắc Causative với 'HAVE' chủ động: Công thức chuẩn xác là [S + have + Person + BARE INFINITIVE]. Việc dùng to-infinitive 'to submit' sau 'have' là lỗi sai kinh điển do nhầm lẫn với cấu trúc của động từ 'get'.",
-        "whyCorrect": "Vị trí [B] sai vì thừa 'to'. Cần sửa [B] 'to submit' thành 'submit' (had each international supplier submit).",
+        "translation": "Ban lãnh đạo hầu như không ngờ tới việc nhà cung cấp phá sản lại làm đình trệ dây chuyền lắp ráp suốt ba tuần liên tiếp.",
+        "keySignal": "Trạng từ mang nghĩa phủ định <mark>Little</mark> (hầu như không) đứng đầu câu trước mệnh đề <mark>that ... would stall</mark>.",
+        "rule": "Đảo ngữ phủ định với <code>Little</code>: <code>Little + did + S + V-bare (know / realize / anticipate / expect) + that ...</code>.",
+        "whyCorrect": "<b>did management anticipate</b> đảo chuẩn trợ động từ <code>did</code> trước chủ ngữ <code>management</code>, giữ nguyên mẫu <code>anticipate</code> và phù hợp với <code>would stall</code>.",
         "distractorBreakdown": {
-          "A (streamline)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ nguyên mẫu đứng sau cụm liên từ chỉ mục đích 'In order to'.",
-          "C (itemized cost projection)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ làm tân ngữ trực tiếp mang nghĩa bản dự phóng chi phí chi tiết từng khoản mục.",
-          "D (prior to the formal symposium)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ thời điểm tương đương với 'before'."
+          "management anticipated": "Thiếu đảo ngữ: <code>Little</code> mang nghĩa phủ định (\"hầu như không\") đứng đầu câu nên bắt buộc phải đảo trợ động từ.",
+          "had anticipated management": "Sai trật tự đảo ngữ: Trợ động từ <code>had</code> đảo lên trước chủ ngữ <code>management</code>, nhưng phân từ <code>anticipated</code> phải đứng sau chủ ngữ, không đứng trước.",
+          "did management anticipated": "Sai dạng động từ: Sau trợ động từ <code>did</code> phải dùng nguyên mẫu <code>anticipate</code>, không chia quá khứ <code>anticipated</code>."
         }
       }
     },
     {
       "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "To comply with [A] strict statutory filing deadlines, the enterprise had its restated financial statements finalize [B] by a team of certified [C] forensic accountants [D].",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "It was during the third-quarter executive summit <u>_______</u> the revised sustainability targets were formally adopted.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "that",
+        "when",
+        "which",
+        "where"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "that",
       "explanation": {
-        "translation": "Để tuân thủ các thời hạn nộp hồ sơ theo luật định nghiêm ngặt, doanh nghiệp đã yêu cầu các báo cáo tài chính điều chỉnh của mình phải được hoàn thiện bởi một đội ngũ kế toán viên pháp y được chứng nhận.",
-        "keySignal": "Tân ngữ đứng sau <mark>had</mark> là <mark>its restated financial statements</mark> (báo cáo tài chính - danh từ chỉ vật chịu tác động) đi kèm tác nhân <mark>by a team...</mark>.",
-        "rule": "Quy tắc Passive Causative: Khi tân ngữ sau 'have' là danh từ chỉ sự vật/tài liệu chịu sự tác động, động từ bắt buộc phải chia ở dạng Quá khứ phân từ: [have + Something + PAST PARTICIPLE (V3/ed)]. Đề bài dùng V_bare 'finalize' là sai thể.",
-        "whyCorrect": "Vị trí [B] sai thể ngữ pháp. Cần sửa [B] 'finalize' thành 'finalized' (had its restated financial statements finalized).",
+        "translation": "Chính trong hội nghị thượng đỉnh điều hành quý ba là lúc các mục tiêu phát triển bền vững sửa đổi được chính thức thông qua.",
+        "keySignal": "Câu chẻ nhấn mạnh cụm giới từ thời gian <mark>It was during the third-quarter executive summit</mark>.",
+        "rule": "Câu chẻ nhấn mạnh trạng ngữ thời gian: <code>It is/was + Cụm trạng ngữ thời gian + that + S + V</code> (không dùng <code>when</code>).",
+        "whyCorrect": "<b>that</b> là liên từ chuẩn duy nhất dùng để nối mệnh đề nền sau thành phần trạng ngữ được nhấn mạnh trong câu chẻ <code>It was ... that</code>.",
         "distractorBreakdown": {
-          "A (comply with)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm động từ cố định mang nghĩa tuân thủ quy định/thời hạn.",
-          "C (certified)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Quá khứ phân từ làm tính từ bổ nghĩa cho danh từ chỉ chuyên gia 'forensic accountants' (được cấp chứng chỉ hành nghề).",
-          "D (forensic accountants)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ chỉ các kế toán viên pháp y đóng vai trò tác nhân sau giới từ 'by'."
+          "when": "Bẫy TOEIC kinh điển: Tuy thành phần đứng trước là cụm thời gian <code>during the third-quarter executive summit</code>, cấu trúc câu chẻ <code>It was ... that</code> không dùng <code>when</code>.",
+          "which": "Sai cấu trúc: <code>which</code> không dùng làm liên từ trong câu chẻ nhấn mạnh cụm giới từ thời gian.",
+          "where": "Sai nghĩa và cấu trúc: Không dùng <code>where</code> cho cụm từ chỉ thời gian <code>summit</code> trong câu chẻ."
         }
       }
     },
     {
       "id": "ex_11",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The civil aviation authority made the international carrier <u>_______</u> (ground / to ground / grounded / grounding) all older aircraft models pending an exhaustive safety inspection.",
-      "options": [],
-      "correctAnswer": "ground",
+      "prompt": "Only by automating routine invoice verification <u>_______</u> significantly shorten the monthly closing cycle.",
+      "options": [
+        "can the accounting team",
+        "the accounting team can",
+        "is the accounting team",
+        "the accounting team will"
+      ],
+      "correctAnswer": "can the accounting team",
       "explanation": {
-        "translation": "Cơ quan hàng không dân dụng đã buộc hãng hàng không quốc tế phải cho ngừng bay tất cả các dòng máy bay cũ hơn trong khi chờ một cuộc kiểm tra an toàn toàn diện.",
-        "keySignal": "Động từ <mark>made</mark> biểu thị mệnh lệnh cưỡng chế tuyệt đối từ cơ quan quản lý nhà nước đối với đối tượng <mark>the international carrier</mark>.",
-        "rule": "Quy tắc Causative Verb với 'MAKE': S + make + Person/Entity + BARE INFINITIVE (V_bare). Tuyệt đối không dùng to-V, V3 hay V-ing.",
-        "whyCorrect": "<span style=\"color: #22c55e; font-weight: bold;\">'ground'</span> là động từ nguyên mẫu không to (bare infinitive) mang nghĩa chuyên ngành hàng không là cấm bay/ngừng khai thác tàu bay, phù hợp chuẩn xác với công thức [made + Entity + V_bare].",
+        "translation": "Chỉ bằng cách tự động hóa khâu đối chiếu hóa đơn định kỳ thì đội ngũ kế toán mới có thể rút ngắn đáng kể chu kỳ khóa sổ hàng tháng.",
+        "keySignal": "Cụm giới hạn <mark>Only by automating routine invoice verification</mark> đứng đầu câu và động từ nguyên mẫu <mark>shorten</mark> ở phía sau.",
+        "rule": "Đảo ngữ với <code>Only by</code>: <code>Only by + V-ing/N + Modal/Aux + S + V-bare</code>.",
+        "whyCorrect": "<b>can the accounting team</b> đảo đúng động từ khuyết thiếu <code>can</code> lên trước chủ ngữ <code>the accounting team</code>, đi khớp với trạng từ và động từ nguyên mẫu <code>significantly shorten</code>.",
         "distractorBreakdown": {
-          "to ground": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: 'Make' ở thể chủ động không bao giờ đi với to-infinitive. Chỉ dùng 'to ground' khi ở thể bị động (was made to ground).",
-          "grounded": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể: Hãng hàng không là chủ thể thi hành mệnh lệnh ngừng bay các phi cơ, do đó câu mang nghĩa chủ động.",
-          "grounding": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> dạng: 'Make' không kết hợp với hiện tại phân từ/danh động từ trong cấu trúc cầu khiến bắt buộc."
+          "the accounting team can": "Thiếu đảo ngữ: Sau cụm <code>Only by + V-ing</code> đứng đầu câu, mệnh đề chính bắt buộc phải đảo <code>can</code> lên trước <code>the accounting team</code>.",
+          "is the accounting team": "Sai trợ động từ: Động từ chính phía sau là nguyên mẫu <code>shorten</code>, không thể kết hợp với động từ to be <code>is</code>.",
+          "the accounting team will": "Thiếu đảo ngữ: Không đưa trợ động từ <code>will</code> lên trước chủ ngữ <code>the accounting team</code>."
         }
       }
     },
     {
       "id": "ex_12",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The institutional review board will not let the lead investigator <u>_______</u> (publish / to publish / published / publishing) the preliminary clinical trial outcomes until peer review is complete.",
-      "options": [],
-      "correctAnswer": "publish",
+      "prompt": "Not until the independent safety inspector signed the certificate <u>_______</u> the warehouse reopen for distribution.",
+      "options": [
+        "did",
+        "was",
+        "had",
+        "does"
+      ],
+      "correctAnswer": "did",
       "explanation": {
-        "translation": "Hội đồng đánh giá độc lập sẽ không cho phép nghiên cứu viên trưởng công bố các kết quả thử nghiệm lâm sàng sơ bộ cho đến khi quá trình bình duyệt chuyên gia hoàn tất.",
-        "keySignal": "Động từ <mark>let</mark> thể hiện sự cho phép/bật đèn xanh kết hợp với tân ngữ chỉ người <mark>the lead investigator</mark>.",
-        "rule": "Quy tắc Causative Verb với 'LET': S + let + Person + BARE INFINITIVE (V_bare). Động từ 'let' không đi với 'to', không đi với V3/ed hay V-ing trong cấu trúc cấp quyền.",
-        "whyCorrect": "<span style=\"color: #22c55e; font-weight: bold;\">'publish'</span> là động từ nguyên mẫu không to, đáp ứng chính xác công thức [let + Person + V_bare].",
+        "translation": "Mãi cho đến khi thanh tra an toàn độc lập ký giấy chứng nhận thì nhà kho mới mở cửa hoạt động phân phối trở lại.",
+        "keySignal": "Cụm <mark>Not until + Mệnh đề quá khứ (signed)</mark> đứng đầu câu và động từ nguyên mẫu <mark>reopen</mark> sau chủ ngữ <mark>the warehouse</mark>.",
+        "rule": "Đảo ngữ trễ ở vế chính: <code>Not until + S1 + V1 + did + S2 + V2-bare</code>.",
+        "whyCorrect": "<b>did</b> là trợ động từ quá khứ đơn phù hợp với mốc thời gian <code>signed</code> và đi đúng với động từ nguyên mẫu <code>reopen</code> phía sau chủ ngữ <code>the warehouse</code>.",
         "distractorBreakdown": {
-          "to publish": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> quy tắc cốt tử: 'Let' tuyệt đối không đi với to-infinitive (*let sb to publish* là lỗi sai rất nặng; nhầm với 'allow/permit sb to publish').",
-          "published": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể: Nghiên cứu viên trưởng là người thực hiện hành động công bố bài báo/kết quả.",
-          "publishing": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> dạng: Cấu trúc cấp quyền của 'let' không nhận dạng động từ thêm đuôi -ing."
+          "was": "Sai trợ động từ: Động từ chính <code>reopen</code> đang ở dạng nguyên mẫu không <code>to</code>, không thể đi với <code>was</code>.",
+          "had": "Sai dạng động từ: Trợ động từ <code>had</code> đòi hỏi phân từ <code>reopened</code>, không đi với <code>reopen</code>.",
+          "does": "Sai thì: Mệnh đề phụ dùng quá khứ <code>signed</code> nên mệnh đề chính không chia hiện tại <code>does</code>."
         }
       }
     },
     {
       "id": "ex_13",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The implementation of generative molecular modeling helped the biopharmaceutical researchers <u>_______</u> (accelerate / accelerated / to accelerating / acceleration) the synthesis of novel antiviral compounds.",
-      "options": [],
-      "correctAnswer": "accelerate",
+      "prompt": "Scarcely <u>_______</u> the updated travel reimbursement policy when employees submitted dozens of inquiries.",
+      "options": [
+        "had HR distributed",
+        "HR had distributed",
+        "did HR distributed",
+        "was HR distributed"
+      ],
+      "correctAnswer": "had HR distributed",
       "explanation": {
-        "translation": "Việc triển khai mô hình phân tử tạo sinh đã giúp các nhà nghiên cứu dược phẩm sinh học đẩy nhanh quá trình tổng hợp các hợp chất kháng virus mới.",
-        "keySignal": "Động từ <mark>helped</mark> kết hợp với tân ngữ chỉ nhóm nghiên cứu <mark>the biopharmaceutical researchers</mark>.",
-        "rule": "Quy tắc Động từ Cầu khiến Trợ lực 'HELP': S + help + Person + (TO) BARE INFINITIVE. Trong các phương án được đưa ra, chỉ có động từ nguyên mẫu 'accelerate' là chuẩn xác về mặt cú pháp.",
-        "whyCorrect": "<span style=\"color: #22c55e; font-weight: bold;\">'accelerate'</span> là động từ nguyên mẫu không to (bare infinitive), phương án chuẩn xác duy nhất trong ngữ cảnh này (người bản ngữ và văn phong đề thi ETS đặc biệt ưu tiên bare infinitive sau 'help').",
+        "translation": "Bộ phận Nhân sự vừa mới phát hành chính sách hoàn trả công tác phí cập nhật thì nhân viên đã gửi hàng chục câu hỏi thắc mắc.",
+        "keySignal": "Trạng từ <mark>Scarcely</mark> ở đầu câu kết hợp liên từ <mark>when</mark> và động từ quá khứ <mark>submitted</mark>.",
+        "rule": "Đảo ngữ tức thời quá khứ hoàn thành: <code>Scarcely + had + S + V3/ed + when + S + V2/ed</code>.",
+        "whyCorrect": "<b>had HR distributed</b> đảo đúng trợ động từ <code>had</code> lên trước chủ ngữ <code>HR</code> và chia phân từ <code>distributed</code> theo thể chủ động.",
         "distractorBreakdown": {
-          "accelerated": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể và thì: Dạng quá khứ/quá khứ phân từ không thể đứng sau tân ngữ của động từ trợ lực 'help'.",
-          "to accelerating": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp nghiêm trọng: Kết hợp sai giữa giới từ 'to' và V-ing.",
-          "acceleration": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ loại: 'acceleration' là danh từ, không thể đóng vai trò vị ngữ vị trí sau tân ngữ trong cấu trúc này."
+          "HR had distributed": "Thiếu đảo ngữ: <code>Scarcely</code> đứng đầu câu bắt buộc phải đảo trợ động từ <code>had</code> lên trước chủ ngữ <code>HR</code>.",
+          "did HR distributed": "Sai dạng động từ và cấu trúc: Sau <code>did</code> phải dùng nguyên mẫu <code>distribute</code>; ngoài ra cấu trúc chuẩn với <code>Scarcely ... when</code> dùng Quá khứ hoàn thành <code>had + S + V3/ed</code>.",
+          "was HR distributed": "Sai nghĩa chủ động/bị động: Bộ phận Nhân sự (<code>HR</code>) là chủ thể phát hành chính sách, không phải đối tượng bị phân phát."
         }
       }
     },
     {
       "id": "ex_14",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Before signing the commercial lease acquisition, the investment syndicate insisted on getting the structural foundation <u>_______</u> (evaluated / evaluate / to evaluate / evaluating) by licensed civil engineers.",
-      "options": [],
-      "correctAnswer": "evaluated",
+      "prompt": "It is at the newly renovated headquarters <u>_______</u> the annual shareholders' assembly will be convened.",
+      "options": [
+        "that",
+        "where",
+        "which",
+        "what"
+      ],
+      "correctAnswer": "that",
       "explanation": {
-        "translation": "Trước khi ký hợp đồng mua lại quyền thuê thương mại, tổ hợp đầu tư đã kiên quyết yêu cầu móng kết cấu tòa nhà phải được thẩm định bởi các kỹ sư xây dựng có chứng chỉ hành nghề.",
-        "keySignal": "Động từ <mark>getting</mark> đi liền với tân ngữ chỉ vật <mark>the structural foundation</mark> (móng kết cấu công trình) và tác nhân thực hiện <mark>by licensed civil engineers</mark>.",
-        "rule": "Quy tắc Passive Causative với 'GET': S + GET + Something + PAST PARTICIPLE (V3/P2). Khi tân ngữ là sự vật chịu tác động của hành động, 'get' đi với quá khứ phân từ giống hệt như 'have'.",
-        "whyCorrect": "<span style=\"color: #22c55e; font-weight: bold;\">'evaluated'</span> là quá khứ phân từ V3/ed biểu thị việc nền móng kết cấu được kiểm tra, thẩm định chuyên môn bởi các kỹ sư.",
+        "translation": "Chính tại trụ sở vừa mới cải tạo là nơi đại hội đồng cổ đông thường niên sẽ được triệu tập.",
+        "keySignal": "Cấu trúc câu chẻ <mark>It is at the newly renovated headquarters</mark> nhấn mạnh cụm giới từ chỉ nơi chốn.",
+        "rule": "Câu chẻ nhấn mạnh trạng ngữ nơi chốn: <code>It is/was + Cụm giới từ chỉ nơi chốn + that + S + V</code> (không dùng <code>where</code>).",
+        "whyCorrect": "<b>that</b> là liên từ chuẩn duy nhất trong câu chẻ để nối cụm trạng ngữ nơi chốn <code>at the newly renovated headquarters</code> với mệnh đề theo sau.",
         "distractorBreakdown": {
-          "evaluate": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể: Nền móng công trình là vật chịu sự đánh giá, không thể dùng động từ nguyên mẫu mang ý nghĩa chủ động.",
-          "to evaluate": "Bẫy thí sinh: Thí sinh nhớ quy tắc 'get' chủ động có 'to' nên chọn 'to evaluate'. Tuy nhiên, ở thể bị động với vật (Passive Causative), 'get' bắt buộc dùng V3/P2 chứ không dùng to-infinitive.",
-          "evaluating": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể: Hiện tại phân từ mang nghĩa chủ động, không phù hợp với tân ngữ bị tác động."
+          "where": "Bẫy TOEIC kinh điển: Tuy nhấn mạnh địa điểm <code>at the newly renovated headquarters</code>, câu chẻ <code>It is ... that</code> không dùng <code>where</code>.",
+          "which": "Sai cấu trúc: <code>which</code> không dùng nối cụm giới từ chỉ nơi chốn trong câu chẻ <code>It is ... that</code>.",
+          "what": "Sai chức năng: <code>what</code> không làm từ nối sau thành phần được nhấn mạnh trong câu chẻ <code>It-cleft</code>."
         }
       }
     },
     {
       "id": "ex_15",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "Because the consignment documentation contained inaccurate tariff classifications, the maritime logistics firm had several cargo containers <u>_______</u> (detained / detain / to detain / detaining) at the deep-water port.",
-      "options": [],
-      "correctAnswer": "detained",
+      "prompt": "Only after the compliance officer verified every customs declaration <u>_______</u> by port authorities for immediate dispatch.",
+      "options": [
+        "was the shipment cleared",
+        "the shipment was cleared",
+        "did the shipment clear",
+        "cleared the shipment"
+      ],
+      "correctAnswer": "was the shipment cleared",
       "explanation": {
-        "translation": "Bởi vì chứng từ lô hàng chứa các phân loại thuế quan không chính xác, công ty logistics hàng hải đã bị giữ lại một số container hàng hóa tại cảng nước sâu.",
-        "keySignal": "Cấu trúc <mark>had several cargo containers</mark> kết hợp nguyên nhân vi phạm chứng từ thuế quan và kết quả bất lợi tại cảng biển.",
-        "rule": "Quy tắc Adversative Passive Causative (Biến cố bất lợi/Rủi ro ngoài ý muốn): Cấu trúc [S + have + Something + V3/P2] được áp dụng khi chủ thể phải gánh chịu một sự cố, rủi ro hoặc tổn thất tài sản (bị cơ quan chức năng giữ hàng).",
-        "whyCorrect": "<span style=\"color: #22c55e; font-weight: bold;\">'detained'</span> là quá khứ phân từ hoàn thiện công thức [had + several cargo containers + detained] diễn đạt việc các container hàng hóa bị nhà chức trách tạm giữ.",
+        "translation": "Chỉ sau khi chuyên viên tuân thủ xác minh toàn bộ tờ khai hải quan thì lô hàng mới được cơ quan cảng vụ thông quan để xuất đi ngay lập tức.",
+        "keySignal": "Cụm <mark>Only after + Mệnh đề</mark> đứng đầu câu kết hợp cụm tác nhân bị động <mark>by port authorities</mark>.",
+        "rule": "Đảo ngữ trễ thể bị động: <code>Only after + S1 + V1 + was/were + S2 + V3/ed (+ by Agent)</code>.",
+        "whyCorrect": "<b>was the shipment cleared</b> vừa đảm bảo đảo ngữ ở mệnh đề chính sau <code>Only after</code> (<code>was + S</code>), vừa chia đúng thể bị động khớp với <code>by port authorities</code>.",
         "distractorBreakdown": {
-          "detain": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể: 'detain' là động từ nguyên mẫu chỉ hành động chủ động tạm giữ ai/cái gì, trong khi các container là đối tượng bị tạm giữ.",
-          "to detain": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Passive causative của 'have' không sử dụng to-infinitive.",
-          "detaining": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> nghĩa: 'detaining' thể hiện hành động đang chủ động giam giữ, hoàn toàn phi lý khi gán cho các container hàng hóa."
+          "the shipment was cleared": "Thiếu đảo ngữ: Sau <code>Only after + Mệnh đề</code> đứng đầu câu, mệnh đề chính bắt buộc phải đảo động từ <code>was</code> lên trước chủ ngữ <code>the shipment</code>.",
+          "did the shipment clear": "Sai thể bị động: Có tác nhân <code>by port authorities</code> ở cuối câu nên động từ chính phải ở thể bị động, không dùng chủ động <code>did ... clear</code>.",
+          "cleared the shipment": "Sai thể và trật tự từ: Vừa sai thể chủ động trước <code>by port authorities</code>, vừa không có trợ động từ đảo ngữ hợp lệ."
+        }
+      }
+    },
+    {
+      "id": "ex_16",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Not once during the six-month restructuring <u>_______</u> to compromise on product quality.",
+      "options": [
+        "did the executives agree",
+        "the executives agreed",
+        "did the executives agreed",
+        "agreed the executives"
+      ],
+      "correctAnswer": "did the executives agree",
+      "explanation": {
+        "translation": "Chưa một lần nào trong suốt sáu tháng tái cấu trúc mà ban điều hành đồng ý nhân nhượng về chất lượng sản phẩm.",
+        "keySignal": "Cụm phủ định nhấn mạnh <mark>Not once</mark> mở đầu câu, theo sau bởi cụm giới từ thời gian.",
+        "rule": "Đảo ngữ phủ định với <code>Not once</code>: <code>Not once (+ Cụm thời gian) + did + S + V-bare</code>.",
+        "whyCorrect": "<b>did the executives agree</b> thực hiện chuẩn đảo ngữ quá khứ đơn <code>did + S (the executives) + V-bare (agree)</code> sau cụm phủ định <code>Not once</code>.",
+        "distractorBreakdown": {
+          "the executives agreed": "Thiếu đảo ngữ: <code>Not once</code> đứng đầu câu bắt buộc phải đảo trợ động từ <code>did</code> lên trước chủ ngữ <code>the executives</code>.",
+          "did the executives agreed": "Sai dạng động từ: Sau trợ động từ <code>did</code> chỉ dùng động từ nguyên mẫu <code>agree</code>, không giữ đuôi quá khứ <code>agreed</code>.",
+          "agreed the executives": "Sai cơ chế đảo ngữ: Động từ thường <code>agree</code> không tự đảo trực tiếp lên trước chủ ngữ mà phải mượn trợ động từ <code>did</code>."
+        }
+      }
+    },
+    {
+      "id": "ex_17",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "On no account <u>_______</u> released prior to the official press embargo at 9:00 AM.",
+      "options": [
+        "must quarterly earnings figures be",
+        "quarterly earnings figures must be",
+        "must be quarterly earnings figures",
+        "are quarterly earnings figures be"
+      ],
+      "correctAnswer": "must quarterly earnings figures be",
+      "explanation": {
+        "translation": "Trong bất kỳ trường hợp nào, số liệu lợi nhuận hàng quý cũng tuyệt đối không được công bố trước lệnh cấm phát ngôn báo chí chính thức lúc 9:00 sáng.",
+        "keySignal": "Cụm phủ định tuyệt đối <mark>On no account</mark> đầu câu và phân từ bị động <mark>released</mark> ngay sau chỗ trống.",
+        "rule": "Đảo ngữ bị động với Modal Verb: <code>On no account + Modal (must/should) + S + be + V3/ed</code>.",
+        "whyCorrect": "<b>must quarterly earnings figures be</b> đặt đúng <code>must</code> trước chủ ngữ <code>quarterly earnings figures</code> và giữ <code>be</code> ngay trước <code>released</code> để tạo thành cấu trúc bị động đảo ngữ hoàn chỉnh.",
+        "distractorBreakdown": {
+          "quarterly earnings figures must be": "Thiếu đảo ngữ: Sau cụm phủ định <code>On no account</code> đứng đầu câu, bắt buộc đảo động từ khuyết thiếu <code>must</code> lên trước chủ ngữ.",
+          "must be quarterly earnings figures": "Sai trật tự từ: Trong đảo ngữ bị động với modal verb, chỉ đưa <code>must</code> lên trước chủ ngữ, còn <code>be</code> phải đứng sau chủ ngữ trước phân từ <code>released</code>.",
+          "are quarterly earnings figures be": "Lỗi ghép động từ: Không kết hợp trợ động từ to be <code>are</code> cùng với nguyên mẫu <code>be</code>."
+        }
+      }
+    },
+    {
+      "id": "ex_18",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "<u>_______</u> delayed the software rollout was not a coding defect, but an unexpected licensing dispute.",
+      "options": [
+        "What",
+        "That",
+        "It",
+        "Which"
+      ],
+      "correctAnswer": "What",
+      "explanation": {
+        "translation": "Điều đã làm trì hoãn đợt triển khai phần mềm không phải là lỗi lập trình, mà là một tranh chấp bản quyền bất ngờ.",
+        "keySignal": "Cấu trúc câu chẻ Wh-cleft khuyết chủ ngữ trước động từ <mark>delayed</mark> và nối với động từ chính <mark>was</mark>.",
+        "rule": "Câu chẻ Wh-cleft làm chủ ngữ: <code>[What + V + O] + is/was + Trọng tâm</code> (trong đó <code>What</code> kiêm luôn chủ ngữ của động từ trong mệnh đề đầu).",
+        "whyCorrect": "<b>What</b> vừa đóng vai trò chủ ngữ của <code>delayed</code>, vừa gom toàn bộ cụm <code>What delayed the software rollout</code> thành chủ ngữ số ít cho động từ chính <code>was</code>.",
+        "distractorBreakdown": {
+          "That": "Sai cấu trúc: Nếu dùng <code>That</code>, mệnh đề đứng sau phải có chủ ngữ đầy đủ, trong khi phía sau chỗ trống bắt đầu ngay bằng động từ <code>delayed</code>.",
+          "It": "Lỗi chập hai động từ chính: Nếu điền <code>It</code>, câu sẽ có hai động từ chia thì liên tiếp (<code>delayed</code> và <code>was</code>) mà không có từ nối mệnh đề.",
+          "Which": "Sai loại từ nối: <code>Which</code> không dùng đứng đầu câu để tạo mệnh đề danh từ kiểu câu chẻ thay cho cụm \"Điều mà...\"."
+        }
+      }
+    },
+    {
+      "id": "ex_19",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Only when all regional managers submit their quarterly forecasts <u>_______</u> finalize the annual budget.",
+      "options": [
+        "will the finance committee",
+        "the finance committee will",
+        "did the finance committee",
+        "has the finance committee"
+      ],
+      "correctAnswer": "will the finance committee",
+      "explanation": {
+        "translation": "Chỉ khi tất cả các giám đốc khu vực nộp dự báo theo quý thì ủy ban tài chính mới chốt ngân sách năm.",
+        "keySignal": "Cụm <mark>Only when + Hiện tại đơn (submit)</mark> đầu câu và động từ nguyên mẫu <mark>finalize</mark> phía sau.",
+        "rule": "Đảo ngữ trễ thì tương lai: <code>Only when + S1 + V1 (Present) + will + S2 + V2-bare</code>.",
+        "whyCorrect": "<b>will the finance committee</b> đảo đúng trợ động từ tương lai <code>will</code> lên trước <code>the finance committee</code>, phối hợp chuẩn xác về thì với mệnh đề thời gian <code>submit</code> và động từ nguyên mẫu <code>finalize</code>.",
+        "distractorBreakdown": {
+          "the finance committee will": "Thiếu đảo ngữ: Sau <code>Only when + Mệnh đề thời gian</code> đứng đầu câu, mệnh đề chính bắt buộc đảo <code>will</code> lên trước chủ ngữ.",
+          "did the finance committee": "Lệch phối thì: Mệnh đề điều kiện thời gian dùng hiện tại đơn <code>submit</code> (mang nghĩa tương lai), nên mệnh đề chính phải dùng <code>will</code>, không dùng quá khứ <code>did</code>.",
+          "has the finance committee": "Sai cấu trúc trợ động từ: <code>has</code> không thể đi với động từ nguyên mẫu <code>finalize</code> phía sau."
+        }
+      }
+    },
+    {
+      "id": "ex_20",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "All that the incoming director requested before the handover <u>_______</u> a concise summary of active vendor contracts.",
+      "options": [
+        "was",
+        "were",
+        "have been",
+        "are"
+      ],
+      "correctAnswer": "was",
+      "explanation": {
+        "translation": "Tất cả những gì vị tân giám đốc yêu cầu trước khi bàn giao chỉ là một bản tóm tắt ngắn gọn về các hợp đồng nhà cung cấp đang hiệu lực.",
+        "keySignal": "Câu chẻ All-cleft mở đầu bằng <mark>All that the incoming director requested</mark> và danh từ số ít <mark>a concise summary</mark>.",
+        "rule": "Câu chẻ All-cleft: <code>[All (that) + S + V] + is/was (số ít) + Trọng tâm</code>.",
+        "whyCorrect": "<b>was</b> chia đúng ở thì Quá khứ đơn số ít, khớp với động từ <code>requested</code> trong mệnh đề All-cleft và danh từ số ít <code>a concise summary</code>.",
+        "distractorBreakdown": {
+          "were": "Sai hòa hợp chủ-vị: Cụm chủ ngữ <code>All that the incoming director requested</code> mang nghĩa \"Tất cả những điều mà...\" là một ý niệm tổng thể số ít, nên đi với <code>was</code>.",
+          "have been": "Sai thì và số: Hành động <code>requested</code> đã xảy ra trong quá khứ và chủ ngữ là số ít, không thể dùng hiện tại hoàn thành số nhiều <code>have been</code>.",
+          "are": "Sai thì và số: Mệnh đề phụ chia quá khứ <code>requested</code> và bổ ngữ là danh từ số ít <code>a concise summary</code>, không thể dùng hiện tại số nhiều <code>are</code>."
         }
       }
     }

@@ -1,375 +1,2182 @@
 {
-  "unitId": "unit-12-inversion-and-emphasis",
-  "title": "Unit 12: Inversion & Emphasis (Đảo ngữ và Cấu trúc Nhấn mạnh - Cleft Sentences)",
-  "category": "inversion",
-  "level": 3,
-  "coreConcept": "Tư duy bản xứ về Đảo ngữ (Inversion) và Cấu trúc Nhấn mạnh (Emphasis & Cleft Sentences) được xây dựng dựa trên 5 trụ cột ngôn ngữ học thực chiến:<br/><br/>1. <b>Bản chất Hùng biện & Tiêu điểm Kịch tính</b> (<b>Dramatic Focus & Rhetoric</b>):<br/>- Đảo ngữ không phải là phép đảo trật tự từ ngẫu nhiên hay máy móc, mà là một kỹ thuật ngữ dụng (<i>pragmatic tool</i>) đỉnh cao trong diễn thuyết, văn bản pháp lý/học thuật và các bài thi chuẩn hóa phân loại cao (TOEIC 850+, IELTS 7.5+, THPTQG Chuyên).<br/>- Trong tâm lý ngôn ngữ bản xứ, trật tự câu xuôi (<i>S-V-O</i>) phản ánh tiến trình tư duy mặc định, bình thản. Khi người nói cố ý kéo một thành tố hạn định hoặc phủ định lên vị trí đầu câu (<i>fronting</i>), toàn bộ câu văn bị gián đoạn và bao trùm bởi sắc thái cảnh báo, khẩn cấp hoặc phân định ranh giới tuyệt đối. Để cân bằng âm luật và phát tín hiệu cho người nghe rằng 'đây là cấu trúc bất thường cần tập trung cao độ', trật tự cú pháp bị phá vỡ để kích hoạt dạng nghi vấn (Auxiliary + Subject + Main Verb).<br/><br/>2. <b>Negative Inversion</b> (<b>Đảo ngữ Phủ định & Bán phủ định</b>):<br/>- Khi các phó từ mang tính phủ định tuyệt đối (Never, Under no circumstances, On no account, At no time) hoặc bán phủ định (Hardly, Scarcely, Seldom, Rarely, Little) đứng ở đầu mệnh đề, câu BẮT BUỘC đảo trợ động từ (<i>auxiliary verb</i>) hoặc động từ khuyết thiếu (<i>modal verb</i>) lên trước chủ ngữ.<br/>- Động từ chính theo sau luôn ở dạng nguyên mẫu không chia (V_bare) nếu mượn trợ động từ do/does/did, hoặc ở dạng phân từ tương ứng nếu dùng have/has/had/be. Bản chất là tách trợ động từ làm nhiệm vụ 'chịu tải ngữ pháp' (tense & agreement), giải phóng động từ chính để giữ nguyên nghĩa cốt lõi.<br/><br/>3. Cơ chế Hai Tầng (Two-Tier Mechanism) trong 'Not until' và 'Only when/after/by/if':<br/>- Mệnh đề đi liền sau 'Not until' và 'Only' thực chất là MỆNH ĐỀ PHỤ CHỈ THỜI GIAN HOẶC ĐIỀU KIỆN (<i>Adverbial Clause</i>). Về mặt tư duy, mệnh đề này chỉ thiết lập điều kiện tiên quyết hoặc mốc thời gian xảy ra sự việc, nên TRẬT TỰ TỪ PHẢI GIỮ NGUYÊN DẠNG TRỰC THUYẾT (Subject + Verb).<br/>- Sự kiện chính diễn ra sau đó mới là nội dung kịch tính cần làm nổi bật. Do đó, QUY TẮC ĐẢO NGỮ CHỈ DIỄN RA Ở MỆNH ĐỀ CHÍNH (Main Clause: Aux + S + V). Đảo ngữ ở mệnh đề phụ là sai bản chất tư duy bản ngữ.<br/><br/>4. <b>Đảo ngữ Toàn phần Nơi chốn & Định hướng</b> (<b>Locative & Directional Inversion</b>):<br/>- Khác với Negative Inversion (chỉ đảo trợ động từ &mdash; Partial Inversion), đảo ngữ nơi chốn đưa TOÀN BỘ ĐỘNG TỪ CHÍNH lên trước chủ ngữ (Verb + Subject) và TUYỆT ĐỐI <b>KHÔNG</b> mượn trợ động từ do/does/did.<br/>- Hiệu ứng điện ảnh (<i>Cinematic Camera Panning</i>): Cụm giới từ không gian xuất hiện trước như góc máy lia vào bối cảnh (Under the ancient oak tree...), tiếp đến là hành động diễn ra (sat...), và cuối cùng mới hé lộ chủ thể (<i>an elderly scholar</i>).<br/>- NGOẠI LỆ BẮT BUỘC: Nếu chủ ngữ là ĐẠI TỪ NHÂN XƯNG (he, she, it, they, we...), người bản xứ mặc định đại từ này đã được xác định rõ ràng trong tâm thức người nghe, không thể tạo bất ngờ điện ảnh, nên TUYỆT ĐỐI GIỮ NGUYÊN TRẬT TỰ THUẬN (Here comes the bus vs Here it comes; Down fell the rain vs Down it fell).<br/><br/>5. <b>Câu chẻ</b> (<b>Cleft Sentences</b> &mdash; Phân tách Tiêu điểm & Nền tảng):<br/>- Kỹ thuật phân tách thông tin thành hai tầng (<i>Focus-Background Split</i>): 'It is/was [Focus] THAT [Background]' cô lập duy nhất một thành phần (Chủ ngữ, Tân ngữ hoặc Trạng từ) nhằm triệt tiêu mọi sự nhầm lẫn hoặc bác bỏ ý kiến đối nghịch ('Chính đối tượng này, chứ không phải ai khác, đã thực hiện hành động').<br/>- Chuẩn mực khảo thí quốc tế: Khi tiêu điểm nhấn mạnh là trạng ngữ thời gian hoặc nơi chốn, tiếng Anh học thuật chuẩn mực ưu tiên tuyệt đối liên từ 'THAT' thay vì 'when' hay 'where' (ví dụ: It was in Zurich THAT the contract was signed).",
+  "unitId": "unit-12-prepositions",
+  "title": "Unit 12: Giới từ thời gian, vị trí & cụm cố định (Prepositions)",
+  "category": "prepositions",
+  "level": 1,
+  "kind": "lesson",
+  "coreConcept": "<b>1. Giới từ chỉ số lượng (Prepositions of Quantity)</b><br/>• <code>OF THE + Ns</code> <i>(trong số)</i> = <code>AMONG + Ns</code> <i>(dùng cho từ 3 đối tượng trở lên; phân biệt với <code>between</code> cho 2 đối tượng)</i>.<br/>• <code>UP TO + SỐ</code> <i>(tối đa)</i> ≠ <code>AT LEAST + SỐ</code> <i>(tối thiểu)</i>.<br/><br/><b>2. Giới từ chỉ thời gian (Prepositions of Time)</b><br/>• <code>AS OF + MỐC THỜI GIAN</code> = <code>EFFECTIVE + MỐC THỜI GIAN</code> <i>(bắt đầu từ, có hiệu lực từ; không dùng <code>since</code> cho mốc tương lai)</i>.<br/>• <code>AHEAD OF + TIME / SCHEDULE</code> <i>(trước hạn/lịch trình)</i>; <code>PRIOR TO + MỐC THỜI GIAN</code> <i>(trước)</i>; <code>IN TIME FOR + MỐC THỜI GIAN / SỰ KIỆN</code> <i>(kịp giờ, kịp lúc)</i>.<br/>• <b>Nhóm + Khoảng thời gian:</b> <code>OVER</code> <i>(trong suốt/hơn)</i>, <code>WITHIN</code> <i>(trong vòng; cũng đi với danh từ chỉ khoảng cách)</i>, <code>DURING</code> <i>(trong suốt)</i>, <code>FOR</code> <i>(khoảng)</i>.<br/>• <b>Nhóm + Mốc thời gian:</b> <code>BY THE TIME</code> <i>(vào lúc)</i>, <code>BEFORE</code> <i>(trước khi)</i>, <code>AFTER</code> <i>(sau khi)</i>, <code>UNTIL</code> <i>(cho đến khi)</i>.<br/>• <code>UPON + NOUN / V-ING</code> <i>(ngay khi)</i> = <code>WHEN + S + V</code>.<br/><br/><b>3. Giới từ chỉ vị trí (Prepositions of Place)</b><br/>• <code>ABOARD + N (phương tiện)</code> <i>(lên tàu/xe/máy bay — khác với <code>abroad</code> = ở nước ngoài)</i>; <code>AWAY FROM + N (vị trí)</code> <i>(xa cách)</i>.<br/>• <code>ACROSS</code> <i>(khắp)</i>; <code>ACROSS FROM = OPPOSITE</code> <i>(đối diện)</i>; <code>IN FRONT OF</code> <i>(phía trước)</i>; <code>BEHIND</code> <i>(phía sau / xếp sau thứ hạng)</i>; <code>BETWEEN A AND B</code> <i>(ở giữa)</i>.<br/>• <code>ADJACENT TO = CLOSE TO = NEAR + N (vị trí)</code> <i>(gần — lưu ý <code>near</code> không có <code>to</code>)</i>.<br/>• <code>ABOVE + N</code> <i>(phía trên)</i>; <code>BELOW = UNDER = UNDERNEATH + N</code> <i>(phía dưới)</i>; <code>AT</code> <i>(tại)</i>; <code>AROUND</code> <i>(vòng quanh)</i>; <code>BESIDE</code> <i>(bên cạnh)</i>.<br/>• <b>4 nghĩa trọng tâm của <code>BY</code>:</b> <i>bởi</i> (<code>V bị động + BY</code>), <i>bên cạnh</i> (<code>BY = NEXT TO + N vị trí</code>), <i>trước</i> (<code>BY = BEFORE + thời gian</code>), <i>bằng</i> (<code>BY + phương tiện</code>).<br/>• <code>IN</code> <i>(trong)</i> → <code>INSIDE</code> <i>(bên trong)</i> → <code>INTO</code> <i>(vào trong)</i>; <code>ON</code> <i>(trên)</i> → <code>ONTO</code> <i>(lên trên)</i>; <code>OUT OF</code> <i>(ra ngoài)</i> → <code>OUTSIDE</code> <i>(bên ngoài)</i>.<br/>• <code>THROUGHOUT + N (vị trí / thời gian)</code> <i>(xuyên suốt)</i> vs <code>THROUGH + N</code> <i>(xuyên qua, thông qua)</i>.<br/><br/><b>4. Giới từ bất nguyên tắc &amp; cụm cố định</b><br/>• <code>ALONG + street/road/avenue/route/highway/river/water</code> <i>(dọc theo)</i>; <code>N + ALONG WITH + N</code> <i>(cùng với, 2 danh từ cùng loại)</i>.<br/>• <code>ACCORDING TO + N / V-ing</code> <i>(theo như)</i>; <code>AGAINST + N</code> <i>(chống lại)</i>; <code>FOLLOWING + N</code> <i>(theo sau)</i>; <code>BEYOND + N</code> <i>(vượt xa kỳ vọng/thành tựu)</i> hoặc <code>BEYOND + Ns</code> <i>(ngoại trừ)</i>.<br/>• <code>INSTEAD OF + N / V-ing = RATHER THAN</code> <i>(thay vì)</i> ≠ <code>INSTEAD</code> <i>(trạng từ đứng đầu/cuối câu, không có <code>of</code>)</i>.<br/>• <code>EXCEPT FOR + N = APART FROM + N / V-ing = OTHER THAN + N</code> <i>(ngoại trừ)</i>.<br/>• <code>ON BEHALF OF + N (người/công ty) / V-ing</code> <i>(thay mặt/đại diện)</i>; <code>REGARDING + N = CONCERNING + N = AS FOR / AS TO + N</code> <i>(liên quan đến)</i>; <code>REGARDLESS OF + N</code> <i>(bất chấp)</i>.<br/>• <code>ON THE CONTRARY, ... / IN CONTRAST TO + N, ...</code> <i>(đầu câu, có dấu phẩy)</i> vs <code>... TO THE CONTRARY</code> <i>(cuối câu)</i>.<br/>• <code>LIKE + N / V-ing</code> <i>(giống như)</i> ≠ <code>ALIKE</code> <i>(trạng từ cuối câu)</i>; <code>TOWARD(S)</code> <i>(giới từ: về phía)</i> ≠ <code>FORWARD(S)</code> <i>(trạng từ: về phía trước)</i>; <code>WITH</code> <i>(cùng)</i> ≠ <code>WITHOUT + N</code> <i>(không có)</i>.<br/><br/><b>5. Phân biệt BESIDE và BESIDES</b><br/>• <code>BESIDE + N (chỉ vị trí)</code>: giới từ mang nghĩa <i>bên cạnh</i>.<br/>• <code>BESIDES + N, S + V</code> (giới từ) hoặc <code>BESIDES, S + V</code> (từ nối đầu câu): mang nghĩa <i>ngoài ra, hơn thế nữa</i>.",
+  "contrastMatrix": {
+    "left": {
+      "example": "The project was completed <u>within</u> two weeks.",
+      "meaning": "Trong vòng hai tuần (diễn tả độ dài thời gian).",
+      "nature": "Đi với khoảng thời gian (Duration): <code>over</code>, <code>within</code>, <code>during</code>, <code>for</code>.",
+      "subtitle": "OVER / WITHIN / DURING / FOR",
+      "title": "Nhóm + Khoảng thời gian"
+    },
+    "right": {
+      "example": "The new policy takes effect <u>as of</u> Monday.",
+      "meaning": "Có hiệu lực bắt đầu từ thứ Hai (diễn tả thời điểm cụ thể).",
+      "nature": "Đi với mốc thời gian (Point of Time): <code>by the time</code>, <code>before</code>, <code>after</code>, <code>until</code>, <code>as of</code>, <code>effective</code>, <code>prior to</code>.",
+      "subtitle": "BY THE TIME / BEFORE / AFTER / UNTIL / AS OF",
+      "title": "Nhóm + Mốc thời gian"
+    }
+  },
   "formulas": {
-    "negativeInversion": "<b>CÁC CẤU TRÚC ĐẢO NGỮ PHỦ ĐỊNH KINH ĐIỂN:</b><br/>1. <b><b><b>Trạng từ tần suất & Mức độ bán phủ định:</b> </b> </b><br/>- Never / Rarely / Seldom / Scarcely / Little + AUX + S + V...<br/>Ví dụ: Seldom has the global economy experienced such acute supply chain shocks.<br/>2. <b><b><b>Cặp hành động xảy ra liên tiếp kịch tính ('Vừa mới... thì đã...'):</b> </b> </b><br/>- Hardly / Scarcely / Barely + HAD + S + V3/ed + WHEN / BEFORE + S + V2/ed<br/>- No sooner + HAD + S + V3/ed + THAN + S + V2/ed<br/>Ví dụ: No sooner had the merger received antitrust approval than stock prices surged.<br/>3. <b><b><b>Nhấn mạnh tương quan tăng tiến:</b> </b> </b><br/>- Not only + AUX + S + V_bare, but S + also + V...<br/>Ví dụ: Not only did the startup surpass revenue targets, but it also expanded internationally.<br/>4. <b><b><b>Cụm giới từ mang nghĩa phủ định tuyệt đối ('Trong bất kỳ tình huống nào cũng không'):</b> </b> </b><br/>- Under no circumstances / On no account / In no way / At no time / By no means + AUX + S + V...<br/>Ví dụ: Under no circumstances are employees permitted to bypass protocol.<br/>5. <b><b><b>Cơ chế hai tầng với Not until & Only:</b> </b> </b><br/>- Not until + Time / S1 + V1, + AUX + S2 + V2...<br/>- Only when / Only after / Only if / Only by + Time / Clause / V-ing, + AUX + S2 + V2...<br/>Ví dụ: Only after conducting exhaustive clinical trials did the laboratory release the vaccine.",
-    "soSuchAndLocative": "CẤU TRÚC ĐẢO NGỮ VỚI SO / SUCH VÀ NƠI CHỐN / ĐỊNH HƯỚNG:<br/>1. <b><b><b>Đảo ngữ với So... That:</b> </b> </b><br/>- So + Adj + be + S + THAT + Clause<br/>- So + Adv + AUX + S + V + THAT + Clause<br/>Ví dụ: So catastrophic was the fiscal deficit that the administration imposed strict austerity measures.<br/>2. <b><b><b>Đảo ngữ với Such... That:</b> </b> </b><br/>- Such + be + Noun (Subject) + THAT + Clause<br/>- Such + a/an + Adj + Noun + be + S + THAT + Clause<br/>Ví dụ: Such was the public backlash that the prime minister withdrew the proposal.<br/>3. <b><b><b>Đảo ngữ Nơi chốn & Chuyển động (Locative & Directional Inversion - Đảo ngữ toàn phần):</b> </b> </b><br/>- Cụm giới từ chỉ nơi chốn / Trạng từ chỉ hướng (In, On, Under, Out, Away, Down...) + Main Verb + Noun Subject<br/>- Lưu ý cốt tử: KHÔNG mượn trợ động từ do/does/did; động từ chính giữ nguyên dạng và chia theo danh từ phía sau.<br/>- Quy tắc đại từ: Nếu chủ ngữ là đại từ nhân xưng (I, you, he, she, it, we, they), GIỮ NGUYÊN TRẬT TỰ THUẬN (Prep/Direction + Pronoun + Verb).<br/>Ví dụ: Across the valley stretched a massive aqueduct (Danh từ -> Đảo) vs Across the valley it stretched (Đại từ -> Không đảo).<br/>4. <b><b><b>Đảo ngữ Câu điều kiện (Conditional Inversion):</b> </b> </b><br/>- Loại 1: Should + S + V_bare, S + will/can + V_bare<br/>- Loại 2: Were + S + to-V... / Were + S + Adj/Noun...<br/>- Loại 3: Had + S + V3/ed, S + would/could have + V3/ed",
-    "cleftSentences": "CẤU TRÚC NHẤN MẠNH (CLEFT SENTENCES - CÂU CHẺ):<br/>1. <b><b><b>Câu chẻ chuẩn mực (It-cleft Sentences):</b> </b> </b><br/>- Nhấn mạnh Chủ ngữ: It is/was + Subject (Noun/Pronoun) + THAT / WHO + Verb...<br/>- Nhấn mạnh Tân ngữ: It is/was + Object + THAT + S + Verb...<br/>- Nhấn mạnh Trạng ngữ (Thời gian / Địa điểm / Phương thức / Cụm giới từ): It is/was + Adverbial Modifier + THAT + S + Verb...<br/>- Quy chuẩn học thuật: Tuyệt đối dùng 'THAT' khi nhấn mạnh cụm trạng từ thời gian/nơi chốn, không dùng 'when/where'.<br/>Ví dụ: It was during the international summit that the diplomatic treaty was ratified.<br/>2. <b><b><b>Wh-cleft (Pseudo-cleft Sentences - Câu chẻ với từ để hỏi):</b> </b> </b><br/>- What + S + V + is/was + Focus (Noun phrase / Bare infinitive / Clause)<br/>Ví dụ: What the auditing firm questioned was the authenticity of the overseas asset declarations.<br/>3. <b><b><b>Câu chẻ với 'All (that)':</b> </b> </b><br/>- All (that) + S + V + is/was + Focus<br/>Ví dụ: All that the prospective buyer requested was an independent property valuation report."
+    "qtyAmong": "<code>OF THE + Ns = AMONG + Ns</code> <i>(trong số những... — từ 3 đối tượng trở lên)</i>",
+    "qtyUpToAtLeast": "<code>UP TO + SỐ</code> <i>(tối đa)</i> ≠ <code>AT LEAST + SỐ</code> <i>(tối thiểu)</i>",
+    "timeAsOfEffective": "<code>AS OF / EFFECTIVE + MỐC THỜI GIAN</code> <i>(bắt đầu từ, có hiệu lực từ)</i>",
+    "timeAheadPriorInTime": "<code>AHEAD OF + TIME / SCHEDULE</code> <i>(trước hạn)</i><br/><code>PRIOR TO + MỐC THỜI GIAN</code> <i>(trước)</i><br/><code>IN TIME FOR + MỐC THỜI GIAN / SỰ KIỆN</code> <i>(kịp giờ, kịp lúc)</i>",
+    "timeDurationGroup": "<code>OVER / WITHIN / DURING / FOR + KHOẢNG THỜI GIAN</code><br/><i>(Lưu ý: <code>WITHIN + DANH TỪ CHỈ KHOẢNG CÁCH</code>)</i>",
+    "timePointGroup": "<code>BY THE TIME / BEFORE / AFTER / UNTIL + MỐC THỜI GIAN</code>",
+    "timeUponWhen": "<code>UPON + NOUN / V-ING = WHEN + S + V</code> <i>(ngay khi)</i>",
+    "placeSynonymGroups": "<code>ACROSS FROM = OPPOSITE</code> <i>(đối diện)</i><br/><code>ADJACENT TO = CLOSE TO = NEAR + NOUN (vị trí)</code> <i>(gần)</i><br/><code>BELOW = UNDER = UNDERNEATH + NOUN (vị trí)</code> <i>(dưới, phía dưới)</i>",
+    "placeByFourMeanings": "• Bị động: <code>V(bị động) + BY</code> <i>(bởi)</i><br/>• Vị trí: <code>BY + N(vị trí) = NEXT TO + N(vị trí)</code> <i>(bên cạnh)</i><br/>• Thời gian: <code>BY + THỜI GIAN = BEFORE + THỜI GIAN</code> <i>(trước)</i><br/>• Phương tiện: <code>BY + PHƯƠNG TIỆN</code> <i>(bằng)</i>",
+    "placeThroughoutThrough": "<code>THROUGHOUT + N (vị trí / thời gian)</code> <i>(xuyên suốt)</i><br/><code>THROUGH + NOUN</code> <i>(xuyên qua, thông qua)</i>",
+    "prepAlongWith": "<code>ALONG + STREET / ROAD / AVENUE / ROUTE / HIGHWAY / RIVER / WATER</code><br/><code>NOUN + ALONG WITH + NOUN</code> <i>(cùng với — 2 danh từ cùng loại)</i>",
+    "prepInsteadOf": "<code>INSTEAD OF + NOUN / V-ING = RATHER THAN</code> <i>(thay vì)</i><br/><code>INSTEAD</code> <i>(đứng đầu hoặc cuối câu, không có OF)</i>",
+    "prepExceptGroup": "<code>EXCEPT FOR + N = APART FROM + N / V-ING = OTHER THAN + N = BEYOND + Ns</code> <i>(ngoại trừ)</i>",
+    "prepBehalfRegardingRegardless": "<code>ON BEHALF OF + N (người / công ty) / V-ING</code> <i>(thay mặt, đại diện)</i><br/><code>REGARDING + N = CONCERNING + N = AS FOR / AS TO + N</code> <i>(liên quan đến)</i><br/><code>REGARDLESS OF + NOUN</code> <i>(bất chấp)</i>",
+    "prepPositionContraryAlikeToward": "<code>ON THE CONTRARY, ... / IN CONTRAST TO + N, ...</code> <i>(đầu câu, có dấu phẩy)</i> ≠ <code>... TO THE CONTRARY</code> <i>(cuối câu)</i><br/><code>LIKE + NOUN / V-ING</code> ≠ <code>ALIKE</code> <i>(trạng từ cuối câu)</i><br/><code>TOWARD(S)</code> <i>(giới từ)</i> ≠ <code>FORWARD(S)</code> <i>(trạng từ)</i>",
+    "besideVsBesides": "<code>BESIDE + N (vị trí)</code> → <b>bên cạnh</b><br/><code>BESIDES + N, S + V</code> / <code>BESIDES, S + V</code> → <b>ngoài ra, hơn thế nữa</b>"
   },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Đảo ngữ nhầm ở mệnh đề phụ với 'Not until' và 'Only when/after' thay vì mệnh đề chính",
-      "exampleWrong": "Not until <u>did the</u> oversight committee <u>conclude</u> its formal review did the board approve the dividend distribution.",
-      "exampleRight": "Not until <u>the</u> oversight committee <u>concluded</u> its formal review did the board approve the dividend distribution.",
-      "note": "Học viên thấy 'Not until' đứng đầu câu liền vội vã mượn trợ động từ đảo ngữ ngay ở mệnh đề đi kèm. Hãy nhớ: Mệnh đề phụ sau 'Not until' hay 'Only after/when' chỉ đóng vai trò mệnh đề trạng ngữ chỉ thời gian/điều kiện, phải giữ nguyên trật tự trực thuyết (S + V). Sự đảo ngữ CHỈ ĐƯỢC PHÉP DIỄN RA Ở MỆNH ĐỀ CHÍNH."
+      "trap": "Nhầm lẫn giới từ đi với khoảng thời gian và mốc thời gian.",
+      "exampleWrong": "The project was completed <u>until</u> two weeks.",
+      "exampleRight": "The project was completed <u>within</u> two weeks.",
+      "note": "<code>within / during / for / over</code> đi với khoảng thời gian; <code>until / before / after / by the time</code> đi với mốc thời gian. Không dùng <code>during</code> trước khoảng thời gian có số đếm cụ thể như <i>two weeks</i> (dùng <code>for</code> hoặc <code>within</code>)."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Nhầm lẫn cặp liên từ tương quan giữa 'No sooner... THAN' và 'Hardly / Scarcely... WHEN'",
-      "exampleWrong": "No sooner had the pharmaceutical laboratory registered the clinical trial findings <u>when</u> the regulatory agency issued market authorization.",
-      "exampleRight": "No sooner had the pharmaceutical laboratory registered the clinical trial findings <u>than</u> the regulatory agency issued market authorization.",
-      "note": "Bản chất của 'No sooner' chứa hình thái so sánh hơn ('sooner'), do đó liên từ tương quan đi kèm bắt buộc phải là 'THAN'. Ngược lại, 'Hardly', 'Scarcely' và 'Barely' là các trạng từ mức độ đi liền với liên từ chỉ mốc thời điểm là <code>WHEN</code> (hoặc 'BEFORE'). Ghép 'No sooner... when' hoặc 'Hardly... than' là lỗi nghiêm trọng trong các bài thi quốc tế."
+      "trap": "Nhầm lẫn giữa <code>beside</code> (bên cạnh - vị trí) và <code>besides</code> (ngoài ra, hơn thế nữa - bổ sung).",
+      "exampleWrong": "The printer is located <u>besides</u> the reception desk. / <u>Beside</u> English, she speaks Japanese.",
+      "exampleRight": "The printer is located <u>beside</u> the reception desk. / <u>Besides</u> English, she speaks Japanese.",
+      "note": "<code>beside</code> là giới từ chỉ vị trí (bên cạnh); <code>besides</code> là giới từ hoặc từ nối mang nghĩa bổ sung (ngoài ra, hơn thế nữa). <code>Beside</code> không bao giờ đứng đầu câu trước dấu phẩy."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Đảo ngữ nơi chốn mượn nhầm trợ động từ 'do/does/did' hoặc đảo ngữ khi chủ ngữ là đại từ nhân xưng",
-      "exampleWrong": "Along the historic shipping canal <u>did stand</u> several grain silos, and into the command center <u>ran they when</u> the alarm sounded.",
-      "exampleRight": "Along the historic shipping canal <u>stood</u> several grain silos, and into the command center <u>they ran when</u> the alarm sounded.",
-      "note": "Đảo ngữ nơi chốn (Locative Inversion) là hình thức đảo ngữ toàn phần: chuyển toàn bộ động từ chính ra trước chủ ngữ danh từ ('stood several grain silos'), tuyệt đối không mượn trợ động từ 'do/does/did'. Đặc biệt, khi chủ ngữ là đại từ nhân xưng ('they', 'he', 'it'), trật tự câu bắt buộc giữ nguyên trật tự thuận ('into the center they ran', không dùng 'ran they')."
+      "trap": "Dùng thiếu giới từ <code>of</code> sau <code>instead</code> hoặc <code>regardless</code> khi đứng trước danh từ/V-ing.",
+      "exampleWrong": "We will use email <u>instead</u> faxing the documents, <u>regardless</u> the cost.",
+      "exampleRight": "We will use email <u>instead of</u> faxing the documents, <u>regardless of</u> the cost.",
+      "note": "Trước danh từ hoặc V-ing bắt buộc dùng <code>instead of</code> và <code>regardless of</code>; <code>instead</code> đứng một mình ở đầu hoặc cuối câu (không kéo theo tân ngữ)."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Lạm dụng 'where / when / which' thay cho liên từ chuẩn mực 'THAT' trong câu chẻ nhấn mạnh",
-      "exampleWrong": "It was in the high-security cryptographic vault <u>where</u> the lead software architect discovered the unauthorized backdoor code.",
-      "exampleRight": "It was in the high-security cryptographic vault <u>that</u> the lead software architect discovered the unauthorized backdoor code.",
-      "note": "Nhiều thí sinh bị đánh lừa bởi tư duy Mệnh đề quan hệ: thấy 'vault' (căn phòng bảo mật - nơi chốn) nên chọn 'where'. Tuy nhiên, đây là cấu trúc câu chẻ (Cleft Sentence: It is/was... that...). Trong văn phong tiếng Anh học thuật và các bài thi chuẩn hóa, liên từ nối mệnh đề nền tảng bắt buộc phải dùng 'THAT', bất kể thành phần được nhấn mạnh là thời gian, địa điểm hay phương thức."
+      "trap": "Nhầm lẫn giữa giới từ <code>upon</code> (+ Noun/V-ing) và liên từ <code>when</code> (+ S + V).",
+      "exampleWrong": "<u>When</u> arrival at the airport, please proceed to Gate 4.",
+      "exampleRight": "<u>Upon</u> arrival at the airport, please proceed to Gate 4.",
+      "note": "<code>upon</code> là giới từ nên theo sau là Noun/V-ing, còn <code>when</code> là liên từ nên theo sau là mệnh đề (S + V)."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Hensen Financial Ltd. plans to open new branch offices _____ the southern part of the country.",
+      "options": [
+        "in",
+        "up",
+        "against",
+        "during"
+      ],
+      "correctAnswer": "in",
+      "explanation": {
+        "translation": "Hensen Financial Ltd. dự định mở các văn phòng chi nhánh mới ở khu vực phía nam của đất nước.",
+        "keySignal": "_____ the southern part of the country",
+        "rule": "Dùng giới từ \"in\" trước các cụm chỉ khu vực, miền, vùng địa lý (in the southern/northern part of...).",
+        "whyCorrect": "\"in\" là giới từ chỉ vị trí trong một khu vực rộng lớn, đi thành cụm chuẩn \"in the southern part of the country\".",
+        "distractorBreakdown": {
+          "up": "Giới từ/trạng từ chỉ hướng lên trên, không đi với cụm địa danh \"the southern part of the country\".",
+          "against": "Giới từ mang nghĩa \"chống lại, dựa vào\", sai ngữ nghĩa.",
+          "during": "Giới từ chỉ thời gian (trong suốt), không dùng trước cụm danh từ chỉ khu vực địa lý."
+        }
+      },
+      "id": "ex_01"
+    },
+    {
       "type": "choice",
       "difficulty": 2,
-      "prompt": "Under no circumstances <u>_______</u> proprietary client data without prior written authorization from the compliance committee.",
+      "prompt": "The London Broadcasting Association will not knowingly report on any story that includes false information or is misleading ____ its viewers.",
       "options": [
-        "are corporate associates permitted to disclose",
-        "corporate associates are permitted to disclose",
-        "do corporate associates permit disclosing",
-        "should corporate associates permit to disclose"
+        "with",
+        "to",
+        "by",
+        "upon"
       ],
-      "correctAnswer": "are corporate associates permitted to disclose",
+      "correctAnswer": "to",
       "explanation": {
-        "translation": "Trong bất kỳ hoàn cảnh nào, các nhân viên công ty cũng không được phép tiết lộ dữ liệu độc quyền của khách hàng nếu không có sự ủy quyền bằng văn bản trước đó từ ủy ban tuân thủ.",
-        "keySignal": "Cụm giới từ mang nghĩa phủ định tuyệt đối đứng đầu câu: <mark>Under no circumstances</mark>.",
-        "rule": "Đảo ngữ với cụm phủ định: Under no circumstances + be / modal / aux + S + V...",
-        "whyCorrect": "Khi 'Under no circumstances' đứng đầu câu, trợ động từ hoặc to be phải đảo lên trước chủ ngữ. 'Associates' là đối tượng chịu tác động (thể bị động: are permitted to disclose). Do đó cấu trúc chính xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'are corporate associates permitted to disclose'</span>.",
+        "translation": "Hiệp hội Phát thanh Truyền hình London sẽ không cố ý đưa tin về bất kỳ câu chuyện nào chứa thông tin sai lệch hoặc gây hiểu lầm cho khán giả của mình.",
+        "keySignal": "is misleading ____ its viewers",
+        "rule": "Cấu trúc tính từ + giới từ: \"be misleading to someone\" (gây hiểu lầm cho ai đó).",
+        "whyCorrect": "\"to\" kết hợp với tính từ \"misleading\" thành cụm \"misleading to + đối tượng\", chỉ việc gây hiểu lầm cho người xem.",
         "distractorBreakdown": {
-          "corporate associates are permitted to disclose": "Bẫy trật tự trực thuyết: Giữ nguyên trật tự câu thông thường mà không thực hiện đảo ngữ khi cụm phủ định đứng đầu câu.",
-          "do corporate associates permit disclosing": "Bẫy thể chủ động: 'Corporate associates' không tự cấp phép cho hành vi tiết lộ mà phải là người 'được cấp phép' (thể bị động).",
-          "should corporate associates permit to disclose": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Động từ 'permit' không kết hợp trực tiếp với 'to-V' ở thể chủ động (chỉ dùng 'permit V-ing' hoặc 'permit someone to do something')."
+          "with": "Không đi kèm với tính từ \"misleading\" để chỉ đối tượng bị gây hiểu lầm.",
+          "by": "Thường dùng chỉ tác nhân trong câu bị động, không dùng sau tính từ \"misleading\".",
+          "upon": "Mang nghĩa \"trên, ngay khi\", không kết hợp với \"misleading\"."
         }
-      }
+      },
+      "id": "ex_02"
     },
     {
-      "id": "ex_02",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Employees hired this year are invited to a luncheon _______ the president of the company on this upcoming Friday.",
+      "options": [
+        "off",
+        "throughout",
+        "with",
+        "among"
+      ],
+      "correctAnswer": "with",
+      "explanation": {
+        "translation": "Những nhân viên được tuyển dụng trong năm nay được mời tham dự bữa tiệc trưa cùng chủ tịch công ty vào thứ Sáu tới.",
+        "keySignal": "a luncheon _______ the president of the company",
+        "rule": "Dùng giới từ \"with\" để chỉ sự đồng hành, cùng tham dự với ai (a meeting/luncheon with someone).",
+        "whyCorrect": "\"with\" (cùng với) diễn tả chính xác mối quan hệ giữa bữa tiệc trưa và người cùng tham dự là chủ tịch công ty.",
+        "distractorBreakdown": {
+          "off": "Mang nghĩa \"rời khỏi, tắt\", không hợp ngữ cảnh dùng bữa cùng ai.",
+          "throughout": "Mang nghĩa \"xuyên suốt (thời gian/không gian)\", không dùng trước danh từ chỉ người \"the president\".",
+          "among": "Dùng cho từ ba đối tượng trở lên (\"trong số\"), không đi với một cá nhân là \"the president\"."
+        }
+      },
+      "id": "ex_03"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Due to a computer malfunction, financial statements issued _______ the week of March first to seventh may contain errors.",
+      "options": [
+        "among",
+        "during",
+        "under",
+        "above"
+      ],
+      "correctAnswer": "during",
+      "explanation": {
+        "translation": "Do trục trặc máy tính, các báo cáo tài chính được phát hành trong tuần từ ngày 1 đến ngày 7 tháng 3 có thể chứa sai sót.",
+        "keySignal": "issued _______ the week of March first to seventh",
+        "rule": "Giới từ \"during\" + cụm danh từ chỉ khoảng thời gian (during the week of..., during the summer...).",
+        "whyCorrect": "\"during\" (trong suốt khoảng thời gian) đi với cụm danh từ \"the week of March first to seventh\" để chỉ thời điểm các báo cáo được phát hành.",
+        "distractorBreakdown": {
+          "among": "Dùng cho tập hợp nhiều người/vật, không đi với cụm chỉ khoảng thời gian \"the week of...\".",
+          "under": "Mang nghĩa \"dưới\", không dùng cho khoảng thời gian một tuần cụ thể.",
+          "above": "Mang nghĩa \"ở trên\", sai ngữ cảnh thời gian."
+        }
+      },
+      "id": "ex_04"
+    },
+    {
       "type": "choice",
       "difficulty": 2,
-      "prompt": "Hardly had the chief financial officer finalized the quarterly earnings projection <u>_______</u> the international currency exchange market experienced extreme volatility.",
+      "prompt": "The land surveyor is will qualified to provide advice when a dispute _______land boundaries occurs.",
       "options": [
-        "when",
-        "than",
-        "that",
-        "then"
+        "from",
+        "toward",
+        "above",
+        "over"
       ],
-      "correctAnswer": "when",
+      "correctAnswer": "over",
       "explanation": {
-        "translation": "Giám đốc tài chính vừa mới hoàn tất dự báo lợi nhuận quý thì thị trường ngoại hối quốc tế đã trải qua sự biến động dữ dội.",
-        "keySignal": "Cấu trúc đảo ngữ quá khứ hoàn thành bắt đầu bằng <mark>Hardly had the chief financial officer finalized...</mark>.",
-        "rule": "Cặp liên từ tương quan đảo ngữ: Hardly / Scarcely + had + S + V3/ed + WHEN + S + V2/ed.",
-        "whyCorrect": "Liên từ tương quan chuẩn mực đi kèm với 'Hardly' là <span style=\"color: #22c55e; font-weight: bold;\">'when'</span> (hoặc 'before') để diễn tả hai hành động diễn ra nối tiếp nhau trong quá khứ.",
+        "translation": "Chuyên viên khảo sát đất đai có đủ trình độ chuyên môn để đưa ra lời khuyên khi xảy ra tranh chấp về ranh giới đất đai.",
+        "keySignal": "a dispute _______ land boundaries",
+        "rule": "Cụm danh từ + giới từ thường gặp trong TOEIC: \"a dispute over + N\" (tranh chấp về vấn đề gì).",
+        "whyCorrect": "\"over\" đi sau \"dispute\" để chỉ nội dung/vấn đề gây tranh cãi (\"dispute over land boundaries\" = tranh chấp về ranh giới đất).",
         "distractorBreakdown": {
-          "than": "Bẫy nhầm lẫn liên từ: 'than' là liên từ so sánh, chỉ đi kèm với cấu trúc 'No sooner had... than', không kết hợp với 'Hardly'.",
-          "that": "Bẫy cấu trúc kết quả: 'that' dùng trong cấu trúc 'So/Such... that' hoặc câu chẻ, không dùng nối hai hành động liên tiếp thời gian.",
-          "then": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cú pháp liên kết: 'then' là phó từ chỉ thời gian, không có chức năng của liên từ phụ thuộc để liên kết hai mệnh đề."
+          "from": "Mang nghĩa \"từ\", không đi với danh từ \"dispute\" để chỉ chủ đề tranh chấp.",
+          "toward": "Mang nghĩa \"hướng về phía\", sai kết hợp từ với \"dispute\".",
+          "above": "Mang nghĩa \"phía trên\", không tạo thành cụm nghĩa \"tranh chấp về\"."
         }
-      }
+      },
+      "id": "ex_05"
     },
     {
-      "id": "ex_03",
-      "type": "choice",
-      "difficulty": 3,
-      "prompt": "Not until the independent arbitration panel delivered its final binding ruling <u>_______</u> to sign the revised intellectual property cross-licensing agreement.",
-      "options": [
-        "did both pharmaceutical conglomerates agree",
-        "both pharmaceutical conglomerates agreed",
-        "had both pharmaceutical conglomerates agreed",
-        "that both pharmaceutical conglomerates agreed"
-      ],
-      "correctAnswer": "did both pharmaceutical conglomerates agree",
-      "explanation": {
-        "translation": "Mãi cho đến khi hội đồng trọng tài độc lập đưa ra phán quyết ràng buộc cuối cùng thì cả hai tập đoàn dược phẩm mới đồng ý ký hợp đồng cấp phép chéo sở hữu trí tuệ sửa đổi.",
-        "keySignal": "Cấu trúc đảo ngữ <mark>Not until</mark> với mệnh đề phụ ở thì Quá khứ đơn: <mark>Not until the panel delivered...</mark>.",
-        "rule": "Cơ chế hai tầng của Not until: Not until + S1 + V1 (giữ nguyên), + AUX + S2 + V2 (đảo ngữ mệnh đề chính).",
-        "whyCorrect": "Mệnh đề phụ sau 'Not until' giữ nguyên trật tự trực thuyết. Đảo ngữ chỉ xảy ra ở mệnh đề chính. Do hành động ở mệnh đề phụ diễn ra ở quá khứ đơn ('delivered'), mệnh đề chính diễn tả hành động tiếp sau cũng ở thì Quá khứ đơn, đảo trợ động từ 'did' lên trước chủ ngữ và giữ động từ nguyên thể 'agree'.",
-        "distractorBreakdown": {
-          "both pharmaceutical conglomerates agreed": "Bẫy bỏ quên đảo ngữ: Để mệnh đề chính ở trật tự câu khẳng định thông thường.",
-          "had both pharmaceutical conglomerates agreed": "Bẫy hòa hợp thì: Hành động đồng ý ký kết xảy ra SAU khi hội đồng ra phán quyết, không thể lùi về thì Quá khứ hoàn thành.",
-          "that both pharmaceutical conglomerates agreed": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc cú pháp: 'Not until' không dùng liên từ 'that' để kết nối mệnh đề chính."
-        }
-      }
-    },
-    {
-      "id": "ex_04",
-      "type": "choice",
-      "difficulty": 3,
-      "prompt": "So <u>_______</u> the technological complexity of the newly deployed artificial intelligence engine that external software consultants required six weeks of orientation.",
-      "options": [
-        "immense was",
-        "was immense",
-        "immense it was",
-        "did immense be"
-      ],
-      "correctAnswer": "immense was",
-      "explanation": {
-        "translation": "Độ phức tạp công nghệ của hệ thống trí tuệ nhân tạo mới được triển khai lớn đến mức các chuyên gia tư vấn phần mềm bên ngoài đã phải mất sáu tuần định hướng.",
-        "keySignal": "Cấu trúc câu bắt đầu bằng <mark>So</mark> kết hợp liên từ <mark>that</mark> ở vế sau diễn tả nguyên nhân - kết quả.",
-        "rule": "Đảo ngữ với So... That: So + Adj + be + S + THAT + Clause.",
-        "whyCorrect": "Theo công thức đảo ngữ với 'So', tính từ 'immense' đứng ngay sau 'So', tiếp theo là động từ to be 'was' hòa hợp với chủ ngữ số ít 'the technological complexity'.",
-        "distractorBreakdown": {
-          "was immense": "Bẫy trật tự từ: Đặt to be 'was' trước tính từ 'immense' là sai cấu trúc cú pháp đảo ngữ.",
-          "immense it was": "Bẫy thiếu đảo ngữ: Sử dụng đại từ giả 'it' và giữ nguyên trật tự câu trực thuyết 'it was' thay vì đảo động từ ra trước chủ ngữ.",
-          "did immense be": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp nghiêm trọng: Động từ to be ở dạng tính từ vị ngữ không mượn trợ động từ 'did' trong đảo ngữ."
-        }
-      }
-    },
-    {
-      "id": "ex_05",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "It was precisely during the global economic symposium in Zurich <u>_______</u> the multinational logistics conglomerate announced its ambitious zero-carbon fleet transition.",
+      "prompt": "Passengers must be at the gate _______ 25 minutes prior to boarding their flight.",
       "options": [
-        "that",
-        "when",
-        "where",
-        "which"
+        "at least",
+        "at much",
+        "in case",
+        "by then"
       ],
-      "correctAnswer": "that",
+      "correctAnswer": "at least",
       "explanation": {
-        "translation": "Chính là trong khuôn khổ hội nghị chuyên đề kinh tế toàn cầu tại Zurich mà tập đoàn hậu cần đa quốc gia đã công bố quá trình chuyển đổi đội xe phát thải ròng bằng không đầy tham vọng của mình.",
-        "keySignal": "Cấu trúc câu chẻ nhấn mạnh trạng ngữ thời gian: <mark>It was precisely during the symposium...</mark>.",
-        "rule": "Cleft Sentence nhấn mạnh Trạng từ: It is/was + Adverbial Modifier + THAT + S + V.",
-        "whyCorrect": "Trong câu chẻ (It-cleft), liên từ chuẩn mực và bắt buộc trong văn phong học thuật để nối mệnh đề nền tảng phía sau luôn là <span style=\"color: #22c55e; font-weight: bold;\">'that'</span>.",
+        "translation": "Hành khách phải có mặt tại cửa ra máy bay ít nhất 25 phút trước khi lên chuyến bay của mình.",
+        "keySignal": "_______ 25 minutes prior to boarding",
+        "rule": "Cụm từ chỉ mức tối thiểu trước con số/số lượng: \"at least + số lượng\" (ít nhất là...).",
+        "whyCorrect": "\"at least\" (ít nhất) đứng trước \"25 minutes\" để quy định khoảng thời gian tối thiểu hành khách phải có mặt trước giờ lên máy bay.",
         "distractorBreakdown": {
-          "when": "Bẫy ngữ nghĩa thời gian: Thí sinh thấy 'during the symposium' (chỉ thời gian) nên chọn 'when', nhưng trong câu chẻ học thuật chuẩn hóa, 'that' là từ kết nối chuẩn mực duy nhất.",
-          "where": "Bẫy trạng từ nơi chốn: Nhìn thấy địa danh 'in Zurich' nên vội vàng chọn 'where', vi phạm cấu trúc câu chẻ 'It was... that'.",
-          "which": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> chức năng cú pháp: 'which' là đại từ quan hệ thay thế cho danh từ bị khuyết trong mệnh đề quan hệ, trong khi mệnh đề phía sau đã hoàn chỉnh đầy đủ S-V-O."
+          "at much": "Không tồn tại cụm từ đúng ngữ pháp này (chỉ có \"at most\" - tối đa).",
+          "in case": "Liên từ mang nghĩa \"phòng khi\", theo sau phải là một mệnh đề hoặc đi với \"of + N\", không đứng trước con số \"25 minutes\".",
+          "by then": "Cụm trạng ngữ mang nghĩa \"đến lúc đó\", không dùng để bổ nghĩa số lượng thời gian trước \"25 minutes prior to...\"."
         }
-      }
+      },
+      "id": "ex_06"
     },
     {
-      "id": "ex_06",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The economic development summit will be held _____ the Xi’an Trade Tower on September 22.",
+      "options": [
+        "to",
+        "at",
+        "down",
+        "of"
+      ],
+      "correctAnswer": "at",
+      "explanation": {
+        "translation": "Hội nghị thượng đỉnh phát triển kinh tế sẽ được tổ chức tại Tòa tháp Thương mại Tây An vào ngày 22 tháng 9.",
+        "keySignal": "will be held _____ the Xi’an Trade Tower",
+        "rule": "Dùng giới từ \"at\" trước tên một địa điểm, tòa nhà cụ thể nơi diễn ra sự kiện (held at + tên tòa nhà/trung tâm).",
+        "whyCorrect": "\"at\" là giới từ chỉ địa điểm chính xác dùng trước tên tòa nhà cụ thể (\"the Xi’an Trade Tower\") khi nói về nơi tổ chức sự kiện.",
+        "distractorBreakdown": {
+          "to": "Giới từ chỉ hướng chuyển động đến, không dùng với động từ tĩnh \"be held\" (được tổ chức).",
+          "down": "Mang nghĩa \"xuống dưới\", sai ngữ nghĩa địa điểm.",
+          "of": "Chỉ sự sở hữu/thành phần, không chỉ địa điểm tổ chức sự kiện."
+        }
+      },
+      "id": "ex_07"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "At the summit [A] of the rugged mountain range did stand [B] a weather research observatory that [C] has recorded atmospheric data for several decades [D].",
+      "prompt": "Maternity and paternity entitlements are announced in late May but will not come into effect _____ July 3.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "between",
+        "against",
+        "until",
+        "behind"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "until",
       "explanation": {
-        "translation": "Trên đỉnh dãy núi gồ ghề tọa lạc một đài quan sát nghiên cứu thời tiết đã ghi nhận dữ liệu khí quyển suốt nhiều thập kỷ qua.",
-        "keySignal": "Cụm giới từ chỉ nơi chốn đứng đầu câu <mark>At the summit of the rugged mountain range</mark> kết hợp với trợ động từ <mark>did</mark> ở vị trí [B].",
-        "rule": "Đảo ngữ Nơi chốn (Locative Inversion): Prepositional phrase of place + Main Verb (nguyên động từ chia theo thì) + Noun Subject. TUYỆT ĐỐI KHÔNG mượn trợ động từ do/does/did.",
-        "whyCorrect": "Vị trí [B] sai vì đảo ngữ nơi chốn là hình thức đảo toàn bộ động từ chính ra trước chủ ngữ danh từ. Mượn trợ động từ 'did stand' là sai quy tắc. Phải sửa 'did stand' thành 'stood'.",
+        "translation": "Chế độ nghỉ thai sản cho mẹ và cha được công bố vào cuối tháng Năm nhưng sẽ không có hiệu lực cho đến ngày 3 tháng 7.",
+        "keySignal": "will not come into effect _____ July 3",
+        "rule": "Cấu trúc phủ định thời gian \"not ... until + mốc thời gian\" (chưa/không ... cho đến tận khi...).",
+        "whyCorrect": "\"until\" (cho đến khi) kết hợp với \"will not come into effect\" diễn đạt ý quy định chỉ bắt đầu có hiệu lực từ ngày 3 tháng 7.",
         "distractorBreakdown": {
-          "A (At the summit)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ địa điểm đóng vai trò trạng ngữ đưa lên đầu câu để kích hoạt đảo ngữ nơi chốn.",
-          "C (that)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Đại từ quan hệ 'that' làm chủ ngữ thay thế cho danh từ số ít 'observatory' trong mệnh đề xác định.",
-          "D (for several decades)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ khoảng thời gian kết hợp hoàn hảo với thì Hiện tại hoàn thành 'has recorded'."
+          "between": "Phải đi theo cặp \"between A and B\", không đứng trước một mốc thời gian đơn lẻ \"July 3\".",
+          "against": "Mang nghĩa \"chống lại, dựa vào\", không chỉ mốc thời gian hiệu lực.",
+          "behind": "Mang nghĩa \"phía sau\", sai nghĩa khi dùng với mốc thời gian \"July 3\"."
         }
-      }
+      },
+      "id": "ex_08"
     },
     {
-      "id": "ex_07",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The temperature will climb ______ the day with a high of 35 degree Celsius today.",
+      "options": [
+        "throughout",
+        "considering",
+        "unless",
+        "least"
+      ],
+      "correctAnswer": "throughout",
+      "explanation": {
+        "translation": "Nhiệt độ sẽ tăng lên trong suốt cả ngày với mức cao nhất là 35 độ C vào hôm nay.",
+        "keySignal": "climb ______ the day",
+        "rule": "throughout + khoảng thời gian = suốt, trong suốt khoảng thời gian đó.",
+        "whyCorrect": "Cần giới từ chỉ thời gian mang nghĩa 'trong suốt cả ngày' để diễn tả sự tăng nhiệt độ liên tục từ sáng đến chiều; 'throughout the day' là cụm chuẩn TOEIC.",
+        "distractorBreakdown": {
+          "considering": "Giới từ mang nghĩa 'xét đến, cân nhắc đến', không hợp với danh từ chỉ thời gian 'the day' trong ngữ cảnh nhiệt độ tăng dần.",
+          "unless": "Liên từ mang nghĩa 'trừ khi', phải đi kèm một mệnh đề (S + V) chứ không đứng trước cụm danh từ 'the day'.",
+          "least": "Từ hạn định/trạng từ mang nghĩa 'ít nhất', không đóng vai trò giới từ nối với 'the day'."
+        }
+      },
+      "id": "ex_09"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "No sooner [A] had the supervisory board finalized [B] the restructuring roadmap when [C] the labor union representatives staged an unexpected walkout [D].",
+      "prompt": "Before filing a report, you may want to check it ______ errors that might cause the report to be rejected b the ethics commission.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "in",
+        "for",
+        "over",
+        "from"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "for",
       "explanation": {
-        "translation": "Ban kiểm soát vừa mới hoàn tất lộ trình tái cấu trúc thì các đại diện công đoàn đã tiến hành một cuộc rời bàn họp bất ngờ để phản đối.",
-        "keySignal": "Cụm phó từ đảo ngữ <mark>No sooner had...</mark> ở đầu câu kết hợp với liên từ <mark>when</mark> ở vị trí [C].",
-        "rule": "Cặp liên từ tương quan đảo ngữ: No sooner had + S + V3/ed + THAN + S + V2/ed. 'When' chỉ đi kèm với 'Hardly / Scarcely'.",
-        "whyCorrect": "Vị trí [C] sai vì 'No sooner' bắt buộc phải đi với 'THAN' (do có tính từ so sánh hơn 'sooner'). Phải sửa 'when' thành 'than'.",
+        "translation": "Trước khi nộp báo cáo, bạn nên kiểm tra xem có lỗi nào có thể khiến báo cáo bị ủy ban đạo đức bác bỏ hay không.",
+        "keySignal": "check it ______ errors",
+        "rule": "check [something] for [errors/problems] = kiểm tra cái gì xem có lỗi/vấn đề hay không.",
+        "whyCorrect": "Động từ 'check' đi với giới từ 'for' theo cấu trúc 'check sth for sth' để diễn tả mục đích tìm kiếm, phát hiện lỗi sai.",
         "distractorBreakdown": {
-          "A (No sooner)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm từ phủ định thời gian chuẩn mực đứng đầu câu để nhấn mạnh hành động liên tiếp.",
-          "B (finalized)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Quá khứ phân từ kết hợp chuẩn xác với trợ động từ 'had' trong cấu trúc thì Quá khứ hoàn thành.",
-          "D (walkout)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ đếm được chỉ cuộc đình công, bãi công hoặc bỏ họp phản đối."
+          "in": "Không đi trong cụm 'check sth ___ errors'; 'check in' mang nghĩa làm thủ tục nhận phòng/lên máy bay.",
+          "over": "'Check over' đi liền với nhau mang nghĩa kiểm tra sơ bộ cái gì (không có tân ngữ chen giữa như 'check it over errors').",
+          "from": "Không kết hợp với 'check' để chỉ mục đích rà soát lỗi."
         }
-      }
+      },
+      "id": "ex_10"
     },
     {
-      "id": "ex_08",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "Only after did the forensic accountants inspect [A] the overseas transactions did the regulatory agency uncover [B] the covert accounting discrepancies orchestrated [C] by former executives [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "translation": "Chỉ sau khi các kế toán viên pháp y thanh tra các giao dịch ở nước ngoài thì cơ quan quản lý mới phát hiện ra những sai lệch kế toán ngầm do các cựu giám đốc dàn dựng.",
-        "keySignal": "Vị trí [A] đảo trợ động từ <mark>did</mark> ngay trong mệnh đề phụ đi sau liên từ <mark>Only after</mark>.",
-        "rule": "Cơ chế hai tầng với Only after: Mệnh đề phụ đi liền sau 'Only after' giữ nguyên trật tự trực thuyết (S + V). Đảo ngữ CHỈ ĐƯỢC DIỄN RA Ở MỆNH ĐỀ CHÍNH.",
-        "whyCorrect": "Vị trí [A] sai nghiêm trọng do đảo ngữ nhầm vị trí. Mệnh đề phụ chỉ thời gian sau 'Only after' không được đảo ngữ. Phải sửa 'did the forensic accountants inspect' thành 'the forensic accountants inspected'.",
-        "distractorBreakdown": {
-          "B (did the regulatory agency uncover)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Mệnh đề chính đã thực hiện đảo ngữ hoàn toàn chính xác với trợ động từ 'did' + chủ ngữ + V_bare.",
-          "C (orchestrated)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Quá khứ phân từ rút gọn mệnh đề quan hệ ở thể bị động (= which were orchestrated).",
-          "D (by former executives)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ tác nhân của hành động bị động."
-        }
-      }
-    },
-    {
-      "id": "ex_09",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "It was inside the state-of-the-art [A] subterranean laboratory where [B] the biomedical researchers engineered [C] the novel synthetic antimicrobial peptide [D].",
+      "prompt": "The exhibition reflects the diversity of the university this week ______ celebration of Martin Luther King, Jr.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "of",
+        "under",
+        "at",
+        "in"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "in",
       "explanation": {
-        "translation": "Chính là bên trong phòng thí nghiệm dưới lòng đất tối tân mà các nhà nghiên cứu y sinh đã thiết kế thành công chuỗi peptide kháng khuẩn tổng hợp mới.",
-        "keySignal": "Cấu trúc câu chẻ <mark>It was + [cụm trạng từ nơi chốn]...</mark> kết hợp với từ nối <mark>where</mark> ở vị trí [B].",
-        "rule": "Cleft Sentence nhấn mạnh Trạng ngữ: It is/was + Adverbial Modifier + THAT + S + V. Tiêu chuẩn khảo thí quốc tế không dùng 'where' trong câu chẻ.",
-        "whyCorrect": "Vị trí [B] sai vì đây là cấu trúc câu chẻ nhấn mạnh (It-cleft), không phải mệnh đề quan hệ thông thường. Liên từ nối bắt buộc phải là 'that'. Phải sửa 'where' thành 'that'.",
+        "translation": "Cuộc triển lãm phản ánh sự đa dạng của trường đại học trong tuần này nhằm tôn vinh Martin Luther King, Jr.",
+        "keySignal": "______ celebration of Martin Luther King, Jr.",
+        "rule": "in celebration of + N = nhằm kỷ niệm, tôn vinh ai/sự kiện gì.",
+        "whyCorrect": "Cụm giới từ cố định trong TOEIC là 'in celebration of' (để kỷ niệm/tôn vinh).",
         "distractorBreakdown": {
-          "A (state-of-the-art)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Tính từ ghép mang nghĩa hiện đại nhất, tối tân nhất.",
-          "C (engineered)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ vị ngữ thì Quá khứ đơn mang nghĩa chế tạo, thiết kế kỹ thuật y sinh.",
-          "D (peptide)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ thuật ngữ sinh hóa học chỉ chuỗi axit amin."
+          "of": "Không tạo thành cụm giới từ cố định '___ celebration of'.",
+          "under": "Mang nghĩa 'ở dưới, dưới sự...', không đi với 'celebration of'.",
+          "at": "Không dùng 'at celebration of' để diễn tả mục đích kỷ niệm."
         }
-      }
+      },
+      "id": "ex_11"
     },
     {
-      "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "The emergency alarm sounded [A] across the semiconductor facility, and into the courtyard ran they [B] to escape [C] the noxious chemical vapor plume [D].",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "When you advertise your product with an image or visual effects, you have to make that sale _______ 30 seconds.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "under",
+        "within",
+        "directly",
+        "only"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "within",
       "explanation": {
-        "translation": "Chuông báo động khẩn cấp vang lên khắp cơ sở bán dẫn, và họ chạy ùa vào sân trong để thoát khỏi luồng hơi hóa chất độc hại.",
-        "keySignal": "Cụm trạng từ chỉ hướng chuyển động <mark>into the courtyard</mark> kết hợp với chủ ngữ là đại từ nhân xưng <mark>they</mark> ở vị trí [B].",
-        "rule": "Quy tắc Đảo ngữ Nơi chốn & Chuyển động với Đại từ: Nếu chủ ngữ là Đại từ nhân xưng (Personal Pronoun: he, she, it, they, we...), TUYỆT ĐỐI KHÔNG ĐẢO NGỮ (Prep Phrase + Pronoun + Verb).",
-        "whyCorrect": "Vị trí [B] sai vì chủ ngữ là đại từ nhân xưng 'they'. Người bản xứ không bao giờ đảo động từ lên trước đại từ nhân xưng trong cấu trúc chỉ hướng. Phải sửa 'ran they' thành 'they ran'.",
+        "translation": "Khi quảng cáo sản phẩm bằng hình ảnh hoặc hiệu ứng thị giác, bạn phải chốt được đơn hàng đó trong vòng 30 giây.",
+        "keySignal": "make that sale _______ 30 seconds",
+        "rule": "within + khoảng thời gian = trong vòng (không quá khoảng thời gian đó).",
+        "whyCorrect": "Cần giới từ đứng trước khoảng thời gian '30 seconds' để chỉ giới hạn thời gian hoàn thành hành động; 'within' mang nghĩa 'trong vòng' rất tự nhiên và chuẩn ngữ pháp.",
         "distractorBreakdown": {
-          "A (sounded)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở thì Quá khứ đơn diễn tả âm thanh chuông báo động vang lên.",
-          "C (to escape)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ nguyên mẫu có 'to' diễn tả mục đích của hành động (Infinitive of purpose).",
-          "D (vapor plume)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ chuyên ngành chỉ cột khói / luồng hơi bốc lên."
+          "under": "Khi chỉ thời gian ít hơn một mức nào đó thường cần 'in under 30 seconds', không đứng trực tiếp kiểu 'make that sale under 30 seconds' bằng 'within'.",
+          "directly": "Là trạng từ ('trực tiếp'), không thể nối động từ/danh từ với cụm thời gian '30 seconds'.",
+          "only": "Là trạng từ/tính từ ('chỉ'), thiếu giới từ chỉ giới hạn thời gian trước '30 seconds'."
         }
-      }
+      },
+      "id": "ex_12"
     },
     {
-      "id": "ex_11",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "Little <u>_______</u> (the executive committee / suspect) that the rival telecommunications conglomerate had already registered the patent for the ultra-fast optical sensor.",
-      "options": [],
-      "correctAnswer": "did the executive committee suspect",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr. Rosenblatt’s presentation is scheduled to begin ______ approximately 9:00 A.M.",
+      "options": [
+        "in",
+        "on",
+        "for",
+        "at"
+      ],
+      "correctAnswer": "at",
       "explanation": {
-        "translation": "Ủy ban điều hành hầu như không mảy may ngờ rằng tập đoàn viễn thông đối thủ đã đăng ký bản quyền cho cảm biến quang học siêu tốc.",
-        "keySignal": "Phó từ bán phủ định <mark>Little</mark> đứng đầu câu kết hợp mệnh đề sau chia thì Quá khứ hoàn thành <mark>had already registered</mark>.",
-        "rule": "Đảo ngữ với Little: Little + did + S + V_bare (trong ngữ cảnh quá khứ).",
-        "whyCorrect": "'Little' mang nghĩa phủ định ('hầu như không biết/không ngờ'). Khi đứng đầu câu trong ngữ cảnh hành động đã qua, ta mượn trợ động từ 'did' đảo lên trước chủ ngữ 'the executive committee' và đưa động từ chính về nguyên mẫu 'suspect'.",
+        "translation": "Bài thuyết trình của ông Rosenblatt dự kiến sẽ bắt đầu vào khoảng 9 giờ sáng.",
+        "keySignal": "______ approximately 9:00 A.M.",
+        "rule": "at + mốc giờ cụ thể (dù có trạng từ 'approximately' đứng xen giữa).",
+        "whyCorrect": "Trước mốc giờ cụ thể ('9:00 A.M.') luôn dùng giới từ 'at'. Trạng từ 'approximately' chỉ bổ nghĩa cho con số giờ, không làm thay đổi giới từ.",
         "distractorBreakdown": {
-          "the executive committee suspected": "Bẫy trật tự trực thuyết: Quên đảo trợ động từ khi phó từ phủ định 'Little' đứng đầu câu.",
-          "did the executive committee suspected": "Bẫy lạm dụng quá khứ: Đã mượn trợ động từ 'did' nhưng vẫn chia động từ chính ở dạng quá khứ 'suspected'.",
-          "had the executive committee suspected": "Bẫy phối hợp thì: Hành động 'suspect' diễn ra ở thời điểm quá khứ đơn, hành vi đăng ký bằng sáng chế của đối thủ xảy ra trước đó mới dùng Quá khứ hoàn thành."
+          "in": "Dùng cho buổi trong ngày, tháng, năm, mùa hoặc khoảng thời gian dài, không dùng trước giờ cụ thể.",
+          "on": "Dùng cho ngày trong tuần hoặc ngày tháng cụ thể, không dùng cho mốc giờ.",
+          "for": "Dùng trước khoảng thời gian (bao lâu), không dùng trước mốc giờ cụ thể '9:00 A.M.'."
         }
-      }
+      },
+      "id": "ex_13"
     },
     {
-      "id": "ex_12",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "Only after the municipal council had approved the environmental mitigation plan <u>_______</u> (the construction enterprise / commence) drilling the subterranean drainage tunnels.",
-      "options": [],
-      "correctAnswer": "did the construction enterprise commence",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "______ a few flaws with the awfully designed package, the actual software is pretty good.",
+      "options": [
+        "Toward",
+        "Beside",
+        "Despite",
+        "Unless"
+      ],
+      "correctAnswer": "Despite",
       "explanation": {
-        "translation": "Chỉ sau khi hội đồng thành phố phê duyệt kế hoạch giảm thiểu tác động môi trường thì doanh nghiệp xây dựng mới bắt đầu khoan các đường hầm thoát nước ngầm.",
-        "keySignal": "Cấu trúc liên từ hai tầng <mark>Only after + S1 + had V3/ed</mark> đứng đầu câu.",
-        "rule": "Cơ chế hai tầng với Only after: Only after + clause, + did + S + V_bare.",
-        "whyCorrect": "Mệnh đề phụ sau 'Only after' giữ nguyên trật tự trực thuyết, còn mệnh đề chính bắt buộc phải đảo ngữ. Do hành động ở mệnh đề phụ dùng Quá khứ hoàn thành ('had approved'), mệnh đề chính diễn tả hành động tiếp theo trong quá khứ nên dùng trợ động từ 'did' + V_bare (<span style=\"color: #22c55e; font-weight: bold;\">'did the construction enterprise commence'</span>).",
+        "translation": "Mặc dù có một vài thiếu sót với phần bao bì được thiết kế tệ hại, bản thân phần mềm thực tế lại khá tốt.",
+        "keySignal": "______ a few flaws..., the actual software is pretty good",
+        "rule": "Despite + Cụm danh từ = Mặc dù (chỉ sự nhượng bộ, tương phản).",
+        "whyCorrect": "Sau chỗ trống là cụm danh từ ('a few flaws...') và hai vế mang nghĩa tương phản (bao bì tệ >< phần mềm tốt), nên dùng giới từ chỉ sự nhượng bộ 'Despite'.",
         "distractorBreakdown": {
-          "the construction enterprise commenced": "Bẫy trật tự trực thuyết: Bỏ quên trợ động từ đảo ngữ ở mệnh đề chính.",
-          "did the construction enterprise commenced": "Lỗi chia động từ: Vẫn giữ đuôi '-ed' ở động từ chính sau khi đã có trợ động từ 'did'.",
-          "had the construction enterprise commenced": "Bẫy hòa hợp thì: Việc khoan hầm xảy ra SAU khi phê duyệt kế hoạch nên phải chia thì Quá khứ đơn, không lùi về Quá khứ hoàn thành."
+          "Toward": "Mang nghĩa 'hướng về phía, đối với', không phù hợp với quan hệ nhượng bộ giữa hai vế.",
+          "Beside": "Mang nghĩa 'bên cạnh (vị trí)', không diễn tả sự tương phản giữa lỗi bao bì và chất lượng phần mềm.",
+          "Unless": "Là liên từ ('trừ khi'), bắt buộc theo sau bởi một mệnh đề có chủ ngữ và động từ, không dùng trước cụm danh từ 'a few flaws...'."
         }
-      }
+      },
+      "id": "ex_14"
     },
     {
-      "id": "ex_13",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "No sooner had the senior compliance officer detected the accounting anomaly <u>_______</u> (than / when / that) the internal audit committee launched an immediate investigation.",
-      "options": [],
-      "correctAnswer": "than",
+      "prompt": "Because of technology, it is possible for businesses to be run _______ remote places in the country.",
+      "options": [
+        "by",
+        "for",
+        "among",
+        "from"
+      ],
+      "correctAnswer": "from",
       "explanation": {
-        "translation": "Viên chức tuân thủ cấp cao vừa mới phát hiện ra điểm bất thường trong sổ sách kế toán thì ủy ban kiểm toán nội bộ đã ngay lập tức mở một cuộc điều tra.",
-        "keySignal": "Cấu trúc đảo ngữ thời gian <mark>No sooner had + S + V3/ed</mark>.",
-        "rule": "Cặp liên từ cố định: No sooner... THAN...",
-        "whyCorrect": "'No sooner' bản chất mang cấu trúc so sánh hơn ('sooner'), do đó liên từ tương quan bắt buộc đi kèm là <span style=\"color: #22c55e; font-weight: bold;\">'than'</span>. Tuyệt đối không dùng 'when' hay 'that'.",
+        "translation": "Nhờ có công nghệ, các doanh nghiệp có thể được điều hành từ những vùng xa xôi trong nước.",
+        "keySignal": "be run _______ remote places",
+        "rule": "run (a business) from + địa điểm = vận hành, điều hành (doanh nghiệp) từ đâu đó.",
+        "whyCorrect": "Trong ngữ cảnh làm việc/điều hành từ xa nhờ công nghệ, giới từ 'from' diễn tả xuất phát điểm hoặc nơi người điều hành đặt trụ sở/làm việc ('from remote places').",
         "distractorBreakdown": {
-          "when": "Bẫy lẫn lộn liên từ: 'when' chỉ đi kèm với 'Hardly / Scarcely / Barely', không đi với 'No sooner'.",
-          "that": "Bẫy cấu trúc So/Such: 'that' chỉ dùng trong cấu trúc kết quả 'so/such... that' hoặc câu chẻ.",
-          "then": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cú pháp: 'then' là phó từ, không đóng vai trò liên từ phụ thuộc để nối mệnh đề."
+          "by": "'By' thường chỉ tác nhân thực hiện hành động bị động (bởi ai) hoặc phương tiện, không chỉ điểm xuất phát/địa điểm điều hành từ xa.",
+          "for": "Mang nghĩa 'cho, vì', không hợp nghĩa điều hành doanh nghiệp từ các vùng xa.",
+          "among": "Mang nghĩa 'giữa (nhiều đối tượng)', không diễn tả việc vận hành từ xa nhờ công nghệ."
         }
-      }
+      },
+      "id": "ex_15"
     },
     {
-      "id": "ex_14",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "So delicate <u>_______</u> (be) the diplomatic negotiations surrounding the border demarcation that neither delegation issued an official press release.",
-      "options": [],
-      "correctAnswer": "were",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Because today is the 3rd anniversary of this store, all customers with coupons can get incredible discounts ____ 85 percent off.",
+      "options": [
+        "at",
+        "for",
+        "up to",
+        "on"
+      ],
+      "correctAnswer": "up to",
       "explanation": {
-        "translation": "Các cuộc đàm phán ngoại giao xoay quanh việc phân định biên giới nhạy cảm đến mức không phái đoàn nào đưa ra thông cáo báo chí chính thức.",
-        "keySignal": "Cấu trúc đảo ngữ <mark>So + Adj + be + S + that</mark>, chủ ngữ là danh từ số nhiều <mark>the diplomatic negotiations</mark>, động từ mệnh đề kết quả chia quá khứ đơn <mark>issued</mark>.",
-        "rule": "Đảo ngữ với So: So + Adj + was/were + Plural Subject + that + Clause.",
-        "whyCorrect": "Chủ ngữ sau to be là 'the diplomatic negotiations' (danh từ số nhiều), và sự việc xảy ra trong quá khứ (thể hiện qua động từ 'issued'). Do đó, to be bắt buộc phải chia ở dạng số nhiều thì Quá khứ đơn là <span style=\"color: #22c55e; font-weight: bold;\">'were'</span>.",
+        "translation": "Vì hôm nay là ngày kỷ niệm 3 năm thành lập cửa hàng, tất cả khách hàng có phiếu giảm giá đều có thể nhận được mức ưu đãi đáng kinh ngạc lên tới 85%.",
+        "keySignal": "discounts ____ 85 percent off",
+        "rule": "discounts up to + % off = giảm giá lên tới bao nhiêu phần trăm.",
+        "whyCorrect": "Cụm giới từ 'up to' mang nghĩa 'lên tới, tối đa là', cực kỳ phổ biến trong TOEIC khi nói về mức giảm giá hoặc giới hạn tối đa.",
         "distractorBreakdown": {
-          "was": "Bẫy hòa hợp chủ - vị: Không nhận ra 'negotiations' là danh từ số nhiều nên chia nhầm to be số ít 'was'.",
-          "are": "Bẫy thì hiện tại: Chia ở thì hiện tại mâu thuẫn với động từ quá khứ 'issued' ở mệnh đề sau.",
-          "had been": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Đảo ngữ của 'So + Adj' dùng trực tiếp động từ to be ở thì đơn (was/were), không dùng 'had been'."
+          "at": "'At' chỉ một mức giá/tỷ lệ cố định tại điểm đó, không diễn tả mức giảm tối đa như 'up to' trong quảng cáo khuyến mãi.",
+          "for": "Không dùng 'discounts for 85 percent off'; 'discount for' thường đi với đối tượng được giảm (e.g. for students).",
+          "on": "Không kết hợp trực tiếp với mức phần trăm giảm giá '85 percent off'."
         }
-      }
+      },
+      "id": "ex_16"
     },
     {
-      "id": "ex_15",
-      "type": "cloze",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Hand-carried baggage should be towed in the overhead compartment or _____ the seat in front of you.",
+      "options": [
+        "of",
+        "between",
+        "among",
+        "under"
+      ],
+      "correctAnswer": "under",
+      "explanation": {
+        "translation": "Hành lý xách tay phải được cất ở khoang hành lý phía trên hoặc dưới gầm ghế phía trước bạn.",
+        "keySignal": "or _____ the seat in front of you",
+        "rule": "under the seat = ở dưới gầm ghế.",
+        "whyCorrect": "Trong ngữ cảnh hướng dẫn trên máy bay, hành lý được cất ở khoang trên đầu hoặc dưới ('under') ghế phía trước.",
+        "distractorBreakdown": {
+          "of": "Chỉ sự sở hữu, không chỉ vị trí cất hành lý.",
+          "between": "Mang nghĩa 'ở giữa hai vật', phía sau chỉ có một danh từ số ít 'the seat'.",
+          "among": "Mang nghĩa 'ở giữa nhiều vật' (phải đi với danh từ số nhiều), không đi với 'the seat'."
+        }
+      },
+      "id": "ex_17"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "It was directly to the federal ombudsman <u>_______</u> (that / whom / which) the aerospace whistleblower submitted the confidential documentation on structural fatigue.",
-      "options": [],
-      "correctAnswer": "that",
+      "prompt": "The evaluation will be based primarily on some of the references rather than _____ the presentation itself.",
+      "options": [
+        "for",
+        "on",
+        "in",
+        "to"
+      ],
+      "correctAnswer": "on",
       "explanation": {
-        "translation": "Chính là trực tiếp gửi tới thanh tra liên bang mà người tố giác ngành hàng không vũ trụ đã nộp các tài liệu mật về sự mỏi kết cấu.",
-        "keySignal": "Cấu trúc câu chẻ nhấn mạnh <mark>It was + [cụm giới từ: directly to the federal ombudsman] + ...</mark>.",
-        "rule": "Câu chẻ (Cleft sentence) nhấn mạnh Trạng ngữ/Cụm giới từ: It was + Prep Phrase + THAT + S + V.",
-        "whyCorrect": "Trong văn phong khảo thí học thuật quốc tế (IELTS/TOEIC/THPTQG Chuyên), khi câu chẻ nhấn mạnh một cụm trạng từ hoặc cụm giới từ, liên từ chuẩn mực duy nhất kết nối mệnh đề phía sau bắt buộc phải là <span style=\"color: #22c55e; font-weight: bold;\">'that'</span>.",
+        "translation": "Việc đánh giá sẽ chủ yếu dựa trên một số tài liệu tham khảo hơn là dựa vào bản thân bài thuyết trình.",
+        "keySignal": "based primarily on ... rather than _____ the presentation",
+        "rule": "Cấu trúc song song với 'rather than': based on A rather than on B.",
+        "whyCorrect": "Liên từ 'rather than' nối hai cụm giới từ song song cùng phụ thuộc vào 'based primarily': 'on some of the references' và 'on the presentation itself'.",
         "distractorBreakdown": {
-          "whom": "Bẫy đại từ chỉ người: Thí sinh thấy 'ombudsman' (thanh tra) là người nên chọn 'whom', nhưng ở đây đối tượng nhấn mạnh là cả cụm giới từ 'to the federal ombudsman' chứ không phải tân ngữ danh từ đơn lẻ.",
-          "which": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> đối tượng: 'which' chỉ thay thế cho danh từ chỉ vật.",
-          "where": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> bản chất câu chẻ: 'where' chỉ dùng chỉ nơi chốn trong mệnh đề quan hệ thường, không dùng để nhấn mạnh cụm đối tượng giới từ trong câu chẻ."
+          "for": "Động từ 'base' đi với 'on', không đi với 'for'.",
+          "in": "Không dùng 'based in' ở đây ('based in' dùng để chỉ trụ sở đặt tại một địa điểm).",
+          "to": "Không dùng 'based to'."
         }
-      }
+      },
+      "id": "ex_18"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Voda’s founding partners attribute the company’s success _____ a strong focus on customer service.",
+      "options": [
+        "in",
+        "to",
+        "on",
+        "of"
+      ],
+      "correctAnswer": "to",
+      "explanation": {
+        "translation": "Các đối tác sáng lập của Voda cho rằng thành công của công ty là nhờ sự tập trung mạnh mẽ vào dịch vụ khách hàng.",
+        "keySignal": "attribute the company’s success _____ a strong focus",
+        "rule": "attribute A to B = cho rằng A là nhờ B / quy kết A cho B.",
+        "whyCorrect": "Đây là cụm động từ + giới từ kinh điển trong TOEIC: 'attribute A to B' (quy nguyên nhân của A cho B).",
+        "distractorBreakdown": {
+          "in": "Động từ 'attribute' không đi với giới từ 'in'.",
+          "on": "Động từ 'attribute' không đi với giới từ 'on'.",
+          "of": "Động từ 'attribute' không đi với giới từ 'of'."
+        }
+      },
+      "id": "ex_19"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "______ his leadership, this innovative method has been tested and is being implemented by thousands of workers in a broad range of organization.",
+      "options": [
+        "About",
+        "To",
+        "Under",
+        "Upon"
+      ],
+      "correctAnswer": "Under",
+      "explanation": {
+        "translation": "Dưới sự lãnh đạo của ông ấy, phương pháp sáng tạo này đã được thử nghiệm và đang được áp dụng bởi hàng nghìn nhân viên tại nhiều tổ chức khác nhau.",
+        "keySignal": "______ his leadership",
+        "rule": "under [someone's] leadership = dưới sự lãnh đạo của ai đó.",
+        "whyCorrect": "Cụm kết hợp tự nhiên và phổ biến trong văn phong công sở là 'under someone's leadership' (dưới sự lãnh đạo của ai).",
+        "distractorBreakdown": {
+          "About": "Mang nghĩa 'về', không hợp với 'his leadership'.",
+          "To": "Mang nghĩa 'tới, đối với', không tạo nghĩa 'dưới sự lãnh đạo'.",
+          "Upon": "Mang nghĩa 'ngay khi, dựa trên', không đi với 'leadership' trong ngữ cảnh này."
+        }
+      },
+      "id": "ex_20"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The Sales Department generated $1.75 billion in sales during the second quarter which was in line _____last year’s sales figure.",
+      "options": [
+        "with",
+        "in front",
+        "near",
+        "to"
+      ],
+      "correctAnswer": "with",
+      "explanation": {
+        "translation": "Phòng Kinh doanh đã tạo ra doanh thu 1,75 tỷ đô la trong quý hai, con số này tương đồng với mức doanh số của năm ngoái.",
+        "keySignal": "in line _____last year’s sales figure",
+        "rule": "in line with + N = phù hợp với, tương đương với, khớp với.",
+        "whyCorrect": "Cụm giới từ cố định 'in line with' mang nghĩa phù hợp, nhất quán hoặc tương đương với cái gì.",
+        "distractorBreakdown": {
+          "in front": "Mang nghĩa vị trí 'phía trước' và thiếu giới từ 'of' nếu muốn nối danh từ.",
+          "near": "Mang nghĩa 'gần (khoảng cách)', không đi sau 'in line' để chỉ sự tương đồng về số liệu.",
+          "to": "'In line' không đi với 'to'; cụm chuẩn là 'in line with'."
+        }
+      },
+      "id": "ex_21"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The manager announced that recent changes in the employee handbook will be explained ______ the company meeting.",
+      "options": [
+        "during",
+        "about",
+        "above",
+        "toward"
+      ],
+      "correctAnswer": "during",
+      "explanation": {
+        "translation": "Người quản lý thông báo rằng những thay đổi gần đây trong sổ tay nhân viên sẽ được giải thích trong cuộc họp công ty.",
+        "keySignal": "explained ______ the company meeting",
+        "rule": "during + N (sự kiện/khoảng thời gian) = trong suốt, trong khi diễn ra sự kiện gì.",
+        "whyCorrect": "Trước danh từ chỉ sự kiện ('the company meeting'), dùng giới từ 'during' để chỉ thời điểm hành động giải thích diễn ra.",
+        "distractorBreakdown": {
+          "about": "Mang nghĩa 'về', không chỉ khoảng thời gian diễn ra hành động ('explain' đã có đối tượng là 'recent changes').",
+          "above": "Mang nghĩa vị trí 'phía trên', không dùng cho sự kiện 'the company meeting'.",
+          "toward": "Mang nghĩa 'hướng về phía', không hợp với bối cảnh giải thích trong cuộc họp."
+        }
+      },
+      "id": "ex_22"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "______ the booming tourism industry, hotels and shopping centers are being built across Malaysia.",
+      "options": [
+        "In addition to",
+        "In order that",
+        "By means of",
+        "As a result of"
+      ],
+      "correctAnswer": "As a result of",
+      "explanation": {
+        "translation": "Nhờ vào ngành du lịch đang bùng nổ, các khách sạn và trung tâm mua sắm đang được xây dựng trên khắp Malaysia.",
+        "keySignal": "______ the booming tourism industry, hotels ... are being built",
+        "rule": "As a result of + Cụm danh từ = Do, nhờ vào (chỉ nguyên nhân).",
+        "whyCorrect": "Chỗ trống đứng trước cụm danh từ ('the booming tourism industry') và chỉ nguyên nhân dẫn đến kết quả ở vế sau, nên 'As a result of' là đáp án chính xác nhất.",
+        "distractorBreakdown": {
+          "In addition to": "Mang nghĩa 'ngoài ra, bên cạnh đó', không diễn tả quan hệ nguyên nhân - kết quả giữa du lịch bùng nổ và việc xây dựng khách sạn.",
+          "In order that": "Là liên từ chỉ mục đích ('để mà'), bắt buộc đi với một mệnh đề (S + V), không đứng trước cụm danh từ 'the booming tourism industry'.",
+          "By means of": "Mang nghĩa 'bằng phương tiện/cách thức gì', không phù hợp về nghĩa nguyên nhân ở câu này."
+        }
+      },
+      "id": "ex_23"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Dentists at Smile Clinic are available _____ consultation from Monday to Sunday between 9 A.M. ad 6 P.M.",
+      "options": [
+        "on",
+        "for",
+        "as",
+        "within"
+      ],
+      "correctAnswer": "for",
+      "explanation": {
+        "translation": "Các nha sĩ tại Phòng khám Smile sẵn sàng tư vấn từ thứ Hai đến Chủ Nhật, trong khoảng từ 9 giờ sáng đến 6 giờ chiều.",
+        "keySignal": "available _____ consultation",
+        "rule": "available for + N = sẵn sàng/có mặt để làm gì.",
+        "whyCorrect": "Tính từ 'available' kết hợp với giới từ 'for' trước danh từ để chỉ mục đích hoặc dịch vụ sẵn có ('available for consultation').",
+        "distractorBreakdown": {
+          "on": "Tính từ 'available' không đi với 'on' trước danh từ chỉ hoạt động/mục đích ('consultation').",
+          "as": "'As' mang nghĩa 'với tư cách là', không hợp khi ghép với danh từ chỉ hành động 'consultation' (sự tư vấn).",
+          "within": "Mang nghĩa 'trong phạm vi/trong vòng', không đi với 'available' để chỉ mục đích."
+        }
+      },
+      "id": "ex_24"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Coolduct air conditioning units are sold ____ more than thirty countries across Asia and Latin America",
+      "options": [
+        "with",
+        "in",
+        "over",
+        "up to"
+      ],
+      "correctAnswer": "in",
+      "explanation": {
+        "translation": "Các máy điều hòa không khí Coolduct được bán tại hơn ba mươi quốc gia trên khắp châu Á và châu Mỹ Latinh.",
+        "keySignal": "sold ____ more than thirty countries",
+        "rule": "be sold in + quốc gia/khu vực = được bán tại quốc gia/khu vực nào.",
+        "whyCorrect": "Động từ 'sold' cần giới từ chỉ địa điểm 'in' đứng trước cụm 'more than thirty countries' (trong đó 'more than' đã đóng vai trò chỉ số lượng 'hơn').",
+        "distractorBreakdown": {
+          "with": "Mang nghĩa 'với', không dùng để chỉ phạm vi địa lý nơi sản phẩm được bán.",
+          "over": "'Over' chỉ số lượng ('hơn') nhưng bản thân nó không thay thế giới từ chỉ nơi chốn 'in' trong 'sold in more than thirty countries'.",
+          "up to": "Mang nghĩa 'lên tới', không kết hợp tự nhiên trước 'more than thirty countries'."
+        }
+      },
+      "id": "ex_25"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Consumers must carefully read the nutritional facts indicated _____ the labels of food products they purchase",
+      "options": [
+        "of",
+        "as",
+        "next",
+        "on"
+      ],
+      "correctAnswer": "on",
+      "explanation": {
+        "translation": "Người tiêu dùng phải đọc kỹ thông tin dinh dưỡng được ghi trên nhãn của các sản phẩm thực phẩm mà họ mua.",
+        "keySignal": "indicated _____ the labels",
+        "rule": "on the label(s) = được ghi/in trên nhãn mác.",
+        "whyCorrect": "Thông tin được in trên bề mặt nhãn mác nên dùng giới từ 'on' ('on the labels').",
+        "distractorBreakdown": {
+          "of": "Chỉ sự sở hữu, không chỉ vị trí thông tin được in trên nhãn.",
+          "as": "Mang nghĩa 'như là, với tư cách là', sai nghĩa hoàn toàn.",
+          "next": "Nếu mang nghĩa 'bên cạnh' phải đi kèm giới từ 'to' ('next to'), không đứng một mình trước 'the labels'."
+        }
+      },
+      "id": "ex_26"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Crosswind Properties runs team building seminars every year to inspire collaboration _____ all of its employees.",
+      "options": [
+        "besides",
+        "since",
+        "among",
+        "around"
+      ],
+      "correctAnswer": "among",
+      "explanation": {
+        "translation": "Crosswind Properties tổ chức các hội thảo xây dựng đội ngũ hằng năm để truyền cảm hứng hợp tác giữa tất cả nhân viên của mình.",
+        "keySignal": "collaboration _____ all of its employees",
+        "rule": "among + danh từ số nhiều (từ 3 đối tượng trở lên) = giữa (nhiều người/vật).",
+        "whyCorrect": "Sự hợp tác diễn ra trong tập thể gồm nhiều nhân viên ('all of its employees'), nên dùng giới từ 'among'.",
+        "distractorBreakdown": {
+          "besides": "Mang nghĩa 'ngoài ra, bên cạnh', không hợp nghĩa sự hợp tác lẫn nhau giữa các nhân viên.",
+          "since": "Mang nghĩa 'kể từ khi' hoặc 'bởi vì', không dùng để nối danh từ 'collaboration' với 'all of its employees'.",
+          "around": "Mang nghĩa 'xung quanh', không dùng để diễn tả sự hợp tác giữa một nhóm người."
+        }
+      },
+      "id": "ex_27"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The outstanding balance on your previous billing statement must be paid _____ the last week of December to avoid penalties",
+      "options": [
+        "so",
+        "onto",
+        "at",
+        "by"
+      ],
+      "correctAnswer": "by",
+      "explanation": {
+        "translation": "Số dư chưa thanh toán trên bảng sao kê hóa đơn trước đó của bạn phải được trả chậm nhất vào tuần cuối cùng của tháng 12 để tránh bị phạt.",
+        "keySignal": "must be paid _____ the last week of December",
+        "rule": "by + mốc thời gian: trước / chậm nhất là vào lúc (chỉ hạn chót - deadline).",
+        "whyCorrect": "\"the last week of December\" là mốc thời gian hạn chót đi với động từ mang tính bắt buộc \"must be paid\", nên cần giới từ \"by\" (trước/chậm nhất là).",
+        "distractorBreakdown": {
+          "so": "Liên từ chỉ kết quả (\"vì vậy\"), phải đứng giữa hai mệnh đề, không đi trước cụm danh từ chỉ thời gian.",
+          "onto": "Giới từ chỉ sự di chuyển lên bề mặt (\"lên trên\"), không dùng cho mốc thời gian.",
+          "at": "Dùng cho thời điểm chính xác (at 5 p.m., at noon), không mang nghĩa hạn chót trước một tuần/thời điểm như \"by\"."
+        }
+      },
+      "id": "ex_28"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Passengers are reminded to follow travel safety guidelines while ______ the cruise ship to avoid accidents.",
+      "options": [
+        "across",
+        "into",
+        "aboard",
+        "through"
+      ],
+      "correctAnswer": "aboard",
+      "explanation": {
+        "translation": "Hành khách được nhắc nhở tuân thủ các hướng dẫn an toàn du lịch khi đang ở trên du thuyền để tránh tai nạn.",
+        "keySignal": "while ______ the cruise ship",
+        "rule": "aboard + phương tiện lớn (ship, plane, train): ở trên tàu/máy bay/tàu hỏa. Đây là cụm rút gọn \"while [they are] aboard the cruise ship\".",
+        "whyCorrect": "\"aboard\" là giới từ chuyên dùng cho tàu thủy, máy bay, tàu hỏa với nghĩa \"ở trên boong/trên tàu\".",
+        "distractorBreakdown": {
+          "across": "Nghĩa là \"băng qua, ngang qua\", không diễn tả trạng thái ở trên tàu.",
+          "into": "Nghĩa là \"vào bên trong\", chỉ hướng chuyển động chứ không dùng với \"while\" chỉ trạng thái đang ở trên tàu.",
+          "through": "Nghĩa là \"xuyên qua, thông qua\", không phù hợp ngữ cảnh ở trên du thuyền."
+        }
+      },
+      "id": "ex_29"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Daily shuttle service from the construction site to Crosswind Station is provided _____ the company to all workers.",
+      "options": [
+        "around",
+        "of",
+        "with",
+        "by"
+      ],
+      "correctAnswer": "by",
+      "explanation": {
+        "translation": "Dịch vụ xe đưa đón hằng ngày từ công trường đến ga Crosswind được công ty cung cấp cho toàn bộ công nhân.",
+        "keySignal": "is provided _____ the company",
+        "rule": "Câu bị động: be + V3/ed + by + tác nhân thực hiện hành động.",
+        "whyCorrect": "Động từ chia bị động \"is provided\" và phía sau là chủ thể thực hiện \"the company\", nên dùng giới từ \"by\" (bởi).",
+        "distractorBreakdown": {
+          "around": "Nghĩa là \"xung quanh / khoảng\", không dùng để giới thiệu tác nhân thực hiện hành động trong câu bị động.",
+          "of": "Nghĩa là \"của\", không đi sau \"is provided\" để chỉ đơn vị cung cấp dịch vụ.",
+          "with": "Nghĩa là \"với / bằng (công cụ)\", không dùng để chỉ chủ thể thực hiện hành động (\"the company\") trong cấu trúc bị động."
+        }
+      },
+      "id": "ex_30"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Mayor Stanley’s approval rating rose by 10 percentage points in September ____ the success of his health projects.",
+      "options": [
+        "such as",
+        "owing to",
+        "instead of",
+        "away from"
+      ],
+      "correctAnswer": "owing to",
+      "explanation": {
+        "translation": "Tỷ lệ ủng hộ Thị trưởng Stanley đã tăng 10 điểm phần trăm vào tháng 9 nhờ vào sự thành công của các dự án y tế của ông.",
+        "keySignal": "rose by 10 percentage points ... ____ the success of his health projects",
+        "rule": "owing to (= due to / because of) + N/NP: nhờ vào, do (chỉ nguyên nhân).",
+        "whyCorrect": "Phía sau chỗ trống là cụm danh từ \"the success of his health projects\" giải thích lý do tỷ lệ ủng hộ tăng, nên chọn \"owing to\" (nhờ vào/do).",
+        "distractorBreakdown": {
+          "such as": "Nghĩa là \"như là\", dùng để liệt kê ví dụ, không chỉ nguyên nhân.",
+          "instead of": "Nghĩa là \"thay vì\", mang nghĩa đối lập/thay thế, không phù hợp logic câu.",
+          "away from": "Nghĩa là \"cách xa khỏi\", không diễn tả nguyên nhân dẫn đến việc tăng tỷ lệ ủng hộ."
+        }
+      },
+      "id": "ex_31"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The “Green Architecture” seminar will begin _____ a keynote speech from Ecoland Corporation CEO Rodney Hunter.",
+      "options": [
+        "into",
+        "with",
+        "regarding",
+        "toward"
+      ],
+      "correctAnswer": "with",
+      "explanation": {
+        "translation": "Hội thảo \"Kiến trúc Xanh\" sẽ bắt đầu bằng bài phát biểu khai mạc của Giám đốc điều hành Tập đoàn Ecoland, ông Rodney Hunter.",
+        "keySignal": "will begin _____ a keynote speech",
+        "rule": "Cụm cố định: begin/start with + N (bắt đầu bằng cái gì).",
+        "whyCorrect": "Động từ \"begin\" kết hợp với giới từ \"with\" để chỉ sự kiện mở đầu (\"a keynote speech\").",
+        "distractorBreakdown": {
+          "into": "Nghĩa là \"vào trong\", không đi với \"begin\" theo nghĩa bắt đầu bằng một tiết mục/bài phát biểu.",
+          "regarding": "Nghĩa là \"về việc, liên quan đến\", không kết hợp với động từ \"begin\".",
+          "toward": "Nghĩa là \"hướng về phía\", sai kết hợp từ với \"begin\"."
+        }
+      },
+      "id": "ex_32"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Our stock has changed recently, but you may expect to receive all of our new tile samples _____ the next two weeks.",
+      "options": [
+        "outside",
+        "above",
+        "except",
+        "within"
+      ],
+      "correctAnswer": "within",
+      "explanation": {
+        "translation": "Kho hàng của chúng tôi gần đây có thay đổi, nhưng bạn có thể kỳ vọng nhận được toàn bộ mẫu gạch mới của chúng tôi trong vòng hai tuần tới.",
+        "keySignal": "receive all of our new tile samples _____ the next two weeks",
+        "rule": "within + khoảng thời gian: trong vòng (bao lâu).",
+        "whyCorrect": "\"the next two weeks\" là một khoảng thời gian; để diễn tả việc nhận hàng trong phạm vi khoảng thời gian đó, dùng \"within\" (trong vòng).",
+        "distractorBreakdown": {
+          "outside": "Nghĩa là \"bên ngoài\", không phù hợp nghĩa nhận mẫu thử trong khoảng thời gian.",
+          "above": "Nghĩa là \"bên trên / vượt quá\", không đi với khoảng thời gian để chỉ thời hạn giao hàng.",
+          "except": "Nghĩa là \"ngoại trừ\", sai nghĩa hoàn toàn."
+        }
+      },
+      "id": "ex_33"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "All tenants were notified by the building administration _____ the power outage scheduled for this Friday.",
+      "options": [
+        "since",
+        "unless",
+        "from",
+        "regarding"
+      ],
+      "correctAnswer": "regarding",
+      "explanation": {
+        "translation": "Tất cả người thuê nhà đã được ban quản lý tòa nhà thông báo về việc cắt điện dự kiến vào thứ Sáu này.",
+        "keySignal": "were notified ... _____ the power outage",
+        "rule": "regarding (= about / concerning) + N/NP: về việc, liên quan đến.",
+        "whyCorrect": "Phía sau là cụm danh từ \"the power outage scheduled for this Friday\" nêu nội dung được thông báo, nên chọn giới từ \"regarding\" (về việc).",
+        "distractorBreakdown": {
+          "since": "Dùng với mốc thời gian (\"từ khi\") hoặc làm liên từ + mệnh đề (\"bởi vì\"), không hợp nghĩa sau \"notified\".",
+          "unless": "Liên từ (\"trừ khi\"), phía sau bắt buộc là mệnh đề (S + V), không phải cụm danh từ.",
+          "from": "Nghĩa là \"từ\", không đi với \"notify sb...\" để giới thiệu nội dung thông báo (thường dùng of/about/regarding)."
+        }
+      },
+      "id": "ex_34"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Sign up for Times Mirror Cable Television by April 5 to get five sports channels _______ your choice of three movie channels at no extra charge.",
+      "options": [
+        "in addition",
+        "whichever",
+        "plus",
+        "whenever"
+      ],
+      "correctAnswer": "plus",
+      "explanation": {
+        "translation": "Hãy đăng ký Truyền hình Cáp Times Mirror trước ngày 5 tháng 4 để nhận năm kênh thể thao cộng thêm ba kênh phim tùy chọn mà không mất thêm phí.",
+        "keySignal": "five sports channels _______ your choice of three movie channels",
+        "rule": "plus + N/NP (= in addition to + N/NP): cộng thêm, cùng với.",
+        "whyCorrect": "Chỗ trống nối hai cụm danh từ (\"five sports channels\" và \"your choice of three movie channels\") theo nghĩa bổ sung, nên chọn giới từ \"plus\" (cộng với).",
+        "distractorBreakdown": {
+          "in addition": "Là trạng từ nối, muốn nối trực tiếp với cụm danh từ phía sau bắt buộc phải có \"to\" (in addition to).",
+          "whichever": "Đại từ/từ hạn định (\"bất cứ cái nào\"), không dùng để cộng thêm lựa chọn giữa hai cụm danh từ độc lập.",
+          "whenever": "Liên từ chỉ thời gian (\"bất cứ khi nào\"), phải theo sau bởi một mệnh đề (S + V)."
+        }
+      },
+      "id": "ex_35"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Returns of any clothing ordered from Laza Fashions online store must be made _______ 7 days of purchase for a full refund.",
+      "options": [
+        "every",
+        "within",
+        "whenever",
+        "notwithstanding"
+      ],
+      "correctAnswer": "within",
+      "explanation": {
+        "translation": "Việc trả lại bất kỳ trang phục nào đặt từ cửa hàng trực tuyến Laza Fashions phải được thực hiện trong vòng 7 ngày kể từ ngày mua để được hoàn tiền đầy đủ.",
+        "keySignal": "must be made _______ 7 days of purchase",
+        "rule": "within + khoảng thời gian + of + sự kiện: trong vòng ... kể từ khi...",
+        "whyCorrect": "\"7 days of purchase\" là khoảng thời gian giới hạn để được hoàn tiền, nên cần giới từ \"within\" (trong vòng).",
+        "distractorBreakdown": {
+          "every": "Nghĩa là \"mỗi\", mang nghĩa lặp lại định kỳ, không hợp nghĩa trả hàng trong thời hạn 7 ngày.",
+          "whenever": "Liên từ (\"bất cứ khi nào\"), phía sau phải là mệnh đề (S + V), không phải cụm danh từ \"7 days\".",
+          "notwithstanding": "Nghĩa là \"mặc dù / bất chấp\", sai hoàn toàn về nghĩa."
+        }
+      },
+      "id": "ex_36"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "_______ the new agreement, 10 percent of the profits generated by the book will go to the author",
+      "options": [
+        "According to",
+        "In case of",
+        "Resulting in",
+        "Away from"
+      ],
+      "correctAnswer": "According to",
+      "explanation": {
+        "translation": "Theo thỏa thuận mới, 10 phần trăm lợi nhuận tạo ra từ cuốn sách sẽ thuộc về tác giả.",
+        "keySignal": "_______ the new agreement, 10 percent of the profits ... will go to the author",
+        "rule": "According to + N/NP: Theo như (ai đó / tài liệu / thỏa thuận nào đó).",
+        "whyCorrect": "Câu dẫn nguồn quy định từ \"the new agreement\" (thỏa thuận mới), nên chọn cụm giới từ \"According to\" (theo như).",
+        "distractorBreakdown": {
+          "In case of": "Nghĩa là \"trong trường hợp xảy ra...\", không hợp nghĩa trích dẫn nội dung thỏa thuận.",
+          "Resulting in": "Nghĩa là \"dẫn đến kết quả là...\", sai logic nguyên nhân - kết quả.",
+          "Away from": "Nghĩa là \"cách xa khỏi\", sai nghĩa hoàn toàn."
+        }
+      },
+      "id": "ex_37"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ international pressure, the government decided not to follow the environmental policies.",
+      "options": [
+        "According",
+        "Whenever",
+        "Unless",
+        "Despite"
+      ],
+      "correctAnswer": "Despite",
+      "explanation": {
+        "translation": "Bất chấp áp lực quốc tế, chính phủ vẫn quyết định không tuân theo các chính sách môi trường đó.",
+        "keySignal": "_______ international pressure, the government decided not to follow",
+        "rule": "Despite / In spite of + N/NP/V-ing: Mặc dù, bất chấp.",
+        "whyCorrect": "Phía sau chỗ trống là cụm danh từ \"international pressure\" (không có động từ chia thì) và câu mang nghĩa nhượng bộ, nên chọn giới từ \"Despite\".",
+        "distractorBreakdown": {
+          "According": "Thiếu giới từ \"to\" (phải là \"According to\"), không thể đứng một mình trước danh từ.",
+          "Whenever": "Liên từ (\"bất cứ khi nào\"), phải theo sau bởi một mệnh đề (S + V).",
+          "Unless": "Liên từ (\"trừ khi\"), phải theo sau bởi một mệnh đề (S + V)."
+        }
+      },
+      "id": "ex_38"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "______ employee benefits, the Christopher Medical Center offers a generous amount of vacation time.",
+      "options": [
+        "For example",
+        "In terms of",
+        "Because",
+        "Whereas"
+      ],
+      "correctAnswer": "In terms of",
+      "explanation": {
+        "translation": "Xét về phúc lợi nhân viên, Trung tâm Y tế Christopher cung cấp một số ngày nghỉ phép rất hào phóng.",
+        "keySignal": "______ employee benefits, ...",
+        "rule": "In terms of + Cụm danh từ: Xét về mặt / Về phương diện...",
+        "whyCorrect": "Sau chỗ trống trước dấu phẩy chỉ là cụm danh từ 'employee benefits' (không có động từ), nên cần một giới từ. 'In terms of' (xét về mặt) phù hợp hoàn toàn về ngữ pháp và ý nghĩa.",
+        "distractorBreakdown": {
+          "For example": "'For example' (ví dụ như) là cụm trạng từ chuyển tiếp, thường đứng tách bằng dấu phẩy chứ không đóng vai trò giới từ đứng trước danh từ 'employee benefits'.",
+          "Because": "'Because' là liên từ (bởi vì), phía sau bắt buộc phải là mệnh đề (S + V), không đi với cụm danh từ 'employee benefits'.",
+          "Whereas": "'Whereas' là liên từ (trong khi đó), phía sau phải là mệnh đề (S + V), không đi với cụm danh từ."
+        }
+      },
+      "id": "ex_39"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Andrew Renzi’s promotion to the head of security was ______ his calm behavior during the Cairene Riot.",
+      "options": [
+        "due to",
+        "if",
+        "whereas",
+        "so that"
+      ],
+      "correctAnswer": "due to",
+      "explanation": {
+        "translation": "Việc thăng chức lên trưởng bộ phận an ninh của Andrew Renzi là nhờ vào thái độ bình tĩnh của anh ấy trong cuộc bạo loạn ở Cairo.",
+        "keySignal": "was ______ his calm behavior during the Cairene Riot",
+        "rule": "S + be + due to + Cụm danh từ / V-ing: là do, nhờ vào.",
+        "whyCorrect": "Sau chỗ trống là cụm danh từ 'his calm behavior...' (không có động từ chia thì), nên cần một giới từ. Cụm giới từ 'due to' đứng sau động từ 'was' diễn tả nguyên nhân rất chuẩn xác.",
+        "distractorBreakdown": {
+          "if": "'if' (nếu) là liên từ, theo sau phải là mệnh đề (S + V), không đi với cụm danh từ 'his calm behavior'.",
+          "whereas": "'whereas' (trong khi) là liên từ, theo sau phải là mệnh đề (S + V), không đi với cụm danh từ.",
+          "so that": "'so that' (để mà) là liên từ chỉ mục đích, theo sau phải là mệnh đề (S + V), không đi với cụm danh từ."
+        }
+      },
+      "id": "ex_40"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "We can attract and keep businesses in the region ______ providing the services they demand.",
+      "options": [
+        "to",
+        "by",
+        "since",
+        "until"
+      ],
+      "correctAnswer": "by",
+      "explanation": {
+        "translation": "Chúng ta có thể thu hút và giữ chân doanh nghiệp trong khu vực bằng cách cung cấp các dịch vụ họ cần.",
+        "keySignal": "______ providing (V-ing)",
+        "rule": "Giới từ 'by + V-ing' diễn tả cách thức, phương tiện thực hiện hành động ('bằng cách làm gì').",
+        "whyCorrect": "'by' là giới từ duy nhất trong 4 lựa chọn kết hợp tự nhiên với V-ing ('providing') để chỉ cách thức đạt mục tiêu.",
+        "distractorBreakdown": {
+          "to": "Sau 'to' chỉ mục đích là V-inf (để làm gì), không dùng V-ing 'providing' trong cấu trúc này.",
+          "since": "'since + mệnh đề/mốc thời gian' mang nghĩa 'kể từ khi' hoặc 'bởi vì', không dùng trực tiếp với V-ing để chỉ phương thức.",
+          "until": "'until' nghĩa là 'cho đến khi', không phù hợp nghĩa phương thức và hiếm khi đi trực tiếp với V-ing."
+        }
+      },
+      "id": "ex_41"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "During the meeting, several issues _______ the highway project were discussed by the site engineers.",
+      "options": [
+        "regarded",
+        "regard",
+        "regarding",
+        "regards"
+      ],
+      "correctAnswer": "regarding",
+      "explanation": {
+        "translation": "Trong cuộc họp, nhiều vấn đề liên quan đến dự án đường cao tốc đã được các kỹ sư công trường thảo luận.",
+        "keySignal": "several issues _______ the highway project were discussed",
+        "rule": "Giữa hai cụm danh từ trong câu đã có động từ chính (were discussed), dùng giới từ dạng -ing như regarding / concerning (= about: về, liên quan đến) để nối nghĩa.",
+        "whyCorrect": "\"regarding\" là giới từ rất hay gặp trong TOEIC (tương đương concerning/about), đặt giữa \"several issues\" và \"the highway project\" để chỉ các vấn đề liên quan đến dự án.",
+        "distractorBreakdown": {
+          "regarded": "Động từ quá khứ hoặc phân từ hai (thường đi với as trong cấu trúc be regarded as), không mang nghĩa \"về/liên quan đến\".",
+          "regard": "Động từ nguyên mẫu/số nhiều, không thể nối trực tiếp giữa danh từ issues và the highway project khi câu đã có động từ chính were discussed.",
+          "regards": "Động từ chia số ít hoặc danh từ, sai ngữ pháp ở vị trí nối giữa hai cụm danh từ."
+        }
+      },
+      "id": "ex_42"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ the 5 shortlisted applicants, only 2 were offered the position of content writer by the department head",
+      "options": [
+        "As",
+        "Yet",
+        "Of",
+        "All"
+      ],
+      "correctAnswer": "Of",
+      "explanation": {
+        "translation": "Trong số 5 ứng viên lọt vào danh sách rút gọn, chỉ có 2 người được trưởng bộ phận mời nhận vị trí chuyên viên viết nội dung.",
+        "keySignal": "_______ the 5 shortlisted applicants, only 2 were offered",
+        "rule": "Cấu trúc 'Of + tổng tập hợp, số lượng bộ phận + V': diễn tả 'trong số... thì có...'.",
+        "whyCorrect": "'Of' là giới từ mang nghĩa 'trong số', dùng chuẩn xác khi đối chiếu tập con ('only 2') với tập tổng ('the 5 shortlisted applicants').",
+        "distractorBreakdown": {
+          "As": "Giới từ/liên từ ('như là / bởi vì'); không dùng để tách lấy một phần từ tổng số (2 trong số 5).",
+          "Yet": "Liên từ/trạng từ ('tuy nhiên / vẫn chưa'); không đứng trước cụm danh từ để tạo cấu trúc chỉ số lượng bộ phận.",
+          "All": "Từ hạn định ('tất cả'); 'All the 5...' đứng trước dấu phẩy sẽ thiếu giới từ kết nối và mâu thuẫn với 'only 2'."
+        }
+      },
+      "id": "ex_43"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The owner confirmed that the shopping mall’s facilities will be upgraded _______ the next few months",
+      "options": [
+        "until",
+        "forward",
+        "from",
+        "over"
+      ],
+      "correctAnswer": "over",
+      "explanation": {
+        "translation": "Chủ sở hữu xác nhận rằng cơ sở vật chất của trung tâm thương mại sẽ được nâng cấp trong suốt vài tháng tới.",
+        "keySignal": "will be upgraded _______ the next few months",
+        "rule": "Giới từ 'over + khoảng thời gian tương lai (the next few months)' diễn tả hành động diễn ra xuyên suốt trong khoảng thời gian đó.",
+        "whyCorrect": "'over' diễn tả sự việc/quá trình nâng cấp diễn ra dần trong suốt khoảng thời gian 'the next few months'.",
+        "distractorBreakdown": {
+          "until": "Giới từ/liên từ chỉ mốc kết thúc ('cho đến khi'); thường đi với mốc thời gian cụ thể hoặc hành động kéo dài tới lúc dừng, không dùng tự nhiên với 'the next few months' cho việc nâng cấp dần.",
+          "forward": "Trạng từ/tính từ ('về phía trước'); không phải giới từ đứng trước 'the next few months'.",
+          "from": "Giới từ ('từ'); thiếu mốc thời gian kết thúc hoặc chỉ điểm bắt đầu chứ không diễn tả quá trình xuyên suốt vài tháng tới."
+        }
+      },
+      "id": "ex_44"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Reyman Steel is building a new warehouse _______ the street from its main manufacturing plant",
+      "options": [
+        "without",
+        "between",
+        "across",
+        "inside"
+      ],
+      "correctAnswer": "across",
+      "explanation": {
+        "translation": "Reyman Steel đang xây dựng một nhà kho mới ở bên kia đường đối diện với nhà máy sản xuất chính của mình.",
+        "keySignal": "_______ the street from its main manufacturing plant",
+        "rule": "Cụm giới từ chỉ vị trí cố định: 'across the street from + N' (bên kia đường đối diện với...).",
+        "whyCorrect": "'across' tạo thành cụm giới từ cố định 'across the street from' (bên kia đường tính từ/đối diện với).",
+        "distractorBreakdown": {
+          "without": "Giới từ ('không có'); vô nghĩa khi ghép với 'the street from'.",
+          "between": "Giới từ ('ở giữa'); cần hai đối tượng trở lên nối bằng 'and', không đi với 'the street from'.",
+          "inside": "Giới từ ('bên trong'); không thể ở 'bên trong con đường từ nhà máy'."
+        }
+      },
+      "id": "ex_45"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Our stock has changed recently, but you may expect to receive all of our new samples _______ the next 2 weeks.",
+      "options": [
+        "outside",
+        "above",
+        "except",
+        "within"
+      ],
+      "correctAnswer": "within",
+      "explanation": {
+        "translation": "Lượng hàng tồn kho của chúng tôi gần đây đã thay đổi, nhưng quý khách có thể kỳ vọng sẽ nhận được toàn bộ các mẫu mới của chúng tôi trong vòng 2 tuần tới.",
+        "keySignal": "receive all of our new samples _______ the next 2 weeks",
+        "rule": "Giới từ 'within + khoảng thời gian': trong vòng (không quá khoảng thời gian đó).",
+        "whyCorrect": "'within' mang nghĩa 'trong vòng', dùng với 'the next 2 weeks' để chỉ hạn mức thời gian nhận hàng.",
+        "distractorBreakdown": {
+          "outside": "Giới từ ('bên ngoài'); không hợp nghĩa thời hạn giao nhận hàng.",
+          "above": "Giới từ ('phía trên'); chỉ vị trí/mức độ cao hơn, không dùng cho khoảng thời gian 'the next 2 weeks'.",
+          "except": "Giới từ ('ngoại trừ'); sai nghĩa hoàn toàn trong ngữ cảnh hẹn thời gian nhận mẫu mới."
+        }
+      },
+      "id": "ex_46"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The reporter forecasted sunny weather _______ the Midwestern region for tomorrow",
+      "options": [
+        "among",
+        "throughout",
+        "without",
+        "until"
+      ],
+      "correctAnswer": "throughout",
+      "explanation": {
+        "translation": "Phóng viên dự báo thời tiết nắng ráo trên khắp khu vực Trung Tây vào ngày mai.",
+        "keySignal": "sunny weather _______ the Midwestern region",
+        "rule": "Giới từ 'throughout + khu vực/không gian': khắp toàn bộ khu vực đó.",
+        "whyCorrect": "'throughout' là giới từ chỉ phạm vi không gian ('khắp, trên toàn bộ'), đi đúng với 'the Midwestern region'.",
+        "distractorBreakdown": {
+          "among": "Giới từ ('trong số / giữa nhiều'); không đi với danh từ số ít chỉ một khu vực địa lý 'the Midwestern region'.",
+          "without": "Giới từ ('không có'); không hợp nghĩa dự báo thời tiết cho một vùng.",
+          "until": "Giới từ chỉ thời gian ('cho đến'); không dùng trước danh từ chỉ địa điểm 'the Midwestern region'."
+        }
+      },
+      "id": "ex_47"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The welcome activity is an opportunity to improve communication _______ volunteers before the project begins",
+      "options": [
+        "among",
+        "like",
+        "above",
+        "under"
+      ],
+      "correctAnswer": "among",
+      "explanation": {
+        "translation": "Hoạt động chào mừng là cơ hội để cải thiện khả năng giao tiếp giữa các tình nguyện viên trước khi dự án bắt đầu.",
+        "keySignal": "improve communication _______ volunteers",
+        "rule": "Giới từ 'among + danh từ số nhiều': giữa các đối tượng (từ 3 đối tượng trở lên).",
+        "whyCorrect": "'among' dùng trước danh từ số nhiều 'volunteers' để chỉ sự tương tác/giao tiếp giữa các tình nguyện viên với nhau.",
+        "distractorBreakdown": {
+          "like": "Giới từ ('giống như'); không dùng để chỉ sự giao tiếp giữa các thành viên với nhau.",
+          "above": "Giới từ ('ở trên'); sai nghĩa khi nói về giao tiếp giữa các tình nguyện viên.",
+          "under": "Giới từ ('ở dưới'); không phù hợp với ngữ cảnh kết nối giao tiếp giữa các tình nguyện viên."
+        }
+      },
+      "id": "ex_48"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Eastern Automotive is the largest producer of vehicle parts, _______ only Drier Ltd, in terms of annual profits",
+      "options": [
+        "within",
+        "behind",
+        "among",
+        "beyond"
+      ],
+      "correctAnswer": "behind",
+      "explanation": {
+        "translation": "Eastern Automotive là nhà sản xuất phụ tùng xe lớn nhất, chỉ xếp sau mỗi Drier Ltd, xét về lợi nhuận hằng năm.",
+        "keySignal": "_______ only Drier Ltd, in terms of annual profits",
+        "rule": "Cụm giới từ chỉ thứ hạng trong kinh doanh: 'behind only + tên đơn vị/công ty' (chỉ xếp sau mỗi...).",
+        "whyCorrect": "'behind' đi với 'only Drier Ltd' tạo thành cụm diễn tả thứ hạng 'chỉ đứng sau duy nhất Drier Ltd' xét về lợi nhuận hằng năm.",
+        "distractorBreakdown": {
+          "within": "Giới từ ('trong vòng / bên trong'); không diễn tả thứ hạng xếp sau một công ty khác.",
+          "among": "Giới từ ('trong số'); phía sau là một đối tượng số ít xác định ('only Drier Ltd') nên không dùng 'among'.",
+          "beyond": "Giới từ ('vượt ra ngoài'); không dùng trong cụm chỉ thứ hạng 'chỉ đứng sau'."
+        }
+      },
+      "id": "ex_49"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The temperature this morning is cool and pleasant, but it is expected to increase steadily _______ the day",
+      "options": [
+        "between",
+        "above",
+        "next to",
+        "throughout"
+      ],
+      "correctAnswer": "throughout",
+      "explanation": {
+        "translation": "Nhiệt độ sáng nay mát mẻ và dễ chịu, nhưng dự kiến sẽ tăng đều đặn trong suốt cả ngày.",
+        "keySignal": "increase steadily _______ the day",
+        "rule": "throughout + khoảng thời gian: trong suốt khoảng thời gian đó (throughout the day = suốt cả ngày).",
+        "whyCorrect": "Động từ 'increase steadily' diễn tả quá trình diễn ra liên tục từ đầu đến cuối ngày, nên giới từ 'throughout' (suốt, khắp) là chính xác nhất.",
+        "distractorBreakdown": {
+          "between": "'between' dùng cho hai đối tượng/mốc thời gian (between A and B), không đi với danh từ số ít 'the day'.",
+          "above": "'above' chỉ vị trí hoặc mức độ cao hơn, không dùng để chỉ khoảng thời gian kéo dài.",
+          "next to": "'next to' là giới từ chỉ vị trí (bên cạnh), không dùng cho thời gian."
+        }
+      },
+      "id": "ex_50"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Submissions of translated writings must include the original text _______ your translation",
+      "options": [
+        "along",
+        "as well as",
+        "altogether",
+        "also"
+      ],
+      "correctAnswer": "as well as",
+      "explanation": {
+        "translation": "Các bài dịch nộp lên phải bao gồm văn bản gốc cũng như bản dịch của bạn.",
+        "keySignal": "the original text _______ your translation",
+        "rule": "A as well as B: A cũng như B / A kèm theo B (dùng để nối hai danh từ hoặc cụm danh từ ngang hàng).",
+        "whyCorrect": "Cần từ nối hai cụm danh từ 'the original text' và 'your translation'. 'as well as' đóng vai trò cụm giới từ/liên kết mang nghĩa 'cũng như là, cùng với'.",
+        "distractorBreakdown": {
+          "along": "'along' thiếu giới từ 'with' (phải là 'along with' mới mang nghĩa cùng với).",
+          "altogether": "'altogether' là trạng từ (hoàn toàn/tổng cộng), không có chức năng nối hai cụm danh từ.",
+          "also": "'also' là trạng từ bổ nghĩa, không phải giới từ/liên từ nối trực tiếp hai cụm danh từ."
+        }
+      },
+      "id": "ex_51"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Hogan & Partners’ internship program gives law students the chance to learn _______ the guidance of seasoned attorneys",
+      "options": [
+        "within",
+        "under",
+        "behind",
+        "among"
+      ],
+      "correctAnswer": "under",
+      "explanation": {
+        "translation": "Chương trình thực tập của Hogan & Partners mang đến cho sinh viên luật cơ hội học hỏi dưới sự hướng dẫn của các luật sư dày dạn kinh nghiệm.",
+        "keySignal": "learn _______ the guidance of seasoned attorneys",
+        "rule": "under the guidance/supervision of + someone: dưới sự hướng dẫn/giám sát của ai đó.",
+        "whyCorrect": "Đây là cụm giới từ cố định trong TOEIC: 'under the guidance of' (dưới sự hướng dẫn của).",
+        "distractorBreakdown": {
+          "within": "'within' mang nghĩa 'trong phạm vi/trong vòng', không đi với 'the guidance of'.",
+          "behind": "'behind' mang nghĩa 'phía sau', sai ngữ nghĩa khi nói về sự hướng dẫn chuyên môn.",
+          "among": "'among' dùng với danh từ số nhiều (giữa nhiều người/vật), không đi với danh từ số ít 'guidance'."
+        }
+      },
+      "id": "ex_52"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Quezeda Grill offers free delivery to locations _______ five miles of its store but charges relatively high fee for longer trips",
+      "options": [
+        "about",
+        "on",
+        "within",
+        "up to"
+      ],
+      "correctAnswer": "within",
+      "explanation": {
+        "translation": "Quezeda Grill miễn phí giao hàng tới các địa điểm trong phạm vi 5 dặm tính từ cửa hàng nhưng tính phí khá cao cho các chuyến đi xa hơn.",
+        "keySignal": "locations _______ five miles of its store",
+        "rule": "within + khoảng cách + of + địa điểm: trong phạm vi bán kính bao xa tính từ một địa điểm.",
+        "whyCorrect": "Vế sau đối lập bằng 'for longer trips' (cho các chuyến đi xa hơn), cho thấy chỗ trống cần giới từ chỉ phạm vi bán kính 'within five miles of' (trong vòng 5 dặm từ...).",
+        "distractorBreakdown": {
+          "about": "'about' mang nghĩa 'khoảng/về', không diễn tả phạm vi giới hạn đi kèm 'of its store'.",
+          "on": "'on' không đi với khoảng cách bán kính 'five miles of its store'.",
+          "up to": "'up to' mang nghĩa 'lên tới/tối đa', nhưng cấu trúc chỉ bán kính quanh một địa điểm bắt buộc dùng 'within [khoảng cách] of [địa điểm]'."
+        }
+      },
+      "id": "ex_53"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Pattison Bank has been providing entry-level career opportunities to recent university graduates _______ years.",
+      "options": [
+        "in",
+        "following",
+        "for",
+        "during"
+      ],
+      "correctAnswer": "for",
+      "explanation": {
+        "translation": "Ngân hàng Pattison đã cung cấp các cơ hội nghề nghiệp đầu vào cho sinh viên mới tốt nghiệp đại học trong nhiều năm qua.",
+        "keySignal": "has been providing ... _______ years",
+        "rule": "for + khoảng thời gian (years, months, ten years...): dùng để chỉ độ dài thời gian, thường đi với thì hiện tại hoàn thành / hoàn thành tiếp diễn.",
+        "whyCorrect": "Thì hiện tại hoàn thành tiếp diễn 'has been providing' kết hợp với danh từ chỉ khoảng thời gian 'years' đòi hỏi giới từ 'for' (trong suốt nhiều năm).",
+        "distractorBreakdown": {
+          "in": "'in' đi với khoảng thời gian thường mang nghĩa 'sau bao lâu nữa' (trong tương lai) hoặc 'trong vòng' với động từ hoàn thành một hành động, không dùng với 'has been providing ... years'.",
+          "following": "'following' nghĩa là 'sau khi', không diễn tả khoảng thời gian kéo dài của thì hiện tại hoàn thành tiếp diễn.",
+          "during": "'during' đi với một danh từ/sự kiện xác định (during the summer), không đi với danh từ chỉ độ dài thời gian số nhiều như 'years'."
+        }
+      },
+      "id": "ex_54"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Eugine Rivera, who negotiated an agreement between 2 firms, reported that the details would be settled _______ the next several days",
+      "options": [
+        "within",
+        "close to",
+        "afterward",
+        "nearby"
+      ],
+      "correctAnswer": "within",
+      "explanation": {
+        "translation": "Eugine Rivera, người đã đàm phán thỏa thuận giữa 2 công ty, báo cáo rằng các chi tiết sẽ được giải quyết trong vòng vài ngày tới.",
+        "keySignal": "would be settled _______ the next several days",
+        "rule": "within + khoảng thời gian: trong vòng (trước khi hết khoảng thời gian đó).",
+        "whyCorrect": "Chỉ có 'within' vừa là giới từ vừa phù hợp ngữ nghĩa 'trong vòng vài ngày tới' khi nói về thời hạn giải quyết công việc.",
+        "distractorBreakdown": {
+          "close to": "'close to' mang nghĩa 'gần với' (vị trí hoặc số lượng xấp xỉ), không dùng để chỉ hạn chót hoàn thành trong tương lai.",
+          "afterward": "'afterward' là trạng từ (sau đó), không đứng trước cụm danh từ 'the next several days'.",
+          "nearby": "'nearby' là tính từ/trạng từ chỉ vị trí gần đó, không làm giới từ đứng trước cụm danh từ chỉ thời gian."
+        }
+      },
+      "id": "ex_55"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Ms. Mitchell is looking for an apartment _______ a train station so that she will not need to commute by car",
+      "options": [
+        "near",
+        "toward",
+        "adjacent",
+        "between"
+      ],
+      "correctAnswer": "near",
+      "explanation": {
+        "translation": "Cô Mitchell đang tìm một căn hộ gần ga tàu để cô ấy không phải đi làm bằng ô tô.",
+        "keySignal": "an apartment _______ a train station",
+        "rule": "near + địa điểm: gần địa điểm nào đó (không cần 'to'). Phân biệt với 'adjacent to' hoặc 'next to'.",
+        "whyCorrect": "Cần giới từ chỉ vị trí gần với 'a train station'. 'near' là giới từ đứng trực tiếp trước danh từ, còn 'adjacent' bẫy thí sinh vì thiếu 'to'.",
+        "distractorBreakdown": {
+          "toward": "'toward' chỉ hướng di chuyển (về phía), không dùng để mô tả vị trí cố định của căn hộ.",
+          "adjacent": "'adjacent' là tính từ, muốn nối với danh từ phía sau bắt buộc phải có 'to' (adjacent to a train station).",
+          "between": "'between' yêu cầu ít nhất hai đối tượng (between A and B), phía sau chỉ có một danh từ 'a train station'."
+        }
+      },
+      "id": "ex_56"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Buses leaving the city terminal were delayed due to icy conditions _______ the roads",
+      "options": [
+        "on",
+        "out",
+        "from",
+        "until"
+      ],
+      "correctAnswer": "on",
+      "explanation": {
+        "translation": "Các xe buýt rời bến xe thành phố đã bị trễ do tình trạng đóng băng trên các tuyến đường.",
+        "keySignal": "icy conditions _______ the roads",
+        "rule": "on the road(s): trên đường (chỉ bề mặt hoặc trạng thái mặt đường).",
+        "whyCorrect": "Mặt đường bị đóng băng nằm trên bề mặt đường nên dùng giới từ 'on' (on the roads).",
+        "distractorBreakdown": {
+          "out": "'out' không đứng một mình làm giới từ mang nghĩa 'trên mặt đường'.",
+          "from": "'from' chỉ xuất phát điểm (từ), không diễn tả tình trạng băng giá phủ trên mặt đường.",
+          "until": "'until' là giới từ/liên từ chỉ thời gian (cho đến khi), không dùng cho địa điểm 'the roads'."
+        }
+      },
+      "id": "ex_57"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Please inform Ms. Erwin of any complaints _______ those already discussed in today’s meeting.",
+      "options": [
+        "beyond",
+        "between",
+        "during",
+        "against"
+      ],
+      "correctAnswer": "beyond",
+      "explanation": {
+        "translation": "Vui lòng thông báo cho cô Erwin về bất kỳ khiếu nại nào ngoài những khiếu nại đã được thảo luận trong cuộc họp hôm nay.",
+        "keySignal": "any complaints _______ those already discussed",
+        "rule": "beyond + N/pronoun: ngoài ra, vượt ra ngoài (những gì đã nêu).",
+        "whyCorrect": "'beyond' ở đây mang nghĩa 'ngoài, thêm vào ngoài những cái đã có' (any complaints beyond those already discussed).",
+        "distractorBreakdown": {
+          "between": "'between' dùng cho hai đối tượng (between A and B), sai cấu trúc và nghĩa.",
+          "during": "'during' chỉ thời gian diễn ra sự việc, không đi với đại từ 'those' (những khiếu nại).",
+          "against": "'against' nghĩa là 'chống lại/dựa vào', không hợp nghĩa với 'những khiếu nại đã được thảo luận'."
+        }
+      },
+      "id": "ex_58"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The Golubovich House will be open _______ a special living-history program on Sunday",
+      "options": [
+        "from",
+        "around",
+        "for",
+        "by"
+      ],
+      "correctAnswer": "for",
+      "explanation": {
+        "translation": "Ngôi nhà Golubovich sẽ mở cửa cho một chương trình lịch sử sống đặc biệt vào Chủ nhật.",
+        "keySignal": "open _______ a special living-history program",
+        "rule": "be open for + sự kiện/mục đích: mở cửa phục vụ cho sự kiện gì đó.",
+        "whyCorrect": "Giới từ 'for' diễn tả mục đích: mở cửa để tổ chức/phục vụ cho một chương trình đặc biệt.",
+        "distractorBreakdown": {
+          "from": "'from' chỉ mốc bắt đầu thời gian hoặc nơi xuất phát, không dùng để chỉ mục đích mở cửa cho một sự kiện.",
+          "around": "'around' chỉ vị trí xung quanh hoặc thời gian ước lượng, không hợp nghĩa với 'a special program'.",
+          "by": "'by' chỉ tác nhân hoặc hạn chót thời gian, không diễn tả mục đích mở cửa."
+        }
+      },
+      "id": "ex_59"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Tourists praise Navala City’s world-class beaches _______ its hitorical attractions.",
+      "options": [
+        "as well as",
+        "yet",
+        "so that",
+        "when"
+      ],
+      "correctAnswer": "as well as",
+      "explanation": {
+        "translation": "Du khách ca ngợi những bãi biển đẳng cấp thế giới của thành phố Navala cũng như các điểm tham quan lịch sử của nó.",
+        "keySignal": "world-class beaches _______ its hitorical attractions",
+        "rule": "A as well as B: A cũng như B (nối hai danh từ/cụm danh từ có chức năng ngữ pháp tương đương).",
+        "whyCorrect": "Hai cụm danh từ 'world-class beaches' và 'its hitorical attractions' đều là tân ngữ của động từ 'praise', nên cần 'as well as' để nối mang nghĩa bổ sung 'cũng như là'.",
+        "distractorBreakdown": {
+          "yet": "'yet' là liên từ đẳng lập mang nghĩa tương phản (nhưng/tuy nhiên), không nối hai cụm danh từ đồng đẳng theo nghĩa bổ sung.",
+          "so that": "'so that' là liên từ chỉ mục đích, theo sau phải là một mệnh đề (S + V).",
+          "when": "'when' là liên từ chỉ thời gian, theo sau cần một mệnh đề (hoặc cụm rút gọn chỉ thời gian), không nối hai đối tượng được khen ngợi."
+        }
+      },
+      "id": "ex_60"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Ms. Travaglini filed the paperwork with the facilities department _______ a week ago",
+      "options": [
+        "beyond",
+        "over",
+        "past",
+        "through"
+      ],
+      "correctAnswer": "over",
+      "explanation": {
+        "translation": "Cô Travaglini đã nộp giấy tờ cho phòng cơ sở vật chất từ hơn một tuần trước.",
+        "keySignal": "_______ a week ago",
+        "rule": "over + số lượng/khoảng thời gian (+ ago): hơn (một khoảng thời gian trước). Ví dụ: over a week ago = hơn một tuần trước.",
+        "whyCorrect": "'over' đóng vai trò giới từ/từ chỉ lượng mang nghĩa 'hơn' (more than), tạo thành cụm tự nhiên và chuẩn xác 'over a week ago'.",
+        "distractorBreakdown": {
+          "beyond": "'beyond' không đứng trước cụm 'a week ago' để diễn đạt nghĩa 'hơn một tuần trước'.",
+          "past": "'past' dùng chỉ giờ (half past two) hoặc vị trí/trạng thái vượt qua, không kết hợp thành 'past a week ago'.",
+          "through": "'through' mang nghĩa 'xuyên qua/suốt', không đứng trước 'a week ago'."
+        }
+      },
+      "id": "ex_61"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Every attorney at the firm of Duncan and Hulce has practiced law _______ more than ten years",
+      "options": [
+        "at",
+        "for",
+        "on",
+        "by"
+      ],
+      "correctAnswer": "for",
+      "explanation": {
+        "translation": "Mọi luật sư tại công ty Duncan and Hulce đều đã hành nghề luật trong hơn mười năm.",
+        "keySignal": "has practiced law _______ more than ten years",
+        "rule": "for + khoảng thời gian (more than ten years): diễn tả hành động kéo dài bao lâu, đi với thì hiện tại hoàn thành.",
+        "whyCorrect": "Cụm 'more than ten years' là khoảng thời gian kết hợp với động từ thì hiện tại hoàn thành 'has practiced', nên chọn 'for'.",
+        "distractorBreakdown": {
+          "at": "'at' dùng cho mốc thời gian cụ thể (at 5 p.m.), không dùng với khoảng thời gian 'more than ten years'.",
+          "on": "'on' dùng cho ngày hoặc thứ (on Monday), không đi với khoảng thời gian nhiều năm.",
+          "by": "'by' mang nghĩa 'trước/tính đến' (dùng cho mốc thời gian hạn chót), không dùng với độ dài thời gian ở thì hiện tại hoàn thành."
+        }
+      },
+      "id": "ex_62"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "DG Feed Supply has shown strong growth heading _______ the end of the fiscal year.",
+      "options": [
+        "among",
+        "into",
+        "around",
+        "between"
+      ],
+      "correctAnswer": "into",
+      "explanation": {
+        "translation": "DG Feed Supply đã cho thấy sự tăng trưởng mạnh mẽ khi bước vào giai đoạn cuối năm tài chính.",
+        "keySignal": "heading _______ the end of the fiscal year",
+        "rule": "head into + giai đoạn/mốc thời gian: bước vào, tiến vào một giai đoạn nào đó (heading into the end of the fiscal year).",
+        "whyCorrect": "Cụm động từ/collocation 'heading into' mang nghĩa 'đang tiến vào/bước vào (một giai đoạn mới hoặc cuối kỳ)', rất phổ biến trong văn cảnh kinh doanh TOEIC.",
+        "distractorBreakdown": {
+          "among": "'among' nghĩa là 'trong số/giữa nhiều đối tượng', không đi với danh từ số ít 'the end' sau động từ chỉ hướng 'heading'.",
+          "around": "'around' mang nghĩa 'xung quanh/khoảng', không kết hợp tự nhiên với 'heading' để diễn tả việc tiến bước vào giai đoạn cuối năm.",
+          "between": "'between' đòi hỏi hai đối tượng (between A and B), không đứng trước một mốc duy nhất 'the end of the fiscal year'."
+        }
+      },
+      "id": "ex_63"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ the next few months, Camion Vehicles will add more features to its sedan.",
+      "options": [
+        "Provided",
+        "Applying",
+        "Toward",
+        "Over"
+      ],
+      "correctAnswer": "Over",
+      "explanation": {
+        "translation": "Trong vài tháng tới, Camion Vehicles sẽ bổ sung thêm nhiều tính năng cho dòng xe sedan của mình.",
+        "keySignal": "_______ the next few months, Camion Vehicles will add",
+        "rule": "Over + the next + khoảng thời gian: trong suốt khoảng thời gian sắp tới (diễn tả hành động/kế hoạch thực hiện dần trong thời gian đó).",
+        "whyCorrect": "'Over' đi với cụm 'the next few months' để chỉ khoảng thời gian sắp tới mà công ty sẽ thực hiện kế hoạch nâng cấp.",
+        "distractorBreakdown": {
+          "Provided": "'Provided (that)' là liên từ điều kiện (miễn là), theo sau phải là mệnh đề S + V, không đi với cụm danh từ 'the next few months'.",
+          "Applying": "'Applying' là V-ing (áp dụng/nộp đơn), không ghép nghĩa hợp lý với cụm thời gian 'the next few months'.",
+          "Toward": "'Toward' nghĩa là 'hướng tới/gần đến', thường đi với một mốc thời gian (toward the end of the month), không dùng cho cả khoảng thời gian 'the next few months' khi nói về hành động triển khai dần."
+        }
+      },
+      "id": "ex_64"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Our Portview branch is located _______ the central business district, between Burnside Avenue and Everette Street.",
+      "options": [
+        "on",
+        "to",
+        "for",
+        "in"
+      ],
+      "correctAnswer": "in",
+      "explanation": {
+        "translation": "Chi nhánh Portview của chúng tôi nằm tại khu thương mại trung tâm, giữa đại lộ Burnside và phố Everette.",
+        "keySignal": "located _______ the central business district",
+        "rule": "be located in + khu vực/thành phố/quận/nước: tọa lạc tại một khu vực địa lý.",
+        "whyCorrect": "Danh từ 'the central business district' là một khu vực khép kín/quận nên phải dùng giới từ 'in'.",
+        "distractorBreakdown": {
+          "on": "'on' dùng cho tên đường (on Burnside Avenue) hoặc bề mặt, không dùng cho khu vực/quận (district).",
+          "to": "'to' chỉ hướng chuyển động tới đâu, không dùng sau 'is located' để chỉ vị trí nằm bên trong một khu vực.",
+          "for": "'for' chỉ mục đích hoặc khoảng thời gian, không dùng để chỉ vị trí địa lý."
+        }
+      },
+      "id": "ex_65"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The Smeeville bus system will accept only Rove Fare cards _______ May 1 onward.",
+      "options": [
+        "now",
+        "from",
+        "while",
+        "when"
+      ],
+      "correctAnswer": "from",
+      "explanation": {
+        "translation": "Hệ thống xe buýt Smeeville sẽ chỉ chấp nhận thẻ Rove Fare kể từ ngày 1 tháng 5 trở đi.",
+        "keySignal": "_______ May 1 onward",
+        "rule": "from + mốc thời gian + onward(s): kể từ mốc thời gian đó trở đi.",
+        "whyCorrect": "Cụm cố định chỉ mốc thời gian bắt đầu và kéo dài về sau là 'from [date] onward'.",
+        "distractorBreakdown": {
+          "now": "'now' là trạng từ chỉ hiện tại, không ghép thành cụm 'now May 1 onward'.",
+          "while": "'while' là liên từ chỉ thời gian, theo sau cần mệnh đề hoặc V-ing, không đi với mốc ngày 'May 1 onward'.",
+          "when": "'when' là liên từ, theo sau cần mệnh đề S + V, không đi trực tiếp với mốc ngày 'May 1 onward'."
+        }
+      },
+      "id": "ex_66"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "After raising $45 million last year, Yamamoto Technologies is now _______ Seattle’s best-funded companies.",
+      "options": [
+        "into",
+        "over",
+        "among",
+        "across"
+      ],
+      "correctAnswer": "among",
+      "explanation": {
+        "translation": "Sau khi huy động được 45 triệu đô la vào năm ngoái, Yamamoto Technologies hiện nằm trong số những công ty được cấp vốn tốt nhất tại Seattle.",
+        "keySignal": "is now _______ Seattle’s best-funded companies",
+        "rule": "among + danh từ số nhiều: nằm trong số, thuộc nhóm những...",
+        "whyCorrect": "Danh từ số nhiều 'Seattle’s best-funded companies' đứng sau đòi hỏi giới từ 'among' để diễn đạt ý 'là một trong số các công ty...'.",
+        "distractorBreakdown": {
+          "into": "'into' chỉ sự chuyển động vào bên trong hoặc biến đổi, không đi sau 'is' để xếp hạng trong nhóm.",
+          "over": "'over' nghĩa là 'ở trên/vượt qua/hơn', không mang nghĩa 'nằm trong số'.",
+          "across": "'across' nghĩa là 'khắp/băng qua', thường đi với địa điểm (across Seattle), không đi với 'companies'."
+        }
+      },
+      "id": "ex_67"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "All employees should back up crucial data _______ switching over to the new software system on August 5",
+      "options": [
+        "before",
+        "of",
+        "what",
+        "so"
+      ],
+      "correctAnswer": "before",
+      "explanation": {
+        "translation": "Tất cả nhân viên nên sao lưu dữ liệu quan trọng trước khi chuyển sang hệ thống phần mềm mới vào ngày 5 tháng 8.",
+        "keySignal": "back up crucial data _______ switching over to the new software system",
+        "rule": "before + V-ing: trước khi làm gì đó ('before' đóng vai trò giới từ khi theo sau là danh động từ V-ing).",
+        "whyCorrect": "Cần giới từ chỉ trình tự thời gian đứng trước danh động từ 'switching over'. Theo logic, phải sao lưu dữ liệu trước khi chuyển đổi hệ thống nên chọn 'before'.",
+        "distractorBreakdown": {
+          "of": "'of' mang nghĩa 'của', sai hoàn toàn về nghĩa và cấu trúc sau 'back up crucial data'.",
+          "what": "'what' là đại từ nghi vấn/quan hệ, không nối cụm hành động 'back up' với V-ing 'switching over'.",
+          "so": "'so' là liên từ chỉ kết quả, theo sau phải là một mệnh đề hoàn chỉnh (S + V), không đi trực tiếp với V-ing."
+        }
+      },
+      "id": "ex_68"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Because of a mechanical failure in the production facility, Fizzy Bottlers will be closed _______ further notice",
+      "options": [
+        "around",
+        "through",
+        "except",
+        "until"
+      ],
+      "correctAnswer": "until",
+      "explanation": {
+        "translation": "Do sự cố cơ khí tại cơ sở sản xuất, Fizzy Bottlers sẽ đóng cửa cho đến khi có thông báo mới.",
+        "keySignal": "will be closed _______ further notice",
+        "rule": "until further notice: cho đến khi có thông báo mới (cụm cố định rất hay gặp trong TOEIC).",
+        "whyCorrect": "Đây là cụm thành ngữ/cụm giới từ cố định trong thông báo doanh nghiệp: 'until further notice'.",
+        "distractorBreakdown": {
+          "around": "'around' nghĩa là 'khoảng/xung quanh', không ghép với 'further notice'.",
+          "through": "'through' nghĩa là 'hết/xuyên suốt' (ví dụ through Friday), không dùng trong cụm 'further notice'.",
+          "except": "'except' nghĩa là 'ngoại trừ', không hợp ngữ pháp và nghĩa trước 'further notice'."
+        }
+      },
+      "id": "ex_69"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Employees _______ several departments have been encouraged to minimize costs.",
+      "options": [
+        "across",
+        "into",
+        "between",
+        "despite"
+      ],
+      "correctAnswer": "across",
+      "explanation": {
+        "translation": "Nhân viên ở nhiều phòng ban khác nhau đã được khuyến khích giảm thiểu chi phí.",
+        "keySignal": "Employees _______ several departments",
+        "rule": "across + danh từ số nhiều (nhóm, phòng ban, khu vực): mang nghĩa 'khắp, trên nhiều...' để diễn tả phạm vi trải rộng qua nhiều bộ phận.",
+        "whyCorrect": "Cần giới từ chỉ phạm vi trải rộng qua nhiều phòng ban ('employees across several departments' = nhân viên khắp các phòng ban), nên 'across' là chính xác nhất.",
+        "distractorBreakdown": {
+          "into": "Mang nghĩa 'vào trong' (chỉ sự chuyển động hướng vào bên trong), không phù hợp với ngữ cảnh nhân viên thuộc nhiều phòng ban.",
+          "between": "Thường dùng cho 2 đối tượng riêng biệt (between A and B), không dùng trước cụm danh từ số nhiều chung chung 'several departments' khi muốn chỉ phạm vi rộng khắp nhiều phòng ban.",
+          "despite": "Mang nghĩa 'mặc dù' (chỉ sự nhượng bộ), sai hoàn toàn về nghĩa và cấu trúc ngữ pháp trong câu."
+        }
+      },
+      "id": "ex_70"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Amari has scanned the grant application, and they will be submitted _______ the deadline",
+      "options": [
+        "along",
+        "over",
+        "during",
+        "before"
+      ],
+      "correctAnswer": "before",
+      "explanation": {
+        "translation": "Cô Amari đã quét đơn xin tài trợ và chúng sẽ được nộp trước hạn chót.",
+        "keySignal": "submitted _______ the deadline",
+        "rule": "before + mốc thời gian (the deadline, Friday, 5 P.M.): trước một thời điểm hoặc hạn chót.",
+        "whyCorrect": "'the deadline' là một mốc thời gian (hạn chót), nên dùng giới từ 'before' (trước hạn chót) là hợp nghĩa và đúng ngữ pháp nhất.",
+        "distractorBreakdown": {
+          "along": "Mang nghĩa 'dọc theo' (vị trí không gian) hoặc 'cùng với', không đi với mốc thời gian 'the deadline'.",
+          "over": "Khi dùng với thời gian, 'over + khoảng thời gian' mang nghĩa 'trong suốt', không dùng với mốc thời gian cụ thể như 'the deadline'.",
+          "during": "Chỉ đi với một khoảng thời gian hoặc sự kiện kéo dài (during the meeting/week), không đi với mốc thời gian kết thúc như 'the deadline'."
+        }
+      },
+      "id": "ex_71"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Visitors may tour the new printing plant facilities _______ the hours of 4 P.M. and 6 P.M.",
+      "options": [
+        "always",
+        "between",
+        "in",
+        "only"
+      ],
+      "correctAnswer": "between",
+      "explanation": {
+        "translation": "Khách tham quan có thể đi xem cơ sở nhà máy in mới trong khung giờ từ 4 giờ chiều đến 6 giờ chiều.",
+        "keySignal": "_______ the hours of 4 P.M. and 6 P.M.",
+        "rule": "between A and B (trong khoảng giữa A và B): dấu hiệu nhận biết kinh điển là từ 'and' nối hai mốc thời gian/địa điểm/con số.",
+        "whyCorrect": "Cụm 'the hours of 4 P.M. and 6 P.M.' có liên từ 'and' nối 2 mốc giờ, khớp chính xác với cấu trúc 'between ... and ...'.",
+        "distractorBreakdown": {
+          "always": "Là trạng từ chỉ tần suất ('luôn luôn'), không phải giới từ nên không đứng trước cụm danh từ 'the hours of...'.",
+          "in": "Không đi trong cấu trúc '... the hours of A and B' để chỉ khoảng thời gian từ A đến B.",
+          "only": "Là trạng từ/tính từ ('chỉ'), không thể làm giới từ nối với cụm danh từ 'the hours of 4 P.M. and 6 P.M.' trong ngữ cảnh này."
+        }
+      },
+      "id": "ex_72"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The mayor applauded the Wilton Clinic _______ its leadership in promoting the city’s public health programs",
+      "options": [
+        "at",
+        "for",
+        "of",
+        "to"
+      ],
+      "correctAnswer": "for",
+      "explanation": {
+        "translation": "Thị trưởng đã tán dương Phòng khám Wilton vì vai trò tiên phong trong việc thúc đẩy các chương trình y tế công cộng của thành phố.",
+        "keySignal": "applauded the Wilton Clinic _______ its leadership",
+        "rule": "applaud + tân ngữ + for + danh từ/V-ing: tán dương, khen ngợi ai/tổ chức nào vì điều gì.",
+        "whyCorrect": "Động từ 'applaud' đi cố định với giới từ 'for' (applaud sb for sth) để chỉ lý do được khen ngợi.",
+        "distractorBreakdown": {
+          "at": "Không kết hợp với động từ 'applaud' để chỉ lý do khen ngợi.",
+          "of": "Không đi sau cấu trúc 'applaud someone ... something'.",
+          "to": "Không dùng với 'applaud' để chỉ nguyên nhân/thành tích được tán dương."
+        }
+      },
+      "id": "ex_73"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Best practices in customer service are outlined _______ the training handbook.",
+      "options": [
+        "along",
+        "toward",
+        "over",
+        "throughout"
+      ],
+      "correctAnswer": "throughout",
+      "explanation": {
+        "translation": "Các phương pháp tốt nhất trong dịch vụ khách hàng được trình bày xuyên suốt cuốn sổ tay đào tạo.",
+        "keySignal": "outlined _______ the training handbook",
+        "rule": "throughout + danh từ (tài liệu, thời gian, khu vực): xuyên suốt, khắp toàn bộ.",
+        "whyCorrect": "'outlined throughout the training handbook' diễn tả các quy chuẩn được nêu xuyên suốt toàn bộ cuốn sổ tay đào tạo.",
+        "distractorBreakdown": {
+          "along": "Mang nghĩa 'dọc theo' (con đường, bờ sông), không dùng cho nội dung bên trong một cuốn sổ tay.",
+          "toward": "Mang nghĩa 'hướng về phía', sai nghĩa trong ngữ cảnh mô tả nội dung tài liệu.",
+          "over": "Mang nghĩa 'bên trên, vượt quá', không diễn tả ý thông tin được trình bày xuyên suốt tài liệu."
+        }
+      },
+      "id": "ex_74"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Starting this August, Gavelton Bike Tours will be leading group cycling trips _______ Paris to Berlin",
+      "options": [
+        "from",
+        "beside",
+        "along",
+        "after"
+      ],
+      "correctAnswer": "from",
+      "explanation": {
+        "translation": "Bắt đầu từ tháng Tám này, Gavelton Bike Tours sẽ dẫn các chuyến đạp xe theo nhóm từ Paris đến Berlin.",
+        "keySignal": "_______ Paris to Berlin",
+        "rule": "from [địa điểm A] to [địa điểm B]: từ điểm xuất phát A đến điểm đích B.",
+        "whyCorrect": "Phía sau có 'to Berlin' chỉ điểm đến, nên cần 'from' đứng trước 'Paris' để tạo thành cặp 'from A to B'.",
+        "distractorBreakdown": {
+          "beside": "Mang nghĩa 'bên cạnh', không tạo thành cặp chỉ điểm xuất phát đến đích với 'to Berlin'.",
+          "along": "Mang nghĩa 'dọc theo', không kết hợp với 'to Berlin' để chỉ lộ trình từ điểm đầu đến điểm cuối.",
+          "after": "Mang nghĩa 'sau khi', sai nghĩa và không đi với cấu trúc '... Paris to Berlin'."
+        }
+      },
+      "id": "ex_75"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Factory-floor managers must submit an inspection report at the end _______ their shift",
+      "options": [
+        "if",
+        "to",
+        "of",
+        "as"
+      ],
+      "correctAnswer": "of",
+      "explanation": {
+        "translation": "Các quản lý xưởng sản xuất phải nộp báo cáo kiểm tra vào cuối ca làm việc của họ.",
+        "keySignal": "at the end _______ their shift",
+        "rule": "at the end of + danh từ: vào lúc kết thúc cái gì (ca làm việc, tháng, cuộc họp...).",
+        "whyCorrect": "Cụm cố định trong TOEIC là 'at the end of + N', nghĩa là vào cuối của ca làm việc ('their shift').",
+        "distractorBreakdown": {
+          "if": "Là liên từ điều kiện ('nếu'), không đứng giữa 'the end' và cụm danh từ 'their shift'.",
+          "to": "Không đi trong cụm cố định chỉ thời điểm kết thúc của một sự việc/ca làm ('at the end ___').",
+          "as": "Mang nghĩa 'như là / khi', không tạo thành cụm giới từ cố định 'at the end of'."
+        }
+      },
+      "id": "ex_76"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Weaving Fire is the most popular television show _______ women ages 18-34",
+      "options": [
+        "among",
+        "toward",
+        "within",
+        "along"
+      ],
+      "correctAnswer": "among",
+      "explanation": {
+        "translation": "Weaving Fire là chương trình truyền hình phổ biến nhất trong nhóm phụ nữ từ 18 đến 34 tuổi.",
+        "keySignal": "popular _______ women ages 18-34",
+        "rule": "popular among/with + danh từ số nhiều (nhóm người): phổ biến, được ưa chuộng trong nhóm đối tượng nào đó.",
+        "whyCorrect": "Sau chỗ trống là nhóm đối tượng số nhiều ('women ages 18-34'), đi sau tính từ 'popular' nên dùng 'among' (trong số, trong nhóm).",
+        "distractorBreakdown": {
+          "toward": "Mang nghĩa 'hướng tới', không diễn tả mức độ phổ biến trong một nhóm đối tượng.",
+          "within": "Mang nghĩa 'bên trong phạm vi/giới hạn' (thời gian, không gian, tổ chức), không dùng với tính từ 'popular' để chỉ nhóm người ưa chuộng.",
+          "along": "Mang nghĩa 'dọc theo', sai nghĩa hoàn toàn."
+        }
+      },
+      "id": "ex_77"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The factory will be situated away _______ the city’s residential area to reduce complaints about noise and emissions.",
+      "options": [
+        "from",
+        "about",
+        "with",
+        "out"
+      ],
+      "correctAnswer": "from",
+      "explanation": {
+        "translation": "Nhà máy sẽ được đặt cách xa khu dân cư của thành phố để giảm thiểu khiếu nại về tiếng ồn và khí thải.",
+        "keySignal": "situated away _______ the city’s residential area",
+        "rule": "away from + địa điểm: cách xa một nơi nào đó.",
+        "whyCorrect": "Cụm cố định 'away from' mang nghĩa 'cách xa khỏi' khu dân cư của thành phố.",
+        "distractorBreakdown": {
+          "about": "Không đi với 'away' để chỉ khoảng cách tách biệt khỏi một địa điểm.",
+          "with": "Không tạo thành cụm giới từ đúng với 'away'.",
+          "out": "Thường đi trước 'of' (out of), không đi sau 'away' để nối với 'the city’s residential area'."
+        }
+      },
+      "id": "ex_78"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Professor Benguigui will present his paper _______ the natural history conference tomorrow",
+      "options": [
+        "by",
+        "at",
+        "of",
+        "on"
+      ],
+      "correctAnswer": "at",
+      "explanation": {
+        "translation": "Giáo sư Benguigui sẽ trình bày bài nghiên cứu của mình tại hội nghị lịch sử tự nhiên vào ngày mai.",
+        "keySignal": "present his paper _______ the natural history conference",
+        "rule": "at + sự kiện/hội nghị (at the conference, at the meeting, at the event): tại sự kiện nào đó.",
+        "whyCorrect": "Danh từ chỉ sự kiện 'the natural history conference' đi với giới từ 'at' để diễn tả địa điểm/sự kiện diễn ra hoạt động thuyết trình.",
+        "distractorBreakdown": {
+          "by": "Chỉ phương tiện, tác nhân hoặc mốc thời gian ('trước lúc'), không dùng để chỉ địa điểm diễn ra hội nghị.",
+          "of": "Chỉ sở hữu hoặc thuộc về, không phù hợp đứng sau cụm 'present his paper' để chỉ nơi trình bày.",
+          "on": "Không dùng 'on' cho sự kiện hội nghị trong ngữ cảnh 'tại hội nghị' (dùng 'at the conference')."
+        }
+      },
+      "id": "ex_79"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "North River Linens promises next-day shipping _______ Asia",
+      "options": [
+        "without",
+        "between",
+        "throughout",
+        "along"
+      ],
+      "correctAnswer": "throughout",
+      "explanation": {
+        "translation": "Công ty North River Linens cam kết giao hàng vào ngày hôm sau trên khắp châu Á.",
+        "keySignal": "next-day shipping _______ Asia",
+        "rule": "throughout + khu vực địa lý/đất nước/châu lục: khắp toàn bộ khu vực đó.",
+        "whyCorrect": "'throughout Asia' mang nghĩa 'trên khắp châu Á', diễn tả phạm vi phủ sóng dịch vụ giao hàng toàn khu vực.",
+        "distractorBreakdown": {
+          "without": "Mang nghĩa 'mà không có', vô nghĩa khi đứng trước khu vực địa lý 'Asia' trong lời cam kết giao hàng.",
+          "between": "Phải có ít nhất 2 đối tượng (between A and B) hoặc danh từ số nhiều, không dùng với một danh từ khu vực số ít 'Asia'.",
+          "along": "Mang nghĩa 'dọc theo' (đường, sông, bờ biển), không dùng cho toàn bộ châu lục 'Asia'."
+        }
+      },
+      "id": "ex_80"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Franklin Bookstore will be moving next month _______ a larger location on Queen Street",
+      "options": [
+        "to",
+        "at",
+        "out",
+        "over"
+      ],
+      "correctAnswer": "to",
+      "explanation": {
+        "translation": "Nhà sách Franklin sẽ chuyển đến một địa điểm lớn hơn trên đường Queen vào tháng tới.",
+        "keySignal": "moving next month _______ a larger location",
+        "rule": "move to + địa điểm mới: chuyển đến, dời tới một nơi mới.",
+        "whyCorrect": "Động từ 'move' chỉ hướng di chuyển đến địa điểm mới ('a larger location') đi với giới từ 'to' (trạng ngữ 'next month' chen vào giữa không làm đổi giới từ).",
+        "distractorBreakdown": {
+          "at": "Chỉ vị trí tĩnh tại một điểm, không dùng với động từ chỉ sự dịch chuyển 'moving' để chỉ đích đến.",
+          "out": "Thiếu 'of' (move out of = chuyển ra khỏi) và không hợp nghĩa khi chuyển đến một địa điểm lớn hơn.",
+          "over": "Không dùng 'move over + địa điểm' để diễn tả việc dời trụ sở/cửa hàng sang địa chỉ mới."
+        }
+      },
+      "id": "ex_81"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ joining Keller Fox Ltd., Ms. Jang was the vice president of sales at Cortiss Hotels.",
+      "options": [
+        "Prior to",
+        "Compared to",
+        "Ever since",
+        "According to"
+      ],
+      "correctAnswer": "Prior to",
+      "explanation": {
+        "translation": "Trước khi gia nhập Keller Fox Ltd., bà Jang từng là phó chủ tịch bộ phận kinh doanh tại Cortiss Hotels.",
+        "keySignal": "_______ joining Keller Fox Ltd., Ms. Jang was...",
+        "rule": "Prior to + danh từ/V-ing (= Before + N/V-ing): trước khi làm gì / trước thời điểm nào đó.",
+        "whyCorrect": "Mệnh đề chính dùng quá khứ đơn ('was') kể về chức vụ cũ, nên cụm mở đầu + V-ing ('joining') phải mang nghĩa 'Trước khi gia nhập', chọn 'Prior to'.",
+        "distractorBreakdown": {
+          "Compared to": "Mang nghĩa 'so với', không hợp nghĩa khi so sánh hành động gia nhập công ty mới với chức vụ trước đây.",
+          "Ever since": "Mang nghĩa 'kể từ khi', nhưng mệnh đề chính chia quá khứ đơn ('was') chứ không phải hiện tại hoàn thành, và sai logic thời gian.",
+          "According to": "Mang nghĩa 'theo như' (trích dẫn nguồn/người nói), không đi với V-ing 'joining' để chỉ thời gian."
+        }
+      },
+      "id": "ex_82"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ its discounts for new customers, Teratran Phone's service plans are considered inferior by many.",
+      "options": [
+        "Far from",
+        "Despite",
+        "Among",
+        "Instead of"
+      ],
+      "correctAnswer": "Despite",
+      "explanation": {
+        "translation": "Mặc dù có các chương trình giảm giá cho khách hàng mới, các gói dịch vụ của Teratran Phone vẫn bị nhiều người đánh giá là kém chất lượng hơn.",
+        "keySignal": "Sau chỗ trống là cụm danh từ \"its discounts for new customers\" và hai vế tương phản (có giảm giá >< dịch vụ bị coi là kém hơn)",
+        "rule": "Despite + N/cụm N/V-ing: mặc dù... (giới từ chỉ sự nhượng bộ).",
+        "whyCorrect": "Sau chỗ trống là cụm danh từ và nghĩa hai vế đối lập nhau, nên giới từ \"Despite\" (mặc dù) là đáp án chính xác.",
+        "distractorBreakdown": {
+          "Far from": "Mang nghĩa \"còn lâu mới / hoàn toàn không\", không hợp nghĩa khi đặt trước \"its discounts for new customers\".",
+          "Among": "Mang nghĩa \"trong số / ở giữa\", không diễn tả sự nhượng bộ/tương phản giữa \"giảm giá\" và \"bị đánh giá kém\".",
+          "Instead of": "Mang nghĩa \"thay vì\", không hợp logic câu (không thể nói \"thay vì các gói giảm giá, dịch vụ bị coi là kém\")."
+        }
+      },
+      "id": "ex_83"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The afternoon flight from Tokyo has been cancelled _______ a mechanical problem",
+      "options": [
+        "as much as",
+        "due to",
+        "because",
+        "in case"
+      ],
+      "correctAnswer": "due to",
+      "explanation": {
+        "translation": "Chuyến bay buổi chiều từ Tokyo đã bị hủy do một sự cố kỹ thuật.",
+        "keySignal": "Sau chỗ trống là cụm danh từ \"a mechanical problem\" (không có động từ chia thì)",
+        "rule": "Due to + N/cụm N: bởi vì / do... (cụm giới từ chỉ nguyên nhân, phân biệt với because + S + V).",
+        "whyCorrect": "\"a mechanical problem\" là cụm danh từ nên cần giới từ chỉ nguyên nhân \"due to\" thay vì liên từ \"because\".",
+        "distractorBreakdown": {
+          "as much as": "Mang nghĩa \"nhiều như / ngang bằng\", không chỉ nguyên nhân.",
+          "because": "Là liên từ chỉ nguyên nhân, bắt buộc đi với mệnh đề S + V, không đi trực tiếp với cụm danh từ \"a mechanical problem\".",
+          "in case": "Là liên từ (\"phòng khi\"), đi với mệnh đề S + V và sai nghĩa."
+        }
+      },
+      "id": "ex_84"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Amari has scanned the grant applications, and they will be submitted _______ the deadline.",
+      "options": [
+        "along",
+        "over",
+        "during",
+        "before"
+      ],
+      "correctAnswer": "before",
+      "explanation": {
+        "translation": "Cô Amari đã quét các đơn xin tài trợ, và chúng sẽ được nộp trước hạn chót.",
+        "keySignal": "Động từ \"be submitted\" (được nộp) kết hợp với danh từ chỉ mốc thời gian \"the deadline\" (hạn chót)",
+        "rule": "Before + mốc thời gian (the deadline): trước thời hạn / trước mốc thời gian nào đó.",
+        "whyCorrect": "\"the deadline\" là một mốc thời gian kết thúc, nên giới từ chỉ thời gian \"before\" (trước hạn chót) là chính xác nhất về cả ngữ pháp lẫn ngữ nghĩa.",
+        "distractorBreakdown": {
+          "along": "Mang nghĩa \"dọc theo\" (chỉ không gian), không đi với danh từ chỉ mốc thời gian \"the deadline\".",
+          "over": "Mang nghĩa \"trên / vượt quá / trong suốt\", không hợp nghĩa khi nói nộp hồ sơ xin tài trợ so với hạn chót.",
+          "during": "Mang nghĩa \"trong suốt\" (đi với khoảng thời gian như during the meeting), không dùng với mốc thời gian cụ thể như \"the deadline\"."
+        }
+      },
+      "id": "ex_85"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "_______ our partnership with Shox Gym, we are able to provide employees with a free membership to the fitness center.",
+      "options": [
+        "After all",
+        "Because of",
+        "For this reason",
+        "As long as"
+      ],
+      "correctAnswer": "Because of",
+      "explanation": {
+        "translation": "Nhờ mối quan hệ hợp tác của chúng tôi với Shox Gym, chúng tôi có thể cung cấp cho nhân viên thẻ hội viên miễn phí tại trung tâm thể hình.",
+        "keySignal": "_______ our partnership with Shox Gym, ... able to provide",
+        "rule": "Cụm giới từ chỉ nguyên nhân (Because of + Cụm danh từ) dùng để nối cụm danh từ với mệnh đề chính.",
+        "whyCorrect": "Sau chỗ trống là cụm danh từ 'our partnership with Shox Gym' (không có động từ chia thì) và vế sau nêu kết quả tích cực, nên cần giới từ kép 'Because of' (nhờ vào/vì).",
+        "distractorBreakdown": {
+          "After all": "Là cụm trạng từ liên kết (xét cho cùng), không thể nối trực tiếp với một cụm danh từ làm trạng ngữ chỉ nguyên nhân.",
+          "For this reason": "Là cụm trạng từ liên kết (vì lý do này), đứng độc lập trước dấu phẩy và một mệnh đề chứ không cộng trực tiếp với cụm danh từ.",
+          "As long as": "Là liên từ (miễn là), theo sau phải là một mệnh đề S + V chứ không phải cụm danh từ."
+        }
+      },
+      "id": "ex_86"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "_______ her strong negotiation skills, Marie Russel was made Sanwa, Inc.'s lead sales contact.",
+      "options": [
+        "Deciding",
+        "Because",
+        "Given",
+        "Finding"
+      ],
+      "correctAnswer": "Given",
+      "explanation": {
+        "translation": "Xét đến kỹ năng đàm phán xuất sắc của mình, Marie Russel đã được bổ nhiệm làm đầu mối bán hàng chính của Sanwa, Inc.",
+        "keySignal": "_______ her strong negotiation skills, Marie Russel was made",
+        "rule": "Given + Cụm danh từ đóng vai trò giới từ mang nghĩa 'xét đến, căn cứ vào'.",
+        "whyCorrect": "Sau chỗ trống là cụm danh từ 'her strong negotiation skills' và cần nghĩa 'xét đến/nhờ có'. 'Given' khi đứng trước cụm danh từ hoạt động như một giới từ mang nghĩa 'xét đến/với việc có...'.",
+        "distractorBreakdown": {
+          "Deciding": "Nếu dùng phân từ chủ động rút gọn, chủ ngữ vế sau (Marie Russel) sẽ là người thực hiện hành động 'quyết định kỹ năng của mình', vừa sai nghĩa vừa sai cấu trúc.",
+          "Because": "Là liên từ, bắt buộc theo sau phải là một mệnh đề S + V (muốn đi với cụm danh từ phải có 'of').",
+          "Finding": "Tương tự 'Deciding', chủ ngữ Marie Russel không thể tự 'tìm thấy kỹ năng của cô ấy' trong ngữ cảnh này; không tạo thành nghĩa nhân quả hợp lý."
+        }
+      },
+      "id": "ex_87"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ months of work to sell the Apton Building, the realtor finally succeeded last week.",
+      "options": [
+        "Besides",
+        "After",
+        "Still",
+        "For"
+      ],
+      "correctAnswer": "After",
+      "explanation": {
+        "translation": "Sau nhiều tháng làm việc để bán tòa nhà Apton, nhân viên môi giới bất động sản cuối cùng đã thành công vào tuần trước.",
+        "keySignal": "_______ months of work ..., finally succeeded last week",
+        "rule": "After + Cụm danh từ chỉ khoảng thời gian/sự việc (sau nhiều tháng làm việc...).",
+        "whyCorrect": "Sau chỗ trống là cụm danh từ 'months of work' và vế sau có trạng từ 'finally' (cuối cùng đã thành công), nên giới từ 'After' (sau) là lựa chọn hợp lý nhất về cả cấu trúc lẫn mạch thời gian.",
+        "distractorBreakdown": {
+          "Besides": "Mang nghĩa 'ngoài ra/bên cạnh', không thể hiện đúng trình tự thời gian dẫn đến kết quả 'finally succeeded' (cuối cùng đã thành công).",
+          "Still": "Là trạng từ (vẫn) hoặc liên từ tương phản (tuy nhiên), không đứng trước cụm danh từ như giới từ.",
+          "For": "Giới từ 'for' chỉ khoảng thời gian thường đi với thì hoàn thành để nhấn mạnh sự kéo dài, không tự nhiên bằng 'After months of work' khi đi cùng 'finally succeeded last week' (quá khứ đơn)."
+        }
+      },
+      "id": "ex_88"
     }
   ]
 }

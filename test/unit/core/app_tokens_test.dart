@@ -356,7 +356,7 @@ void main() {
         AppConfig.desktopIconDefault,
         equals(Assets.icons.appIconPng.path),
       );
-      expect(Assets.data.grammar.values.length, equals(36));
+      expect(Assets.data.grammar.values, isNotEmpty);
       expect(Assets.icons.flanki.path, equals('assets/icons/flanki.png'));
     });
   });

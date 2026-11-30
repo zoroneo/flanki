@@ -25,14 +25,26 @@ class GrammarConceptCardView extends StatelessWidget {
     final l10n = context.l10n;
 
     final raw = unit.coreConcept;
-    final normalized = raw.replaceAll(RegExp(r'<br\s*/?>'), '\n');
-    final parts = normalized.split(RegExp(r'\n+(?=\d+\.\s)'));
+    final normalized = raw.replaceAll(RegExp(r'<br\s*/?>'), '\n').trim();
+    final parts = normalized.split(RegExp(r'\n+(?=(?:<b>)?\d+\.\s)'));
+    final hasContrast = GrammarContrastMatrix.hasContrastData(
+      unit.unitId,
+      unit.contrastMatrix,
+    );
 
     // Fallback if content doesn't match standard multi-part format
     if (parts.length < 2) {
       return Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          if (hasContrast) ...[
+            GrammarContrastMatrix(
+              unitId: unit.unitId,
+              contrastData: unit.contrastMatrix,
+              isMobile: isMobile,
+            ),
+            AppGaps.v12,
+          ],
           Card(
             padding: isMobile ? AppEdgeInsets.h12v8 : AppEdgeInsets.all20,
             child: RichCardContent(
@@ -50,9 +62,10 @@ class GrammarConceptCardView extends StatelessWidget {
       );
     }
 
-    final leadIntro = parts.first.trim();
-    final sections = parts.sublist(1);
-    final hasContrast = GrammarContrastMatrix.hasContrastData(unit.unitId);
+    final startsWithNumbered = RegExp(r'^(?:<b>)?\d+\.\s')
+        .hasMatch(parts.first.trim());
+    final leadIntro = startsWithNumbered ? '' : parts.first.trim();
+    final sections = startsWithNumbered ? parts : parts.sublist(1);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -62,7 +75,11 @@ class GrammarConceptCardView extends StatelessWidget {
           AppGaps.v12,
         ],
         if (hasContrast) ...[
-          GrammarContrastMatrix(unitId: unit.unitId, isMobile: isMobile),
+          GrammarContrastMatrix(
+            unitId: unit.unitId,
+            contrastData: unit.contrastMatrix,
+            isMobile: isMobile,
+          ),
           AppGaps.v12,
         ],
         _ExpandableDetailSection(
@@ -83,50 +100,31 @@ class GrammarConceptCardView extends StatelessWidget {
     AppLocalizations l10n,
     String content,
   ) {
-    final isDark = theme.brightness == Brightness.dark;
     return Container(
-      padding: isMobile ? AppEdgeInsets.all12 : AppEdgeInsets.all16,
+      padding: AppEdgeInsets.all16,
       decoration: BoxDecoration(
-        color: isDark
-            ? colors.cramAmber.withValues(alpha: 0.08)
-            : colors.cramAmber.withValues(alpha: 0.06),
-        borderRadius: AppRadius.borderMd,
-        border: Border.all(
-          color: colors.cramAmber.withValues(alpha: isDark ? 0.3 : 0.25),
-        ),
+        color: colors.surfaceSubtle,
+        borderRadius: AppRadius.borderLg,
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
-            children: [
-              Icon(
-                LucideIcons.lightbulb,
-                size: isMobile ? AppIconSize.xs : AppIconSize.sm,
-                color: colors.cramAmber,
-              ),
-              AppGaps.h8,
-              Text(
-                l10n.grammarCoreConceptTitle,
-                style: TextStyle(
-                  fontSize: isMobile
-                      ? AppTypography.xSmallPlus
-                      : AppTypography.nav,
-                  fontWeight: FontWeight.w700,
-                  color: colors.cramAmber,
-                  letterSpacing: 0.3,
-                ),
-              ),
-            ],
+          Text(
+            l10n.grammarCoreConceptTitle,
+            style: TextStyle(
+              fontSize: AppTypography.nav,
+              fontWeight: FontWeight.w600,
+              color: theme.colorScheme.mutedForeground,
+            ),
           ),
-          AppGaps.v8,
+          AppGaps.v6,
           RichCardContent(
             content: content.replaceAll('\n', '<br/>'),
             crossAxisAlignment: CrossAxisAlignment.start,
             textAlign: TextAlign.start,
             textStyle: TextStyle(
-              fontSize: isMobile ? AppTypography.nav : AppTypography.base,
-              height: 1.5,
+              fontSize: isMobile ? AppTypography.small : AppTypography.base,
+              height: AppTypography.lineHeightBody,
               color: theme.colorScheme.foreground,
             ),
           ),
@@ -170,7 +168,6 @@ class _ExpandableDetailSectionState extends State<_ExpandableDetailSection> {
     final theme = widget.theme;
     final colors = widget.colors;
     final isMobile = widget.isMobile;
-    final isDark = theme.brightness == Brightness.dark;
 
     if (!isMobile) {
       // Desktop: Render flat cards directly on the canvas without outer container border or accordion button
@@ -194,95 +191,79 @@ class _ExpandableDetailSectionState extends State<_ExpandableDetailSection> {
       );
     }
 
-    // Mobile: Collapsible accordion to save vertical space
-    return Container(
-      decoration: BoxDecoration(
-        color: theme.colorScheme.card,
-        borderRadius: AppRadius.borderMd,
-        border: Border.all(
-          color: isDark
-              ? theme.colorScheme.border
-              : theme.colorScheme.border.withValues(alpha: 0.8),
-        ),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          // Header toggle button
-          OutlineButton(
-            density: ButtonDensity.compact,
-            onPressed: () {
-              setState(() {
-                _isExpanded = !_isExpanded;
-              });
-            },
-            child: Padding(
-              padding: isMobile ? AppEdgeInsets.all8 : AppEdgeInsets.all12,
-              child: Row(
-                children: [
-                  Icon(
-                    LucideIcons.bookOpen,
-                    size: isMobile ? AppIconSize.xs : AppIconSize.sm,
-                    color: colors.info,
-                  ),
-                  AppGaps.h8,
-                  Expanded(
-                    child: Text(
-                      context.l10n.grammarReadDetailedTheory(
-                        widget.sections.length,
-                      ),
-                      style: TextStyle(
-                        fontSize: isMobile
-                            ? AppTypography.caption
-                            : AppTypography.nav,
-                        fontWeight: FontWeight.w600,
-                        color: theme.colorScheme.foreground,
-                      ),
+    // Mobile: Clean subtle toggle + borderless section wells
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        GestureDetector(
+          onTap: () => setState(() => _isExpanded = !_isExpanded),
+          behavior: HitTestBehavior.opaque,
+          child: Container(
+            padding: AppEdgeInsets.h16v12,
+            decoration: BoxDecoration(
+              color: colors.surfaceSubtle,
+              borderRadius: AppRadius.borderLg,
+            ),
+            child: Row(
+              children: [
+                Icon(
+                  LucideIcons.bookOpen,
+                  size: AppIconSize.sm,
+                  color: theme.colorScheme.foreground,
+                ),
+                AppGaps.h8,
+                Expanded(
+                  child: Text(
+                    context.l10n.grammarReadDetailedTheory(
+                      widget.sections.length,
+                    ),
+                    style: TextStyle(
+                      fontSize: AppTypography.small,
+                      fontWeight: FontWeight.w600,
+                      color: theme.colorScheme.foreground,
                     ),
                   ),
-                  Icon(
-                    _isExpanded
-                        ? LucideIcons.chevronUp
-                        : LucideIcons.chevronDown,
-                    size: AppIconSize.xs,
-                    color: theme.colorScheme.mutedForeground,
-                  ),
-                ],
-              ),
+                ),
+                Icon(
+                  _isExpanded ? LucideIcons.chevronUp : LucideIcons.chevronDown,
+                  size: AppIconSize.sm,
+                  color: theme.colorScheme.mutedForeground,
+                ),
+              ],
             ),
           ),
-          AnimatedSize(
-            duration: AppDurations.normal,
-            curve: Curves.easeInOut,
-            alignment: Alignment.topCenter,
-            child: _isExpanded
-                ? Padding(
-                    padding: isMobile
-                        ? AppEdgeInsets.all12
-                        : AppEdgeInsets.all16,
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: widget.sections.asMap().entries.map((entry) {
-                        final index = entry.key;
-                        final content = entry.value.trim();
-                        return Padding(
-                          padding: const EdgeInsets.only(bottom: AppSpacing.md),
-                          child: _buildSectionCard(
-                            context,
-                            theme,
-                            colors,
-                            index,
-                            content,
-                            isMobile,
-                          ),
-                        );
-                      }).toList(),
-                    ),
-                  )
-                : const SizedBox.shrink(),
-          ),
-        ],
-      ),
+        ),
+        AnimatedSize(
+          duration: AppDurations.normal,
+          curve: Curves.easeInOut,
+          alignment: Alignment.topCenter,
+          child: _isExpanded
+              ? Padding(
+                  padding: const EdgeInsets.only(top: AppSpacing.smPlus),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: widget.sections.asMap().entries.map((entry) {
+                      final index = entry.key;
+                      final content = entry.value.trim();
+                      return Padding(
+                        padding: const EdgeInsets.only(
+                          bottom: AppSpacing.smPlus,
+                        ),
+                        child: _buildSectionCard(
+                          context,
+                          theme,
+                          colors,
+                          index,
+                          content,
+                          isMobile,
+                        ),
+                      );
+                    }).toList(),
+                  ),
+                )
+              : const SizedBox.shrink(),
+        ),
+      ],
     );
   }
 
@@ -294,50 +275,21 @@ class _ExpandableDetailSectionState extends State<_ExpandableDetailSection> {
     String content,
     bool isMobile,
   ) {
-    final isDark = theme.brightness == Brightness.dark;
-
-    final (Color accentColor, _) = switch (index) {
-      0 => (colors.success, LucideIcons.circleCheck),
-      1 => (colors.info, LucideIcons.timer),
-      _ => (colors.cramAmber, LucideIcons.arrowLeftRight),
-    };
-
     return Container(
+      padding: isMobile ? AppEdgeInsets.all16 : AppEdgeInsets.all20,
       decoration: BoxDecoration(
-        color: isDark
-            ? theme.colorScheme.muted.withValues(alpha: 0.15)
-            : theme.colorScheme.muted.withValues(alpha: 0.35),
-        borderRadius: AppRadius.borderSm,
-        border: Border.all(
-          color: theme.colorScheme.border.withValues(alpha: 0.6),
-        ),
+        color: colors.surfaceSubtle,
+        borderRadius: AppRadius.borderLg,
       ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Container(
-            height: 2,
-            decoration: BoxDecoration(
-              color: accentColor.withValues(alpha: 0.8),
-              borderRadius: const BorderRadius.vertical(
-                top: Radius.circular(AppRadius.sm),
-              ),
-            ),
-          ),
-          Padding(
-            padding: isMobile ? AppEdgeInsets.all8 : AppEdgeInsets.all12,
-            child: RichCardContent(
-              content: content.replaceAll('\n', '<br/>'),
-              crossAxisAlignment: CrossAxisAlignment.start,
-              textAlign: TextAlign.start,
-              textStyle: TextStyle(
-                fontSize: isMobile ? AppTypography.nav : AppTypography.base,
-                height: 1.5,
-                color: theme.colorScheme.foreground,
-              ),
-            ),
-          ),
-        ],
+      child: RichCardContent(
+        content: content.replaceAll('\n', '<br/>'),
+        crossAxisAlignment: CrossAxisAlignment.start,
+        textAlign: TextAlign.start,
+        textStyle: TextStyle(
+          fontSize: isMobile ? AppTypography.small : AppTypography.base,
+          height: AppTypography.lineHeightBody,
+          color: theme.colorScheme.foreground,
+        ),
       ),
     );
   }

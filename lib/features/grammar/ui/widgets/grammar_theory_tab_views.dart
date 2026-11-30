@@ -48,50 +48,61 @@ class GrammarFormulasTabView extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          GrammarTabSectionHeader(
-            icon: LucideIcons.sigma,
-            iconColor: colors.info,
-            title: l10n.grammarFormulasTitle,
-          ),
-          AppGaps.v8,
-          ...unit.formulas.entries.map((entry) {
-            return Container(
-              margin: const EdgeInsets.only(bottom: AppSpacing.sm),
-              padding: AppEdgeInsets.h12v8,
-              decoration: BoxDecoration(
-                color: theme.colorScheme.muted.withValues(alpha: 0.35),
-                borderRadius: AppRadius.borderSm,
-                border: Border.all(
-                  color: theme.colorScheme.border.withValues(alpha: 0.7),
-                ),
+          GrammarTabSectionHeader(title: l10n.grammarFormulasTitle),
+          AppGaps.v10,
+          Container(
+            decoration: BoxDecoration(
+              color: theme.colorScheme.card,
+              borderRadius: AppRadius.borderLg,
+              border: Border.all(
+                color: colors.borderHairline,
+                width: AppDimensions.hairline,
               ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    GrammarKeyBeautifier.format(entry.key),
-                    style: TextStyle(
-                      fontSize: AppTypography.xSmallPlus,
-                      fontWeight: FontWeight.bold,
-                      color: theme.colorScheme.primary,
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                for (var i = 0; i < unit.formulas.length; i++) ...[
+                  if (i > 0)
+                    Divider(
+                      height: 1,
+                      thickness: 1,
+                      color: colors.borderHairline,
                     ),
-                  ),
-                  AppGaps.v4,
-                  RichCardContent(
-                    content: entry.value,
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    textAlign: TextAlign.start,
-                    textStyle: const TextStyle(
-                      fontFamily: 'monospace',
-                      fontSize: AppTypography.xSmallPlus,
-                      fontWeight: FontWeight.w500,
-                      height: 1.35,
+                  Padding(
+                    padding: AppEdgeInsets.all16,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          GrammarKeyBeautifier.format(
+                            unit.formulas.keys.elementAt(i),
+                          ),
+                          style: TextStyle(
+                            fontSize: AppTypography.small,
+                            fontWeight: FontWeight.w600,
+                            height: 1.35,
+                            color: theme.colorScheme.mutedForeground,
+                          ),
+                        ),
+                        AppGaps.v6,
+                        RichCardContent(
+                          content: unit.formulas.values.elementAt(i),
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          textAlign: TextAlign.start,
+                          textStyle: TextStyle(
+                            fontSize: AppTypography.small,
+                            height: 1.55,
+                            color: theme.colorScheme.foreground,
+                          ),
+                        ),
+                      ],
                     ),
                   ),
                 ],
-              ),
-            );
-          }),
+              ],
+            ),
+          ),
         ],
       ),
     );
@@ -99,46 +110,51 @@ class GrammarFormulasTabView extends StatelessWidget {
 }
 
 class GrammarTabSectionHeader extends StatelessWidget {
-  final IconData icon;
-  final Color iconColor;
+  final IconData? icon;
+  final Color? iconColor;
   final String title;
 
   const GrammarTabSectionHeader({
     super.key,
-    required this.icon,
-    required this.iconColor,
+    this.icon,
+    this.iconColor,
     required this.title,
   });
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final headingStyle = TextStyle(
+      fontSize: AppTypography.base,
+      fontWeight: FontWeight.w700,
+      color: theme.colorScheme.foreground,
+    );
+    if (icon == null) {
+      return Text(title, style: headingStyle);
+    }
     return Row(
       children: [
-        Icon(icon, size: AppIconSize.sm, color: iconColor),
-        AppGaps.h8,
-        Text(
-          title,
-          style: TextStyle(
-            fontSize: AppTypography.small,
-            fontWeight: FontWeight.w700,
-            color: theme.colorScheme.foreground,
-          ),
+        Icon(
+          icon,
+          size: AppIconSize.sm,
+          color: iconColor ?? theme.colorScheme.mutedForeground,
         ),
+        AppGaps.h8,
+        Expanded(child: Text(title, style: headingStyle)),
       ],
     );
   }
 }
 
 class GrammarExampleBox extends StatelessWidget {
-  final String icon;
+  final IconData? iconData;
   final String content;
   final Color color;
   final bool isBold;
 
   const GrammarExampleBox({
     super.key,
-    required this.icon,
+    this.iconData,
     required this.content,
     required this.color,
     this.isBold = false,
@@ -146,27 +162,37 @@ class GrammarExampleBox extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final resolvedIcon =
+        iconData ?? (isBold ? LucideIcons.check : LucideIcons.x);
     return Container(
-      padding: AppEdgeInsets.h8v4,
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.smPlus,
+        AppSpacing.s6,
+        AppSpacing.sm,
+        AppSpacing.s6,
+      ),
       decoration: BoxDecoration(
-        color: color.withValues(alpha: 0.08),
-        borderRadius: AppRadius.borderSm,
-        border: Border.all(color: color.withValues(alpha: 0.3)),
+        color: color.withValues(alpha: 0.05),
+        border: Border(left: BorderSide(color: color, width: 2.5)),
       ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(icon, style: const TextStyle(fontSize: AppTypography.xSmall)),
+          Padding(
+            padding: const EdgeInsets.only(top: AppSpacing.xxs),
+            child: Icon(resolvedIcon, size: AppIconSize.sm, color: color),
+          ),
+          AppGaps.h8,
           Expanded(
             child: RichCardContent(
               content: content,
               crossAxisAlignment: CrossAxisAlignment.start,
               textAlign: TextAlign.start,
               textStyle: TextStyle(
-                fontSize: AppTypography.xSmallPlus,
+                fontSize: AppTypography.small,
                 color: color,
                 fontWeight: isBold ? FontWeight.w600 : FontWeight.normal,
-                height: 1.3,
+                height: 1.45,
               ),
             ),
           ),

@@ -1,381 +1,1270 @@
 {
-  "unitId": "unit-13-gerunds-and-infinitives",
-  "title": "Unit 13: Gerunds & Infinitives (Danh động từ V-ing và Động từ nguyên mẫu To-V / Bare-V)",
-  "category": "verb_forms",
-  "level": 2,
-  "coreConcept": "Tư duy bản xứ về Danh động từ (Gerund &mdash; V-ing) và Động từ nguyên mẫu (To-Infinitive / Bare-Infinitive) không dựa trên việc học vẹt danh sách từ vựng rời rạc, mà được định hình bởi 3 TRỤ CỘT BẢN CHẤT NGÔN NGỮ HỌC THỰC CHIẾN:<br/><br/>1. <b>Gerund</b> (<b>V-ing)</b> &mdash; Tính Thực tế, Trải nghiệm Đã/Đang Diễn Ra (Concrete / Experienced / Real / Ongoing Process):<br/>- Bản chất: V-ing biến một động từ thành một danh từ mang tính hành vi hoặc quá trình thực tế. Trong tâm thức người bản xứ, khi dùng V-ing, hành động đó được nhìn nhận như một sự việc ĐÃ HOẶC ĐANG TỒN TẠI, một trải nghiệm đã nếm trải, một sự thật hiển nhiên (<i>Fact / Vivid reality</i>), hoặc một hoạt động quen thuộc.<br/>- Đó là lý do tại sao các động từ chỉ sự thừa nhận/phủ nhận (admit, deny), tận hưởng/chán ghét (enjoy, mind, dislike), trì hoãn/né tránh một việc có thật (avoid, postpone), hoặc hồi tưởng quá khứ (remember doing, regret doing) bắt buộc phải đi với V-ing.<br/><br/>2. <b>To-Infinitive</b> (<b>To-V)</b> &mdash; Tính Tiềm năng, Định hướng Tương lai & Nghĩa vụ Chưa Hoàn Thành (Potential / Future-oriented / Objective / Unfulfilled Purpose):<br/>- Bản chất: Từ 'To' trong 'To-V' bắt nguồn từ giới từ chỉ hướng đích (<i>direction / destination</i>). Vì vậy, To-Infinitive luôn mang tính phóng chiếu về phía trước (<i>Forward-looking</i>). Người bản ngữ dùng To-V khi nói về một hành động CHƯA DIỄN RA TẠI THỜI ĐIỂM XÉT, một viễn cảnh, một mục tiêu cần chinh phục, một lời hứa, hoặc một trách nhiệm/bổn phận phải hoàn thành.<br/>- Đó là lý do tại sao các động từ chỉ kế hoạch (plan, decide, intend), mong đợi/hy vọng (hope, expect, want), cam kết/hứa hẹn (promise, agree, refuse), hoặc nỗ lực hướng đích (attempt, strive, manage) luôn đi kèm To-V.<br/><br/>3. Bare Infinitive (V_bare &mdash; Nguyên mẫu không To) &mdash; Tác động Lực Trực tiếp & Trọn vẹn Tiến trình:<br/>- Nhóm Động từ Sai khiến (Causative verbs: make, let, have): Phản ánh quy luật 'Tác động không độ trễ' (<i>Zero-latency causation</i>). Khi chủ thể tác động lực (bắt buộc, cho phép, yêu cầu), hành động của đối tượng xảy ra ngay lập tức mà không có sự đắn đo hay quá trình định hướng, do đó giới từ định hướng 'to' bị triệt tiêu hoàn toàn (<i>make/let/have someone DO something</i>).<br/>- Nhóm Động từ Giác quan (Verbs of perception: see, hear, watch, notice, observe):<br/>&nbsp;&nbsp;• <code>S + V_sense + O + V_bare: Người nói chứng kiến TOÀN BỘ TIẾN TRÌNH từ đầu đến cuối của hành động (Complete action).</code><br/>&nbsp;&nbsp;• <code>S + V_sense + O + V-ing: Người nói chỉ bắt gặp MỘT PHẦN KHOẢNH KHẮC hành động đang diễn ra dang dở (Incomplete / Ongoing snapshot).</code>",
+  "unitId": "unit-13-conjunctions-and-connectors",
+  "title": "Unit 13: Liên từ & Từ nối (Conjunctions & Connectors)",
+  "category": "conjunctions",
+  "level": 1,
+  "kind": "lesson",
+  "coreConcept": "<b>1. Từ nối theo cặp (Correlative Conjunctions):</b><br/>• <code>NOT ONLY ... BUT ALSO ...</code> / <code>NOT ONLY ... BUT ... AS WELL</code>: <i>Không những ... mà còn</i>.<br/>• <code>EITHER ... OR ...</code>: <i>Hoặc ... hoặc</i> (chọn 1 trong 2) | <code>NEITHER ... NOR ...</code>: <i>Không ... cũng không</i> (0 trong 2).<br/>• <code>BOTH ... AND ...</code>: <i>Cả hai</i> | <code>WHETHER ... OR ...</code>: <i>Liệu rằng ... hay không</i>.<br/><br/><b>2. Liên từ điều kiện (IF / UNLESS) &amp; Đảo ngữ:</b><br/>• <b>IF Loại 1</b> (tương lai) → đảo ngữ bằng <code>SHOULD + S + V_BARE</code>; <b>IF Loại 2</b> (không thật ở hiện tại) → đảo ngữ bằng <code>WERE + S + (TO-V / ADJ)</code>; <b>IF Loại 3</b> (không thật ở quá khứ) → đảo ngữ bằng <code>HAD + S + V3/VED</code>.<br/>• Liên từ thay thế <code>IF</code> (đứng đầu câu <code>+ S + V</code>): <code>AS LONG AS</code> = <code>ASSUMING</code> = <code>PROVIDING THAT</code> = <code>SUPPOSING</code>. Riêng <code>UNLESS = IF ... NOT</code> (không dùng phủ định ngay sau <code>UNLESS</code>).<br/><br/><b>3. Phân biệt Liên từ (+ S + V) và Giới từ (+ Noun / V-ing):</b><br/>• <b>Nhượng bộ (Mặc dù):</b> <code>ALTHOUGH / THOUGH / EVEN IF / EVEN THOUGH + S + V</code> <b>≠</b> <code>DESPITE / IN SPITE OF / NOTWITHSTANDING + NOUN / V-ING</code>.<br/>• <b>Nguyên nhân (Bởi vì):</b> <code>BECAUSE / SINCE / AS / GIVEN THAT / NOW THAT / SEEING THAT + S + V</code> <b>≠</b> <code>BECAUSE OF / OWING TO / DUE TO / GIVEN + NOUN / V-ING</code>.<br/><br/><b>4. Trạng từ liên kết (. ..., S + V) &amp; Cấu trúc chuyển ý:</b><br/>• <b>Tương phản (Tuy nhiên):</b> <code>. HOWEVER / NONETHELESS / NEVERTHELESS, S + V</code>. Dạng mang nghĩa <i>Dù</i>: <code>HOWEVER + ADJ + S + V trạng thái</code> hoặc <code>HOWEVER + ADV + S + V thường</code>.<br/>• <b>Kết quả (Vì vậy) &amp; Mục đích (Để):</b> <code>. THEREFORE / ACCORDINGLY / CONSEQUENTLY / THUS, S + V</code>; <code>HENCE / THUS + NOUN / V-ING</code>. <code>SO</code> (vì vậy) và <code>SO THAT</code> (để) luôn <b>ưu tiên Modal Verb</b> (<code>can/could/will/would/may/might/should/must + V_bare</code>).<br/>• <b>Bổ sung (Hơn thế nữa / Ngoài ra):</b> Trạng từ liên kết <code>. MOREOVER / BESIDES / FURTHERMORE / ADDITIONALLY, S + V</code> <b>≠</b> Giới từ <code>IN ADDITION TO / BESIDES + N / V-ING, S + V</code>.<br/><br/><b>5. Phân biệt BESIDE / BESIDES &amp; Từ nối nâng cao:</b><br/>• <code>BESIDE + N (vị trí)</code> = <i>bên cạnh</i> <b>≠</b> <code>BESIDES (+ N / , S + V)</code> = <i>ngoài ra, hơn thế nữa</i>.<br/>• Từ nối nâng cao: dịch nghĩa logic 2 vế kết hợp xét cấu trúc sau chỗ trống (<code>+ S + V</code>, <code>+ N/V-ing</code>, <code>+ V_bare</code> hoặc dấu câu <code>; ...,</code>), đặc biệt chú ý <code>WHEREAS</code> nối 2 mệnh đề <b>phải cùng 1 thì</b>.",
+  "contrastMatrix": {
+    "left": {
+      "example": "Although / Because / In case / While + S + V",
+      "meaning": "Dùng khi ngay sau chỗ trống có đủ Chủ ngữ + Động từ chia thì.",
+      "nature": "Nối trực tiếp 2 mệnh đề với nhau (không cần tách câu).",
+      "subtitle": "Theo sau bởi Mệnh đề (S + V)",
+      "title": "Liên từ (Conjunctions)"
+    },
+    "right": {
+      "example": "Despite / Because of / In case of / In addition to + Noun / V-ing",
+      "meaning": "Dùng khi sau chỗ trống chỉ có Cụm danh từ, Đại từ hoặc V-ing.",
+      "nature": "Chỉ đi kèm cụm danh từ hoặc danh động từ, không đi với động từ chia thì.",
+      "subtitle": "Theo sau bởi Danh từ / V-ing",
+      "title": "Giới từ (Prepositions)"
+    }
+  },
   "formulas": {
-    "verbsTakingGerund": "NHÓM ĐỘNG TỪ CHỈ KẾT HỢP VỚI V-ING (GERUND-ONLY VERBS):<br/>1. <b>Cấu trúc cốt lõi:</b> <code>S + Verb + V-ing / S + Verb + Possessive (my/his/their...) + V-ing</code><br/>2. <b>Phân loại theo trường ngữ nghĩa tư duy:</b> <br/>- Nhóm Thừa nhận & Phủ nhận: admit (thừa nhận), deny (phủ nhận).<br/>Ví dụ: The CFO admitted misallocating company funds during the audit.<br/>- Nhóm Trì hoãn & Né tránh: avoid (tránh), delay (trì hoãn), postpone (hoãn lại), put off (hoãn), evade (trốn tránh).<br/>Ví dụ: The corporation avoided paying punitive tariffs by restructuring its supply chain.<br/>- Nhóm Cân nhắc & Đề xuất: consider (cân nhắc), suggest (gợi ý), recommend (đề xuất), propose (đề nghị).<br/>Ví dụ: We are considering expanding our operations into Southeast Asian markets.<br/>- Nhóm Rủi ro & Mạo hiểm: risk (liều lĩnh/chấp nhận rủi ro).<br/>Ví dụ: The startup risked losing its initial venture capital by missing the deployment deadline.<br/>- Nhóm Trải nghiệm & Cảm xúc thực tế: enjoy (thích thú), appreciate (đánh giá cao/cảm kích), mind (ngại/phiền), fancy (thích thú), tolerate (khoan dung/chịu đựng).<br/>Ví dụ: I greatly appreciate your assisting us with the compliance review.<br/>- Nhóm Duy trì & Chấm dứt: practice (luyện tập), keep (tiếp tục), resist (kháng cự/nhịn được), quit / give up (từ bỏ).<br/>Ví dụ: Despite technical difficulties, the engineers kept running simulation stress tests.<br/>- Nhóm Bàn luận & Liên quan: discuss (thảo luận), mention (đề cập), involve (liên quan/đòi hỏi).<br/>Ví dụ: The restructuring plan involves consolidating regional branch offices.",
-    "verbsTakingInfinitive": "NHÓM ĐỘNG TỪ CHỈ KẾT HỢP VỚI TO-V (INFINITIVE-ONLY VERBS):<br/>1. <b>Cấu trúc 1 (Chủ động hướng đích):</b> <code>S + Verb + TO-V</code><br/>- Nhóm Ý định, Kế hoạch & Quyết định: decide (quyết định), plan (lên kế hoạch), arrange (thu xếp), intend (có ý định), prepare (chuẩn bị), determine / resolve (quyết tâm).<br/>Ví dụ: The steering committee decided to launch the enterprise software in November.<br/>- Nhóm Mong đợi, Hy vọng & Hứa hẹn: hope (hy vọng), expect (kỳ vọng), want / wish (mong muốn), promise (hứa), agree (đồng ý), offer (đề nghị giúp), pledge (cam kết).<br/>Ví dụ: The vendor promised to resolve all server vulnerabilities within 24 hours.<br/>- Nhóm Từ chối, Do dự & Thất bại: refuse (từ chối), decline (khước từ), hesitate (do dự), fail (thất bại/không làm được việc gì).<br/>Ví dụ: The financial controller refused to sign the unverified expense vouchers.<br/>- Nhóm Năng lực, Nỗ lực & Xu hướng: afford (đủ khả năng chi trả), manage (xoay xở hoàn thành), strive / attempt (nỗ lực), tend (có xu hướng), demand (yêu cầu), claim (tuyên bố).<br/>Ví dụ: Against all market forecasts, the firm managed to maintain robust profitability.<br/>2. <b>Cấu trúc 2 (Định hướng đối tượng):</b> <code>S + Verb + Object + TO-V</code><br/>- Bao gồm: advise, allow, enable, encourage, forbid, force, compel, permit, require, remind, request, urge, warn.<br/>Ví dụ: The new cybersecurity mandate requires all personnel to update two-factor authentication credentials.",
-    "dualMeaningVerbs": "CÁC ĐỘNG TỪ LƯỠNG TÍNH ĐỔI NGHĨA HOÀN TOÀN (DUAL-MEANING VERBS):<br/>1. <b><b><b>REMEMBER / FORGET / REGRET:</b> </b> </b><br/>- + TO-V: Nhớ / Quên / Tiếc PHẢI LÀM GÌ (Hành động hướng tới tương lai, nghĩa vụ hoặc việc chuẩn bị diễn ra).<br/>+ Remember to turn off the air conditioning before leaving the office. (Hãy nhớ tắt điều hòa - việc cần làm).<br/>+ Don't forget to submit the quarterly audit report by Friday. (Đừng quên nộp báo cáo - việc sắp tới).<br/>+ We regret to inform you that your application was unsuccessful. (Chúng tôi rất tiếc phải thông báo - việc chuẩn bị nói ra).<br/>- + V-ING: Nhớ / Quên / Tiếc ĐÃ LÀM GÌ (Hồi tưởng lại một hành động, trải nghiệm đã hoàn tất trong quá khứ).<br/>+ I distinctly remember turning off the server power switch. (Tôi nhớ rõ ràng là đã tắt công tắc rồi).<br/>+ She will never forget meeting the keynote speaker at the summit. (Cô ấy sẽ không bao giờ quên lần đã gặp...).<br/>+ The director regretted approving the risky subprime mortgage investment. (Giám đốc hối tiếc vì đã phê duyệt khoản đầu tư rủi ro).<br/>2. <b><b><b>STOP:</b> </b> </b><br/>- STOP + TO-V: Tạm dừng việc đang làm ĐỂ BẮT ĐẦU một hành động khác (Chỉ mục đích = In order to).<br/>Ví dụ: After five consecutive hours of debugging, the developers stopped to have lunch.<br/>- STOP + V-ING: Chấm dứt, đình chỉ vĩnh viễn hoặc từ bỏ hẳn một thói quen/hành vi.<br/>Ví dụ: The pharmaceutical firm stopped producing the drug due to hazardous side effects.<br/>3. <b><b><b>TRY:</b> </b> </b><br/>- TRY + TO-V: Nỗ lực, cố gắng hết sức để vượt qua trở ngại nhằm đạt được kết quả (Đòi hỏi sự gắng sức gian nan).<br/>Ví dụ: We are trying to negotiate better credit terms with our commercial suppliers.<br/>- TRY + V-ING: Thử nghiệm một phương pháp, giải pháp xem có mang lại hiệu quả hay giải quyết được vấn đề không.<br/>Ví dụ: If the encrypted file fails to open, try rebooting the operating system in safe mode.<br/>4. <b><b><b>NEED:</b> </b> </b><br/>- S (Chủ ngữ Người) + NEED + TO-V: Thể chủ động - Người nào cần làm việc gì.<br/>Ví dụ: The chief architect needs to inspect the foundation before construction proceeds.<br/>- S (Chủ ngữ Vật) + NEED + V-ING (= NEED + TO BE V3/ed): Thể bị động - Vật/hệ thống nào cần được sửa chữa, bảo trì, nâng cấp.<br/>Ví dụ: The corporate web server urgently needs updating (= needs to be updated).<br/>5. <b><b><b>MEAN:</b> </b> </b><br/>- MEAN + TO-V: Có ý định, dự tính làm việc gì (= intend to do something).<br/>Ví dụ: I did not mean to breach company data confidentiality protocols.<br/>- MEAN + V-ING: Kéo theo hệ quả, đồng nghĩa với việc, bao hàm việc gì (= involve, entail, result in).<br/>Ví dụ: Expanding into the European Union will mean complying strictly with GDPR data privacy directives.",
-    "idiomaticExpressions": "CÁC CỤM THÀNH NGỮ VÀ DIỄN ĐẠT CỐ ĐỊNH KINH ĐIỂN VỚI V-ING:<br/>1. <b><b><b>Nhóm 'TO' đóng vai trò là GIỚI TỪ (Preposition) bắt buộc đi với Danh từ / V-ing:</b> </b> </b><br/>- look forward to + V-ing: Trông mong, háo hức chờ đợi điều gì.<br/>- be / get used to + V-ing / be accustomed to + V-ing: Đã quen / dần quen với việc gì (Khác với 'used to + V_bare': đã từng làm gì trong quá khứ nay không còn nữa).<br/>- be committed to / dedicated to / devoted to + V-ing: Tận tụy, cam kết cống hiến cho việc gì.<br/>- with a view to / with an eye to + V-ing: Với mục đích, nhằm hướng tới việc gì (= in order to).<br/>- object to / have an objection to + V-ing: Phản đối việc gì.<br/>- in addition to / prior to + V-ing: Bên cạnh việc / Trước khi làm việc gì.<br/>2. <b><b><b>Cấu trúc cảm thán & Đánh giá mức độ:</b> </b> </b><br/>- can't help / can't resist + V-ing: Không thể không làm gì / không thể kìm nén được.<br/>- can't stand / can't bear + V-ing: Không thể chịu đựng nổi việc gì.<br/>- It's no use / It's no good + V-ing: Chẳng có ích gì / Vô ích khi làm việc gì.<br/>- There is no point (in) + V-ing: Không có lý do / mục đích gì khi làm việc gì.<br/>- be worth + V-ing: Đáng để làm gì (Ví dụ: The proposal is well worth considering).<br/>3. <b><b><b>Cấu trúc tiêu tốn & Khó khăn:</b> </b> </b><br/>- have difficulty / trouble / a hard time (in) + V-ing: Gặp khó khăn, trở ngại trong việc gì.<br/>- spend / waste + time / money + (on) + V-ing: Dành / lãng phí thời gian, tiền bạc vào việc gì."
+    "correlativeConjunctions": "<code>NOT ONLY ... BUT ALSO ...</code> / <code>NOT ONLY ... BUT ... AS WELL</code> <i>(Không những ... mà còn)</i><br/><code>EITHER ... OR ...</code> <i>(1 trong 2)</i> | <code>NEITHER ... NOR ...</code> <i>(0 trong 2)</i><br/><code>BOTH ... AND ...</code> <i>(cả 2)</i> | <code>WHETHER ... OR ...</code> <i>(liệu rằng ... hay không)</i>",
+    "ifType1Inversion": "<b>Thường:</b> <code>IF + S + PRESENT SIMPLE, S + WILL / CAN / MAY + V_BARE</code><br/><b>Đảo ngữ:</b> <code>SHOULD + S + V_BARE, PLEASE + V_BARE / S + WILL / CAN / MAY + V_BARE</code>",
+    "ifType2Inversion": "<b>Thường:</b> <code>IF + S + PAST SIMPLE, S + WOULD / COULD / MIGHT + V_BARE</code><br/><b>Đảo ngữ:</b> <code>WERE + S + (TO-VERB) / (ADJ), S + WOULD / COULD / MIGHT + V_BARE</code>",
+    "ifType3Inversion": "<b>Thường:</b> <code>IF + S + PAST PERFECT, S + WOULD / COULD / MIGHT + HAVE + V3/VED</code><br/><b>Đảo ngữ:</b> <code>HAD + S + V3/VED, S + WOULD / COULD / MIGHT + HAVE + V3/VED</code>",
+    "ifEquivalents": "<code>IF</code> = <code>AS LONG AS</code> = <code>ASSUMING</code> = <code>PROVIDING THAT</code> = <code>SUPPOSING</code> + <code>S + V</code><br/><code>IF (NOT)</code> = <code>UNLESS + S + V</code> <i>(đứng đầu câu)</i>",
+    "concessionGroup": "<b>+ Mệnh đề:</b> <code>ALTHOUGH / THOUGH / EVEN IF / EVEN THOUGH + S + V</code><br/><b>+ Danh từ / V-ing:</b> <code>IN SPITE OF / DESPITE / NOTWITHSTANDING + NOUN / V-ING</code>",
+    "reasonGroup": "<b>+ Mệnh đề:</b> <code>BECAUSE / SINCE / AS / GIVEN THAT / NOW THAT / SEEING THAT + S + V</code><br/><b>+ Danh từ / V-ing:</b> <code>BECAUSE OF / OWING TO / DUE TO / GIVEN + NOUN / V-ING</code>",
+    "contrastHowever": "<code>. HOWEVER / NONETHELESS / NEVERTHELESS, S + V</code> <i>(Tuy nhiên)</i><br/><code>HOWEVER + ADJ + S + V_TRẠNG_THÁI, S + V</code> <i>(Dù ...)</i><br/><code>HOWEVER + ADV + S + V_THƯỜNG, S + V</code> <i>(Dù ...)</i>",
+    "resultTherefore": "<code>. THEREFORE / ACCORDINGLY / CONSEQUENTLY / THUS, S + V</code><br/><code>HENCE / THUS + NOUN / V-ING</code>",
+    "soAndSoThat": "<code>S + V, SO + S + V_MODAL_VERB</code> <i>(Vì vậy)</i><br/><code>S + V (,) SO THAT + S + V_MODAL_VERB</code> <i>(Để)</i><br/><b>Modal Verb:</b> <code>CAN / COULD / MUST / WILL / WOULD / SHOULD / MAY / MIGHT + V_BARE</code>",
+    "additionGroup": "<b>Trạng từ liên kết:</b> <code>. MOREOVER / BESIDES / FURTHERMORE / ADDITIONALLY, S + V</code><br/><b>Giới từ:</b> <code>IN ADDITION TO / BESIDES + NOUN / V-ING, S + V</code>",
+    "besideVsBesides": "<code>BESIDE + NOUN (vị trí)</code> → Giới từ: <b>bên cạnh</b><br/><code>BESIDES + NOUN, S + V</code> hoặc <code>BESIDES, S + V</code> → <b>hơn thế nữa / ngoài ra</b>",
+    "purposeAndConditionAdvanced": "<code>IN CASE + S + V</code> = <code>IN CASE OF / IN THE EVENT OF + NOUN</code> <i>(trong trường hợp, nếu nhỡ)</i><br/><code>IN ORDER TO / SO AS TO + V_BARE</code> = <code>SO THAT / IN ORDER THAT + S + V</code> <i>(để)</i><br/><code>ONCE = WHEN + S + V</code> <i>(một khi)</i> | <code>; OTHERWISE,</code> <i>(nếu không)</i>",
+    "soSuchTooEnough": "<code>SO + ADJ / ADV + THAT + S + V</code> | <code>SUCH + NOUN + THAT + S + V</code> <i>(quá... đến nỗi)</i><br/><code>TOO + ADJ / ADV + TO DO STH</code> <i>(quá... KHÔNG THỂ)</i><br/><code>ENOUGH + NOUN + TO DO STH</code> | <code>ADJ / ADV + ENOUGH + TO DO STH</code> <i>(đủ... để)</i>",
+    "whileMeanwhileWhereas": "<code>WHILE + S + V</code> | <code>MEANWHILE,</code> | <code>S + V, WHEREAS + S + V</code><br/><i>Lưu ý:</i> 2 mệnh đề nối bởi <code>WHEREAS</code> <b>phải cùng 1 thì</b>.",
+    "sequenceAndComparisonAdvanced": "<code>ACCORDING TO + N/V-ING</code> <i>(theo như)</i> | <code>AS WELL AS + N/V-ING</code> <i>(cũng như)</i> | <code>COMPARED TO</code> <i>(so với)</i><br/><code>AS IF / AS THOUGH + S + PAST</code> <i>(như thể là)</i> | <code>SPECIFICALLY / PARTICULARLY,</code> <i>(cụ thể)</i><br/><code>SIMILARLY,</code> <i>(tương tự)</i> <b>≠</b> <code>IN CONTRAST,</code> <i>(trái lại)</i><br/><code>FIRSTLY / ORIGINALLY,</code> → <code>AFTERWARDS / ; SUBSEQUENTLY,</code> → <code>FINALLY / EVENTUALLY / LASTLY</code>"
   },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Nhầm lẫn giới từ 'to' với động từ nguyên mẫu 'To-Infinitive', dẫn đến việc chia V_bare thay vì V-ing",
-      "exampleWrong": "The multinational conglomerate is fully committed to <u>reduce</u> carbon emissions and looks forward to <u>collaborate</u> with international agencies.",
-      "exampleRight": "The multinational conglomerate is fully committed to <u>reducing</u> carbon emissions and looks forward to <u>collaborating</u> with international agencies.",
-      "note": "Thí sinh nhìn thấy chữ 'to' thường phản xạ máy móc chọn ngay động từ nguyên mẫu (V_bare). Tuy nhiên, trong các cụm như 'be committed to', 'look forward to', 'with a view to', 'object to', 'be accustomed to', từ 'to' đóng vai trò là một GIỚI TỪ (Preposition). Theo quy tắc bất biến của ngữ pháp tiếng Anh, sau giới từ bắt buộc phải là một Danh từ hoặc Danh động từ (V-ing)."
+      "trap": "Nhầm lẫn giữa Liên từ (+ S + V) và Giới từ (+ Noun / V-ing) hoặc viết thừa OF sau Despite",
+      "exampleWrong": "<u>Despite</u> it rained heavily, the event continued. / <u>Despite of</u> the delay, we finished.",
+      "exampleRight": "<u>Despite</u> the heavy rain, the event continued. (hoặc <u>Although</u> it rained heavily, ...)",
+      "note": "Kiểm tra ngay sau chỗ trống là mệnh đề (<code>S + V</code>) hay cụm danh từ / <code>V-ing</code> để chọn đúng liên từ (<code>Although</code>, <code>Because</code>, <code>Given that</code>, <code>In case</code>) hay giới từ (<code>Despite</code>, <code>Because of</code>, <code>Given</code>, <code>In case of</code>). Tuyệt đối không viết <code>despite of</code>."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Bẫy động từ lưỡng tính (remember / forget / regret / stop / try) nhầm lẫn giữa bổn phận tương lai và trải nghiệm quá khứ",
-      "exampleWrong": "Please remember <u>emailing</u> the audited quarterly report to the supervisory board before noon tomorrow.",
-      "exampleRight": "Please remember <u>to email</u> the audited quarterly report to the supervisory board before noon tomorrow.",
-      "note": "Đề thi ETS TOEIC và THPTQG thường cố tình đưa vào các trạng ngữ chỉ thời gian như <code>tomorrow</code>, 'before 5 PM' hoặc <code>yesterday</code>, 'last month' để thử thách thí sinh. Với 'remember / forget / regret': nếu là nghĩa vụ cần làm trong tương lai thì bắt buộc dùng 'To-V'; chỉ khi nói về ký ức hoặc sự việc đã hoàn thành trong quá khứ mới dùng 'V-ing'. Với 'stop': dừng để làm việc khác dùng 'stop to-V', chấm dứt hẳn dùng 'stop V-ing'."
+      "trap": "Dùng Trạng từ liên kết (However, Otherwise...) nối trực tiếp 2 mệnh đề như liên từ",
+      "exampleWrong": "<u>However</u> it was raining, we still went out. / Submit the form by Friday<u>, otherwise</u> it will be rejected.",
+      "exampleRight": "It was raining<u>. However,</u> we still went out. / Submit the form by Friday<u>; otherwise,</u> it will be rejected.",
+      "note": "Trạng từ liên kết (<code>However</code>, <code>Therefore</code>, <code>Moreover</code>, <code>Otherwise</code>, <code>Subsequently</code>, <code>Meanwhile</code>) không nối trực tiếp 2 mệnh đề bằng dấu phẩy đơn; phải tách câu bằng dấu chấm (<code>.</code>) hoặc chấm phẩy (<code>;</code>) và có dấu phẩy (<code>,</code>) theo sau. Chỉ khi mang nghĩa <i>Dù</i> mới dùng <code>However + Adj/Adv + S + V, S + V</code>."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Cấu trúc bị động đặc biệt với 'Need': Nhầm lẫn giữa 'Need + V-ing' và dạng danh từ hoặc chủ động",
-      "exampleWrong": "The high-availability production database crashed repeatedly and urgently needs <u>update</u> before tomorrow morning.",
-      "exampleRight": "The high-availability production database crashed repeatedly and urgently needs <u>updating (hoặc: needs to be updated)</u> before tomorrow morning.",
-      "note": "Khi chủ ngữ là VẬT (vô tri vô giác: machinery, server, report...), động từ 'need' diễn đạt ý nghĩa bị động ('cần được sửa chữa, cập nhật'). Công thức chuẩn mực là: S (vật) + need + V-ING (hoặc: need + to be V3/ed). Thí sinh thường mắc hai lỗi: một là chọn danh từ trơ trọi không có mạo từ ('needs update' - sai ngữ pháp), hai là chọn dạng chủ động 'needs to update' (sai logic bản chất)."
+      "trap": "Ghép sai cặp từ nối (Neither...or, Not only...and) hoặc nhầm Beside với Besides",
+      "exampleWrong": "<u>Neither</u> John <u>or</u> Mary attended the meeting. / She is <u>not only</u> smart <u>and</u> diligent.",
+      "exampleRight": "<u>Neither</u> John <u>nor</u> Mary attended the meeting. / She is <u>not only</u> smart <u>but also</u> diligent.",
+      "note": "Phải khớp đúng cặp cố định: <code>NEITHER ... NOR</code>, <code>EITHER ... OR</code>, <code>BOTH ... AND</code>, <code>NOT ONLY ... BUT ALSO</code> (hoặc <code>BUT ... AS WELL</code>). Tương tự, <code>BESIDE</code> (bên cạnh) chỉ là giới từ chỉ vị trí, không dùng làm từ nối đầu câu trước dấu phẩy như <code>BESIDES, S + V</code>."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Thể bị động của Động từ sai khiến (make/let) và Động từ giác quan (see/hear/watch)",
-      "exampleWrong": "During the regulatory antitrust interrogation, the compliance director was made <u>disclose</u> the encrypted server credentials.",
-      "exampleRight": "During the regulatory antitrust interrogation, the compliance director was made <u>to disclose</u> the encrypted server credentials.",
-      "note": "Ở thể CHỦ ĐỘNG, các động từ sai khiến (make, have, let) và động từ giác quan (see, hear, watch) đi với tân ngữ và động từ nguyên mẫu không 'to' (make someone DO something). Tuy nhiên, khi chuyển sang BỊ ĐỘNG, quy tắc bắt buộc của tiếng Anh là 'TO' PHẢI XUẤT HIỆN TRỞ LẠI: 'be made TO do something', 'be seen TO do something'. Riêng với 'let', dạng bị động thường được thay thế bằng 'be allowed / permitted to do something'."
+      "trap": "Sai thì trong đảo ngữ IF (Should...would), thiếu TO sau Were, hoặc lệch thì hai vế với Whereas",
+      "exampleWrong": "<u>Should</u> he have free time, he <u>would</u> play tennis. / Sales <u>increased</u> in Asia, <u>whereas</u> costs <u>will drop</u> in Europe.",
+      "exampleRight": "<u>Should</u> he have free time, he <u>will</u> play tennis. / Sales <u>increased</u> in Asia, <u>whereas</u> costs <u>dropped</u> in Europe.",
+      "note": "Đảo ngữ <code>SHOULD</code> chỉ thay cho <code>IF</code> loại 1 (vế sau dùng <code>will/can/may + V_bare</code>); đảo ngữ <code>WERE</code> loại 2 với động từ thường phải có <code>TO</code> (<code>Were + S + to V</code>); sau <code>UNLESS</code> không dùng phủ định; hai vế nối bởi <code>WHEREAS</code> bắt buộc chia <b>cùng một thì</b>."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
-      "prompt": "The executive steering committee remains steadfastly committed to <u>_______</u> the enterprise cloud infrastructure to bolster cybersecurity resilience.",
+      "prompt": "Whether the tour members take a sightseeing cruise on the waterway ______ spend the day visiting the museum, they will be relaxed and comfortable.",
       "options": [
-        "upgrading",
-        "upgrade",
-        "to upgrade",
-        "upgraded"
+        "both",
+        "also",
+        "nor",
+        "or"
       ],
-      "correctAnswer": "upgrading",
+      "correctAnswer": "or",
       "explanation": {
-        "translation": "Ủy ban chỉ đạo điều hành vẫn kiên định cam kết nâng cấp cơ sở hạ tầng đám mây của doanh nghiệp nhằm tăng cường khả năng phục hồi an ninh mạng.",
-        "keySignal": "Cấu trúc cố định <mark>be committed to</mark> đi với giới từ <mark>to</mark>.",
-        "rule": "Giới từ 'to' trong cụm 'be committed to' bắt buộc theo sau bởi Danh động từ (V-ing).",
-        "whyCorrect": "Trong cụm thành ngữ 'be committed to' (cam kết với điều gì), 'to' là giới từ chỉ hướng đích cam kết, không phải to-infinitive. Do đó, động từ theo sau bắt buộc phải ở dạng V-ing: <span style=\"color: #22c55e; font-weight: bold;\">'upgrading'</span>.",
+        "translation": "Dù các thành viên đoàn du lịch đi du thuyền ngắm cảnh trên đường thủy hay dành cả ngày tham quan bảo tàng, họ đều sẽ được thư giãn và thoải mái.",
+        "keySignal": "Whether the tour members take ... ______ spend the day",
+        "rule": "Liên từ tương quan: Whether A or B (Dù A hay B).",
+        "whyCorrect": "Đầu câu có \"Whether\" nối hai lựa chọn song song (\"take...\" và \"spend...\"), nên vị trí còn lại bắt buộc là \"or\".",
         "distractorBreakdown": {
-          "upgrade": "Bẫy ngộ nhận to-infinitive: Thí sinh tưởng nhầm 'to' là dấu hiệu của động từ nguyên mẫu nên chọn động từ nguyên thể không chia (V_bare).",
-          "to upgrade": "Thừa từ 'to': Đã có giới từ 'to' trong 'committed to', việc thêm 'to upgrade' tạo ra cấu trúc lặp giới từ vô nghĩa ('to to upgrade').",
-          "upgraded": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Quá khứ phân từ hoặc thì quá khứ không thể đứng sau giới từ 'to' trong ngữ cảnh này."
+          "both": "\"both\" đi cặp với \"and\" (both A and B), không đi với \"whether\".",
+          "also": "Trạng từ (\"cũng\"), không phải liên từ để ghép cặp với \"whether\".",
+          "nor": "\"nor\" đi cặp với \"neither\" (neither A nor B), không đi với \"whether\"."
         }
-      }
+      },
+      "id": "ex_01"
     },
     {
-      "id": "ex_02",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The Melissa Manufacturing Company’s management team has noticed a dramatic increase in productivity ______ workers began using the new machinery.",
+      "options": [
+        "despite",
+        "since",
+        "even",
+        "besides"
+      ],
+      "correctAnswer": "since",
+      "explanation": {
+        "translation": "Ban quản lý Công ty Sản xuất Melissa nhận thấy năng suất tăng mạnh kể từ khi công nhân bắt đầu sử dụng máy móc mới.",
+        "keySignal": "has noticed ... ______ workers began using",
+        "rule": "S + have/has V3/ed + since + S + V2/ed (kể từ khi).",
+        "whyCorrect": "Mệnh đề chính chia hiện tại hoàn thành (\"has noticed\"), phía sau là mệnh đề quá khứ đơn (\"workers began...\"), nên cần liên từ \"since\" (kể từ khi).",
+        "distractorBreakdown": {
+          "despite": "Giới từ (\"mặc dù\"), chỉ đi với danh từ/cụm danh từ/V-ing, không đi với mệnh đề \"workers began...\".",
+          "even": "Trạng từ nhấn mạnh (\"thậm chí\"), không có chức năng liên từ để nối hai mệnh đề.",
+          "besides": "Giới từ/trạng từ nối (\"ngoài ra\"), không phù hợp cấu trúc phối hợp thì HTHT + QKĐ chỉ mốc thời gian."
+        }
+      },
+      "id": "ex_02"
+    },
+    {
       "type": "choice",
       "difficulty": 2,
-      "prompt": "We regret <u>_______</u> all unsuccessful candidates that due to the high volume of applications, individual interview feedback cannot be provided.",
+      "prompt": "Research articles intended for publication must include descriptive statistics ______ an informed reader may accurately interpret and evaluate the findings",
       "options": [
-        "to inform",
-        "informing",
-        "inform",
-        "informed"
+        "in order",
+        "therefore",
+        "so that",
+        "whereas"
       ],
-      "correctAnswer": "to inform",
+      "correctAnswer": "so that",
       "explanation": {
-        "translation": "Chúng tôi rất lấy làm tiếc phải thông báo tới tất cả các ứng viên không trúng tuyển rằng do số lượng hồ sơ quá lớn, phản hồi phỏng vấn cho từng cá nhân không thể được cung cấp.",
-        "keySignal": "Động từ <mark>regret</mark> dùng trong thông báo tuyển dụng chính thức gửi tới các ứng viên.",
-        "rule": "Regret + To-V: Lấy làm tiếc khi phải làm/nói điều gì (sự việc chuẩn bị xảy ra hoặc nghĩa vụ trang trọng); Regret + V-ing: Hối hận vì đã làm việc gì trong quá khứ.",
-        "whyCorrect": "Người nói đang chuẩn bị đưa ra một tin không vui một cách lịch sự, trang trọng ('lấy làm tiếc phải thông báo'). Đây là hành động sắp được thực hiện, do đó phải dùng <span style=\"color: #22c55e; font-weight: bold;\">'to inform'</span>.",
+        "translation": "Các bài báo nghiên cứu dự định xuất bản phải bao gồm số liệu thống kê mô tả để độc giả có hiểu biết có thể diễn giải và đánh giá chính xác các kết quả.",
+        "keySignal": "must include descriptive statistics ______ an informed reader may accurately interpret",
+        "rule": "so that + S + V (thường có may/can/will): để mà (chỉ mục đích).",
+        "whyCorrect": "Phía sau là mệnh đề hoàn chỉnh có động từ khuyết thiếu \"may\" diễn tả mục đích của việc đưa số liệu thống kê, nên chọn liên từ \"so that\" (để mà).",
         "distractorBreakdown": {
-          "informing": "Bẫy động từ lưỡng tính: 'regret informing' mang nghĩa hối hận vì đã trót thông báo điều gì trong quá khứ, hoàn toàn trái ngược với ngữ cảnh văn thư thông báo lịch sự hiện tại.",
-          "inform": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Động từ 'regret' không kết hợp trực tiếp với động từ nguyên mẫu không 'to' (V_bare).",
-          "informed": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Phân từ hai 'informed' không thể làm tân ngữ trực tiếp cho động từ 'regret' trong cấu trúc này."
+          "in order": "Thiếu \"that\" (nếu đi với mệnh đề) hoặc \"to\" (nếu đi với V nguyên mẫu), không đứng một mình để nối mệnh đề.",
+          "therefore": "Trạng từ nối (\"do đó\"), không nối trực tiếp hai mệnh đề mà không có dấu chấm/chấm phẩy và chỉ kết quả chứ không chỉ mục đích.",
+          "whereas": "Liên từ chỉ sự đối lập (\"trong khi đó\"), sai nghĩa hoàn toàn."
         }
-      }
+      },
+      "id": "ex_03"
     },
     {
-      "id": "ex_03",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "Due to unprecedented shipping delays in the Panama Canal, the supply chain director recommended <u>_______</u> the nationwide rollout of the new smart appliances.",
+      "prompt": "The budget meeting began on time ______ several participants were late because of heavy morning traffic.",
       "options": [
-        "postponing",
-        "to postpone",
-        "postpone",
-        "postponed"
+        "whether",
+        "despite",
+        "due to",
+        "though"
       ],
-      "correctAnswer": "postponing",
+      "correctAnswer": "though",
       "explanation": {
-        "translation": "Do sự chậm trễ vận chuyển chưa từng có tại kênh đào Panama, giám đốc chuỗi cung ứng đã đề xuất hoãn việc triển khai ra mắt các thiết bị thông minh mới trên toàn quốc.",
-        "keySignal": "Động từ chính <mark>recommended</mark> đứng trước tân ngữ chỉ hành động mà không có tân ngữ chỉ người.",
-        "rule": "Quy tắc động từ chỉ đi với Gerund: recommend + V-ing (khi không có tân ngữ chỉ người đứng giữa).",
-        "whyCorrect": "'Recommend' là một trong những động từ điển hình chỉ đi với V-ing khi đứng trực tiếp sau động từ ('recommend doing something'). Do đó, dạng chính xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'postponing'</span>.",
+        "translation": "Cuộc họp ngân sách đã bắt đầu đúng giờ mặc dù một số người tham gia đến muộn vì giao thông buổi sáng ùn tắc nặng.",
+        "keySignal": "began on time ______ several participants were late",
+        "rule": "though / although / even though + S + V: mặc dù (liên từ chỉ sự nhượng bộ).",
+        "whyCorrect": "Hai vế mang nghĩa tương phản (bắt đầu đúng giờ >< vài người đến muộn) và phía sau chỗ trống là một mệnh đề hoàn chỉnh, nên dùng liên từ \"though\".",
         "distractorBreakdown": {
-          "to postpone": "Bẫy dịch xuôi tiếng Việt: Người học thường dịch là 'đề xuất ĐỂ hoãn' nên chọn nhầm to-infinitive. 'Recommend' chỉ đi với 'to-V' khi có cấu trúc 'recommend someone to do something'.",
-          "postpone": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'Recommend' không đi kèm động từ nguyên mẫu không 'to' ở vị trí tân ngữ.",
-          "postponed": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Không thể dùng dạng phân từ quá khứ làm tân ngữ trực tiếp cho động từ 'recommend'."
+          "whether": "Nghĩa là \"liệu rằng\", không diễn tả sự nhượng bộ giữa hai vế tương phản.",
+          "despite": "Giới từ (\"mặc dù\"), chỉ đi với N/NP/V-ing, không đi với mệnh đề \"several participants were late...\".",
+          "due to": "Giới từ chỉ nguyên nhân (\"do\"), vừa sai từ loại (không đi với mệnh đề) vừa sai nghĩa tương phản."
         }
-      }
+      },
+      "id": "ex_04"
     },
     {
-      "id": "ex_04",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "_______ reserve tickets for Sunday’s dance performance, you must call the Eidinger Theater box office before noon on Friday.",
+      "options": [
+        "As to",
+        "Furthermore",
+        "In order to",
+        "As a result"
+      ],
+      "correctAnswer": "In order to",
+      "explanation": {
+        "translation": "Để đặt vé cho buổi biểu diễn múa ngày Chủ nhật, bạn phải gọi cho phòng vé Nhà hát Eidinger trước trưa thứ Sáu.",
+        "keySignal": "_______ reserve tickets ..., you must call",
+        "rule": "In order to + V nguyên mẫu: Để làm gì (chỉ mục đích).",
+        "whyCorrect": "Ngay sau chỗ trống là động từ nguyên mẫu \"reserve\" diễn tả mục đích của hành động \"must call\", nên chọn \"In order to\".",
+        "distractorBreakdown": {
+          "As to": "Giới từ (\"về việc\"), theo sau phải là danh từ/cụm danh từ, không đi với động từ nguyên mẫu \"reserve\".",
+          "Furthermore": "Trạng từ nối (\"hơn nữa\"), đứng đầu câu phải có dấu phẩy và theo sau là mệnh đề, không đi với \"reserve\".",
+          "As a result": "Trạng từ nối (\"kết quả là\"), đi với mệnh đề có dấu phẩy, không kết hợp trực tiếp với động từ nguyên mẫu."
+        }
+      },
+      "id": "ex_05"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Tamsin Mutual will stop accepting applications ________ the administrative position has been filled.",
+      "options": [
+        "while",
+        "once",
+        "despite",
+        "whereas"
+      ],
+      "correctAnswer": "once",
+      "explanation": {
+        "translation": "Tamsin Mutual sẽ ngừng nhận hồ sơ một khi vị trí hành chính đã được tuyển đủ.",
+        "keySignal": "will stop accepting applications ________ the administrative position has been filled",
+        "rule": "once + S + V (hiện tại đơn / hiện tại hoàn thành): một khi, ngay khi.",
+        "whyCorrect": "Phía sau là mệnh đề hoàn chỉnh chia hiện tại hoàn thành chỉ mốc thời gian hoàn tất để ngừng nhận hồ sơ, nên chọn liên từ \"once\" (một khi).",
+        "distractorBreakdown": {
+          "while": "Nghĩa là \"trong khi\", không hợp với trạng thái hoàn tất của thì hiện tại hoàn thành (\"has been filled\").",
+          "despite": "Giới từ (\"mặc dù\"), không đi với mệnh đề \"the administrative position has been filled\".",
+          "whereas": "Liên từ chỉ sự tương phản (\"trong khi đó\"), không diễn tả điều kiện/mốc thời gian khi vị trí đã được tuyển xong."
+        }
+      },
+      "id": "ex_06"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "________ the costs of transportation and production were significantly lower than those of other companies, IVC Inc. still failed to balance between profit and loss.",
+      "options": [
+        "In spite of",
+        "In light of",
+        "Nevertheless",
+        "Even though"
+      ],
+      "correctAnswer": "Even though",
+      "explanation": {
+        "translation": "Mặc dù chi phí vận chuyển và sản xuất thấp hơn đáng kể so với các công ty khác, IVC Inc. vẫn không thể cân bằng giữa lãi và lỗ.",
+        "keySignal": "________ the costs ... were significantly lower ..., IVC Inc. still failed",
+        "rule": "Even though + S + V: Mặc dù (liên từ nối hai mệnh đề mang nghĩa tương phản).",
+        "whyCorrect": "Phía sau chỗ trống là mệnh đề đầy đủ S + V (\"the costs ... were...\") và vế sau có \"still failed\" mang nghĩa đối lập, nên chọn liên từ \"Even though\".",
+        "distractorBreakdown": {
+          "In spite of": "Giới từ (\"mặc dù\"), chỉ đi với N/NP/V-ing, không đi với mệnh đề có động từ \"were\".",
+          "In light of": "Giới từ (\"xét thấy, vì\"), vừa không đi với mệnh đề vừa sai nghĩa tương phản.",
+          "Nevertheless": "Trạng từ nối (\"tuy nhiên\"), không có chức năng liên từ để nối hai mệnh đề bằng dấu phẩy."
+        }
+      },
+      "id": "ex_07"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "We will give prospective customers a good impression ______ they will be able to have easy access to a great deal of information on your website.",
+      "options": [
+        "as",
+        "owing to",
+        "due to",
+        "because of"
+      ],
+      "correctAnswer": "as",
+      "explanation": {
+        "translation": "Chúng tôi sẽ tạo ấn tượng tốt cho khách hàng tiềm năng vì họ sẽ có thể dễ dàng tiếp cận rất nhiều thông tin trên trang web của bạn.",
+        "keySignal": "______ they will be able to have easy access...",
+        "rule": "Liên từ (as = since = because) + Mệnh đề (S + V); Giới từ (owing to / due to / because of) + Cụm danh từ / V-ing.",
+        "whyCorrect": "Phía sau chỗ trống là một mệnh đề hoàn chỉnh ('they will be able to have...'), nên cần một liên từ. Chỉ có 'as' là liên từ phù hợp về cả ngữ pháp lẫn ngữ nghĩa (bởi vì).",
+        "distractorBreakdown": {
+          "owing to": "'owing to' là giới từ (bởi vì), phía sau phải là cụm danh từ hoặc V-ing, không đi với mệnh đề.",
+          "due to": "'due to' là giới từ (do, bởi vì), phía sau cần cụm danh từ hoặc V-ing, không đi với mệnh đề.",
+          "because of": "'because of' là giới từ (bởi vì), phía sau cần cụm danh từ hoặc V-ing, không đi với mệnh đề."
+        }
+      },
+      "id": "ex_08"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ the weather improves this afternoon, we will have to cancel the workshop and seminar.",
+      "options": [
+        "Without",
+        "Unless",
+        "As a result of",
+        "While"
+      ],
+      "correctAnswer": "Unless",
+      "explanation": {
+        "translation": "Trừ khi thời tiết chiều nay tốt lên (nếu thời tiết không khá hơn), chúng tôi sẽ phải hủy buổi hội thảo và chuyên đề.",
+        "keySignal": "_______ the weather improves..., we will have to cancel...",
+        "rule": "Unless (= If ... not) + Mệnh đề (S + V): Trừ khi / Nếu không. Phân biệt liên từ (+ S + V) với giới từ (+ N/V-ing).",
+        "whyCorrect": "Sau chỗ trống là mệnh đề 'the weather improves...' nên loại 2 giới từ. Xét nghĩa điều kiện phủ định: nếu thời tiết không cải thiện thì phải hủy hội thảo -> chọn 'Unless'.",
+        "distractorBreakdown": {
+          "Without": "'Without' là giới từ (nếu không có), chỉ đi với cụm danh từ hoặc V-ing, không đứng trước mệnh đề.",
+          "As a result of": "'As a result of' là cụm giới từ (kết quả của/do), chỉ đi với cụm danh từ hoặc V-ing, không đi với mệnh đề.",
+          "While": "'While' (trong khi) tuy đi với mệnh đề nhưng sai nghĩa: 'Trong khi thời tiết tốt lên, chúng ta sẽ phải hủy...' là vô lý."
+        }
+      },
+      "id": "ex_09"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "We are not going on holiday this year ______ there are some important projects to finish before the end of this quarter.",
+      "options": [
+        "because",
+        "whereas",
+        "despite",
+        "thus"
+      ],
+      "correctAnswer": "because",
+      "explanation": {
+        "translation": "Năm nay chúng tôi sẽ không đi nghỉ mát vì có một số dự án quan trọng cần hoàn thành trước cuối quý này.",
+        "keySignal": "not going on holiday ______ there are some important projects to finish",
+        "rule": "because + Mệnh đề (S + V): dùng để giải thích nguyên nhân cho mệnh đề chính.",
+        "whyCorrect": "Sau chỗ trống là mệnh đề 'there are some important projects...' và mang nghĩa nêu lý do không đi nghỉ mát, nên chọn liên từ chỉ nguyên nhân 'because'.",
+        "distractorBreakdown": {
+          "whereas": "'whereas' (trong khi mà) chỉ sự tương phản giữa hai vế, không phù hợp với quan hệ nguyên nhân - kết quả ở đây.",
+          "despite": "'despite' là giới từ (mặc dù), theo sau phải là cụm danh từ hoặc V-ing, không đi với mệnh đề 'there are...'.",
+          "thus": "'thus' là trạng từ liên kết (do đó), không dùng để nối trực tiếp hai mệnh đề như liên từ và cũng sai nghĩa nguyên nhân."
+        }
+      },
+      "id": "ex_10"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ removing a part from your computer, always comply with all of the safety instructions.",
+      "options": [
+        "When",
+        "Yet",
+        "Provided that",
+        "In case"
+      ],
+      "correctAnswer": "When",
+      "explanation": {
+        "translation": "Khi tháo một bộ phận ra khỏi máy tính, hãy luôn tuân thủ tất cả các hướng dẫn an toàn.",
+        "keySignal": "_______ removing a part from your computer, always comply...",
+        "rule": "Rút gọn mệnh đề trạng ngữ chỉ thời gian cùng chủ ngữ: When / While / Before / After + V-ing.",
+        "whyCorrect": "Sau chỗ trống là động từ dạng V-ing ('removing'), đây là dạng rút gọn của mệnh đề trạng ngữ 'When you remove...'. Trong các lựa chọn, chỉ có liên từ thời gian 'When' dùng được trực tiếp trước V-ing.",
+        "distractorBreakdown": {
+          "Yet": "'Yet' (nhưng/tuy nhiên) là liên từ đẳng lập đứng giữa câu, không đứng đầu câu theo sau bởi V-ing.",
+          "Provided that": "'Provided that' (miễn là) là liên từ điều kiện, bắt buộc theo sau bởi mệnh đề (S + V), không rút gọn trực tiếp thành + V-ing.",
+          "In case": "'In case' (phòng khi) phải theo sau bởi mệnh đề đầy đủ (S + V), không đi trực tiếp với V-ing."
+        }
+      },
+      "id": "ex_11"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "______ the Internet is an excellent medium for selling quality goods, many people now post their items online.",
+      "options": [
+        "Because",
+        "After",
+        "When",
+        "So"
+      ],
+      "correctAnswer": "Because",
+      "explanation": {
+        "translation": "Bởi vì Internet là một phương tiện tuyệt vời để bán các mặt hàng chất lượng, nhiều người hiện nay đăng bán sản phẩm của họ trực tuyến.",
+        "keySignal": "______ the Internet is an excellent medium..., many people now post...",
+        "rule": "Because + Mệnh đề nguyên nhân, Mệnh đề kết quả. Không dùng 'So' ở đầu câu để nối hai mệnh đề.",
+        "whyCorrect": "Vế đầu là nguyên nhân (Internet là kênh bán hàng tuyệt vời) dẫn tới kết quả ở vế sau (nhiều người đăng bán online), nên chọn liên từ chỉ lý do 'Because' ở đầu câu.",
+        "distractorBreakdown": {
+          "After": "'After' (sau khi) chỉ trình tự thời gian, không hợp nghĩa với vế sau đang nói về thực tế hiện tại ('many people now post...').",
+          "When": "'When' (khi) diễn tả thời điểm, kém tự nhiên và không thể hiện đúng quan hệ nhân quả rõ rệt giữa hai vế.",
+          "So": "'So' (vì vậy) là liên từ đẳng lập chỉ kết quả, chỉ đứng giữa hai mệnh đề (sau dấu phẩy), không đứng ở đầu câu nối mệnh đề nguyên nhân."
+        }
+      },
+      "id": "ex_12"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Our office manager will decide _______ to purchase the new filing cabinets from Morris Supply or Colortex.",
+      "options": [
+        "whether",
+        "neither",
+        "so that",
+        "even if"
+      ],
+      "correctAnswer": "whether",
+      "explanation": {
+        "translation": "Quản lý văn phòng của chúng tôi sẽ quyết định xem nên mua tủ hồ sơ mới từ Morris Supply hay Colortex.",
+        "keySignal": "decide _______ to purchase ... or ...",
+        "rule": "Cấu trúc: whether + to V ... (or ...): (quyết định) xem có nên làm gì hay không / chọn phương án nào.",
+        "whyCorrect": "Dấu hiệu nhận biết cực rõ là động từ 'decide' + chỗ trống + 'to purchase' + 'or'. Chỉ có 'whether' kết hợp được với 'to V' và đi thành cặp 'whether ... or ...'.",
+        "distractorBreakdown": {
+          "neither": "'neither' đi với 'nor', không đi với 'or' và cũng không đứng trước 'to V' sau động từ 'decide'.",
+          "so that": "'so that' là liên từ chỉ mục đích, theo sau phải là mệnh đề (S + V), không đi với 'to V'.",
+          "even if": "'even if' (ngay cả nếu) là liên từ chỉ nhượng bộ, theo sau phải là mệnh đề (S + V), không đi với 'to V'."
+        }
+      },
+      "id": "ex_13"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "_______ the market continues to improve, we will be able to increase our production.",
+      "options": [
+        "Moreover",
+        "So",
+        "Then",
+        "If"
+      ],
+      "correctAnswer": "If",
+      "explanation": {
+        "translation": "Nếu thị trường tiếp tục khởi sắc, chúng tôi sẽ có thể tăng sản lượng.",
+        "keySignal": "_______ the market continues to improve, we will be able to...",
+        "rule": "If + S + V (hiện tại đơn), S + will + V-inf: Câu điều kiện loại 1 và chức năng liên từ phụ thuộc nối hai mệnh đề.",
+        "whyCorrect": "Câu có hai mệnh đề ngăn cách bởi dấu phẩy ở giữa và cấu trúc câu điều kiện loại 1 ('continues' ... 'will be able to'), cần liên từ phụ thuộc đặt đầu câu là 'If'.",
+        "distractorBreakdown": {
+          "Moreover": "'Moreover' (hơn nữa) là trạng từ liên kết, không nối được hai mệnh đề ngăn cách bằng dấu phẩy và sai nghĩa điều kiện.",
+          "So": "'So' (vì vậy) là liên từ đẳng lập đứng giữa câu, không đặt ở đầu câu để nối hai mệnh đề.",
+          "Then": "'Then' (sau đó/thế thì) là trạng từ, không có chức năng liên từ để nối hai mệnh đề với nhau bằng dấu phẩy."
+        }
+      },
+      "id": "ex_14"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "______ ensure an adequate supply of raw materials, Being Technologies must diversify the sources of its imports.",
+      "options": [
+        "In order to",
+        "Even as",
+        "Unless",
+        "Since"
+      ],
+      "correctAnswer": "In order to",
+      "explanation": {
+        "translation": "Để đảm bảo nguồn cung nguyên vật liệu đầy đủ, Being Technologies phải đa dạng hóa các nguồn nhập khẩu của mình.",
+        "keySignal": "______ ensure an adequate supply...",
+        "rule": "In order to + V-inf: Để làm gì (chỉ mục đích). Phân biệt với liên từ (+ S + V).",
+        "whyCorrect": "Ngay sau chỗ trống là động từ nguyên mẫu 'ensure' (không có chủ ngữ), nên cần cụm từ chỉ mục đích đi với V-inf là 'In order to'.",
+        "distractorBreakdown": {
+          "Even as": "'Even as' (ngay khi/trong khi) là liên từ, phía sau bắt buộc là mệnh đề (S + V), không đi với động từ nguyên mẫu 'ensure'.",
+          "Unless": "'Unless' (trừ khi) là liên từ, phía sau phải là mệnh đề (S + V), không đi với 'ensure'.",
+          "Since": "'Since' (vì/từ khi) là liên từ (+ S + V) hoặc giới từ (+ mốc thời gian/N), không đi trực tiếp với động từ nguyên mẫu 'ensure'."
+        }
+      },
+      "id": "ex_15"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The coffee shop accepts neither credit cards ______ checks during the morning rush hour because of the large number of customers it gets.",
+      "options": [
+        "no",
+        "nor",
+        "with",
+        "and"
+      ],
+      "correctAnswer": "nor",
+      "explanation": {
+        "translation": "Quán cà phê không chấp nhận cả thẻ tín dụng lẫn séc trong giờ cao điểm buổi sáng vì lượng khách đến rất đông.",
+        "keySignal": "neither credit cards ______ checks",
+        "rule": "Liên từ tương quan: neither A nor B (không A cũng không B).",
+        "whyCorrect": "Trong câu đã có 'neither' đứng trước 'credit cards', nên vị trí giữa hai danh từ song song bắt buộc dùng 'nor' để tạo thành cặp 'neither ... nor ...'.",
+        "distractorBreakdown": {
+          "no": "'no' là từ hạn định/phủ định đứng trước danh từ, không phải liên từ tương quan đi cặp với 'neither'.",
+          "with": "'with' là giới từ (với), không kết hợp trong cấu trúc song song 'neither A ... B'.",
+          "and": "'and' đi với 'both ... and ...', không đi với 'neither'."
+        }
+      },
+      "id": "ex_16"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Safety checks will start at 1:00 in the afternoon in the Manila facility, and its manufacturing process cannot recommence _______ they have been finished",
+      "options": [
+        "while",
+        "until",
+        "that",
+        "upon"
+      ],
+      "correctAnswer": "until",
+      "explanation": {
+        "translation": "Việc kiểm tra an toàn sẽ bắt đầu lúc 1 giờ chiều tại cơ sở Manila, và quy trình sản xuất không thể bắt đầu lại cho đến khi các đợt kiểm tra này hoàn tất.",
+        "keySignal": "cannot recommence _______ they have been finished",
+        "rule": "not ... until + Mệnh đề: không (làm gì) cho đến khi...",
+        "whyCorrect": "Phía sau là mệnh đề 'they have been finished' và phía trước có phủ định 'cannot recommence', ghép với 'until' tạo thành nghĩa chuẩn xác: 'không thể bắt đầu lại cho đến khi hoàn tất'.",
+        "distractorBreakdown": {
+          "while": "'while' (trong khi) sai nghĩa: không thể nói không thể bắt đầu lại trong khi chúng đã hoàn thành.",
+          "that": "'that' không mang nghĩa mốc thời gian và không nối được hai mệnh đề theo quan hệ điều kiện thời gian này.",
+          "upon": "'upon' là giới từ (ngay khi), chỉ đi với danh từ hoặc V-ing, không đi với mệnh đề 'they have been finished'."
+        }
+      },
+      "id": "ex_17"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "_______ Mr. Ryan lied about his degree on his resume, or there has been a cover-up.",
+      "options": [
+        "Before",
+        "Either",
+        "Whatever",
+        "Both"
+      ],
+      "correctAnswer": "Either",
+      "explanation": {
+        "translation": "Hoặc là ông Ryan đã nói dối về bằng cấp trong sơ yếu lý lịch, hoặc là đã có một sự che đậy.",
+        "keySignal": "_______ Mr. Ryan lied..., or there has been a cover-up.",
+        "rule": "Liên từ tương quan: Either A or B (Hoặc là A, hoặc là B). Có thể nối hai danh từ, hai cụm từ hoặc hai mệnh đề.",
+        "whyCorrect": "Dấu hiệu '..., or ...' ở giữa hai mệnh đề đòi hỏi liên từ tương quan đi cặp phía trước là 'Either'.",
+        "distractorBreakdown": {
+          "Before": "'Before' (trước khi) không đi theo cặp với liên từ 'or' ở vế sau.",
+          "Whatever": "'Whatever' (bất cứ điều gì) không đi cặp với 'or' và không đứng trước mệnh đề hoàn chỉnh 'Mr. Ryan lied...'.",
+          "Both": "'Both' phải đi với 'and' (both ... and ...), không đi với 'or'."
+        }
+      },
+      "id": "ex_18"
+    },
+    {
       "type": "choice",
       "difficulty": 3,
-      "prompt": "Under intense scrutiny from the federal antitrust committee, the chief executive officer was made <u>_______</u> all unredacted transcripts of the clandestine price-fixing meetings.",
+      "prompt": "_____ it took only two months to finish the construction of this building shows the remarkable progress of the new transportation system.",
       "options": [
-        "to produce",
-        "produce",
-        "producing",
-        "produced"
+        "What",
+        "So",
+        "That",
+        "While"
       ],
-      "correctAnswer": "to produce",
+      "correctAnswer": "That",
       "explanation": {
-        "translation": "Dưới sự giám sát gắt gao từ ủy ban chống độc quyền liên bang, tổng giám đốc điều hành đã bị buộc phải giao nộp toàn bộ bản ghi chép chưa chỉnh sửa của các cuộc họp ngầm nhằm ấn định giá.",
-        "keySignal": "Cấu trúc bị động của động từ sai khiến: <mark>was made</mark>.",
-        "rule": "Thể bị động của động từ sai khiến Make: S + be made + TO-V (buộc phải làm việc gì).",
-        "whyCorrect": "Ở thể chủ động, cấu trúc là 'make someone do something' (V_bare). Tuy nhiên, khi chuyển sang thể bị động, tiếng Anh bắt buộc phải khôi phục giới từ 'to': 'be made to do something'. Vì vậy, phương án đúng duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'to produce'</span>.",
+        "translation": "Việc chỉ mất hai tháng để hoàn thành xây dựng tòa nhà này cho thấy bước tiến đáng kể của hệ thống giao thông mới.",
+        "keySignal": "_____ it took only two months to finish ... shows ...",
+        "rule": "Mệnh đề danh từ làm chủ ngữ: That + Mệnh đề hoàn chỉnh (S + V + O) + V_chính (chia số ít). Phân biệt với 'What' (+ mệnh đề khuyết danh từ).",
+        "whyCorrect": "Cả cụm từ đầu đến 'building' đóng vai trò chủ ngữ cho động từ chính 'shows'. Vì mệnh đề bên trong ('it took only two months to finish...') đã đầy đủ cấu trúc (không khuyết danh từ nào), phải dùng 'That' (mang nghĩa 'Việc mà...').",
         "distractorBreakdown": {
-          "produce": "Bẫy thể chủ động: Người học nhớ máy móc 'make + V_bare' mà quên mất rằng khi chuyển sang bị động ('was made'), động từ bắt buộc phải có 'to'.",
-          "producing": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Động từ 'make' không đi kèm V-ing dù ở thể chủ động hay bị động.",
-          "produced": "Lỗi ngữ pháp: Đã có trợ động từ to be 'was' và phân từ 'made', không thể tiếp tục đặt thêm một phân từ 'produced' liền kề mà không có liên từ."
+          "What": "'What' (= the thing which) đòi hỏi mệnh đề sau nó phải bị khuyết chủ ngữ hoặc tân ngữ; ở đây 'it took only two months to finish...' đã đủ thành phần nên loại 'What'.",
+          "So": "'So' không dùng để mở đầu một mệnh đề danh từ làm chủ ngữ cho động từ chính 'shows'.",
+          "While": "'While' mở đầu mệnh đề trạng ngữ (trong khi/mặc dù), không thể làm chủ ngữ trực tiếp cho động từ 'shows'."
         }
-      }
+      },
+      "id": "ex_19"
     },
     {
-      "id": "ex_05",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Ms. Roland will be away on a business trip from Monday and Wednesday _____ can be reached by email in her absence.",
+      "options": [
+        "which",
+        "that",
+        "but",
+        "though"
+      ],
+      "correctAnswer": "but",
+      "explanation": {
+        "translation": "Cô Roland sẽ đi công tác từ thứ Hai đến thứ Tư nhưng vẫn có thể liên lạc qua email trong thời gian cô ấy vắng mặt.",
+        "keySignal": "will be away ... _____ can be reached by email",
+        "rule": "Liên từ đẳng lập (and / but / or) có thể nối trực tiếp hai cụm động từ chia thì dùng chung một chủ ngữ (S + V1 + but + V2). Liên từ phụ thuộc (although/though) thì không.",
+        "whyCorrect": "Sau chỗ trống là động từ 'can be reached' không có chủ ngữ riêng (dùng chung chủ ngữ 'Ms. Roland' với 'will be away'). Cần liên từ đẳng lập chỉ sự đối lập 'but' để nối hai cụm vị ngữ này.",
+        "distractorBreakdown": {
+          "which": "'which' là đại từ quan hệ chỉ vật, không thể thay cho người ('Ms. Roland') và cũng không hợp nghĩa nếu thay cho 'Wednesday'.",
+          "that": "'that' là đại từ quan hệ, không hợp nghĩa với 'Wednesday' và 'can be reached by email' (thứ Tư không thể được liên lạc qua email).",
+          "though": "'though' là liên từ phụ thuộc, sau nó bắt buộc phải có chủ ngữ riêng ('though she can be reached...'), không nối tắt trực tiếp với động từ 'can be reached'."
+        }
+      },
+      "id": "ex_20"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "______ many improvements have been made to the proposal, I don’t think the board of directors will approve it.",
+      "options": [
+        "Although",
+        "Because",
+        "Despite",
+        "Due to"
+      ],
+      "correctAnswer": "Although",
+      "explanation": {
+        "translation": "Mặc dù bản đề xuất đã được cải thiện rất nhiều, tôi không nghĩ ban giám đốc sẽ phê duyệt nó.",
+        "keySignal": "______ many improvements have been made..., I don’t think the board... will approve it.",
+        "rule": "Although + Mệnh đề (S + V): Mặc dù (chỉ sự nhượng bộ/tương phản). Despite + Cụm danh từ/V-ing.",
+        "whyCorrect": "Sau chỗ trống là mệnh đề đầy đủ 'many improvements have been made...' nên loại các giới từ. Hai vế mang nghĩa đối lập nhau (đã cải tiến nhiều >< không được duyệt) nên chọn 'Although'.",
+        "distractorBreakdown": {
+          "Because": "'Because' (bởi vì) sai nghĩa: đã cải tiến nhiều mà hội đồng lại không duyệt là quan hệ tương phản, không phải nguyên nhân.",
+          "Despite": "'Despite' là giới từ (mặc dù), phía sau phải là cụm danh từ hoặc V-ing, không đi với mệnh đề 'many improvements have been made'.",
+          "Due to": "'Due to' là giới từ (do), không đi với mệnh đề và cũng sai nghĩa tương phản."
+        }
+      },
+      "id": "ex_21"
+    },
+    {
       "type": "choice",
       "difficulty": 2,
-      "prompt": "Before the offshore drilling platform can resume operations, several structural support cables urgently need <u>_______</u> by certified marine inspectors.",
+      "prompt": "We will bring this meeting to a close _____ there are any further questions or comments.",
       "options": [
-        "replacing",
-        "to replace",
-        "replace",
-        "replaced"
+        "unless",
+        "when",
+        "as far as",
+        "now that"
       ],
-      "correctAnswer": "replacing",
+      "correctAnswer": "unless",
       "explanation": {
-        "translation": "Trước khi giàn khoan ngoài khơi có thể tiếp tục hoạt động, một số dây cáp hỗ trợ kết cấu cần phải được thay thế khẩn cấp bởi các thanh tra viên hàng hải được cấp chứng chỉ.",
-        "keySignal": "Chủ ngữ là danh từ chỉ vật vô tri <mark>several structural support cables</mark> đi liền với động từ <mark>need</mark> và tác nhân <mark>by certified marine inspectors</mark>.",
-        "rule": "Bị động đặc biệt với Need: S (vật) + need + V-ING (= need + to be V3/ed).",
-        "whyCorrect": "Chủ ngữ là các dây cáp ('cables' - sự vật), mang ý nghĩa bị động ('cần được thay thế'). Trong tiếng Anh, cấu trúc tương đương chuẩn mực của 'need to be replaced' chính là 'need replacing'. Do đó <span style=\"color: #22c55e; font-weight: bold;\">'replacing'</span> là đáp án chính xác.",
+        "translation": "Chúng ta sẽ kết thúc cuộc họp này trừ khi còn bất kỳ câu hỏi hoặc ý kiến đóng góp nào thêm.",
+        "keySignal": "bring this meeting to a close _____ there are any further questions",
+        "rule": "unless + S + V: trừ khi / nếu không (thường đi kèm từ 'any' trong mệnh đề điều kiện phủ định).",
+        "whyCorrect": "Xét ngữ cảnh kết thúc cuộc họp và dấu hiệu 'any further questions', chỉ có 'unless' (trừ khi còn câu hỏi nào thêm) mang lại ý nghĩa hợp lý nhất.",
         "distractorBreakdown": {
-          "to replace": "Bẫy thể chủ động: Dùng 'to replace' biến câu thành nghĩa chủ động (dây cáp tự thay thế ai đó), hoàn toàn sai lệch về mặt ngữ nghĩa và mâu thuẫn với cụm tác nhân 'by certified marine inspectors'.",
-          "replace": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Động từ 'need' không đi trực tiếp với động từ nguyên mẫu không 'to'.",
-          "replaced": "Bẫy giản lược sai: 'need replaced' là cách nói khẩu ngữ địa phương không chuẩn mực, hoàn toàn bị coi là sai trong các kỳ thi chuẩn hóa quốc tế (TOEIC/IELTS)."
+          "when": "'when' (khi) sai nghĩa: kết thúc cuộc họp khi còn câu hỏi thêm là vô lý.",
+          "as far as": "'as far as' (theo như/xa đến mức) không hợp nghĩa và cấu trúc trong câu này.",
+          "now that": "'now that' (bởi vì giờ đây) sai nghĩa hoàn toàn với bối cảnh kết thúc cuộc họp."
         }
-      }
+      },
+      "id": "ex_22"
     },
     {
-      "id": "ex_06",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The entire amount must be paid on ______ before the date of the installment.",
+      "options": [
+        "when",
+        "neither",
+        "or",
+        "either"
+      ],
+      "correctAnswer": "or",
+      "explanation": {
+        "translation": "Toàn bộ số tiền phải được thanh toán vào đúng ngày hoặc trước ngày trả góp.",
+        "keySignal": "on ______ before + the date",
+        "rule": "Cụm giới từ cố định trong hợp đồng/tài chính TOEIC: 'on or before + mốc thời gian' (vào đúng ngày hoặc trước ngày đó).",
+        "whyCorrect": "'or' tạo thành cụm chuẩn 'on or before' để chỉ hạn thanh toán muộn nhất.",
+        "distractorBreakdown": {
+          "when": "Liên từ chỉ thời gian, không nối được hai giới từ 'on' và 'before'.",
+          "neither": "Đi với 'nor' (neither... nor...), không đứng giữa 'on' và 'before' để chỉ hạn chót.",
+          "either": "Thường đi trước cặp 'either A or B', không đứng giữa hai giới từ thay cho 'or'."
+        }
+      },
+      "id": "ex_23"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The sovereign wealth fund [A] acquired a major stake [B] in the renewable energy enterprise with a view to accelerate [C] the green transition across European markets [D].",
+      "prompt": "Mr. Aryl will explain _______ you can protect your computers from viruses at the upcoming workshop",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "how",
+        "who",
+        "what",
+        "which"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "how",
       "explanation": {
-        "translation": "Quỹ tài sản quốc gia đã mua lại lượng cổ phần lớn tại doanh nghiệp năng lượng tái tạo nhằm mục đích đẩy nhanh quá trình chuyển đổi xanh trên khắp các thị trường châu Âu.",
-        "keySignal": "Cụm thành ngữ chỉ mục đích <mark>with a view to</mark> ở vị trí [C].",
-        "rule": "With a view to + V-ing: Cụm từ cố định mang nghĩa 'nhằm mục đích làm gì', trong đó 'to' là giới từ.",
-        "whyCorrect": "Vị trí [C] sai vì sau cụm giới từ 'with a view to', động từ bắt buộc phải ở dạng Danh động từ (V-ing). Phải sửa 'with a view to accelerate' thành 'with a view to accelerating'.",
+        "translation": "Ông Aryl sẽ giải thích cách bạn có thể bảo vệ máy tính của mình khỏi vi-rút tại hội thảo sắp tới.",
+        "keySignal": "explain _______ you can protect your computers (động từ + mệnh đề S-V-O đầy đủ)",
+        "rule": "Sau động từ tường thuật/giải thích (explain, show, describe), dùng how + S + V + O (mệnh đề đầy đủ) để chỉ cách thức; không dùng what/who/which khi mệnh đề sau đã đủ S và O.",
+        "whyCorrect": "Mệnh đề you can protect your computers from viruses đã có đủ chủ ngữ (you) và tân ngữ (your computers), nên cần trạng từ liên kết chỉ cách thức how để tạo thành mệnh đề danh ngữ làm tân ngữ cho explain.",
         "distractorBreakdown": {
-          "A (sovereign wealth fund)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ chuẩn xác trong lĩnh vực tài chính mang nghĩa quỹ tài sản quốc gia.",
-          "B (acquired a major stake)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Collocation kinh doanh chuẩn xác ở thì Quá khứ đơn mang nghĩa mua lại lượng cổ phần lớn.",
-          "D (across European markets)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ phạm vi địa lý chuẩn xác đi với danh từ số nhiều."
+          "who": "Đại từ nghi vấn/liên kết chỉ người, nhưng mệnh đề sau đã đủ chủ ngữ you và tân ngữ your computers.",
+          "what": "Dùng khi mệnh đề sau thiếu chủ ngữ hoặc tân ngữ; ở đây you can protect your computers đã đầy đủ S-V-O.",
+          "which": "Cần một danh từ theo sau (which + N) hoặc thiếu thành phần S/O trong mệnh đề sau."
         }
-      }
+      },
+      "id": "ex_24"
     },
     {
-      "id": "ex_07",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "In response to [A] public outcry regarding soil contamination, the chemical plant stopped to discharge [B] toxic industrial effluents into the municipal drainage network [C] permanently [D].",
+      "prompt": "Television advertising is appropriate for products with broad target markets, _______ mobile advertising is more suited to niche products.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "in spite of",
+        "whereas",
+        "contrary to",
+        "only if"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "whereas",
       "explanation": {
-        "translation": "Để phản hồi lại làn sóng phản đối dữ dội của công chúng về việc ô nhiễm đất, nhà máy hóa chất đã dừng hẳn việc xả thải chất độc công nghiệp vào mạng lưới thoát nước đô thị một cách vĩnh viễn.",
-        "keySignal": "Động từ <mark>stopped</mark> kết hợp với trạng từ chỉ mức độ triệt để <mark>permanently</mark> (vĩnh viễn) ở vị trí [D].",
-        "rule": "Stop + V-ing: Chấm dứt hoàn toàn một hành vi/thói quen; Stop + To-V: Tạm dừng việc đang làm để làm việc khác.",
-        "whyCorrect": "Vị trí [B] sai về mặt bản chất ngữ nghĩa. Ngữ cảnh nêu rõ nhà máy chấm dứt hẳn hành vi xả thải độc hại ('permanently'), do đó bắt buộc phải dùng 'stopped discharging'. Dùng 'stopped to discharge' sẽ mang nghĩa phi lý: 'nhà máy dừng việc đang làm lại để bắt đầu xả chất độc'.",
+        "translation": "Quảng cáo truyền hình phù hợp cho các sản phẩm có thị trường mục tiêu rộng lớn, trong khi quảng cáo trên thiết bị di động lại thích hợp hơn cho các sản phẩm ngách.",
+        "keySignal": "Television advertising is..., _______ mobile advertising is...",
+        "rule": "whereas + mệnh đề: trong khi đó (dùng nối hai mệnh đề mang ý nghĩa đối chiếu, tương phản nhau).",
+        "whyCorrect": "Phía sau chỗ trống là một mệnh đề hoàn chỉnh ('mobile advertising is more suited...') đối lập về nội dung với mệnh đề trước, nên cần liên từ tương phản 'whereas'.",
         "distractorBreakdown": {
-          "A (In response to)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ phản ứng/hồi đáp lại một sự việc, theo sau là cụm danh từ 'public outcry'.",
-          "C (into the municipal drainage network)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ hướng chuyển động của chất lỏng vào mạng lưới thoát nước.",
-          "D (permanently)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Phó từ chỉ phương thức bổ nghĩa cho hành vi chấm dứt hoàn toàn."
+          "in spite of": "Là cụm giới từ ('mặc dù'), phía sau chỉ đi với cụm danh từ hoặc V-ing, không đi với mệnh đề hoàn chỉnh 'mobile advertising is...'.",
+          "contrary to": "Là cụm giới từ ('trái với'), phía sau chỉ nhận cụm danh từ, không nối được với một mệnh đề có chủ-vị.",
+          "only if": "Là liên từ điều kiện ('chỉ khi/chỉ nếu'), sai hoàn toàn về logic tương phản giữa quảng cáo TV và quảng cáo di động."
         }
-      }
+      },
+      "id": "ex_25"
     },
     {
-      "id": "ex_08",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Despite suffering [A] substantial revenue contraction during the recession, the logistics multinational managed maintaining [B] its entire frontline workforce without [C] implementing severe layoffs [D].",
+      "prompt": "New employees will be asked to wear temporary badges _______ their official identification cards are issued.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "whether",
+        "rather than",
+        "as though",
+        "until"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "until",
       "explanation": {
-        "translation": "Mặc dù phải chịu sự sụt giảm doanh thu đáng kể trong thời kỳ suy thoái, tập đoàn đa quốc gia ngành logistics vẫn xoay xở duy trì được toàn bộ lực lượng lao động tuyến đầu mà không phải thực hiện các đợt sa thải nghiêm trọng.",
-        "keySignal": "Động từ chính <mark>managed</mark> ở vị trí [B].",
-        "rule": "Manage + TO-V: Xoay xở, thành công trong việc nỗ lực thực hiện một việc khó khăn.",
-        "whyCorrect": "Vị trí [B] sai vì động từ 'manage' chỉ kết hợp với động từ nguyên mẫu có 'to' (manage to do something), tuyệt đối không đi trực tiếp với V-ing. Phải sửa 'maintaining' thành 'to maintain'.",
+        "translation": "Nhân viên mới sẽ được yêu cầu đeo thẻ tạm thời cho đến khi thẻ nhận dạng chính thức của họ được cấp.",
+        "keySignal": "wear temporary badges _______ their official identification cards are issued",
+        "rule": "until + mệnh đề: cho đến khi (diễn tả một hành động kéo dài tới khi một sự việc khác xảy ra).",
+        "whyCorrect": "Hành động đeo thẻ tạm kéo dài cho đến thời điểm thẻ chính thức được cấp, nên liên từ thời gian 'until' (cho đến khi) là chính xác nhất.",
         "distractorBreakdown": {
-          "A (Despite suffering)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: 'Despite' là giới từ chỉ sự tương phản, đi kèm Danh động từ 'suffering' hoàn toàn chính xác.",
-          "C (without)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ mang nghĩa phủ định 'mà không', đi liền sau là Danh động từ 'implementing'.",
-          "D (severe layoffs)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ chỉ các đợt cắt giảm nhân sự nghiêm trọng."
+          "whether": "Mang nghĩa 'liệu rằng/có hay không', không hợp ngữ cảnh chỉ mốc thời gian kết thúc việc đeo thẻ tạm.",
+          "rather than": "Mang nghĩa 'thay vì', dùng để so sánh lựa chọn hai đối tượng song song, không hợp với mệnh đề chỉ thời điểm cấp thẻ chính thức.",
+          "as though": "Mang nghĩa 'như thể là' (giả định không có thật), sai hoàn toàn về nghĩa."
         }
-      }
+      },
+      "id": "ex_26"
     },
     {
-      "id": "ex_09",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Wunch Consulting's strategic planning services will assist you in determining your business objectives _______ evaluating your progress in achieving them.",
+      "options": [
+        "yet",
+        "beside",
+        "and",
+        "in regard to"
+      ],
+      "correctAnswer": "and",
+      "explanation": {
+        "translation": "Dịch vụ hoạch định chiến lược của Wunch Consulting sẽ hỗ trợ bạn trong việc xác định các mục tiêu kinh doanh và đánh giá tiến độ đạt được chúng.",
+        "keySignal": "in determining your business objectives _______ evaluating your progress",
+        "rule": "Cấu trúc song song: V-ing 1 + and + V-ing 2 (liên từ đẳng lập 'and' nối hai thành phần cùng dạng ngữ pháp và bổ sung ý nghĩa).",
+        "whyCorrect": "Hai danh động từ 'determining...' và 'evaluating...' có vai trò song song nhau sau giới từ 'in', nên cần liên từ 'and' để kết nối.",
+        "distractorBreakdown": {
+          "yet": "Mang nghĩa 'nhưng/tuy nhiên' (tương phản), không hợp để nối hai bước bổ trợ nhau trong dịch vụ hoạch định chiến lược.",
+          "beside": "Là giới từ chỉ vị trí ('bên cạnh'), không phải liên từ nối hai cụm V-ing song song (dễ nhầm với 'besides').",
+          "in regard to": "Là cụm giới từ ('về vấn đề/liên quan đến'), không dùng để nối hai hành động song song 'determining...' và 'evaluating...'."
+        }
+      },
+      "id": "ex_27"
+    },
+    {
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "During the regulatory compliance hearing, the former chief accountant was seen shred [A] confidential audit trails shortly after [B] the federal subpoena had been officially served [C] on the corporate headquarters [D].",
+      "prompt": "_______ the Boyce Eagles have reached the final round of the Wicks Cup several times, they have not yet managed to win it.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "While",
+        "Even",
+        "Whenever",
+        "Despite"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "While",
       "explanation": {
-        "translation": "Trong phiên điều trần tuân thủ quy định, cựu kế toán trưởng đã bị nhìn thấy đang tiêu hủy các dấu vết kiểm toán mật ngay sau khi trát hầu tòa của liên bang được tống đạt chính thức tới trụ sở tập đoàn.",
-        "keySignal": "Thể bị động của động từ giác quan: <mark>was seen</mark> ở vị trí [A].",
-        "rule": "Bị động của Động từ giác quan (see/hear/watch): S + be seen + TO-V (chứng kiến toàn bộ) hoặc + V-ING (chứng kiến khoảnh khắc hành động đang diễn ra).",
-        "whyCorrect": "Vị trí [A] sai vì ở thể bị động của động từ giác quan, động từ theo sau KHÔNG BAO GIỜ được ở dạng nguyên mẫu không 'to' (shred). Bắt buộc phải chuyển thành 'to shred' (nếu chứng kiến toàn bộ sự việc) hoặc 'shredding' (nếu chứng kiến hành vi đang diễn ra dang dở). Phải sửa 'shred' thành 'to shred' hoặc 'shredding'.",
+        "translation": "Mặc dù đội Boyce Eagles đã vào đến vòng chung kết của cúp Wicks nhiều lần, họ vẫn chưa thể giành chức vô địch.",
+        "keySignal": "_______ the Boyce Eagles have reached..., they have not yet managed to win it",
+        "rule": "While + mệnh đề 1, mệnh đề 2: Mặc dù / Trong khi... (liên từ 'While' dùng mở đầu mệnh đề chỉ sự nhượng bộ, tương phản).",
+        "whyCorrect": "Hai mệnh đề mang nghĩa trái ngược nhau (vào chung kết nhiều lần vs chưa thắng lần nào) và đều có chủ-vị đầy đủ, nên dùng liên từ 'While' (mặc dù) là chính xác.",
         "distractorBreakdown": {
-          "B (shortly after)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm liên từ thời gian chuẩn xác mang nghĩa 'ngay sau khi'.",
-          "C (had been officially served)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Thì Quá khứ hoàn thành ở thể bị động, diễn tả hành động tống đạt trát hầu tòa xảy ra trước thời điểm bị bắt gặp tiêu hủy tài liệu.",
-          "D (on the corporate headquarters)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chuẩn xác trong thuật ngữ pháp lý 'serve a subpoena on someone/something'."
+          "Even": "Là trạng từ nhấn mạnh, không thể tự đứng làm liên từ nối hai mệnh đề (muốn làm liên từ nhượng bộ phải có 'though/if': 'Even though').",
+          "Whenever": "Mang nghĩa 'bất cứ khi nào', sai logic tương phản giữa việc nhiều lần vào chung kết nhưng vẫn chưa vô địch.",
+          "Despite": "Là giới từ ('mặc dù'), chỉ đi với cụm danh từ hoặc V-ing, không đi trước một mệnh đề đầy đủ 'the Boyce Eagles have reached...'."
         }
-      }
+      },
+      "id": "ex_28"
     },
     {
-      "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "Having recently migrated [A] to the cloud-native infrastructure, our junior backend developers are still not used to deploy [B] automated container pipelines without manual intervention [C] from senior DevOps engineers [D].",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Cobb Buffet is booked solid in December, _______ you will need to find a different site for the year-end banquet.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "until",
+        "then",
+        "but",
+        "so"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "so",
       "explanation": {
-        "translation": "Vừa mới di chuyển sang hạ tầng gốc đám mây gần đây, các lập trình viên backend sơ cấp của chúng tôi vẫn chưa quen với việc triển khai các đường ống container tự động mà không có sự can thiệp thủ công từ các kỹ sư DevOps cao cấp.",
-        "keySignal": "Cấu trúc <mark>be not used to</mark> ở vị trí [B].",
-        "rule": "Be used to + V-ing: Đã quen với việc gì (trong đó 'to' là giới từ); phân biệt với 'used to + V_bare': đã từng làm gì trong quá khứ.",
-        "whyCorrect": "Vị trí [B] sai do nhầm lẫn giữa hai cấu trúc 'used to'. Ở đây có động từ to be 'are ... used to' mang nghĩa 'chưa quen với việc gì', từ 'to' là giới từ nên động từ đi liền sau phải ở dạng V-ing. Phải sửa 'deploy' thành 'deploying'.",
+        "translation": "Nhà hàng Cobb Buffet đã kín chỗ trong tháng 12, vì vậy bạn sẽ cần tìm một địa điểm khác cho bữa tiệc tất niên.",
+        "keySignal": "is booked solid in December, _______ you will need to find a different site",
+        "rule": "Mệnh đề nguyên nhân + , + so + Mệnh đề kết quả ('so' là liên từ kết hợp FANBOYS duy nhất trong các đáp án nối được hai mệnh đề độc lập sau dấu phẩy để chỉ kết quả).",
+        "whyCorrect": "Mệnh đề sau nêu kết quả của việc nhà hàng đã hết chỗ, đồng thời có dấu phẩy ngăn cách hai mệnh đề độc lập nên bắt buộc dùng liên từ kết hợp 'so' (loại bẫy trạng từ 'then').",
         "distractorBreakdown": {
-          "A (Having recently migrated)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Phân từ hoàn thành (Perfect Participle) đứng đầu câu nhấn mạnh hành động di chuyển lên đám mây đã hoàn tất trước đó.",
-          "C (without manual intervention)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ cách thức 'mà không có sự can thiệp thủ công'.",
-          "D (from senior DevOps engineers)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ nguồn gốc/tác nhân can thiệp."
+          "until": "Mang nghĩa 'cho đến khi', sai hoàn toàn về quan hệ nhân-quả của câu.",
+          "then": "Là trạng từ nối (không phải liên từ đẳng lập), nên không thể đứng ngay sau dấu phẩy để nối hai mệnh đề độc lập (lỗi comma splice).",
+          "but": "Mang nghĩa tương phản ('nhưng'), sai logic vì việc nhà hàng kín chỗ là nguyên nhân dẫn đến việc phải tìm địa điểm khác."
         }
-      }
+      },
+      "id": "ex_29"
     },
     {
-      "id": "ex_11",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "The municipal transport authority is actively considering <u>_______</u> (expand) the light rail transit network into the southern industrial suburbs.",
-      "options": [],
-      "correctAnswer": "expanding",
-      "explanation": {
-        "translation": "Cơ quan quản lý giao thông đô thị đang tích cực cân nhắc mở rộng mạng lưới đường sắt đô thị hạng nhẹ vào các khu ngoại ô công nghiệp phía nam.",
-        "keySignal": "Động từ <mark>considering</mark> đứng trước hành động được xem xét.",
-        "rule": "Quy tắc động từ đi với Gerund: consider + V-ing (cân nhắc làm việc gì).",
-        "whyCorrect": "'Consider' là động từ thuộc nhóm chỉ kết hợp với V-ing khi đề cập đến một hành động/phương án đang được cân nhắc. Do đó, động từ 'expand' phải chia thành <span style=\"color: #22c55e; font-weight: bold;\">'expanding'</span>.",
-        "distractorBreakdown": {
-          "to expand": "Bẫy to-infinitive: Thí sinh quen dịch là 'cân nhắc để mở rộng' nên dùng nhầm 'to-V', vi phạm quy tắc bắt buộc của động từ 'consider'.",
-          "expand": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Không thể để động từ ở dạng nguyên thể không chia sau 'consider'.",
-          "expansion": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ loại và cấu trúc: Dù 'expansion' là danh từ, nhưng phía sau có tân ngữ trực tiếp 'the light rail transit network' nên bắt buộc phải dùng Danh động từ (Gerund) để mang theo tân ngữ.",
-          "expanded": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Không dùng phân từ hai sau động từ 'consider' khi diễn đạt hành động chủ động."
-        }
-      }
-    },
-    {
-      "id": "ex_12",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "Before leaving the high-security facility tonight, all laboratory technicians must remember <u>_______</u> (calibrate) the thermal sensors for tomorrow's experiment.",
-      "options": [],
-      "correctAnswer": "to calibrate",
-      "explanation": {
-        "translation": "Trước khi rời khỏi cơ sở bảo mật cao tối nay, tất cả các kỹ thuật viên phòng thí nghiệm phải nhớ hiệu chuẩn các cảm biến nhiệt cho thí nghiệm ngày mai.",
-        "keySignal": "Thời điểm thực hiện hành động được định vị ở tương lai: <mark>tonight</mark>, 'for tomorrow's experiment'.",
-        "rule": "Remember + TO-V: Nhớ phải thực hiện một nhiệm vụ, bổn phận chưa hoàn thành trong tương lai.",
-        "whyCorrect": "Câu diễn tả một lời nhắc nhở thực hiện nhiệm vụ trước khi ra về ('phải nhớ hiệu chuẩn'). Vì đây là hành động cần làm trong tương lai, công thức bắt buộc là 'remember to calibrate'.",
-        "distractorBreakdown": {
-          "calibrating": "Bẫy động từ lưỡng tính: 'remember calibrating' diễn tả ký ức nhớ lại một việc đã làm xong trong quá khứ, mâu thuẫn hoàn toàn với ngữ cảnh nhắc nhở công việc chuẩn bị cho ngày mai ('tonight ... tomorrow').",
-          "calibrate": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'Remember' không kết hợp trực tiếp với động từ nguyên mẫu không 'to'.",
-          "to be calibrated": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể: Chủ ngữ là 'technicians' (người) chủ động thực hiện hành động hiệu chuẩn thiết bị, không chia ở thể bị động.",
-          "calibrated": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Phân từ hai không thể làm tân ngữ trực tiếp cho động từ 'remember'."
-        }
-      }
-    },
-    {
-      "id": "ex_13",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "When the automated pipeline failed to establish a secure database handshake, the network engineers tried <u>_______</u> (clear) the encrypted SSL session cache.",
-      "options": [],
-      "correctAnswer": "clearing",
+      "prompt": "It is necessary for receptionists to answer the telephone promptly, _______ busy they may be.",
+      "options": [
+        "very",
+        "even",
+        "likewise",
+        "however"
+      ],
+      "correctAnswer": "however",
       "explanation": {
-        "translation": "Khi đường ống tự động không thiết lập được phiên bắt tay cơ sở dữ liệu an toàn, các kỹ sư mạng đã thử xóa bộ nhớ đệm phiên SSL được mã hóa.",
-        "keySignal": "Ngữ cảnh xử lý sự cố kỹ thuật (troubleshooting) bằng một phương án/thủ thuật cụ thể.",
-        "rule": "Try + V-ing: Thử nghiệm một phương pháp/giải pháp xem có hiệu quả không; Try + To-V: Nỗ lực, cố gắng vượt qua trở ngại để làm gì.",
-        "whyCorrect": "Trong tình huống khắc phục sự cố máy chủ, hành động \"xóa bộ nhớ đệm\" là một giải pháp thử nghiệm nhằm giải quyết lỗi kết nối. Theo chuẩn bản ngữ, cấu trúc thử nghiệm phương án là \"try + V-ing\" (\"clearing\"). Dùng \"tried to clear\" sẽ mang nghĩa họ gặp khó khăn vật lý không thể xóa nổi bộ nhớ đệm, không phù hợp với tư duy xử lý sự cố.",
+        "translation": "Nhân viên lễ tân cần phải trả lời điện thoại kịp thời, dù họ có bận rộn đến đâu đi nữa.",
+        "keySignal": "\"_______ busy they may be\" đứng sau dấu phẩy, theo sau là tính từ \"busy\" + S + \"may be\"",
+        "rule": "However + adj/adv + S + V (may be): Dù ... đến mức nào đi nữa (liên từ nhượng bộ).",
+        "whyCorrect": "\"however\" đi với tính từ \"busy\" tạo thành cụm nhượng bộ \"however busy they may be\" (dù họ có bận đến mấy), khớp cả ngữ pháp lẫn nghĩa của câu.",
         "distractorBreakdown": {
-          "to clear": "Bẫy động từ lưỡng tính: \"try to clear\" ám chỉ sự gắng sức gian nan để thực hiện hành động xóa, không phản ánh đúng ý đồ \"thử nghiệm một biện pháp kỹ thuật\" (try doing something).",
-          "clear": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Động từ \"try\" không đi kèm động từ nguyên mẫu không \"to\".",
-          "cleared": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Phân từ hai không thể đứng sau động từ \"try\" ở vị trí tân ngữ hành động.",
-          "clearing to": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc cú pháp hoàn toàn."
+          "very": "Là trạng từ chỉ mức độ, không thể đóng vai trò liên từ nối hai mệnh đề và không đứng trước \"busy they may be\" trong cấu trúc nhượng bộ.",
+          "even": "Là trạng từ nhấn mạnh (\"thậm chí\"), không dùng trong cấu trúc \"even + adj + S + may be\" để diễn tả ý \"dù... đến đâu\".",
+          "likewise": "Là trạng từ liên kết (\"tương tự như vậy\"), không dùng để nối mệnh đề trực tiếp sau dấu phẩy và không phù hợp nghĩa tương phản."
         }
-      }
+      },
+      "id": "ex_30"
     },
     {
-      "id": "ex_14",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "Transitioning our entire product architecture to a distributed microservices framework will inevitably mean <u>_______</u> (overhaul) our existing automated deployment pipelines.",
-      "options": [],
-      "correctAnswer": "overhauling",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr. Flores, the assistant manager, is in charge of the store _______ Ms. Weaver is gone.",
+      "options": [
+        "during",
+        "if not",
+        "so that",
+        "when"
+      ],
+      "correctAnswer": "when",
       "explanation": {
-        "translation": "Việc chuyển đổi toàn bộ kiến trúc sản phẩm sang mô hình vi dịch vụ phân tán chắc chắn sẽ đồng nghĩa với việc đại tu toàn bộ các đường ống triển khai tự động hiện có của chúng ta.",
-        "keySignal": "Chủ ngữ là hành động <mark>Transitioning...</mark> đi với động từ <mark>mean</mark> diễn đạt hệ quả/kết quả tất yếu.",
-        "rule": "Mean + V-ing: Đồng nghĩa với việc, kéo theo hệ quả là... (Mean + To-V: Có ý định, dự tính làm gì).",
-        "whyCorrect": "Chủ ngữ là một tiến trình chuyển đổi công nghệ, và động từ 'mean' ở đây mang nghĩa kéo theo hệ quả tất yếu (= entail, involve). Do đó, động từ 'overhaul' bắt buộc phải chia ở dạng Danh động từ: <span style=\"color: #22c55e; font-weight: bold;\">'overhauling'</span>.",
+        "translation": "Ông Flores, trợ lý quản lý, chịu trách nhiệm quản lý cửa hàng khi bà Weaver đi vắng.",
+        "keySignal": "Sau chỗ trống là mệnh đề \"Ms. Weaver is gone\" (S + V) chỉ thời điểm vắng mặt",
+        "rule": "When + S + V: khi... (liên từ chỉ thời gian nối hai mệnh đề).",
+        "whyCorrect": "Chỗ trống cần một liên từ đứng trước mệnh đề \"Ms. Weaver is gone\". \"when\" (khi) diễn tả đúng mối quan hệ thời gian giữa hai sự việc.",
         "distractorBreakdown": {
-          "to overhaul": "Bẫy ý định: 'mean to-V' chỉ dùng khi chủ ngữ là con người thể hiện ý định/dự tính ('I meant to call you'). Ở đây chủ ngữ là sự việc công nghệ ('Transitioning...'), không thể có 'ý định' mà chỉ tạo ra 'hệ quả'.",
-          "overhaul": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Không thể để động từ nguyên mẫu không 'to' đứng sau động từ 'mean'.",
-          "overhauled": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Không dùng phân từ quá khứ làm tân ngữ trực tiếp cho động từ 'mean'.",
-          "an overhaul to": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> yêu cầu: Yêu cầu của bài là chia dạng đúng của động từ trong ngoặc (overhaul), không tự ý chèn mạo từ và giới từ."
+          "during": "Là giới từ, chỉ đi với cụm danh từ (During + N), không đứng trước mệnh đề \"Ms. Weaver is gone\".",
+          "if not": "Mang nghĩa \"nếu không\", không tạo nghĩa hợp lý khi ghép với \"Ms. Weaver is gone\".",
+          "so that": "Chỉ mục đích (\"để mà\"), không hợp nghĩa vì ông Flores phụ trách cửa hàng vào lúc bà Weaver vắng mặt chứ không phải để bà ấy vắng mặt."
         }
-      }
+      },
+      "id": "ex_31"
     },
     {
-      "id": "ex_15",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Several institutional shareholders strongly objected to <u>_______</u> (dilute) their equity holdings through the proposed issuance of convertible debt notes.",
-      "options": [],
-      "correctAnswer": "diluting",
+      "prompt": "The new Web site is expected to be launched _______ the developers complete usability testing.",
+      "options": [
+        "once",
+        "ever",
+        "whereas",
+        "upon"
+      ],
+      "correctAnswer": "once",
       "explanation": {
-        "translation": "Một số cổ đông tổ chức đã kịch liệt phản đối việc pha loãng tỷ lệ sở hữu cổ phần của họ thông qua đợt phát hành trái phiếu chuyển đổi được đề xuất.",
-        "keySignal": "Động từ đi liền với giới từ \"objected to\".",
-        "rule": "Object to + V-ing: Cụm động từ cố định mang nghĩa phản đối hành động gì, trong đó \"to\" là giới từ.",
-        "whyCorrect": "Trong cấu trúc \"object to\", từ \"to\" là giới từ chỉ đối tượng bị phản đối. Theo quy tắc bất biến, sau giới từ động từ phải ở dạng Danh động từ: \"diluting\".",
+        "translation": "Trang web mới dự kiến sẽ được ra mắt ngay khi các nhà phát triển hoàn tất việc kiểm thử khả năng sử dụng.",
+        "keySignal": "Sau chỗ trống là mệnh đề \"the developers complete usability testing\" (thì hiện tại đơn chỉ điều kiện/thời điểm tương lai)",
+        "rule": "Once + S + V (hiện tại đơn): một khi / ngay khi... (liên từ nối mệnh đề chỉ thời gian).",
+        "whyCorrect": "\"once\" là liên từ nghĩa là \"ngay khi / một khi\", theo sau là mệnh đề chia thì hiện tại đơn \"complete\" để chỉ thời điểm hành động chính (\"be launched\") xảy ra.",
         "distractorBreakdown": {
-          "dilute": "Bẫy ngộ nhận to-infinitive: Thí sinh thấy chữ \"to\" liền chia động từ nguyên mẫu \"dilute\", quên mất \"to\" ở đây là giới từ.",
-          "to dilute": "Lỗi lặp giới từ: Đã có \"to\" trong \"objected to\", nếu điền \"to dilute\" sẽ thành \"objected to to dilute\".",
-          "dilution": "Bẫy danh từ trơ: Mặc dù \"dilution\" là danh từ, nhưng phía sau có cụm tân ngữ trực tiếp \"their equity holdings\" nên bắt buộc phải dùng Danh động từ (Gerund) mới có thể chi phối tân ngữ này.",
-          "diluted": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Quá khứ phân từ không thể làm tân ngữ trực tiếp sau giới từ \"to\" trong cấu trúc này."
+          "ever": "Là trạng từ (\"từng/bao giờ\"), không phải liên từ nối hai mệnh đề.",
+          "whereas": "Mang nghĩa \"trong khi đó / trái lại\" (chỉ sự tương phản), không hợp ngữ cảnh trình tự thời gian giữa việc thử nghiệm xong và ra mắt trang web.",
+          "upon": "Là giới từ (\"ngay khi\"), chỉ đi với danh từ hoặc V-ing (upon + N/V-ing), không đi với mệnh đề \"the developers complete...\"."
         }
-      }
+      },
+      "id": "ex_32"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The new policy allows selected staff to work from home, _______ regular deadlines are met.",
+      "options": [
+        "as for",
+        "provided that",
+        "concerning",
+        "in case of"
+      ],
+      "correctAnswer": "provided that",
+      "explanation": {
+        "translation": "Chính sách mới cho phép một số nhân viên được chọn làm việc tại nhà, miễn là các hạn chót định kỳ vẫn được đáp ứng.",
+        "keySignal": "Sau chỗ trống là mệnh đề đầy đủ \"regular deadlines are met\" (S + V)",
+        "rule": "Provided that + S + V: miễn là / với điều kiện là (liên từ chỉ điều kiện, tương đương \"if\").",
+        "whyCorrect": "Phía sau là một mệnh đề hoàn chỉnh nên phải dùng liên từ. Trong 4 đáp án chỉ có \"provided that\" là liên từ (3 đáp án còn lại đều là giới từ) và phù hợp nghĩa điều kiện.",
+        "distractorBreakdown": {
+          "as for": "Là cụm giới từ (\"về phần/đối với\"), chỉ đi với danh từ/cụm danh từ, không đi với mệnh đề.",
+          "concerning": "Là giới từ (\"liên quan đến\"), theo sau phải là danh từ/cụm danh từ, không dùng trước mệnh đề.",
+          "in case of": "Là cụm giới từ (\"trong trường hợp\"), theo sau phải là danh từ/V-ing, không dùng trước mệnh đề."
+        }
+      },
+      "id": "ex_33"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Koffer Law hired more paralegals _______ meet its commitment to clients.",
+      "options": [
+        "consequently",
+        "in order to",
+        "in any case",
+        "additionally"
+      ],
+      "correctAnswer": "in order to",
+      "explanation": {
+        "translation": "Koffer Law đã tuyển thêm nhiều trợ lý pháp lý để đáp ứng cam kết của mình với khách hàng.",
+        "keySignal": "Theo sau chỗ trống là động từ nguyên mẫu \"meet\" (V-bare)",
+        "rule": "In order to + V-nguyên mẫu: để làm gì (cụm từ nối chỉ mục đích).",
+        "whyCorrect": "Sau chỗ trống là động từ nguyên mẫu \"meet\", nên cần \"in order to\" để diễn tả mục đích tuyển dụng thêm nhân sự.",
+        "distractorBreakdown": {
+          "consequently": "Là trạng từ liên kết (\"do đó\"), dùng đầu mệnh đề độc lập và có dấu phẩy ngăn cách, không đứng trực tiếp trước động từ nguyên mẫu \"meet\".",
+          "in any case": "Là cụm trạng ngữ (\"dù sao đi nữa\"), không kết nối trực tiếp với động từ nguyên mẫu \"meet\".",
+          "additionally": "Là trạng từ liên kết (\"ngoài ra\"), không đứng trước động từ nguyên mẫu để chỉ mục đích."
+        }
+      },
+      "id": "ex_34"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "_______ the final award had been presented, Ms. Ryu acknowledged the support of the event's sponsors.",
+      "options": [
+        "During",
+        "Then",
+        "After",
+        "Next"
+      ],
+      "correctAnswer": "After",
+      "explanation": {
+        "translation": "Sau khi giải thưởng cuối cùng được trao, bà Ryu đã gửi lời cảm ơn đến sự hỗ trợ của các nhà tài trợ sự kiện.",
+        "keySignal": "Mệnh đề 1 dùng quá khứ hoàn thành \"had been presented\", mệnh đề 2 dùng quá khứ đơn \"acknowledged\"",
+        "rule": "After + S + V (quá khứ hoàn thành), S + V (quá khứ đơn): Sau khi một hành động xảy ra xong, hành động khác mới xảy ra.",
+        "whyCorrect": "\"After\" là liên từ duy nhất trong 4 lựa chọn, kết hợp chính xác với thì quá khứ hoàn thành (\"had been presented\") để chỉ hành động xảy ra trước.",
+        "distractorBreakdown": {
+          "During": "Là giới từ, chỉ đi với cụm danh từ (During + N), không đứng trước mệnh đề \"the final award had been presented\".",
+          "Then": "Là trạng từ (\"sau đó\"), không có chức năng liên từ nối hai mệnh đề với nhau bằng dấu phẩy.",
+          "Next": "Là trạng từ/tính từ (\"tiếp theo\"), không dùng làm liên từ nối hai mệnh đề."
+        }
+      },
+      "id": "ex_35"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ the kitchen cabinets arrived late, the contractor installed them without putting the job behind schedule.",
+      "options": [
+        "Even though",
+        "Instead of",
+        "In addition to",
+        "On top of"
+      ],
+      "correctAnswer": "Even though",
+      "explanation": {
+        "translation": "Mặc dù tủ bếp được giao đến muộn, nhà thầu vẫn lắp đặt chúng mà không làm công việc bị chậm tiến độ.",
+        "keySignal": "Sau chỗ trống là mệnh đề \"the kitchen cabinets arrived late\" và hai vế mang nghĩa tương phản (giao trễ >< không làm chậm tiến độ)",
+        "rule": "Even though + S + V: mặc dù... (liên từ nhượng bộ, phân biệt với giới từ + N/V-ing).",
+        "whyCorrect": "Sau chỗ trống là mệnh đề S + V nên cần liên từ. \"Even though\" là liên từ duy nhất và diễn tả đúng sự tương phản giữa hai vế.",
+        "distractorBreakdown": {
+          "Instead of": "Là cụm giới từ (\"thay vì\"), theo sau là danh từ hoặc V-ing, không đi với mệnh đề.",
+          "In addition to": "Là cụm giới từ (\"ngoài... ra\"), theo sau là danh từ hoặc V-ing, không đi với mệnh đề.",
+          "On top of": "Là cụm giới từ (\"trên hết / thêm vào đó\"), theo sau là danh từ hoặc V-ing, không đi với mệnh đề."
+        }
+      },
+      "id": "ex_36"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The proposal for the Seascape project will be ready tomorrow _______ we receive the budget analysis today.",
+      "options": [
+        "expecting",
+        "if not",
+        "unlike",
+        "as long as"
+      ],
+      "correctAnswer": "as long as",
+      "explanation": {
+        "translation": "Bản đề xuất cho dự án Seascape sẽ sẵn sàng vào ngày mai miễn là chúng ta nhận được bản phân tích ngân sách hôm nay.",
+        "keySignal": "\"will be ready tomorrow\" (tương lai đơn) + _______ + \"we receive the budget analysis today\" (mệnh đề hiện tại đơn)",
+        "rule": "As long as + S + V (hiện tại đơn): miễn là / với điều kiện là (liên từ điều kiện).",
+        "whyCorrect": "\"as long as\" là liên từ chỉ điều kiện (\"miễn là\"), nối đúng với mệnh đề hiện tại đơn \"we receive...\" phía sau.",
+        "distractorBreakdown": {
+          "expecting": "Là phân từ/động từ, không dùng để nối trực tiếp mệnh đề điều kiện phía sau mà thiếu giới từ hoặc cấu trúc phù hợp.",
+          "if not": "Mang nghĩa \"nếu không\", sai về ngữ pháp và logic (nếu không nhận được phân tích ngân sách hôm nay thì không thể sẵn sàng vào ngày mai).",
+          "unlike": "Là giới từ (\"không giống như\"), chỉ đi với danh từ/đại từ, không đứng trước mệnh đề \"we receive...\"."
+        }
+      },
+      "id": "ex_37"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ the initial cost is high, the investment in new sewing machine will finally save the company money",
+      "options": [
+        "Also",
+        "Despite",
+        "Though",
+        "Even"
+      ],
+      "correctAnswer": "Though",
+      "explanation": {
+        "translation": "Mặc dù chi phí ban đầu cao, khoản đầu tư vào máy may mới cuối cùng sẽ giúp công ty tiết kiệm tiền.",
+        "keySignal": "Sau chỗ trống là mệnh đề \"the initial cost is high\" >< vế sau \"will finally save the company money\"",
+        "rule": "Though + S + V: mặc dù... (liên từ nhượng bộ, đồng nghĩa với Although / Even though).",
+        "whyCorrect": "Chỗ trống cần một liên từ đứng trước mệnh đề S + V và thể hiện sự tương phản (chi phí cao nhưng vẫn tiết kiệm tiền). \"Though\" đáp ứng đủ cả hai điều kiện.",
+        "distractorBreakdown": {
+          "Also": "Là trạng từ (\"cũng vậy\"), không có chức năng liên từ nối hai mệnh đề tương phản.",
+          "Despite": "Là giới từ (\"mặc dù\"), chỉ đi với cụm danh từ/V-ing, không đứng trước mệnh đề \"the initial cost is high\".",
+          "Even": "Là trạng từ (\"thậm chí\"), không đứng một mình làm liên từ nối mệnh đề (muốn làm liên từ phải là \"even though\" hoặc \"even if\")."
+        }
+      },
+      "id": "ex_38"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "We will pay your insurance claim _______ we receive the official damage report.",
+      "options": [
+        "once",
+        "since",
+        "like",
+        "except"
+      ],
+      "correctAnswer": "once",
+      "explanation": {
+        "translation": "Chúng tôi sẽ thanh toán yêu cầu bồi thường bảo hiểm của bạn ngay khi chúng tôi nhận được báo cáo thiệt hại chính thức.",
+        "keySignal": "\"will pay\" (tương lai đơn) + _______ + \"we receive the official damage report\" (hiện tại đơn chỉ mốc thời gian tương lai)",
+        "rule": "Once + S + V (hiện tại đơn): ngay khi / một khi... (thường kết hợp với mệnh đề chính chia tương lai đơn).",
+        "whyCorrect": "\"once\" diễn tả điều kiện về mặt thời gian (\"ngay khi chúng tôi nhận được...\"), dùng hiện tại đơn trong mệnh đề phụ để nối với tương lai đơn ở mệnh đề chính.",
+        "distractorBreakdown": {
+          "since": "Nếu hiểu là \"từ khi\", vế chính \"will pay\" (tương lai đơn) không khớp; nếu hiểu là \"bởi vì\", ngữ cảnh cam kết chi trả bồi thường bảo hiểm phụ thuộc mốc thời gian nhận báo cáo thì \"once\" sát nghĩa hơn nhiều.",
+          "like": "Mang nghĩa \"giống như\", không phù hợp ngữ cảnh và thường dùng như giới từ trong tiếng Anh chuẩn TOEIC.",
+          "except": "Mang nghĩa \"ngoại trừ\", sai nghĩa và không đứng trước mệnh đề S + V (phải là except that)."
+        }
+      },
+      "id": "ex_39"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ reducing staff, management made the decision to decrease administrative bonuses.",
+      "options": [
+        "Rather than",
+        "Whether",
+        "Just as",
+        "Namely"
+      ],
+      "correctAnswer": "Rather than",
+      "explanation": {
+        "translation": "Thay vì cắt giảm nhân sự, ban quản lý đã quyết định giảm tiền thưởng hành chính.",
+        "keySignal": "Sau chỗ trống là V-ing \"reducing staff\" đối lập lựa chọn với \"decrease administrative bonuses\"",
+        "rule": "Rather than + V-ing / V / N: Thay vì làm gì đó... (chỉ sự ưu tiên lựa chọn phương án này hơn phương án kia).",
+        "whyCorrect": "\"Rather than\" (thay vì) có thể đứng đầu câu trước V-ing (\"reducing staff\") để diễn tả việc ban lãnh đạo chọn giảm thưởng thay cho việc sa thải nhân viên.",
+        "distractorBreakdown": {
+          "Whether": "Mang nghĩa \"liệu rằng / dù có hay không\", đi với mệnh đề (S + V) hoặc \"to V\", không đi với V-ing để diễn tả sự lựa chọn thay thế như trong câu.",
+          "Just as": "Mang nghĩa \"cũng giống như\", là liên từ đi với mệnh đề S + V, không đứng trước V-ing \"reducing staff\".",
+          "Namely": "Mang nghĩa \"cụ thể là / tức là\" (dùng để liệt kê chi tiết), không hợp nghĩa và cấu trúc trước cụm hành động thay thế."
+        }
+      },
+      "id": "ex_40"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "_______ Ms. Chang nor Mr. Kao received the email outlining the project proposal.",
+      "options": [
+        "Both",
+        "None",
+        "Neither",
+        "Whoever"
+      ],
+      "correctAnswer": "Neither",
+      "explanation": {
+        "translation": "Cả bà Chang lẫn ông Kao đều không nhận được email phác thảo đề xuất dự án.",
+        "keySignal": "Có từ \"nor\" ở giữa hai danh từ chỉ người (\"Ms. Chang nor Mr. Kao\")",
+        "rule": "Neither A nor B: Không phải A cũng không phải B (cặp liên từ tương quan cố định).",
+        "whyCorrect": "Sự xuất hiện của \"nor\" đòi hỏi cặp liên từ cố định \"Neither ... nor ...\".",
+        "distractorBreakdown": {
+          "Both": "\"Both\" phải đi với \"and\" (Both A and B), không đi với \"nor\".",
+          "None": "\"None\" là đại từ bất định (\"không ai/cái gì\"), thường dùng dạng \"None of + N số nhiều\", không đi với \"nor\".",
+          "Whoever": "Là đại từ quan hệ/liên từ (\"bất cứ ai\"), không kết hợp với \"nor\" thành cặp liên từ."
+        }
+      },
+      "id": "ex_41"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "At the Rivera Hotel, _______ will the longer-term guests get a cash discount, but they will also find many of the comforts of home in our suites",
+      "options": [
+        "neither",
+        "anyone",
+        "none",
+        "not only"
+      ],
+      "correctAnswer": "not only",
+      "explanation": {
+        "translation": "Tại khách sạn Rivera, những vị khách lưu trú dài hạn không chỉ nhận được chiết khấu tiền mặt mà còn tìm thấy nhiều tiện nghi như ở nhà trong các phòng suite của chúng tôi.",
+        "keySignal": "Đảo ngữ \"will the longer-term guests get\" và vế sau có \"but they will also\"",
+        "rule": "Not only + trợ động từ + S + V, but S + (also) + V: Không những... mà còn... (bắt buộc đảo ngữ khi \"not only\" đứng đầu mệnh đề).",
+        "whyCorrect": "Vế sau có \"but they will also\" và vế trước có đảo ngữ trợ động từ \"will\" lên trước chủ ngữ \"the longer-term guests\", đây là dấu hiệu đặc trưng của cấu trúc \"not only ... but also ...\".",
+        "distractorBreakdown": {
+          "neither": "\"neither\" phải đi với \"nor\", không đi với \"but... also\" ở vế sau.",
+          "anyone": "Là đại từ bất định, không làm chủ ngữ đứng sau trợ động từ đảo ngữ \"will\" và không kết hợp với \"but ... also\".",
+          "none": "Là đại từ bất định, không tạo được cặp cấu trúc với \"but they will also\" và không kích hoạt đảo ngữ \"will the longer-term guests get\"."
+        }
+      },
+      "id": "ex_42"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Choi offers clients _______ tax preparation services and financial management consultations",
+      "options": [
+        "only if",
+        "either",
+        "both",
+        "not only"
+      ],
+      "correctAnswer": "both",
+      "explanation": {
+        "translation": "Cô Choi cung cấp cho khách hàng cả dịch vụ khai thuế lẫn tư vấn quản lý tài chính.",
+        "keySignal": "Có \"and\" nối hai cụm danh từ song song (\"tax preparation services and financial management consultations\")",
+        "rule": "Both A and B: Cả A lẫn B (cặp liên từ tương quan nối hai thành phần ngữ pháp tương đương).",
+        "whyCorrect": "\"and\" nối hai cụm danh từ chỉ dịch vụ tương đương nhau, nên cần \"both\" để hoàn thành cặp liên từ \"both ... and ...\".",
+        "distractorBreakdown": {
+          "only if": "Mang nghĩa \"chỉ khi / chỉ nếu\", nối mệnh đề điều kiện chứ không nối hai cụm danh từ với \"and\".",
+          "either": "\"either\" phải đi với \"or\" (either A or B), không đi với \"and\".",
+          "not only": "\"not only\" phải đi với \"but (also)\", không đi với \"and\"."
+        }
+      },
+      "id": "ex_43"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ it does not rain tomorrow, tents will be set up for any scheduled outdoor events.",
+      "options": [
+        "Through",
+        "Even if",
+        "Almost",
+        "Besides that"
+      ],
+      "correctAnswer": "Even if",
+      "explanation": {
+        "translation": "Ngay cả khi ngày mai trời không mưa, lều vẫn sẽ được dựng lên cho mọi sự kiện ngoài trời đã lên lịch.",
+        "keySignal": "it does not rain tomorrow, tents will be set up",
+        "rule": "Liên từ phụ thuộc đứng đầu mệnh đề (Even if + S + V, S + V) để diễn đạt ý nhượng bộ/giả định (ngay cả khi/cho dù).",
+        "whyCorrect": "Sau chỗ trống là một mệnh đề hoàn chỉnh (it does not rain tomorrow) và ngữ cảnh thể hiện sự tương phản/nhượng bộ (dù không mưa vẫn dựng lều), nên cần liên từ phụ thuộc Even if.",
+        "distractorBreakdown": {
+          "Through": "Là giới từ (xuyên qua, trong suốt), theo sau phải là cụm danh từ, không đi với mệnh đề.",
+          "Almost": "Là trạng từ (hầu như), không có chức năng liên từ để nối hai mệnh đề.",
+          "Besides that": "Là cụm trạng từ liên kết (ngoài ra), thường tách bởi dấu chấm/chấm phẩy và dấu phẩy, không nối trực tiếp hai mệnh đề như liên từ phụ thuộc và không hợp nghĩa."
+        }
+      },
+      "id": "ex_44"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The committee will resume its weekly meetings _______ Ms. Cheon returns from Scotland on September 17.",
+      "options": [
+        "that",
+        "once",
+        "as well",
+        "then"
+      ],
+      "correctAnswer": "once",
+      "explanation": {
+        "translation": "Ủy ban sẽ nối lại các cuộc họp hằng tuần ngay khi bà Cheon trở về từ Scotland vào ngày 17 tháng 9.",
+        "keySignal": "will resume ... _______ Ms. Cheon returns",
+        "rule": "Liên từ thời gian 'once' (một khi/ngay khi) + S + V (hiện tại đơn) kết hợp với mệnh đề chính chia tương lai đơn.",
+        "whyCorrect": "Câu gồm hai mệnh đề hoàn chỉnh (The committee will resume... và Ms. Cheon returns...), cần một liên từ chỉ thời gian để nối. 'once' (ngay khi/một khi) chuẩn cả ngữ pháp (hiện tại đơn trong mệnh đề thời gian) và nghĩa.",
+        "distractorBreakdown": {
+          "that": "Không đóng vai trò liên từ chỉ thời gian nối hai mệnh đề độc lập về mặt ngữ nghĩa trong cấu trúc này.",
+          "as well": "Là cụm trạng từ (cũng vậy), thường đặt ở cuối câu, không dùng để nối hai mệnh đề.",
+          "then": "Là trạng từ chỉ trình tự thời gian (sau đó), không phải liên từ nên không thể nối trực tiếp hai mệnh đề S + V mà không có dấu câu/liên từ đẳng lập."
+        }
+      },
+      "id": "ex_45"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "_______ registering for online banking is not required, we strongly recommend it to all of our customers.",
+      "options": [
+        "Although",
+        "Instead",
+        "Regardless",
+        "Despite"
+      ],
+      "correctAnswer": "Although",
+      "explanation": {
+        "translation": "Mặc dù việc đăng ký ngân hàng trực tuyến không bắt buộc, chúng tôi vẫn đặc biệt khuyến khích tất cả khách hàng sử dụng.",
+        "keySignal": "_______ registering for online banking is not required, we strongly recommend",
+        "rule": "Although + Mệnh đề (S + V), Mệnh đề (cụm V-ing đứng đầu có thể là chủ ngữ của mệnh đề, không phải cụm danh từ sau giới từ).",
+        "whyCorrect": "Nhìn kỹ cấu trúc sau chỗ trống có động từ chia thì 'is not required' với chủ ngữ là 'registering for online banking'. Vì đây là một mệnh đề hoàn chỉnh mang nghĩa tương phản với vế sau, ta phải chọn liên từ 'Although'.",
+        "distractorBreakdown": {
+          "Instead": "Là trạng từ liên kết (thay vào đó), không nối trực tiếp hai mệnh đề thành câu phức có dấu phẩy giữa câu.",
+          "Regardless": "Là trạng từ, muốn nối với cụm danh từ phải có 'of' (Regardless of), và không đi với mệnh đề S + V.",
+          "Despite": "Là giới từ chỉ dùng với cụm danh từ hoặc V-ing đơn lẻ; bẫy nằm ở chỗ 'registering for online banking' là danh động từ làm chủ ngữ cho động từ 'is not required'."
+        }
+      },
+      "id": "ex_46"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The building will be furnished _______ the supervisors do their inspection.",
+      "options": [
+        "with",
+        "these",
+        "once",
+        "just"
+      ],
+      "correctAnswer": "once",
+      "explanation": {
+        "translation": "Tòa nhà sẽ được trang bị nội thất ngay khi các giám sát viên thực hiện việc kiểm tra của họ.",
+        "keySignal": "will be furnished _______ the supervisors do their inspection",
+        "rule": "Liên từ chỉ thời gian (once + S + V) nối mệnh đề chính với mệnh đề phụ thuộc.",
+        "whyCorrect": "Chỗ trống đứng giữa hai mệnh đề hoàn chỉnh ('The building will be furnished' và 'the supervisors do their inspection'), nên cần một liên từ. Trong 4 đáp án chỉ có 'once' (ngay khi) là liên từ.",
+        "distractorBreakdown": {
+          "with": "Là giới từ, theo sau chỉ là cụm danh từ/V-ing, không đi với mệnh đề 'the supervisors do their inspection'.",
+          "these": "Là từ hạn định hoặc đại từ chỉ định, không có chức năng nối hai mệnh đề.",
+          "just": "Là trạng từ, không thể dùng để nối mệnh đề chính với mệnh đề trạng ngữ phía sau."
+        }
+      },
+      "id": "ex_47"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Ms. Rivera agreed to work on the holiday _______ Mr. Grant could attend the conference.",
+      "options": [
+        "considering",
+        "so that",
+        "as if",
+        "wherever"
+      ],
+      "correctAnswer": "so that",
+      "explanation": {
+        "translation": "Cô Rivera đã đồng ý làm việc vào ngày nghỉ lễ để ông Grant có thể tham dự hội nghị.",
+        "keySignal": "agreed to work ... _______ Mr. Grant could attend",
+        "rule": "Liên từ chỉ mục đích: S + V + so that + S + can/could/will/would + V (để mà).",
+        "whyCorrect": "Mệnh đề sau có động từ khuyết thiếu 'could attend' diễn đạt mục đích của hành động 'agreed to work on the holiday'. Liên từ chỉ mục đích 'so that' (để mà) là đáp án chính xác.",
+        "distractorBreakdown": {
+          "considering": "Mang nghĩa 'xét đến việc', không phù hợp với quan hệ mục đích giữa việc làm ngày lễ và việc ông Grant đi hội nghị.",
+          "as if": "Mang nghĩa 'như thể là' (chỉ giả định không có thật), sai logic câu.",
+          "wherever": "Mang nghĩa 'bất cứ nơi nào' (chỉ địa điểm), không hợp ngữ cảnh."
+        }
+      },
+      "id": "ex_48"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ the repairs are complete, only essential personnel are allowed in the building.",
+      "options": [
+        "Despite",
+        "Finally",
+        "Until",
+        "During"
+      ],
+      "correctAnswer": "Until",
+      "explanation": {
+        "translation": "Cho đến khi việc sửa chữa hoàn tất, chỉ những nhân sự thiết yếu mới được phép vào trong tòa nhà.",
+        "keySignal": "_______ the repairs are complete, only essential personnel are allowed",
+        "rule": "Liên từ chỉ thời gian Until + S + V (Cho đến khi... thì...).",
+        "whyCorrect": "Sau chỗ trống là một mệnh đề hoàn chỉnh ('the repairs are complete') nên bắt buộc phải dùng liên từ. Trong 4 đáp án, chỉ có 'Until' là liên từ và mang nghĩa phù hợp (cho đến khi sửa xong thì chỉ nhân sự thiết yếu mới được vào).",
+        "distractorBreakdown": {
+          "Despite": "Là giới từ, theo sau phải là cụm danh từ hoặc V-ing, không đi với mệnh đề 'the repairs are complete'.",
+          "Finally": "Là trạng từ, không có chức năng nối hai mệnh đề lại với nhau.",
+          "During": "Là giới từ chỉ thời gian, theo sau phải là cụm danh từ, không đi với mệnh đề."
+        }
+      },
+      "id": "ex_49"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Mr. Stafford emailed the clients to ask _______ there is a train station near their office.",
+      "options": [
+        "so",
+        "about",
+        "whether",
+        "of"
+      ],
+      "correctAnswer": "whether",
+      "explanation": {
+        "translation": "Ông Stafford đã gửi email cho các khách hàng để hỏi xem liệu có nhà ga tàu hỏa nào gần văn phòng của họ hay không.",
+        "keySignal": "to ask _______ there is a train station",
+        "rule": "Cấu trúc mệnh đề danh từ sau động từ tường thuật/hỏi: ask + whether/if + S + V (hỏi xem liệu... hay không).",
+        "whyCorrect": "Sau 'to ask' là một mệnh đề đầy đủ ('there is a train station near their office') thể hiện nội dung cần xác nhận (có hay không), nên dùng liên từ 'whether' (liệu rằng).",
+        "distractorBreakdown": {
+          "so": "Là liên từ đẳng lập chỉ kết quả (vì vậy), không đứng sau động từ 'ask' để mở đầu mệnh đề danh từ tường thuật câu hỏi.",
+          "about": "Là giới từ, theo sau cần cụm danh từ chứ không đi trực tiếp với mệnh đề 'there is a train station...'.",
+          "of": "Là giới từ, không thể đứng trước một mệnh đề S + V."
+        }
+      },
+      "id": "ex_50"
     }
   ]
 }

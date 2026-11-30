@@ -8,6 +8,7 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 import '../core/logging/breadcrumb_tracker.dart';
 import '../core/logging/interaction_watcher.dart';
 import '../features/grammar/models/grammar_models.dart';
+import '../features/exam/models/exam_models.dart';
 import '../features/exam/ui/exam_catalog_screen.dart';
 import '../features/exam/ui/exam_taking_screen.dart';
 import '../features/exam/ui/exam_result_screen.dart';
@@ -208,7 +209,13 @@ GoRouter appRouter(Ref ref) {
         name: 'exam-taking',
         builder: (context, state) {
           final examId = state.pathParameters['examId'] ?? '';
-          return ExamTakingScreen(examId: examId);
+          final drillQuestions = state.extra is List<ExamQuestionModel>
+              ? state.extra! as List<ExamQuestionModel>
+              : null;
+          return ExamTakingScreen(
+            examId: examId,
+            drillQuestions: drillQuestions,
+          );
         },
       ),
       GoRoute(
@@ -217,7 +224,19 @@ GoRouter appRouter(Ref ref) {
         name: 'exam-result',
         builder: (context, state) {
           final examId = state.pathParameters['examId'] ?? '';
-          return ExamResultScreen(examId: examId);
+          final drillResult =
+              state.extra
+                  is ({
+                    ExamSubmissionModel submission,
+                    List<ExamQuestionModel> questions,
+                  })
+              ? state.extra!
+                    as ({
+                      ExamSubmissionModel submission,
+                      List<ExamQuestionModel> questions,
+                    })
+              : null;
+          return ExamResultScreen(examId: examId, drillResult: drillResult);
         },
       ),
     ],

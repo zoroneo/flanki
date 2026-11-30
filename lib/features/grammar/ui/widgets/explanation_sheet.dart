@@ -80,65 +80,76 @@ class ExplanationSheet extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          if (explanation.translation.isNotEmpty)
-            ExplanationSection(
-              icon: LucideIcons.languages,
-              title: l10n.grammarSectionTranslation,
-              content: explanation.translation,
-              color: theme.colorScheme.primary,
+          if (exercise.transcript != null &&
+              exercise.transcript!.trim().isNotEmpty)
+            ExplanationHighlightBox(
+              title: l10n.grammarSectionTranscript,
+              content: exercise.transcript!,
             ),
           if (explanation.keySignal.isNotEmpty)
-            ExplanationSection(
-              icon: LucideIcons.sparkles,
+            ExplanationHighlightBox(
               title: l10n.grammarSectionKeySignal,
               content: explanation.keySignal,
-              color: colors.cramAmber,
+            ),
+          if (explanation.translation.isNotEmpty)
+            ExplanationSection(
+              title: l10n.grammarSectionTranslation,
+              content: explanation.translation,
             ),
           if (explanation.rule.isNotEmpty)
             ExplanationSection(
-              icon: LucideIcons.bookOpenCheck,
               title: l10n.grammarSectionRule,
               content: explanation.rule,
-              color: colors.info,
             ),
           if (explanation.whyCorrect.isNotEmpty)
             ExplanationSection(
-              icon: LucideIcons.checkCheck,
               title: l10n.grammarSectionWhyCorrect,
               content: explanation.whyCorrect,
-              color: colors.success,
+              accentColor: colors.success,
             ),
           if (explanation.distractorBreakdown.isNotEmpty) ...[
             Padding(
               padding: const EdgeInsets.only(
-                top: AppSpacing.sm,
-                bottom: AppSpacing.xs,
+                top: AppSpacing.xs,
+                bottom: AppSpacing.sm,
               ),
-              child: Row(
+              child: Text(
+                l10n.grammarSectionDistractors,
+                style: TextStyle(
+                  fontSize: AppTypography.nav,
+                  fontWeight: FontWeight.w700,
+                  color: theme.colorScheme.foreground,
+                ),
+              ),
+            ),
+            Container(
+              decoration: BoxDecoration(
+                color: colors.surfaceSubtle,
+                borderRadius: AppRadius.borderLg,
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Icon(
-                    LucideIcons.shieldAlert,
-                    size: AppIconSize.xs,
-                    color: colors.warning,
-                  ),
-                  AppGaps.h8,
-                  Text(
-                    l10n.grammarSectionDistractors,
-                    style: TextStyle(
-                      fontSize: AppTypography.xSmallPlus,
-                      fontWeight: FontWeight.bold,
-                      color: colors.warning,
+                  for (
+                    var i = 0;
+                    i < explanation.distractorBreakdown.length;
+                    i++
+                  ) ...[
+                    if (i > 0)
+                      Divider(
+                        height: 1,
+                        thickness: 1,
+                        color: colors.borderHairline,
+                      ),
+                    DistractorItemCard(
+                      rawKey: explanation.distractorBreakdown.keys.elementAt(i),
+                      explanation: explanation.distractorBreakdown.values
+                          .elementAt(i),
                     ),
-                  ),
+                  ],
                 ],
               ),
             ),
-            ...explanation.distractorBreakdown.entries.map((entry) {
-              return DistractorItemCard(
-                rawKey: entry.key,
-                explanation: entry.value,
-              );
-            }),
           ],
         ],
       ),
@@ -186,7 +197,7 @@ class ExplanationSheet extends StatelessWidget {
         AppSpacing.md,
       ),
       child: SafeArea(
-        top: scrollController != null,
+        top: false,
         bottom: !isSidePanel,
         child: Column(
           mainAxisSize: isExpandedLayout ? MainAxisSize.max : MainAxisSize.min,

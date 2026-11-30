@@ -4,17 +4,10 @@ import '../../../core/gen/assets.gen.dart';
 abstract final class GrammarConstants {
   const GrammarConstants._();
 
-  static const int totalUnits = 36;
-  static const int exercisesPerUnit = 15;
-  static const int totalExercises = totalUnits * exercisesPerUnit; // 540
-
-  static const int level1UnitCount = 8;
-  static const int level2UnitCount = 17;
-  static const int level3UnitCount = 11;
-
-  static const int choiceExercisesPerUnit = 5;
-  static const int errorIdExercisesPerUnit = 5;
-  static const int clozeExercisesPerUnit = 5;
+  /// Fallback counts only used before asset units finish loading
+  static int get defaultUnitCountFallback => Assets.data.grammar.values.length;
+  static const int defaultExercisesPerUnitFallback = 15;
+  static const int defaultTotalExercisesFallback = 540;
 
   /// Standard count of options for Multiple Choice and Error ID exercises
   static const int standardChoiceOptionCount = 4;
@@ -25,8 +18,9 @@ abstract final class GrammarConstants {
   /// FSRS stability threshold below which a card is treated as in learning phase
   static const double fsrsLearningStabilityThreshold = 1.0;
 
-  /// Relative path prefix for grammar asset json files
+  /// Relative path prefix for grammar asset json files and Supabase media keys
   static const String assetDir = 'assets/data/grammar';
+  static const String mediaStoragePrefix = 'toeic/foundation';
   static const int unitNumberPaddingWidth = 2;
 
   /// Generates the bundle asset path for a given unit number (e.g. assets/data/grammar/unit_01.json)

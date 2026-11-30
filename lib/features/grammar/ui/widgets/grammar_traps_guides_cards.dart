@@ -106,13 +106,10 @@ class GrammarTheoryTrapsCard extends StatelessWidget {
     String wrong,
   ) {
     return Container(
-      padding: isMobile ? AppEdgeInsets.h8v4 : AppEdgeInsets.h12v8,
+      padding: AppEdgeInsets.h12v8,
       decoration: BoxDecoration(
-        color: theme.colorScheme.muted.withValues(alpha: 0.25),
-        borderRadius: AppRadius.borderSm,
-        border: Border.all(
-          color: theme.colorScheme.border.withValues(alpha: 0.6),
-        ),
+        color: colors.error.withValues(alpha: 0.05),
+        border: Border(left: BorderSide(color: colors.error, width: 2.5)),
       ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -121,7 +118,7 @@ class GrammarTheoryTrapsCard extends StatelessWidget {
             padding: const EdgeInsets.only(top: AppSpacing.xxs),
             child: Icon(
               LucideIcons.x,
-              size: AppIconSize.xs,
+              size: AppIconSize.sm,
               color: colors.error,
             ),
           ),
@@ -132,11 +129,9 @@ class GrammarTheoryTrapsCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               textAlign: TextAlign.start,
               textStyle: TextStyle(
-                fontSize: isMobile
-                    ? AppTypography.xSmall
-                    : AppTypography.navPlus,
-                color: theme.colorScheme.foreground,
-                height: 1.35,
+                fontSize: AppTypography.small,
+                color: colors.error,
+                height: 1.45,
               ),
             ),
           ),
@@ -152,13 +147,10 @@ class GrammarTheoryTrapsCard extends StatelessWidget {
     String right,
   ) {
     return Container(
-      padding: isMobile ? AppEdgeInsets.h8v4 : AppEdgeInsets.h12v8,
+      padding: AppEdgeInsets.h12v8,
       decoration: BoxDecoration(
-        color: theme.colorScheme.muted.withValues(alpha: 0.25),
-        borderRadius: AppRadius.borderSm,
-        border: Border.all(
-          color: theme.colorScheme.border.withValues(alpha: 0.6),
-        ),
+        color: colors.success.withValues(alpha: 0.05),
+        border: Border(left: BorderSide(color: colors.success, width: 2.5)),
       ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -167,7 +159,7 @@ class GrammarTheoryTrapsCard extends StatelessWidget {
             padding: const EdgeInsets.only(top: AppSpacing.xxs),
             child: Icon(
               LucideIcons.check,
-              size: AppIconSize.xs,
+              size: AppIconSize.sm,
               color: colors.success,
             ),
           ),
@@ -178,12 +170,10 @@ class GrammarTheoryTrapsCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               textAlign: TextAlign.start,
               textStyle: TextStyle(
-                fontSize: isMobile
-                    ? AppTypography.xSmallPlus
-                    : AppTypography.navPlus,
-                color: theme.colorScheme.foreground,
-                fontWeight: FontWeight.w500,
-                height: 1.35,
+                fontSize: AppTypography.small,
+                color: colors.success,
+                fontWeight: FontWeight.w600,
+                height: 1.45,
               ),
             ),
           ),
@@ -200,7 +190,7 @@ class GrammarTheoryTrapsCard extends StatelessWidget {
           padding: const EdgeInsets.only(top: AppSpacing.s1_5),
           child: Icon(
             LucideIcons.info,
-            size: AppIconSize.xs,
+            size: AppIconSize.xsPlus,
             color: theme.colorScheme.mutedForeground,
           ),
         ),
@@ -211,9 +201,9 @@ class GrammarTheoryTrapsCard extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             textAlign: TextAlign.start,
             textStyle: TextStyle(
-              fontSize: isMobile ? 12 : 13,
+              fontSize: AppTypography.small,
               color: theme.colorScheme.mutedForeground,
-              height: 1.35,
+              height: 1.45,
             ),
           ),
         ),

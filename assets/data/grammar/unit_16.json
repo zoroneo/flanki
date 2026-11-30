@@ -1,375 +1,713 @@
 {
-  "unitId": "unit-16-comparisons",
-  "title": "Unit 16: Comparisons (So sánh bằng, hơn, nhất, kép và bội số)",
-  "category": "comparisons",
-  "level": 2,
-  "coreConcept": "Tư duy bản xứ về So sánh trong tiếng Anh (Comparisons) không đơn thuần là việc áp dụng các công thức khuôn mẫu khô khan, mà bắt nguồn từ 4 NGUYÊN LÝ NHẬN THỨC CỐT LÕI:<br/><br/>1. <b>Bản chất định lượng mức độ</b> (<b>Degree) và Tỷ lệ (Proportion</b>):<br/>- Ngôn ngữ bản xứ xem so sánh là công cụ đo lường khoảng cách về phẩm chất hoặc số lượng giữa các thực thể trên một thang đo trừu tượng (<i>Abstract Scalar Continuum</i>).<br/>- So sánh bằng (as... as) xác định sự tương đồng về vị trí trên thang đo (<i>Equivalence</i>).<br/>- So sánh hơn (-er / more... than) và So sánh nhất (<i>-est / the most</i>) xác định độ chênh lệch hoặc cực hạn tối thượng của một tập hợp (<i>Boundary Limit</i>).<br/>- Việc sử dụng các trạng từ gia giảm mức độ (Degree Modifiers: significantly, substantially, considerably, slightly, marginally, far, much) phản ánh tư duy định lượng chính xác trong văn phong học thuật và kinh doanh chuyên nghiệp.<br/><br/>2. <b>Mối quan hệ tương quan nhân quả và Biến đổi lũy tiến</b> (<b>Proportionate Change</b>):<br/>- Cấu trúc So sánh kép (The + comparative..., the + comparative...) không chỉ là sự song hành về hình thái ngữ pháp, mà là biểu đạt mối quan hệ nhân quả tương hỗ (<i>Cause-and-Effect Correlation</i>): Khi biến số A tăng/giảm ở mức độ nào thì biến số B tự động thay đổi tỷ lệ thuận hoặc nghịch ở mức độ tương ứng.<br/>- Cấu trúc 'comparative + and + comparative' phản ánh xu hướng tích lũy liên tục theo thời gian (<i>Cumulative Progression</i>).<br/><br/>3. <b>Tính cân đối cú pháp và So sánh tương quan chuẩn mực</b> (<b>Parallelism & Logical Comparison</b>):<br/>- Quy tắc bản xứ tối cao: CHỈ SO SÁNH CÁC THỰC THỂ TƯƠNG ĐỒNG BẢN CHẤT (Apples to Apples, Oranges to Oranges). Bạn không thể so sánh tính chất/thuộc tính của đối tượng A với toàn bộ đối tượng B (Lỗi Illogical / Faulty Comparison).<br/>- Để bảo toàn tính cân đối và tránh lặp từ thô thiển, người bản xứ bắt buộc sử dụng đại từ thay thế chuẩn mực: 'that of' (thay cho danh từ số ít hoặc không đếm được) và 'those of' (thay cho danh từ số nhiều).<br/><br/>4. <b>Phân định ranh giới chức năng giữa 'Like' và 'As'</b>:<br/>- 'Like' đóng vai trò là Giới từ (<i>Preposition</i>), chỉ đi sau bởi Danh từ / Đại từ để miêu tả sự tương đồng hình thức bên ngoài hoặc ví von hình tượng (Resemblance: 'She works like a machine').<br/>- 'As' đóng hai vai trò học thuật chuẩn tắc: (1) Liên từ (<i>Conjunction</i>) kết nối một mệnh đề đầy đủ (S + V) miêu tả cách thức hành động diễn ra ('He acted as he had been instructed'); (2) Giới từ chỉ tư cách, vai trò chức danh thực tế (Actual Capacity / Function: 'She works as a financial director'). Đề thi TOEIC/IELTS/THPTQG coi việc dùng 'Like + S + V' là lỗi văn phong phi chuẩn mực (<i>Informal/Non-standard Colloquialism</i>).",
+  "unitId": "unit-16-listening-part-2",
+  "title": "Unit 16: Listening Part 2 — Hỏi & Đáp (Tests 1–4)",
+  "category": "capstone",
+  "level": 1,
+  "kind": "listening",
+  "coreConcept": "<b>Chiến lược làm TOEIC Listening Part 2 (Ms. Thanh):</b><br/><br/>1. <b>Nghe bắt Từ để hỏi (WH-Questions):</b><br/>- Tập trung 2–3 từ đầu tiên (<code>Who, Where, When, Why, How, What</code>). Câu hỏi WH- tuyệt đối không trả lời bằng <code>Yes / No</code>.<br/><br/>2. <b>Câu hỏi Yes/No & Đuôi & Lựa chọn (Choice):</b><br/>- Câu hỏi lựa chọn <code>A or B?</code> thường không trả lời Yes/No mà chọn một vế hoặc đáp án trung lập (<code>Either is fine</code>).<br/><br/>3. <b>Câu trả lời gián tiếp (Indirect Answers):</b><br/>- Đáp án đúng thường né trả lời thẳng mà báo người phụ trách (<code>Ask John</code> / <code>I haven't checked yet</code>).",
+  "contrastMatrix": {
+    "left": {
+      "title": "WH-Question",
+      "subtitle": "Who / Where / When / Why",
+      "nature": "Hỏi thông tin cụ thể; loại trừ câu trả lời Yes/No",
+      "example": "Where is the seminar? — In Room 302.",
+      "meaning": "Trả lời trực tiếp địa điểm hoặc người biết"
+    },
+    "right": {
+      "title": "Bẫy Lặp từ & Đồng âm",
+      "subtitle": "Word Repetition Trap",
+      "nature": "Lặp lại đúng từ khóa trong câu hỏi nhưng sai ngữ cảnh -> thường là bẫy",
+      "example": "Did you book the room? — I read that book.",
+      "meaning": "Bẫy đồng âm book (đặt chỗ) vs book (sách)"
+    }
+  },
   "formulas": {
-    "equalComparison": "SO SÁNH BẰNG (EQUAL COMPARISON):<br/>1. <b><b><b>Cấu trúc khẳng định:</b> </b> </b><br/>- S + V + AS + adj / adv + AS + Noun / Pronoun / Clause<br/>Ví dụ: The new algorithm processes data as efficiently as the quantum computer.<br/>2. <b><b><b>Cấu trúc phủ định (So sánh không bằng):</b> </b> </b><br/>- S + V_negative + NOT AS / SO + adj / adv + AS + Noun / Pronoun / Clause<br/>* Lưu ý: Trong câu phủ định, có thể dùng 'not as... as' hoặc 'not so... as'. Trong câu khẳng định, TUYỆT ĐỐI KHÔNG dùng 'so... as'.<br/>Ví dụ: The regional sales figures were not as/so impressive as the executive board had anticipated.<br/>3. <b><b><b>So sánh bằng với Danh từ:</b> </b> </b><br/>- S + V + AS + many / few + Plural Countable Noun + AS + Noun / Pronoun<br/>- S + V + AS + much / little + Uncountable Noun + AS + Noun / Pronoun<br/>- S + V + THE SAME (+ Noun) + AS + Noun / Pronoun (Lưu ý: Luôn dùng giới từ 'as', không dùng 'like' hay 'with').",
-    "comparative": "SO SÁNH HƠN (COMPARATIVE):<br/>1. <b><b><b>Quy tắc hình thái cơ bản:</b> </b> </b><br/>- Tính từ / Trạng từ ngắn (1 âm tiết hoặc 2 âm tiết tận cùng -y, -le, -er, -ow): S + V + adj/adv-er + THAN + Noun / Pronoun / Clause<br/>- Tính từ / Trạng từ dài (2 âm tiết trở lên): S + V + MORE + adj/adv + THAN + Noun / Pronoun / Clause<br/>- So sánh kém hơn (cho cả ngắn và dài): S + V + LESS + adj/adv + THAN + Noun / Pronoun / Clause<br/>2. <b><b><b>Bất quy tắc thông dụng:</b> </b> </b><br/>- good/well -> better; bad/badly -> worse; far -> farther (khoảng cách vật lý) / further (mức độ, chiều sâu trừu tượng); little -> less; many/much -> more.<br/>3. <b><b><b>Trạng từ nhấn mạnh mức độ chênh lệch (Degree Modifiers before Comparative):</b> </b> </b><br/>- Chênh lệch lớn: much, far, significantly, substantially, considerably, a lot, way + comparative<br/>- Chênh lệch nhỏ: slightly, marginally, a bit, a little, fractionally + comparative<br/>* BẪY THI: TUYỆT ĐỐI KHÔNG dùng 'very', 'quite', 'so' trực tiếp trước tính từ so sánh hơn ('very higher' -> SAI; phải là 'much higher' hoặc 'far higher').",
-    "superlative": "SO SÁNH NHẤT (SUPERLATIVE):<br/>1. <b><b><b>Cấu trúc chuẩn tắc:</b> </b> </b><br/>- Ngắn: S + V + THE + adj/adv-est (+ Noun) + in / of / among...<br/>- Dài: S + V + THE MOST + adj/adv (+ Noun) + in / of / among...<br/>- Cực tiểu (Kém nhất): S + V + THE LEAST + adj/adv (+ Noun)...<br/>2. <b><b><b>Phạm vi so sánh đi kèm:</b> </b> </b><br/>- 'in + singular collective noun' (in the company, in the world, in the department)<br/>- 'of / among + plural noun' (of all candidates, among the three options)<br/>- 'that + S + have/has ever + V3/ed' (the most sophisticated software that we have ever tested)<br/>3. <b><b><b>Trạng từ nhấn mạnh so sánh nhất:</b> </b> </b><br/>- by far, easily, arguably, nearly, almost, quite + the superlative<br/>Ví dụ: This is by far the most comprehensive feasibility report submitted this quarter.",
-    "doubleComparative": "SO SÁNH KÉP (DOUBLE COMPARATIVES):<br/>1. <b><b><b>Cấu trúc biến đổi tương quan tỷ lệ (Càng... càng...):</b> </b> </b><br/>- THE + comparative (adj/adv/more/less/fewer + N) + S1 + V1, THE + comparative (adj/adv/more/less/fewer + N) + S2 + V2<br/>Ví dụ 1 (Tính từ/Trạng từ): The more thoroughly you prepare the audit files, the more smoothly the inspection will proceed.<br/>Ví dụ 2 (Danh từ đi kèm): The more capital an enterprise invests in R&D, the higher profit margins it generally achieves.<br/>2. <b><b><b>Cấu trúc lũy tiến tích lũy (Càng ngày càng...):</b> </b> </b><br/>- Tính từ ngắn: adj-er + AND + adj-er (e.g., higher and higher, faster and faster)<br/>- Tính từ dài: MORE AND MORE + adj (e.g., more and more demanding, more and more volatile)<br/>- Danh từ: more and more + Noun (e.g., more and more investors)",
-    "multipleComparison": "SO SÁNH BỘI SỐ (MULTIPLE COMPARISONS):<br/>1. <b><b><b>Công thức chuẩn mực khảo thí quốc tế:</b> </b> </b><br/>- S + V + [MULTIPLE NUMBER] + AS + many / much / adj / adv + AS + Noun / Pronoun / Clause<br/>2. <b><b><b>Quy định về từ chỉ bội số:</b> </b> </b><br/>- Gấp đôi: TWICE (không dùng 'two times')<br/>- Gấp ba trở lên: THREE TIMES, FOUR TIMES, FIVE TIMES...<br/>- Phân số bội số: HALF (một nửa), ONE-THIRD (một phần ba)...<br/>3. <b><b><b>Bẫy đề thi ETS TOEIC / THPTQG Chuyên:</b> </b> </b><br/>- Đề thi thường cố tình gài bẫy: 'twice more than' hoặc 'three times more than'. Trong văn phong học thuật và các bài thi chuẩn hóa, cấu trúc bắt buộc duy nhất là 'X times as... as'."
+    "part2QuestionTypes": "<b>WH-:</b> Không dùng Yes/No<br/><b>Choice (A or B):</b> Chọn A, chọn B, hoặc <i>Either/Neither</i><br/><b>Indirect:</b> <i>I'm not sure / Let me check / Ask the manager</i>"
   },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> So sánh bội số phi chuẩn (Multiple Comparison Trap) - Nhầm lẫn giữa 'X times as... as' và 'X times more than'",
-      "exampleWrong": "The new cloud-based data warehouse can process queries three times <u>faster than</u> our legacy database system.",
-      "exampleRight": "The new cloud-based data warehouse can process queries three times <u>as fast as</u> our legacy database system.",
-      "note": "Trong văn nói bình dân, người bản xứ đôi khi dùng 'X times + comparative + than'. Tuy nhiên, trong các bài thi chuẩn tắc quốc tế (TOEIC, SAT, GMAT, THPTQG Chuyên), cấu trúc này bị coi là mơ hồ toán học (vì '3 times as fast as' = 300% tốc độ, trong khi '3 times faster than' có thể bị hiểu là 100% + 300% = 400%). Cấu trúc học thuật chuẩn mực duy nhất được công nhận là: <code>S + V + multiple number + AS + adj/adv/many/much + AS</code>."
+      "trap": "Bẫy 1: Lặp từ / Đồng âm (Similar-sounding & Repeated Word Trap)",
+      "exampleWrong": "Q: Have you <u>filed</u> the report? — A: Yes, I found it in the <u>file</u> cabinet.",
+      "exampleRight": "Q: Have you <u>filed</u> the report? — A: Not yet, I'm finishing the last page.",
+      "note": "Trong Part 2, phương án lặp lại nguyên từ hoặc phát âm gần giống từ trong câu hỏi rất hay là bẫy đánh lừa."
     },
     {
-      "trap": "<b>Bẫy 2:</b> So sánh khập khiễng / Sai logic thực thể (Illogical / Faulty Comparison) - Quên dùng 'that of / those of'",
-      "exampleWrong": "The operational cost of maintaining electric delivery fleets is considerably lower than <u>conventional</u> diesel trucks.",
-      "exampleRight": "The operational cost of maintaining electric delivery fleets is considerably lower than <u>that of conventional</u> diesel trucks.",
-      "note": "Câu sai đang so sánh 'chi phí vận hành' (operational cost) với 'những chiếc xe tải diesel' (conventional diesel trucks) - so sánh thuộc tính vô hình với thực thể vật lý. Để đảm bảo tính cân đối logic (Parallelism), vế sau bắt buộc phải có đại từ thay thế 'that of' (thay cho danh từ số ít 'The operational cost') hoặc 'those of' (nếu danh từ trước là số nhiều)."
-    },
-    {
-      "trap": "<b>Bẫy 3:</b> Lỗi cấu trúc So sánh kép (The more... the more...) - Thiếu mạo từ 'The', nhầm so sánh hơn hoặc sai trật tự cú pháp",
-      "exampleWrong": "<u>More</u> meticulously the clinical data is scrutinized, <u>greater</u> the probability of detecting adverse drug <u>interactions.</u>",
-      "exampleRight": "<u>The more</u> meticulously the clinical data is scrutinized, <u>the greater</u> the probability of detecting adverse drug <u>interactions is.</u>",
-      "note": "Cấu trúc so sánh kép tương quan bắt buộc cả hai vế độc lập đều phải có mạo từ xác định 'The' đứng đầu: 'The + comparative..., the + comparative...'. Bỏ quên 'The' ở bất kỳ vế nào đều là lỗi sai nghiêm trọng. Ngoài ra, sau cụm so sánh hơn phải giữ nguyên trật tự S + V (không đảo ngữ)."
-    },
-    {
-      "trap": "<b>Bẫy 4:</b> Nhầm lẫn chức năng ngữ pháp giữa 'Like' và 'As' - Dùng 'Like' thay cho liên từ nối mệnh đề",
-      "exampleWrong": "<u>Like</u> the senior corporate auditor noted in the preliminary inspection report, several accounting irregularities require immediate rectification.",
-      "exampleRight": "<u>As</u> the senior corporate auditor noted in the preliminary inspection report, several accounting irregularities require immediate rectification.",
-      "note": "Phía sau chỗ trống là một mệnh đề đầy đủ gồm chủ ngữ ('the senior corporate auditor') và vị ngữ ('noted in the preliminary inspection report'). Trong văn phong học thuật chuẩn mực, 'Like' chỉ đóng vai trò là giới từ đi kèm danh từ/đại từ (Like + N). Để liên kết một mệnh đề chỉ phương thức/dẫn chứng, bắt buộc phải dùng liên từ <code>As</code>."
+      "trap": "Bẫy 2: Trả lời Yes/No cho câu hỏi WH- hoặc câu hỏi Lựa chọn",
+      "exampleWrong": "Q: <u>When</u> does the flight depart? — A: <u>Yes</u>, at 8:00 AM.",
+      "exampleRight": "Q: <u>When</u> does the flight depart? — A: At 8:00 AM.",
+      "note": "Nghe thấy Yes/No sau câu hỏi WH- (Who/What/Where/When/Why/How) -> loại ngay lập tức."
     }
   ],
   "exercises": [
     {
       "id": "ex_01",
-      "type": "choice",
+      "type": "listening",
       "difficulty": 1,
-      "prompt": "Following the deployment of the automated inventory management system, the regional distribution warehouse fulfilled retail orders significantly <u>_______</u> than it had during the previous fiscal quarter.",
+      "prompt": "",
       "options": [
-        "more efficiently",
-        "most efficiently",
-        "efficiently",
-        "as efficiently"
+        "A",
+        "B",
+        "C"
       ],
-      "correctAnswer": "more efficiently",
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part2_test1.mp3",
+      "transcript": "Who approved the marketing budget?\n(A) Mr. Chen did.\n(B) I can pay.\n(C) Next to the farmers market.",
       "explanation": {
-        "translation": "Sau khi triển khai hệ thống quản lý hàng tồn kho tự động, kho phân phối khu vực đã hoàn thành các đơn đặt hàng bán lẻ hiệu quả hơn đáng kể so với quý tài chính trước đó.",
-        "keySignal": "Sự xuất hiện của liên từ so sánh <mark>than</mark> ở vế sau, trạng từ gia giảm mức độ chênh lệch <mark>significantly</mark> ở phía trước, và động từ thường chỉ hành động <mark>fulfilled</mark>.",
-        "rule": "So sánh hơn của trạng từ nhiều âm tiết: S + V + [Degree Modifier] + MORE + adv + THAN + Clause.",
-        "whyCorrect": "Động từ 'fulfilled' là động từ hành động, đòi hỏi trạng từ bổ nghĩa cách thức ('efficiently'). Sự hiện diện của liên từ 'than' xác định đây là cấu trúc so sánh hơn, kết hợp với trạng từ nhấn mạnh 'significantly' -> dạng đúng duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'more efficiently'</span>.",
+        "translation": "Ai đã phê duyệt ngân sách tiếp thị?\n(A) Ông Chen đã làm việc đó.\n(B) Tôi có thể trả tiền.\n(C) Ngay cạnh chợ nông sản.",
+        "keySignal": "Who (câu hỏi về người / chủ thể thực hiện hành động)",
+        "rule": "Câu hỏi Who cần đáp án chỉ tên người, chức danh hoặc bộ phận; tránh bẫy lặp âm/đồng âm (marketing - market) và bẫy liên tưởng từ vựng (budget - pay).",
+        "whyCorrect": "'Mr. Chen did.' chỉ đích danh người thực hiện hành động phê duyệt ('did' thay thế cho 'approved the marketing budget').",
         "distractorBreakdown": {
-          "most efficiently": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> hình thái so sánh: 'most efficiently' là dạng so sánh nhất (superlative), không bao giờ đi kèm liên từ so sánh hơn 'than' và không kết hợp với trạng từ bổ nghĩa 'significantly'.",
-          "efficiently": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> hình thái so sánh: Đây là trạng từ nguyên mẫu, thiếu từ chỉ so sánh hơn 'more' để liên kết hợp logic với 'than'.",
-          "as efficiently": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> liên từ: 'as efficiently' thuộc cấu trúc so sánh bằng (as... as), không thể đi kèm với liên từ 'than'."
+          "B": "Lạc đề, bẫy liên tưởng nghĩa từ 'budget' (ngân sách) sang 'pay' (trả tiền), không chỉ ra người thực hiện hành động cho câu hỏi 'Who'.",
+          "C": "Bẫy phát âm gần giống/lặp gốc từ ('marketing' - 'market') và trả lời sai dạng câu hỏi (chỉ địa điểm như cho 'Where' thay vì 'Who')."
         }
       }
     },
     {
       "id": "ex_02",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "Thanks to an aggressive digital marketing campaign and strategic corporate endorsements, the newly launched fintech startup attracted nearly three times <u>_______</u> user registrations as its closest market competitor.",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
       "options": [
-        "as many",
-        "more than",
-        "as much",
-        "so many that"
+        "A",
+        "B",
+        "C"
       ],
-      "correctAnswer": "as many",
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part2_test1.mp3",
+      "transcript": "Where's the employee break room?\n(A) On the fifth floor.\n(B) Let's call the repair shop.\n(C) Yes, it's fairly big.",
       "explanation": {
-        "translation": "Nhờ chiến dịch tiếp thị kỹ thuật số quyết liệt và sự bảo chứng chiến lược từ các tập đoàn, công ty khởi nghiệp công nghệ tài chính mới ra mắt đã thu hút lượng đăng ký người dùng nhiều gần gấp ba lần so với đối thủ cạnh tranh gần nhất trên thị trường.",
-        "keySignal": "Cụm từ chỉ bội số <mark>three times</mark>, theo sau bởi danh từ đếm được số nhiều <mark>user registrations</mark> và liên từ <mark>as</mark> ở vế sau.",
-        "rule": "So sánh bội số chuẩn mực: S + V + multiple number + AS + many + Plural Countable Noun + AS + Noun/Clause.",
-        "whyCorrect": "Cấu trúc so sánh bội số bắt buộc dùng cặp liên từ 'as... as'. Vì đối tượng được đếm là danh từ đếm được số nhiều 'user registrations', từ định lượng chuẩn xác phải là 'many'. Do đó, cụm từ hoàn chỉnh điền vào chỗ trống là <span style=\"color: #22c55e; font-weight: bold;\">'as many'</span>.",
+        "translation": "Phòng nghỉ của nhân viên ở đâu?\n(A) Ở tầng năm.\n(B) Hãy gọi cho tiệm sửa chữa đi.\n(C) Vâng, nó khá lớn.",
+        "keySignal": "Where (câu hỏi về địa điểm, vị trí)",
+        "rule": "Câu hỏi Wh-question (Where) không trả lời bằng Yes/No; cảnh giác bẫy từ đa nghĩa hoặc liên tưởng nghĩa khác (break - repair).",
+        "whyCorrect": "'On the fifth floor.' dùng giới từ chỉ vị trí 'on' kết hợp số tầng để trả lời chính xác địa điểm cho câu hỏi 'Where'.",
         "distractorBreakdown": {
-          "more than": "Bẫy bội số phổ biến (Multiple Comparison Trap): Nhiều người học nhầm sang 'three times more than'. Tuy nhiên, trong các bài thi chuẩn hóa quốc tế (TOEIC/SAT), cấu trúc bội số chỉ chấp nhận 'three times as many... as'. Hơn nữa, vế sau đã có sẵn liên từ 'as'.",
-          "as much": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ định lượng: 'much' chỉ dùng cho danh từ không đếm được, trong khi 'user registrations' là danh từ đếm được số nhiều.",
-          "so many that": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> liên từ: Cấu trúc 'so many... that' đòi hỏi mệnh đề kết quả theo sau 'that', hoàn toàn không tương thích với liên từ 'as' có sẵn trong câu."
+          "B": "Bẫy đa nghĩa/liên tưởng từ 'break' (nghỉ ngơi -> hỏng hóc) sang 'repair shop' (tiệm sửa chữa), đồng thời không trả lời vị trí.",
+          "C": "Bẫy Yes/No cho câu hỏi Wh-question ('Where' không bao giờ trả lời bằng Yes/No)."
         }
       }
     },
     {
       "id": "ex_03",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "The comprehensive cybersecurity assessment revealed that the annual data breach prevention expenditures of the Tokyo headquarters were substantially higher than <u>_______</u> of the regional branch offices.",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
       "options": [
-        "those",
-        "that",
-        "these",
-        "them"
+        "A",
+        "B",
+        "C"
       ],
-      "correctAnswer": "those",
+      "correctAnswer": "B",
+      "audioUrl": "toeic/foundation/audio/part2_test1.mp3",
+      "transcript": "When can we buy tickets?\n(A) Only four per person.\n(B) A day before the show.\n(C) It's cheaper to rent them.",
       "explanation": {
-        "translation": "Bản đánh giá an ninh mạng toàn diện tiết lộ rằng chi phí ngăn ngừa vi phạm dữ liệu hàng năm của trụ sở Tokyo cao hơn đáng kể so với chi phí của các văn phòng chi nhánh khu vực.",
-        "keySignal": "Cấu trúc so sánh hơn <mark>higher than</mark>, đối tượng đem ra so sánh ở vế đầu là danh từ số nhiều <mark>the annual data breach prevention expenditures</mark>.",
-        "rule": "So sánh tương quan chuẩn mực (Parallel / Logical Comparison): Dùng 'that of' thay thế cho danh từ số ít / không đếm được; dùng 'those of' thay thế cho danh từ số nhiều để tránh lặp từ và tránh so sánh khập khiễng.",
-        "whyCorrect": "Để câu văn logic, ta phải so sánh 'chi phí của trụ sở Tokyo' với 'chi phí của các chi nhánh'. Do danh từ được thay thế là 'expenditures' (số nhiều), đại từ thay thế bắt buộc phải là <span style=\"color: #22c55e; font-weight: bold;\">'those'</span> kết hợp với 'of'.",
+        "translation": "Khi nào chúng ta có thể mua vé?\n(A) Chỉ bốn vé mỗi người.\n(B) Một ngày trước buổi diễn.\n(C) Thuê chúng thì rẻ hơn.",
+        "keySignal": "When (câu hỏi về thời điểm, mốc thời gian)",
+        "rule": "Câu hỏi When yêu cầu mốc thời gian cụ thể hoặc tương đối (trước/sau một sự kiện); loại các đáp án chỉ số lượng hoặc giá cả liên tưởng từ động từ chính.",
+        "whyCorrect": "'A day before the show.' nêu rõ mốc thời gian (một ngày trước buổi diễn), trả lời trực tiếp cho câu hỏi 'When'.",
         "distractorBreakdown": {
-          "that": "Bẫy số ít: Thí sinh quen dùng cụm 'that of' mà quên kiểm tra số lượng của danh từ gốc. 'that' chỉ thay thế cho danh từ số ít hoặc không đếm được, không thể thay cho danh từ số nhiều 'expenditures'.",
-          "these": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> chức năng cú pháp: Đại từ 'these' chỉ sự vật gần về không gian hoặc thời gian, không bao giờ được dùng làm đại từ thay thế trong cấu trúc so sánh tương quan 'those of'.",
-          "them": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'them' là đại từ nhân xưng tân ngữ, không thể đi trực tiếp với cụm giới từ chỉ quyền sở hữu 'of the regional branch offices' để làm cấu trúc so sánh đại diện."
+          "A": "Trả lời sai loại thông tin: chỉ số lượng ('four per person' - hợp với 'How many') thay vì thời gian cho câu hỏi 'When'.",
+          "C": "Bẫy liên tưởng ngữ cảnh mua bán ('buy' - 'cheaper', 'rent') và dùng đại từ 'them' thay cho 'tickets' để gây nhiễu, không nêu mốc thời gian."
         }
       }
     },
     {
       "id": "ex_04",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "The more rigorously the senior quality assurance engineers test the enterprise software, <u>_______</u> vulnerabilities remain undetected prior to commercial deployment.",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
       "options": [
-        "the fewer",
-        "the less",
-        "fewer",
-        "the least"
+        "A",
+        "B",
+        "C"
       ],
-      "correctAnswer": "the fewer",
+      "correctAnswer": "B",
+      "audioUrl": "toeic/foundation/audio/part2_test1.mp3",
+      "transcript": "Would you be interested in joining our tour of the art museum?\n(A) A famous painting.\n(B) Sure, that sounds exciting.\n(C) Fifty years old.",
       "explanation": {
-        "translation": "Các kỹ sư đảm bảo chất lượng cấp cao kiểm thử phần mềm doanh nghiệp càng nghiêm ngặt bao nhiêu, thì thông thường càng có ít lỗ hổng bị bỏ sót trước khi triển khai thương mại bấy nhiêu.",
-        "keySignal": "Mệnh đề đầu bắt đầu bằng cấu trúc so sánh kép: <mark>The more rigorously...</mark>. Phía sau chỗ trống là danh từ đếm được số nhiều <mark>vulnerabilities</mark> kết hợp với vị ngữ <mark>remain undetected</mark>.",
-        "rule": "So sánh kép tương quan: THE + comparative + S1 + V1, THE + comparative + S2 + V2. Đối với danh từ đếm được số nhiều, dạng so sánh hơn chỉ số lượng giảm dần là 'fewer'.",
-        "whyCorrect": "Vế thứ hai của cấu trúc so sánh kép bắt buộc phải có mạo từ xác định 'The' đi kèm hình thái so sánh hơn. Vì 'vulnerabilities' (các lỗ hổng) là danh từ đếm được số nhiều và mang ý nghĩa giảm thiểu số lỗi lọt lưới ('remain undetected'), ta phải dùng <span style=\"color: #22c55e; font-weight: bold;\">'the fewer'</span> (càng ít hơn), không được dùng 'the less'.",
+        "translation": "Bạn có hứng thú tham gia chuyến tham quan bảo tàng nghệ thuật của chúng tôi không?\n(A) Một bức tranh nổi tiếng.\n(B) Chắc chắn rồi, nghe thú vị đấy.\n(C) Năm mươi năm tuổi.",
+        "keySignal": "Would you be interested in... (câu hỏi Yes/No mang tính lời mời, đề nghị)",
+        "rule": "Với câu mời/đề nghị (Would you be interested in...), đáp án đúng thường thể hiện sự đồng ý hoặc từ chối lịch sự (Sure, I'd love to / Sorry...); tránh bẫy danh từ liên quan chủ đề.",
+        "whyCorrect": "'Sure, that sounds exciting.' là cách đồng ý tự nhiên và trực tiếp đối với một lời mời tham gia hoạt động.",
         "distractorBreakdown": {
-          "the less": "Bẫy từ định lượng: 'less' là dạng so sánh hơn của 'little', chỉ bổ nghĩa cho danh từ không đếm được. 'vulnerabilities' là danh từ đếm được số nhiều nên bắt buộc dùng 'fewer'.",
-          "fewer": "Thiếu mạo từ xác định: Cấu trúc so sánh kép 'The... the...' bắt buộc cả hai vế phải có 'The'. Thiếu 'The' là sai ngữ pháp tuyệt đối.",
-          "the least": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấp độ so sánh: Cấu trúc này đòi hỏi dạng so sánh hơn (comparative), không được dùng dạng so sánh nhất (superlative 'the least')."
+          "A": "Bẫy liên tưởng chủ đề từ 'art museum' sang 'painting' (bức tranh), nhưng không phản hồi lời mời.",
+          "C": "Trả lời sai dạng câu hỏi (chỉ tuổi tác/thời lượng như cho 'How old'), không liên quan đến lời mời tham gia tour."
         }
       }
     },
     {
       "id": "ex_05",
-      "type": "choice",
-      "difficulty": 3,
-      "prompt": "During the bilateral trade negotiations, the chief delegate articulated the government's tariff reform position <u>_______</u> as his predecessor had during the previous international summit.",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
       "options": [
-        "as persuasively",
-        "as persuasive",
-        "more persuasive",
-        "so persuasive"
+        "A",
+        "B",
+        "C"
       ],
-      "correctAnswer": "as persuasively",
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part2_test1.mp3",
+      "transcript": "You have a copy of the report, don't you?\n(A) Yes, it's on my desk.\n(B) I'm sorry to hear that.\n(C) He's a reporter.",
       "explanation": {
-        "translation": "Trong suốt các cuộc đàm phán thương mại song phương, vị trưởng phái đoàn đã trình bày quan điểm cải cách thuế quan của chính phủ một cách thuyết phục như người tiền nhiệm của ông đã từng làm tại hội nghị thượng đỉnh quốc tế trước đó.",
-        "keySignal": "Động từ chính của mệnh đề là ngoại động từ chỉ hành động <mark>articulated</mark> (trình bày, diễn đạt rõ ràng); vế sau có liên từ so sánh bằng <mark>as</mark>.",
-        "rule": "So sánh bằng với Động từ hành động: S + V_action + AS + adverb + AS + Clause.",
-        "whyCorrect": "Động từ 'articulated' cần một trạng từ chỉ cách thức bổ nghĩa ('persuasively'). Cấu trúc so sánh bằng với liên từ 'as' ở vế sau đòi hỏi từ 'as' đứng trước trạng từ. Do đó, đáp án chuẩn xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'as persuasively'</span>.",
+        "translation": "Bạn có một bản sao của bản báo cáo phải không?\n(A) Vâng, nó ở trên bàn làm việc của tôi.\n(B) Tôi rất tiếc khi nghe điều đó.\n(C) Anh ấy là một phóng viên.",
+        "keySignal": "You have..., don't you? (câu hỏi đuôi / Tag question dạng xác nhận thông tin)",
+        "rule": "Câu hỏi đuôi (Tag question) hoạt động như câu hỏi Yes/No để xác nhận; cảnh giác bẫy từ cùng gốc phát âm gần giống (report - reporter).",
+        "whyCorrect": "'Yes, it's on my desk.' xác nhận có bản sao ('Yes') và chỉ rõ vị trí của nó ('it' thay cho 'a copy of the report').",
         "distractorBreakdown": {
-          "as persuasive": "Bẫy từ loại: 'persuasive' là tính từ, chỉ dùng khi động từ phía trước là linking verb (be, seem, appear...). Động từ 'articulated' là động từ hành động chỉ phát ngôn, bắt buộc phải dùng trạng từ 'persuasively'.",
-          "more persuasive": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc và từ loại: 'more' đi kèm liên từ 'than' (trong khi vế sau là 'as'), đồng thời 'persuasive' là tính từ sai từ loại.",
-          "so persuasive": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Cấu trúc 'so... as' chỉ dùng trong câu phủ định (not so... as). Đây là câu khẳng định nên bắt buộc phải dùng 'as... as'."
+          "B": "Câu chia buồn/đồng cảm trước tin không vui, hoàn toàn không khớp ngữ cảnh câu hỏi xác nhận tài liệu.",
+          "C": "Bẫy từ đồng gốc/gần âm ('report' - 'reporter') và sai chủ ngữ ('He' trong khi câu hỏi hỏi 'You' về bản báo cáo)."
         }
       }
     },
     {
       "id": "ex_06",
-      "type": "error_id",
+      "type": "listening",
       "difficulty": 1,
-      "prompt": "According to [A] the latest semiconductor market report, the domestic manufacturing plant produced twice more microchips than [B] its primary foreign rival during [C] the final fiscal quarter [D].",
+      "prompt": "",
       "options": [
         "A",
         "B",
-        "C",
-        "D"
+        "C"
       ],
       "correctAnswer": "B",
+      "audioUrl": "toeic/foundation/audio/part2_test1.mp3",
+      "transcript": "How far are we from the hotel?\n(A) I have three bus passes.\n(B) About a mile, I think.\n(C) Wasn't it yesterday?",
       "explanation": {
-        "translation": "Theo báo cáo thị trường chất bán dẫn mới nhất, nhà máy sản xuất trong nước đã sản xuất lượng vi mạch nhiều gấp đôi so với đối thủ cạnh tranh nước ngoài chính của họ trong quý tài chính cuối cùng.",
-        "keySignal": "Cụm từ gạch chân [B] có cấu trúc <mark>twice more microchips than</mark>.",
-        "rule": "Cấu trúc So sánh bội số chuẩn mực (Multiple Comparison): S + V + multiple number (twice, three times...) + AS + many/much + Noun + AS... Tuyệt đối không dùng 'twice more than' trong văn phong khảo thí chuẩn hóa.",
-        "whyCorrect": "Vị trí [B] sai vì vi phạm cấu trúc so sánh bội số chuẩn tắc quốc tế. Không dùng 'twice more... than' để diễn đạt số lần gấp đôi, mà phải dùng cấu trúc 'twice as many microchips as'. Phải sửa 'twice more microchips than' thành 'twice as many microchips as'.",
+        "translation": "Chúng ta cách khách sạn bao xa?\n(A) Tôi có ba vé xe buýt.\n(B) Khoảng một dặm, tôi nghĩ vậy.\n(C) Không phải là hôm qua sao?",
+        "keySignal": "How far (câu hỏi về khoảng cách địa lý)",
+        "rule": "Câu hỏi How far yêu cầu đơn vị đo khoảng cách (mile, kilometer, block, phút đi bộ/lái xe); loại đáp án chỉ số lượng đồ vật hoặc mốc thời gian quá khứ.",
+        "whyCorrect": "'About a mile, I think.' đưa ra ước lượng khoảng cách bằng đơn vị 'mile' (dặm), khớp hoàn toàn với 'How far'.",
         "distractorBreakdown": {
-          "A (According to)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chỉ nguồn thông tin trích dẫn chuẩn xác ('Theo như...').",
-          "C (during)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chỉ khoảng thời gian diễn ra sự việc ('trong suốt quý tài chính').",
-          "D (fiscal quarter)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ kinh doanh chuẩn mực có mạo từ và tính từ bổ nghĩa."
+          "A": "Bẫy liên tưởng phương tiện đi lại đến khách sạn ('hotel' -> 'bus passes'), trả lời số lượng thay vì khoảng cách.",
+          "C": "Trả lời bằng mốc thời gian quá khứ ('yesterday' - hợp với 'When'), không khớp với câu hỏi khoảng cách 'How far'."
         }
       }
     },
     {
       "id": "ex_07",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "The enterprise warranty coverage [A] provided by our technology firm is considerably [B] more comprehensive than [C] our primary regional competitor [D].",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
       "options": [
         "A",
         "B",
-        "C",
-        "D"
+        "C"
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part2_test1.mp3",
+      "transcript": "Did you get a chance to read that document I sent you?\n(A) No, but I'll read it soon.\n(B) An additional shipping charge.\n(C) I prefer the library.",
       "explanation": {
-        "translation": "Gói bảo hành doanh nghiệp do công ty công nghệ của chúng tôi cung cấp toàn diện hơn đáng kể so với gói bảo hành của đối thủ cạnh tranh chính trong khu vực của chúng tôi.",
-        "keySignal": "Vế trước so sánh chủ ngữ <mark>The enterprise warranty coverage</mark> (chính sách bảo hành - danh từ trừu tượng), nhưng vế sau [D] lại so sánh trực tiếp với <mark>our primary regional competitor</mark> (công ty đối thủ - một thực thể/pháp nhân).",
-        "rule": "So sánh tương quan chuẩn mực (Faulty / Illogical Comparison): Không thể so sánh tính chất/dịch vụ của A với toàn bộ đối thể B. Phải dùng 'that of + Noun' để bảo đảm tính tương đồng.",
-        "whyCorrect": "Vị trí [D] phạm lỗi so sánh khập khiễng kinh điển (Illogical Comparison). Câu văn đang so sánh 'gói bảo hành' với 'công ty đối thủ'. Để sửa lại cho chuẩn mực, vế sau bắt buộc phải dùng đại từ thay thế 'that of' (thay cho danh từ số ít 'coverage'): 'that of our primary regional competitor' (hoặc dùng sở hữu cách: 'our primary regional competitor's').",
+        "translation": "Bạn đã có dịp đọc tài liệu tôi gửi cho bạn chưa?\n(A) Chưa, nhưng tôi sẽ đọc nó sớm thôi.\n(B) Một khoản phí vận chuyển bổ sung.\n(C) Tôi thích thư viện hơn.",
+        "keySignal": "Did you...? (câu hỏi Yes/No ở thì quá khứ đơn)",
+        "rule": "Câu hỏi Yes/No với trợ động từ 'Did you...' thường trả lời Yes/No kèm giải thích hoặc hẹn thời điểm thực hiện; tránh bẫy liên tưởng từ vựng (sent - shipping, read - library).",
+        "whyCorrect": "'No, but I'll read it soon.' trả lời trực tiếp 'No' cho câu hỏi Yes/No và bổ sung thông tin sẽ đọc sớm ('it' thay cho 'that document').",
         "distractorBreakdown": {
-          "A (warranty coverage)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ đóng vai trò chủ ngữ số ít hoàn chỉnh của câu.",
-          "B (considerably)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Trạng từ chỉ mức độ bổ nghĩa chuẩn xác cho tính từ so sánh hơn 'more comprehensive'.",
-          "C (more comprehensive than)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc so sánh hơn chuẩn mực của tính từ dài 4 âm tiết 'comprehensive'."
+          "B": "Bẫy liên tưởng nghĩa từ 'sent' (gửi) sang 'shipping' (vận chuyển) và chỉ là cụm danh từ rời rạc không trả lời câu hỏi Yes/No.",
+          "C": "Bẫy liên tưởng từ 'read' (đọc) sang 'library' (thư viện), lạc đề so với việc đã đọc tài liệu được gửi hay chưa."
         }
       }
     },
     {
       "id": "ex_08",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "The more automated [A] the manufacturing assembly line becomes, greater [B] the overall operational cost reductions become [C] across the automotive production network [D].",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
       "options": [
         "A",
         "B",
-        "C",
-        "D"
+        "C"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part2_test2.mp3",
+      "transcript": "When will Mary return from the conference?\n(A) At the convention center.\n(B) I'll give it back tomorrow.\n(C) In the next couple of days.",
       "explanation": {
-        "translation": "Dây chuyền lắp ráp sản xuất càng trở nên tự động hóa bao nhiêu, thì mức cắt giảm chi phí vận hành tổng thể trên toàn bộ mạng lưới sản xuất ô tô càng trở nên lớn bấy nhiêu.",
-        "keySignal": "Mệnh đề thứ nhất bắt đầu bằng <mark>The more automated</mark> [A], nhưng mệnh đề thứ hai ở vị trí [B] lại mở đầu bằng tính từ so sánh hơn <mark>greater</mark> bị thiếu mạo từ xác định <mark>The</mark>.",
-        "rule": "Cấu trúc So sánh kép tương quan (Double Comparative): THE + comparative + S1 + V1, THE + comparative + S2 + V2. Mạo từ xác định 'The' là bắt buộc ở cả hai vế song song.",
-        "whyCorrect": "Vị trí [B] sai vì thiếu mạo từ 'The' trước tính từ so sánh hơn 'greater'. Cấu trúc so sánh kép bắt buộc cả hai vế tỷ lệ thuận/nghịch đều phải có 'The'. Phải sửa 'greater' thành 'the greater'.",
+        "translation": "Khi nào Mary sẽ trở về từ hội nghị?\n(A) Tại trung tâm hội nghị.\n(B) Ngày mai tôi sẽ trả lại nó.\n(C) Trong vài ngày tới.",
+        "keySignal": "When (câu hỏi thời gian tương lai: \"When will Mary return...?\")",
+        "rule": "Câu hỏi When hỏi thời điểm/khoảng thời gian trong tương lai thường đáp bằng giới từ thời gian (in/on/at/next...). Tránh bẫy nơi chốn và bẫy đồng nghĩa sai ngữ cảnh (\"return from\" ≠ \"give back\").",
+        "whyCorrect": "\"In the next couple of days\" (Trong vài ngày tới) chỉ khoảng thời gian trong tương lai, trả lời trực tiếp cho câu hỏi \"When will Mary return...?\".",
         "distractorBreakdown": {
-          "A (The more automated)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc mở đầu so sánh kép chuẩn xác với mạo từ 'The' và tính từ so sánh hơn 'more automated'.",
-          "C (become)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ vị ngữ số nhiều ở thì Hiện tại đơn hòa hợp chuẩn xác với chủ ngữ số nhiều 'reductions'.",
-          "D (across the automotive production network)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ phạm vi không gian chuẩn mực trong ngữ cảnh sản xuất công nghiệp."
+          "A": "Bẫy trả lời nơi chốn (\"At the convention center\") cho câu hỏi thời gian \"When\", đồng thời dùng từ cùng trường nghĩa \"convention\" gần với \"conference\".",
+          "B": "Bẫy hiểu sai nghĩa động từ \"return\" (\"return from...\" = quay trở về, nhưng B dùng \"give it back\" = trả lại đồ vật) và cài từ chỉ thời gian \"tomorrow\" để đánh lừa câu hỏi \"When\"."
         }
       }
     },
     {
       "id": "ex_09",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "Like [A] the senior compliance officer clearly stated [B] during the regulatory audit, every overseas transaction must be verified [C] against international financial standards [D].",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
       "options": [
         "A",
         "B",
-        "C",
-        "D"
+        "C"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part2_test2.mp3",
+      "transcript": "Should we take the train or a taxi to the town hall?\n(A) The training session is down the hall.\n(B) A two-hour delay.\n(C) Let's take the train.",
       "explanation": {
-        "translation": "Như viên chức phụ trách tuân thủ cấp cao đã nêu rõ trong cuộc kiểm toán theo quy định, mọi giao dịch ở nước ngoài đều phải được xác minh theo các chuẩn mực tài chính quốc tế.",
-        "keySignal": "Theo sau vị trí [A] là một mệnh đề hoàn chỉnh có chủ ngữ (<mark>the senior compliance officer</mark>) và động từ (<mark>clearly stated</mark>).",
-        "rule": "Phân biệt Like vs. As trong văn phong học thuật: 'Like' là giới từ chỉ đi kèm danh từ/cụm danh từ (Like + Noun); 'As' là liên từ dùng để nối một mệnh đề hoàn chỉnh (As + Clause: S + V).",
-        "whyCorrect": "Vị trí [A] sai vì dùng giới từ 'Like' để dẫn dắt một mệnh đề có đầy đủ Chủ ngữ và Động từ ('the senior compliance officer clearly stated...'). Trong văn phong chuẩn khảo thí quốc tế và tiếng Anh học thuật, việc dùng 'Like + Clause' bị coi là lỗi ngữ pháp nghiêm trọng. Bắt buộc phải thay 'Like' bằng liên từ 'As'.",
+        "translation": "Chúng ta nên đi tàu hỏa hay taxi tới tòa thị chính?\n(A) Buổi đào tạo ở cuối hành lang.\n(B) Trễ hai tiếng đồng hồ.\n(C) Hãy đi tàu hỏa đi.",
+        "keySignal": "Should we take A or B? (câu hỏi lựa chọn với \"or\")",
+        "rule": "Với câu hỏi lựa chọn \"A or B\", đáp án đúng thường chọn trực tiếp một trong hai phương án (được phép lặp lại từ khóa như \"train\"), hoặc nêu cả hai / không chọn cái nào. Tránh bẫy gần âm (train/training) và lặp từ không liên quan (hall).",
+        "whyCorrect": "\"Let's take the train\" đề xuất chọn một trong hai phương tiện được hỏi (\"train or a taxi\").",
         "distractorBreakdown": {
-          "B (clearly stated)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Trạng từ 'clearly' đứng trước bổ nghĩa chuẩn xác cho động từ quá khứ đơn 'stated'.",
-          "C (must be verified)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc động từ khuyết thiếu ở thể bị động hiện tại ('must be + V3/ed').",
-          "D (financial standards)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ làm tân ngữ cho giới từ 'against' theo chuẩn ngữ cảnh tài chính."
+          "A": "Bẫy gần âm (\"train\" -> \"training\") và lặp từ (\"hall\"), trả lời về vị trí phòng thay vì chọn phương tiện di chuyển.",
+          "B": "Bẫy liên tưởng ngữ cảnh tàu/xe (\"delay\" = trễ chuyến), không trả lời cho câu hỏi lựa chọn."
         }
       }
     },
     {
       "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "Throughout the hostile [A] corporate takeover negotiations, the managing director responded [B] to aggressive stakeholder inquiries as calm as [C] humanly possible under intense media scrutiny [D].",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
       "options": [
         "A",
         "B",
-        "C",
-        "D"
+        "C"
       ],
       "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part2_test2.mp3",
+      "transcript": "Haven't you had your computer fixed yet?\n(A) She often uses a computer.\n(B) A software update.\n(C) I need a replacement.",
       "explanation": {
-        "translation": "Trong suốt các cuộc đàm phán thâu tóm doanh nghiệp đầy căng thẳng, vị giám đốc điều hành đã phản hồi các câu hỏi dồn dập từ các bên liên quan một cách bình tĩnh nhất có thể trong sự giám sát gắt gao của truyền thông.",
-        "keySignal": "Động từ chính chi phối vế câu là nội động từ hành động <mark>responded</mark> (đã phản hồi), theo sau là cấu trúc so sánh bằng ở vị trí [C]: <mark>as calm as</mark>.",
-        "rule": "Từ loại trong cấu trúc so sánh bằng: S + V_action + as + ADVERB + as... Tính từ chỉ dùng sau động từ nối (Linking Verbs), còn động từ hành động bắt buộc phải dùng trạng từ.",
-        "whyCorrect": "Vị trí [C] sai vì dùng tính từ 'calm' để bổ nghĩa cho động từ hành động 'responded'. Trong cấu trúc so sánh bằng 'as... as', từ loại của thành phần đứng giữa phụ thuộc vào động từ vị ngữ của câu. Do 'responded' là động từ hành động, thành phần đứng giữa 'as... as' bắt buộc phải là trạng từ 'calmly'. Phải sửa 'as calm as' thành 'as calmly as'.",
+        "translation": "Bạn vẫn chưa mang máy tính đi sửa à?\n(A) Cô ấy thường xuyên dùng máy tính.\n(B) Một bản cập nhật phần mềm.\n(C) Tôi cần một cái máy thay thế.",
+        "keySignal": "Haven't you...? (câu hỏi Yes/No phủ định + \"yet\")",
+        "rule": "Câu hỏi Yes/No phủ định (\"Haven't you... yet?\") thường có đáp án trả lời gián tiếp nêu lý do hoặc tình trạng thực tế mà không cần \"Yes/No\". Tránh bẫy lặp từ và từ vựng cùng trường nghĩa.",
+        "whyCorrect": "\"I need a replacement\" là câu trả lời gián tiếp hợp lý: chưa sửa máy vì thực tế máy cần được thay mới.",
         "distractorBreakdown": {
-          "A (hostile)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Tính từ bổ nghĩa cho cụm danh từ 'takeover negotiations' (các cuộc đàm phán thâu tóm thù địch).",
-          "B (responded)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ quá khứ đơn diễn tả hành động đã diễn ra trong suốt quá trình đàm phán.",
-          "D (under intense media scrutiny)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ cố định chuẩn xác trong văn phong báo chí và tài chính ('dưới sự giám sát chặt chẽ của truyền thông')."
+          "A": "Bẫy lặp từ (\"computer\") và sai đại từ nhân xưng (\"She\" thay vì \"I\").",
+          "B": "Bẫy liên tưởng chủ đề máy tính (\"software update\"), nhưng trả lời kiểu danh từ cho câu hỏi \"What\" thay vì xác nhận/giải thích tình trạng sửa máy."
         }
       }
     },
     {
       "id": "ex_11",
-      "type": "cloze",
+      "type": "listening",
       "difficulty": 1,
-      "prompt": "The newly overhauled enterprise resource planning system has proven to be significantly <u>_______</u> (intuitive) than the outdated software infrastructure it replaced.",
-      "options": [],
-      "correctAnswer": "more intuitive",
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "B",
+      "audioUrl": "toeic/foundation/audio/part2_test2.mp3",
+      "transcript": "Why don't you join us for lunch?\n(A) Didn't he already sign it?\n(B) I have to finish this project.\n(C) A membership fee.",
       "explanation": {
-        "translation": "Hệ thống hoạch định nguồn lực doanh nghiệp mới được đại tu đã chứng minh là trực quan hơn đáng kể so với cơ sở hạ tầng phần mềm lỗi thời mà nó thay thế.",
-        "keySignal": "Trạng từ gia giảm mức độ <mark>significantly</mark> kết hợp với liên từ so sánh hơn <mark>than</mark> ở vế sau; từ gợi ý trong ngoặc là tính từ dài 4 âm tiết <mark>intuitive</mark>.",
-        "rule": "So sánh hơn với tính từ dài: S + V + [Degree Modifier] + MORE + adjective + THAN + Noun/Clause.",
-        "whyCorrect": "'Intuitive' là tính từ 4 âm tiết (tính từ dài). Khi đi kèm với liên từ 'than' để biểu thị mức độ vượt trội, hình thái so sánh hơn bắt buộc phải thêm từ định lượng 'more'. Do đó, đáp án chuẩn xác là <span style=\"color: #22c55e; font-weight: bold;\">'more intuitive'</span>.",
+        "translation": "Sao bạn không đi ăn trưa cùng bọn mình?\n(A) Anh ấy chẳng phải đã ký nó rồi sao?\n(B) Tôi phải hoàn thành dự án này.\n(C) Một khoản phí thành viên.",
+        "keySignal": "Why don't you...? (câu mời/đề nghị)",
+        "rule": "\"Why don't you + V?\" là lời mời hoặc gợi ý chứ không hỏi lý do (\"Because...\"). Đáp án đúng thường là đồng ý hoặc từ chối khéo bằng cách nêu lý do bận việc. Tránh bẫy liên tưởng từ vựng (join -> membership).",
+        "whyCorrect": "\"I have to finish this project\" đưa ra lý do bận công việc để từ chối khéo lời mời đi ăn trưa.",
         "distractorBreakdown": {
-          "intuitiver": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> hình thái ngữ pháp: Không thêm hậu tố '-er' vào tính từ có từ 3 âm tiết trở lên.",
-          "most intuitive": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấp độ so sánh: 'most intuitive' là so sánh nhất, mâu thuẫn hoàn toàn với liên từ 'than' ở phía sau.",
-          "intuitive": "Chưa chia hình thái so sánh: Để nguyên tính từ gốc không tạo được cấu trúc so sánh hơn đi với 'than'."
+          "A": "Bẫy dùng cấu trúc câu hỏi phủ định khác (\"Didn't he...?\") gây nhiễu, sai chủ ngữ (\"he\") và sai ngữ cảnh (\"sign it\").",
+          "C": "Bẫy liên tưởng nghĩa của từ \"join\" (gia nhập -> \"membership fee\" = phí hội viên), không phù hợp ngữ cảnh rủ đi ăn trưa."
         }
       }
     },
     {
       "id": "ex_12",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "The deeper the cross-border forensic audit team investigated the offshore accounting disclosures, the <u>_______</u> (skeptical) the institutional investors became regarding the reported asset valuations.",
-      "options": [],
-      "correctAnswer": "more skeptical",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part2_test2.mp3",
+      "transcript": "Do you like the new office space?\n(A) In the city.\n(B) Yes, if you'd like to.\n(C) Well, we do have bigger windows.",
       "explanation": {
-        "translation": "Nhóm kiểm toán pháp y xuyên biên giới càng điều tra sâu vào các báo cáo kế toán ở nước ngoài bao nhiêu, thì các nhà đầu tư tổ chức càng trở nên hoài nghi bấy nhiêu về mức định giá tài sản được công bố.",
-        "keySignal": "Cấu trúc so sánh kép mở đầu bằng <mark>The deeper...</mark> (The + comparative), vế thứ hai có sẵn mạo từ <mark>the</mark> đứng trước khoảng trống, theo sau là tính từ dài 3 âm tiết <mark>skeptical</mark>.",
-        "rule": "Cấu trúc So sánh kép tương quan: The + comparative 1 + S1 + V1, the + comparative 2 + S2 + V2.",
-        "whyCorrect": "Vì vế đầu dùng so sánh hơn 'The deeper...', vế thứ hai cũng bắt buộc phải ở dạng so sánh hơn tương ứng. 'Skeptical' là tính từ 3 âm tiết (tính từ dài), do đó hình thái so sánh hơn là <span style=\"color: #22c55e; font-weight: bold;\">'more skeptical'</span>. Khoảng trống đứng ngay sau mạo từ 'the', từ cần điền chuẩn xác là <span style=\"color: #22c55e; font-weight: bold;\">'more skeptical'</span>.",
+        "translation": "Bạn có thích không gian văn phòng mới không?\n(A) Ở trong thành phố.\n(B) Có, nếu bạn muốn.\n(C) À, chúng ta có cửa sổ lớn hơn đấy.",
+        "keySignal": "Do you like...? (câu hỏi Yes/No hỏi ý kiến/cảm nhận)",
+        "rule": "Câu hỏi ý kiến \"Do you like...?\" thường được trả lời gián tiếp bằng một nhận xét về đặc điểm của đối tượng (bắt đầu bằng \"Well, ...\"). Tránh bẫy lặp từ \"like\" với cụm \"if you'd like to\".",
+        "whyCorrect": "\"Well, we do have bigger windows\" là câu trả lời gián tiếp bày tỏ nhận xét tích cực/trung lập về không gian văn phòng mới.",
         "distractorBreakdown": {
-          "skepticaler": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> hình thái: Tính từ 3 âm tiết không bao giờ thêm đuôi '-er'.",
-          "most skeptical": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc so sánh kép: So sánh kép tương quan chỉ sử dụng dạng so sánh hơn (comparative), tuyệt đối không dùng so sánh nhất (superlative).",
-          "skeptical": "Chưa chia dạng so sánh: Thiếu 'more' làm mất đi cấu trúc biến đổi tương quan 'The... the...'."
+          "A": "Bẫy trả lời nơi chốn (\"In the city\") cho câu hỏi \"Where\", không trả lời cảm nhận \"Do you like...?\".",
+          "B": "Bẫy lặp từ \"like\" (\"Do you like...\" vs \"if you'd like to\") và trả lời kiểu đồng ý lời mời thay vì nêu ý kiến."
         }
       }
     },
     {
       "id": "ex_13",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "During the holiday promotional blowout, the multinational retailer's digital storefront processed more than four times <u>_______</u> (many) transactions as all physical suburban outlets combined.",
-      "options": [],
-      "correctAnswer": "as many",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part2_test2.mp3",
+      "transcript": "Why did you cancel your visit to the doctor?\n(A) Because I'm feeling better now.\n(B) The credit card hasn't expired.\n(C) That's a nice place.",
       "explanation": {
-        "translation": "Trong đợt xả hàng khuyến mãi dịp lễ, gian hàng kỹ thuật số của nhà bán lẻ đa quốc gia đã xử lý số lượng giao dịch nhiều gấp hơn bốn lần so với tất cả các cửa hàng ngoại ô truyền thống cộng lại.",
-        "keySignal": "Cụm từ chỉ bội số <mark>four times</mark>, đứng trước danh từ đếm được số nhiều <mark>transactions</mark> và có liên từ <mark>as</mark> ở vế đối chiếu phía sau.",
-        "rule": "Cấu trúc So sánh bội số chuẩn mực: multiple number + AS + many + Plural Countable Noun + AS.",
-        "whyCorrect": "Để hoàn thiện cấu trúc so sánh bội số 'four times as many... as', vị trí khoảng trống đứng trước danh từ 'transactions' cần tổ hợp <span style=\"color: #22c55e; font-weight: bold;\">'as many'</span>. Từ 'many' phù hợp với danh từ đếm được số nhiều 'transactions'.",
+        "translation": "Tại sao bạn lại hủy lịch hẹn đến gặp bác sĩ?\n(A) Vì bây giờ tôi thấy khỏe hơn rồi.\n(B) Thẻ tín dụng vẫn chưa hết hạn.\n(C) Đó là một nơi tuyệt vời.",
+        "keySignal": "Why did you...? (câu hỏi nguyên nhân/lý do)",
+        "rule": "Câu hỏi \"Why...?\" hỏi lý do; đáp án trực tiếp thường bắt đầu bằng \"Because...\" hoặc cụm chỉ mục đích/nguyên nhân. Tránh các câu nhận xét lạc đề.",
+        "whyCorrect": "\"Because I'm feeling better now\" nêu trực tiếp lý do hủy lịch khám bác sĩ.",
         "distractorBreakdown": {
-          "as much": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ định lượng: 'transactions' là danh từ đếm được số nhiều, không được dùng 'much'.",
-          "more": "Bẫy bội số phi chuẩn: Dùng 'four times more transactions as' là sai ngữ pháp vì 'more' không thể đi cặp với liên từ 'as'.",
-          "many": "Thiếu liên từ: Chỉ điền 'many' sẽ làm khuyết liên từ 'as' đầu tiên của cấu trúc so sánh bằng/bội số 'as many... as'."
+          "B": "Sai ngữ cảnh hoàn toàn (nói về thẻ tín dụng chưa hết hạn, không liên quan đến việc hủy lịch khám bác sĩ).",
+          "C": "Trả lời nhận xét chung chung về địa điểm (\"That's a nice place\"), không giải thích lý do cho câu hỏi \"Why\"."
         }
       }
     },
     {
       "id": "ex_14",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "Of all the commercial redevelopment blueprints submitted to the metropolitan zoning authority, the sustainable high-rise proposal submitted by Vertex Architecture was by far the <u>_______</u> (innovative).",
-      "options": [],
-      "correctAnswer": "most innovative",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part2_test2.mp3",
+      "transcript": "How long has your house been listed for sale?\n(A) At Ingrid's house.\n(B) I'm not sure I have time.\n(C) Just over six weeks.",
       "explanation": {
-        "translation": "Trong số tất cả các bản thiết kế tái phát triển thương mại được đệ trình lên cơ quan quy hoạch đô thị, đề xuất tòa nhà cao tầng bền vững do Vertex Architecture đệ trình vượt trội hơn hẳn là đề xuất mang tính đổi mới sáng tạo nhất.",
-        "keySignal": "Cụm từ chỉ phạm vi so sánh tổng thể <mark>Of all the commercial redevelopment blueprints...</mark>, kết hợp với cụm trạng từ nhấn mạnh cực hạn <mark>by far the</mark>; từ trong ngoặc là tính từ dài <mark>innovative</mark>.",
-        "rule": "So sánh nhất với tính từ dài: S + V + [Modifier: by far] + THE + MOST + adjective + of all...",
-        "whyCorrect": "Ngữ cảnh so sánh một đối tượng duy nhất với toàn bộ tập hợp ('Of all...') đòi hỏi cấp độ so sánh nhất. Trạng từ 'by far' chuyên đi kèm để nhấn mạnh so sánh nhất. 'Innovative' là tính từ 4 âm tiết, dạng so sánh nhất là <span style=\"color: #22c55e; font-weight: bold;\">'most innovative'</span>. Do câu đã có sẵn mạo từ 'the', cụm từ cần điền là <span style=\"color: #22c55e; font-weight: bold;\">'most innovative'</span>.",
+        "translation": "Ngôi nhà của bạn đã được đăng bán bao lâu rồi?\n(A) Tại nhà của Ingrid.\n(B) Tôi không chắc mình có thời gian.\n(C) Chỉ hơn sáu tuần một chút.",
+        "keySignal": "How long...? (câu hỏi khoảng thời gian)",
+        "rule": "Câu hỏi \"How long...?\" đòi hỏi đáp án chỉ khoảng thời gian (như \"for + khoảng thời gian\", \"just over six weeks\"). Tránh bẫy lặp từ (\"house\") và bẫy liên tưởng từ \"time\".",
+        "whyCorrect": "\"Just over six weeks\" nêu chính xác khoảng thời gian ngôi nhà đã được rao bán, khớp với câu hỏi \"How long\".",
         "distractorBreakdown": {
-          "more innovative": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấp độ so sánh: Ngữ cảnh 'Of all...' (trong số tất cả) bắt buộc dùng so sánh nhất, không dùng so sánh hơn 'more innovative'.",
-          "innovativest": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> hình thái: Tính từ dài 4 âm tiết không bao giờ thêm đuôi '-est'.",
-          "the most innovative": "Thừa mạo từ: Câu gốc đã có sẵn mạo từ 'the' ngay trước khoảng trống ('by far the ________'), điền thêm 'the' sẽ gây lỗi lặp từ."
+          "A": "Bẫy lặp từ \"house\" và trả lời địa điểm (\"At Ingrid's house\") cho câu hỏi khoảng thời gian \"How long\".",
+          "B": "Bẫy liên tưởng từ \"time\" với câu hỏi thời gian \"How long\", nhưng nội dung không liên quan đến thời gian ngôi nhà được rao bán."
         }
       }
     },
     {
       "id": "ex_15",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "Due to persistent global semiconductor shortages and acute transportation bottlenecks, the procurement costs of specialized manufacturing equipment are climbing <u>_______</u> (high) and higher with each passing fiscal quarter.",
-      "options": [],
-      "correctAnswer": "higher",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part2_test3.mp3",
+      "transcript": "Who was hired to be the manager's new assistant?\n(A) Jacob got the job.\n(B) OK, I'll give them a quick tour.\n(C) At this afternoon's staff meeting.",
       "explanation": {
-        "translation": "Do tình trạng thiếu hụt chất bán dẫn toàn cầu kéo dài và sự tắc nghẽn vận tải nghiêm trọng, chi phí thu mua thiết bị sản xuất chuyên dụng đang tăng ngày càng cao sau mỗi quý tài chính trôi qua.",
-        "keySignal": "Cấu trúc lũy tiến song hành nối bằng liên từ đẳng lập <mark>and</mark>: <mark>________ (high) and higher</mark>.",
-        "rule": "Cấu trúc So sánh lũy tiến (Càng ngày càng...): comparative + AND + comparative. Đối với tính từ ngắn: adj-er and adj-er.",
-        "whyCorrect": "Cấu trúc diễn tả sự biến đổi liên tục tăng dần theo thời gian với tính từ ngắn 'high' là 'higher and higher'. Phía sau liên từ 'and' đã có sẵn dạng so sánh hơn <span style=\"color: #22c55e; font-weight: bold;\">'higher'</span>, do đó vị trí trước 'and' bắt buộc phải là <span style=\"color: #22c55e; font-weight: bold;\">'higher'</span> để tạo sự cân đối song hành tuyệt đối.",
+        "translation": "Ai đã được thuê làm trợ lý mới của người quản lý vậy?\n(A) Jacob đã nhận được công việc đó.\n(B) Được thôi, tôi sẽ dẫn họ đi tham quan một vòng nhanh.\n(C) Tại cuộc họp nhân viên chiều nay.",
+        "keySignal": "Who (Câu hỏi tìm người) + was hired (bị động quá khứ đơn)",
+        "rule": "Câu hỏi \"Who\" đòi hỏi đáp án chỉ tên người, chức danh hoặc bộ phận. Chú ý loại các phương án trả lời về thời gian/địa điểm (At...) hoặc hành động đồng ý/chỉ dẫn lệch chủ ngữ.",
+        "whyCorrect": "Câu hỏi dùng từ để hỏi \"Who\" (Ai được thuê). Đáp án (A) đưa ra tên người cụ thể (\"Jacob\") và dùng cách diễn đạt đồng nghĩa \"got the job\" (nhận được việc) thay cho \"was hired\" (được thuê).",
         "distractorBreakdown": {
-          "high": "Vi phạm tính song hành (Parallelism): Không thể kết hợp dạng nguyên mẫu 'high' với dạng so sánh hơn 'higher' qua liên từ 'and' ('high and higher' là sai cấu trúc).",
-          "more high": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> hình thái: 'High' là tính từ ngắn 1 âm tiết, dạng so sánh hơn là 'higher', không dùng 'more high'.",
-          "highest": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấp độ: So sánh lũy tiến chỉ sử dụng hình thái so sánh hơn (comparative), không dùng so sánh nhất 'highest'."
+          "B": "Bẫy liên tưởng ngữ cảnh: \"give them a quick tour\" (dẫn họ đi tham quan nhanh) liên quan đến nhân viên mới, nhưng không trả lời cho câu hỏi \"Ai (Who) được thuê?\". Ngoài ra đại từ \"them\" (số nhiều) cũng không khớp với \"assistant\" (số ít).",
+          "C": "Bẫy sai từ để hỏi (When/Where thay cho Who): \"At this afternoon's staff meeting\" trả lời cho thời gian/địa điểm (\"Khi nào/Ở đâu\") chứ không chỉ tên người."
+        }
+      }
+    },
+    {
+      "id": "ex_16",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part2_test3.mp3",
+      "transcript": "When is the final budget due?\n(A) Tomorrow at five o'clock.\n(B) For the advertising department.\n(C) Mr. Tong's office.",
+      "explanation": {
+        "translation": "Khi nào thì bản ngân sách cuối cùng đến hạn nộp?\n(A) Ngày mai lúc 5 giờ.\n(B) Dành cho bộ phận quảng cáo.\n(C) Văn phòng của ông Tong.",
+        "keySignal": "When (Câu hỏi thời gian) + due (đến hạn)",
+        "rule": "Câu hỏi \"When\" yêu cầu đáp án chỉ mốc thời gian hoặc khoảng thời gian. Loại ngay các phương án chỉ địa điểm (office) hoặc đối tượng/mục đích (For the ... department).",
+        "whyCorrect": "Câu hỏi hỏi thời điểm đến hạn (\"When ... due?\"), nên đáp án (A) \"Tomorrow at five o'clock\" (Ngày mai lúc 5 giờ) cung cấp chính xác mốc thời gian cần thiết.",
+        "distractorBreakdown": {
+          "B": "Bẫy trả lời cho \"For whom / Which department\" (cho bộ phận nào) thay vì \"When\", dùng từ \"advertising department\" liên tưởng đến ngân sách (budget).",
+          "C": "Bẫy trả lời cho \"Where / Whose\" (ở văn phòng ông Tong) thay vì câu hỏi thời gian \"When\"."
+        }
+      }
+    },
+    {
+      "id": "ex_17",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part2_test3.mp3",
+      "transcript": "The store has another location in Brentwood, doesn't it?\n(A) It's on the top shelf.\n(B) A twenty percent discount.\n(C) Yes, there's one in the historic district.",
+      "explanation": {
+        "translation": "Cửa hàng có một chi nhánh khác ở Brentwood phải không?\n(A) Nó ở trên kệ trên cùng.\n(B) Giảm giá hai mươi phần trăm.\n(C) Đúng vậy, có một cái ở khu phố cổ.",
+        "keySignal": "Tag question (Câu hỏi đuôi): The store has ..., doesn't it?",
+        "rule": "Với câu hỏi đuôi (Tag question), người trả lời thường bắt đầu bằng Yes/No kèm thông tin xác nhận hoặc đính chính, đồng thời chú ý đại từ thay thế (\"one\" thay cho \"another location\"). Cảnh giác bẫy liên tưởng chủ đề mua sắm/cửa hàng.",
+        "whyCorrect": "Câu hỏi đuôi xác nhận xem cửa hàng có địa điểm/chi nhánh khác không. Đáp án (C) trả lời \"Yes\" và dùng đại từ \"one\" để thay thế cho \"another location\", nêu rõ vị trí là ở khu phố cổ (\"in the historic district\").",
+        "distractorBreakdown": {
+          "A": "Bẫy liên tưởng từ \"store\" / \"location\" -> vị trí trên kệ (\"top shelf\"), nhưng đại từ \"It's\" không phù hợp với câu hỏi xác nhận về chi nhánh khác của cửa hàng.",
+          "B": "Bẫy liên tưởng từ \"store\" (cửa hàng) -> giảm giá (\"20% discount\"), không trả lời cho câu hỏi về địa điểm chi nhánh khác."
+        }
+      }
+    },
+    {
+      "id": "ex_18",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part2_test3.mp3",
+      "transcript": "Would you care to join us for dinner?\n(A) She was late for work.\n(B) Please be careful.\n(C) Sorry, I have other plans.",
+      "explanation": {
+        "translation": "Bạn có muốn đi ăn tối cùng chúng tôi không?\n(A) Cô ấy đã đi làm muộn.\n(B) Làm ơn hãy cẩn thận.\n(C) Xin lỗi, tôi có kế hoạch khác rồi.",
+        "keySignal": "Would you care to ...? (Câu mời / đề nghị)",
+        "rule": "Cấu trúc \"Would you care to + V?\" là lời mời lịch sự. Đáp án đúng thường là nhận lời hoặc từ chối khéo kèm lý do (\"Sorry, I have other plans\"). Cảnh giác bẫy lặp gốc từ / đồng âm gần giống (\"care to\" -> \"careful\").",
+        "whyCorrect": "Câu hỏi là lời mời đi ăn tối. Đáp án (C) là cách từ chối lịch sự rất phổ biến trong Part 2 bằng việc xin lỗi và đưa ra lý do (\"Sorry, I have other plans\").",
+        "distractorBreakdown": {
+          "A": "Bẫy sai chủ ngữ và thì: câu hỏi dùng \"you\" (hiện tại/lời mời) nhưng đáp án dùng \"She\" và thì quá khứ (\"was late for work\").",
+          "B": "Bẫy phát âm gần giống / lặp từ gốc \"care\": \"care to\" (muốn/nhã ý) trong câu hỏi bị đánh bẫy bằng từ cùng gốc \"careful\" (cẩn thận) ở đáp án (B)."
+        }
+      }
+    },
+    {
+      "id": "ex_19",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "B",
+      "audioUrl": "toeic/foundation/audio/part2_test3.mp3",
+      "transcript": "Did Lisa pick up the invitations from the printer's?\n(A) On letterhead stationery, please.\n(B) No, she hasn't gotten to it yet.\n(C) The annual fund-raising banquet.",
+      "explanation": {
+        "translation": "Lisa đã đi lấy thiệp mời ở tiệm in chưa?\n(A) Vui lòng in trên giấy tiêu đề thư nhé.\n(B) Chưa, cô ấy vẫn chưa kịp làm việc đó.\n(C) Tiệc gây quỹ thường niên.",
+        "keySignal": "Did Lisa ...? (Câu hỏi Yes/No thì quá khứ đơn)",
+        "rule": "Câu hỏi Yes/No với trợ động từ \"Did + S + V?\" thường được trả lời bằng Yes/No kèm giải thích trạng thái hoàn thành (\"hasn't gotten to it yet\"). Tránh các cụm danh từ liên tưởng đến từ khóa trong câu hỏi.",
+        "whyCorrect": "Câu hỏi Yes/No hỏi về việc Lisa đã đi lấy thiệp mời chưa. Đáp án (B) trả lời \"No\" và dùng đúng đại từ \"she\" (thay cho Lisa) với lời giải thích hợp lý \"she hasn't gotten to it yet\" (cô ấy vẫn chưa làm việc đó).",
+        "distractorBreakdown": {
+          "A": "Bẫy liên tưởng từ \"printer's\" (tiệm in) -> giấy tiêu đề (\"letterhead stationery\"), không trả lời câu hỏi Yes/No xem Lisa đã đi lấy thiệp mời chưa.",
+          "C": "Bẫy liên tưởng từ \"invitations\" (thiệp mời) -> buổi tiệc gây quỹ (\"fund-raising banquet\"), trả lời lệch sang nội dung sự kiện thay vì câu hỏi Yes/No."
+        }
+      }
+    },
+    {
+      "id": "ex_20",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part2_test3.mp3",
+      "transcript": "Which dance performance did you like the best?\n(A) They were all so good.\n(B) Our seats are near the stage.\n(C) It should be very entertaining.",
+      "explanation": {
+        "translation": "Bạn thích tiết mục múa nào nhất?\n(A) Tất cả đều rất hay.\n(B) Chỗ ngồi của chúng ta ở gần sân khấu.\n(C) Nó hẳn sẽ rất thú vị đấy.",
+        "keySignal": "Which ... did you like the best? (Câu hỏi lựa chọn ở quá khứ đơn)",
+        "rule": "Với câu hỏi \"Which ... did you like the best?\", đáp án đúng có thể không chọn một cái cụ thể mà đánh giá chung tất cả đều hay (\"They were all so good\") — dạng trả lời gián tiếp kinh điển của Part 2. Luôn kiểm tra sự tương thích về thì (quá khứ vs tương lai).",
+        "whyCorrect": "Câu hỏi hỏi người nghe thích tiết mục biểu diễn nào nhất (ở quá khứ). Thay vì chọn một tiết mục cụ thể, người trả lời ở đáp án (A) khéo léo khen cả loạt tiết mục đều hay (\"They were all so good\") và khớp thì quá khứ (\"were\").",
+        "distractorBreakdown": {
+          "B": "Bẫy liên tưởng từ \"dance performance\" (buổi biểu diễn múa) -> chỗ ngồi gần sân khấu (\"seats\", \"stage\"), nhưng không trả lời câu hỏi thích tiết mục nào nhất.",
+          "C": "Bẫy sai thì: câu hỏi dùng quá khứ đơn (\"did you like\" - đã xem xong rồi), nhưng đáp án (C) lại dùng \"should be\" (dự đoán ở hiện tại/tương lai cho sự kiện chưa diễn ra)."
+        }
+      }
+    },
+    {
+      "id": "ex_21",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part2_test3.mp3",
+      "transcript": "You're going to Melbourne soon, aren't you?\n(A) Yes, I leave at 3:00 P.M.\n(B) Because it's too expensive.\n(C) No, they weren't.",
+      "explanation": {
+        "translation": "Bạn sắp đi Melbourne rồi phải không?\n(A) Đúng vậy, tôi khởi hành lúc 3 giờ chiều.\n(B) Bởi vì nó quá đắt đỏ.\n(C) Không, họ đã không như vậy.",
+        "keySignal": "Tag question (Câu hỏi đuôi): You're going to ..., aren't you?",
+        "rule": "Với câu hỏi đuôi bắt đầu bằng \"You're going to ...?\", đáp án đúng cần dùng ngôi \"I\" (hoặc \"we\") và giữ đúng thì hiện tại/tương lai. Loại ngay các đáp án bắt đầu bằng \"Because\" (cho Why) hoặc sai đại từ/sai thì (\"they weren't\").",
+        "whyCorrect": "Câu hỏi đuôi xác nhận kế hoạch sắp đi Melbourne của người nghe (\"You're going to...\"). Đáp án (A) xác nhận \"Yes\" và bổ sung giờ khởi hành cụ thể (\"I leave at 3:00 P.M.\"), khớp hoàn toàn về ngôi và ngữ nghĩa.",
+        "distractorBreakdown": {
+          "B": "Bẫy sai từ để hỏi: bắt đầu bằng \"Because\" (trả lời cho câu hỏi \"Why\"), không phù hợp với câu hỏi đuôi xác nhận về chuyến đi.",
+          "C": "Bẫy sai đại từ và trợ động từ: câu hỏi dùng \"You're ... aren't you?\" (ngôi thứ hai, thì hiện tại tiếp diễn chỉ tương lai), nhưng đáp án (C) lại dùng \"they weren't\" (ngôi thứ ba số nhiều, quá khứ)."
+        }
+      }
+    },
+    {
+      "id": "ex_22",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "B",
+      "audioUrl": "toeic/foundation/audio/part2_test4.mp3",
+      "transcript": "When can we expect the shipment?\n(A) A large number of tables and chairs.\n(B) Not until next Tuesday afternoon.\n(C) At the post office on Main Street.",
+      "explanation": {
+        "translation": "Khi nào chúng ta có thể nhận được lô hàng?\n(A) Một số lượng lớn bàn và ghế.\n(B) Phải đến chiều thứ Ba tuần tới.\n(C) Tại bưu điện trên đường Main.",
+        "keySignal": "When (câu hỏi thời gian)",
+        "rule": "Câu hỏi When cần mốc thời gian; cảnh giác bẫy liên tưởng ngữ nghĩa (shipment -> tables and chairs / post office) trả lời cho What hoặc Where.",
+        "whyCorrect": "\"Not until next Tuesday afternoon\" cung cấp trực tiếp mốc thời gian cho câu hỏi \"When\".",
+        "distractorBreakdown": {
+          "A": "Trả lời cho câu hỏi What (số lượng/mặt hàng) với danh từ liên quan đến vận chuyển (tables and chairs), không trả lời thời gian When.",
+          "C": "Trả lời địa điểm (Where) và bẫy liên tưởng ngữ nghĩa với shipment (post office)."
+        }
+      }
+    },
+    {
+      "id": "ex_23",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part2_test4.mp3",
+      "transcript": "Can you handle this client's complaint?\n(A) Yes, of course.\n(B) The accounts manager.\n(C) No, I didn't.",
+      "explanation": {
+        "translation": "Bạn có thể xử lý khiếu nại của khách hàng này không?\n(A) Vâng, tất nhiên rồi.\n(B) Quản lý tài khoản.\n(C) Không, tôi đã không làm vậy.",
+        "keySignal": "Can you... (câu hỏi Yes/No về khả năng/đề nghị)",
+        "rule": "Câu hỏi Yes/No dùng trợ động từ Can có thể trả lời trực tiếp bằng Yes/No; loại phương án sai thì/trợ động từ (didn't) hoặc trả lời cho câu hỏi Wh-.",
+        "whyCorrect": "\"Yes, of course\" đáp lại đồng ý trực tiếp và phù hợp với câu hỏi đề nghị \"Can you...\".",
+        "distractorBreakdown": {
+          "B": "Trả lời cho câu hỏi Who (chỉ người) thay vì câu hỏi Yes/No.",
+          "C": "Sai trợ động từ và thì (didn't ở quá khứ đơn không khớp với Can you)."
+        }
+      }
+    },
+    {
+      "id": "ex_24",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part2_test4.mp3",
+      "transcript": "How much will it cost to fix this computer?\n(A) It'll be ready next week.\n(B) Replace the hard drive.\n(C) Is it still under warranty?",
+      "explanation": {
+        "translation": "Sửa chiếc máy tính này sẽ tốn bao nhiêu tiền?\n(A) Nó sẽ xong vào tuần tới.\n(B) Thay ổ cứng.\n(C) Nó vẫn còn hạn bảo hành chứ?",
+        "keySignal": "How much will it cost (câu hỏi giá cả/chi phí)",
+        "rule": "Đáp án đúng Part 2 thường là câu trả lời gián tiếp dưới dạng một câu hỏi lại có liên quan trực tiếp đến vấn đề được hỏi (chi phí sửa chữa phụ thuộc vào bảo hành).",
+        "whyCorrect": "Hỏi lại xem máy còn bảo hành hay không là cách phản hồi gián tiếp hợp lý vì tình trạng bảo hành quyết định chi phí sửa chữa.",
+        "distractorBreakdown": {
+          "A": "Trả lời mốc thời gian (When) thay vì chi phí (How much).",
+          "B": "Nêu thao tác/giải pháp sửa chữa (thay ổ cứng) thay vì trả lời về chi phí."
+        }
+      }
+    },
+    {
+      "id": "ex_25",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part2_test4.mp3",
+      "transcript": "Won't Ellen be organizing the conference this year?\n(A) A well-organized event.\n(B) We've decided what to bring.\n(C) No, she's taking a year off.",
+      "explanation": {
+        "translation": "Năm nay Ellen sẽ không tổ chức hội nghị à?\n(A) Một sự kiện được tổ chức tốt.\n(B) Chúng tôi đã quyết định sẽ mang theo gì.\n(C) Không, cô ấy đang nghỉ phép một năm.",
+        "keySignal": "Won't Ellen be... (câu hỏi phủ định Yes/No, chủ ngữ số ít Ellen)",
+        "rule": "Cảnh giác bẫy lặp từ/cùng họ từ (organizing / well-organized) và kiểm tra sự hòa hợp chủ ngữ (Ellen -> she).",
+        "whyCorrect": "Khớp chủ ngữ (she = Ellen) và giải thích trực tiếp lý do cô ấy không tổ chức hội nghị năm nay (nghỉ phép một năm).",
+        "distractorBreakdown": {
+          "A": "Bẫy lặp từ/từ cùng gốc (organizing - well-organized) và chỉ là cụm danh từ.",
+          "B": "Sai chủ ngữ (We không khớp với Ellen) và sai nội dung (quyết định mang gì)."
+        }
+      }
+    },
+    {
+      "id": "ex_26",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part2_test4.mp3",
+      "transcript": "Where are the half-price shoes?\n(A) A missing price tag.\n(B) Sure, we'll buy those.\n(C) That sale ended yesterday.",
+      "explanation": {
+        "translation": "Giày giảm giá một nửa ở đâu vậy?\n(A) Một nhãn giá bị thiếu.\n(B) Chắc chắn rồi, chúng tôi sẽ mua những đôi đó.\n(C) Đợt giảm giá đó đã kết thúc hôm qua rồi.",
+        "keySignal": "Where (câu hỏi vị trí/địa điểm) + half-price shoes",
+        "rule": "Tránh bẫy lặp từ (price) và đáp án Yes/No (Sure) cho câu hỏi Wh-. Đáp án đúng thường giải thích gián tiếp lý do không có thứ đang tìm.",
+        "whyCorrect": "Trả lời gián tiếp rất tự nhiên: thông báo đợt giảm giá đã kết thúc hôm qua nên không còn giày giảm nửa giá nữa.",
+        "distractorBreakdown": {
+          "A": "Bẫy lặp từ (price - price) và không trả lời câu hỏi địa điểm Where.",
+          "B": "Trả lời kiểu câu hỏi Yes/No (Sure) cho câu hỏi Wh- (Where)."
+        }
+      }
+    },
+    {
+      "id": "ex_27",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part2_test4.mp3",
+      "transcript": "Does the apartment building have a parking area?\n(A) There's a public garage close by.\n(B) Many trees and flowers are in bloom now.\n(C) A two-bedroom apartment.",
+      "explanation": {
+        "translation": "Tòa chung cư có khu vực đỗ xe không?\n(A) Có một nhà để xe công cộng ở gần đây.\n(B) Nhiều cây và hoa hiện đang nở rộ.\n(C) Một căn hộ hai phòng ngủ.",
+        "keySignal": "Does the apartment building have... (câu hỏi Yes/No)",
+        "rule": "Câu hỏi Yes/No thường trả lời gián tiếp không cần Yes/No; cảnh giác bẫy lặp từ (apartment) và bẫy liên tưởng gần âm (parking -> park/trees and flowers).",
+        "whyCorrect": "Cung cấp thông tin thay thế trực tiếp liên quan đến chỗ đỗ xe (\"Có một nhà để xe công cộng ở gần đây\") dù không dùng Yes/No.",
+        "distractorBreakdown": {
+          "B": "Bẫy liên tưởng/gần âm từ parking -> park (công viên có cây và hoa).",
+          "C": "Bẫy lặp từ (apartment - apartment), trả lời về loại căn hộ thay vì khu vực đỗ xe."
+        }
+      }
+    },
+    {
+      "id": "ex_28",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "B",
+      "audioUrl": "toeic/foundation/audio/part2_test4.mp3",
+      "transcript": "When were these forms authorized?\n(A) He's written several books.\n(B) Our supervisor will know.\n(C) Another batch next Tuesday.",
+      "explanation": {
+        "translation": "Những mẫu đơn này đã được phê duyệt khi nào vậy?\n(A) Anh ấy đã viết vài cuốn sách.\n(B) Người giám sát của chúng ta sẽ biết đấy.\n(C) Một đợt khác vào thứ Ba tới.",
+        "keySignal": "When were ... authorized? (câu hỏi thời gian ở thì quá khứ đơn)",
+        "rule": "Kiểm tra thì của câu hỏi (were ở quá khứ không thể đi với next Tuesday ở tương lai). Câu trả lời \"I don't know / X will know\" thường là đáp án đúng cho mọi câu hỏi Wh-.",
+        "whyCorrect": "Đây là dạng câu trả lời né / chuyển sang người biết thông tin (\"Người giám sát của chúng ta sẽ biết\"), rất phổ biến và luôn hợp lệ trong Part 2.",
+        "distractorBreakdown": {
+          "A": "Sai chủ ngữ (He's không liên quan đến these forms) và lạc đề hoàn toàn.",
+          "C": "Bẫy sai thì: trả lời thời gian tương lai (next Tuesday) cho câu hỏi thì quá khứ (were ... authorized?)."
         }
       }
     }

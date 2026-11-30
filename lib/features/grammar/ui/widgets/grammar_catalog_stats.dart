@@ -19,10 +19,11 @@ class GrammarCatalogStats extends StatelessWidget {
     super.key,
     required this.isCompact,
     required this.totalCompleted,
-    this.totalExercises = GrammarConstants.totalExercises,
+    int? totalExercises,
     required this.totalDues,
     required this.totalGhosts,
-  });
+  }) : totalExercises =
+           totalExercises ?? GrammarConstants.defaultTotalExercisesFallback;
 
   @override
   Widget build(BuildContext context) {
@@ -31,7 +32,7 @@ class GrammarCatalogStats extends StatelessWidget {
     final colors = context.colors;
     final denominator = totalExercises > 0
         ? totalExercises
-        : GrammarConstants.totalExercises;
+        : GrammarConstants.defaultTotalExercisesFallback;
     final progressRatio = (totalCompleted / denominator).clamp(0.0, 1.0);
     final percentText = '${(progressRatio * 100).round()}%';
     final hasIssues = totalGhosts > 0 || totalDues > 0;
@@ -121,7 +122,10 @@ class GrammarCatalogStats extends StatelessWidget {
     AppLocalizations l10n, {
     required bool hasIssues,
   }) {
-    final canReviewGhosts = totalGhosts > 0;
+    final canReview = totalGhosts > 0 || totalDues > 0;
+    final targetMode = totalGhosts > 0
+        ? GrammarPracticeMode.ghost
+        : GrammarPracticeMode.due;
     final bgColor = hasIssues ? colors.ratingAgainSoft : colors.surfaceSubtle;
     final accentColor = hasIssues
         ? colors.ratingAgainInk
@@ -155,7 +159,7 @@ class GrammarCatalogStats extends StatelessWidget {
               ),
             ),
           ),
-          if (canReviewGhosts) ...[
+          if (canReview) ...[
             AppGaps.h8,
             Row(
               mainAxisSize: MainAxisSize.min,
@@ -179,7 +183,7 @@ class GrammarCatalogStats extends StatelessWidget {
       ),
     );
 
-    if (!canReviewGhosts) return content;
+    if (!canReview) return content;
 
     return MouseRegion(
       cursor: SystemMouseCursors.click,
@@ -187,8 +191,8 @@ class GrammarCatalogStats extends StatelessWidget {
         behavior: HitTestBehavior.opaque,
         onTap: () => context.push(
           AppRoutes.grammarPractice(
-            'ghost_review',
-            mode: GrammarPracticeMode.ghost.value,
+            GrammarConstants.globalReviewUnitId,
+            mode: targetMode.value,
           ),
         ),
         child: content,

@@ -1282,6 +1282,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get grammarSectionDistractors => 'Exam Distractor Breakdown';
 
   @override
+  String get grammarSectionTranscript => 'Audio Transcript';
+
+  @override
   String get grammarNextQuestion => 'Next Question';
 
   @override
@@ -1323,6 +1326,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get grammarTypeCloze => 'FILL IN THE BLANK';
+
+  @override
+  String get grammarTypeListening => 'LISTENING';
 
   @override
   String get grammarLevelFoundation => 'Foundation';
@@ -2524,4 +2530,60 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get examHidePassage => 'Hide passage';
+
+  @override
+  String wrongDrillStartCta(int count) {
+    return 'Review $count unmastered';
+  }
+
+  @override
+  String wrongRepeatCount(int count) {
+    return 'Wrong ${count}x';
+  }
+
+  @override
+  String get wrongMoveToReviewingAction => 'Move to Reviewing';
+
+  @override
+  String get wrongAllFilterLabel => 'All';
+
+  @override
+  String get wrongSidebarCategoryTitle => 'Categories';
+
+  @override
+  String wrongSidebarPendingCount(int pending, int total) {
+    return '$pending / $total to review';
+  }
+
+  @override
+  String get wrongSidebarTopExamLabel => 'Most mistakes';
+
+  @override
+  String get wrongSidebarLastReviewLabel => 'Last reviewed';
+
+  @override
+  String get wrongSidebarAllQuestionsLabel => 'All questions';
+
+  @override
+  String wrongQuestionNumberSuffix(String examTitle, int number) {
+    return '$examTitle · Q$number';
+  }
+
+  @override
+  String get grammarCheatsheetButton => 'Cheatsheet';
+
+  @override
+  String get grammarCheatsheetTitle => 'TOEIC Grammar Cheatsheet';
+
+  @override
+  String get grammarCheatsheetTabTables => 'Reference Tables';
+
+  @override
+  String get grammarCheatsheetTabFormulas => 'Formulas & Traps';
+
+  @override
+  String get grammarCheatsheetSearchHint => 'Filter verbs, pairs, formulas...';
+
+  @override
+  String get grammarCheatsheetNoMatches => 'No matching entries found.';
 }

@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart' as m;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../exam/ui/widgets/exam_media_widgets.dart';
 import '../../models/grammar_models.dart';
 
 import 'package:flanki/core/widgets/animations/shake_animation.dart';
@@ -30,24 +31,32 @@ class ChoiceQuestionWidget extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        // Prompt container
-        Card(
-          child: Padding(
-            padding: AppEdgeInsets.h16v12,
-            child: RichCardContent(
-              content: exercise.prompt,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              textAlign: TextAlign.start,
-              textStyle: TextStyle(
-                fontSize: AppTypography.medium,
-                fontWeight: FontWeight.w600,
-                height: 1.45,
-                color: theme.colorScheme.foreground,
+        if (exercise.imageUrl != null &&
+            exercise.imageUrl!.trim().isNotEmpty) ...[
+          ExamMediaImage(imageUrl: exercise.imageUrl!, maxHeight: 240),
+          AppGaps.v12,
+        ],
+
+        // Prompt container (optional if Listening Part 1/2 hides transcript pre-submit)
+        if (exercise.prompt.trim().isNotEmpty) ...[
+          Card(
+            child: Padding(
+              padding: AppEdgeInsets.h16v12,
+              child: RichCardContent(
+                content: exercise.prompt,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                textAlign: TextAlign.start,
+                textStyle: TextStyle(
+                  fontSize: AppTypography.medium,
+                  fontWeight: FontWeight.w600,
+                  height: 1.45,
+                  color: theme.colorScheme.foreground,
+                ),
               ),
             ),
           ),
-        ),
-        AppGaps.v12,
+          AppGaps.v12,
+        ],
 
         // 4 Options
         ...List.generate(options.length, (index) {

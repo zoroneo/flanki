@@ -12,12 +12,14 @@ class GrammarUnitCard extends StatelessWidget {
   final GrammarUnit unit;
   final UnitProgressSummary summary;
   final bool isMobile;
+  final bool isBookmarked;
 
   const GrammarUnitCard({
     super.key,
     required this.unit,
     required this.summary,
     this.isMobile = false,
+    this.isBookmarked = false,
   });
 
   String _formatUnitPrefix(String unitId) {
@@ -96,8 +98,10 @@ class GrammarUnitCard extends StatelessWidget {
           Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              _buildMasteryBar(context, theme, colors),
-              AppGaps.v12,
+              if (!unit.isReferenceOnly) ...[
+                _buildMasteryBar(context, theme, colors),
+                AppGaps.v12,
+              ],
               _buildActionButtons(context, l10n),
             ],
           ),
@@ -134,6 +138,14 @@ class GrammarUnitCard extends StatelessWidget {
         padding: AppEdgeInsets.h8v4,
         borderRadius: AppRadius.borderMd,
       );
+    } else if (unit.kind == GrammarUnitKind.listening) {
+      statusPill = FlankiStatusPill(
+        label: l10n.grammarTypeListening,
+        tone: FlankiPillTone.info,
+        icon: LucideIcons.headphones,
+        padding: AppEdgeInsets.h8v4,
+        borderRadius: AppRadius.borderMd,
+      );
     } else {
       statusPill = null;
     }
@@ -152,6 +164,14 @@ class GrammarUnitCard extends StatelessWidget {
           ),
         ),
         if (statusPill != null) ...[AppGaps.h8, statusPill],
+        if (isBookmarked) ...[
+          AppGaps.h6,
+          Icon(
+            LucideIcons.bookmarkCheck,
+            size: AppIconSize.xsPlus,
+            color: theme.colorScheme.primary,
+          ),
+        ],
       ],
     );
   }
@@ -227,6 +247,10 @@ class GrammarUnitCard extends StatelessWidget {
         ],
       ),
     );
+
+    if (unit.isReferenceOnly) {
+      return theoryButton;
+    }
 
     return Row(
       children: [

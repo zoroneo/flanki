@@ -1,377 +1,1235 @@
 {
-  "unitId": "unit-05-future-forms",
-  "title": "Unit 05: Future Forms (Will vs. Be Going To vs. Present Continuous for Future vs. Timetable)",
-  "category": "tenses",
+  "unitId": "unit-05-quantifiers-and-determiners",
+  "title": "Unit 05: Lượng từ & Từ hạn định (Quantifiers & Determiners)",
+  "category": "determiners",
   "level": 1,
-  "coreConcept": "Tư duy cốt lõi của người bản xứ khi lựa chọn giữa 4 hình thái diễn đạt tương lai (Will vs. Be going to vs. Present Continuous vs. Present Simple) không nằm ở việc dịch từ 'sẽ' sang tiếng Việt, mà nằm ở NGUỒN GỐC CỦA QUYẾT ĐỊNH (Decision Origin), MỨC ĐỘ CHUẨN BỊ (Level of Preparation) và BẢN CHẤT CĂN CỨ (Nature of Evidence):<br/><br/>1. <b>'Will + V_bare' - The Spontaneous & Subjective Mindset</b> (<b>Quyết định bộc phát & Phán đoán chủ quan</b>):<br/>- Quyết định tức thì (<i>Spontaneous decision</i>): Ý định nảy ra ngay tại thời điểm nói, hoàn toàn chưa có dự tính từ trước (Ví dụ: 'The phone is ringing. I'll answer it.').<br/>- Lời hứa (<i>Promises</i>), lời đề nghị (<i>Offers</i>), lời đe dọa (<i>Threats</i>), lời yêu cầu (<i>Requests</i>): 'I will send you the quotation by 5 PM.'<br/>- Phán đoán dựa trên cảm tính cá nhân (<i>Speculation / Personal opinion</i>): Dự đoán tương lai dựa trên niềm tin, linh cảm hoặc quan điểm chủ quan, <b>KHÔNG</b> CÓ BẰNG CHỨNG TRỰC QUAN tại hiện trường. Thường đi kèm các động từ/trạng từ nhận thức: think, believe, doubt, hope, suppose, probably, perhaps, definitely (Ví dụ: 'I think the tech stocks will rebound next quarter.').<br/><br/>2. <b>'Be going to + V_bare' - The Prior Plan & Tangible Evidence Mindset</b> (<b>Kế hoạch định sẵn & Bằng chứng thực tế trước mắt</b>):<br/>- Dự định nung nấu từ trước (<i>Prior intention / Plan</i>): Quyết định đã hình thành trong đầu trước khi nói, nhưng chưa sắp xếp thành lịch trình cụ thể hay đặt chỗ chính thức (Ví dụ: 'I am going to change my job this year.' &rarr; Đã có ý định, nhưng chưa nộp đơn hay phỏng vấn ở đâu).<br/>- Phán đoán dựa trên BẰNG CHỨNG TRỰC QUAN / VẬT LÝ NGAY TRƯỚC MẮT (<i>Present evidence</i>): Nhìn thấy, nghe thấy hoặc cảm nhận được dấu hiệu vật lý hiển nhiên cho thấy sự việc chắc chắn sắp diễn ra (Ví dụ: 'Look at those dark clouds! It is going to rain.' &rarr; Mây đen là bằng chứng trực quan hiển hiện, cấm dùng 'will rain').<br/><br/>3. <b>'Present Continuous</b> (<b>Be + V-ing)' mang nghĩa tương lai</b> &mdash; The Fixed Personal Arrangement Mindset (Lịch trình cá nhân đã chốt):<br/>- Sự sắp xếp cá nhân đã được cố định (<i>Personal arrangement</i>): Không chỉ là 'ý định trong đầu' (như be going to), mà ĐÃ CÓ HÀNH ĐỘNG THỰC TẾ ĐỂ HIỆN THỰC HÓA: đã mua vé máy bay, đã đặt bàn nhà hàng, đã chốt lịch hẹn với người thứ hai (<i>Mutual agreement / Preparation done</i>).<br/>- Bắt buộc có mốc thời gian cụ thể trong tương lai để tránh nhầm với hành động đang diễn ra ngay lúc nói.<br/>- <i>Ví dụ:</i> 'I am meeting the regional director tomorrow at 2 PM; we have reserved the private boardroom.' &rarr; Đã chốt hẹn với sếp và đã đặt phòng họp.<br/><br/>4. <b>'Present Simple</b> (<b>V / V-s/es)' mang nghĩa tương lai</b> &mdash; The Timetable & Official Schedule Mindset (Thời gian biểu khách quan):<br/>- Lịch trình, thời khóa biểu chính thức của hệ thống công cộng, cơ quan, hội nghị hoặc lịch thiên văn (<i>Timetables / Programs / Public schedules</i>): Giờ khởi hành của máy bay, tàu hỏa, xe buýt; giờ khai mạc hội nghị; lịch chiếu phim; ngày khai giảng.<br/>- Tính chất: Khách quan, cố định, vận hành theo quy chuẩn tổ chức, không phụ thuộc vào ý chí hay cảm xúc cá nhân của người nói.<br/>- <i>Ví dụ:</i> 'The direct flight to Tokyo departs at 6:30 AM tomorrow.' &rarr; Chuyến bay cất cánh theo lịch trình của hãng hàng không, dù hành khách có đến kịp hay không.<br/><br/>5. <b>Bảng kiểm tra trực diện</b> (<b>The Side-by-Side Reality Check</b>):<br/>- 'I will buy a new laptop.' &rarr; Vừa mới nảy ra ý nghĩ muốn mua laptop (vừa làm rơi máy tính cũ).<br/>- 'I am going to buy a new laptop.' &rarr; Đã lên kế hoạch tiết kiệm tiền để mua laptop từ tuần trước.<br/>- 'I am picking up my new laptop at the store this afternoon.' &rarr; Đã đặt cọc, cửa hàng đã gọi điện báo ra nhận máy.",
-  "formulas": {
-    "will": "<b>Khẳng định:</b> <code>S + will ('ll) + V_bare</code><br/><b>Phủ định:</b> <code>S + will not (won't) + V_bare</code><br/><b>Nghi vấn:</b> <code>Will + S + V_bare?</code>",
-    "beGoingTo": "<b>Khẳng định:</b> <code>S + am/is/are + going to + V_bare</code><br/><b>Phủ định:</b> <code>S + am/is/are + not + going to + V_bare</code><br/><b>Nghi vấn:</b> <code>Am/Is/Are + S + going to + V_bare?</code>",
-    "presentContinuousForFuture": "<b>Khẳng định:</b> <code>S + am/is/are + V-ing</code><br/><b>Phủ định:</b> <code>S + am/is/are + not + V-ing</code><br/><b>Nghi vấn:</b> <code>Am/Is/Are + S + V-ing (+ future time marker)</code>",
-    "presentSimpleForTimetable": "<b>Khẳng định:</b> <code>S + V(s/es)</code><br/><b>Phủ định:</b> <code>S + do/does + not + V_bare</code><br/><b>Nghi vấn:</b> <code>Do/Does + S + V_bare (+ official schedule/timetable)</code>"
+  "kind": "lesson",
+  "coreConcept": "<b>1. Phân loại Danh từ (Noun)</b><br/>• <b>Danh từ đếm được số ít (N_ÍT)</b>: có <code>a/an</code> đứng trước và <b>KHÔNG thêm <code>-s/-es</code></b> (ví dụ: <code>a pen</code>, <code>a ball</code>, <code>a dish</code>, <code>an article</code>). Không đứng trơ trọi một mình mà phải có từ hạn định đứng trước.<br/>• <b>Danh từ đếm được số nhiều (N_NHIỀU)</b>: thêm đuôi <code>-s/-es</code> (ví dụ: <code>pens</code>, <code>balls</code>, <code>dishes</code>, <code>articles</code>).<br/>• <b>Danh từ không đếm được (N_KĐĐ)</b>: <b>KHÔNG dùng <code>a/an</code> phía trước</b> và <b>KHÔNG thêm <code>-s/-es</code> phía sau</b> (ví dụ: <code>rain</code>, <code>water</code>, <code>sun</code>, <code>money</code>). Chia động từ ở dạng số ít khi làm chủ ngữ.<br/><br/><b>2. Lượng từ &amp; Từ hạn định theo loại Danh từ</b><br/>• <b>Đi với N_ÍT</b>: <code>a</code>, <code>an</code>, <code>one</code>, <code>each</code>, <code>every</code>, <code>another</code>, <code>any</code> (bất kì 1 cái), <code>either</code> (1 trong 2), <code>neither</code> (0 trong 2), <code>single</code>, <code>the</code>, <code>this</code>, <code>that</code>, tính từ sở hữu (<code>my, your...</code>).<br/>• <b>Đi với N_NHIỀU</b>: <code>many</code>, <code>a lot of</code>, <code>lots of</code>, <code>plenty of</code>, <code>a large/great number of</code>, <code>a few</code>, <code>few</code> (hầu như không), <code>fewer</code>, <code>several</code>, <code>some</code>, <code>any</code>, <code>most</code>, <code>all</code>, <code>other</code>, <code>both</code>, <code>enough</code>, <code>more</code>, <code>no</code>, <code>the</code>, <code>these</code>, <code>those</code>, tính từ sở hữu, số đếm (&gt;= 2).<br/>• <b>Đi với N_KĐĐ</b>: <code>much</code>, <code>a lot of</code>, <code>lots of</code>, <code>a little</code>, <code>little</code> (hầu như không), <code>less</code>, <code>an amount of</code>, <code>a great deal of</code>, <code>some</code>, <code>any</code>, <code>all</code>, <code>most</code>, <code>more</code>, <code>no</code>, <code>enough</code>, <code>the</code>, <code>this</code>, <code>that</code>, tính từ sở hữu.<br/><br/><b>3. Trường hợp đặc biệt (dùng cho nhiều loại danh từ)</b><br/>• <b>More</b> (nhiều hơn), <b>Most</b> (hầu hết), <b>None</b> (không): đi được với cả <code>N_KĐĐ</code> (chia <code>V_ÍT</code>) và <code>N_NHIỀU</code> (chia <code>V_NHIỀU</code>).<br/>• <b>Any</b>, <b>Half</b>: đi được với cả <code>N_ÍT</code>, <code>N_NHIỀU</code> và <code>N_KĐĐ</code> (động từ chia theo danh từ đứng sau).",
+  "contrastMatrix": {
+    "left": {
+      "example": "many candidates, a few pens, fewer items, a large number of articles",
+      "meaning": "Dùng với danh từ đếm được dạng số nhiều (có đuôi -s/-es), chia động từ số nhiều (V_NHIỀU).",
+      "nature": "Lượng từ đi với Danh từ đếm được số nhiều (N_NHIỀU)",
+      "subtitle": "Many, (A) few, Fewer, Several, Both, A (large/great) number of",
+      "title": "Lượng từ cho N đếm được số nhiều"
+    },
+    "right": {
+      "example": "much money, a little water, less information, a great deal of rain",
+      "meaning": "Dùng với danh từ không đếm được (không có a/an, không thêm -s/-es), chia động từ số ít (V_ÍT).",
+      "nature": "Lượng từ đi với Danh từ không đếm được (N_KĐĐ)",
+      "subtitle": "Much, (A) little, Less, An amount of, A great deal of",
+      "title": "Lượng từ cho N không đếm được"
+    }
   },
-  "futureTimeClauses": "<b>QUY TẮC BẤT DI BẤT DỊCH VỀ MỆNH ĐỀ TRẠNG NGỮ CHỈ THỜI GIAN TRONG TƯƠNG LAI (FUTURE TIME CLAUSES):</b><br/><br/>1. <b>Bản chất ngữ pháp</b>:<br/>• Các mệnh đề phụ chỉ thời gian bắt đầu bằng các liên từ: WHEN (khi), AS SOON AS (ngay khi), UNTIL / TILL (cho đến khi), BEFORE (trước khi), AFTER (sau khi), BY THE TIME (vào thời điểm), ONCE (một khi).<br/>• Tư duy bản xứ: Mệnh đề chỉ thời gian đóng vai trò là 'mốc quy chiếu / tiền đề điều kiện' cho hành động chính. Trong tiềm thức người bản ngữ, mốc thời gian này được coi như một sự việc hiển nhiên (fact) khi nó xảy ra, do đó TUYỆT ĐỐI KHÔNG BAO GIỜ DÙNG 'WILL' HOẶC 'WOULD' trong mệnh đề chứa liên từ thời gian.<br/><br/>2. <b>Cấu trúc chuẩn mực đề thi TOEIC / IELTS / THPTQG</b>:<br/>• Công thức: [Liên từ thời gian: When / As soon as / Until / Before / After / By the time / Once] + S + V(s/es) (Hiện tại đơn) [hoặc have/has + V3/ed (Hiện tại hoàn thành)], S + will + V_bare<br/>• Chú ý đặc biệt về Hiện tại hoàn thành: Dùng Present Perfect trong mệnh đề thời gian khi người nói muốn nhấn mạnh hành động đó phải HOÀN TẤT TRIỆT ĐỂ xong xuôi thì hành động ở mệnh đề chính mới được phép bắt đầu.<br/>• Ví dụ thực chiến 1: 'As soon as the CEO arrives (KHÔNG DÙNG: will arrive) at the headquarters tomorrow, we will commence the executive briefing.'<br/>• Ví dụ thực chiến 2: 'The financial director will not sign the disbursement voucher until the audit team has verified (hoặc verifies, KHÔNG DÙNG: will verify) all expense invoices.'<br/>• Ví dụ thực chiến 3: 'Once we finalize the licensing agreement, the marketing department will launch the national advertising campaign.'",
+  "formulas": {
+    "quantifierSingularNoun": "<code>[a / an / one / each / every / another / either / neither / single + N_ÍT] + V_ÍT</code><br/><code>[the / this / that / tính từ sở hữu (my, your...) + N_ÍT] + V_ÍT</code>",
+    "quantifierPluralNoun": "<code>[many / (a) few / fewer / several / both / other / a (large/great) number of / số đếm (&gt;=2) + N_NHIỀU] + V_NHIỀU</code><br/><code>[some / any / a lot of / lots of / plenty of / all / most / more / enough / no / the / these / those / tính từ sở hữu + N_NHIỀU] + V_NHIỀU</code>",
+    "quantifierUncountableNoun": "<code>[much / (a) little / less / a great deal of / an amount of + N_KĐĐ] + V_ÍT</code><br/><code>[some / any / a lot of / lots of / all / most / more / enough / no / the / this / that / tính từ sở hữu + N_KĐĐ] + V_ÍT</code>",
+    "quantifierSpecialMoreMostNone": "<code>More / Most / None + N_KĐĐ + V_ÍT</code><br/><code>More / Most / None + N_NHIỀU + V_NHIỀU</code>",
+    "quantifierSpecialAnyHalf": "<code>ANY / HALF + N_ÍT / N_NHIỀU / N_KĐĐ</code> (chia động từ theo danh từ đứng sau)"
+  },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Sử dụng 'will' trong mệnh đề trạng ngữ chỉ thời gian trong tương lai (When/As soon as/Until/Before/Once + S + will...)",
-      "exampleWrong": "The chief logistics officer will dispatch the emergency shipment as soon as the supplier <u>will confirm</u> the inventory.",
-      "exampleRight": "The chief logistics officer will dispatch the emergency shipment as soon as the supplier <u>confirms</u> the inventory.",
-      "note": "Đây là bẫy ngữ pháp phổ biến số 1 trong các đề thi TOEIC Part 5 và THPTQG. Thí sinh thấy ngữ cảnh tương lai ('will dispatch') liền vội vã chọn 'will confirm' cho mệnh đề sau <code>as soon as</code>. Quy tắc: Mọi mệnh đề chứa liên từ thời gian đều phải chia ở Hiện tại đơn (hoặc Hiện tại hoàn thành)."
+      "trap": "Gắn 'a/an' hoặc thêm '-s/-es' vào Danh từ không đếm được",
+      "exampleWrong": "We need <u>a money</u> and <u>waters</u>.",
+      "exampleRight": "We need <u>much money</u> and <u>some water</u>.",
+      "note": "Danh từ không đếm được (water, rain, sun, money...) tuyệt đối không đi với 'a/an' và không thêm '-s/-es'."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Dùng 'will' thay vì 'be going to' khi có BẰNG CHỨNG TRỰC QUAN / HIỆN TƯỢNG VẬT LÝ rõ ràng trước mắt",
-      "exampleWrong": "Look at those deep structural cracks along the retaining wall! It <u>will</u> collapse onto the highway!",
-      "exampleRight": "Look at those deep structural cracks along the retaining wall! It <u>is going to</u> collapse onto the highway!",
-      "note": "Khi câu xuất hiện các thán từ cảnh báo gây chú ý thị giác ('Look at...', 'Watch out!', 'Be careful!', 'Listen to that noise!') hoặc mô tả hiện tượng vật lý đang diễn biến (vết nứt lan rộng, xe lạng lách, mây đen dày đặc), bản ngữ bắt buộc dùng 'be going to' vì sự việc là kết quả tất yếu của bằng chứng hiện hữu. Dùng 'will' là sai vì 'will' chỉ mang tính phỏng đoán cảm tính."
+      "trap": "Dùng 'a/an' với Danh từ số nhiều hoặc dùng 'many/(a) few' với Danh từ số ít",
+      "exampleWrong": "She bought <u>a pens</u> and <u>many article</u>.",
+      "exampleRight": "She bought <u>a pen</u> and <u>many articles</u>.",
+      "note": "'a/an' chỉ đi với Danh từ đếm được số ít (không có '-s/-es'); 'many' chỉ đi với Danh từ đếm được số nhiều (có '-s/-es')."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Dùng 'will' cho lịch trình, thời gian biểu khách quan của cơ quan, tổ chức hoặc phương tiện giao thông (Official Timetable)",
-      "exampleWrong": "According to the official conference agenda, the international symposium <u>will commence</u> at 8:30 AM tomorrow.",
-      "exampleRight": "According to the official conference agenda, the international symposium <u>commences</u> at 8:30 AM tomorrow.",
-      "note": "Khi hành động xảy ra theo một chương trình làm việc chính thức, lịch tàu xe, chuyến bay, lịch chiếu phim hoặc thời khóa biểu cố định của tổ chức (có các từ tín hiệu: according to the schedule/itinerary/timetable), bắt buộc dùng Hiện tại đơn (Present Simple: commences, departs, leaves, starts) để phản ánh tính bất biến, không phụ thuộc vào ý chí cá nhân."
+      "trap": "Nhầm lẫn lượng từ giữa Danh từ đếm được số nhiều và Danh từ không đếm được",
+      "exampleWrong": "<u>Much</u> candidates attended, and we received <u>fewer</u> information.",
+      "exampleRight": "<u>Many</u> candidates attended, and we received <u>less</u> information.",
+      "note": "Phân biệt rõ lượng từ đi với Danh từ số nhiều (Many, A few, Few, Fewer, A large/great number of) và Danh từ không đếm được (Much, A little, Little, Less, An amount of, A great deal of)."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Nhầm lẫn giữa 'Be about to + V' (sắp sửa diễn ra ngay lập tức) với các mốc thời gian tương lai xa hoặc 'Be bound to / Be likely to'",
-      "exampleWrong": "The strategic planning committee is <u>about</u> to unveil the five-year corporate expansion plan next <u>month.</u>",
-      "exampleRight": "The strategic planning committee is <u>scheduled</u> to unveil the five-year corporate expansion plan next <u>month. (Hoặc: The committee is about to unveil the plan right now; please remain seated.)</u>",
-      "note": "'Be about to + V' diễn tả hành động chuẩn bị xảy ra trong tích tắc tiếp theo (imminent future - tính bằng giây, phút), tuyệt đối không bao giờ đi kèm với các mốc thời gian xa như <code>next week</code>, 'next month'. Nếu có mốc thời gian ấn định trong tương lai, phải dùng 'be scheduled to', 'is going to' hoặc 'is unveiling'."
+      "trap": "Chia sai động từ số ít/nhiều sau lượng từ số ít hoặc lượng từ đặc biệt (More, Most, None, Any, Half)",
+      "exampleWrong": "Each candidate <u>have</u> a ticket, and most of the information <u>are</u> accurate.",
+      "exampleRight": "Each candidate <u>has</u> a ticket, and most of the information <u>is</u> accurate.",
+      "note": "Lượng từ số ít (Each, Every, Another, Either, Neither, One) và Danh từ không đếm được (kể cả sau More, Most, None, Any, Half) luôn chia động từ số ít."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
-      "prompt": "During the board meeting, when the projector suddenly stopped working, the IT specialist stood up and said, 'Don't worry, everyone. I <u>_______</u> a backup cable from the storage room immediately.'",
+      "prompt": "There wasn't …............. snow last night.",
       "options": [
-        "will fetch",
-        "am fetching",
-        "fetch",
-        "am going to fetch"
+        "many",
+        "much",
+        "few",
+        "a great number of"
       ],
-      "correctAnswer": "will fetch",
+      "correctAnswer": "much",
       "explanation": {
-        "translation": "Trong cuộc họp hội đồng quản trị, khi máy chiếu bất ngờ ngừng hoạt động, chuyên viên CNTT đứng lên và nói: 'Mọi người đừng lo. Tôi sẽ đi lấy ngay dây cáp dự phòng từ phòng kho.'",
-        "keySignal": "Ngữ cảnh sự cố phát sinh bất ngờ (<mark>suddenly stopped working</mark>) kết hợp lời trấn an và trạng từ quyết định tức thì ('Don't worry', <mark>immediately</mark>).",
-        "rule": "Spontaneous Decision & Offer: Khi quyết định được đưa ra tức thì ngay tại thời điểm nói để giải quyết một tình huống phát sinh đột xuất, người bản xứ dùng 'will + V_bare'.",
-        "whyCorrect": "Chuyên viên IT đưa ra quyết định lấy cáp ngay lúc máy chiếu bị hỏng, hoàn toàn không có kế hoạch từ trước, do đó <span style=\"color: #22c55e; font-weight: bold;\">'will fetch'</span> là phương án chính xác duy nhất.",
+        "translation": "Đêm qua không có nhiều tuyết rơi.",
+        "keySignal": "Động từ số ít phủ định \"wasn't\" + danh từ không đếm được \"snow\"",
+        "rule": "Lượng từ đi với danh từ không đếm được trong câu phủ định -> dùng \"much\".",
+        "whyCorrect": "\"snow\" (tuyết) là danh từ không đếm được và câu ở thể phủ định (\"wasn't\") nên dùng \"much\".",
         "distractorBreakdown": {
-          "optionB (am fetching)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại tiếp diễn chỉ dùng cho lịch trình cá nhân đã được thu xếp và chuẩn bị từ trước, không dùng cho quyết định bột phát tại chỗ.",
-          "optionC (fetch)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại đơn chỉ diễn tả thói quen hoặc sự thật hiển nhiên, không dùng để diễn đạt hành động sẽ thực hiện ngay sau lời nói.",
-          "optionD (am going to fetch)": "Không tự nhiên trong ngữ cảnh này vì 'be going to' ngụ ý ý định đã được lên kế hoạch từ trước khi sự cố máy chiếu xảy ra."
+          "many": "Chỉ đi với danh từ đếm được số nhiều, không dùng với \"snow\".",
+          "few": "Chỉ đi với danh từ đếm được số nhiều, không dùng với \"snow\".",
+          "a great number of": "Chỉ đi với danh từ đếm được số nhiều, không dùng với danh từ không đếm được."
         }
-      }
+      },
+      "id": "ex_01"
     },
     {
-      "id": "ex_02",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "Ms. Patterson <u>_______</u> the chief financial auditor tomorrow at 2:00 PM; her administrative assistant has already reserved the executive conference room and prepared the portfolio.",
+      "prompt": "…............the students in my class enjoy taking part in social activities.",
       "options": [
-        "is meeting",
-        "will meet",
-        "meets",
-        "is going to be met"
+        "Most of",
+        "Most",
+        "Many",
+        "An amount of"
       ],
-      "correctAnswer": "is meeting",
+      "correctAnswer": "Most of",
       "explanation": {
-        "translation": "Bà Patterson sẽ gặp kiểm toán viên tài chính trưởng vào lúc 2:00 chiều mai; trợ lý hành chính của bà đã đặt trước phòng hội nghị điều hành và chuẩn bị sẵn hồ sơ.",
-        "keySignal": "Hành động chuẩn bị và đặt chỗ cụ thể đã hoàn tất (<mark>has already reserved the executive conference room and prepared the portfolio</mark>) kết hợp với giờ hẹn chính xác (<mark>tomorrow at 2:00 PM</mark>).",
-        "rule": "Fixed Personal Arrangement: Khi một kế hoạch tương lai đã được thỏa thuận với bên thứ hai và các khâu chuẩn bị thực tế (đặt phòng, mua vé, làm tài liệu) đã hoàn thành, ta dùng thì Hiện tại tiếp diễn (Present Continuous) mang nghĩa tương lai.",
-        "whyCorrect": "Cuộc gặp gỡ đã được ấn định giờ giấc và phòng họp đã được đặt trước chu đáo, thể hiện tính sắp xếp cá nhân chặt chẽ. Do đó, <span style=\"color: #22c55e; font-weight: bold;\">'is meeting'</span> là đáp án chuẩn xác nhất.",
+        "translation": "Hầu hết học sinh trong lớp tôi đều thích tham gia các hoạt động xã hội.",
+        "keySignal": "Mạo từ xác định \"the\" ngay trước danh từ đếm được số nhiều \"students\"",
+        "rule": "Lượng từ + of + the/tính từ sở hữu + Danh từ; không dùng \"Most/Many\" đứng trực tiếp trước \"the\".",
+        "whyCorrect": "Ngay sau chỗ trống có mạo từ xác định \"the\" (\"the students\") nên bắt buộc phải dùng cụm có \"of\" là \"Most of\".",
         "distractorBreakdown": {
-          "optionB (will meet)": "Kém chuẩn xác vì 'will' chỉ diễn tả quyết định bộc phát hoặc lời hứa/phỏng đoán, không phản ánh được tính chuẩn bị và sắp xếp thực tế đã hoàn thành.",
-          "optionC (meets)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại đơn chỉ dùng cho lịch trình công cộng, phương tiện giao thông hoặc thời khóa biểu cố định của tổ chức, không dùng cho cuộc hẹn mang tính cá nhân giữa hai chuyên gia.",
-          "optionD (is going to be met)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể bị động vì chủ ngữ 'Ms. Patterson' là chủ thể chủ động tham gia cuộc họp với kiểm toán viên."
+          "Most": "Dùng trực tiếp trước danh từ chung không có mạo từ \"the\" (Most students), không đứng trực tiếp trước \"the students\".",
+          "Many": "Thiếu giới từ \"of\", không đứng trực tiếp trước mạo từ \"the\".",
+          "An amount of": "Chỉ dùng cho danh từ không đếm được, không dùng với danh từ đếm được \"students\"."
         }
-      }
+      },
+      "id": "ex_02"
     },
     {
-      "id": "ex_03",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "He's always busy. He has …......... time to relax.",
+      "options": [
+        "other",
+        "little",
+        "a few",
+        "plenty of"
+      ],
+      "correctAnswer": "little",
+      "explanation": {
+        "translation": "Anh ấy luôn bận rộn. Anh ấy có rất ít thời gian để thư giãn.",
+        "keySignal": "always busy + danh từ không đếm được 'time'",
+        "rule": "little + N (không đếm được): rất ít, hầu như không có (mang nghĩa phủ định).",
+        "whyCorrect": "Ngữ cảnh 'always busy' đòi hỏi lượng từ mang nghĩa phủ định 'rất ít/hầu như không có', kết hợp với danh từ không đếm được 'time' nên chọn 'little'.",
+        "distractorBreakdown": {
+          "other": "'other' nghĩa là 'khác', không diễn đạt số lượng ít theo ngữ cảnh 'always busy'.",
+          "a few": "'a few' chỉ đi với danh từ đếm được số nhiều, không dùng với danh từ không đếm được 'time'.",
+          "plenty of": "'plenty of' nghĩa là 'rất nhiều', trái ngược với ngữ cảnh 'always busy' (luôn bận rộn)."
+        }
+      },
+      "id": "ex_03"
+    },
+    {
       "type": "choice",
       "difficulty": 1,
-      "prompt": "According to the official symposium itinerary distributed to all delegates, the opening keynote address on clean energy <u>_______</u> promptly at 8:45 AM tomorrow.",
+      "prompt": "She put so …......... salt in the soup that it was too salty.",
       "options": [
-        "begins",
-        "will begin",
-        "is beginning",
-        "is going to begin"
+        "many",
+        "single",
+        "much",
+        "several"
       ],
-      "correctAnswer": "begins",
+      "correctAnswer": "much",
       "explanation": {
-        "translation": "Theo lịch trình hội thảo chính thức được phát cho tất cả đại biểu, bài phát biểu khai mạc về năng lượng sạch sẽ bắt đầu chính xác vào lúc 8:45 sáng mai.",
-        "keySignal": "Cụm từ báo hiệu thời gian biểu chính thức <mark>According to the official symposium itinerary distributed to all delegates</mark>.",
-        "rule": "Official Timetable / Program: Đối với các sự kiện công cộng, hội nghị, chương trình làm việc đã được ấn định trên văn bản/thời khóa biểu chính thức, bắt buộc dùng thì Hiện tại đơn (Present Simple) để diễn đạt tương lai.",
-        "whyCorrect": "Bài phát biểu diễn ra theo lịch trình cố định của hội thảo quốc tế đã in sẵn trong chương trình nghị sự. Động từ chia ở Hiện tại đơn ngôi thứ ba số ít là <span style=\"color: #22c55e; font-weight: bold;\">'begins'</span>.",
+        "translation": "Cô ấy đã cho quá nhiều muối vào súp đến nỗi nó bị quá mặn.",
+        "keySignal": "so ... + danh từ không đếm được 'salt' + too salty",
+        "rule": "so much + N (không đếm được): quá nhiều.",
+        "whyCorrect": "'salt' (muối) là danh từ không đếm được, đi cùng cấu trúc 'so ... that' và kết quả 'too salty' nên dùng 'much'.",
         "distractorBreakdown": {
-          "optionB (will begin)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> bẫy văn phong đề thi: Không dùng 'will' khi sự kiện tương lai đã được quy định bởi thời gian biểu chính thức của một hội thảo.",
-          "optionC (is beginning)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại tiếp diễn dùng cho sự thu xếp cá nhân, không áp dụng cho thời gian biểu khách quan của hội nghị tổ chức.",
-          "optionD (is going to begin)": "<span style=\"color: #ef4444; font-weight: bold;\">Không chuẩn xác</span> vì 'be going to' biểu thị ý định cá nhân hoặc phán đoán có bằng chứng, không dùng cho chương trình cố định đã công bố."
+          "many": "'many' chỉ đi với danh từ đếm được số nhiều, không đi với danh từ không đếm được 'salt'.",
+          "single": "'single' (đơn lẻ/một) dùng với danh từ đếm được số ít và không đi sau 'so' để chỉ lượng nhiều.",
+          "several": "'several' (một vài) chỉ đi với danh từ đếm được số nhiều và không đứng sau 'so'."
         }
-      }
+      },
+      "id": "ex_04"
     },
     {
-      "id": "ex_04",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "He made too …........... mistakes in his writing.",
+      "options": [
+        "either",
+        "much",
+        "many",
+        "an amount of"
+      ],
+      "correctAnswer": "many",
+      "explanation": {
+        "translation": "Anh ấy đã mắc quá nhiều lỗi trong bài viết của mình.",
+        "keySignal": "too ... + danh từ đếm được số nhiều 'mistakes'",
+        "rule": "too many + N (đếm được số nhiều): quá nhiều.",
+        "whyCorrect": "'mistakes' là danh từ đếm được số nhiều và đứng ngay sau 'too' nên phải chọn 'many'.",
+        "distractorBreakdown": {
+          "either": "'either' đi với danh từ đếm được số ít hoặc cấu trúc 'either...or', không đi sau 'too'.",
+          "much": "'much' chỉ đi với danh từ không đếm được, không đi với danh từ số nhiều 'mistakes'.",
+          "an amount of": "'an amount of' chỉ đi với danh từ không đếm được và không đứng sau 'too'."
+        }
+      },
+      "id": "ex_05"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "How …........... students are there in your class?",
+      "options": [
+        "little",
+        "few",
+        "much",
+        "many"
+      ],
+      "correctAnswer": "many",
+      "explanation": {
+        "translation": "Có bao nhiêu học sinh trong lớp của bạn?",
+        "keySignal": "How ... + danh từ đếm được số nhiều 'students'",
+        "rule": "How many + N (đếm được số nhiều): có bao nhiêu...",
+        "whyCorrect": "Câu hỏi về số lượng với danh từ đếm được số nhiều 'students' bắt buộc dùng 'How many'.",
+        "distractorBreakdown": {
+          "little": "'little' chỉ đi với danh từ không đếm được, không ghép thành 'How little' để hỏi số lượng.",
+          "few": "'few' không đứng sau 'How' để đặt câu hỏi 'có bao nhiêu'.",
+          "much": "'How much' chỉ dùng để hỏi số lượng cho danh từ không đếm được hoặc hỏi giá tiền."
+        }
+      },
+      "id": "ex_06"
+    },
+    {
       "type": "choice",
       "difficulty": 2,
-      "prompt": "Look at the severe structural cracks spreading rapidly across that foundation pillar! The entire mezzanine floor <u>_______</u> within minutes if we do not evacuate.",
+      "prompt": "I feel sorry for her. She has …............. friends.",
       "options": [
-        "is going to collapse",
-        "will collapse",
-        "collapses",
-        "is collapsing"
+        "many",
+        "each",
+        "few",
+        "a great deal of"
       ],
-      "correctAnswer": "is going to collapse",
+      "correctAnswer": "few",
       "explanation": {
-        "translation": "Hãy nhìn những vết nứt kết cấu nghiêm trọng đang lan nhanh qua cột móng kìa! Toàn bộ tầng lửng sắp sập xuống chỉ trong vài phút nếu chúng ta không sơ tán.",
-        "keySignal": "Lời cảnh báo trực quan trước mắt <mark>Look at the severe structural cracks spreading rapidly...</mark>.",
-        "rule": "Prediction Based on Present Tangible Evidence: Khi người nói đưa ra dự đoán dựa trên hiện tượng vật lý, bằng chứng mắt thấy tai nghe ngay tại thời điểm hiện tại, bắt buộc dùng cấu trúc 'be going to + V_bare'.",
-        "whyCorrect": "Vết nứt đang lan nhanh là bằng chứng trực quan hiển nhiên dẫn đến sự sụp đổ tất yếu, do đó phải chia <span style=\"color: #22c55e; font-weight: bold;\">'is going to collapse'</span>.",
+        "translation": "Tôi cảm thấy tiếc cho cô ấy. Cô ấy có rất ít bạn bè.",
+        "keySignal": "feel sorry for her + danh từ đếm được số nhiều 'friends'",
+        "rule": "few + N (đếm được số nhiều): rất ít, hầu như không có (mang nghĩa tiêu cực).",
+        "whyCorrect": "Vế trước 'feel sorry for her' gợi ý trạng thái tiêu cực là hầu như không có bạn, kết hợp danh từ đếm được số nhiều 'friends' nên chọn 'few'.",
         "distractorBreakdown": {
-          "optionB (will collapse)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> bẫy tư duy: 'Will' chỉ dùng cho dự đoán cảm tính chủ quan (I think, I believe) không có bằng chứng trực quan, không dùng khi có dấu hiệu nhãn tiền.",
-          "optionC (collapses)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại đơn chỉ dùng cho lịch trình thời gian biểu hoặc sự thật khoa học muôn thuở, không dùng cho biến cố khẩn cấp sắp xảy ra.",
-          "optionD (is collapsing)": "<span style=\"color: #ef4444; font-weight: bold;\">Không chính xác</span> vì sàn nhà chưa thực sự sập ngay lúc này, mà là nguy cơ hiển nhiên sắp xảy ra ('within minutes')."
+          "many": "'many' nghĩa là 'nhiều', mâu thuẫn với cảm xúc 'feel sorry for her'.",
+          "each": "'each' chỉ đi với danh từ đếm được số ít, không đi với danh từ số nhiều 'friends'.",
+          "a great deal of": "'a great deal of' nghĩa là 'rất nhiều' và chỉ đi với danh từ không đếm được."
         }
-      }
+      },
+      "id": "ex_07"
     },
     {
-      "id": "ex_05",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "The corporate communications department will release the quarterly earnings statement as soon as the independent auditor <u>_______</u> the consolidated financial records.",
+      "prompt": "I spent …............ the time gardening last year.",
       "options": [
-        "approves",
-        "will approve",
-        "is approving",
-        "approved"
+        "most of",
+        "most",
+        "many of",
+        "a large number of"
       ],
-      "correctAnswer": "approves",
+      "correctAnswer": "most of",
       "explanation": {
-        "translation": "Phòng truyền thông doanh nghiệp sẽ phát hành báo cáo thu nhập hàng quý ngay khi kiểm toán viên độc lập phê duyệt các hồ sơ tài chính hợp nhất.",
-        "keySignal": "Liên từ chỉ thời gian trong tương lai <mark>as soon as</mark> đứng sau mệnh đề chính dùng thì tương lai đơn (<mark>will release</mark>).",
-        "rule": "Future Time Clause Rule: Trong mệnh đề trạng ngữ chỉ thời gian bắt đầu bằng as soon as, when, until, before, after, tuyệt đối không dùng thì tương lai (will/would), bắt buộc dùng Hiện tại đơn (Present Simple).",
-        "whyCorrect": "Sau liên từ 'as soon as', chủ ngữ ngôi thứ ba số ít 'the independent auditor' đi với động từ Hiện tại đơn thêm 's': <span style=\"color: #22c55e; font-weight: bold;\">'approves'</span>.",
+        "translation": "Tôi đã dành phần lớn thời gian để làm vườn vào năm ngoái.",
+        "keySignal": "... the time (có mạo từ 'the' + danh từ không đếm được)",
+        "rule": "most of + the/tính từ sở hữu/đại từ chỉ định + N (không đếm được hoặc số nhiều).",
+        "whyCorrect": "Sau chỗ trống có mạo từ xác định 'the' đứng trước danh từ không đếm được 'time' nên phải dùng 'most of'.",
         "distractorBreakdown": {
-          "optionB (will approve)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> lỗi kinh điển: Tuyệt đối cấm dùng 'will' trong mệnh đề trạng ngữ chỉ thời gian.",
-          "optionC (is approving)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì mệnh đề thời gian tương lai quy định dùng Hiện tại đơn thể hiện điều kiện tiên quyết, không dùng Hiện tại tiếp diễn.",
-          "optionD (approved)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì Quá khứ đơn không thể kết hợp với mệnh đề chính chỉ hành động tương lai ('will release')."
+          "most": "'most' đi trực tiếp trước danh từ không có mạo từ (most time), không đứng trực tiếp trước 'the'.",
+          "many of": "'many of' chỉ đi với danh từ đếm được số nhiều, không đi với danh từ không đếm được 'time'.",
+          "a large number of": "'a large number of' chỉ dùng với danh từ đếm được số nhiều, không đi với 'the time'."
         }
-      }
+      },
+      "id": "ex_08"
     },
     {
-      "id": "ex_06",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The senior procurement manager [A] will not authorize [B] the release of capital expenditure until the technical division [C] will verify [D] all machinery specifications.",
+      "prompt": "He doesn't have …........... friends as I think.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "as much",
+        "as plenty",
+        "as many",
+        "as every"
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "as many",
       "explanation": {
-        "translation": "Trưởng phòng mua sắm cấp cao sẽ không phê duyệt việc giải ngân chi phí đầu tư vốn cho đến khi bộ phận kỹ thuật xác minh toàn bộ thông số máy móc.",
-        "keySignal": "Liên từ thời gian <mark>until</mark> đứng đầu mệnh đề phụ chỉ điều kiện thời gian tương lai.",
-        "rule": "Bẫy dùng 'will' trong mệnh đề thời gian: Trong mệnh đề trạng ngữ chỉ thời gian bắt đầu bằng 'until', 'when', 'as soon as', không được dùng trợ động từ 'will', phải dùng thì Hiện tại đơn (hoặc Hiện tại hoàn thành).",
-        "whyCorrect": "Phần gạch chân [D] 'will verify' phạm lỗi nghiêm trọng khi dùng 'will' sau 'until'. Phải sửa thành thì Hiện tại đơn: 'verifies' (hoặc 'has verified').",
+        "translation": "Anh ấy không có nhiều bạn bè như tôi nghĩ.",
+        "keySignal": "... friends as (cấu trúc so sánh bằng + danh từ đếm được số nhiều)",
+        "rule": "as many + N (đếm được số nhiều) + as: nhiều ... như.",
+        "whyCorrect": "Cấu trúc so sánh bằng 'as ... as' kết hợp với danh từ đếm được số nhiều 'friends' nên dùng 'as many'.",
         "distractorBreakdown": {
-          "A (The senior procurement manager)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ hoàn chỉnh làm chủ ngữ ngôi thứ ba số ít.",
-          "B (will not authorize)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Dạng phủ định của thì Tương lai đơn trong mệnh đề chính thể hiện quyết định hành động.",
-          "C (the technical division)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ làm chủ ngữ cho mệnh đề phụ chỉ thời gian."
+          "as much": "'as much' chỉ dùng với danh từ không đếm được, không đi với danh từ số nhiều 'friends'.",
+          "as plenty": "Không có cấu trúc 'as plenty + N + as'; 'plenty' phải đi với 'of' và không dùng trong so sánh bằng dạng này.",
+          "as every": "'every' không dùng trong cấu trúc so sánh bằng 'as ... as' và chỉ đi với danh từ số ít."
         }
-      }
+      },
+      "id": "ex_09"
     },
     {
-      "id": "ex_07",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Be cautious [A] near that unstable retaining wall; the loose bedrock [B] will collapse [C] onto the access ramp at any moment [D]!",
+      "prompt": "There was so …............ traffic jam that it took me an hour to get home.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "neither",
+        "few",
+        "much",
+        "many"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "much",
       "explanation": {
-        "translation": "Hãy cẩn thận gần bức tường chắn không vững chắc đó; lớp đá nền lỏng lẻo sắp sụp xuống đường dốc dẫn vào bất kỳ lúc nào!",
-        "keySignal": "Lời cảnh báo khẩn cấp <mark>Be cautious</mark> kết hợp với hiện trạng vật lý nguy hiểm nhãn tiền <mark>unstable retaining wall</mark> và <mark>loose bedrock</mark>.",
-        "rule": "Bẫy nhầm giữa 'will' và 'be going to' khi có bằng chứng thực tế: Khi có dấu hiệu trực quan hoặc hiện tượng vật lý nguy hiểm đang đe dọa trực tiếp, bắt buộc dùng 'be going to + V_bare' để cảnh báo biến cố sắp xảy ra, cấm dùng 'will'.",
-        "whyCorrect": "Phần gạch chân [C] 'will collapse' sai bản chất tư duy vì đây là phán đoán có bằng chứng trực quan nhãn tiền. Cần sửa thành 'is going to collapse'.",
+        "translation": "Tắc đường nhiều đến nỗi tôi mất cả tiếng đồng hồ mới về đến nhà.",
+        "keySignal": "There was so ... + traffic jam (động từ 'was' chia số ít)",
+        "rule": "so much + N (không đếm được, đi với động từ số ít): quá nhiều.",
+        "whyCorrect": "Động từ 'was' chia số ít và đứng sau 'so' để nhấn mạnh mức độ nhiều của tình trạng kẹt xe, trong 4 lựa chọn chỉ có 'much' khớp cấu trúc 'so much' và hòa hợp với 'was'.",
         "distractorBreakdown": {
-          "A (Be cautious)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Câu mệnh lệnh thức dùng tính từ 'cautious' sau động từ liên kết 'be'.",
-          "B (the loose bedrock)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ làm chủ ngữ số ít chỉ lớp đá nền bị rạn nứt.",
-          "D (at any moment)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm trạng từ chỉ thời gian rất gần (bất cứ lúc nào)."
+          "neither": "'neither' (cả hai đều không) không đứng sau 'so' và không hợp ngữ nghĩa.",
+          "few": "'few' chỉ đi với danh từ số nhiều và động từ số nhiều (were), không hợp với 'was' và không đứng sau 'so'.",
+          "many": "'many' chỉ đi với danh từ đếm được số nhiều và động từ số nhiều (were), không phù hợp với 'was'."
         }
-      }
+      },
+      "id": "ex_10"
     },
     {
-      "id": "ex_08",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Learning a language needs …........... patience.",
+      "options": [
+        "a few",
+        "much",
+        "many",
+        "little"
+      ],
+      "correctAnswer": "much",
+      "explanation": {
+        "translation": "Việc học một ngôn ngữ cần rất nhiều sự kiên nhẫn.",
+        "keySignal": "needs ... + danh từ không đếm được 'patience'",
+        "rule": "much + N (không đếm được): nhiều.",
+        "whyCorrect": "'patience' (sự kiên nhẫn) là danh từ không đếm được và câu mang nghĩa khẳng định cần nhiều kiên nhẫn nên chọn 'much'.",
+        "distractorBreakdown": {
+          "a few": "'a few' chỉ đi với danh từ đếm được số nhiều, không đi với 'patience'.",
+          "many": "'many' chỉ đi với danh từ đếm được số nhiều, không đi với 'patience'.",
+          "little": "'little' mang nghĩa 'rất ít, hầu như không', sai về logic ngữ nghĩa của câu."
+        }
+      },
+      "id": "ex_11"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "According to [A] the updated global transit schedule, the high-speed cargo freight [B] will depart [C] from platform 4 at exactly 6:15 AM tomorrow [D].",
+      "prompt": "…............ the shops in the city center close at 5.30.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "Many",
+        "Much of",
+        "Some",
+        "Most of"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "Most of",
       "explanation": {
-        "translation": "Theo lịch trình vận chuyển toàn cầu mới được cập nhật, chuyến tàu chở hàng tốc độ cao sẽ khởi hành từ sân ga số 4 vào đúng 6:15 sáng mai.",
-        "keySignal": "Cụm từ xác định lịch trình vận tải chính thức <mark>According to the updated global transit schedule</mark>.",
-        "rule": "Bẫy dùng 'will' cho lịch trình thời gian biểu: Khi nói về giờ tàu xe, máy bay hoặc lịch trình công cộng đã được công bố chính thức, người bản ngữ dùng thì Hiện tại đơn (Present Simple), không dùng 'will'.",
-        "whyCorrect": "Phần gạch chân [C] 'will depart' sai văn phong chuẩn mực cho lịch trình phương tiện giao thông. Phải sửa thành thì Hiện tại đơn: 'departs'.",
+        "translation": "Hầu hết các cửa hàng ở trung tâm thành phố đóng cửa lúc 5 giờ 30.",
+        "keySignal": "... the shops (có mạo từ 'the' + danh từ đếm được số nhiều)",
+        "rule": "Most of + the/tính từ sở hữu + N (số nhiều/không đếm được): hầu hết...",
+        "whyCorrect": "Ngay sau chỗ trống là danh từ xác định 'the shops' (có 'the' và số nhiều) nên phải dùng cụm lượng từ có 'of' phù hợp với danh từ số nhiều là 'Most of'.",
         "distractorBreakdown": {
-          "A (According to)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chuẩn xác dùng để dẫn nguồn thông tin lịch trình.",
-          "B (the high-speed cargo freight)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ số ít làm chủ ngữ chỉ chuyến tàu chở hàng tốc độ cao.",
-          "D (at exactly 6:15 AM tomorrow)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Trạng ngữ chỉ thời gian kết hợp giới từ 'at' đi với giờ chính xác."
+          "Many": "'Many' chỉ đứng trực tiếp trước danh từ không có 'the' (Many shops), muốn có 'the' phải dùng 'Many of'.",
+          "Much of": "'Much of' chỉ đi với danh từ không đếm được hoặc số ít, không đi với danh từ số nhiều 'the shops'.",
+          "Some": "'Some' đứng trực tiếp trước danh từ không có 'the' (Some shops), muốn đi với 'the shops' phải dùng 'Some of'."
         }
-      }
+      },
+      "id": "ex_12"
     },
     {
-      "id": "ex_09",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "We had a boring holiday. .........................the time we lay on the beach.",
+      "options": [
+        "Most",
+        "Much",
+        "Half of",
+        "Many of"
+      ],
+      "correctAnswer": "Half of",
+      "explanation": {
+        "translation": "Chúng tôi đã có một kỳ nghỉ nhàm chán. Nửa thời gian đó chúng tôi nằm trên bãi biển.",
+        "keySignal": "... the time (có mạo từ 'the' + danh từ không đếm được)",
+        "rule": "Half (of) + the + N: một nửa của cái gì; ngược lại 'Most' và 'Much' phải có 'of' mới đi trước 'the'.",
+        "whyCorrect": "Sau chỗ trống có mạo từ 'the' đi với danh từ không đếm được 'time'. Trong 4 đáp án chỉ có 'Half of' đứng đúng ngữ pháp trước 'the time'.",
+        "distractorBreakdown": {
+          "Most": "Thiếu 'of'; phải dùng 'Most of' mới đứng trước 'the time' được.",
+          "Much": "Thiếu 'of'; phải dùng 'Much of' mới đứng trước 'the time' được.",
+          "Many of": "'Many of' chỉ đi với danh từ đếm được số nhiều, không đi với danh từ không đếm được 'the time'."
+        }
+      },
+      "id": "ex_13"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "With only............ hope, Harry didn't know how to keep going another day.",
+      "options": [
+        "little",
+        "other",
+        "few",
+        "single"
+      ],
+      "correctAnswer": "little",
+      "explanation": {
+        "translation": "Chỉ với chút hy vọng ít ỏi, Harry không biết làm sao để tiếp tục thêm một ngày nữa.",
+        "keySignal": "only ... + danh từ không đếm được 'hope' + didn't know how to keep going",
+        "rule": "little + N (không đếm được): rất ít, gần như không có.",
+        "whyCorrect": "'hope' (hy vọng) là danh từ không đếm được và vế sau mang nghĩa bế tắc nên chọn 'little' để chỉ lượng hy vọng rất ít.",
+        "distractorBreakdown": {
+          "other": "'other' (khác) không hợp nghĩa và không đứng sau 'only' để chỉ lượng ít.",
+          "few": "'few' chỉ đi với danh từ đếm được số nhiều, không đi với danh từ không đếm được 'hope'.",
+          "single": "'single' chỉ đi với danh từ đếm được số ít và cần mạo từ 'a' đi kèm (a single + N)."
+        }
+      },
+      "id": "ex_14"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "There was …........... food at the party but I didn't eat anything.",
+      "options": [
+        "several",
+        "much",
+        "many",
+        "other"
+      ],
+      "correctAnswer": "much",
+      "explanation": {
+        "translation": "Có rất nhiều đồ ăn ở bữa tiệc nhưng tôi đã không ăn gì cả.",
+        "keySignal": "There was ... + danh từ không đếm được 'food' + but I didn't eat anything",
+        "rule": "much + N (không đếm được, động từ chia số ít 'was'): nhiều.",
+        "whyCorrect": "'food' là danh từ không đếm được (đi với 'was') và vế đối lập 'but I didn't eat anything' cho thấy có nhiều đồ ăn, nên chọn 'much'.",
+        "distractorBreakdown": {
+          "several": "'several' chỉ đi với danh từ đếm được số nhiều (động từ chia 'were'), không đi với 'food'.",
+          "many": "'many' chỉ đi với danh từ đếm được số nhiều, không đi với 'food'.",
+          "other": "'other' (khác) không phù hợp về nghĩa trong cấu trúc 'There was...'."
+        }
+      },
+      "id": "ex_15"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "We didn't take …............ photographs when we were on holiday.",
+      "options": [
+        "much",
+        "a lot of",
+        "many of",
+        "a great deal of"
+      ],
+      "correctAnswer": "a lot of",
+      "explanation": {
+        "translation": "Chúng tôi đã không chụp nhiều ảnh khi đi nghỉ mát.",
+        "keySignal": "didn't take ... + danh từ đếm được số nhiều 'photographs' (không có 'the')",
+        "rule": "a lot of + N (đếm được số nhiều hoặc không đếm được): nhiều.",
+        "whyCorrect": "'photographs' là danh từ đếm được số nhiều đứng trực tiếp không có từ hạn định 'the/these', nên chọn 'a lot of'.",
+        "distractorBreakdown": {
+          "much": "'much' chỉ đi với danh từ không đếm được, không đi với danh từ số nhiều 'photographs'.",
+          "many of": "'many of' bắt buộc phía sau phải có từ hạn định (the/my/these...) trước danh từ số nhiều, không đứng trực tiếp trước 'photographs'.",
+          "a great deal of": "'a great deal of' chỉ đi với danh từ không đếm được, không đi với 'photographs'."
+        }
+      },
+      "id": "ex_16"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "There isn't …........... toothpaste in the bathroom.",
+      "options": [
+        "any",
+        "plenty",
+        "other",
+        "single"
+      ],
+      "correctAnswer": "any",
+      "explanation": {
+        "translation": "Không còn chút kem đánh răng nào trong phòng tắm cả.",
+        "keySignal": "There isn't ... (câu phủ định) + danh từ không đếm được 'toothpaste'",
+        "rule": "any + N (không đếm được / đếm được số nhiều): dùng trong câu phủ định và nghi vấn.",
+        "whyCorrect": "Câu ở thể phủ định ('isn't') kết hợp với danh từ không đếm được 'toothpaste' nên chọn 'any'.",
+        "distractorBreakdown": {
+          "plenty": "'plenty' thiếu giới từ 'of' (plenty of) và không dùng trong câu phủ định kiểu này.",
+          "other": "'other' (khác) không hợp nghĩa và thường dùng khi có đối tượng so sánh.",
+          "single": "'single' chỉ đi với danh từ đếm được số ít (như 'not a single + N')."
+        }
+      },
+      "id": "ex_17"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The mixture looks rather dry. Maybe you should add …........... water.",
+      "options": [
+        "a few",
+        "half",
+        "a little",
+        "little"
+      ],
+      "correctAnswer": "a little",
+      "explanation": {
+        "translation": "Hỗn hợp trông hơi khô. Có lẽ bạn nên thêm một ít nước.",
+        "keySignal": "looks rather dry + add ... + danh từ không đếm được 'water'",
+        "rule": "a little + N (không đếm được): một ít, đủ dùng (nghĩa tích cực); khác với 'little' (rất ít, không đủ).",
+        "whyCorrect": "Hỗn hợp bị khô nên cần cho thêm một ít nước ('a little' mang nghĩa tích cực và đi với danh từ không đếm được 'water').",
+        "distractorBreakdown": {
+          "a few": "'a few' chỉ đi với danh từ đếm được số nhiều, không đi với danh từ không đếm được 'water'.",
+          "half": "'half' không đứng trực tiếp trước danh từ không đếm được 'water' khi thiếu từ hạn định và không hợp nghĩa.",
+          "little": "'little' mang nghĩa phủ định 'hầu như không có', mâu thuẫn với lời khuyên 'should add' (nên thêm)."
+        }
+      },
+      "id": "ex_18"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "We're having a big party. We've invited …........ friends.",
+      "options": [
+        "a lot of",
+        "much",
+        "many of",
+        "none"
+      ],
+      "correctAnswer": "a lot of",
+      "explanation": {
+        "translation": "Chúng tôi sắp tổ chức một bữa tiệc lớn. Chúng tôi đã mời rất nhiều bạn bè.",
+        "keySignal": "big party + invited ... + danh từ đếm được số nhiều 'friends' (không có 'the')",
+        "rule": "a lot of + N (đếm được số nhiều / không đếm được): nhiều.",
+        "whyCorrect": "Ngữ cảnh 'big party' cần lượng từ mang nghĩa 'nhiều' đứng trực tiếp trước danh từ đếm được số nhiều 'friends' (không có 'the/our'), nên chọn 'a lot of'.",
+        "distractorBreakdown": {
+          "much": "'much' chỉ đi với danh từ không đếm được, không đi với danh từ số nhiều 'friends'.",
+          "many of": "'many of' yêu cầu có từ hạn định (the/our/these...) ngay trước 'friends', không đứng trực tiếp trước 'friends'.",
+          "none": "'none' không đứng trực tiếp trước danh từ như vậy và mang nghĩa phủ định 'không ai', trái với 'big party'."
+        }
+      },
+      "id": "ex_19"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "…............. the students are familiar with this kind of school activities.",
+      "options": [
+        "Some",
+        "Most of",
+        "Other",
+        "Each other"
+      ],
+      "correctAnswer": "Most of",
+      "explanation": {
+        "translation": "Hầu hết các học sinh đều quen thuộc với loại hoạt động trường học này.",
+        "keySignal": "... the students (có mạo từ 'the' + danh từ số nhiều) + are",
+        "rule": "Most of + the/tính từ sở hữu + N (số nhiều): hầu hết...",
+        "whyCorrect": "Sau chỗ trống có mạo từ 'the' đi với danh từ số nhiều 'students', nên phải dùng cụm lượng từ có giới từ 'of' là 'Most of'.",
+        "distractorBreakdown": {
+          "Some": "'Some' không đứng trực tiếp trước 'the'; muốn dùng với 'the students' phải là 'Some of'.",
+          "Other": "'Other' đi trước danh từ không có 'the' (Other students), không đứng trực tiếp trước 'the students'.",
+          "Each other": "'Each other' là đại từ tương hỗ (lẫn nhau), thường làm tân ngữ chứ không đứng trước 'the students'."
+        }
+      },
+      "id": "ex_20"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "He had spent …........... time writing an essay about his childhood.",
+      "options": [
+        "a large number of",
+        "a great deal of",
+        "a few",
+        "several"
+      ],
+      "correctAnswer": "a great deal of",
+      "explanation": {
+        "translation": "Anh ấy đã dành rất nhiều thời gian để viết một bài luận về thời thơ ấu của mình.",
+        "keySignal": "spent ... + danh từ không đếm được 'time'",
+        "rule": "a great deal of + N (không đếm được): rất nhiều.",
+        "whyCorrect": "'time' (thời gian) là danh từ không đếm được; trong 4 đáp án chỉ có 'a great deal of' đi được với danh từ không đếm được.",
+        "distractorBreakdown": {
+          "a large number of": "'a large number of' chỉ đi với danh từ đếm được số nhiều, không đi với 'time'.",
+          "a few": "'a few' chỉ đi với danh từ đếm được số nhiều, không đi với 'time'.",
+          "several": "'several' chỉ đi với danh từ đếm được số nhiều, không đi với 'time'."
+        }
+      },
+      "id": "ex_21"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "He is very rich. He has ….......... money in the bank.",
+      "options": [
+        "an amount of",
+        "many",
+        "a large number of",
+        "few"
+      ],
+      "correctAnswer": "an amount of",
+      "explanation": {
+        "translation": "Anh ấy rất giàu. Anh ấy có một khoản tiền lớn trong ngân hàng.",
+        "keySignal": "very rich + danh từ không đếm được 'money'",
+        "rule": "an amount of (hoặc a large amount of) + N (không đếm được): một lượng...",
+        "whyCorrect": "'money' là danh từ không đếm được; trong 4 lựa chọn chỉ có 'an amount of' kết hợp đúng ngữ pháp với danh từ không đếm được.",
+        "distractorBreakdown": {
+          "many": "'many' chỉ đi với danh từ đếm được số nhiều, không đi với danh từ không đếm được 'money'.",
+          "a large number of": "'a large number of' chỉ đi với danh từ đếm được số nhiều, không đi với 'money'.",
+          "few": "'few' chỉ đi với danh từ đếm được số nhiều và mang nghĩa 'rất ít', sai cả ngữ pháp lẫn ngữ nghĩa 'very rich'."
+        }
+      },
+      "id": "ex_22"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "She put too …......... sugar in the coffee. It became so sweet that I couldn't drink it.",
+      "options": [
+        "one another",
+        "much",
+        "other",
+        "few"
+      ],
+      "correctAnswer": "much",
+      "explanation": {
+        "translation": "Cô ấy cho quá nhiều đường vào cà phê. Nó trở nên ngọt đến mức tôi không thể uống được.",
+        "keySignal": "too ... sugar (danh từ không đếm được)",
+        "rule": "too much + N (không đếm được): quá nhiều cái gì đó.",
+        "whyCorrect": "Danh từ 'sugar' (đường) là danh từ không đếm được nên đi với lượng từ 'much' trong cụm 'too much'.",
+        "distractorBreakdown": {
+          "one another": "Là đại từ tương hỗ mang nghĩa 'lẫn nhau', không đứng sau 'too' để bổ nghĩa cho danh từ 'sugar'.",
+          "other": "Nghĩa là 'khác', không kết hợp với 'too' để chỉ số lượng nhiều ('too other' sai ngữ pháp).",
+          "few": "Chỉ dùng với danh từ đếm được số nhiều, không đi với danh từ không đếm được 'sugar'."
+        }
+      },
+      "id": "ex_23"
+    },
+    {
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "The corporate executive committee [A] is about to unveil [B] its comprehensive overseas expansion strategy [C] next December [D].",
+      "prompt": "…...... the children are ill-prepared for employment.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "Much of",
+        "Most",
+        "None of",
+        "Each of"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "None of",
       "explanation": {
-        "translation": "Ủy ban điều hành doanh nghiệp dự kiến công bố chiến lược mở rộng ra thị trường nước ngoài toàn diện vào tháng 12 tới.",
-        "keySignal": "Mốc thời gian tương lai xa <mark>next December</mark> (tháng 12 tới) mâu thuẫn hoàn toàn với cấu trúc tương lai tức thì.",
-        "rule": "Bẫy lạm dụng 'Be about to + V': Cấu trúc 'be about to + V' chỉ diễn tả sự việc sắp xảy ra ngay trong tích tắc (imminent future), tuyệt đối không đi kèm mốc thời gian xa trong tương lai như 'next month' hay 'next December'.",
-        "whyCorrect": "Phần gạch chân [B] 'is about to unveil' xung đột nghiêm trọng với trạng từ 'next December'. Cần sửa thành cấu trúc kế hoạch tương lai: 'is going to unveil' hoặc 'is scheduled to unveil' / 'plans to unveil'.",
+        "translation": "Không đứa trẻ nào trong số đó được chuẩn bị tốt cho công việc.",
+        "keySignal": "... the children are (có 'the', N đếm được số nhiều, V số nhiều 'are')",
+        "rule": "None of + the/tính từ sở hữu + N đếm được số nhiều + V (số nhiều/số ít); loại trừ các đáp án không đi với 'the' hoặc bắt buộc chia V số ít.",
+        "whyCorrect": "Sau chỗ trống có 'the children' (có mạo từ 'the') và động từ số nhiều 'are', nên 'None of' là phương án duy nhất đúng ngữ pháp trong 4 lựa chọn.",
         "distractorBreakdown": {
-          "A (The corporate executive committee)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ tập hợp làm chủ ngữ ngôi thứ ba số ít.",
-          "C (its comprehensive overseas expansion strategy)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm tân ngữ trực tiếp với tính từ sở hữu 'its' quy chiếu về 'committee'.",
-          "D (next December)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm trạng từ chỉ mốc thời gian cụ thể trong tương lai."
+          "Much of": "'Much of' chỉ dùng với danh từ không đếm được và chia động từ số ít, không dùng với 'the children'.",
+          "Most": "'Most' đứng trực tiếp trước danh từ không có mạo từ (Most children), muốn có 'the' bắt buộc phải dùng 'Most of the children'.",
+          "Each of": "'Each of + the + N số nhiều' luôn đi với động từ chia ở ngôi thứ ba số ít ('is'), không khớp với 'are'."
         }
-      }
+      },
+      "id": "ex_24"
     },
     {
-      "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "Once the independent compliance auditors [A] will complete [B] their comprehensive inspection of the manufacturing plant, they will submit [C] a certified evaluation report [D].",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "There were ….........different nationalities in my class and we had to speak English.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "another",
+        "much",
+        "none",
+        "many"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "many",
       "explanation": {
-        "translation": "Một khi các kiểm toán viên tuân thủ độc lập hoàn thành cuộc kiểm tra toàn diện đối với nhà máy sản xuất, họ sẽ nộp một bản báo cáo đánh giá có chứng nhận.",
-        "keySignal": "Liên từ phụ thuộc chỉ điều kiện thời gian <mark>Once</mark> (một khi) đứng đầu mệnh đề trạng ngữ.",
-        "rule": "Quy tắc liên từ 'Once': Tương tự như 'as soon as' và 'when', mệnh đề đi liền sau liên từ thời gian 'Once' tuyệt đối không dùng 'will', bắt buộc phải dùng thì Hiện tại đơn hoặc Hiện tại hoàn thành.",
-        "whyCorrect": "Phần gạch chân [B] 'will complete' vi phạm quy tắc cấm dùng 'will' trong mệnh đề trạng ngữ chỉ thời gian. Cần sửa thành 'complete' (hoặc 'have completed' để nhấn mạnh tính hoàn tất).",
+        "translation": "Có nhiều quốc tịch khác nhau trong lớp tôi và chúng tôi phải nói tiếng Anh.",
+        "keySignal": "were ... different nationalities (động từ số nhiều, N đếm được số nhiều)",
+        "rule": "many + N đếm được số nhiều: nhiều cái gì đó.",
+        "whyCorrect": "'Nationalities' là danh từ đếm được số nhiều và động từ 'were' chia số nhiều nên cần lượng từ 'many'.",
         "distractorBreakdown": {
-          "A (the independent compliance auditors)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ số nhiều làm chủ ngữ cho mệnh đề thời gian.",
-          "C (they will submit)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Mệnh đề chính chia ở thì Tương lai đơn để chỉ hành động xảy ra sau.",
-          "D (a certified evaluation report)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ làm tân ngữ với quá khứ phân từ 'certified' đóng vai trò tính từ."
+          "another": "'Another' đi với danh từ đếm được số ít, không đi với 'nationalities'.",
+          "much": "'Much' chỉ đi với danh từ không đếm được, không đi với 'nationalities'.",
+          "none": "'None' là đại từ, không đứng trực tiếp trước cụm danh từ 'different nationalities' (muốn bổ nghĩa phải có 'of')."
         }
-      }
+      },
+      "id": "ex_25"
     },
     {
-      "id": "ex_11",
-      "type": "cloze",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Full-time researchers at Healthy Food Laboratory are required to submit a report on their research _____ six months.",
+      "options": [
+        "some",
+        "several",
+        "every",
+        "most"
+      ],
+      "correctAnswer": "every",
+      "explanation": {
+        "translation": "Các nhà nghiên cứu toàn thời gian tại Phòng thí nghiệm Healthy Food được yêu cầu nộp báo cáo về nghiên cứu của họ mỗi sáu tháng một lần.",
+        "keySignal": "submit a report ... _____ six months",
+        "rule": "every + số đếm + danh từ thời gian số nhiều: diễn đạt tần suất định kỳ (mỗi 6 tháng một lần).",
+        "whyCorrect": "Cụm every six months diễn đạt tần suất định kỳ 6 tháng một lần rất phổ biến trong bài thi TOEIC.",
+        "distractorBreakdown": {
+          "some": "some + số đếm + danh từ thời gian mang nghĩa khoảng chừng/ước lượng, không diễn đạt tần suất định kỳ.",
+          "several": "several mang nghĩa một vài, không kết hợp với số đếm six.",
+          "most": "most không kết hợp trực tiếp trước cụm số đếm six months để chỉ tần suất."
+        }
+      },
+      "id": "ex_26"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Please give ______ a transcript of the speech for Wednesday’s presentation.",
+      "options": [
+        "everyone",
+        "anyone",
+        "themselves",
+        "which"
+      ],
+      "correctAnswer": "everyone",
+      "explanation": {
+        "translation": "Vui lòng phát cho mọi người bản ghi chép bài phát biểu cho buổi thuyết trình vào thứ Tư.",
+        "keySignal": "Please give ______ a transcript of the speech",
+        "rule": "Đại từ bất định everyone (mọi người) dùng làm tân ngữ chỉ người nhận trong câu yêu cầu/mệnh lệnh khẳng định.",
+        "whyCorrect": "Cấu trúc give + O (người nhận) + O (vật) cần một đại từ chỉ người phù hợp ngữ cảnh phát tài liệu cho tập thể là everyone.",
+        "distractorBreakdown": {
+          "anyone": "Trong câu mệnh lệnh khẳng định phân phát tài liệu cho tập thể tham gia thuyết trình, dùng everyone (mọi người) thay vì anyone (bất kỳ ai bất kể đối tượng).",
+          "themselves": "Đại từ phản thân không đứng đầu tân ngữ gián tiếp khi câu mệnh lệnh không có chủ ngữ số nhiều ngôi thứ ba tương ứng.",
+          "which": "Đại từ quan hệ dùng cho vật, không làm tân ngữ chỉ người nhận sau give trong câu đơn."
+        }
+      },
+      "id": "ex_27"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "After a lengthy debate, it was decided that there was _____ need to purchase additional office equipment",
+      "options": [
+        "no",
+        "not",
+        "none",
+        "never"
+      ],
+      "correctAnswer": "no",
+      "explanation": {
+        "translation": "Sau một cuộc tranh luận dài, người ta quyết định rằng không cần thiết phải mua thêm thiết bị văn phòng.",
+        "keySignal": "there was _____ need to purchase",
+        "rule": "There is/was no need to V: không cần thiết phải làm gì (\"no\" là từ hạn định đứng trực tiếp trước danh từ).",
+        "whyCorrect": "Chỗ trống đứng ngay trước danh từ \"need\" nên cần từ hạn định phủ định \"no\" (cụm cố định: there is no need to V).",
+        "distractorBreakdown": {
+          "not": "Là phó từ phủ định, dùng để phủ định động từ, tính từ hoặc đi kèm mạo từ (not a/any need), không đứng trực tiếp trước danh từ đếm được/không đếm được dạng khẳng định như \"need\" ở đây.",
+          "none": "Là đại từ (\"không cái nào\"), đứng độc lập thay thế cho danh từ hoặc đi với \"of\", không đứng trực tiếp trước danh từ \"need\".",
+          "never": "Là trạng từ chỉ tần suất, bổ nghĩa cho động từ, không bổ nghĩa trực tiếp cho danh từ \"need\"."
+        }
+      },
+      "id": "ex_28"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Of the three engineers, one is very experienced, but ______ are not.",
+      "options": [
+        "another",
+        "the other",
+        "the others",
+        "other"
+      ],
+      "correctAnswer": "the others",
+      "explanation": {
+        "translation": "Trong ba kỹ sư, một người rất có kinh nghiệm, nhưng những người còn lại thì không.",
+        "keySignal": "Of the three engineers, one is ..., but ______ are not",
+        "rule": "Trong một nhóm có 3 đối tượng xác định: one is... (1 người), the others are... (những người còn lại, số nhiều xác định).",
+        "whyCorrect": "Nhóm gồm 3 kỹ sư đã xác định; đã nhắc 1 người (\"one\"), nên phần còn lại gồm 2 kỹ sư xác định (động từ \"are\" số nhiều) phải dùng đại từ \"the others\".",
+        "distractorBreakdown": {
+          "another": "Dùng với danh từ/động từ số ít (\"một cái khác chưa xác định\"), không đi với động từ số nhiều \"are\".",
+          "the other": "Khi đứng một mình làm đại từ, \"the other\" chỉ 1 đối tượng còn lại (số ít), không hòa hợp với \"are\".",
+          "other": "Là tính từ, bắt buộc phải có danh từ đi kèm phía sau (other + N số nhiều), không đứng một mình làm chủ ngữ."
+        }
+      },
+      "id": "ex_29"
+    },
+    {
+      "type": "choice",
       "difficulty": 1,
-      "prompt": "Listen to that terrible rattling sound in the central turbine! The entire generator unit <u>_______</u> (break) down at any moment if the engineer does not cut the power.",
-      "options": [],
-      "correctAnswer": "is going to break",
+      "prompt": "Laguna National Park's _______ campsites make it a popular destination with outdoor enthusiasts",
+      "options": [
+        "many",
+        "every",
+        "each",
+        "much"
+      ],
+      "correctAnswer": "many",
       "explanation": {
-        "translation": "Hãy lắng nghe tiếng lạch cạch khủng khiếp đó trong tuabin trung tâm kìa! Toàn bộ tổ máy phát điện sắp hỏng đến nơi bất kỳ lúc nào nếu kỹ sư không ngắt nguồn điện.",
-        "keySignal": "Lời cảnh báo dựa trên thính giác tại hiện trường <mark>Listen to that terrible rattling sound...</mark>.",
-        "rule": "Auditory Evidence & Imminent Future: Khi có bằng chứng âm thanh/vật lý rõ rệt ngay trước mắt báo trước một sự cố hiển nhiên, người bản xứ dùng 'be going to + V_bare'.",
-        "whyCorrect": "Tiếng kêu lạch cạch bất thường là bằng chứng trực quan cho thấy máy phát điện sắp bị hỏng. Chủ ngữ 'The entire generator unit' là số ít nên đi với <span style=\"color: #22c55e; font-weight: bold;\">'is going to break'</span>.",
+        "translation": "Nhiều khu cắm trại của Công viên Quốc gia Laguna khiến nơi đây trở thành điểm đến phổ biến đối với những người yêu thích hoạt động ngoài trời.",
+        "keySignal": "_______ campsites make it",
+        "rule": "'Many' đi với danh từ đếm được số nhiều; 'each/every' đi với danh từ đếm được số ít; 'much' đi với danh từ không đếm được.",
+        "whyCorrect": "'campsites' là danh từ đếm được số nhiều (và động từ chính 'make' chia số nhiều), nên chọn lượng từ 'many'.",
         "distractorBreakdown": {
-          "will break": "Kém chính xác vì 'will' mang tính phỏng đoán chủ quan, không thể hiện được tính tất yếu phát sinh từ bằng chứng âm thanh thực tế đang nghe thấy.",
-          "breaks": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại đơn chỉ diễn tả lịch trình hoặc chân lý hiển nhiên, không dùng cho sự cố khẩn cấp sắp diễn ra.",
-          "are going to break": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> lỗi hòa hợp chủ-vị vì chủ ngữ 'The entire generator unit' là danh từ số ít."
+          "every": "Chỉ đi với danh từ đếm được số ít, không đi với danh từ số nhiều 'campsites'.",
+          "each": "Chỉ đi với danh từ đếm được số ít, không dùng với 'campsites'.",
+          "much": "Chỉ đi với danh từ không đếm được, không dùng cho danh từ đếm được số nhiều 'campsites'."
         }
-      }
+      },
+      "id": "ex_30"
     },
     {
-      "id": "ex_12",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "Dr. Aris <u>_______</u> (deliver) the keynote address at the International Arbitration Summit in Geneva next Thursday; her plane tickets and accommodation have already been finalized.",
-      "options": [],
-      "correctAnswer": "is delivering",
-      "explanation": {
-        "translation": "Tiến sĩ Aris sẽ trình bày bài diễn văn khai mạc tại Hội nghị Thượng đỉnh Trọng tài Quốc tế ở Geneva vào thứ Năm tới; vé máy bay và chỗ ở của bà đã được hoàn tất xong xuôi.",
-        "keySignal": "Bằng chứng chuẩn bị thực tế đã hoàn thành 100% (<mark>plane tickets and accommodation have already been finalized</mark>) kết hợp mốc thời gian cụ thể (<mark>next Thursday</mark>).",
-        "rule": "Fixed Personal Arrangement (Sự sắp xếp cá nhân đã chốt): Khi các bước chuẩn bị (mua vé, đặt phòng) đã hoàn tất và lịch trình đã chốt cố định, thì Hiện tại tiếp diễn (Present Continuous) là hình thái chuẩn mực nhất.",
-        "whyCorrect": "Hành động có sự chuẩn bị và cam kết thực tế chắc chắn, chủ ngữ 'Dr. Aris' là ngôi thứ ba số ít nên chia <span style=\"color: #22c55e; font-weight: bold;\">'is delivering'</span>.",
-        "distractorBreakdown": {
-          "will deliver": "Kém chuẩn xác vì không thể hiện được mức độ sắp xếp chu đáo và các khâu chuẩn bị cụ thể đã hoàn thành.",
-          "delivers": "Không tối ưu vì đây là lịch trình cá nhân của một chuyên gia đi công tác, không phải thời khóa biểu công cộng cố định muôn thuở.",
-          "is going to deliver": "Dù có thể chấp nhận trong giao tiếp thông thường, 'is delivering' là phương án vượt trội và chính xác tuyệt đối trong văn phong học thuật/công sở khi khâu đặt vé đã xong."
-        }
-      }
-    },
-    {
-      "id": "ex_13",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "The automated packaging line will commence final dispatch operations as soon as the terminal scanner <u>_______</u> (verify) the barcode on each container.",
-      "options": [],
-      "correctAnswer": "verifies",
-      "explanation": {
-        "translation": "Dây chuyền đóng gói tự động sẽ bắt đầu các hoạt động xuất hàng cuối cùng ngay khi máy quét tại ga xác minh mã vạch trên từng thùng hàng.",
-        "keySignal": "Liên từ chỉ thời gian trong tương lai <mark>as soon as</mark> đi sau mệnh đề chính dùng <mark>will commence</mark>.",
-        "rule": "Future Time Clauses: Trong mệnh đề phụ bắt đầu bằng liên từ thời gian 'as soon as', động từ bắt buộc chia ở thì Hiện tại đơn (Present Simple) để làm mốc điều kiện cho thì tương lai ở mệnh đề chính.",
-        "whyCorrect": "Chủ ngữ 'the terminal scanner' là danh từ số ít, do đó động từ 'verify' đổi 'y' thành 'i' và thêm 'es' tạo thành <span style=\"color: #22c55e; font-weight: bold;\">'verifies'</span>. (Dạng 'has verified' cũng đúng về ngữ pháp hoàn tất nhưng <span style=\"color: #22c55e; font-weight: bold;\">'verifies'</span> là đáp án chuẩn mực trực tiếp nhất).",
-        "distractorBreakdown": {
-          "will verify": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> lỗi nghiêm trọng vì 'will' không bao giờ được phép xuất hiện trong mệnh đề trạng ngữ chỉ thời gian.",
-          "is verifying": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại tiếp diễn không diễn tả điều kiện tiên quyết trong mệnh đề thời gian tương lai.",
-          "verified": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì Quá khứ đơn không thể làm mệnh đề điều kiện thời gian cho hành động tương lai 'will commence'."
-        }
-      }
-    },
-    {
-      "id": "ex_14",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 1,
-      "prompt": "Colleague A: 'We don't have enough printed marketing brochures for the client orientation this afternoon.' - Colleague B: 'Don't stress about it; I <u>_______</u> (print) forty additional copies right away.'",
-      "options": [],
-      "correctAnswer": "will print",
+      "prompt": "_______ of the new employees were able to attend the orientation",
+      "options": [
+        "Most",
+        "Other",
+        "Else",
+        "Another"
+      ],
+      "correctAnswer": "Most",
       "explanation": {
-        "translation": "Đồng nghiệp A: 'Chúng ta không có đủ tài liệu quảng cáo in sẵn cho buổi định hướng khách hàng chiều nay.' - Đồng nghiệp B: 'Đừng lo lắng về việc đó; tôi sẽ in thêm 40 bản ngay bây giờ.'",
-        "keySignal": "Ngữ cảnh đối thoại tức thời, lời trấn an 'Don't stress about it' và trạng từ chỉ hành động tức thì <mark>right away</mark>.",
-        "rule": "Instant Offer & Spontaneous Decision: Khi người nói quyết định thực hiện một hành động hoặc đưa ra lời đề nghị giúp đỡ ngay tại thời điểm nghe thấy thông tin, ta dùng 'will + V_bare'.",
-        "whyCorrect": "Người đồng nghiệp B đưa ra quyết định in thêm tài liệu bộc phát tại chỗ nhằm giải quyết vấn đề của người A, do đó đáp án chuẩn mực là <span style=\"color: #22c55e; font-weight: bold;\">'will print'</span>.",
+        "translation": "Hầu hết các nhân viên mới đều có thể tham dự buổi định hướng.",
+        "keySignal": "_______ of the new employees were able to",
+        "rule": "'Most of the + danh từ số nhiều' đi với động từ chia số nhiều (đa số ai/cái gì đó).",
+        "whyCorrect": "Cấu trúc 'Most of the + danh từ số nhiều + V số nhiều' đúng cả về ngữ pháp ('were') và nghĩa ('đa số nhân viên mới').",
         "distractorBreakdown": {
-          "am printing": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì B chưa hề thực hiện hành động in trước đó, đây mới chỉ là quyết định vừa đưa ra trong lời nói.",
-          "am going to print": "Không tự nhiên bằng 'will print' vì 'be going to' ngụ ý ý định đã được trăn trở từ trước khi người A thông báo thiếu tài liệu.",
-          "print": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Hiện tại đơn không dùng để diễn đạt phản ứng hay lời hứa hành động bộc phát trong giao tiếp."
+          "Other": "Không đứng độc lập trong cấu trúc 'Other of the + N' để làm chủ ngữ.",
+          "Else": "Là từ bổ nghĩa đứng sau đại từ bất định ('someone else', 'nothing else'), không dùng trước 'of'.",
+          "Another": "'Another of the + N số nhiều' luôn đi với động từ chia số ít, không hợp với 'were'."
         }
-      }
+      },
+      "id": "ex_31"
     },
     {
-      "id": "ex_15",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "According to the official cross-border rail timetable, the overnight express to Zurich <u>_______</u> (depart) from platform 3 at 22:45 tonight.",
-      "options": [],
-      "correctAnswer": "departs",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "_______ session offers an insight into how consumers from different cultures think about fashion trends",
+      "options": [
+        "Each",
+        "All",
+        "Fewer",
+        "Other"
+      ],
+      "correctAnswer": "Each",
       "explanation": {
-        "translation": "Theo thời khóa biểu đường sắt xuyên biên giới chính thức, chuyến tàu tốc hành qua đêm đi Zurich sẽ khởi hành từ sân ga số 3 vào lúc 22:45 tối nay.",
-        "keySignal": "Cụm từ chỉ thời gian biểu chính thức của ngành đường sắt <mark>According to the official cross-border rail timetable</mark>.",
-        "rule": "Present Simple for Official Schedules: Lịch trình cố định của các phương tiện giao thông công cộng (tàu hỏa, máy bay, xe buýt) khi nói về tương lai bắt buộc chia ở thì Hiện tại đơn (Present Simple).",
-        "whyCorrect": "Chủ ngữ 'the overnight express to Zurich' là danh từ số ít chỉ chuyến tàu cụ thể, động từ 'depart' thêm 's' thành <span style=\"color: #22c55e; font-weight: bold;\">'departs'</span>.",
+        "translation": "Mỗi phiên thảo luận đều mang lại góc nhìn sâu sắc về cách người tiêu dùng từ các nền văn hóa khác nhau suy nghĩ về xu hướng thời trang.",
+        "keySignal": "_______ session offers",
+        "rule": "'Each + danh từ đếm được số ít' đi với động từ chia số ít.",
+        "whyCorrect": "'session' là danh từ đếm được số ít và động từ 'offers' chia số ít, nên chỉ có 'Each' phù hợp.",
         "distractorBreakdown": {
-          "will depart": "Không chuẩn mực trong văn phong thi cử và tiếng Anh chuẩn bản xứ khi đã có thời gian biểu in sẵn ('rail timetable').",
-          "is departing": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì đây là lịch trình cố định của hệ thống đường sắt quốc gia, không phải sự thu xếp cá nhân.",
-          "is going to depart": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> phong cách ngôn ngữ vì 'be going to' diễn tả ý định hoặc phán đoán, không dùng cho bảng giờ tàu xe cố định."
+          "All": "Khi đi với danh từ đếm được, 'all' yêu cầu danh từ số nhiều và động từ số nhiều ('All sessions offer'), không hợp với 'session offers'.",
+          "Fewer": "Chỉ đi với danh từ đếm được số nhiều ('fewer sessions'), không đi với danh từ số ít 'session'.",
+          "Other": "Khi mang nghĩa 'khác', đứng trước danh từ đếm được số ít phải dùng 'another' hoặc 'the other', không dùng 'other' trần."
         }
-      }
+      },
+      "id": "ex_32"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ renowned urban planners have contributed to the city's ever changing urban landscape for decades",
+      "options": [
+        "Whoever",
+        "Many",
+        "Every",
+        "Most of"
+      ],
+      "correctAnswer": "Many",
+      "explanation": {
+        "translation": "Nhiều nhà quy hoạch đô thị danh tiếng đã đóng góp vào diện mạo đô thị không ngừng thay đổi của thành phố suốt nhiều thập kỷ.",
+        "keySignal": "_______ renowned urban planners have contributed",
+        "rule": "'Many + danh từ số nhiều' không cần 'of + the'; ngược lại 'Most of' bắt buộc phải có từ hạn định (the/these/his...) theo sau.",
+        "whyCorrect": "Phía sau chỗ trống là cụm danh từ số nhiều không có mạo từ 'the' và động từ 'have contributed' chia số nhiều, nên chọn 'Many'.",
+        "distractorBreakdown": {
+          "Whoever": "Nghĩa là 'bất kỳ ai', dùng làm chủ ngữ/tân ngữ mệnh đề chứ không đứng trước cụm danh từ 'renowned urban planners' làm lượng từ.",
+          "Every": "Chỉ đi với danh từ đếm được số ít và động từ số ít, sai với 'planners have'.",
+          "Most of": "Bẫy kinh điển: sau 'Most of' bắt buộc phải có từ hạn định ('the/these/our...') trước danh từ; ở đây không có 'the' nên sai."
+        }
+      },
+      "id": "ex_33"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "No more than 4 passengers are permitted in _______ taxi operated by the Halligan Company",
+      "options": [
+        "any",
+        "all",
+        "some",
+        "such"
+      ],
+      "correctAnswer": "any",
+      "explanation": {
+        "translation": "Không được phép chở quá 4 hành khách trên bất kỳ chiếc taxi nào do Công ty Halligan vận hành.",
+        "keySignal": "No more than 4 passengers ... in _______ taxi operated by",
+        "rule": "'Any + danh từ đếm được số ít' mang nghĩa 'bất kỳ ... nào', thường dùng trong câu phủ định, giới hạn hoặc quy định chung.",
+        "whyCorrect": "Danh từ 'taxi' ở dạng đếm được số ít và câu nêu quy định hạn chế ('No more than 4 passengers'), nên dùng 'any' với nghĩa 'bất kỳ chiếc taxi nào'.",
+        "distractorBreakdown": {
+          "all": "Đi với danh từ đếm được số nhiều ('all taxis'), không đi với danh từ số ít 'taxi'.",
+          "some": "Với danh từ đếm được số ít, 'some' mang nghĩa 'một chiếc nào đó', không phù hợp cho quy định chung ('bất kỳ chiếc nào').",
+          "such": "Trước danh từ đếm được số ít phải có mạo từ 'a/an' ('such a taxi'), thiếu 'a' nên sai ngữ pháp."
+        }
+      },
+      "id": "ex_34"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Sosna sells more than 50 million dollars worth of mineral water a year, _______ of which is consumed in Europe",
+      "options": [
+        "half",
+        "every",
+        "few",
+        "each"
+      ],
+      "correctAnswer": "half",
+      "explanation": {
+        "translation": "Sosna bán lượng nước khoáng trị giá hơn 50 triệu đô la mỗi năm, một nửa trong số đó được tiêu thụ tại châu Âu.",
+        "keySignal": "mineral water ... _______ of which is consumed",
+        "rule": "'Half of + danh từ không đếm được / số ít' chia động từ ở dạng số ít; 'half of + đại từ quan hệ (which)' giữ nguyên quy tắc hòa hợp theo danh từ thay thế.",
+        "whyCorrect": "'which' thay thế cho lượng nước khoáng ('mineral water', không đếm được) nên động từ chia số ít 'is consumed', chỉ có 'half' dùng được với danh từ không đếm được và cấu trúc 'half of which'.",
+        "distractorBreakdown": {
+          "every": "Không có cấu trúc 'every of which' (chỉ có 'every one of which'), và không dùng cho danh từ không đếm được 'mineral water'.",
+          "few": "Chỉ thay cho danh từ đếm được số nhiều với động từ số nhiều ('are'), không khớp với 'mineral water' và động từ 'is'.",
+          "each": "Chỉ dùng cho từng đơn vị đếm được riêng lẻ, không dùng cho danh từ không đếm được 'mineral water'."
+        }
+      },
+      "id": "ex_35"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Without exception, _______ employees must undergo on-the-job training to enhance their skills",
+      "options": [
+        "every",
+        "all",
+        "a lot",
+        "few"
+      ],
+      "correctAnswer": "all",
+      "explanation": {
+        "translation": "Không có ngoại lệ, tất cả nhân viên đều phải trải qua đào tạo tại chỗ để nâng cao kỹ năng.",
+        "keySignal": "Without exception, _______ employees must undergo",
+        "rule": "'All + danh từ đếm được số nhiều' diễn tả 'tất cả'; lưu ý phân biệt 'every + N số ít' và 'all + N số nhiều'.",
+        "whyCorrect": "'employees' là danh từ số nhiều và ngữ cảnh 'Without exception' (không có ngoại lệ) yêu cầu nghĩa 'tất cả', nên chọn 'all'.",
+        "distractorBreakdown": {
+          "every": "Chỉ đi với danh từ đếm được số ít ('every employee'), không đi với danh từ số nhiều 'employees'.",
+          "a lot": "Thiếu giới từ 'of' ('a lot of employees'), không đứng trực tiếp trước danh từ.",
+          "few": "Mang nghĩa 'rất ít, hầu như không', mâu thuẫn hoàn toàn với cụm 'Without exception' (Không có ngoại lệ)."
+        }
+      },
+      "id": "ex_36"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The Cottonwood Gallery guarantees that _______ of the items it sells is an original and comes with an official certificate of authenticity",
+      "options": [
+        "many",
+        "each",
+        "both",
+        "all"
+      ],
+      "correctAnswer": "each",
+      "explanation": {
+        "translation": "Phòng trưng bày Cottonwood đảm bảo rằng mỗi món đồ được bán ra đều là bản gốc và đi kèm giấy chứng nhận xác thực chính thức.",
+        "keySignal": "_______ of the items ... is an original and comes",
+        "rule": "'Each of the + danh từ số nhiều + V số ít' (mỗi món trong số đó đều...). Đây là cấu trúc hòa hợp chủ-vị rất hay gặp trong TOEIC.",
+        "whyCorrect": "Dù phía sau 'of' là danh từ số nhiều 'the items', hai động từ chính 'is' và 'comes' đều chia số ít, nên từ đứng đầu phải là 'each'.",
+        "distractorBreakdown": {
+          "many": "'Many of the items' luôn chia động từ số nhiều ('are ... come'), không khớp với 'is ... comes'.",
+          "both": "Chỉ dùng cho 2 đối tượng và động từ luôn chia số nhiều ('are'), sai với 'is'.",
+          "all": "Khi thay cho danh từ đếm được số nhiều ('the items'), động từ phải chia số nhiều ('are'), không hợp với 'is'."
+        }
+      },
+      "id": "ex_37"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Even though Cabrera Pictures and Marcella Images make different films, _______ are successful movie studios.",
+      "options": [
+        "several",
+        "everybody",
+        "some",
+        "both"
+      ],
+      "correctAnswer": "both",
+      "explanation": {
+        "translation": "Mặc dù Cabrera Pictures và Marcella Images sản xuất những bộ phim khác nhau, cả hai đều là những hãng phim thành công.",
+        "keySignal": "Cabrera Pictures and Marcella Images ... _______ are successful",
+        "rule": "'Both' dùng thay thế cho đúng 2 đối tượng đã nhắc trước đó và luôn đi với động từ chia số nhiều.",
+        "whyCorrect": "Mệnh đề trước nhắc đến đúng 2 hãng phim ('Cabrera Pictures and Marcella Images') và mệnh đề sau có động từ số nhiều 'are', nên chọn 'both'.",
+        "distractorBreakdown": {
+          "several": "Mang nghĩa 'một vài' (thường từ 3 trở lên), không chính xác khi phía trước chỉ nêu đích danh 2 hãng phim.",
+          "everybody": "Chỉ dùng cho người ('mọi người') và đi với động từ số ít, không thay cho 2 hãng phim với động từ 'are'.",
+          "some": "Mang nghĩa 'một số', không thể hiện sự đối lập rõ ràng 'cả hai đều thành công' sau mệnh đề 'Even though'."
+        }
+      },
+      "id": "ex_38"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "We will review all four custodial-service bids and choose _______ that suits our needs.",
+      "options": [
+        "some",
+        "one",
+        "others",
+        "either"
+      ],
+      "correctAnswer": "one",
+      "explanation": {
+        "translation": "Chúng tôi sẽ xem xét cả bốn hồ sơ dự thầu dịch vụ vệ sinh và chọn một hồ sơ phù hợp với nhu cầu của mình.",
+        "keySignal": "all four custodial-service bids; that suits (động từ số ít)",
+        "rule": "Dùng đại từ bất định one để thay thế cho một danh từ đếm được số ít (một cái trong nhóm nhiều hơn 2 đối tượng) và chia động từ số ít theo sau.",
+        "whyCorrect": "Phía trước có 4 hồ sơ dự thầu (four bids) và phía sau mệnh đề quan hệ có động từ chia số ít suits, nên cần đại từ số ít one (một cái trong số 4 cái đó).",
+        "distractorBreakdown": {
+          "some": "Khi thay thế cho danh từ đếm được số nhiều (bids), some mang nghĩa \"một vài\" nên động từ phía sau phải chia số nhiều (suit), không khớp với suits.",
+          "others": "Đại từ số nhiều (những cái khác), không thể đi với động từ chia số ít suits.",
+          "either": "Chỉ dùng khi lựa chọn giữa 2 đối tượng, trong khi câu nêu rõ có 4 hồ sơ dự thầu (all four bids)."
+        }
+      },
+      "id": "ex_39"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The local government provides tax exemptions to _______ small business owners in the city.",
+      "options": [
+        "most",
+        "every",
+        "several",
+        "all"
+      ],
+      "correctAnswer": "all",
+      "explanation": {
+        "translation": "Chính quyền địa phương miễn thuế cho tất cả các chủ doanh nghiệp nhỏ trong thành phố.",
+        "keySignal": "small business owners (danh từ đếm được số nhiều); ngữ cảnh chính sách công",
+        "rule": "all + danh từ đếm được số nhiều (hoặc danh từ không đếm được) mang nghĩa \"tất cả\"; every chỉ đi với danh từ đếm được số ít.",
+        "whyCorrect": "Danh từ phía sau là small business owners (số nhiều) nên loại every; về nghĩa chính sách miễn thuế của chính quyền địa phương áp dụng cho toàn bộ đối tượng đủ điều kiện nên all là phù hợp nhất.",
+        "distractorBreakdown": {
+          "most": "Mang nghĩa \"hầu hết\", kém tự nhiên hơn all trong văn phong chính sách ưu đãi thuế phổ quát của chính quyền địa phương.",
+          "every": "Bắt buộc đi với danh từ đếm được số ít, không thể đứng trước danh từ số nhiều small business owners.",
+          "several": "Mang nghĩa \"một vài\", không hợp ngữ cảnh chính sách miễn thuế của chính quyền dành cho cộng đồng doanh nghiệp nhỏ trong thành phố."
+        }
+      },
+      "id": "ex_40"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Most senior managers approved the architect’s proposal for the office layout, although _______ expressed concerns about the cost.",
+      "options": [
+        "one",
+        "one another",
+        "each other",
+        "other"
+      ],
+      "correctAnswer": "one",
+      "explanation": {
+        "translation": "Hầu hết các quản lý cấp cao đã phê duyệt đề xuất của kiến trúc sư về bố cục văn phòng, mặc dù một người đã bày tỏ lo ngại về chi phí.",
+        "keySignal": "Most senior managers ... although _______ expressed concerns",
+        "rule": "Đại từ bất định one có thể đứng độc lập làm chủ ngữ để chỉ \"một người\" trong nhóm đối tượng đã nhắc trước đó; đại từ tương hỗ each other / one another không làm chủ ngữ.",
+        "whyCorrect": "Chỗ trống đứng trước động từ expressed làm chủ ngữ và tương phản với Most senior managers ở mệnh đề trước, chỉ có one đứng độc lập làm chủ ngữ hợp lệ cả về ngữ pháp lẫn nghĩa.",
+        "distractorBreakdown": {
+          "one another": "Đại từ tương hỗ (\"lẫn nhau\"), chỉ làm tân ngữ chứ không làm chủ ngữ của động từ expressed.",
+          "each other": "Đại từ tương hỗ (\"lẫn nhau\"), chỉ làm tân ngữ chứ không làm chủ ngữ của mệnh đề.",
+          "other": "Là từ hạn định cần có danh từ theo sau (other managers) hoặc phải ở dạng đại từ others mới đứng độc lập làm chủ ngữ được."
+        }
+      },
+      "id": "ex_41"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Hoonton Realty clients can search property listings in _______ neighborhood by using a special online database.",
+      "options": [
+        "other",
+        "several",
+        "all",
+        "any"
+      ],
+      "correctAnswer": "any",
+      "explanation": {
+        "translation": "Khách hàng của Hoonton Realty có thể tìm kiếm danh sách bất động sản ở bất kỳ khu phố nào bằng cách sử dụng cơ sở dữ liệu trực tuyến chuyên biệt.",
+        "keySignal": "in _______ neighborhood (danh từ đếm được số ít)",
+        "rule": "any + danh từ đếm được số ít mang nghĩa \"bất kỳ ... nào\"; các lượng từ several, all, other (dạng trần) không đi với danh từ đếm được số ít.",
+        "whyCorrect": "neighborhood là danh từ đếm được số ít nên chỉ có any (bất kỳ khu phố nào) phù hợp cả ngữ pháp và ý nghĩa.",
+        "distractorBreakdown": {
+          "other": "Không đứng trước danh từ đếm được số ít không có từ hạn định phía trước (cần other neighborhoods).",
+          "several": "Bắt buộc đi với danh từ đếm được số nhiều (neighborhoods).",
+          "all": "Đi với danh từ đếm được số nhiều (neighborhoods) hoặc danh từ không đếm được."
+        }
+      },
+      "id": "ex_42"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Because Mount Akoyola is so challenging for climbers, _______ have reached its peak.",
+      "options": [
+        "any",
+        "either",
+        "other",
+        "few"
+      ],
+      "correctAnswer": "few",
+      "explanation": {
+        "translation": "Vì núi Akoyola rất thử thách đối với những người leo núi, nên rất ít người từng lên tới đỉnh của nó.",
+        "keySignal": "so challenging for climbers; _______ have reached (động từ số nhiều)",
+        "rule": "few dùng như đại từ số nhiều mang nghĩa phủ định nhẹ (\"rất ít, hầu như không có ai\"), chia động từ số nhiều theo sau.",
+        "whyCorrect": "Động từ have reached chia số nhiều và vế trước nêu lý do ngọn núi rất khó chinh phục, nên đại từ số nhiều few (rất ít người) khớp hoàn hảo.",
+        "distractorBreakdown": {
+          "any": "Thường dùng trong câu phủ định/nghi vấn hoặc mang nghĩa \"bất kỳ ai\", không hợp với mệnh đề khẳng định chỉ kết quả ít ỏi sau Because... challenging.",
+          "either": "Chỉ \"một trong hai\" và phải chia động từ số ít (has), không đi với have.",
+          "other": "Không đứng độc lập làm đại từ số nhiều (phải dùng others)."
+        }
+      },
+      "id": "ex_43"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "At Razani Marketing, there are _______ opportunities for professional advancement.",
+      "options": [
+        "plenty",
+        "each",
+        "very",
+        "many"
+      ],
+      "correctAnswer": "many",
+      "explanation": {
+        "translation": "Tại Razani Marketing, có rất nhiều cơ hội để thăng tiến trong sự nghiệp.",
+        "keySignal": "there are _______ opportunities (danh từ đếm được số nhiều)",
+        "rule": "many + danh từ đếm được số nhiều; plenty bắt buộc có of khi đứng trước danh từ.",
+        "whyCorrect": "opportunities là danh từ đếm được số nhiều đi sau there are, nên dùng lượng từ many trực tiếp bổ nghĩa cho danh từ.",
+        "distractorBreakdown": {
+          "plenty": "Thiếu giới từ of; cấu trúc đúng phải là plenty of opportunities.",
+          "each": "Đi với danh từ đếm được số ít (each opportunity) và động từ số ít.",
+          "very": "Là trạng từ, chỉ bổ nghĩa cho tính từ hoặc trạng từ khác, không đứng trực tiếp bổ nghĩa cho danh từ opportunities."
+        }
+      },
+      "id": "ex_44"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Investing in _______ properties as possible can be risky but is often lucrative.",
+      "options": [
+        "as much",
+        "as many",
+        "so much",
+        "so many"
+      ],
+      "correctAnswer": "as many",
+      "explanation": {
+        "translation": "Việc đầu tư vào càng nhiều bất động sản càng tốt có thể tiềm ẩn rủi ro nhưng thường mang lại lợi nhuận cao.",
+        "keySignal": "_______ properties as possible (danh từ số nhiều + as possible)",
+        "rule": "Cấu trúc \"càng nhiều ... càng tốt\": as many + danh từ đếm được số nhiều + as possible (hoặc as much + danh từ không đếm được + as possible).",
+        "whyCorrect": "properties là danh từ đếm được số nhiều và phía sau có as possible nên bắt buộc dùng cụm as many.",
+        "distractorBreakdown": {
+          "as much": "much chỉ dùng với danh từ không đếm được, không dùng với danh từ số nhiều properties.",
+          "so much": "much không đi với danh từ đếm được số nhiều và so không dùng trong cấu trúc khẳng định as ... as possible.",
+          "so many": "Không đi với cụm as possible phía sau (cấu trúc chuẩn là as many + N + as possible)."
+        }
+      },
+      "id": "ex_45"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ of Mitesh Sandu’s international performances was filmed for the documentary.",
+      "options": [
+        "All",
+        "Others",
+        "Their own",
+        "Each one"
+      ],
+      "correctAnswer": "Each one",
+      "explanation": {
+        "translation": "Mỗi buổi biểu diễn quốc tế của Mitesh Sandu đều được quay lại cho bộ phim tài liệu.",
+        "keySignal": "_______ of ... international performances was filmed (động từ số ít was)",
+        "rule": "Each one of + danh từ/đại từ số nhiều + động từ chia số ít.",
+        "whyCorrect": "Chủ ngữ đứng trước cụm of + danh từ số nhiều (performances) nhưng động từ chính lại chia số ít (was filmed), nên chỉ có Each one đáp ứng đúng quy tắc hòa hợp chủ-vị.",
+        "distractorBreakdown": {
+          "All": "All of + danh từ số nhiều (performances) đòi hỏi động từ chia số nhiều (were filmed).",
+          "Others": "Không dùng cấu trúc Others of + cụm danh từ xác định và luôn mang nghĩa số nhiều (đi với were).",
+          "Their own": "Sai ngữ pháp khi ghép với of Mitesh Sandu’s... và không phù hợp với động từ số ít was filmed."
+        }
+      },
+      "id": "ex_46"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "With the recent complaints of safety violations, Colbert Airlines will probably have _______ passengers than usual.",
+      "options": [
+        "fewer",
+        "longer",
+        "each",
+        "neither"
+      ],
+      "correctAnswer": "fewer",
+      "explanation": {
+        "translation": "Với những phàn nàn gần đây về các vi phạm an toàn, hãng hàng không Colbert Airlines có thể sẽ có ít hành khách hơn thường lệ.",
+        "keySignal": "_______ passengers than usual (danh từ số nhiều + so sánh hơn than)",
+        "rule": "fewer + danh từ đếm được số nhiều + than (ít hơn); less dùng cho danh từ không đếm được.",
+        "whyCorrect": "Có than usual báo hiệu so sánh hơn và passengers là danh từ đếm được số nhiều, nên dùng fewer (ít hành khách hơn) rất hợp ngữ cảnh.",
+        "distractorBreakdown": {
+          "longer": "Nghĩa \"dài hơn\", không hợp lý khi bổ nghĩa cho danh từ passengers (hành khách).",
+          "each": "Đi với danh từ đếm được số ít và không dùng trong cấu trúc so sánh hơn có than.",
+          "neither": "Đi với danh từ đếm được số ít và không đi với than usual."
+        }
+      },
+      "id": "ex_47"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The committee will discuss each new product presented and select _______ that has the best chance of market success.",
+      "options": [
+        "other",
+        "some",
+        "one",
+        "both"
+      ],
+      "correctAnswer": "one",
+      "explanation": {
+        "translation": "Ủy ban sẽ thảo luận từng sản phẩm mới được trình bày và chọn ra một sản phẩm có cơ hội thành công cao nhất trên thị trường.",
+        "keySignal": "select _______ that has (động từ số ít has)",
+        "rule": "Dùng đại từ bất định one để thay thế cho danh từ đếm được số ít đã nhắc trước đó (product), theo sau bởi động từ chia số ít.",
+        "whyCorrect": "Động từ trong mệnh đề quan hệ là has (số ít) và ngữ cảnh chọn 1 trong số các sản phẩm được trình bày, nên one là đáp án chính xác.",
+        "distractorBreakdown": {
+          "other": "Không thể đứng một mình làm tân ngữ trước đại từ quan hệ that.",
+          "some": "Khi thay thế cho sản phẩm đếm được (products), some mang nghĩa số nhiều nên động từ phải là have chứ không phải has.",
+          "both": "Chỉ 2 đối tượng (số nhiều), không đi với động từ chia số ít has."
+        }
+      },
+      "id": "ex_48"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "_______ pastry chef applying for a job at Silver Spoon should have at least five years of professional experience in the culinary industry.",
+      "options": [
+        "Several",
+        "Little",
+        "Any",
+        "All"
+      ],
+      "correctAnswer": "Any",
+      "explanation": {
+        "translation": "Bất kỳ đầu bếp làm bánh nào nộp đơn xin việc tại Silver Spoon đều nên có ít nhất năm năm kinh nghiệm chuyên môn trong ngành ẩm thực.",
+        "keySignal": "_______ pastry chef (danh từ đếm được số ít)",
+        "rule": "Any + danh từ đếm được số ít trong câu khẳng định mang nghĩa \"bất kỳ ... nào\".",
+        "whyCorrect": "pastry chef là danh từ đếm được số ít nên loại Several, All (cần số nhiều) và Little (cần không đếm được); Any phù hợp hoàn toàn cả ngữ pháp và nghĩa.",
+        "distractorBreakdown": {
+          "Several": "Bắt buộc đi với danh từ đếm được số nhiều (pastry chefs).",
+          "Little": "Chỉ đi với danh từ không đếm được.",
+          "All": "Phải đi với danh từ đếm được số nhiều (pastry chefs) hoặc danh từ không đếm được."
+        }
+      },
+      "id": "ex_49"
     }
   ]
 }

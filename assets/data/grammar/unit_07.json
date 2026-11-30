@@ -1,376 +1,731 @@
 {
-  "unitId": "unit-07-passive-voice",
-  "title": "Unit 07: Passive Voice (Câu bị động: Các thì cơ bản, Modal Verbs, Bị động kép và Thể truyền khiến)",
-  "category": "voice",
-  "level": 2,
-  "coreConcept": "Tư duy cốt lõi của người bản xứ khi sử dụng <b>Câu bị động</b> hoàn toàn không phải để làm cho câu văn trở nên phức tạp hay hoa mỹ, mà xuất phát từ 3 nguyên lý thực chiến sâu sắc trong giao tiếp tự nhiên và học thuật:<br/><br/>1. <b>Nguyên lý Định hướng Tâm điểm Chú ý</b> (<b>Focus / Topic Shift</b>):<br/>- Trong tư duy tiếng Anh, thông tin quan trọng nhất hoặc đối tượng mà người nói muốn người nghe hướng sự chú ý tới sẽ được đặt ở vị trí CHỦ NGỮ (<i>Topic position / Old Information</i>).<br/>- Khi kết quả của hành động hoặc đối tượng chịu tác động (<i>The Receiver</i>) quan trọng hơn bản thân người thực hiện (<i>The Agent</i>), người bản xứ lập tức chuyển đối tượng đó lên đầu câu.<br/>- <i>Ví dụ:</i> Trong nhà máy, câu 'Over 10,000 electric vehicles were assembled last month' nhấn mạnh vào quy mô sản lượng đạt được, thay vì hành động của công nhân ('Workers assembled 10,000 electric vehicles').<br/><br/>2. <b>Nguyên lý Tối ưu Thông tin Khách quan</b> (<b>Objective Context & Omission of Agent</b>):<br/>- Người bản xứ chủ động lược bỏ tác nhân ('by someone') khi:<br/>&nbsp;&nbsp;• Tác nhân hiển nhiên hoặc ai cũng biết: 'The burglar was arrested last night' (Hiển nhiên do cảnh sát bắt, không cần 'by the police').<br/>&nbsp;&nbsp;• Tác nhân vô danh hoặc không xác định: 'My laptop was stolen at the airport' (Không rõ ai lấy cắp).<br/>&nbsp;&nbsp;• Trong văn bản khoa học, báo cáo tài chính, hợp đồng pháp lý: Cần tính khách quan tuyệt đối, loại bỏ yếu tố chủ quan cá nhân. Ví dụ: 'The chemical solution was heated to 100°C' thay vì 'I heated the chemical solution'.<br/><br/>3. <b>Nghệ thuật Giao tiếp Tinh tế và Né tránh Đổ lỗi</b> (<b>Tactful Communication & Avoiding Blame</b>):<br/>- Trong môi trường công sở quốc tế (<i>Corporate Culture</i>), việc trực tiếp chỉ trích đối tác hoặc đồng nghiệp bị coi là thiếu tế nhị và gây căng thẳng không đáng có.<br/>- Câu chủ động trực diện: 'You made a critical calculation mistake' (Bạn đã phạm sai lầm tính toán nghiêm trọng) mang tính công kích cá nhân mạnh mẽ.<br/>- Câu bị động ngoại giao: 'A critical calculation mistake was made in the financial report' (Đã có một sai sót tính toán trong báo cáo tài chính). Trọng tâm chuyển vào 'vấn đề cần khắc phục' chứ không còn là 'kẻ gây ra lỗi'.",
-  "formulas": {
-    "basicTenses": "BẢNG CÔNG THỨC BỊ ĐỘNG CÁC THÌ CƠ BẢN (Nguyên tắc bất biến: S + BE + V3/ed):<br/>1. <b>Hiện tại đơn (Present Simple):</b> <code>S + am / is / are + V3/ed</code><br/>Ví dụ: Monthly sales reports are compiled by the analytics department.<br/>2. <b>Quá khứ đơn (Past Simple):</b> <code>S + was / were + V3/ed</code><br/>Ví dụ: The contract was signed by both parties yesterday morning.<br/>3. <b>Hiện tại tiếp diễn (Present Continuous):</b> <code>S + am / is / are + BEING + V3/ed</code><br/>Ví dụ: The confidential strategy is being discussed in the boardroom.<br/>4. <b>Quá khứ tiếp diễn (Past Continuous):</b> <code>S + was / were + BEING + V3/ed</code><br/>Ví dụ: The software bug was being investigated when the server crashed.<br/>5. <b>Hiện tại hoàn thành (Present Perfect):</b> <code>S + have / has + BEEN + V3/ed</code><br/>Ví dụ: All regulatory requirements have been fulfilled successfully.<br/>6. <b>Quá khứ hoàn thành (Past Perfect):</b> <code>S + had + BEEN + V3/ed</code><br/>Ví dụ: The files had been archived before the system was upgraded.<br/>7. <b>Tương lai đơn (Future Simple):</b> <code>S + will + BE + V3/ed</code><br/>Ví dụ: The final inspection will be conducted next Monday.<br/>8. <b>Tương lai gần (Be going to):</b> <code>S + am / is / are + going to BE + V3/ed</code><br/>Ví dụ: New safety guidelines are going to be implemented next quarter.",
-    "modalVerbs": "CÔNG THỨC BỊ ĐỘNG VỚI ĐỘNG TỪ KHUYẾT THIẾU (MODAL VERBS):<br/>1. <b>Bị động với Modal Verbs ở hiện tại / tương lai (can, could, may, might, must, should, ought to, will, would):</b> <br/><b>Công thức:</b> <code>S + modal verb + BE + V3/ed</code><br/>Ví dụ: Hard hats must be worn at all times inside the construction site.<br/>Ví dụ: The revised proposal should be submitted before 5:00 PM.<br/>2. <b>Bị động với Modal Perfect (suy đoán hoặc trách móc trong quá khứ):</b> <br/><b>Công thức:</b> <code>S + modal verb + HAVE BEEN + V3/ed</code><br/>- must have been V3/ed: Chắc hẳn đã được làm (suy đoán chắc chắn trong quá khứ).<br/>- should have been V3/ed: Đáng lẽ ra nên được làm trong quá khứ (thực tế đã không làm).<br/>- could / might have been V3/ed: Có lẽ đã được làm trong quá khứ.<br/>Ví dụ: The invoice should have been verified before the payment was authorized.",
-    "causative": "CÔNG THỨC THỂ TRUYỀN KHIẾN / CẦU KHIẾN (CAUSATIVE FORM):<br/>1. <b><b><b>Truyền khiến chủ động (Nhờ / Thuê / Khiến ai làm gì):</b> </b> </b><br/>- Have someone + V-bare (nguyên thể không 'to'): She had the technician configure the router.<br/>- Get someone + TO V: She got the technician to configure the router.<br/>2. <b><b><b>Truyền khiến bị động (Thuê / Cho ai đó làm gì cho mình - trọng tâm là đồ vật/công việc hoàn thành):</b> </b> </b><br/>- Have + SOMETHING + V3/ed (bắt buộc dùng V3/ed sau vật)<br/>- Get + SOMETHING + V3/ed (bắt buộc dùng V3/ed sau vật)<br/>Ví dụ: The marketing director had the company brochure redesigned by a branding agency.<br/>Ví dụ: We need to get this air conditioner serviced before summer begins."
+  "unitId": "unit-07-gerunds-and-infinitives",
+  "title": "Unit 07: Danh động từ & Động từ nguyên mẫu (Gerunds & Infinitives)",
+  "category": "verb_forms",
+  "level": 1,
+  "kind": "lesson",
+  "coreConcept": "<b>1. Nhóm 1: Động từ & cụm từ bắt buộc theo sau là <code>V-ing</code></b><br/>Gồm 41 động từ và cụm cố định thường gặp: <code>avoid, admit, advise, appreciate, complete, consider, delay, deny, discuss, enjoy, finish, keep, mention, mind, miss, postpone, practice, quit, recall, recommend, suggest, can't help, can't stand, It is no use/good, Would you mind, be used to, be/get accustomed to, be busy, be worth, look forward to, have difficulty/fun/trouble, have a difficult time</code>.<br/>Mở rộng: <code>go + V-ing</code>, <code>giới từ (in, on, at...) + V-ing</code>, <code>without + V-ing</code>.<br/><i>Ví dụ:</i> We should avoid <b>playing</b> with him.<br/><br/><b>2. Nhóm 2: Động từ theo sau là <code>To-V</code></b><br/>Gồm 34 động từ chỉ ý định, kế hoạch, mong muốn, cam kết: <code>afford, agree, appear, arrange, ask, decide, demand, deserve, expect, fail, hesitate, hope, learn, manage, mean, need, offer, plan, prepare, pretend, promise, refuse, seem, struggle, threaten, volunteer, wait, want, wish</code>.<br/><i>Ví dụ:</i> We agree <b>to start</b> early.<br/><br/><b>3. Nhóm 3: Động từ + Tân ngữ (<code>O</code>) + <code>To-V</code></b><br/>Gồm 26 động từ tác động lên người khác: <code>advise, allow, ask, beg, cause, challenge, convince, dare, encourage, expect, forbid, force, hire, instruct, invite, need, order, permit, persuade, remind, require, teach, tell, urge, want, warn</code>.<br/><i>Ví dụ:</i> She allowed me <b>to use</b> her car.<br/><br/><b>4. Nhóm đặc biệt: Động từ tri giác, V nguyên mẫu không to (<code>V bare</code>) & thể sai khiến</b><br/>- <b>Động từ tri giác</b> (<code>see, watch, look at, listen to, smell, notice, observe, hear, feel, taste</code>) + <code>O + V(bare)</code> (chứng kiến toàn bộ) hoặc <code>V-ing</code> (đang diễn ra).<br/>- <b>Cụm theo sau bởi <code>V(bare)</code>:</b> <code>nothing but</code>, <code>cannot but</code>, <code>would rather</code> (<i>We would rather work than play</i>), <code>had better</code> (<i>You had better work</i>).<br/>- <b>Sai khiến chủ động:</b> <code>let / make / have / help + SB + V(bare)</code> (riêng <code>help</code> dùng được cả <code>V(bare)</code> và <code>to-V</code>); khác với <code>get + SB + to-V</code>.<br/>- <b>Sai khiến bị động (tân ngữ chỉ vật):</b> <code>have / get + STH + V3/ed</code> (<i>I had my suitcase <b>carried</b> by my brother</i>).",
+  "contrastMatrix": {
+    "left": {
+      "example": "We should avoid <b>playing</b> with him. / I look forward to <b>hearing</b> from you.",
+      "meaning": "Diễn tả hành động như một danh từ, dùng sau nhóm động từ chỉ sự yêu/ghét/tránh né, sau giới từ và các cụm có \"to\" là giới từ.",
+      "nature": "Đóng vai trò như danh từ; đi sau 41 động từ/cụm cố định và mọi giới từ.",
+      "subtitle": "Danh động từ (V-ing)",
+      "title": "Gerund (V-ing)"
+    },
+    "right": {
+      "example": "We agree <b>to start</b> early. / She allowed me <b>to use</b> her car.",
+      "meaning": "Diễn tả mục đích, ý định, kế hoạch tương lai hoặc tác động yêu cầu tân ngữ thực hiện hành động.",
+      "nature": "Chỉ ý định, kế hoạch, cam kết hoặc hành động có tân ngữ (O) tác động.",
+      "subtitle": "Động từ nguyên mẫu có to (To-V)",
+      "title": "Infinitive (To-V / O + To-V)"
+    }
   },
-  "advancedStructures": "CÁC CẤU TRÚC BỊ ĐỘNG NÂNG CAO THƯỜNG GẶP TRONG TOEIC PART 5 & ĐỀ THI CHUYÊN:<br/><br/>1. <b>Bị động kép với động từ trần thuật và ý kiến</b> (<b>Reporting / Perception Verbs: say, think, believe, report, expect, consider, understand, claim, acknowledge</b>):<br/>• Thể vô nhân xưng (Impersonal Passive): Dùng 'It' làm chủ ngữ giả.<br/>&nbsp;&nbsp;↳ <code>Công thức: It + be + V3/ed (said/believed/reported...) + that + S + V...</code><br/>&nbsp;&nbsp;↳ Ví dụ: It is reported that the global tech firm will lay off 5% of its workforce.<br/>• Thể cá nhân hóa (Personal Passive): Đưa chủ ngữ của mệnh đề 'that' lên đầu câu.<br/>&nbsp;&nbsp;↳ Trường hợp 1: CÙNG THÌ hoặc HÀNH ĐỘNG SAU XẢY RA ĐỒNG THỜI / TƯƠNG LAI &rarr; Dùng 'TO V_bare' (hoặc 'TO BE V-ing').<br/>- <i>Ví dụ:</i> People believe that he works 12 hours a day. -> He is believed TO WORK 12 hours a day.<br/>&nbsp;&nbsp;↳ Trường hợp 2: LỆCH THÌ (Hành động ở mệnh đề sau XẢY RA TRƯỚC thời điểm trần thuật ở mệnh đề trước) &rarr; Bắt buộc dùng PERFECT INFINITIVE: 'TO HAVE V3/ed'.<br/>- <i>Ví dụ:</i> People say that the ancient artifact was buried in the 5th century. -> The ancient artifact is said TO HAVE BEEN BURIED in the 5th century.<br/>- <i>Ví dụ:</i> It is reported that the accountant embezzled funds last month. -> The accountant is reported TO HAVE EMBEZZLED funds last month.<br/><br/>2. <b>Bị động với Động từ có hai tân ngữ</b> (<b>Ditransitive Verbs: give, send, lend, offer, award, show, grant, teach</b>):<br/>• Động từ có cấu trúc: S + V + Indirect Object (Người) + Direct Object (Vật).<br/>• Khi chuyển sang bị động, văn phong tiếng Anh tự nhiên ưu tiên TUYỆT ĐỐI đưa tân ngữ CHỈ NGƯỜI lên làm chủ ngữ bị động:<br/>&nbsp;&nbsp;↳ <code>Cách 1 (Ưu tiên số 1): S (Người) + be + V3/ed + Direct Object (Vật).</code><br/>- <i>Ví dụ:</i> The manager gave Mr. Evans a promotion. -> Mr. Evans was given a promotion by the manager.<br/>&nbsp;&nbsp;↳ <code>Cách 2: S (Vật) + be + V3/ed + TO / FOR + Indirect Object (Người).</code><br/>- <i>Ví dụ:</i> A promotion was given to Mr. Evans by the manager. (Ít tự nhiên hơn Cách 1 khi nói về con người nhận quyền lợi).<br/><br/>3. <b>Bị động của động từ đi kèm giới từ / cụm động từ</b> (<b>Phrasal Verbs in Passive Voice</b>):<br/>• Giới từ đi liền sau động từ KHÔNG ĐƯỢC PHÉP LƯỢC BỎ khi chuyển sang bị động.<br/>- <i>Ví dụ:</i> The board agreed to the new merger terms. -> The new merger terms were agreed to by the board.<br/>- <i>Ví dụ:</i> You must look into the customer complaint immediately. -> The customer complaint must be looked into immediately.",
+  "formulas": {
+    "gerundPattern": "<code>V1 (avoid, enjoy, suggest, consider...) + V-ing</code><br/><code>Giới từ (in, on, at, for, without, look forward to, be used to...) + V-ing</code>",
+    "infinitivePattern": "<code>V1 (agree, decide, plan, expect, refuse...) + to-V</code><br/><code>V1 (allow, advise, encourage, require, remind...) + O + to-V</code>",
+    "bareInfinitivePattern": "<b>Động từ tri giác</b> (<code>see, hear, watch, feel, notice...</code>) + <code>O + V(bare) / V-ing</code><br/><b>Cụm cố định:</b> <code>would rather / had better / cannot but / nothing but + V(bare)</code>",
+    "causativePattern": "<b>Chủ động (chỉ người):</b> <code>let / make / have / help + SB + V(bare)</code> | <code>get + SB + to-V</code><br/><b>Bị động (chỉ vật):</b> <code>have / get + STH + V3/ed</code>"
+  },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Chia bị động cho NỘI ĐỘNG TỪ (Intransitive Verbs) - Lỗi sai kinh điển số 1",
-      "exampleWrong": "The unforeseen production delay <u>was occurred</u> because of a severe shortage of raw materials.",
-      "exampleRight": "The unforeseen production delay <u>occurred</u> because of a severe shortage of raw materials.",
-      "note": "Nội động từ là các động từ tự thân hành động, KHÔNG BAO GIỜ nhận tân ngữ trực tiếp đi kèm. Do đó, chúng TUYỆT ĐỐI KHÔNG CÓ thể bị động trong tiếng Anh. Các nội động từ bẫy thí sinh TOEIC/THPTQG nhiều nhất bao gồm: occur, happen, take place (diễn ra), remain (duy trì/còn lại), disappear (biến mất), arrive (đến), die (chết), appear (xuất hiện), exist (tồn tại), consist of (bao gồm). Thấy các từ này chia 'was occurred', 'were disappeared', 'is existed' là sai ngay lập tức!"
+      "trap": "Thấy chữ \"to\" trong look forward to / be used to liền chọn V nguyên mẫu",
+      "exampleWrong": "We look forward to <u>receive</u> your reply.",
+      "exampleRight": "We look forward to <u>receiving</u> your reply.",
+      "note": "Trong các cụm be used to, be accustomed to, look forward to, từ \"to\" là giới từ nên sau nó bắt buộc dùng V-ing hoặc danh từ, không dùng V nguyên mẫu."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Nhầm lẫn giữa 'To V' và 'To have V3' trong Bị động kép lệch thì",
-      "exampleWrong": "The former finance director is reported to <u>embezzle</u> millions of dollars before he fled the country.",
-      "exampleRight": "The former finance director is reported to <u>have embezzled</u> millions of dollars before he fled the country.",
-      "note": "Đề thi thường cho mệnh đề chính ở thì hiện tại ('is reported / is believed') nhưng hành động được tường thuật lại xảy ra ở quá khứ hoàn tất ('before he fled'). Thí sinh nếu chỉ nhớ vẹt 'is reported + to V' sẽ chọn sai ngay phương án 'to embezzle'. Khi hành động được báo cáo xảy ra TRƯỚC thời điểm nói/báo cáo, bắt buộc phải dùng thì phân từ hoàn thành: 'to have + V3/ed'."
+      "trap": "Nhầm lẫn giữa V + V-ing và V + O + to-V ở nhóm advise / allow / permit",
+      "exampleWrong": "The company does not allow employees <u>smoking</u>.",
+      "exampleRight": "The company does not allow employees <u>to smoke</u>.",
+      "note": "Các động từ như advise, allow, permit, recommend đi trực tiếp với V-ing khi không có tân ngữ, nhưng khi có tân ngữ (O) thì bắt buộc dùng to-V."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Nhầm lẫn giữa Hiện tại phân từ (V-ing) và Quá khứ phân từ (V3/ed) trong Mệnh đề quan hệ rút gọn",
-      "exampleWrong": "All electronic devices <u>manufacturing</u> in this state-of-the-art facility meet international ISO safety standards.",
-      "exampleRight": "All electronic devices <u>manufactured</u> in this state-of-the-art facility meet international ISO safety standards.",
-      "note": "Khi rút gọn mệnh đề quan hệ bổ nghĩa cho danh từ chỉ vật/đối tượng chịu tác động: Mệnh đề chủ động rút gọn thành V-ing, nhưng Mệnh đề bị động bắt buộc rút gọn thành V3/ed. Thiết bị điện tử được sản xuất (which are manufactured) chứ không thể tự nó sản xuất, do đó chỉ được dùng 'manufactured'."
+      "trap": "Dùng to-V sau have / make / let + người, hoặc dùng V(bare) sau get + người",
+      "exampleWrong": "I had my brother <u>to carry</u> my suitcase.",
+      "exampleRight": "I had my brother <u>carry</u> my suitcase.",
+      "note": "Thể sai khiến chủ động: have / make / let + SB + V(bare), còn get + SB + to-V. Thể sai khiến bị động với vật: have / get + STH + V3/ed."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Sai dạng động từ sau Thể truyền khiến Have/Get với tân ngữ chỉ vật (Causative Passive)",
-      "exampleWrong": "The operations supervisor had the outdated security cameras <u>replace</u> with high-resolution digital models.",
-      "exampleRight": "The operations supervisor had the outdated security cameras <u>replaced</u> with high-resolution digital models.",
-      "note": "Rất nhiều học viên nhớ máy móc công thức 'Have someone + V-bare' nên khi nhìn thấy động từ 'had', lập tức chọn động từ nguyên thể 'replace'. Hãy kiểm tra kỹ đối tượng đứng ngay sau 'have/get': Nếu là danh từ chỉ vật/đối tượng tiếp nhận hành động ('the outdated security cameras'), cấu trúc bắt buộc phải là 'Have/Get sth + V3/ed' mang ý nghĩa 'cho cái gì được làm'."
+      "trap": "Thêm \"to\" sau had better hoặc would rather",
+      "exampleWrong": "You had better <u>to submit</u> the report today.",
+      "exampleRight": "You had better <u>submit</u> the report today.",
+      "note": "Sau had better, would rather, cannot but, nothing but luôn dùng động từ nguyên mẫu không to (V bare), không dùng to-V."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "No one can avoid ____ by advertisements.",
+      "options": [
+        "to be influenced",
+        "influencing",
+        "having influenced",
+        "being influenced"
+      ],
+      "correctAnswer": "being influenced",
+      "explanation": {
+        "translation": "Không ai có thể tránh khỏi việc bị ảnh hưởng bởi quảng cáo.",
+        "keySignal": "avoid + V-ing; cụm bị động \"by advertisements\"",
+        "rule": "Động từ \"avoid\" đi với danh động từ (avoid + V-ing); dạng bị động của danh động từ là \"being + V3/ed\".",
+        "whyCorrect": "Sau \"avoid\" bắt buộc dùng V-ing (loại ngay to-V), kết hợp dấu hiệu bị động \"by advertisements\" nên chọn danh động từ bị động \"being influenced\".",
+        "distractorBreakdown": {
+          "to be influenced": "Sai cấu trúc động từ vì sau \"avoid\" phải dùng V-ing, không dùng to-V.",
+          "influencing": "Dạng danh động từ chủ động, không phù hợp vì có \"by advertisements\" phía sau.",
+          "having influenced": "Dạng chủ động hoàn thành, sai nghĩa bị động với \"by advertisements\"."
+        }
+      },
+      "id": "ex_01"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "The girl was used ____ birthday presents from her brothers.",
+      "options": [
+        "to receive",
+        "to receiving",
+        "to being received",
+        "to be receiving"
+      ],
+      "correctAnswer": "to receiving",
+      "explanation": {
+        "translation": "Cô gái đã quen với việc nhận quà sinh nhật từ các anh trai của mình.",
+        "keySignal": "was used ___ birthday presents",
+        "rule": "Phân biệt: be/get used to + V-ing/N (quen với việc gì) khác với used to + V0 (đã từng làm gì).",
+        "whyCorrect": "Có động từ to-be \"was\" trước \"used\", đây là cấu trúc \"be used to + V-ing\" (quen với việc gì). Vì tân ngữ phía sau là \"birthday presents\" (nhận quà) nên dùng dạng chủ động \"to receiving\".",
+        "distractorBreakdown": {
+          "to receive": "Bẫy nhầm lẫn với cấu trúc \"used to + V0\" (đã từng làm gì), trong khi câu có \"was\" đứng trước.",
+          "to being received": "Sai dạng bị động vì cô gái là người chủ động nhận quà (\"birthday presents\"), không phải bị nhận.",
+          "to be receiving": "Sai dạng thức sau giới từ \"to\" trong cụm \"be used to\"."
+        }
+      },
+      "id": "ex_02"
+    },
+    {
       "type": "choice",
       "difficulty": 1,
-      "prompt": "To comply with international data security standards, all confidential client records <u>_______</u> in encrypted cloud repositories before the quarterly compliance audit begins.",
+      "prompt": "Mountain hikers are encouraged to ______ long pants throughout the year to protect their legs from thorns.",
       "options": [
-        "must be stored",
-        "must store",
-        "must have stored",
-        "are storing"
+        "wear",
+        "wearing",
+        "wore",
+        "worn"
       ],
-      "correctAnswer": "must be stored",
+      "correctAnswer": "wear",
       "explanation": {
-        "translation": "Để tuân thủ các tiêu chuẩn bảo mật dữ liệu quốc tế, tất cả hồ sơ mật của khách hàng phải được lưu trữ trong các kho lưu trữ đám mây mã hóa trước khi cuộc kiểm toán tuân thủ hàng quý bắt đầu.",
-        "keySignal": "Chủ ngữ <mark>all confidential client records</mark> là danh từ chỉ vật chịu tác động, đi kèm động từ khuyết thiếu mang tính quy định <mark>must</mark> và mệnh đề thời gian <mark>before the quarterly compliance audit begins</mark>.",
-        "rule": "Bị động với Modal Verbs ở hiện tại/tương lai: S + modal verb + be + V3/ed.",
-        "whyCorrect": "Hồ sơ khách hàng không thể tự lưu trữ mà phải 'được lưu trữ' (mang nghĩa bị động). Do đó, cấu trúc bắt buộc là <span style=\"color: #22c55e; font-weight: bold;\">'must be stored'</span>.",
+        "translation": "Những người leo núi được khuyến khích mặc quần dài quanh năm để bảo vệ chân khỏi gai nhọn.",
+        "keySignal": "are encouraged to ______ long pants",
+        "rule": "be encouraged to + V (nguyên mẫu): được khuyến khích làm gì.",
+        "whyCorrect": "Sau cấu trúc bị động \"are encouraged to\" cần động từ nguyên mẫu (to-infinitive) để chỉ hành động được khuyến khích.",
         "distractorBreakdown": {
-          "must store": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì ở thể chủ động, mâu thuẫn ngữ nghĩa do tài liệu mật không thể tự lưu trữ.",
-          "must have stored": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'must have + V3' dùng để phán đoán hành động chắc hẳn đã xảy ra trong quá khứ, không phù hợp với quy định hiện tại/tương lai.",
-          "are storing": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì ở thể chủ động thì hiện tại tiếp diễn, sai hoàn toàn về mặt ngữ pháp và ngữ nghĩa."
+          "wearing": "Dạng V-ing không đứng sau \"to\" trong cấu trúc \"be encouraged to V\".",
+          "wore": "Là động từ chia thì quá khứ đơn, không đi sau \"to\".",
+          "worn": "Là quá khứ phân từ (V3/ed), không đứng sau \"to\" ở dạng chủ động."
         }
-      }
+      },
+      "id": "ex_03"
     },
     {
-      "id": "ex_02",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "Because the central air conditioning units malfunctioned during the heatwave, the facility director decided to have the compressors <u>_______</u> by an external technical contractor.",
-      "options": [
-        "inspected",
-        "inspect",
-        "inspecting",
-        "to inspect"
-      ],
-      "correctAnswer": "inspected",
-      "explanation": {
-        "translation": "Do các dàn điều hòa trung tâm bị trục trặc trong đợt nắng nóng, giám đốc cơ sở vật chất đã quyết định thuê nhà thầu kỹ thuật bên ngoài kiểm tra các máy nén.",
-        "keySignal": "Cấu trúc truyền khiến <mark>have + the compressors (vật) + ________</mark>.",
-        "rule": "Thể truyền khiến bị động (Causative Passive): have + something + V3/ed (thuê/nhờ cái gì được làm bởi ai).",
-        "whyCorrect": "'The compressors' (máy nén khí) là tân ngữ chỉ vật chịu tác động của hành động kiểm tra, nên vị trí trống cần một quá khứ phân từ V3/ed là <span style=\"color: #22c55e; font-weight: bold;\">'inspected'</span>.",
-        "distractorBreakdown": {
-          "inspect": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'have someone + V-bare' chỉ áp dụng khi tân ngữ là người trực tiếp làm hành động (Have the contractor inspect...).",
-          "inspecting": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì thể truyền khiến không dùng dạng V-ing sau tân ngữ chỉ vật.",
-          "to inspect": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì sau 'have' trong thể truyền khiến không bao giờ dùng 'to V'."
-        }
-      }
-    },
-    {
-      "id": "ex_03",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "The former chief operating officer is widely believed <u>_______</u> proprietary source code to a competitor before his sudden dismissal last autumn.",
-      "options": [
-        "to have leaked",
-        "to leak",
-        "leaking",
-        "to be leaked"
-      ],
-      "correctAnswer": "to have leaked",
-      "explanation": {
-        "translation": "Cựu giám đốc vận hành được cho là đã làm rò rỉ mã nguồn độc quyền cho một đối thủ cạnh tranh trước khi bị sa thải đột ngột vào mùa thu năm ngoái.",
-        "keySignal": "Cấu trúc bị động cá nhân <mark>is widely believed</mark> (thì hiện tại) đi kèm mốc thời gian hành động đã hoàn tất trong quá khứ <mark>before his sudden dismissal last autumn</mark>.",
-        "rule": "Bị động kép lệch thì: Khi động từ trần thuật ở hiện tại (is believed) nhưng hành động sau diễn ra trước trong quá khứ, bắt buộc dùng Perfect Infinitive: S + be + V3/ed + TO HAVE + V3/ed.",
-        "whyCorrect": "Hành động 'làm rò rỉ mã nguồn' xảy ra trong quá khứ trước mốc bị sa thải ('last autumn'), lệch thì so với nhận định ở hiện tại ('is believed'), nên phải dùng <span style=\"color: #22c55e; font-weight: bold;\">'to have leaked'</span>.",
-        "distractorBreakdown": {
-          "to leak": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'to V' chỉ dùng khi hai hành động diễn ra cùng thì hoặc đồng thời.",
-          "leaking": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì cấu trúc bị động cá nhân với 'believe' bắt buộc đi với động từ nguyên mẫu có 'to' (to V), không dùng V-ing.",
-          "to be leaked": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì mang nghĩa bị động (bản thân cựu COO bị rò rỉ), trong khi ông ấy là người chủ động rò rỉ tài liệu ('proprietary source code' là tân ngữ)."
-        }
-      }
-    },
-    {
-      "id": "ex_04",
       "type": "choice",
       "difficulty": 1,
-      "prompt": "Following their exemplary contributions to the overseas expansion initiative, the regional sales representatives <u>_______</u> a lucrative performance bonus by the executive board.",
+      "prompt": "The IE Communication Center is responsible for _____ the Marketing Club activities to members and the general public.",
       "options": [
-        "were awarded",
-        "awarded",
-        "were awarding",
-        "have awarded"
+        "promotes",
+        "promote",
+        "promoting",
+        "promoted"
       ],
-      "correctAnswer": "were awarded",
+      "correctAnswer": "promoting",
       "explanation": {
-        "translation": "Sau những đóng góp gương mẫu cho sáng kiến mở rộng thị trường nước ngoài, các đại diện bán hàng khu vực đã được hội đồng điều hành trao tặng một khoản tiền thưởng hiệu suất hậu hĩnh.",
-        "keySignal": "Chủ ngữ <mark>the regional sales representatives</mark> (những người nhận thưởng), cụm tác nhân <mark>by the executive board</mark> và ngữ cảnh sự việc đã diễn ra trong quá khứ.",
-        "rule": "Bị động của động từ 2 tân ngữ (award sb sth -> sb be awarded sth): Ưu tiên tân ngữ chỉ người làm chủ ngữ bị động.",
-        "whyCorrect": "Các đại diện bán hàng được trao thưởng chứ không tự mình trao thưởng cho ai, kết hợp với tác nhân 'by the executive board' cho thấy câu phải chia ở thể bị động thì Quá khứ đơn: <span style=\"color: #22c55e; font-weight: bold;\">'were awarded'</span>.",
+        "translation": "Trung tâm Truyền thông IE chịu trách nhiệm quảng bá các hoạt động của Câu lạc bộ Tiếp thị tới các thành viên và công chúng.",
+        "keySignal": "responsible for _____ the Marketing Club activities",
+        "rule": "Giới từ (for) + V-ing (danh động từ).",
+        "whyCorrect": "Sau giới từ \"for\" trong cụm \"be responsible for\" phải dùng danh động từ (V-ing), và phía sau có tân ngữ nên chọn dạng chủ động \"promoting\".",
         "distractorBreakdown": {
-          "awarded": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì chia chủ động thì Quá khứ đơn, làm câu mang nghĩa các đại diện bán hàng đi trao thưởng cho hội đồng quản trị.",
-          "were awarding": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì là thể chủ động thì Quá khứ tiếp diễn.",
-          "have awarded": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì là thể chủ động thì Hiện tại hoàn thành, không phù hợp cả về thể lẫn tính chất hoàn tất trong quá khứ."
+          "promotes": "Động từ chia ngôi số ít không đứng sau giới từ \"for\".",
+          "promote": "Động từ nguyên mẫu không đứng trực tiếp sau giới từ \"for\".",
+          "promoted": "Dạng quá khứ/phân từ 2 không đứng sau giới từ \"for\" khi phía sau có tân ngữ \"the Marketing Club activities\"."
         }
-      }
+      },
+      "id": "ex_04"
     },
     {
-      "id": "ex_05",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "The emergency shareholders meeting adjourned prematurely yesterday after a major technical malfunction <u>_______</u> in the corporate telecommunications system.",
+      "prompt": "Attendees who participate in this year’s trade fair will be asked ________ a survey.",
       "options": [
-        "occurred",
-        "was occurred",
-        "was occurring",
-        "has been occurred"
+        "be completed",
+        "completion",
+        "completing",
+        "to complete"
       ],
-      "correctAnswer": "occurred",
+      "correctAnswer": "to complete",
       "explanation": {
-        "translation": "Cuộc họp cổ đông khẩn cấp đã kết thúc sớm vào ngày hôm qua sau khi một sự cố kỹ thuật lớn xảy ra trong hệ thống viễn thông của tập đoàn.",
-        "keySignal": "Động từ <mark>occur</mark> kết hợp với mốc thời gian quá khứ <mark>yesterday</mark> và động từ <mark>adjourned</mark>.",
-        "rule": "Bẫy nội động từ: 'occur' là nội động từ (Intransitive Verb), tuyệt đối KHÔNG BAO GIỜ được chia ở thể bị động.",
-        "whyCorrect": "'Occur' không nhận tân ngữ nên không thể chia bị động. Hành động đã xảy ra và chấm dứt trong quá khứ đi với liên từ 'after', do đó chia Quá khứ đơn chủ động <span style=\"color: #22c55e; font-weight: bold;\">'occurred'</span>.",
+        "translation": "Những người tham dự hội chợ thương mại năm nay sẽ được yêu cầu hoàn thành một bản khảo sát.",
+        "keySignal": "will be asked ________ a survey",
+        "rule": "ask sb to V -> dạng bị động: be asked to V (được yêu cầu làm gì).",
+        "whyCorrect": "Động từ \"ask\" ở dạng bị động theo cấu trúc \"be asked + to V\", và phía sau có tân ngữ \"a survey\" nên chọn dạng chủ động \"to complete\".",
         "distractorBreakdown": {
-          "was occurred": "Bẫy kinh điển: Sai hoàn toàn vì 'occur' là nội động từ, không tồn tại dạng bị động 'was occurred'.",
-          "was occurring": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì ngữ cảnh diễn tả sự việc đã phát sinh xong khiến cuộc họp phải kết thúc, không nhấn mạnh tiến trình đang tiếp diễn dở dang.",
-          "has been occurred": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cả về thì (dùng hiện tại hoàn thành trong khi có 'yesterday') lẫn thể (chia bị động cho nội động từ)."
+          "be completed": "Thừa động từ \"be\" và thiếu \"to\"; phía sau có tân ngữ \"a survey\" nên cần dạng chủ động \"to complete\".",
+          "completion": "Là danh từ, không đứng trực tiếp sau động từ bị động \"will be asked\" khi phía sau còn có tân ngữ \"a survey\".",
+          "completing": "Động từ \"ask\" đi với \"to V\" (ask sb to V -> be asked to V), không đi với V-ing."
         }
-      }
+      },
+      "id": "ex_05"
     },
     {
-      "id": "ex_06",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Although the unexpected [A] hardware breakdown was occurred [B] during peak operational hours, the maintenance team restored [C] server connectivity without losing [D] critical transaction data.",
+      "prompt": "The new strategy implemented by the government is intended _________ local economic growth.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "facilitate",
+        "facilitation",
+        "to facilitate",
+        "to be facilitated"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "to facilitate",
       "explanation": {
-        "translation": "Mặc dù sự cố hỏng hóc phần cứng bất ngờ đã xảy ra trong giờ cao điểm vận hành, đội bảo trì đã khôi phục khả năng kết nối của máy chủ mà không làm mất dữ liệu giao dịch quan trọng.",
-        "keySignal": "Vị trí gạch chân [B] sử dụng động từ <mark>occur</mark> ở dạng bị động <mark>was occurred</mark>.",
-        "rule": "Quy tắc nội động từ: 'Occur' (xảy ra/diễn ra) là nội động từ không nhận tân ngữ, tuyệt đối không bao giờ chia ở dạng bị động (be + V3/ed).",
-        "whyCorrect": "Phần gạch chân [B] 'was occurred' sai nghiêm trọng về ngữ pháp. Cần sửa thành thể chủ động ở thì Quá khứ đơn: 'occurred'.",
+        "translation": "Chiến lược mới do chính phủ triển khai nhằm mục đích thúc đẩy tăng trưởng kinh tế địa phương.",
+        "keySignal": "is intended _________ local economic growth",
+        "rule": "be intended to + V: được thiết kế/nhằm mục đích để làm gì (có tân ngữ phía sau -> dùng to V chủ động).",
+        "whyCorrect": "Cấu trúc \"be intended to V\" (nhằm mục đích làm gì) và phía sau có tân ngữ \"local economic growth\", nên chọn dạng chủ động \"to facilitate\" (tránh bẫy bị động \"to be facilitated\").",
         "distractorBreakdown": {
-          "A (unexpected)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Tính từ bổ nghĩa hoàn toàn chính xác cho cụm danh từ 'hardware breakdown'.",
-          "C (restored)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở thì Quá khứ đơn biểu thị hành động khắc phục đã hoàn tất.",
-          "D (without losing)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ 'without' đi kèm danh động từ 'losing' mang nghĩa 'mà không làm mất'."
+          "facilitate": "Động từ nguyên mẫu không \"to\" không dùng sau cụm \"be intended\".",
+          "facilitation": "Là danh từ, không nối được với cụm tân ngữ \"local economic growth\" phía sau.",
+          "to be facilitated": "Sai thể (bẫy bị động), vì phía sau đã có tân ngữ trực tiếp \"local economic growth\" nên động từ phải chia chủ động."
         }
-      }
+      },
+      "id": "ex_06"
     },
     {
-      "id": "ex_07",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "The rogue trader is alleged [A] to conceal [B] fraudulent foreign exchange transactions for [C] nearly six months before the regulatory audit exposed [D] the massive deficit.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "translation": "Nhà giao dịch bất chính bị cáo buộc là đã che giấu các giao dịch ngoại hối gian lận trong gần sáu tháng trước khi cuộc kiểm toán của cơ quan quản lý vạch trần khoản thâm hụt khổng lồ.",
-        "keySignal": "Động từ tường thuật ở hiện tại <mark>is alleged</mark> kết hợp với khoảng thời gian quá khứ <mark>before the regulatory audit exposed</mark>.",
-        "rule": "Bị động kép lệch thì: Khi hành động được cáo buộc xảy ra trước thời điểm trần thuật, bắt buộc dùng Perfect Infinitive (to have + V3/ed) thay vì Simple Infinitive (to V).",
-        "whyCorrect": "Phần gạch chân [B] 'to conceal' sai do dùng nguyên mẫu đơn giản. Hành động che giấu gian lận xảy ra trước trong quá khứ nên phải sửa thành: 'to have concealed'.",
-        "distractorBreakdown": {
-          "A (is alleged)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc bị động cá nhân với động từ trần thuật 'allege' ở thì Hiện tại đơn biểu thị cáo buộc hiện tại.",
-          "C (for)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chỉ khoảng thời gian kéo dài ('for nearly six months').",
-          "D (exposed)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở thì Quá khứ đơn cho mốc sự kiện vạch trần sai phạm."
-        }
-      }
-    },
-    {
-      "id": "ex_08",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "To minimize [A] supply chain bottlenecks, the procurement director got [B] all commercial cargo inspect [C] prior to international shipment [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "translation": "Để giảm thiểu sự tắc nghẽn chuỗi cung ứng, giám đốc mua hàng đã cho kiểm tra toàn bộ hàng hóa thương mại trước khi vận chuyển quốc tế.",
-        "keySignal": "Động từ thể truyền khiến <mark>got</mark> đi kèm tân ngữ chỉ vật <mark>all commercial cargo</mark>.",
-        "rule": "Thể truyền khiến bị động với Get: S + get + something + V3/ed (nhờ/thuê cái gì được thực hiện).",
-        "whyCorrect": "Phần gạch chân [C] dùng động từ nguyên mẫu 'inspect' là sai công thức. Vì 'all commercial cargo' là đối tượng chịu tác động, phải sửa thành quá khứ phân từ: 'inspected'.",
-        "distractorBreakdown": {
-          "A (To minimize)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: To-infinitive đứng đầu câu chỉ mục đích hành động.",
-          "B (got)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ 'get' chia ở Quá khứ đơn làm nòng cốt cho cấu trúc truyền khiến.",
-          "D (shipment)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ chỉ chuyến hàng/sự vận chuyển sau cụm giới từ 'prior to'."
-        }
-      }
-    },
-    {
-      "id": "ex_09",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "While the quarterly fiscal forecasts were preparing [A] by the financial analysis unit, the chief executive presented [B] the long-term investment strategy to [C] prospective institutional investors [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "translation": "Trong khi các dự báo tài chính hàng quý đang được lập bởi bộ phận phân tích tài chính, tổng giám đốc điều hành đã trình bày chiến lược đầu tư dài hạn với các nhà đầu tư tổ chức tiềm năng.",
-        "keySignal": "Chủ ngữ <mark>the quarterly fiscal forecasts</mark> (các bản dự báo tài chính) kết hợp với cụm tác nhân <mark>by the financial analysis unit</mark>.",
-        "rule": "Bị động thì Quá khứ tiếp diễn: S + was / were + being + V3/ed.",
-        "whyCorrect": "Phần gạch chân [A] 'were preparing' sai vì chia ở thể chủ động (bản dự báo không thể tự chuẩn bị). Cần sửa thành bị động tiếp diễn: 'were being prepared'.",
-        "distractorBreakdown": {
-          "B (presented)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở Quá khứ đơn diễn tả hành động xảy ra xen vào trong khi một hành động khác đang diễn ra.",
-          "C (to)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chuẩn xác đi cùng cấu trúc 'present something to somebody'.",
-          "D (prospective institutional investors)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ hoàn chỉnh mang nghĩa 'các nhà đầu tư tổ chức tiềm năng'."
-        }
-      }
-    },
-    {
-      "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "All medical diagnostic devices manufacturing [A] at the domestic laboratory must be subjected [B] to stringent calibration checks before they can be certified [C] for commercial clinical use [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "translation": "Tất cả các thiết bị chẩn đoán y tế được sản xuất tại phòng thí nghiệm trong nước phải trải qua các đợt kiểm tra hiệu chuẩn nghiêm ngặt trước khi có thể được cấp chứng nhận để sử dụng trong lâm sàng thương mại.",
-        "keySignal": "Danh từ <mark>All medical diagnostic devices</mark> đứng trước phân từ rút gọn và cụm nơi chốn <mark>at the domestic laboratory</mark>.",
-        "rule": "Rút gọn mệnh đề quan hệ dạng bị động: Danh từ + (which are) + V3/ed. Dạng V-ing chỉ dùng khi chủ từ thực hiện hành động chủ động.",
-        "whyCorrect": "Phần gạch chân [A] 'manufacturing' sai vì thiết bị y tế được sản xuất (mang nghĩa bị động). Cần sửa thành quá khứ phân từ: 'manufactured'.",
-        "distractorBreakdown": {
-          "B (must be subjected)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc bị động của động từ khuyết thiếu 'must be + V3/ed' kết hợp cụm 'subject to' (phải chịu/trải qua kiểm tra).",
-          "C (can be certified)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Bị động với modal verb 'can be + V3/ed' chỉ khả năng được cấp chứng nhận.",
-          "D (clinical use)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ chuyên ngành chỉ việc sử dụng trong lâm sàng."
-        }
-      }
-    },
-    {
-      "id": "ex_11",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 1,
-      "prompt": "Please remain seated in the reception area while your visa application materials <u>_______</u> (currently / review) by the consular officer.",
-      "options": [],
-      "correctAnswer": "are currently being reviewed",
+      "prompt": "Unlike other local dining establishments, Maxine’s has succeeded in ______ several restaurants outside this region.",
+      "options": [
+        "open",
+        "opening",
+        "opened",
+        "opens"
+      ],
+      "correctAnswer": "opening",
       "explanation": {
-        "translation": "Xin vui lòng tiếp tục ngồi tại khu vực tiếp tân trong khi các tài liệu xin cấp thị thực của bạn hiện đang được viên chức lãnh sự xem xét.",
-        "keySignal": "Liên từ <mark>while</mark> (trong khi), trạng từ <mark>currently</mark> (hiện tại) và chủ ngữ số nhiều chỉ vật <mark>your visa application materials</mark>.",
-        "rule": "Bị động thì Hiện tại tiếp diễn: S (số nhiều) + are + (adv) + being + V3/ed.",
-        "whyCorrect": "Hành động xem xét hồ sơ đang diễn ra ngay lúc nói và hồ sơ là đối tượng tiếp nhận hành động, do đó phải chia <span style=\"color: #22c55e; font-weight: bold;\">'are currently being reviewed'</span>.",
+        "translation": "Không giống các cơ sở ăn uống địa phương khác, Maxine’s đã thành công trong việc mở một số nhà hàng bên ngoài khu vực này.",
+        "keySignal": "\"has succeeded in ______\" (giới từ \"in\")",
+        "rule": "Sau giới từ (in, on, at, for, by...) dùng danh động từ (V-ing); cấu trúc cố định: succeed in + V-ing (thành công trong việc gì).",
+        "whyCorrect": "\"opening\" là danh động từ (V-ing) đứng sau giới từ \"in\" trong cụm \"succeed in + V-ing\".",
         "distractorBreakdown": {
-          "are currently reviewing": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì ở thể chủ động, tài liệu hồ sơ không thể tự xem xét chính nó.",
-          "currently reviewed": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì thiếu trợ động từ to be và không diễn tả được thì tiếp diễn.",
-          "have currently been reviewed": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì trạng từ 'currently' chỉ hành động đang tiếp diễn, không dùng với thì hoàn thành."
+          "open": "Động từ nguyên mẫu không đứng trực tiếp sau giới từ \"in\".",
+          "opened": "Động từ quá khứ/V3 không đứng sau giới từ \"in\".",
+          "opens": "Động từ chia ngôi số ít không đứng sau giới từ \"in\"."
         }
-      }
+      },
+      "id": "ex_07"
     },
     {
-      "id": "ex_12",
-      "type": "cloze",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The new software’s compatibility and convenience will be of great help in _______ the complicated paperwork.",
+      "options": [
+        "to streamline",
+        "streamlined",
+        "streamlining",
+        "streamline"
+      ],
+      "correctAnswer": "streamlining",
+      "explanation": {
+        "translation": "Tính tương thích và tiện lợi của phần mềm mới sẽ giúp ích rất nhiều trong việc tinh giản các thủ tục giấy tờ phức tạp.",
+        "keySignal": "\"of great help in _______\" (giới từ \"in\")",
+        "rule": "Sau giới từ (ở đây là \"in\" trong cụm \"be of great help in\") luôn dùng danh động từ (V-ing) khi phía sau có tân ngữ.",
+        "whyCorrect": "\"streamlining\" là danh động từ (V-ing) đứng ngay sau giới từ \"in\" và nhận \"the complicated paperwork\" làm tân ngữ.",
+        "distractorBreakdown": {
+          "to streamline": "Không dùng to-V trực tiếp sau giới từ \"in\".",
+          "streamlined": "Động từ chia quá khứ/V3 không đứng trực tiếp sau giới từ \"in\".",
+          "streamline": "Động từ nguyên mẫu không đứng trực tiếp sau giới từ \"in\"."
+        }
+      },
+      "id": "ex_08"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Our company policy requires employees _______ in accordance with federal safety regulations at all times.",
+      "options": [
+        "acting",
+        "acted",
+        "are acting",
+        "to act"
+      ],
+      "correctAnswer": "to act",
+      "explanation": {
+        "translation": "Chính sách công ty chúng tôi yêu cầu nhân viên phải hành động phù hợp với các quy định an toàn liên bang mọi lúc.",
+        "keySignal": "\"requires employees _______\"",
+        "rule": "Cấu trúc động từ theo sau bởi tân ngữ và động từ nguyên mẫu có to: require + somebody + to V (yêu cầu ai đó làm gì).",
+        "whyCorrect": "\"to act\" đúng cấu trúc \"require + O (employees) + to V\".",
+        "distractorBreakdown": {
+          "acting": "\"require + O\" không đi với V-ing (chỉ dùng V-ing khi không có tân ngữ theo nghĩa bị động, ví dụ: needs/requires fixing).",
+          "acted": "Sai cấu trúc động từ đi kèm sau \"require + tân ngữ chỉ người\".",
+          "are acting": "Không chia thì thêm một động từ chính nữa sau \"requires employees\"."
+        }
+      },
+      "id": "ex_09"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "After _______ herself to the clients, Mary Evans started the presentation on the new sewer management system.",
+      "options": [
+        "introducing",
+        "introduced",
+        "introduces",
+        "introduce"
+      ],
+      "correctAnswer": "introducing",
+      "explanation": {
+        "translation": "Sau khi giới thiệu bản thân với khách hàng, Mary Evans bắt đầu bài thuyết trình về hệ thống quản lý thoát nước mới.",
+        "keySignal": "\"After _______ herself to the clients, Mary Evans...\"",
+        "rule": "Sau \"After\" không có chủ ngữ, dùng V-ing (giới từ + danh động từ hoặc rút gọn mệnh đề trạng ngữ cùng chủ ngữ ở thể chủ động).",
+        "whyCorrect": "\"introducing\" là dạng V-ing phù hợp sau \"After\" và ở thể chủ động vì có tân ngữ \"herself\".",
+        "distractorBreakdown": {
+          "introduced": "V3/ed mang nghĩa bị động, sai vì phía sau có tân ngữ phản thân \"herself\" (tự giới thiệu bản thân).",
+          "introduces": "Động từ chia số ít không thể đứng trực tiếp sau \"After\" khi không có chủ ngữ đi kèm.",
+          "introduce": "Động từ nguyên mẫu không đứng sau giới từ/liên từ rút gọn \"After\"."
+        }
+      },
+      "id": "ex_10"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "In order to ______ how the company operates, employees should have some knowledge of the management structure.",
+      "options": [
+        "understand",
+        "understanding",
+        "understands",
+        "understood"
+      ],
+      "correctAnswer": "understand",
+      "explanation": {
+        "translation": "Để hiểu cách công ty vận hành, nhân viên cần có một số kiến thức về cơ cấu quản lý.",
+        "keySignal": "\"In order to ______\"",
+        "rule": "Cấu trúc chỉ mục đích: In order to + V-inf (để làm gì).",
+        "whyCorrect": "\"understand\" là động từ nguyên mẫu đứng sau cụm chỉ mục đích \"In order to\".",
+        "distractorBreakdown": {
+          "understanding": "Sau \"in order to\" phải dùng động từ nguyên mẫu, không dùng V-ing (tránh nhầm với các cụm có \"to\" là giới từ như \"look forward to\").",
+          "understands": "Không chia -s sau \"in order to\".",
+          "understood": "Không chia quá khứ/V3 sau \"in order to\"."
+        }
+      },
+      "id": "ex_11"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "To save energy, please turn off your computers and monitors before ______ the office",
+      "options": [
+        "leaves",
+        "leave",
+        "left",
+        "leaving"
+      ],
+      "correctAnswer": "leaving",
+      "explanation": {
+        "translation": "Để tiết kiệm năng lượng, vui lòng tắt máy tính và màn hình trước khi rời văn phòng.",
+        "keySignal": "\"before ______ the office\"",
+        "rule": "Sau giới từ thời gian (before, after) không có chủ ngữ, dùng danh động từ (V-ing) khi câu mang nghĩa chủ động.",
+        "whyCorrect": "\"leaving\" là V-ing đứng sau \"before\" và nhận \"the office\" làm tân ngữ.",
+        "distractorBreakdown": {
+          "leaves": "Động từ chia -s không thể đứng trực tiếp sau \"before\" khi không có chủ ngữ.",
+          "leave": "Động từ nguyên mẫu không đứng trực tiếp sau giới từ/liên từ rút gọn \"before\".",
+          "left": "V2/V3 không đứng sau \"before\" trong cấu trúc rút gọn câu mệnh lệnh chủ động này."
+        }
+      },
+      "id": "ex_12"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Following the severe structural foundation damage caused by the earthquake, the property owner decided to have the residential complex <u>_______</u> (reconstruct) by an accredited civil engineering firm.",
-      "options": [],
-      "correctAnswer": "reconstructed",
+      "prompt": "In an effort _______ accuracy, technicians are encouraged to review the works at least twice.",
+      "options": [
+        "ensured",
+        "ensuring",
+        "to ensure",
+        "ensures"
+      ],
+      "correctAnswer": "to ensure",
       "explanation": {
-        "translation": "Sau thiệt hại nghiêm trọng về móng kết cấu do trận động đất gây ra, chủ sở hữu bất động sản đã quyết định thuê một công ty kỹ thuật xây dựng được công nhận tái thiết lại khu dân cư.",
-        "keySignal": "Cấu trúc truyền khiến <mark>have + the residential complex (vật) + ________</mark>.",
-        "rule": "Thể truyền khiến bị động: S + have + something + V3/ed.",
-        "whyCorrect": "'The residential complex' (khu phức hợp dân cư) là vật chịu tác động của hành động tái thiết, nên động từ trong ngoặc phải chuyển thành dạng phân từ hai V3/ed: <span style=\"color: #22c55e; font-weight: bold;\">'reconstructed'</span>.",
+        "translation": "Trong nỗ lực đảm bảo độ chính xác, các kỹ thuật viên được khuyến khích kiểm tra lại công việc ít nhất hai lần.",
+        "keySignal": "\"In an effort _______ accuracy\"",
+        "rule": "Cụm cố định trong TOEIC: in an effort to + V-inf (trong nỗ lực để làm gì), tương tự \"attempt to V / effort to V\".",
+        "whyCorrect": "\"to ensure\" hoàn thiện cụm cố định \"in an effort to + V-inf\".",
         "distractorBreakdown": {
-          "reconstruct": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì dùng động từ nguyên thể; chỉ dùng V-bare khi sau 'have' là người thực hiện hành động (have the firm reconstruct).",
-          "to reconstruct": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì động từ 'have' trong thể truyền khiến không bao giờ đi với 'to V'.",
-          "reconstructing": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì thể truyền khiến sau tân ngữ chỉ vật không dùng dạng V-ing."
+          "ensured": "Không dùng V2/ed sau danh từ \"effort\" trong cụm chỉ mục đích.",
+          "ensuring": "Cụm cố định là \"in an effort to V\", không dùng V-ing sau \"effort\".",
+          "ensures": "Động từ chia ngôi số ít không khớp cấu trúc sau danh từ \"an effort\"."
         }
-      }
+      },
+      "id": "ex_13"
     },
     {
-      "id": "ex_13",
-      "type": "cloze",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "If fewer than 80% of the staff select the correct option, we should consider ______ the homepage.",
+      "options": [
+        "redesigning",
+        "redesign",
+        "redesigned",
+        "redesigns"
+      ],
+      "correctAnswer": "redesigning",
+      "explanation": {
+        "translation": "Nếu dưới 80% nhân viên chọn phương án đúng, chúng ta nên cân nhắc việc thiết kế lại trang chủ.",
+        "keySignal": "should consider ______ the homepage",
+        "rule": "consider + V-ing: cân nhắc làm việc gì đó.",
+        "whyCorrect": "Động từ consider luôn theo sau bởi danh động từ (V-ing) khi diễn đạt ý cân nhắc làm gì, nên chọn redesigning.",
+        "distractorBreakdown": {
+          "redesign": "Động từ nguyên mẫu không phù hợp sau consider.",
+          "redesigned": "Dạng quá khứ/phân từ, sai cấu trúc sau consider.",
+          "redesigns": "Động từ chia ngôi số ít, không dùng sau động từ consider."
+        }
+      },
+      "id": "ex_14"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Brazilian country-pop music duo Lucan and Mateus are scheduled _____ in Cape Verde in December",
+      "options": [
+        "is performing",
+        "will perform",
+        "to perform",
+        "performance"
+      ],
+      "correctAnswer": "to perform",
+      "explanation": {
+        "translation": "Bộ đôi nhạc đồng quê-pop người Brazil Lucan và Mateus được lên lịch biểu diễn tại Cape Verde vào tháng 12.",
+        "keySignal": "are scheduled _____ in Cape Verde",
+        "rule": "be scheduled + to V: được lên lịch làm gì.",
+        "whyCorrect": "Cấu trúc cố định be scheduled to V diễn tả việc được lên kế hoạch/lịch trình thực hiện hành động, nên chọn to perform.",
+        "distractorBreakdown": {
+          "is performing": "Câu đã có động từ chính are scheduled, không thể thêm động từ chia thì khác.",
+          "will perform": "Động từ chia thì tương lai, sai cấu trúc sau are scheduled.",
+          "performance": "Danh từ, không phù hợp nghĩa và cấu trúc phía sau cụm be scheduled."
+        }
+      },
+      "id": "ex_15"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The circulation staff can provide assistance in _______ books that are not on the shelves and in recalling books that are in circulation.",
+      "options": [
+        "located",
+        "locating",
+        "will locate",
+        "to locate"
+      ],
+      "correctAnswer": "locating",
+      "explanation": {
+        "translation": "Nhân viên lưu hành có thể hỗ trợ trong việc tìm kiếm những cuốn sách không có trên kệ và thu hồi những cuốn sách đang được mượn.",
+        "keySignal": "provide assistance in _______ books ... and in recalling books",
+        "rule": "Giới từ (in) + V-ing và cấu trúc song song với cụm in recalling phía sau.",
+        "whyCorrect": "Sau giới từ in phải dùng danh động từ (V-ing), đồng thời liên từ and nối song song với cụm in recalling books, nên chọn locating.",
+        "distractorBreakdown": {
+          "located": "Phân từ/quá khứ, không đi trực tiếp sau giới từ in trong cấu trúc này.",
+          "will locate": "Động từ chia thì tương lai, không dùng sau giới từ in.",
+          "to locate": "Động từ nguyên mẫu có to, không đứng sau giới từ in."
+        }
+      },
+      "id": "ex_16"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "A successful digital marketing campaign has helped Fossler Electronics ______ its profit margins.",
+      "options": [
+        "stabilized",
+        "stability",
+        "stabilizing",
+        "stabilize"
+      ],
+      "correctAnswer": "stabilize",
+      "explanation": {
+        "translation": "Chiến dịch tiếp thị kỹ thuật số thành công đã giúp Fossler Electronics ổn định biên lợi nhuận của mình.",
+        "keySignal": "helped Fossler Electronics ______ its profit margins",
+        "rule": "Cấu trúc động từ 'help': help + O + (to) V_bare (giúp ai/cái gì làm gì).",
+        "whyCorrect": "Áp dụng cấu trúc 'help + tân ngữ (Fossler Electronics) + động từ nguyên mẫu không to', chọn 'stabilize'.",
+        "distractorBreakdown": {
+          "stabilized": "Động từ chia quá khứ hoặc phân từ II, sai cấu trúc sau 'help + O'.",
+          "stability": "Danh từ, không thể nối trực tiếp với cụm tân ngữ 'its profit margins' phía sau.",
+          "stabilizing": "Dạng V-ing, không dùng trong cấu trúc 'help + O + (to) V_bare'."
+        }
+      },
+      "id": "ex_17"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The agreement would see the three companies work together _____ the bio-tech industry.",
+      "options": [
+        "to promote",
+        "promote",
+        "promoted",
+        "promotes"
+      ],
+      "correctAnswer": "to promote",
+      "explanation": {
+        "translation": "Thỏa thuận này sẽ chứng kiến ba công ty hợp tác với nhau để thúc đẩy ngành công nghệ sinh học.",
+        "keySignal": "work together _____ the bio-tech industry",
+        "rule": "Dùng động từ nguyên mẫu có 'to' (to + V_bare) để diễn đạt mục đích ('để làm gì') sau một mệnh đề hoàn chỉnh.",
+        "whyCorrect": "Mệnh đề đã có động từ chính 'would see' và cụm 'work together', chỗ trống cần 'to promote' để chỉ mục đích 'nhằm thúc đẩy ngành công nghệ sinh học'.",
+        "distractorBreakdown": {
+          "promote": "Động từ nguyên mẫu không 'to', không thể nối tiếp sau cụm động từ hoàn chỉnh 'work together' mà không có từ nối hay chỉ mục đích.",
+          "promoted": "Động từ quá khứ hoặc phân từ II, sai cấu trúc ngữ pháp vì phía sau có tân ngữ 'the bio-tech industry'.",
+          "promotes": "Động từ chia ngôi thứ ba số ít, sai hòa hợp và cấu trúc câu."
+        }
+      },
+      "id": "ex_18"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Just a few weeks after _______ responsibilities for factory operations, Ms. Jennings began making changes to increase efficiency.",
+      "options": [
+        "assumes",
+        "assuming",
+        "assumed",
+        "assume"
+      ],
+      "correctAnswer": "assuming",
+      "explanation": {
+        "translation": "Chỉ vài tuần sau khi đảm nhận trách nhiệm điều hành nhà máy, bà Jennings đã bắt đầu thực hiện các thay đổi để tăng hiệu suất.",
+        "keySignal": "after _______ responsibilities",
+        "rule": "Sau giới từ/liên từ chỉ thời gian (after, before, when, while...) khi rút gọn mệnh đề cùng chủ ngữ và mang nghĩa chủ động (có tân ngữ phía sau), dùng V-ing.",
+        "whyCorrect": "Sau after cần một danh động từ/phân từ hiện tại (assuming) để rút gọn cho mệnh đề chủ động \"after she assumed responsibilities\", phù hợp với tân ngữ responsibilities ngay phía sau.",
+        "distractorBreakdown": {
+          "assumes": "Động từ chia ngôi thứ 3 số ít ở thì hiện tại đơn, không đứng ngay sau giới từ/liên từ after khi rút gọn mệnh đề.",
+          "assumed": "Dạng quá khứ đơn hoặc phân từ hai (mang nghĩa bị động), sai vì phía sau có tân ngữ trực tiếp responsibilities nên cần dạng chủ động.",
+          "assume": "Động từ nguyên mẫu không to, không dùng trực tiếp sau after."
+        }
+      },
+      "id": "ex_19"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Hikers are invited _______ the information center for trail maps of Far Valley Park.",
+      "options": [
+        "visiting",
+        "to visit",
+        "visits",
+        "having visited"
+      ],
+      "correctAnswer": "to visit",
+      "explanation": {
+        "translation": "Người đi bộ đường dài được mời ghé thăm trung tâm thông tin để lấy bản đồ đường mòn của Công viên Far Valley.",
+        "keySignal": "Hikers are invited _______ the information center",
+        "rule": "Cấu trúc chủ động \"invite sb to V\" (mời ai làm gì) khi chuyển sang bị động giữ nguyên \"to V\": \"be invited to V\".",
+        "whyCorrect": "Sau cấu trúc bị động \"are invited\" cần một động từ nguyên mẫu có to để chỉ hành động được mời thực hiện -> to visit.",
+        "distractorBreakdown": {
+          "visiting": "Danh động từ V-ing, không dùng sau cấu trúc bị động của invite.",
+          "visits": "Động từ chia hiện tại đơn số ít, sai cấu trúc vì câu đã có động từ chính \"are invited\".",
+          "having visited": "Phân từ hoàn thành, không phù hợp sau động từ invite."
+        }
+      },
+      "id": "ex_20"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The architectural team plans _______ a design proposal to the client by the end of the week.",
+      "options": [
+        "will submit",
+        "submitted",
+        "submit",
+        "to submit"
+      ],
+      "correctAnswer": "to submit",
+      "explanation": {
+        "translation": "Nhóm kiến trúc sư lên kế hoạch nộp bản đề xuất thiết kế cho khách hàng trước cuối tuần này.",
+        "keySignal": "plans _______ a design proposal",
+        "rule": "Động từ plan + to V (lên kế hoạch làm gì).",
+        "whyCorrect": "Theo sau động từ \"plans\" luôn là động từ nguyên mẫu có to -> to submit.",
+        "distractorBreakdown": {
+          "will submit": "Động từ chia thì tương lai, không đứng sau động từ plan nếu không có mệnh đề that.",
+          "submitted": "Động từ chia quá khứ hoặc phân từ hai, sai cấu trúc sau plan.",
+          "submit": "Động từ nguyên mẫu không to, sai cấu trúc với plan."
+        }
+      },
+      "id": "ex_21"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The management team at Ofto Corporation offers incentive _______ employee productivity.",
+      "options": [
+        "stimulate",
+        "to stimulate",
+        "will stimulate",
+        "are stimulating"
+      ],
+      "correctAnswer": "to stimulate",
+      "explanation": {
+        "translation": "Đội ngũ quản lý tại Tập đoàn Ofto đưa ra chính sách thưởng khuyến khích để thúc đẩy năng suất của nhân viên.",
+        "keySignal": "offers incentive _______ employee productivity",
+        "rule": "Dùng động từ nguyên mẫu có \"to\" (to V) để diễn tả mục đích (\"để làm gì\") khi câu đã có đầy đủ chủ ngữ và động từ chính.",
+        "whyCorrect": "Câu đã có động từ chính là \"offers\". Chỗ trống cần dạng to V chỉ mục đích (nhằm kích thích năng suất nhân viên) -> to stimulate.",
+        "distractorBreakdown": {
+          "stimulate": "Động từ nguyên mẫu không to, làm câu có hai động từ chính không liên kết.",
+          "will stimulate": "Động từ chia thì tương lai, sai vì câu đã có động từ chính offers và thiếu liên từ/đại từ quan hệ.",
+          "are stimulating": "Động từ chia thì hiện tại tiếp diễn số nhiều, sai cấu trúc câu."
+        }
+      },
+      "id": "ex_22"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "A conflict with one of the manager’s appointments caused the team meeting _______ for a later date.",
+      "options": [
+        "reschedules",
+        "will be rescheduled",
+        "to be rescheduled",
+        "has rescheduled"
+      ],
+      "correctAnswer": "to be rescheduled",
+      "explanation": {
+        "translation": "Sự trùng lịch với một trong các cuộc hẹn của quản lý đã khiến cuộc họp nhóm phải dời sang ngày khác.",
+        "keySignal": "caused the team meeting _______",
+        "rule": "Cấu trúc cause + O + to V (khiến ai/cái gì làm gì); nếu O là vật chịu tác động thì dùng dạng bị động to be + V3/ed.",
+        "whyCorrect": "Sau 'caused + O (the team meeting)' cần 'to V'. Vì cuộc họp 'được dời lịch' (bị động) nên chọn 'to be rescheduled'.",
+        "distractorBreakdown": {
+          "reschedules": "Động từ chia thì hiện tại đơn, không dùng sau cấu trúc 'cause + O'.",
+          "will be rescheduled": "Động từ chia thì tương lai đơn có chủ ngữ riêng, không đứng sau tân ngữ của 'cause'.",
+          "has rescheduled": "Động từ chia thì hiện tại hoàn thành dạng chủ động, sai cả cấu trúc lẫn nghĩa bị động."
+        }
+      },
+      "id": "ex_23"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Hotel Adriatico offers plenty of information for guests eager _______ the ancient city in Peru.",
+      "options": [
+        "will explore",
+        "to explore",
+        "exploring",
+        "to be explored"
+      ],
+      "correctAnswer": "to explore",
+      "explanation": {
+        "translation": "Khách sạn Adriatico cung cấp nhiều thông tin cho những vị khách háo hức khám phá thành phố cổ ở Peru.",
+        "keySignal": "eager _______ the ancient city",
+        "rule": "Cụm tính từ chỉ mong muốn/sẵn sàng: be eager + to V (háo hức làm gì); kiểm tra tân ngữ phía sau để chọn chủ động.",
+        "whyCorrect": "Sau tính từ 'eager' dùng 'to V'. Do phía sau có tân ngữ 'the ancient city' nên dùng dạng chủ động 'to explore'.",
+        "distractorBreakdown": {
+          "will explore": "Động từ chia thì không thể đứng trực tiếp sau tính từ 'eager' để bổ nghĩa.",
+          "exploring": "Tính từ 'eager' đi với 'to V', không dùng V-ing.",
+          "to be explored": "Dạng bị động, sai vì phía sau có tân ngữ 'the ancient city' (khách chủ động khám phá thành phố)."
+        }
+      },
+      "id": "ex_24"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "China’s innovative techniques in firework displays allowed the country _______ the championship trophy for this year’s Grand Skyshow Competition.",
+      "options": [
+        "win",
+        "to win",
+        "winning",
+        "have won"
+      ],
+      "correctAnswer": "to win",
+      "explanation": {
+        "translation": "Các kỹ thuật tiên tiến của Trung Quốc trong trình diễn pháo hoa đã giúp quốc gia này giành cúp vô địch tại Cuộc thi Grand Skyshow năm nay.",
+        "keySignal": "allowed the country _______",
+        "rule": "Cấu trúc allow + O + to V (cho phép/tạo điều kiện cho ai làm gì).",
+        "whyCorrect": "Áp dụng trực tiếp cấu trúc 'allow + O (the country) + to V' -> chọn 'to win'.",
+        "distractorBreakdown": {
+          "win": "Động từ 'allow' không đi với V-bare như nhóm động từ sai khiến 'make/let'.",
+          "winning": "Sau 'allow + O' bắt buộc dùng 'to V', chỉ dùng V-ing khi không có tân ngữ (allow + V-ing).",
+          "have won": "Không dùng dạng nguyên mẫu không 'to' hay chia thì sau 'allow + O'."
+        }
+      },
+      "id": "ex_25"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "After successfully _______ with Headlines last year, Curling Room became the largest salon in Singapore.",
+      "options": [
+        "merge",
+        "merged",
+        "merges",
+        "merging"
+      ],
+      "correctAnswer": "merging",
+      "explanation": {
+        "translation": "Sau khi sáp nhập thành công với Headlines vào năm ngoái, Curling Room đã trở thành chuỗi salon lớn nhất tại Singapore.",
+        "keySignal": "After successfully _______ with Headlines",
+        "rule": "Giới từ 'after' + V-ing (hoặc rút gọn mệnh đề trạng ngữ chỉ thời gian cùng chủ ngữ dạng chủ động dùng V-ing).",
+        "whyCorrect": "Sau 'After' (và trạng từ bổ nghĩa 'successfully') khi cùng chủ ngữ 'Curling Room' ở mệnh đề chính, động từ chia ở dạng danh động từ/phân từ chủ động 'merging'.",
+        "distractorBreakdown": {
+          "merge": "Sau giới từ/liên từ rút gọn 'After' không dùng động từ nguyên mẫu.",
+          "merged": "Curling Room chủ động sáp nhập với Headlines (chủ động), không phải dạng bị động V3/ed.",
+          "merges": "Động từ chia thì thiếu chủ ngữ ngay sau 'After'."
+        }
+      },
+      "id": "ex_26"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Kanelek Limited and Evensonhn LLC have entered a strategic partnership to _______ their market share.",
+      "options": [
+        "increased",
+        "increasing",
+        "increases",
+        "increase"
+      ],
+      "correctAnswer": "increase",
+      "explanation": {
+        "translation": "Kanelek Limited và Evensonhn LLC đã thiết lập quan hệ đối tác chiến lược nhằm gia tăng thị phần của họ.",
+        "keySignal": "to _______ their market share",
+        "rule": "to + V-nguyên mẫu (chỉ mục đích: để làm gì) + Tân ngữ",
+        "whyCorrect": "Sau cụm 'entered a strategic partnership' cần một cụm động từ nguyên mẫu có 'to' chỉ mục đích ('để gia tăng thị phần'). Theo sau 'to' chỉ mục đích phải là động từ nguyên mẫu 'increase'.",
+        "distractorBreakdown": {
+          "increased": "Động từ quá khứ/quá khứ phân từ, không đi trực tiếp sau 'to' chỉ mục đích.",
+          "increasing": "Danh động từ/hiện tại phân từ; ở đây 'to' là dấu hiệu của động từ nguyên mẫu chỉ mục đích ('để tăng'), không phải giới từ đi với V-ing.",
+          "increases": "Động từ chia ngôi thứ ba số ít hoặc danh từ số nhiều, không đi sau 'to' để làm động từ nguyên mẫu chỉ mục đích."
+        }
+      },
+      "id": "ex_27"
+    },
+    {
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "The confidential research blueprints were left entirely unattended on the laboratory desk overnight; they should <u>_______</u> (lock) in the biometric safe yesterday evening.",
-      "options": [],
-      "correctAnswer": "have been locked",
+      "prompt": "_______ the construction permit application took longer than the contractor had anticipated.",
+      "options": [
+        "Prepare",
+        "Preparing",
+        "Preparation",
+        "Prepared"
+      ],
+      "correctAnswer": "Preparing",
       "explanation": {
-        "translation": "Các bản thiết kế nghiên cứu mật đã bị để mặc hoàn toàn không ai trông coi trên bàn phòng thí nghiệm suốt đêm; đáng lẽ ra chúng phải được khóa trong két sắt sinh trắc học vào tối hôm qua.",
-        "keySignal": "Động từ khuyết thiếu <mark>should</mark>, mốc thời gian quá khứ <mark>yesterday evening</mark> và chủ ngữ <mark>they</mark> (thay thế cho blueprints - vật bị tác động).",
-        "rule": "Bị động của Modal Perfect chỉ sự tiếc nuối/trách móc trong quá khứ: S + should + have been + V3/ed (đáng lẽ ra đã phải được làm gì).",
-        "whyCorrect": "Hành động khóa bản thiết kế đáng lẽ phải được thực hiện trong quá khứ nhưng trên thực tế đã bị bỏ quên. Đi với 'should' ở thể bị động quá khứ, dạng chuẩn xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'have been locked'</span>.",
+        "translation": "Việc chuẩn bị hồ sơ xin giấy phép xây dựng đã mất nhiều thời gian hơn dự kiến của nhà thầu.",
+        "keySignal": "_______ the construction permit application took longer",
+        "rule": "Danh động từ (V-ing) làm chủ ngữ khi phía sau có tân ngữ trực tiếp đi kèm (V-ing + O + V chính).",
+        "whyCorrect": "'Preparing' là danh động từ (Gerund), vừa làm chủ ngữ cho động từ 'took', vừa có khả năng nhận cụm danh từ 'the construction permit application' làm tân ngữ trực tiếp.",
         "distractorBreakdown": {
-          "be locked": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'should be locked' chỉ dùng cho lời khuyên ở hiện tại hoặc tương lai, không dùng cho mốc quá khứ xác định 'yesterday evening'.",
-          "have locked": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì ở thể chủ động, bản thiết kế không thể tự khóa.",
-          "been locked": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì thiếu trợ động từ 'have' sau modal verb 'should'."
+          "Prepare": "Động từ nguyên mẫu; động từ dạng gốc không thể làm chủ ngữ của động từ chia thì 'took'.",
+          "Preparation": "Danh từ; danh từ không thể trực tiếp nhận cụm danh từ 'the construction permit application' làm tân ngữ ngay sau nó nếu thiếu giới từ (of/for).",
+          "Prepared": "Động từ V-ed/phân từ; không làm chủ ngữ có tân ngữ đi kèm trước động từ 'took'."
         }
-      }
-    },
-    {
-      "id": "ex_14",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "The newly established biomedical research facility is widely acknowledged <u>_______</u> (possess) the most cutting-edge gene-editing equipment in the region.",
-      "options": [],
-      "correctAnswer": "to possess",
-      "explanation": {
-        "translation": "Cơ sở nghiên cứu y sinh mới thành lập được công nhận rộng rãi là sở hữu trang thiết bị chỉnh sửa gen tối tân nhất trong khu vực.",
-        "keySignal": "Cấu trúc bị động cá nhân <mark>is widely acknowledged</mark> ở thì hiện tại và tính chất sở hữu trang thiết bị cũng là sự thật ở hiện tại (cùng thì).",
-        "rule": "Bị động cá nhân với động từ trần thuật/ý kiến khi hai vế cùng thì: S + be + V3/ed + TO + V_bare.",
-        "whyCorrect": "Cả hai vế đều diễn tả sự việc/trạng thái ở hiện tại đơn (cùng thì), do đó ta sử dụng nguyên mẫu có 'to': <span style=\"color: #22c55e; font-weight: bold;\">'to possess'</span>.",
-        "distractorBreakdown": {
-          "to have possessed": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì Perfect Infinitive chỉ dùng khi hành động sở hữu diễn ra trước một thì trong quá khứ, trong khi cơ sở này hiện tại vẫn đang sở hữu.",
-          "possessing": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì cấu trúc bị động cá nhân với 'acknowledge' bắt buộc dùng to-infinitive, không dùng V-ing.",
-          "possess": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì thiếu giới từ 'to'."
-        }
-      }
-    },
-    {
-      "id": "ex_15",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "According to the internal cybersecurity audit, the encrypted flash drive containing proprietary source code <u>_______</u> (mysteriously / disappear) from the vault during the blackout last night.",
-      "options": [],
-      "correctAnswer": "mysteriously disappeared",
-      "explanation": {
-        "translation": "Theo cuộc kiểm toán an ninh mạng nội bộ, chiếc ổ cứng flash mã hóa chứa mã nguồn độc quyền đã biến mất một cách bí ẩn khỏi căn hầm trong lúc mất điện tối qua.",
-        "keySignal": "Động từ <mark>disappear</mark> kết hợp mốc thời gian quá khứ xác định <mark>last night</mark>.",
-        "rule": "Bẫy nội động từ: 'Disappear' (biến mất) là nội động từ, tuyệt đối KHÔNG có dạng bị động (không được dùng 'was disappeared').",
-        "whyCorrect": "Vì 'disappear' là nội động từ và sự việc xảy ra tại mốc thời gian quá khứ 'last night', động từ phải chia ở thì Quá khứ đơn thể chủ động: <span style=\"color: #22c55e; font-weight: bold;\">'mysteriously disappeared'</span>.",
-        "distractorBreakdown": {
-          "was mysteriously disappeared": "Bẫy kinh điển: Sai nghiêm trọng vì nội động từ 'disappear' không bao giờ tồn tại dạng bị động.",
-          "has mysteriously disappeared": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì câu có mốc thời gian quá khứ rõ ràng 'last night', không được dùng Hiện tại hoàn thành.",
-          "mysteriously disappears": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì dùng Hiện tại đơn cho một sự việc đã xảy ra tối hôm qua."
-        }
-      }
+      },
+      "id": "ex_28"
     }
-  ]
+  ],
+  "gerundsInfinitivesGuide": "<b>Bảng Động Từ V-ing, To-Verb & O + To-Verb (Gerunds and Infinitives)</b><br/><table><thead><tr><th>STT</th><th>Nhóm 1: Động từ + V-ing</th><th>Nhóm 2: Động từ + To-V</th><th>Nhóm 3: Động từ + O + To-V</th></tr></thead><tbody><tr><td>1</td><td>avoid (tránh)</td><td>afford (đủ khả năng)</td><td>advise (khuyên)</td></tr><tr><td>2</td><td>admit (thừa nhận)</td><td>agree (đồng ý)</td><td>allow (cho phép)</td></tr><tr><td>3</td><td>advise (khuyên nhủ)</td><td>appear (xuất hiện)</td><td>ask (yêu cầu)</td></tr><tr><td>4</td><td>appreciate (đánh giá cao)</td><td>arrange (sắp xếp)</td><td>beg (van xin)</td></tr><tr><td>5</td><td>complete (hoàn thành)</td><td>ask (hỏi, yêu cầu)</td><td>cause (gây ra)</td></tr><tr><td>6</td><td>consider (xem xét)</td><td>beg (nài nỉ)</td><td>challenge (thách thức)</td></tr><tr><td>7</td><td>delay (trì hoãn)</td><td>care (chăm sóc)</td><td>convince (thuyết phục)</td></tr><tr><td>8</td><td>deny (từ chối, phủ nhận)</td><td>claim (đòi hỏi)</td><td>dare (dám, thách)</td></tr><tr><td>9</td><td>discuss (thảo luận)</td><td>consent (bằng lòng)</td><td>encourage (khuyến khích)</td></tr><tr><td>10</td><td>dislike (không thích)</td><td>decide (quyết định)</td><td>expect (mong đợi)</td></tr><tr><td>11</td><td>enjoy (thích)</td><td>demand (yêu cầu)</td><td>forbid (cấm)</td></tr><tr><td>12</td><td>finish (hoàn thành)</td><td>deserve (xứng đáng)</td><td>force (ép buộc)</td></tr><tr><td>13</td><td>keep (tiếp tục)</td><td>expect (mong đợi)</td><td>hire (thuê)</td></tr><tr><td>14</td><td>mention (đề cập)</td><td>fail (thất bại)</td><td>instruct (hướng dẫn)</td></tr><tr><td>15</td><td>mind (phiền, ngại)</td><td>hesitate (do dự)</td><td>invite (mời)</td></tr><tr><td>16</td><td>miss (nhớ, bỏ lỡ)</td><td>hope (hy vọng)</td><td>need (cần)</td></tr><tr><td>17</td><td>postpone (trì hoãn)</td><td>learn (học)</td><td>order (ra lệnh)</td></tr><tr><td>18</td><td>practice (luyện tập)</td><td>manage (xoay xở, sắp xếp)</td><td>permit (cho phép)</td></tr><tr><td>19</td><td>quit (nghỉ, thôi)</td><td>mean (có ý định)</td><td>persuade (thuyết phục)</td></tr><tr><td>20</td><td>recall (nhắc nhớ, nhớ)</td><td>need (cần)</td><td>remind (nhắc nhở)</td></tr><tr><td>21</td><td>recollect (nhớ ra)</td><td>offer (đề nghị)</td><td>require (đòi hỏi)</td></tr><tr><td>22</td><td>recommend (đề xuất, khuyên)</td><td>plan (lên kế hoạch)</td><td>teach (dạy)</td></tr><tr><td>23</td><td>resent (bực tức)</td><td>prepare (chuẩn bị)</td><td>tell (bảo, nói)</td></tr><tr><td>24</td><td>resist (kháng cự)</td><td>pretend (giả vờ)</td><td>urge (thúc giục)</td></tr><tr><td>25</td><td>risk (rủi ro)</td><td>promise (hứa)</td><td>want (muốn)</td></tr><tr><td>26</td><td>suggest (đề nghị)</td><td>refuse (từ chối)</td><td>warn (báo trước)</td></tr><tr><td>27</td><td>tolerate (tha thứ, chịu đựng)</td><td>seem (dường như)</td><td>—</td></tr><tr><td>28</td><td>understand (hiểu)</td><td>struggle (đấu tranh)</td><td>—</td></tr><tr><td>29</td><td>can't help (không thể nhịn/tránh được)</td><td>swear (thề)</td><td>—</td></tr><tr><td>30</td><td>can't stand (không thể chịu được)</td><td>threaten (đe dọa)</td><td>—</td></tr><tr><td>31</td><td>can't bear (không thể chịu được)</td><td>volunteer (tình nguyện)</td><td>—</td></tr><tr><td>32</td><td>It is no use (vô ích)</td><td>wait (đợi)</td><td>—</td></tr><tr><td>33</td><td>It is no good (vô ích)</td><td>want (muốn)</td><td>—</td></tr><tr><td>34</td><td>Would you mind...? (có làm phiền không?)</td><td>wish (mong)</td><td>—</td></tr><tr><td>35</td><td>be used to (quen với)</td><td>—</td><td>—</td></tr><tr><td>36</td><td>be / get accustomed to (dần quen với)</td><td>—</td><td>—</td></tr><tr><td>37</td><td>be busy (bận rộn)</td><td>—</td><td>—</td></tr><tr><td>38</td><td>be worth (xứng đáng)</td><td>—</td><td>—</td></tr><tr><td>39</td><td>look forward to (trông mong)</td><td>—</td><td>—</td></tr><tr><td>40</td><td>have difficulty / fun / trouble (gặp khó khăn / vui / rắc rối)</td><td>—</td><td>—</td></tr><tr><td>41</td><td>have a difficult time (có khoảng thời gian khó khăn)</td><td>—</td><td>—</td></tr><tr><td>42</td><td>go + V-ing (đi làm gì)</td><td>—</td><td>—</td></tr><tr><td>43</td><td>Preposition (in, on, at...) + V-ing</td><td>—</td><td>—</td></tr><tr><td>44</td><td>without + V-ing (mà không)</td><td>—</td><td>—</td></tr></tbody></table>"
 }

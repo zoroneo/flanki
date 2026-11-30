@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../../../core/config/app_config.dart';
+import '../../../core/gen/assets.gen.dart';
 import '../models/grammar_models.dart';
 
 part 'grammar_service.g.dart';
@@ -19,7 +20,7 @@ Future<List<GrammarUnit>> grammarUnits(Ref ref) async {
   return service.loadAllUnits();
 }
 
-/// Targeted single-unit provider for instant loading without waiting for all 36 units.
+/// Targeted single-unit provider for instant loading without waiting for all grammar units.
 @Riverpod(keepAlive: true)
 Future<GrammarUnit?> grammarUnit(Ref ref, String unitId) async {
   final service = ref.watch(grammarServiceProvider);
@@ -32,7 +33,7 @@ class GrammarService {
   Future<List<GrammarUnit>>? _loadAllFuture;
   static final RegExp _unitNumRegex = RegExp(r'unit[-_](\d+)');
 
-  /// Loads all 36 grammar units concurrently in parallel, or returns in-memory cache
+  /// Loads all grammar units concurrently in parallel, or returns in-memory cache
   Future<List<GrammarUnit>> loadAllUnits({AssetBundle? bundle}) async {
     if (_cachedUnits != null && _cachedUnits!.isNotEmpty) {
       return _cachedUnits!;
@@ -49,12 +50,44 @@ class GrammarService {
     }
   }
 
+  Future<List<String>> _resolveUnitAssetPaths(AssetBundle bundle) async {
+    try {
+      final manifest = await AssetManifest.loadFromAssetBundle(bundle);
+      final paths =
+          manifest
+              .listAssets()
+              .where(
+                (key) =>
+                    key.startsWith('${GrammarConstants.assetDir}/') &&
+                    key.endsWith('.json'),
+              )
+              .toList()
+            ..sort(_compareUnitPaths);
+      if (paths.isNotEmpty) return paths;
+    } catch (_) {
+      // Custom test AssetBundles may not ship AssetManifest.bin
+    }
+    return List<String>.from(Assets.data.grammar.values)
+      ..sort(_compareUnitPaths);
+  }
+
+  static int _compareUnitPaths(String a, String b) {
+    final na = _extractUnitNumber(a);
+    final nb = _extractUnitNumber(b);
+    if (na != null && nb != null && na != nb) {
+      return na.compareTo(nb);
+    }
+    return a.compareTo(b);
+  }
+
+  static int? _extractUnitNumber(String text) {
+    final match = _unitNumRegex.firstMatch(text);
+    return match != null ? int.tryParse(match.group(1)!) : null;
+  }
+
   Future<List<GrammarUnit>> _doLoadAllUnits({AssetBundle? bundle}) async {
     final targetBundle = bundle ?? rootBundle;
-    final paths = List.generate(
-      GrammarConstants.totalUnits,
-      (i) => GrammarConstants.unitAssetPath(i + 1),
-    );
+    final paths = await _resolveUnitAssetPaths(targetBundle);
 
     final units = await Future.wait(
       paths.map((path) async {
@@ -108,32 +141,27 @@ class GrammarService {
     }
 
     // Direct single-asset load by extracting unit number (e.g. unit-01-... -> 1)
-    final match = _unitNumRegex.firstMatch(unitId);
-    if (match != null) {
-      final unitNum = int.tryParse(match.group(1)!);
-      if (unitNum != null &&
-          unitNum >= 1 &&
-          unitNum <= GrammarConstants.totalUnits) {
-        final path = GrammarConstants.unitAssetPath(unitNum);
-        try {
-          final targetBundle = bundle ?? rootBundle;
-          final jsonString = await targetBundle.loadString(path);
-          final dynamic decoded = jsonDecode(jsonString);
-          final GrammarUnit unit;
-          if (decoded is Map<String, dynamic>) {
-            unit = GrammarUnit.fromJson(decoded);
-          } else if (decoded is Map) {
-            unit = GrammarUnit.fromJson(Map<String, dynamic>.from(decoded));
-          } else {
-            throw FormatException('Invalid JSON in $path');
-          }
-          if (unit.unitId == unitId) {
-            _unitByIdCache[unitId] = unit;
-            return unit;
-          }
-        } catch (_) {
-          // Fall through to full load
+    final unitNum = _extractUnitNumber(unitId);
+    if (unitNum != null && unitNum >= 1) {
+      final path = GrammarConstants.unitAssetPath(unitNum);
+      try {
+        final targetBundle = bundle ?? rootBundle;
+        final jsonString = await targetBundle.loadString(path);
+        final dynamic decoded = jsonDecode(jsonString);
+        final GrammarUnit unit;
+        if (decoded is Map<String, dynamic>) {
+          unit = GrammarUnit.fromJson(decoded);
+        } else if (decoded is Map) {
+          unit = GrammarUnit.fromJson(Map<String, dynamic>.from(decoded));
+        } else {
+          throw FormatException('Invalid JSON in $path');
         }
+        if (unit.unitId == unitId) {
+          _unitByIdCache[unitId] = unit;
+          return unit;
+        }
+      } catch (_) {
+        // Fall through to full load
       }
     }
 
@@ -173,7 +201,9 @@ class GrammarService {
 
   /// Total number of exercises across all cached units
   int get totalExercises {
-    if (_cachedUnits == null) return GrammarConstants.totalExercises;
+    if (_cachedUnits == null) {
+      return GrammarConstants.defaultTotalExercisesFallback;
+    }
     return _cachedUnits!.fold<int>(0, (sum, u) => sum + u.totalExercises);
   }
 

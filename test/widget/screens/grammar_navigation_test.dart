@@ -183,7 +183,7 @@ void main() {
     });
 
     const mockUnit = GrammarUnit(
-      unitId: 'unit-01-present-simple-vs-continuous',
+      unitId: 'unit-01-tenses',
       title: 'Thì Hiện Tại & Quá Khứ Cơ Bản',
       category: GrammarCategory.tenses,
       level: GrammarLevel.foundation,
@@ -197,8 +197,9 @@ void main() {
       ProviderScope(
         overrides: [
           grammarUnitsProvider.overrideWith((ref) async => [mockUnit]),
-          grammarUnitProvider('unit-01-present-simple-vs-continuous')
-              .overrideWith((ref) async => mockUnit),
+          grammarUnitProvider(
+            'unit-01-tenses',
+          ).overrideWith((ref) async => mockUnit),
           localeNotifierProvider.overrideWith(TestVietnameseLocaleNotifier.new),
         ],
         child: const FlankiApp(),
@@ -231,7 +232,7 @@ void main() {
     });
 
     const mockUnit = GrammarUnit(
-      unitId: 'unit-01-present-simple-vs-continuous',
+      unitId: 'unit-01-tenses',
       title: 'Thì Hiện Tại & Quá Khứ Cơ Bản',
       category: GrammarCategory.tenses,
       level: GrammarLevel.foundation,
@@ -245,8 +246,9 @@ void main() {
       ProviderScope(
         overrides: [
           grammarUnitsProvider.overrideWith((ref) async => [mockUnit]),
-          grammarUnitProvider('unit-01-present-simple-vs-continuous')
-              .overrideWith((ref) async => mockUnit),
+          grammarUnitProvider(
+            'unit-01-tenses',
+          ).overrideWith((ref) async => mockUnit),
           localeNotifierProvider.overrideWith(TestVietnameseLocaleNotifier.new),
         ],
         child: const FlankiApp(),

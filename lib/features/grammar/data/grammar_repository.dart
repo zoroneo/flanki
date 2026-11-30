@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:drift/drift.dart';
@@ -19,8 +20,14 @@ const String _kGrammarBookmarksKey = 'grammar_bookmarked_units';
 GrammarRepository grammarRepository(Ref ref) {
   final db = DatabaseService.instance.db;
   final repo = GrammarRepository(db);
+  ref.onDispose(repo.dispose);
   return repo;
 }
+
+final grammarProgressChangesProvider = StreamProvider<int>((ref) {
+  final repo = ref.watch(grammarRepositoryProvider);
+  return repo.changes;
+});
 
 final grammarBookmarksProvider =
     NotifierProvider<GrammarBookmarksNotifier, Set<String>>(
@@ -41,9 +48,13 @@ class GrammarBookmarksNotifier extends Notifier<Set<String>> {
   }
 
   Future<void> toggle(String unitId) async {
+    final updated = Set<String>.from(state);
+    if (!updated.add(unitId)) {
+      updated.remove(unitId);
+    }
+    state = Set.unmodifiable(updated);
     final repo = ref.read(grammarRepositoryProvider);
     await repo.toggleUnitBookmark(unitId);
-    state = repo.bookmarkedUnitIds;
   }
 }
 
@@ -54,10 +65,25 @@ class GrammarRepository {
   // In-memory cache keyed by "unitId:exerciseId" for zero-latency synchronous reads
   final Map<String, GrammarProgressModel> _cache = {};
   final Set<String> _bookmarkedUnitIds = {};
+  final StreamController<int> _changesController =
+      StreamController<int>.broadcast();
+  int _revision = 0;
   bool _isInitialized = false;
 
   GrammarRepository(this._db, {FlutterSecureStorage? storage})
     : _storage = storage ?? const FlutterSecureStorage();
+
+  Stream<int> get changes => _changesController.stream;
+
+  void _notifyChanged() {
+    if (!_changesController.isClosed) {
+      _changesController.add(++_revision);
+    }
+  }
+
+  void dispose() {
+    _changesController.close();
+  }
 
   String _cacheKey(String unitId, String exerciseId) =>
       '$unitId${GrammarConstants.cacheKeySeparator}$exerciseId';
@@ -103,6 +129,7 @@ class GrammarRepository {
       }
     } catch (_) {}
     _isInitialized = true;
+    _notifyChanged();
   }
 
   /// Synchronous retrieval of a single exercise's progress
@@ -115,10 +142,11 @@ class GrammarRepository {
     return _cache.values.where((p) => p.unitId == unitId).toList();
   }
 
-  /// Calculate unit mastery and review summary
+  /// Calculate unit mastery and review summary with dynamic [totalExercises]
+  /// (defaults to fallback only when caller does not supply unit count)
   UnitProgressSummary getUnitSummary(
     String unitId, {
-    int totalExercises = GrammarConstants.exercisesPerUnit,
+    int totalExercises = GrammarConstants.defaultExercisesPerUnitFallback,
   }) {
     final list = getUnitProgressList(unitId);
     int completed = 0;
@@ -203,27 +231,43 @@ class GrammarRepository {
             ),
           );
     });
+    _notifyChanged();
   }
 
-  /// Get all active Ghost reviews across all units
-  List<GrammarProgressModel> getAllGhosts() {
-    return _cache.values.where((p) => p.isGhost).toList();
+  Iterable<GrammarProgressModel> _activeValues([Set<String>? validUnitIds]) {
+    if (validUnitIds == null || validUnitIds.isEmpty) {
+      return _cache.values;
+    }
+    return _cache.values.where((p) => validUnitIds.contains(p.unitId));
   }
 
-  /// Get all Due reviews across all units
-  List<GrammarProgressModel> getAllDue() {
-    return _cache.values.where((p) => p.isDue).toList();
+  /// Get all active Ghost reviews across all (or [validUnitIds]) units
+  List<GrammarProgressModel> getAllGhosts({Set<String>? validUnitIds}) {
+    return _activeValues(validUnitIds).where((p) => p.isGhost).toList();
   }
+
+  /// Get all Due reviews across all (or [validUnitIds]) units
+  List<GrammarProgressModel> getAllDue({Set<String>? validUnitIds}) {
+    return _activeValues(validUnitIds).where((p) => p.isDue).toList();
+  }
+
+  int countCompleted({Set<String>? validUnitIds}) =>
+      _activeValues(validUnitIds).where((p) => p.isCompleted).length;
+
+  int countGhosts({Set<String>? validUnitIds}) =>
+      _activeValues(validUnitIds).where((p) => p.isGhost).length;
+
+  int countDue({Set<String>? validUnitIds}) =>
+      _activeValues(validUnitIds).where((p) => p.isDue).length;
 
   /// Total count of completed exercises across all units
-  int get totalCompletedCount =>
-      _cache.values.where((p) => p.isCompleted).length;
+  int get totalCompletedCount => countCompleted();
 
   /// Total count of active ghosts across all units
-  int get totalGhostCount => _cache.values.where((p) => p.isGhost).length;
+  int get totalGhostCount => countGhosts();
 
   /// Total count of due items across all units
-  int get totalDueCount => _cache.values.where((p) => p.isDue).length;
+  int get totalDueCount => countDue();
 
   /// Clear all progress for a unit (e.g. user chooses to reset unit)
   Future<void> resetUnit(String unitId) async {
@@ -240,31 +284,65 @@ class GrammarRepository {
           updatedAtHlc: Value(hlcStr),
         ),
       );
+      await _enqueueDeletes(toRemove, hlcStr);
+    });
+    _notifyChanged();
+  }
 
-      for (final entry in toRemove) {
-        await _db
-            .into(_db.syncOutbox)
-            .insertOnConflictUpdate(
-              SyncOutboxCompanion.insert(
-                id: IdHelper.outboxId(
-                  prefix: 'grammar_del',
-                  entityId: '${entry.unitId}_${entry.exerciseId}',
-                  hlc: hlcStr,
-                ),
-                entityType: SupabaseConfig.entityGrammarProgress,
+  /// Soft-deletes orphan progress records whose [unitId] is no longer in [validUnitIds].
+  Future<int> pruneStaleUnits(Set<String> validUnitIds) async {
+    if (validUnitIds.isEmpty) return 0;
+    final stale = _cache.values
+        .where((v) => !validUnitIds.contains(v.unitId))
+        .toList();
+    if (stale.isEmpty) return 0;
+
+    final staleUnitIds = stale.map((e) => e.unitId).toSet().toList();
+    _cache.removeWhere((_, v) => !validUnitIds.contains(v.unitId));
+    final hlcStr = DatabaseService.instance.advanceHlc().pack();
+
+    await _db.transaction(() async {
+      await (_db.update(
+        _db.grammarProgressEntries,
+      )..where((tbl) => tbl.unitId.isIn(staleUnitIds))).write(
+        GrammarProgressEntriesCompanion(
+          isDeleted: const Value(true),
+          updatedAtHlc: Value(hlcStr),
+        ),
+      );
+      await _enqueueDeletes(stale, hlcStr);
+    });
+    _notifyChanged();
+    return stale.length;
+  }
+
+  Future<void> _enqueueDeletes(
+    List<GrammarProgressModel> entries,
+    String hlcStr,
+  ) async {
+    for (final entry in entries) {
+      await _db
+          .into(_db.syncOutbox)
+          .insertOnConflictUpdate(
+            SyncOutboxCompanion.insert(
+              id: IdHelper.outboxId(
+                prefix: 'grammar_del',
                 entityId: '${entry.unitId}_${entry.exerciseId}',
-                operation: SupabaseConfig.opDelete,
-                payloadJson: jsonEncode(
-                  GrammarUnitDeletePayload(
-                    unitId: entry.unitId,
-                    exerciseId: entry.exerciseId,
-                  ).toJson(),
-                ),
                 hlc: hlcStr,
               ),
-            );
-      }
-    });
+              entityType: SupabaseConfig.entityGrammarProgress,
+              entityId: '${entry.unitId}_${entry.exerciseId}',
+              operation: SupabaseConfig.opDelete,
+              payloadJson: jsonEncode(
+                GrammarUnitDeletePayload(
+                  unitId: entry.unitId,
+                  exerciseId: entry.exerciseId,
+                ).toJson(),
+              ),
+              hlc: hlcStr,
+            ),
+          );
+    }
   }
 
   GrammarProgressModel _toModel(GrammarProgressEntry entry) {

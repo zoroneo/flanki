@@ -859,6 +859,7 @@
   "grammarSectionRule": "Native Grammar Rule",
   "grammarSectionWhyCorrect": "Detailed Explanation",
   "grammarSectionDistractors": "Exam Distractor Breakdown",
+  "grammarSectionTranscript": "Audio Transcript",
   "grammarNextQuestion": "Next Question",
   "grammarViewResults": "View Summary",
   "grammarErrorIdInstruction": "Find 1 grammatical error among [A], [B], [C], [D]",
@@ -879,6 +880,7 @@
   "grammarTypeChoice": "MULTIPLE CHOICE",
   "grammarTypeErrorId": "FIND THE ERROR",
   "grammarTypeCloze": "FILL IN THE BLANK",
+  "grammarTypeListening": "LISTENING",
   "grammarLevelFoundation": "Foundation",
   "grammarLevelIntermediate": "Intermediate",
   "grammarLevelAdvanced": "Advanced",
@@ -1813,5 +1815,43 @@
   "examPaletteLegendAnswered": "Answered",
   "examPaletteLegendFlagged": "Saved",
   "examShowPassage": "Show passage",
-  "examHidePassage": "Hide passage"
+  "examHidePassage": "Hide passage",
+  "wrongDrillStartCta": "Review {count} unmastered",
+  "@wrongDrillStartCta": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "wrongRepeatCount": "Wrong {count}x",
+  "@wrongRepeatCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "wrongMoveToReviewingAction": "Move to Reviewing",
+  "wrongAllFilterLabel": "All",
+  "wrongSidebarCategoryTitle": "Categories",
+  "wrongSidebarPendingCount": "{pending} / {total} to review",
+  "@wrongSidebarPendingCount": {
+    "placeholders": {
+      "pending": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "wrongSidebarTopExamLabel": "Most mistakes",
+  "wrongSidebarLastReviewLabel": "Last reviewed",
+  "wrongSidebarAllQuestionsLabel": "All questions",
+  "wrongQuestionNumberSuffix": "{examTitle} · Q{number}",
+  "@wrongQuestionNumberSuffix": {
+    "placeholders": {
+      "examTitle": { "type": "String" },
+      "number": { "type": "int" }
+    }
+  },
+  "grammarCheatsheetButton": "Cheatsheet",
+  "grammarCheatsheetTitle": "TOEIC Grammar Cheatsheet",
+  "grammarCheatsheetTabTables": "Reference Tables",
+  "grammarCheatsheetTabFormulas": "Formulas & Traps",
+  "grammarCheatsheetSearchHint": "Filter verbs, pairs, formulas...",
+  "grammarCheatsheetNoMatches": "No matching entries found."
 }

@@ -1,14 +1,18 @@
+import 'dart:async';
+
 import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:responsive_builder/responsive_builder.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
+import '../../../core/services/exam_media_helper.dart';
 import '../../../core/theme/app_tokens.dart';
 import '../data/grammar_repository.dart';
 import '../data/grammar_service.dart';
 import '../models/grammar_models.dart';
 import '../providers/grammar_session_notifier.dart';
+import 'widgets/grammar_cheatsheet_modal.dart';
 import 'widgets/grammar_exit_dialog.dart';
 import 'widgets/grammar_practice_layouts.dart';
 import 'widgets/session_summary_dialog.dart';
@@ -56,23 +60,33 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
     final repo = ref.read(grammarRepositoryProvider);
     final grammarService = ref.read(grammarServiceProvider);
 
-    if (widget.mode == GrammarPracticeMode.ghost) {
-      final ghosts = repo.getAllGhosts();
+    if (widget.mode == GrammarPracticeMode.ghost ||
+        widget.mode == GrammarPracticeMode.due) {
+      await repo.init();
+      final isGhostMode = widget.mode == GrammarPracticeMode.ghost;
+      final targets = isGhostMode ? repo.getAllGhosts() : repo.getAllDue();
       final allUnits = await grammarService.loadAllUnits();
-      final ghostExercises = <GrammarExercise>[];
-      for (final g in ghosts) {
-        for (final u in allUnits) {
-          if (u.unitId == g.unitId) {
-            final ex = u.exercises.cast<GrammarExercise?>().firstWhere(
-              (e) => e?.id == g.exerciseId,
-              orElse: () => null,
-            );
-            if (ex != null) ghostExercises.add(ex);
-          }
+      final unitById = {for (final u in allUnits) u.unitId: u};
+      final items = <({String unitId, GrammarExercise exercise})>[];
+      for (final entry in targets) {
+        final u = unitById[entry.unitId];
+        if (u == null) continue;
+        final ex = u.exercises.cast<GrammarExercise?>().firstWhere(
+          (e) => e?.id == entry.exerciseId,
+          orElse: () => null,
+        );
+        if (ex != null) {
+          items.add((unitId: u.unitId, exercise: ex));
         }
       }
-      if (ghostExercises.isNotEmpty) {
-        notifier.startGhostSession(ghostExercises);
+      if (items.isNotEmpty) {
+        notifier.startCrossUnitSession(items, isGhostChallenge: isGhostMode);
+        _prefetchUnitMedia(items.map((e) => e.exercise));
+      } else {
+        if (mounted) {
+          setState(() => _loadFailed = true);
+          return;
+        }
       }
       if (mounted) setState(() => _ready = true);
     } else {
@@ -82,6 +96,7 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
           final unit = await grammarService.getUnit(widget.unitId);
           if (unit != null && mounted) {
             notifier.startUnitSession(unit);
+            _prefetchUnitMedia(unit.exercises);
             setState(() => _ready = true);
           } else if (mounted) {
             setState(() => _loadFailed = true);
@@ -90,8 +105,21 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
           if (mounted) setState(() => _loadFailed = true);
         }
       } else {
+        _prefetchUnitMedia(session.exercises);
         if (mounted) setState(() => _ready = true);
       }
+    }
+  }
+
+  void _prefetchUnitMedia(Iterable<GrammarExercise> exercises) {
+    final keys = <String>[
+      for (final ex in exercises) ...[
+        if (ex.audioUrl != null) ex.audioUrl!,
+        if (ex.imageUrl != null) ex.imageUrl!,
+      ],
+    ];
+    if (keys.isNotEmpty) {
+      unawaited(ExamMediaHelper.cacheMediaKeys(keys));
     }
   }
 
@@ -234,33 +262,29 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
       ),
     );
 
+    final digitKeys = [
+      LogicalKeyboardKey.digit1,
+      LogicalKeyboardKey.digit2,
+      LogicalKeyboardKey.digit3,
+      LogicalKeyboardKey.digit4,
+    ];
     final shortcuts = <ShortcutActivator, VoidCallback>{
       if (isSubmitted) ...{
         const SingleActivator(LogicalKeyboardKey.enter): () =>
             notifier.nextQuestion(),
         const SingleActivator(LogicalKeyboardKey.space): () =>
             notifier.nextQuestion(),
-      } else if (currentExercise?.type != GrammarExerciseType.cloze) ...{
-        if (currentExercise != null &&
-            currentExercise.options.length >=
-                GrammarConstants.standardChoiceOptionCount) ...{
-          const SingleActivator(LogicalKeyboardKey.digit1): () {
-            notifier.selectAnswer(currentExercise.options[0]);
+      } else if (currentExercise != null &&
+          currentExercise.type != GrammarExerciseType.cloze) ...{
+        for (
+          int i = 0;
+          i < currentExercise.options.length && i < digitKeys.length;
+          i++
+        )
+          SingleActivator(digitKeys[i]): () {
+            notifier.selectAnswer(currentExercise.options[i]);
             notifier.submitAnswer();
           },
-          const SingleActivator(LogicalKeyboardKey.digit2): () {
-            notifier.selectAnswer(currentExercise.options[1]);
-            notifier.submitAnswer();
-          },
-          const SingleActivator(LogicalKeyboardKey.digit3): () {
-            notifier.selectAnswer(currentExercise.options[2]);
-            notifier.submitAnswer();
-          },
-          const SingleActivator(LogicalKeyboardKey.digit4): () {
-            notifier.selectAnswer(currentExercise.options[3]);
-            notifier.submitAnswer();
-          },
-        },
       },
     };
 
@@ -273,6 +297,7 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
             AppBar(
               leading: [
                 IconButton.ghost(
+                  density: ButtonDensity.icon,
                   icon: const Icon(LucideIcons.x, size: AppIconSize.md),
                   onPressed: () => GrammarExitDialog.show(context),
                 ),
@@ -280,26 +305,49 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
               title: Text(
                 isGhostChallenge
                     ? l10n.grammarGhostReviewScreenTitle
-                    : (unitTitle ?? l10n.grammarPracticeScreenTitle),
+                    : (unitTitle != null
+                          ? unitTitle.replaceFirst(
+                              RegExp(r'^Unit\s+(\d+)\s*:\s*'),
+                              r'Unit $1 · ',
+                            )
+                          : l10n.grammarPracticeScreenTitle),
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
-                style: theme.typography.base.copyWith(
+                style: const TextStyle(
+                  fontSize: AppTypography.base,
                   fontWeight: FontWeight.w600,
                 ),
               ),
               trailing: [
-                if (currentExercise != null)
-                  Container(
-                    padding: AppEdgeInsets.countBadge,
-                    decoration: BoxDecoration(
-                      color: theme.colorScheme.muted,
-                      borderRadius: AppRadius.borderSm,
-                    ),
-                    child: Text(
-                      currentExercise.type.getLocalizedLabel(l10n),
-                      style: context.textStyles.subBold,
-                    ),
-                  ),
+                Builder(
+                  builder: (ctx) {
+                    final allUnits = ref.watch(grammarUnitsProvider).value;
+                    final currentUnit = ref.watch(
+                      grammarSessionNotifierProvider.select((s) => s.unit),
+                    );
+                    final cheatsheetUnits =
+                        (allUnits != null && allUnits.isNotEmpty)
+                        ? allUnits
+                        : (currentUnit != null
+                              ? [currentUnit]
+                              : const <GrammarUnit>[]);
+                    if (cheatsheetUnits.isEmpty) {
+                      return const SizedBox.shrink();
+                    }
+                    return IconButton.ghost(
+                      density: ButtonDensity.icon,
+                      icon: const Icon(
+                        LucideIcons.bookMarked,
+                        size: AppIconSize.md,
+                      ),
+                      onPressed: () => GrammarCheatsheetModal.show(
+                        ctx,
+                        units: cheatsheetUnits,
+                        initialUnitId: currentUnit?.unitId,
+                      ),
+                    );
+                  },
+                ),
               ],
             ),
           ],

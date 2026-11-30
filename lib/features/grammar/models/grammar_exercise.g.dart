@@ -48,6 +48,9 @@ GrammarExercise _$GrammarExerciseFromJson(Map<String, dynamic> json) =>
               .toList() ??
           [],
       correctAnswer: json['correctAnswer'] as String? ?? '',
+      audioUrl: json['audioUrl'] as String?,
+      imageUrl: json['imageUrl'] as String?,
+      transcript: json['transcript'] as String?,
       explanation: GrammarExplanation.fromJson(
         _readExplanation(json, 'explanation') as Map<String, dynamic>,
       ),
@@ -61,6 +64,9 @@ Map<String, dynamic> _$GrammarExerciseToJson(GrammarExercise instance) =>
       'prompt': instance.prompt,
       'options': instance.options,
       'correctAnswer': instance.correctAnswer,
+      'audioUrl': instance.audioUrl,
+      'imageUrl': instance.imageUrl,
+      'transcript': instance.transcript,
       'explanation': instance.explanation.toJson(),
     };
 
@@ -68,6 +74,7 @@ const _$GrammarExerciseTypeEnumMap = {
   GrammarExerciseType.choice: 'choice',
   GrammarExerciseType.errorId: 'error_id',
   GrammarExerciseType.cloze: 'cloze',
+  GrammarExerciseType.listening: 'listening',
 };
 
 const _$GrammarDifficultyEnumMap = {

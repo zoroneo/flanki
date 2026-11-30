@@ -1,40 +1,56 @@
 {
-  "unitId": "unit-18-quantifiers-and-determiners",
-  "title": "Unit 18: Quantifiers & Determiners (Từ chỉ số lượng & Từ hạn định)",
-  "category": "determiners",
+  "unitId": "unit-18-articles",
+  "title": "Unit 18: Mạo từ (Articles: A / An / The / Zero Article)",
+  "category": "articles",
   "level": 2,
-  "coreConcept": "Tư duy bản xứ về Lượng từ (Quantifiers) và Từ hạn định (Determiners) trong tiếng Anh không đơn thuần là việc ghi nhớ công thức máy móc, mà phản ánh CƠ CHẾ PHÂN LOẠI NHẬN THỨC VỀ THỰC THỂ (Cognitive Entity Construal) và THÁI ĐỘ TÂM LÝ CỦA NGƯỜI NÓI (Speaker's Attitudinal Stance). Hệ thống này được vận hành dựa trên 5 NGUYÊN LÝ BẢN XỨ CỐT LÕI:<br/><br/>1. <b>Bản chất phân tầng Đếm được</b> (<b>Countable) vs. Không đếm được (Uncountable Continuum</b>):<br/>- Người bản xứ tri giác thế giới theo hai chiều hướng:<br/>&nbsp;&nbsp;• Thực thể rời rạc (Discrete Individuals): Có ranh giới rõ ràng, có thể tách rời và đếm được từng đơn vị độc lập (a report, two candidates, several contracts). Nhóm này đi kèm với các lượng từ đếm được: many, few / a few, several, a number of, each, every.<br/>&nbsp;&nbsp;• Khối vật chất vô định hình hoặc Khái niệm trừu tượng (Continuous Mass / Abstract Notions): Tồn tại dưới dạng một khối tổng thể liên tục không có ranh giới tự nhiên (information, advice, progress). Nhóm này bắt buộc đi kèm với lượng từ không đếm được: much, little / a little, a great deal of, a large amount of.<br/>- Nhận diện các DANH TỪ KHỐI / TRỪU TƯỢNG CÔNG SỞ KINH ĐIỂN <b>KHÔNG</b> ĐẾM ĐƯỢC (90% đề thi TOEIC/IELTS gài bẫy):<br/>&nbsp;&nbsp;• equipment (trang thiết bị), machinery (máy móc), information (thông tin), advice (lời khuyên), luggage/baggage (hành lý), furniture (nội thất), merchandise (hàng hóa thương phẩm), cash (tiền mặt), advertising (ngành/hoạt động quảng cáo), research (nghiên cứu).<br/>&nbsp;&nbsp;• QUY TẮC BẤT DI BẤT DỊCH: Các danh từ này TUYỆT ĐỐI KHÔNG thêm số nhiều (-s/-es) và TUYỆT ĐỐI KHÔNG đi kèm 'many', 'few', 'a few', 'a number of'. Khi muốn đếm đơn vị, người bản xứ phải dùng từ chỉ đơn vị đo lường (a piece of equipment, two items of luggage, three pieces of advice).<br/><br/>2. <b>Bản chất Thái độ tâm lý & Đánh giá chủ quan</b> (<b>Attitudinal Polarity</b>):<br/>- Ngôn ngữ bản xứ sử dụng cặp từ Few/A few và Little/A little như những công cụ phản ánh góc nhìn tâm lý (<i>Psychological Framing</i>):<br/>&nbsp;&nbsp;• 'FEW' (Countable) & 'LITTLE' (Uncountable) mang SẮC THÁI PHỦ ĐỊNH (Negative Polarity): Diễn đạt sự thiếu thốn, hầu như không có, không đủ để giải quyết vấn đề (mang tính tiếc nuối, bi quan, tương đương 'almost none' hoặc 'hardly any').<br/>&nbsp;&nbsp;• 'A FEW' (Countable) & 'A LITTLE' (Uncountable) mang SẮC THÁI KHẲNG ĐỊNH (Positive Polarity): Diễn đạt sự tồn tại của một lượng nhỏ nhưng vẫn đủ dùng, đủ để tạo ra kết quả tích cực (mang tính lạc quan, giải pháp, tương đương 'some' hoặc 'a small quantity that suffices').<br/><br/>3. <b>Phân biệt Phân phối cá thể</b> (<b>Distributives: Each vs. Every</b>):<br/>- <b>Each:</b> Nhìn nhận từng cá thể riêng biệt trong nhóm (Focus on individual distinct entities). Áp dụng cho tập hợp từ 2 đối tượng trở lên. Về cú pháp, 'Each' vừa là Determiner ('Each employee must submit...'), vừa là Pronoun ('Each of the employees has submitted...').<br/>- <b>Every:</b> Nhìn nhận tổng thể thông qua sự có mặt của tất cả các thành viên (Focus on the collection as a comprehensive whole). Áp dụng cho tập hợp từ 3 đối tượng trở lên. Về cú pháp, 'Every' CHỈ là Determiner, TUYỆT ĐỐI KHÔNG được làm đại từ độc lập đứng trước 'of' ('Every of the employees' là SAI HOÀN TOÀN &rarr; Phải là 'Every one of the employees' hoặc 'Each of the employees').<br/>- Quy tắc chia động từ: Theo sau 'Each' và 'Every', động từ luôn chia ở dạng SỐ ÍT (<i>Singular Verb</i>).<br/><br/>4. Phân biệt cặp từ gây nhiễu kinh điển: Most vs. Almost vs. Mostly:<br/>- Most + Noun: Từ hạn định (<i>Determiner</i>) mang nghĩa 'hầu hết', bổ nghĩa cho danh từ số nhiều hoặc không đếm được nói chung ('Most managers agree').<br/>- Most of + the / possessive / demonstrative + Noun: Cấu trúc bộ phận mang nghĩa 'hầu hết trong số một nhóm đối tượng cụ thể' ('Most of the applicants had relevant experience').<br/>- <b>Almost:</b> Phó từ (Adverb) chỉ mức độ 'gần như, suýt soát' (nearly / approximately). TUYỆT ĐỐI KHÔNG đứng trực tiếp trước danh từ ('Almost candidates' là lỗi ngớ ngẩn &rarr; Phải là 'Almost all candidates' hoặc 'Almost every candidate').<br/>- <b>Mostly:</b> Phó từ (Adverb) mang nghĩa 'chủ yếu là, phần lớn là' (mainly / predominantly / largely), bổ nghĩa cho vị ngữ, động từ hoặc tính từ ('The department's budget is mostly allocated to research and development').<br/><br/>5. <b>Hệ thống Another vs. Other vs. Others vs. The other vs. The others</b>:<br/>- Another (= An + other): Đi với Danh từ đếm được số ít (Một người/cái khác bất kỳ chưa xác định mang tính bổ sung hoặc thay thế: 'another candidate'). Ngoại lệ: Đi với số lượng cụ thể + N số nhiều ('another three days').<br/>- <b>Other:</b> Đi với Danh từ đếm được số nhiều hoặc Danh từ không đếm được (Những đối tượng khác nói chung: 'other opportunities', 'other information').<br/>- <b>Others:</b> Đại từ độc lập (Pronoun), tương đương với 'other + Ns' (Những người/vật khác; tuyệt đối không có danh từ theo sau: 'Some agreed, but others objected').<br/>- <b>The other:</b> Cái/người còn lại duy nhất (trong một nhóm 2 đối tượng xác định, hoặc một danh từ số ít xác định: 'One proposal was accepted; the other was archived').<br/>- <b>The others:</b> Đại từ thay thế cho những người/vật còn lại trong một nhóm xác định cụ thể đã biết tổng thể ('Three candidates were hired; the others were notified via email').",
+  "kind": "lesson",
+  "coreConcept": "Mạo từ trong TOEIC Part 5 và Part 6 kiểm tra trực tiếp khả năng nhận diện <b>loại danh từ</b>, <b>âm đọc đầu từ</b> và <b>mức độ xác định của ngữ cảnh</b>:<br/><br/>1. <b>Khóa danh từ đếm được số ít:</b> Danh từ đếm được số ít (<i>contract, invoice, candidate, meeting</i>) không bao giờ được phép đứng trần một mình. Phía trước bắt buộc phải có từ hạn định (<code>a</code>, <code>an</code>, <code>the</code>, <code>this</code>, <code>my</code>, <code>each</code>...).<br/><br/>2. <b>Chọn <code>A</code> hay <code>An</code> dựa vào ÂM ĐỌC, không nhìn mặt chữ:</b> Dùng <code>a</code> trước âm phụ âm và <code>an</code> trước âm nguyên âm của từ đứng <i>ngay sát sau chỗ trống</i>.<br/>- Chú ý bẫy viết tắt &amp; chữ cái đánh lừa: <code>an hour</code> (h câm), <code>an MBA</code> (/em-/), <code>an HR policy</code> (/eɪtʃ-/), nhưng <code>a university</code> (/juː-/), <code>a European branch</code> (/jʊə-/), <code>a one-year lease</code> (/wʌn-/).<br/><br/>3. <b>Dùng <code>The</code> khi đối tượng ĐÃ XÁC ĐỊNH:</b> Dùng được cho cả danh từ số ít, số nhiều và không đếm được khi rơi vào 1 trong 4 tình huống: (a) đã nhắc trước đó; (b) ngầm hiểu duy nhất trong công ty (<i>the CEO, the lobby, the printer</i>); (c) có cụm giới từ hoặc mệnh đề quan hệ định danh phía sau (<code>the report <i>on Q3 sales</i></code>); (d) đi với so sánh nhất, số thứ tự, <code>only</code>, <code>same</code>.<br/><br/>4. <b>Không mạo từ (<code>Zero Article</code>):</b> Dùng khi nói <b>khái quát chung</b> với danh từ số nhiều hoặc danh từ không đếm được (<i>Employees need training; Information is confidential</i>), trước tên riêng công ty/thành phố/quốc gia số ít, ngôn ngữ, bữa ăn nói chung, phương tiện sau <code>by</code> (<code>by train</code>, <code>by email</code>) và các cụm cố định (<code>out of stock</code>, <code>on schedule</code>, <code>in detail</code>).",
+  "contrastMatrix": {
+    "left": {
+      "example": "Please attach a receipt to your monthly expense report.",
+      "meaning": "Vui lòng đính kèm một hóa đơn vào báo cáo chi phí hàng tháng (bất kỳ hóa đơn hợp lệ nào, không chỉ đích danh một tờ cụ thể).",
+      "nature": "Chỉ đi với danh từ đếm được số ít; dùng khi nhắc lần đầu, chỉ một đơn vị bất kỳ hoặc nghề nghiệp/chức danh chung, người nghe chưa xác định được cá thể nào cụ thể.",
+      "subtitle": "Chưa xác định / Lần đầu nhắc tới / Một đơn vị bất kỳ",
+      "title": "A / An (Mạo từ bất định)"
+    },
+    "right": {
+      "example": "Please attach the receipt from yesterday's client dinner.",
+      "meaning": "Vui lòng đính kèm tờ hóa đơn của bữa tối tiếp khách hôm qua (đối tượng cụ thể đã được xác định rõ qua cụm giới từ phía sau).",
+      "nature": "Đi được với mọi loại danh từ (số ít, số nhiều, không đếm được); dùng khi đối tượng đã được xác định qua ngữ cảnh, nhắc lại lần hai, cụm bổ nghĩa phía sau hoặc mang tính duy nhất.",
+      "subtitle": "Đã xác định / Cả hai bên đều biết / Duy nhất",
+      "title": "The (Mạo từ xác định)"
+    }
+  },
   "formulas": {
-    "countVsUncount": "BẢNG PHÂN LOẠI LƯỢNG TỪ DỰA TRÊN TÍNH ĐẾM ĐƯỢC CỦA DANH TỪ:<br/>1. <b><b><b>CHỈ ĐI VỚI DANH TỪ ĐẾM ĐƯỢC SỐ NHIỀU (Countable Plural Nouns):</b> </b> </b><br/>- many, few / a few, several (vài, một số), a number of / a large number of (nhiều), a couple of, numerous, diverse.<br/>- Ví dụ: A number of financial analysts have revised their quarterly forecasts.<br/>2. <b><b><b>CHỈ ĐI VỚI DANH TỪ KHÔNG ĐẾM ĐƯỢC (Uncountable Nouns):</b> </b> </b><br/>- much, little / a little, a great deal of, a large amount of, a bit of.<br/>- Danh từ không đếm được tiêu biểu: equipment, information, advice, machinery, furniture, luggage, merchandise, cash.<br/>- Ví dụ: The engineering department spent a great deal of time evaluating the prototype.<br/>3. <b><b><b>DÙNG ĐƯỢC CHO CẢ HAI (Countable Plural & Uncountable Nouns):</b> </b> </b><br/>- all, most, some, any, plenty of, a lot of / lots of, no / none of.<br/>- Quy tắc chia động từ:<br/>+ All / Most / Some / None OF THE + Plural Noun -> Động từ SỐ NHIỀU (All of the computers are operational).<br/>+ All / Most / Some / None OF THE + Uncountable Noun -> Động từ SỐ ÍT (All of the equipment is operational).<br/>4. <b><b><b>LƯỢNG TỪ VÀ TỪ HẠN ĐỊNH ĐI VỚI DANH TỪ SỐ ÍT (Singular Countable Nouns):</b> </b> </b><br/>- each, every, another, either (một trong hai), neither (cả hai đều không) + Singular Noun + Singular Verb.",
-    "attitudinal": "QUY TẮC PHÂN CỰC THÁI ĐỘ TÂM LÝ (ATTITUDINAL POLARITY: FEW/LITTLE VS. A FEW/A LITTLE):<br/>1. <b><b><b>Chiều danh từ đếm được số nhiều (Countable Plural Nouns):</b> </b> </b><br/>- FEW (= hardly any, insufficient, negative tone):<br/>+ Sắc thái: Hầu như không có, không đủ, tiếc nuối, dẫn tới đình trệ hoặc thất bại.<br/>+ Ví dụ: The project was canceled because few investors showed interest in the technology.<br/>- A FEW (= some, adequate, positive tone):<br/>+ Sắc thái: Có một vài, đủ để giải quyết vấn đề, tích cực.<br/>+ Ví dụ: Although the company is facing difficulties, it still has a few dependable partners.<br/>2. <b><b><b>Chiều danh từ không đếm được (Uncountable Nouns):</b> </b> </b><br/>- LITTLE (= scarce, almost none, negative tone):<br/>+ Sắc thái: Rất ít, gần như con số không, thiếu hụt nghiêm trọng.<br/>+ Ví dụ: There is little hope that the stalled negotiations will resume this week.<br/>- A LITTLE (= some, small amount, positive tone):<br/>+ Sắc thái: Có một chút, đủ dùng, lạc quan.<br/>+ Ví dụ: With a little patience, the implementation team will resolve the software bug.<br/>3. <b><b><b>Cụm từ gia tăng sắc thái:</b> </b> </b><br/>- VERY few / VERY little: Càng nhấn mạnh sự khan hiếm cùng cực (càng tiêu cực).<br/>- ONLY a few / ONLY a little: Nhấn mạnh số lượng hạn chế nhưng vẫn là sắc thái khẳng định (Positive Polarity).",
-    "distributives": "CÔNG THỨC TỪ PHÂN PHỐI (EACH VS. EVERY, EITHER, NEITHER, BOTH, ALL):<br/>1. <b><b><b>EACH (Từ 2 đối tượng trở lên - Nhìn vào từng cá thể):</b> </b> </b><br/>- Each + Singular Noun + Singular Verb: Each technician inspects the circuit thoroughly.<br/>- Each of + the / possessive + Plural Noun + Singular Verb: Each of the candidates is interviewed separately.<br/>- Plural Noun / Pronoun + each + Plural Verb: The committee members each have an equal vote.<br/>2. <b><b><b>EVERY (Từ 3 đối tượng trở lên - Nhìn tổng thể toàn bộ):</b> </b> </b><br/>- Every + Singular Noun + Singular Verb: Every transaction requires dual managerial approval.<br/>- Every one of + the / possessive + Plural Noun + Singular Verb: Every one of the proposals was evaluated.<br/>* BẪY TUYỆT ĐỐI: KHÔNG BAO GIỜ DÙNG 'Every of'. 'Every of the managers' là SAI NGỮ PHÁP.<br/>- Ngoại lệ chu kỳ thời gian: Every + Số từ + Danh từ số nhiều (every two weeks, every three years).<br/>3. <b><b><b>EITHER, NEITHER, BOTH (Tập hợp chính xác gồm 2 đối tượng):</b> </b> </b><br/>- Either + Singular Noun + Singular Verb (Một trong hai cái bất kỳ: Either option is acceptable).<br/>- Neither + Singular Noun + Singular Verb (Cả hai cái đều không: Neither approach has yielded results).<br/>- Both + Plural Noun + Plural Verb (Cả hai cái: Both contracts were renewed yesterday).<br/>4. <b><b><b>ALL vs. NONE:</b> </b> </b><br/>- All of the + Plural Noun -> Plural Verb / All of the + Uncountable Noun -> Singular Verb.<br/>- None of the + Plural Noun -> Singular Verb (chuẩn học thuật trang trọng) hoặc Plural Verb (giao tiếp).<br/>- None of the + Uncountable Noun -> Luôn chia Singular Verb.",
-    "anotherOther": "BẢNG CÔNG THỨC PHÂN BIỆT HỆ THỐNG ANOTHER / OTHER / OTHERS / THE OTHER / THE OTHERS:<br/>1. <b>ANOTHER:</b> <br/>- Another + Singular Countable Noun: Thêm một cái nữa / một cái khác bất kỳ (e.g., another proposal, another vendor).<br/>- Đại từ độc lập: I don't like this hotel room, please give me another.<br/>- Ngoại lệ: Another + Số từ + N số nhiều (another two weeks, another five million dollars).<br/>2. <b>OTHER:</b> <br/>- Other + Plural Countable Noun: Những đối tượng khác nói chung (e.g., other competitors, other alternatives).<br/>- Other + Uncountable Noun: Những khía cạnh/thông tin khác (e.g., other information, other advice).<br/>* Lưu ý: 'Other' không thể đứng một mình làm chủ ngữ hoặc tân ngữ nếu không có danh từ theo sau.<br/>3. <b>OTHERS:</b> <br/>- ĐẠI TỪ ĐỘC LẬP (thay thế cho 'other + Ns'): Diễn tả những người/vật khác nói chung.<br/><b>Công thức:</b> <code>S + V + others / Others + V (e.g., Some candidates passed the exam; others failed).</code><br/>* TUYỆT ĐỐI KHÔNG dùng 'others + Noun' (Không có 'others employees').<br/>4. <b>THE OTHER:</b> <br/>- The other + Singular Countable Noun: Đối tượng còn lại trong một nhóm 2 đối tượng xác định (e.g., One partner resigned; the other partner assumed control).<br/>- The other + Plural Countable Noun: Toàn bộ những đối tượng còn lại trong nhóm cụ thể (e.g., the other team members).<br/>5. <b>THE OTHERS:</b> <br/>- ĐẠI TỪ ĐỘC LẬP xác định (thay thế cho 'the other + Ns'): Những người/vật còn lại trong một tập hợp cụ thể.<br/>- Ví dụ: Out of five applicants, two were interviewed today and the others will be scheduled tomorrow.",
-    "mostVsAlmost": "CÔNG THỨC PHÂN BIỆT MOST VS. ALMOST VS. MOSTLY:<br/>1. <b>MOST (Từ hạn định / Đại từ - Hầu hết):</b> <br/>- Most + Plural Countable Noun / Uncountable Noun (nói chung): Most consumers prefer seamless digital payments.<br/>- Most of + the / my / these + Noun (xác định cụ thể): Most of the participants commended the seminar.<br/>2. <b>ALMOST (Phó từ chỉ mức độ - Gần như, suýt soát):</b> <br/><b>Công thức:</b> <code>ALMOST + all / every / any / no / numerical expression (half, 90%, entirely).</code><br/>+ Almost all employees received bonuses this quarter.<br/>+ Almost every attendee signed the petition.<br/>+ The project is almost complete.<br/>* BẪY THI: TUYỆT ĐỐI KHÔNG dùng 'Almost + Noun' trực tiếp (Không được viết: 'Almost participants attended').<br/>3. <b>MOSTLY (Phó từ chỉ bản chất - Chủ yếu là / Mainly / Largely):</b> <br/>- Bổ nghĩa cho động từ, tính từ hoặc cụm giới từ để nêu bản chất/thành phần cấu tạo:<br/>+ The workforce is mostly comprised of recent university graduates.<br/>+ The guests were mostly corporate executives."
+    "aVsAnSoundRule": "<code>a</code> + âm phụ âm (kể cả chữ U, E đọc là /juː/ hoặc O đọc là /w/): <code>a university</code>, <code>a uniform</code>, <code>a European client</code>, <code>a one-year contract</code>.<br/><code>an</code> + âm nguyên âm (kể cả H câm và viết tắt đọc thành nguyên âm): <code>an hour</code>, <code>an honest mistake</code>, <code>an MBA</code> (/em/), <code>an HR policy</code> (/eɪtʃ/), <code>an RFP</code> (/ɑːr/).<br/><b>Mẹo 3 giây:</b> Luôn xét âm của từ đứng <i>ngay sát sau chỗ trống</i> (<code>a <u>u</u>rgent</code> sai &rarr; <code>an <u>u</u>rgent report</code>, nhưng <code>a <u>h</u>ighly urgent report</code>).",
+    "theIdentificationTriggers": "1. <b>Cụm định danh phía sau:</b> <code>the + N + of / in / on / for / that...</code> (<code>the terms of the contract</code>, <code>the feedback provided by auditors</code>).<br/>2. <b>So sánh nhất &amp; Thứ tự duy nhất:</b> <code>the + most/best/-est</code>, <code>the + first / next / last / only / same</code>.<br/>3. <b>Duy nhất trong ngữ cảnh công sở:</b> <code>the CEO</code>, <code>the board of directors</code>, <code>the reception desk</code>, <code>the headquarters</code>.<br/>4. <b>Địa danh đặc biệt:</b> <code>the United States</code>, <code>the United Kingdom</code>, <code>the Philippines</code>, <code>the Netherlands</code>.",
+    "zeroArticlePatterns": "1. <b>Nói khái quát chung:</b> <code>N số nhiều</code> hoặc <code>N không đếm được</code> không có định danh (<i>Employees need training; Equipment must be calibrated</i>).<br/>2. <b>Phương thức sau <code>by</code>:</b> <code>by email / phone / courier / train / air</code> (không chèn <code>a/the</code>).<br/>3. <b>Ngôn ngữ &amp; Cụm cố định công sở:</b> <code>in Japanese</code>, <code>out of stock</code>, <code>in stock</code>, <code>on schedule</code>, <code>out of order</code>, <code>in detail</code>, <code>at work</code>.<br/>4. <b>Tên riêng số ít:</b> <code>Microsoft</code>, <code>Tokyo</code>, <code>Vietnam</code>, <code>Ms. Thanh</code>.",
+    "singularCountableLock": "<b>Nguyên tắc thép:</b> Danh từ đếm được số ít (<i>proposal, receipt, candidate, firm</i>) <b>KHÔNG BAO GIỜ</b> đứng trần một mình, kể cả khi có tính từ đứng trước (<code>a local contractor</code>, không viết <code>local contractor</code>).<br/><b>Phân biệt <code>The number of</code> vs <code>A number of</code>:</b><br/>- <code>The number of + N số nhiều + V số ít</code> (tổng số lượng).<br/>- <code>A number of + N số nhiều + V số nhiều</code> (nhiều)."
   },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Bẫy từ loại 'Almost' vs. 'Most' trước danh từ (Adverb vs. Determiner Misplacement)",
-      "exampleWrong": "<u>Almost participants</u> attending the international trade conference expressed keen interest in sustainable logistics.",
-      "exampleRight": "<u>Most participants (hoặc Almost all participants)</u> attending the international trade conference expressed keen interest in sustainable logistics.",
-      "note": "Đề thi TOEIC Part 5 và THPTQG Chuyên rất thường xuyên đưa 'Almost' làm phương án bẫy đứng trước danh từ. Bản chất ngữ pháp: 'Almost' là một phó từ chỉ mức độ (Adverb of degree), nó không có chức năng của một từ hạn định để bổ nghĩa trực tiếp cho danh từ. Muốn dùng 'Almost', bắt buộc phải có từ hạn định toàn phần đi kèm ('Almost all participants', 'Almost every participant'). Nếu đi trực tiếp với danh từ, bắt buộc phải dùng từ hạn định 'Most' ('Most participants')."
+      "trap": "<b>Bẫy 1:</b> Nhìn mặt chữ cái đầu thay vì xét âm đọc thực tế với từ viết tắt và từ bắt đầu bằng U / Eu / H / O",
+      "exampleWrong": "The logistics firm plans to hire <u>a</u> HR specialist and open <u>an</u> European distribution center next quarter.",
+      "exampleRight": "The logistics firm plans to hire <u>an</u> HR specialist and open <u>a</u> European distribution center next quarter.",
+      "note": "Đừng nhìn mặt chữ cái đầu H hay E để chọn mạo từ. Từ viết tắt <code>HR</code> phát âm là /eɪtʃ-ɑːr/ (bắt đầu bằng âm nguyên âm /eɪ/) nên phải dùng <code>an HR specialist</code>. Ngược lại, <code>European</code> phát âm là /ˌjʊərəˈpiːən/ (bắt đầu bằng âm phụ âm /j/) nên phải dùng <code>a European distribution center</code>. Tương tự: <code>an MBA</code>, <code>an IT technician</code>, <code>a university</code>, <code>a one-year warranty</code>."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Bẫy Sắc thái phủ định 'Few' / 'Little' trong ngữ cảnh không đủ hoặc thất bại (Attitudinal Polarity Context Clash)",
-      "exampleWrong": "Because the biotechnology startup secured <u>a few</u> commitments from angel investors, its directors regrettably terminated clinical trials due to insufficient capital.",
-      "exampleRight": "Because the biotechnology startup secured <u>few</u> commitments from angel investors, its directors regrettably terminated clinical trials due to insufficient capital.",
-      "note": "Nhiều thí sinh chỉ nhớ máy móc 'few đi với đếm được' mà bỏ quên trục ngữ nghĩa thái độ (Attitudinal Polarity). 'A few' mang sắc thái khẳng định (có một vài, đủ để giải quyết vấn đề, tích cực). 'Few' mang sắc thái phủ định (hầu như không có, không đủ). Trong câu có mệnh đề kết quả mang tính đình trệ, bi quan hoặc hủy bỏ ('terminated clinical trials due to insufficient capital'), logic bắt buộc phải dùng 'few' để giải thích nguyên nhân thất bại. Dùng 'a few' sẽ gây xung đột logic nghiêm trọng."
+      "trap": "<b>Bẫy 2:</b> Bỏ quên mạo từ trước danh từ đếm được số ít khi có tính từ đứng chắn phía trước",
+      "exampleWrong": "Ms. Nguyen submitted <u>comprehensive proposal</u> for the automated warehouse upgrade before the Friday deadline.",
+      "exampleRight": "Ms. Nguyen submitted <u>a comprehensive proposal</u> for the automated warehouse upgrade before the Friday deadline.",
+      "note": "Thí sinh thường thấy tính từ <code>comprehensive</code> đứng trước nên tưởng cụm danh từ đã hoàn chỉnh và bỏ qua mạo từ. Quy tắc thép: danh từ đếm được số ít (<i>proposal, invoice, contract, itinerary</i>) không bao giờ được đứng trần trong câu, dù có bao nhiêu tính từ bổ nghĩa phía trước vẫn bắt buộc phải có từ hạn định (<code>a/an/the/my/this...</code>)."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Bẫy Lượng từ đi với Danh từ không đếm được công sở (Uncountable Workplace Noun Trap)",
-      "exampleWrong": "The hospital purchased a large <u>number</u> of heavy medical <u>equipments</u> and gathered <u>many</u> information regarding patient outcomes.",
-      "exampleRight": "The hospital purchased a large <u>amount</u> of heavy medical <u>equipment</u> and gathered <u>much</u> information regarding patient outcomes.",
-      "note": "Các danh từ công sở kinh điển như 'equipment', 'machinery', 'information', 'advice', 'luggage', 'furniture', 'merchandise' là danh từ KHÔNG ĐẾM ĐƯỢC trong tiếng Anh bản xứ. Đề thi gài bẫy bằng cách thêm số nhiều 'equipments' hoặc kết hợp chúng với lượng từ chỉ đếm được như 'many', 'few', 'a number of'. Quy chuẩn bắt buộc: không bao giờ có đuôi -s và phải kết hợp với 'much', 'little', 'a large amount of', 'a great deal of'."
+      "trap": "<b>Bẫy 3:</b> Đặt <code>a / an</code> trước danh từ không đếm được công sở quen thuộc (equipment, information, advice, furniture)",
+      "exampleWrong": "Before signing the lease, the operations team requested <u>an information</u> about installing <u>a new equipment</u> on the second floor.",
+      "exampleRight": "Before signing the lease, the operations team requested <u>information</u> about installing <u>new equipment</u> on the second floor.",
+      "note": "Trong đề TOEIC, các danh từ công sở kinh điển như <code>information, equipment, machinery, furniture, advice, merchandise, research, software, luggage</code> là danh từ không đếm được. Chúng tuyệt đối không đi với <code>a/an</code> và không thêm đuôi <code>-s</code>. Muốn đếm đơn vị phải mượn danh từ chỉ đơn vị như <code>a piece of information</code> hay <code>an item of equipment</code>."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Nhầm lẫn chức năng cú pháp giữa 'Another', 'Other' và 'Others' (Syntax Misapplication)",
-      "exampleWrong": "While one senior analyst recommended selling the shares, <u>another</u> analysts suggested holding them, while others <u>of</u> the panel abstained.",
-      "exampleRight": "While one senior analyst recommended selling the shares, <u>other</u> analysts suggested holding them, while others <u>on</u> the panel abstained.",
-      "note": "Người học hay nhầm lẫn 3 vị trí này: (1) Dùng 'another' trước danh từ số nhiều (Sai: 'another' = an + other, chỉ đi với danh từ số ít: 'another analyst'); (2) Dùng 'others' trước danh từ (Sai: 'others' bản thân nó đã là đại từ, không bao giờ viết 'others analysts'); (3) Nhầm 'others of' (Sai: 'others' không đi kèm 'of the', muốn dùng với 'of the' phải là 'the others of' hoặc đại từ phân phối 'each of / all of'). Trước danh từ số nhiều 'analysts', từ hạn định chuẩn xác duy nhất là 'other'."
+      "trap": "<b>Bẫy 4:</b> Dùng thừa <code>the</code> cho khái niệm nói chung nhưng lại thiếu <code>the</code> khi danh từ đã được cụm phía sau định danh",
+      "exampleWrong": "<u>The customer satisfaction</u> is our top priority, so please review <u>feedback</u> from last week's product launch.",
+      "exampleRight": "<u>Customer satisfaction</u> is our top priority, so please review <u>the feedback</u> from last week's product launch.",
+      "note": "Khi nói về khái niệm trừu tượng hoặc danh từ nói chung (<i>Customer satisfaction, Employee safety</i>), không dùng <code>the</code>. Ngược lại, ngay khi danh từ đó được thu hẹp phạm vi bằng cụm giới từ hoặc mệnh đề bổ nghĩa phía sau (<i>feedback from last week's product launch</i>), nó trở thành đối tượng xác định và bắt buộc dùng <code>the</code>."
     }
   ],
   "exercises": [
@@ -42,334 +58,479 @@
       "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
-      "prompt": "<u>_______</u> all the regional sales representatives met their annual performance targets, resulting in unprecedented end-of-year bonuses across the division.",
+      "prompt": "Candidates applying for the operations director role must hold <u>_______</u> MBA degree from an accredited institution.",
       "options": [
-        "Almost",
-        "Most",
-        "Mostly",
-        "Much"
+        "a",
+        "an",
+        "the",
+        "(no article)"
       ],
-      "correctAnswer": "Almost",
+      "correctAnswer": "an",
       "explanation": {
-        "translation": "Gần như tất cả các đại diện bán hàng khu vực đều hoàn thành các chỉ tiêu hiệu suất hàng năm của họ, mang lại các khoản tiền thưởng cuối năm chưa từng có trên toàn bộ phận.",
-        "keySignal": "Khoảng trống đứng ngay trước từ hạn định toàn phần <mark>all the regional sales representatives</mark>.",
-        "rule": "Quy tắc Phó từ mức độ bổ nghĩa cho từ hạn định: 'Almost' là phó từ chỉ mức độ (Adverb of degree), có chức năng bổ nghĩa cho các từ hạn định chỉ số lượng toàn phần hoặc phổ quát như 'all', 'every', 'no' ('almost all', 'almost every'). Ngược lại, 'Most all' là dạng khẩu ngữ phi chuẩn, tuyệt đối không dùng trong văn phong công sở trang trọng.",
-        "whyCorrect": "Vị trí cần điền đứng trước cụm 'all the regional sales representatives'. Phó từ chuẩn xác duy nhất có thể bổ nghĩa cho 'all' là <span style=\"color: #22c55e; font-weight: bold;\">'Almost'</span> để tạo thành cụm 'Almost all the...'.",
+        "translation": "Các ứng viên nộp đơn cho vị trí giám đốc vận hành phải có bằng MBA từ một cơ sở đào tạo được kiểm định.",
+        "keySignal": "Cụm danh từ đếm được số ít <b>MBA degree</b> đứng ngay sau chỗ trống, đi kèm vế song song <b>from an accredited institution</b>.",
+        "rule": "Dùng mạo từ <b>an</b> trước từ hoặc từ viết tắt phát âm bắt đầu bằng âm nguyên âm; <b>M</b> đọc là /em/ nên đi với <b>an</b>.",
+        "whyCorrect": "Danh từ đếm được số ít \"MBA degree\" mang nghĩa một tấm bằng bất kỳ đạt chuẩn nên cần mạo từ bất định; vì \"MBA\" đọc là /em-biː-eɪ/ (bắt đầu bằng âm nguyên âm /e/), đáp án chính xác là <b>an</b>.",
         "distractorBreakdown": {
-          "Most": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cú pháp học thuật: 'Most' là từ hạn định, không thể đứng trực tiếp trước từ hạn định 'all' ('Most all' là khẩu ngữ bình dân bị nghiêm cấm trong các bài thi chuẩn hóa như TOEIC/IELTS). Nếu không có 'all', người ta dùng 'Most of the regional sales representatives'.",
-          "Mostly": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> chức năng ngữ pháp: 'Mostly' là phó từ chỉ bản chất ('chủ yếu là' / mainly), dùng để bổ nghĩa cho động từ hoặc tính từ, không dùng để bổ nghĩa hạn định cho 'all'.",
-          "Much": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> loại danh từ và cú pháp: 'Much' chỉ bổ nghĩa cho danh từ không đếm được và không thể đứng trước 'all the'."
+          "a": "Sai âm đọc: Chữ viết tắt \"MBA\" phát âm bắt đầu bằng âm nguyên âm /em/ (/ˌem.biːˈeɪ/), không phải âm phụ âm nên không dùng \"a\".",
+          "the": "Sai ngữ cảnh xác định: Câu nêu tiêu chuẩn chung đối với một bằng cấp bất kỳ (\"một tấm bằng MBA từ một cơ sở được kiểm định\"), chưa chỉ đích danh một tấm bằng cụ thể nào.",
+          "(no article)": "Sai cấu trúc danh từ: Cụm \"MBA degree\" có danh từ đếm được số ít \"degree\" làm trung tâm, bắt buộc phải có từ hạn định đứng trước."
         }
       }
     },
     {
       "id": "ex_02",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "The patent review committee rejected the pharmaceutical firm's application because the clinical dossier contained <u>_______</u> credible evidence to substantiate the drug's long-term safety profile.",
+      "difficulty": 1,
+      "prompt": "All newly hired warehouse technicians are required to wear <u>_______</u> uniform bearing the company logo during their shifts.",
       "options": [
-        "little",
-        "a little",
-        "few",
-        "a few"
+        "a",
+        "an",
+        "the",
+        "(no article)"
       ],
-      "correctAnswer": "little",
+      "correctAnswer": "a",
       "explanation": {
-        "translation": "Hội đồng thẩm định bằng sáng chế đã bác bỏ đơn đăng ký của công ty dược phẩm vì hồ sơ lâm sàng chứa rất ít bằng chứng đáng tin cậy để chứng minh mức độ an toàn lâu dài của loại thuốc.",
-        "keySignal": "Động từ <mark>rejected</mark> (bác bỏ) ở mệnh đề chính chỉ kết quả tiêu cực; danh từ đứng sau là <mark>credible evidence</mark> (evidence là danh từ không đếm được).",
-        "rule": "Quy tắc Phân cực thái độ tâm lý (Attitudinal Polarity) với Danh từ không đếm được: 'Evidence' là danh từ không đếm được. 'Little' mang sắc thái phủ định (hầu như không có, không đủ, mang tính bi quan/thất bại). 'A little' mang sắc thái khẳng định (có một ít, đủ dùng, tích cực). Do hồ sơ bị bác bỏ (rejected) vì thiếu bằng chứng, logic ngữ nghĩa bắt buộc phải dùng 'little'.",
-        "whyCorrect": "'Evidence' là danh từ không đếm được, loại bỏ 'few' và 'a few'. Ngữ cảnh hội đồng bác bỏ hồ sơ thể hiện sự thiếu thốn bằng chứng nghiêm trọng (Negative Polarity), do đó <span style=\"color: #22c55e; font-weight: bold;\">'little'</span> là đáp án đúng duy nhất.",
+        "translation": "Tất cả kỹ thuật viên kho mới tuyển được yêu cầu mặc đồng phục có logo công ty trong suốt ca làm việc.",
+        "keySignal": "Danh từ đếm được số ít <b>uniform</b> bắt đầu bằng âm phụ âm /j/ (/ˈjuːnɪfɔːrm/).",
+        "rule": "Dùng <b>a</b> trước các từ bắt đầu bằng chữ cái <b>u</b> hoặc <b>eu</b> khi chúng được phát âm thành âm phụ âm /juː/ (như <i>uniform, university, European</i>).",
+        "whyCorrect": "\"uniform\" là danh từ đếm được số ít chưa xác định và phát âm bắt đầu bằng âm phụ âm /j/, vì vậy phải chọn <b>a</b>.",
         "distractorBreakdown": {
-          "a little": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> sắc thái logic: 'A little' mang nghĩa khẳng định ('có một lượng bằng chứng đủ dùng'). Nếu hồ sơ có đủ bằng chứng đáng tin cậy thì hội đồng đã không bác bỏ (rejected) đơn đăng ký.",
-          "few": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> loại danh từ: 'Few' chỉ bổ nghĩa cho danh từ đếm được số nhiều, tuyệt đối không dùng với danh từ không đếm được 'evidence'.",
-          "a few": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cả về loại danh từ lẫn sắc thái: 'A few' vừa đi với danh từ đếm được số nhiều vừa mang nghĩa khẳng định."
+          "an": "Sai âm đọc: Dù bắt đầu bằng chữ cái \"u\", từ \"uniform\" phát âm là /ˈjuːnɪfɔːrm/ (âm phụ âm /j/), nên tuyệt đối không dùng \"an\".",
+          "the": "Sai sắc thái nghĩa: Quy định áp dụng chung cho mỗi nhân viên kho mới tuyển phải mặc \"một bộ đồng phục có logo công ty\", chưa xác định một bộ cá biệt nào trước đó.",
+          "(no article)": "Sai ngữ pháp cơ bản: \"uniform\" là danh từ đếm được số ít, không thể đứng trần mà thiếu mạo từ hoặc từ hạn định."
         }
       }
     },
     {
       "id": "ex_03",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "Following the company-wide budget reduction, the technology department was allocated only <u>_______</u> modern equipment to upgrade its research facilities.",
+      "difficulty": 1,
+      "prompt": "Apex Consulting has signed <u>_______</u> one-year service agreement with a regional telecommunications provider.",
       "options": [
-        "a small amount of",
-        "a small number of",
-        "several",
-        "many"
+        "a",
+        "an",
+        "the",
+        "(no article)"
       ],
-      "correctAnswer": "a small amount of",
+      "correctAnswer": "a",
       "explanation": {
-        "translation": "Sau đợt cắt giảm ngân sách trên toàn công ty, phòng công nghệ chỉ được phân bổ một lượng nhỏ trang thiết bị hiện đại để nâng cấp các cơ sở nghiên cứu của mình.",
-        "keySignal": "Danh từ đứng liền sau là <mark>modern equipment</mark> (equipment là danh từ không đếm được công sở kinh điển).",
-        "rule": "Quy tắc Lượng từ với Danh từ không đếm được: 'Equipment' (trang thiết bị) là danh từ khối không đếm được. Nó chỉ có thể đi kèm với các cụm chỉ lượng dành cho danh từ không đếm được như 'an amount of', 'a great deal of', 'much', 'little'. Tuyệt đối không đi với các lượng từ chỉ dành cho danh từ đếm được số nhiều như 'a number of', 'several', 'many'.",
-        "whyCorrect": "Trong các phương án, chỉ có <span style=\"color: #22c55e; font-weight: bold;\">'a small amount of'</span> kết hợp chuẩn xác với danh từ không đếm được 'equipment'.",
+        "translation": "Apex Consulting đã ký một hợp đồng dịch vụ có thời hạn một năm với một nhà cung cấp viễn thông khu vực.",
+        "keySignal": "Tính từ ghép <b>one-year</b> đứng ngay sau chỗ trống bổ nghĩa cho danh từ số ít <b>service agreement</b>.",
+        "rule": "Chữ <b>o</b> trong <b>one</b> phát âm là /wʌn/ (âm phụ âm /w/), do đó bắt buộc dùng mạo từ <b>a</b> trước <i>one-year / one-time / one-way</i>.",
+        "whyCorrect": "Cụm \"one-year service agreement\" là danh từ đếm được số ít được nhắc lần đầu và \"one\" bắt đầu bằng âm phụ âm /w/, nên chọn <b>a</b>.",
         "distractorBreakdown": {
-          "a small number of": "Bẫy danh từ khối: 'A number of' chỉ đi kèm với danh từ đếm được số nhiều (e.g., computers, machines), tuyệt đối không đi với danh từ không đếm được như 'equipment'.",
-          "several": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> loại danh từ: 'Several' (một vài, một số) chỉ đi với danh từ đếm được số nhiều.",
-          "many": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> loại danh từ: 'Many' chỉ bổ nghĩa cho danh từ đếm được số nhiều."
+          "an": "Sai âm đọc: Từ \"one-year\" bắt đầu bằng âm phụ âm /w/ (/wʌn/), không phải âm nguyên âm nên không đi với \"an\".",
+          "the": "Sai mức độ xác định: Hợp đồng mới được nhắc đến lần đầu như một thông tin mới (\"ký một hợp đồng dịch vụ 1 năm\"), song song với \"a regional telecommunications provider\".",
+          "(no article)": "Sai quy tắc danh từ đếm được số ít: \"service agreement\" là danh từ đếm được số ít, không được phép bỏ trống mạo từ."
         }
       }
     },
     {
       "id": "ex_04",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "Before the annual audit commences, <u>_______</u> of the subsidiary's financial ledgers is subjected to rigorous independent scrutiny.",
+      "difficulty": 1,
+      "prompt": "Because of heavy highway construction near the port, the freight delivery arrived <u>_______</u> hour later than scheduled.",
       "options": [
-        "each",
-        "every",
-        "all",
-        "both"
+        "a",
+        "an",
+        "the",
+        "(no article)"
       ],
-      "correctAnswer": "each",
+      "correctAnswer": "an",
       "explanation": {
-        "translation": "Trước khi cuộc kiểm toán thường niên bắt đầu, mỗi cuốn sổ cái tài chính của công ty con đều phải trải qua quá trình kiểm tra độc lập nghiêm ngặt.",
-        "keySignal": "Cấu trúc '________ of the subsidiary's financial ledgers' kết hợp với động từ số ít <mark>is subjected</mark>.",
-        "rule": "Quy tắc Từ phân phối (Distributives) Each vs. Every: 'Each' vừa là Determiner vừa là Pronoun, có thể đứng trực tiếp trước cấu trúc 'of + the + Plural Noun' và động từ luôn chia ở dạng SỐ ÍT ('Each of the... is...'). Ngược lại, 'Every' CHỈ là Determiner, TUYỆT ĐỐI KHÔNG được làm đại từ đứng trước 'of' (*Every of the...* là lỗi sai ngữ pháp nghiêm trọng).",
-        "whyCorrect": "'Each' là đại từ phân phối hợp lệ duy nhất đứng trước 'of the + Plural Noun' và làm chủ ngữ hòa hợp với động từ số ít 'is'.",
+        "translation": "Do công trình thi công cao tốc dày đặc gần cảng, chuyến hàng vận tải đã đến muộn hơn một giờ so với lịch trình.",
+        "keySignal": "Danh từ chỉ đơn vị thời gian <b>hour</b> đứng ngay trước <b>later than scheduled</b>.",
+        "rule": "Các từ có âm <b>h câm</b> ở đầu (<i>hour, honor, honest, heir</i>) bắt đầu bằng âm nguyên âm nên luôn đi kèm <b>an</b>.",
+        "whyCorrect": "\"hour\" có chữ \"h\" câm, phát âm là /ˈaʊər/, và trong cụm chỉ mức chênh lệch thời gian \"an hour later\", đáp án đúng là <b>an</b>.",
         "distractorBreakdown": {
-          "every": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp nghiêm trọng: 'Every' không có chức năng đại từ, không bao giờ đứng trước cụm giới từ 'of' (*Every of the ledgers* là lỗi sai ngữ pháp tuyệt đối). Muốn dùng 'every', phải viết là 'Every ledger' hoặc 'Every one of the ledgers'.",
-          "all": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> sự hòa hợp chủ - vị: 'All of the financial ledgers' là chủ ngữ số nhiều, bắt buộc phải đi với động từ số nhiều 'are', không thể đi với 'is'.",
-          "both": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> sự hòa hợp chủ - vị: 'Both of the...' biểu thị 2 đối tượng, bắt buộc phải chia động từ số nhiều 'are'."
+          "a": "Sai âm đọc: Chữ \"h\" trong \"hour\" là âm câm, từ này phát âm là /ˈaʊər/ (bắt đầu bằng nguyên âm đôi /aʊ/), nên không dùng \"a\".",
+          "the": "Sai cấu trúc diễn đạt khoảng thời gian: Để diễn đạt \"muộn hơn một tiếng đồng hồ\", tiếng Anh dùng cụm bất định \"an hour later\", không dùng \"the hour later\".",
+          "(no article)": "Sai ngữ pháp: \"hour\" là danh từ đếm được số ít chỉ đơn vị thời gian, bắt buộc phải có \"an\" đứng trước."
         }
       }
     },
     {
       "id": "ex_05",
       "type": "choice",
-      "difficulty": 3,
-      "prompt": "While one senior research analyst recommended divesting from the volatile sector, <u>_______</u> analysts on the advisory committee suggested maintaining the current portfolio.",
+      "difficulty": 1,
+      "prompt": "According to the Q4 audit report, our Singapore branch achieved <u>_______</u> highest customer retention rate in the Asia-Pacific region.",
       "options": [
-        "other",
-        "another",
-        "others",
-        "every"
+        "a",
+        "an",
+        "the",
+        "(no article)"
       ],
-      "correctAnswer": "other",
+      "correctAnswer": "the",
       "explanation": {
-        "translation": "Trong khi một chuyên viên phân tích nghiên cứu cấp cao khuyến nghị thoái vốn khỏi lĩnh vực biến động này, những chuyên viên phân tích khác trong ủy ban cố vấn lại đề xuất duy trì danh mục đầu tư hiện tại.",
-        "keySignal": "Danh từ đếm được số nhiều <mark>analysts</mark> đứng ngay sau khoảng trống; mệnh đề trước bắt đầu bằng <mark>While one senior research analyst...</mark>.",
-        "rule": "Quy tắc Hệ thống Another / Other / Others: 'Other' đóng vai trò là từ hạn định (Determiner) đi trực tiếp trước danh từ đếm được số nhiều ('other analysts' = những chuyên viên phân tích khác). 'Another' chỉ đi với danh từ số ít. 'Others' là đại từ độc lập, không có danh từ theo sau.",
-        "whyCorrect": "Khoảng trống đứng trước danh từ đếm được số nhiều 'analysts'. Từ hạn định bổ nghĩa chuẩn xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'other'</span> ('other analysts').",
+        "translation": "Theo báo cáo kiểm toán quý 4, chi nhánh Singapore của chúng ta đã đạt tỷ lệ giữ chân khách hàng cao nhất tại khu vực châu Á - Thái Bình Dương.",
+        "keySignal": "Tính từ so sánh nhất <b>highest</b> đi kèm phạm vi giới hạn <b>in the Asia-Pacific region</b>.",
+        "rule": "Bắt buộc dùng mạo từ xác định <b>the</b> trước hình thức <b>so sánh nhất</b> của tính từ khi bổ nghĩa cho danh từ.",
+        "whyCorrect": "\"highest customer retention rate\" là cụm danh từ mang tính so sánh nhất và được xác định rõ trong phạm vi khu vực châu Á - Thái Bình Dương, nên bắt buộc dùng <b>the</b>.",
         "distractorBreakdown": {
-          "another": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> số lượng: 'Another' (= an + other) chỉ đi với danh từ đếm được số ít ('another analyst'), tuyệt đối không đi với danh từ số nhiều 'analysts'.",
-          "others": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cú pháp: 'Others' là đại từ độc lập (đã hàm chứa danh từ số nhiều), tuyệt đối không bao giờ đứng trước một danh từ khác (*others analysts* là lỗi trùng lặp nghiêm trọng).",
-          "every": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> số lượng: 'Every' chỉ đi với danh từ đếm được số ít ('every analyst'), không thể đi với danh từ số nhiều 'analysts'."
+          "a": "Sai quy tắc so sánh nhất: Hình thức so sánh nhất \"highest\" xác định duy nhất một mức cao nhất, không dùng mạo từ bất định \"a\".",
+          "an": "Sai cả quy tắc so sánh nhất lẫn âm đọc (từ \"highest\" bắt đầu bằng âm phụ âm /h/).",
+          "(no article)": "Sai ngữ pháp: Trước tính từ so sánh nhất bổ nghĩa cho danh từ số ít (\"highest customer retention rate\") bắt buộc phải có \"the\"."
         }
       }
     },
     {
       "id": "ex_06",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 1,
-      "prompt": "Almost [A] participants attending the international symposium agreed [B] that corporate sustainability initiatives should be integrated [C] into core business operations [D].",
+      "prompt": "To maintain strict safety standards, all laboratory <u>_______</u> must undergo calibration checks every six months.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "equipment",
+        "an equipment",
+        "equipments",
+        "the equipments"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "equipment",
       "explanation": {
-        "translation": "Hầu hết các đại biểu tham dự hội nghị quốc tế đều đồng ý rằng các sáng kiến phát triển bền vững của doanh nghiệp nên được tích hợp vào hoạt động kinh doanh cốt lõi.",
-        "keySignal": "Vị trí [A] chứa từ <mark>Almost</mark> đứng trực tiếp trước danh từ số nhiều <mark>participants</mark>.",
-        "rule": "Quy tắc Từ loại với 'Almost' vs. 'Most': 'Almost' là một phó từ chỉ mức độ (Adverb of degree), nó không có chức năng của từ hạn định để bổ nghĩa trực tiếp cho một danh từ. Muốn bổ nghĩa cho danh từ, người bản xứ dùng từ hạn định 'Most' ('Most participants') hoặc dùng phó từ 'Almost' đi kèm từ hạn định toàn phần 'all' ('Almost all participants').",
-        "whyCorrect": "Vị trí [A] sai vì dùng phó từ 'Almost' bổ nghĩa trực tiếp cho danh từ 'participants'. Cần sửa [A] 'Almost' thành 'Most' hoặc 'Almost all'.",
+        "translation": "Để duy trì các tiêu chuẩn an toàn nghiêm ngặt, toàn bộ thiết bị phòng thí nghiệm phải trải qua kiểm tra hiệu chuẩn mỗi sáu tháng.",
+        "keySignal": "Từ hạn định <b>all</b> đứng trước cụm danh từ ghép chỉ thiết bị phòng thí nghiệm mang nghĩa khái quát.",
+        "rule": "Danh từ công sở không đếm được như <b>equipment, machinery, furniture, information, advice</b> không thêm <code>-s</code> và không đi với <code>a/an</code>.",
+        "whyCorrect": "\"equipment\" là danh từ không đếm được và mang nghĩa khái quát sau \"all laboratory\", do đó giữ nguyên dạng số ít không mạo từ là <b>equipment</b>.",
         "distractorBreakdown": {
-          "B (agreed)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở thì Quá khứ đơn diễn tả sự đồng thuận đã diễn ra trong hội nghị.",
-          "C (should be integrated)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc bị động chuẩn mực với động từ khuyết thiếu 'should be + V3/ed'.",
-          "D (into core business operations)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ phương hướng/mục đích tiếp nhận với danh từ số nhiều 'operations'."
+          "an equipment": "Sai tính đếm được: \"equipment\" là danh từ không đếm được, tuyệt đối không đi với mạo từ \"a/an\".",
+          "equipments": "Sai dạng số nhiều: Danh từ không đếm được \"equipment\" không bao giờ có hình thức số nhiều thêm \"-s\".",
+          "the equipments": "Sai dạng số nhiều: Không tồn tại từ \"equipments\" trong tiếng Anh chuẩn."
         }
       }
     },
     {
       "id": "ex_07",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The procurement director noticed [A] that a large number of [B] office furniture delivered [C] yesterday had suffered structural damage during transit [D].",
+      "prompt": "Please verify <u>_______</u> accuracy of the quarterly payroll figures before forwarding the spreadsheet to the finance director.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "the",
+        "a",
+        "an",
+        "(no article)"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "the",
       "explanation": {
-        "translation": "Giám đốc mua sắm nhận thấy rằng một lượng lớn đồ nội thất văn phòng được giao ngày hôm qua đã bị hư hỏng kết cấu trong quá trình vận chuyển.",
-        "keySignal": "Vị trí [B] chứa cụm <mark>a large number of</mark> đi với danh từ <mark>office furniture</mark>.",
-        "rule": "Quy tắc Lượng từ với Danh từ khối không đếm được: 'Furniture' (đồ nội thất) là danh từ không đếm được công sở kinh điển. Cụm 'a large number of' chỉ được phép bổ nghĩa cho danh từ đếm được số nhiều. Để chỉ số lượng lớn cho danh từ không đếm được, bắt buộc phải dùng 'a large amount of' hoặc 'a great deal of'.",
-        "whyCorrect": "Vị trí [B] sai vì kết hợp 'a large number of' với danh từ không đếm được 'furniture'. Cần sửa [B] 'a large number of' thành 'a large amount of' hoặc 'a great deal of'.",
+        "translation": "Vui lòng kiểm chứng độ chính xác của các số liệu bảng lương hàng quý trước khi chuyển bảng tính cho giám đốc tài chính.",
+        "keySignal": "Danh từ trừu tượng <b>accuracy</b> được theo sau bởi cụm giới từ định danh <b>of the quarterly payroll figures</b>.",
+        "rule": "Danh từ không đếm được khi đứng chung chung không dùng mạo từ, nhưng khi được xác định bởi cụm giới từ <b>of + Noun</b> phía sau thì bắt buộc dùng <b>the</b>.",
+        "whyCorrect": "Cụm \"of the quarterly payroll figures\" giới hạn và xác định rõ phạm vi của danh từ \"accuracy\", nên phải dùng mạo từ xác định <b>the</b>.",
         "distractorBreakdown": {
-          "A (noticed)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ trần thuật ở thì Quá khứ đơn.",
-          "C (delivered)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Mệnh đề quan hệ rút gọn ở dạng quá khứ phân từ mang nghĩa bị động (= which was delivered).",
-          "D (during transit)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ cố định chỉ thời gian/quá trình vận chuyển (transit là danh từ không đếm được dùng sau 'during')."
+          "a": "Sai tính đếm được: \"accuracy\" là danh từ trừu tượng không đếm được, không đi với mạo từ bất định \"a\".",
+          "an": "Sai tính đếm được: Dù \"accuracy\" bắt đầu bằng âm nguyên âm /æ/, đây là danh từ không đếm được nên không dùng \"an\".",
+          "(no article)": "Sai mức độ xác định: Nếu nói \"accuracy is important\" (chung chung) thì không dùng mạo từ; nhưng ở đây có cụm \"of the quarterly payroll figures\" xác định rõ độ chính xác của đối tượng cụ thể."
         }
       }
     },
     {
       "id": "ex_08",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Every of the [A] registered delegates must present [B] a valid government-issued identification card [C] before collecting their conference materials [D].",
+      "prompt": "Ms. Park was <u>_______</u> only candidate in the final round who demonstrated fluency in both Japanese and Mandarin.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "the",
+        "a",
+        "an",
+        "(no article)"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "the",
       "explanation": {
-        "translation": "Mỗi đại biểu đã đăng ký đều phải xuất trình thẻ căn cước hợp lệ do chính phủ cấp trước khi nhận tài liệu hội nghị của họ.",
-        "keySignal": "Vị trí [A] chứa cấu trúc <mark>Every of the registered delegates...</mark>.",
-        "rule": "Quy tắc Từ phân phối: 'Every' là từ hạn định (Determiner) thuần túy, tuyệt đối KHÔNG thể đóng vai trò làm đại từ đứng độc lập trước giới từ 'of' (*Every of the...* là lỗi sai cú pháp nặng). Để diễn đạt cấu trúc phân phối trước 'of the + Plural Noun', bắt buộc phải dùng đại từ 'Each of the...' hoặc 'Every one of the...'.",
-        "whyCorrect": "Vị trí [A] sai vì 'every' không thể kết hợp với 'of the'. Cần sửa [A] 'Every of the' thành 'Each of the' hoặc 'Every one of the'.",
+        "translation": "Cô Park là ứng viên duy nhất ở vòng cuối thể hiện được sự thông thạo cả tiếng Nhật lẫn tiếng Quan Thoại.",
+        "keySignal": "Từ chỉ tính duy nhất <b>only</b> đứng trước danh từ đếm được số ít <b>candidate</b> kèm phạm vi <b>in the final round</b>.",
+        "rule": "Luôn dùng mạo từ xác định <b>the</b> trước các từ chỉ tính duy nhất hoặc thứ tự xác định như <b>only, same, first, last, main</b> khi bổ nghĩa cho danh từ.",
+        "whyCorrect": "Vì có từ xác định duy nhất \"only\" đi cùng mệnh đề quan hệ xác định phía sau, phương án đúng bắt buộc là <b>the</b>.",
         "distractorBreakdown": {
-          "B (must present)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ khuyết thiếu 'must' đi với động từ nguyên thể 'present'.",
-          "C (a valid government-issued identification card)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ đếm được số ít có mạo từ 'a' và tính từ ghép bổ nghĩa chuẩn xác.",
-          "D (before collecting their conference materials)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ 'before' đi kèm danh động từ 'collecting' và tân ngữ số nhiều."
+          "a": "Sai logic ý nghĩa: Từ \"only\" chỉ cá thể duy nhất trong nhóm (\"ứng viên duy nhất\"), mâu thuẫn với mạo từ bất định \"a\".",
+          "an": "Sai cả logic lẫn âm đọc (\"only\" là ngoại lệ đi với \"the\", đồng thời không mang nghĩa \"một duy nhất\" với \"an\").",
+          "(no article)": "Sai ngữ pháp: \"candidate\" là danh từ đếm được số ít và cấu trúc \"the only + N\" bắt buộc phải có \"the\"."
         }
       }
     },
     {
       "id": "ex_09",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Because the prospective startup managed to secure a few [A] commitments from angel investors [B], its founders had no choice but to terminate [C] development due to an acute lack of funding [D].",
+      "prompt": "All itinerary changes must be confirmed in writing by <u>_______</u> at least 48 hours prior to departure.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "email",
+        "an email",
+        "the email",
+        "a email"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "email",
       "explanation": {
-        "translation": "Bởi vì công ty khởi nghiệp đầy triển vọng chỉ có được hầu như không có cam kết nào từ các nhà đầu tư thiên thần, những người sáng lập của nó không còn cách nào khác ngoài việc chấm dứt phát triển do sự thiếu hụt vốn nghiêm trọng.",
-        "keySignal": "Mệnh đề kết quả chỉ sự đình trệ/thất bại: <mark>had no choice but to terminate development due to an acute lack of funding</mark> (buộc phải dừng dự án vì thiếu vốn nghiêm trọng).",
-        "rule": "Quy tắc Phân cực thái độ tâm lý (Attitudinal Polarity): 'A few' mang sắc thái khẳng định/tích cực (có một vài, đủ dùng để tiếp tục hoạt động). 'Few' mang sắc thái phủ định/tiêu cực (hầu như không có, không đủ). Do ngữ cảnh câu diễn đạt nguyên nhân dẫn tới việc phải hủy bỏ dự án do thiếu vốn nghiêm trọng, logic ngữ nghĩa bắt buộc phải dùng 'few' để biểu thị sự khan hiếm.",
-        "whyCorrect": "Vị trí [A] sai vì dùng 'a few' (mang nghĩa tích cực) tạo ra sự mâu thuẫn logic nghiêm trọng với mệnh đề kết quả hủy bỏ dự án ('terminate development due to an acute lack of funding'). Cần sửa [A] 'a few' thành 'few'.",
+        "translation": "Mọi thay đổi về lịch trình phải được xác nhận bằng văn bản qua email ít nhất 48 giờ trước giờ khởi hành.",
+        "keySignal": "Giới từ chỉ phương thức liên lạc <b>by</b> đứng ngay trước chỗ trống.",
+        "rule": "Sau giới từ <b>by</b> khi chỉ phương thức giao thông hoặc kênh truyền tin nói chung (<i>by email, by phone, by train, by air</i>), áp dụng <b>Zero Article</b> (không dùng mạo từ).",
+        "whyCorrect": "Cụm chuẩn xác trong giao tiếp công sở chỉ phương thức liên lạc là \"by email\" (không mạo từ), nên chọn <b>email</b>.",
         "distractorBreakdown": {
-          "B (commitments from angel investors)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ đếm được số nhiều làm tân ngữ cho động từ 'secure'.",
-          "C (had no choice but to terminate)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc thành ngữ chuẩn mực 'have no choice but to + Verb' (không có sự lựa chọn nào ngoài việc...).",
-          "D (due to an acute lack of funding)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ nguyên nhân chuẩn mực với danh từ không đếm được 'funding'."
+          "an email": "Sai cấu trúc phương thức: Sau giới từ \"by\" chỉ phương tiện/kênh liên lạc hoặc đi lại nói chung không dùng mạo từ (dùng \"in an email\", không dùng \"by an email\").",
+          "the email": "Sai cấu trúc cố định: Cụm diễn đạt phương thức gửi/xác nhận là \"by email\", không chèn \"the\" vào sau \"by\".",
+          "a email": "Sai cả cấu trúc \"by + phương thức\" lẫn âm đọc (\"email\" bắt đầu bằng âm nguyên âm /iː/)."
         }
       }
     },
     {
       "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "The logistics manager dispatched one consignment [A] of medical supplies by air freight [B], but another [C] shipments had to be forwarded [D] by maritime carrier.",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The board rejected the merger proposal because it posed <u>_______</u> unusually high financial risk to minority shareholders.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "an",
+        "a",
+        "the",
+        "(no article)"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "an",
       "explanation": {
-        "translation": "Người quản lý hậu cần đã gửi một lô hàng vật tư y tế bằng đường hàng không, nhưng những lô hàng khác lại phải được chuyển tiếp bằng tàu biển.",
-        "keySignal": "Vị trí [C] chứa từ <mark>another</mark> đứng trực tiếp trước danh từ đếm được số nhiều <mark>shipments</mark>.",
-        "rule": "Quy tắc Hệ thống Another vs. Other: 'Another' cấu tạo từ 'an + other', do đó nó CHỈ đi kèm với danh từ đếm được số ít (Singular Countable Noun: another shipment). Trước danh từ đếm được số nhiều (Plural Countable Noun: shipments), từ hạn định chuẩn xác bắt buộc phải là 'other' (hoặc 'the other' nếu là những lô hàng còn lại trong tổng số xác định).",
-        "whyCorrect": "Vị trí [C] sai vì dùng 'another' trước danh từ số nhiều 'shipments'. Cần sửa [C] 'another' thành 'other' (hoặc 'the other').",
+        "translation": "Hội đồng quản trị đã bác bỏ đề xuất sáp nhập vì nó tiềm ẩn một rủi ro tài chính cao bất thường đối với các cổ đông thiểu số.",
+        "keySignal": "Trạng từ <b>unusually</b> (/ʌnˈjuːʒuəli/) đứng ngay sát sau chỗ trống, mở đầu cho cụm <b>unusually high financial risk</b>.",
+        "rule": "Việc chọn <b>a</b> hay <b>an</b> luôn căn cứ vào âm đầu của <b>từ đứng ngay sát sau mạo từ</b> (kể cả trạng từ hoặc tính từ), bất kể danh từ chính ở phía sau bắt đầu bằng âm gì.",
+        "whyCorrect": "Từ đứng ngay sau chỗ trống là \"unusually\" phát âm bắt đầu bằng âm nguyên âm /ʌ/ (khác với \"uniform\" đọc là /juː/), nên mạo từ bắt buộc là <b>an</b>.",
         "distractorBreakdown": {
-          "A (one consignment)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ đếm được số ít đi sau số từ 'one'.",
-          "B (by air freight)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Phương thức vận chuyển hàng không dùng sau giới từ 'by' không có mạo từ.",
-          "D (had to be forwarded)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Thể bị động của động từ bán khuyết thiếu trong quá khứ ('had to be + V3/ed')."
+          "a": "Bẫy nhìn xa: Nếu chỉ nhìn chữ \"high\" hoặc \"financial\" thì dễ chọn \"a\", nhưng từ đứng ngay sát sau chỗ trống là \"unusually\" (/ʌnˈjuːʒuəli/) bắt đầu bằng âm nguyên âm /ʌ/.",
+          "the": "Sai ngữ cảnh: Câu nêu một hệ quả mang tính phân loại (\"gây ra một rủi ro tài chính cao bất thường\"), không phải một rủi ro đã xác định từ trước.",
+          "(no article)": "Sai cấu trúc cụm danh từ: Khi \"risk\" được dùng theo nghĩa một loại rủi ro cụ thể đi kèm tính từ miêu tả (\"unusually high financial risk\"), tiếng Anh dùng mạo từ bất định \"a/an\"."
         }
       }
     },
     {
       "id": "ex_11",
-      "type": "cloze",
-      "difficulty": 1,
-      "prompt": "Despite experiencing severe inflationary pressures, the retail chain still maintains <u>_______</u> (a few / few / a little / little) profitable flagship stores in major metropolitan centers.",
-      "options": [],
-      "correctAnswer": "a few",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "<u>_______</u> traveling on international assignments are eligible for daily meal stipends upon submitting itemized receipts.",
+      "options": [
+        "Employees",
+        "An employees",
+        "The employee",
+        "Employee"
+      ],
+      "correctAnswer": "Employees",
       "explanation": {
-        "translation": "Mặc dù chịu áp lực lạm phát nghiêm trọng, chuỗi bán lẻ này vẫn duy trì được một vài cửa hàng flagship sinh lời tại các trung tâm đô thị lớn.",
-        "keySignal": "Cụm danh từ đếm được số nhiều <mark>profitable flagship stores</mark>; liên từ <mark>Despite... still maintains</mark> thể hiện ý tương phản tích cực (vẫn duy trì được).",
-        "rule": "Quy tắc Phân cực thái độ và Tính đếm được: 'Stores' là danh từ đếm được số nhiều, loại trừ 'little' và 'a little'. Cụm 'still maintains' (vẫn duy trì được) phản ánh sắc thái khẳng định, mang lại giá trị tích cực (Positive Polarity). Do đó bắt buộc dùng 'a few' (có một vài).",
-        "whyCorrect": "Danh từ 'stores' là danh từ đếm được số nhiều và ngữ cảnh khẳng định một điểm sáng tích cực ('vẫn duy trì được một số cửa hàng có lãi'), vì vậy <span style=\"color: #22c55e; font-weight: bold;\">'a few'</span> là đáp án đúng duy nhất.",
+        "translation": "Nhân viên đi công tác nước ngoài đủ điều kiện nhận trợ cấp ăn uống hàng ngày khi nộp hóa đơn chi tiết.",
+        "keySignal": "Động từ chính chia số nhiều <b>are eligible</b> và câu phát biểu quy định chung cho nhóm đối tượng.",
+        "rule": "Khi nói khái quát về một nhóm đối tượng chung trong quy định hoặc chính sách, dùng <b>danh từ đếm được số nhiều không mạo từ (Zero Article)</b> đi kèm động từ số nhiều.",
+        "whyCorrect": "Chỗ trống cần chủ ngữ số nhiều khớp với động từ \"are\" và diễn đạt quy định chung cho nhóm nhân viên đi công tác, nên chọn <b>Employees</b>.",
         "distractorBreakdown": {
-          "few": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> sắc thái logic: 'Few' mang nghĩa phủ định bi quan ('hầu như không có cửa hàng nào'), trái ngược hoàn toàn với ý định khẳng định của câu qua từ 'still maintains'.",
-          "a little": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> loại danh từ: 'A little' chỉ bổ nghĩa cho danh từ không đếm được.",
-          "little": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cả về loại danh từ lẫn sắc thái biểu đạt."
+          "An employees": "Sai ngữ pháp cơ bản: \"An\" chỉ đi với danh từ số ít, không bao giờ kết hợp với danh từ số nhiều \"employees\".",
+          "The employee": "Sai hòa hợp chủ - vị: Động từ chính của câu là số nhiều \"are eligible\", không thể đi với chủ ngữ số ít \"The employee\".",
+          "Employee": "Sai cả quy tắc mạo từ lẫn hòa hợp chủ - vị: Danh từ đếm được số ít \"Employee\" không thể đứng trần làm chủ ngữ và không khớp động từ \"are\"."
         }
       }
     },
     {
       "id": "ex_12",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "During the comprehensive financial audit, <u>_______</u> (each / every / almost / another) of the subsidiary's overseas transactions was scrutinized for regulatory compliance.",
-      "options": [],
-      "correctAnswer": "each",
+      "prompt": "Our procurement team ordered a high-speed commercial scanner on Monday, and <u>_______</u> device arrived at the reception desk this morning.",
+      "options": [
+        "the",
+        "a",
+        "an",
+        "(no article)"
+      ],
+      "correctAnswer": "the",
       "explanation": {
-        "translation": "Trong đợt kiểm toán tài chính toàn diện, mỗi giao dịch ở nước ngoài của công ty con đều được xem xét kỹ lưỡng về mặt tuân thủ quy định.",
-        "keySignal": "Vị trí đứng trước cụm giới từ 'of the subsidiary's overseas transactions' và động từ số ít <mark>was scrutinized</mark>.",
-        "rule": "Quy tắc Đại từ phân phối (Distributive Pronoun): 'Each' vừa là từ hạn định vừa là đại từ (Pronoun), có thể đứng trực tiếp trước cấu trúc 'of + the + Plural Noun' ('Each of the... + Singular Verb'). Ngược lại, 'Every' chỉ là từ hạn định thuần túy, tuyệt đối không được đứng trước 'of' (*Every of the...* là lỗi sai ngữ pháp).",
-        "whyCorrect": "Trong các phương án được gợi ý trong ngoặc, chỉ có <span style=\"color: #22c55e; font-weight: bold;\">'each'</span> có chức năng làm đại từ kết hợp với 'of the + Plural Noun' và hòa hợp với động từ số ít 'was'.",
+        "translation": "Đội ngũ thu mua của chúng tôi đã đặt mua một chiếc máy quét thương mại tốc độ cao vào thứ Hai, và thiết bị đó đã tới quầy lễ tân sáng nay.",
+        "keySignal": "Vế đầu đã giới thiệu <b>a high-speed commercial scanner</b>; vế sau dùng danh từ đồng nghĩa <b>device</b> để chỉ lại vật đó.",
+        "rule": "Đối tượng được giới thiệu lần đầu dùng <b>a/an</b>; khi được nhắc lại ở vế sau (kể cả bằng danh từ đồng nghĩa như <i>scanner &rarr; device</i>), bắt buộc dùng <b>the</b>.",
+        "whyCorrect": "\"device\" chỉ chính chiếc máy quét (\"a high-speed commercial scanner\") vừa được đề cập ở mệnh đề trước nên đã hoàn toàn xác định; đáp án đúng là <b>the</b>.",
         "distractorBreakdown": {
-          "every": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp nghiêm trọng: 'Every' là từ hạn định, tuyệt đối không được làm đại từ đứng trước 'of' (*Every of the...* là sai cú pháp cơ bản).",
-          "almost": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ loại: 'Almost' là phó từ chỉ mức độ, không thể làm chủ ngữ đứng trước cụm giới từ 'of'.",
-          "another": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: 'Another' chỉ đi trực tiếp với danh từ đếm được số ít ('another transaction'), không kết hợp thành 'another of the transactions'."
+          "a": "Sai mạch tham chiếu: Danh từ \"device\" ở vế sau đang nhắc lại chính chiếc máy quét đã nêu ở vế trước, không phải một thiết bị mới lạ chưa biết.",
+          "an": "Sai cả mạch tham chiếu lẫn âm đọc (\"device\" bắt đầu bằng phụ âm /d/).",
+          "(no article)": "Sai quy tắc danh từ đếm được số ít: \"device\" là danh từ đếm được số ít, không thể đứng một mình thiếu mạo từ."
         }
       }
     },
     {
       "id": "ex_13",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "According to the internal restructuring plan, <u>_______</u> (almost / most / mostly / widely) all department heads will be relocated to the newly constructed regional headquarters next month.",
-      "options": [],
-      "correctAnswer": "almost",
+      "prompt": "After evaluating bids from five agencies, the marketing director hired <u>_______</u> as the company's sole public relations partner.",
+      "options": [
+        "a boutique firm",
+        "boutique firm",
+        "an boutique firm",
+        "boutique firms"
+      ],
+      "correctAnswer": "a boutique firm",
       "explanation": {
-        "translation": "Theo kế hoạch tái cấu trúc nội bộ, gần như tất cả các trưởng phòng ban sẽ được chuyển đến trụ sở khu vực mới được xây dựng vào tháng tới.",
-        "keySignal": "Vị trí đứng ngay trước từ hạn định toàn phần <mark>all department heads</mark>.",
-        "rule": "Quy tắc Phó từ mức độ bổ nghĩa từ hạn định: 'Almost' là phó từ chỉ mức độ (Adverb of degree), có chức năng bổ nghĩa cho các từ hạn định chỉ số lượng toàn phần hoặc phổ quát như 'all', 'every', 'no' ('almost all', 'almost every'). Cụm 'Most all' là dạng khẩu ngữ phi chuẩn mực.",
-        "whyCorrect": "Cụm 'Almost all department heads' là cấu trúc chuẩn tắc duy nhất chỉ mức độ 'gần như tất cả', trong đó phó từ <span style=\"color: #22c55e; font-weight: bold;\">'almost'</span> bổ nghĩa cho từ hạn định 'all'.",
+        "translation": "Sau khi đánh giá hồ sơ dự thầu từ năm đơn vị, giám đốc tiếp thị đã thuê một công ty chuyên biệt làm đối tác quan hệ công chúng duy nhất của tập đoàn.",
+        "keySignal": "Cụm bổ ngữ xác định số ít phía sau: <b>as the company's sole public relations partner</b> (đối tác duy nhất).",
+        "rule": "Danh từ đếm được số ít (như <i>firm, agency, vendor</i>) khi có tính từ đứng trước vẫn <b>bắt buộc phải có mạo từ</b> đi kèm.",
+        "whyCorrect": "Ngữ cảnh đòi hỏi một công ty số ít (\"sole ... partner\") được giới thiệu lần đầu và \"boutique\" bắt đầu bằng âm phụ âm /b/, nên chọn <b>a boutique firm</b>.",
         "distractorBreakdown": {
-          "most": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: 'Most' là từ hạn định, không thể đứng trước 'all' ('Most all' là dạng khẩu ngữ không được chấp nhận trong văn phong chuẩn mực).",
-          "mostly": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> chức năng: 'Mostly' là phó từ chỉ bản chất ('chủ yếu là' / mainly), không dùng để bổ nghĩa hạn định cho 'all'.",
-          "widely": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ nghĩa: 'Widely' là phó từ chỉ phạm vi ('rộng rãi', e.g. widely accepted), không kết hợp với 'all department heads'."
+          "boutique firm": "Sai quy tắc danh từ đếm được số ít: \"firm\" (công ty) là danh từ đếm được số ít, không được phép bỏ trống mạo từ dù có tính từ \"boutique\" đứng trước.",
+          "an boutique firm": "Sai âm đọc: \"boutique\" bắt đầu bằng âm phụ âm /b/, không dùng \"an\".",
+          "boutique firms": "Sai logic số lượng: Cụm \"as the company's sole public relations partner\" (với tư cách đối tác PR duy nhất) đòi hỏi đối tượng được chọn phải ở dạng số ít."
         }
       }
     },
     {
       "id": "ex_14",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "Some members of the executive committee supported immediate foreign market expansion, while <u>_______</u> (others / other / another / the other) advised consolidating the domestic client base first.",
-      "options": [],
-      "correctAnswer": "others",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Although the ergonomic office chairs are currently out of <u>_______</u>, the supplier expects a new shipment early next week.",
+      "options": [
+        "stock",
+        "a stock",
+        "the stock",
+        "stocks"
+      ],
+      "correctAnswer": "stock",
       "explanation": {
-        "translation": "Một số thành viên trong ủy ban điều hành ủng hộ việc mở rộng thị trường nước ngoài ngay lập tức, trong khi những người khác lại khuyên nên củng cố tập khách hàng trong nước trước.",
-        "keySignal": "Cặp cấu trúc song hành đối ứng <mark>Some members... while ________ advised...</mark>; vị trí cần điền làm chủ ngữ độc lập của mệnh đề sau liên từ <mark>while</mark> mà không có danh từ theo sau.",
-        "rule": "Quy tắc Cặp đối ứng 'Some... others...': 'Others' là đại từ độc lập (Pronoun), tương đương với 'other members' (những thành viên khác). 'Other' chỉ là tính từ/từ hạn định, bắt buộc phải có danh từ theo sau.",
-        "whyCorrect": "Khoảng trống cần một đại từ số nhiều làm chủ ngữ cho động từ 'advised' để tạo thế cân bằng đối ứng với 'Some members'. 'Others' là đại từ số nhiều chuẩn xác duy nhất.",
+        "translation": "Mặc dù các mẫu ghế văn phòng công thái học hiện đang hết hàng, nhà cung cấp dự kiến sẽ có lô hàng mới vào đầu tuần tới.",
+        "keySignal": "Cụm giới từ <b>currently out of</b> đứng trước chỗ trống trong ngữ cảnh tồn kho và giao hàng.",
+        "rule": "Các cụm trạng thái cố định trong kinh doanh như <b>in stock / out of stock, on schedule, out of order, in charge of</b> không sử dụng mạo từ (Zero Article).",
+        "whyCorrect": "Cụm cố định mang nghĩa \"hết hàng trong kho\" là \"out of stock\" (không mạo từ, không chia số nhiều), nên chọn <b>stock</b>.",
         "distractorBreakdown": {
-          "other": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> từ loại: 'Other' là từ hạn định, bắt buộc phải có danh từ theo sau (other members), không thể đứng một mình làm chủ ngữ.",
-          "another": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> số lượng: 'Another' là đại từ số ít chỉ một cá nhân đơn lẻ, không tạo thành cặp đối ứng cân bằng với 'Some members'.",
-          "the other": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ nghĩa và phạm vi: 'The other' chỉ một đối tượng còn lại trong tập hợp xác định gồm 2 bên, không phù hợp với cấu trúc phân nhóm khái quát 'Some... others...'."
+          "a stock": "Sai cụm cố định: Thành ngữ thương mại chỉ tình trạng hết hàng là \"out of stock\", không thêm \"a\".",
+          "the stock": "Sai cụm cố định: \"out of the stock\" không phải cấu trúc diễn đạt hết hàng trong kho.",
+          "stocks": "Sai dạng từ: Danh từ \"stocks\" thường mang nghĩa cổ phiếu hoặc nhiều lô hàng, không dùng trong cụm cố định \"out of stock\"."
         }
       }
     },
     {
       "id": "ex_15",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "The international symposium on renewable energy was deemed a major disappointment because <u>_______</u> (few / a few / little / a little) industry leaders attended the keynote presentation, leaving dozens of seats vacant.",
-      "options": [],
-      "correctAnswer": "few",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Next month, the vice president of exports will open two new fulfillment centers in <u>_______</u> to shorten transatlantic delivery times.",
+      "options": [
+        "the United Kingdom",
+        "United Kingdom",
+        "a United Kingdom",
+        "an United Kingdom"
+      ],
+      "correctAnswer": "the United Kingdom",
       "explanation": {
-        "translation": "Hội nghị quốc tế về năng lượng tái tạo bị coi là một sự thất vọng lớn vì hầu như không có lãnh đạo ngành nào tham dự bài phát biểu khai mạc, để lại hàng chục ghế trống.",
-        "keySignal": "Danh từ đếm được số nhiều <mark>industry leaders</mark>; ngữ cảnh kết quả mang sắc thái thất vọng và vắng vẻ: <mark>deemed a major disappointment... leaving dozens of seats vacant</mark>.",
-        "rule": "Quy tắc Phân cực thái độ tâm lý (Attitudinal Polarity): 'Few' đi với danh từ đếm được số nhiều, mang sắc thái phủ định (Negative Polarity = hầu như không có ai, không đủ, mang tính thất vọng/tiếc nuối). 'A few' mang sắc thái khẳng định (Positive Polarity = có một vài người).",
-        "whyCorrect": "'Industry leaders' là danh từ đếm được số nhiều. Ngữ cảnh câu diễn tả sự thất vọng tột độ vì khán phòng trống trơn ('leaving dozens of seats vacant'), do đó bắt buộc phải dùng <span style=\"color: #22c55e; font-weight: bold;\">'few'</span> mang nghĩa phủ định (hầu như không có ai đến).",
+        "translation": "Tháng tới, phó chủ tịch phụ trách xuất khẩu sẽ khai trương hai trung tâm hoàn tất đơn hàng mới tại Vương quốc Anh nhằm rút ngắn thời gian giao hàng xuyên Đại Tây Dương.",
+        "keySignal": "Tên riêng quốc gia chứa danh từ chung chỉ thể chế <b>Kingdom</b> (Vương quốc Anh).",
+        "rule": "Dùng <b>Zero Article</b> trước tên quốc gia số ít (<i>France, Singapore</i>), nhưng bắt buộc dùng <b>the</b> trước tên quốc gia ở dạng số nhiều hoặc chứa các từ như <b>Kingdom, States, Republic, Emirates</b> (<i>the UK, the US, the Philippines</i>).",
+        "whyCorrect": "\"United Kingdom\" chứa danh từ thể chế \"Kingdom\" nên bắt buộc đi kèm mạo từ xác định <b>the United Kingdom</b>.",
         "distractorBreakdown": {
-          "a few": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> sắc thái logic: 'A few' mang nghĩa khẳng định tích cực ('có một vài lãnh đạo tham dự'), mâu thuẫn trực tiếp với mệnh đề kết quả 'deemed a major disappointment' và 'leaving dozens of seats vacant'.",
-          "little": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> loại danh từ: 'Little' chỉ đi với danh từ không đếm được.",
-          "a little": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cả về loại danh từ lẫn sắc thái biểu đạt."
+          "United Kingdom": "Sai quy tắc địa danh: Khác với tên quốc gia đơn (Vietnam, Japan), tên quốc gia chứa \"Kingdom / States / Republic\" bắt buộc phải có \"the\".",
+          "a United Kingdom": "Sai bản chất địa danh: United Kingdom là tên riêng quốc gia duy nhất, không dùng mạo từ bất định \"a\".",
+          "an United Kingdom": "Sai cả quy tắc địa danh lẫn âm đọc (\"United\" bắt đầu bằng âm /j/, không dùng \"an\")."
+        }
+      }
+    },
+    {
+      "id": "ex_16",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "<u>_______</u> provided by the external auditors helped the accounting team resolve three discrepancies before the tax filing deadline.",
+      "options": [
+        "The feedback",
+        "Feedbacks",
+        "A feedback",
+        "An feedback"
+      ],
+      "correctAnswer": "The feedback",
+      "explanation": {
+        "translation": "Những phản hồi do các kiểm toán viên độc lập cung cấp đã giúp đội ngũ kế toán giải quyết ba điểm sai lệch trước hạn chót nộp thuế.",
+        "keySignal": "Danh từ không đếm được <b>feedback</b> được xác định rõ bởi mệnh đề phân từ rút gọn <b>provided by the external auditors</b>.",
+        "rule": "Danh từ không đếm được (<i>feedback, advice, progress, research</i>) không dùng với <code>a/an</code> và không thêm <code>-s</code>; khi có cụm định danh theo sau thì dùng <b>the</b>.",
+        "whyCorrect": "\"feedback\" là danh từ không đếm được nên loại ngay các phương án chứa \"a/an/-s\"; đồng thời cụm \"provided by the external auditors\" xác định rõ nguồn phản hồi cụ thể nên đáp án đúng là <b>The feedback</b>.",
+        "distractorBreakdown": {
+          "Feedbacks": "Sai tính đếm được: \"feedback\" là danh từ không đếm được, không bao giờ thêm đuôi số nhiều \"-s\".",
+          "A feedback": "Sai tính đếm được: Không dùng mạo từ bất định \"a\" trước danh từ không đếm được \"feedback\".",
+          "An feedback": "Sai cả tính đếm được lẫn âm đọc (\"feedback\" bắt đầu bằng phụ âm /f/)."
+        }
+      }
+    },
+    {
+      "id": "ex_17",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "<u>_______</u> number of remote software engineers applying for the senior architect position has doubled since last quarter.",
+      "options": [
+        "The",
+        "A",
+        "An",
+        "(no article)"
+      ],
+      "correctAnswer": "The",
+      "explanation": {
+        "translation": "Số lượng kỹ sư phần mềm làm việc từ xa ứng tuyển vào vị trí kiến trúc sư trưởng đã tăng gấp đôi kể từ quý trước.",
+        "keySignal": "Động từ chính của mệnh đề chia ở dạng số ít <b>has doubled</b> đứng sau cụm danh từ số nhiều <b>remote software engineers</b>.",
+        "rule": "Phân biệt kinh điển: <b>The number of + N số nhiều + V số ít</b> (chỉ con số/số lượng tổng); <b>A number of + N số nhiều + V số nhiều</b> (mang nghĩa \"nhiều\").",
+        "whyCorrect": "Động từ chính chia số ít (\"has doubled\") chứng tỏ chủ ngữ đang nói đến \"con số / tổng số lượng\", do đó cấu trúc bắt buộc phải là <b>The</b> number of.",
+        "distractorBreakdown": {
+          "A": "Sai hòa hợp chủ - vị: Cấu trúc \"A number of + N số nhiều\" mang nghĩa \"nhiều\" và bắt buộc đi với động từ chia số nhiều (have doubled), không khớp với \"has doubled\".",
+          "An": "Sai cả cấu trúc lẫn âm đọc (\"number\" bắt đầu bằng phụ âm /n/).",
+          "(no article)": "Sai ngữ pháp: Danh từ số ít \"number\" trong cụm này bắt buộc phải có \"A\" hoặc \"The\" đi kèm."
+        }
+      }
+    },
+    {
+      "id": "ex_18",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Under the updated travel policy, executives traveling on flights exceeding six hours are entitled to <u>_______</u> same reimbursement allowance as senior directors.",
+      "options": [
+        "the",
+        "a",
+        "an",
+        "(no article)"
+      ],
+      "correctAnswer": "the",
+      "explanation": {
+        "translation": "Theo chính sách công tác mới cập nhật, các quản lý cấp cao bay các chặng dài hơn sáu giờ được hưởng cùng mức phụ cấp hoàn chi như các giám đốc cấp cao.",
+        "keySignal": "Cấu trúc so sánh ngang bằng <b>same reimbursement allowance as</b> đứng ngay sau chỗ trống.",
+        "rule": "Từ <b>same</b> luôn mang tính đối chiếu xác định nên bắt buộc phải đi kèm mạo từ <b>the</b> (<code>the same + N + as</code>).",
+        "whyCorrect": "Cấu trúc chuẩn mực để diễn đạt sự tương đồng là \"the same ... as\", vì vậy đáp án duy nhất đúng là <b>the</b>.",
+        "distractorBreakdown": {
+          "a": "Sai cấu trúc cố định: Tính từ \"same\" luôn đi với mạo từ xác định \"the\" (\"the same ... as\"), không dùng \"a same\".",
+          "an": "Sai cả cấu trúc \"the same\" lẫn âm đọc (\"same\" bắt đầu bằng phụ âm /s/).",
+          "(no article)": "Sai ngữ pháp: \"allowance\" là danh từ đếm được số ít và \"same\" bắt buộc phải có \"the\" đứng trước."
+        }
+      }
+    },
+    {
+      "id": "ex_19",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Following a two-hour deliberation, the zoning committee reached <u>_______</u> decision to approve the commercial warehouse permit.",
+      "options": [
+        "a unanimous",
+        "an unanimous",
+        "unanimous",
+        "the unanimity"
+      ],
+      "correctAnswer": "a unanimous",
+      "explanation": {
+        "translation": "Sau hai giờ thảo luận, ủy ban quy hoạch đã đi đến một quyết định nhất trí thông qua giấy phép nhà kho thương mại.",
+        "keySignal": "Danh từ đếm được số ít <b>decision</b> đứng ngay sau chỗ trống trong cụm động từ <b>reached ... decision</b>.",
+        "rule": "Trước danh từ đếm được số ít phải có mạo từ, và các từ bắt đầu bằng chữ <b>u</b> phát âm là /juː/ (<i>unanimous, universal, union</i>) luôn đi với <b>a</b>.",
+        "whyCorrect": "\"decision\" cần mạo từ bất định vì là quyết định được công bố lần đầu, đồng thời tính từ \"unanimous\" phát âm bắt đầu bằng âm /j/, nên chọn <b>a unanimous</b>.",
+        "distractorBreakdown": {
+          "an unanimous": "Bẫy âm đọc: Dù \"unanimous\" mở đầu bằng chữ \"u\", phiên âm của từ này là /juːˈnænɪməs/ (âm phụ âm /j/), nên không dùng \"an\".",
+          "unanimous": "Sai quy tắc danh từ đếm được số ít: Danh từ \"decision\" (quyết định) là danh từ đếm được số ít, không được phép thiếu mạo từ dù có tính từ đứng trước.",
+          "the unanimity": "Sai kết hợp từ và ngữ pháp: \"unanimity\" là danh từ, không thể ghép đứng trước để bổ nghĩa cho danh từ \"decision\" (\"the unanimity decision\" sai cấu trúc)."
+        }
+      }
+    },
+    {
+      "id": "ex_20",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Applicants for the Tokyo client-liaison post should be able to conduct contract negotiations fluently in <u>_______</u>.",
+      "options": [
+        "Japanese",
+        "the Japanese",
+        "a Japanese",
+        "Japaneses"
+      ],
+      "correctAnswer": "Japanese",
+      "explanation": {
+        "translation": "Ứng viên cho vị trí điều phối khách hàng tại Tokyo cần có khả năng tiến hành đàm phán hợp đồng trôi chảy bằng tiếng Nhật.",
+        "keySignal": "Cụm <b>conduct contract negotiations fluently in</b> đòi hỏi tên một ngôn ngữ đứng sau giới từ <b>in</b>.",
+        "rule": "Tên các <b>ngôn ngữ</b> đứng một mình (<i>English, Japanese, Vietnamese</i>) luôn dùng <b>Zero Article</b>. Nếu thêm <b>the</b> phía trước (<i>the Japanese</i>) mà không có từ <i>language</i>, cụm từ đổi nghĩa thành chỉ người dân quốc gia đó.",
+        "whyCorrect": "Vị trí sau \"fluently in\" cần tên một ngôn ngữ giao tiếp, bắt buộc áp dụng Zero Article là <b>Japanese</b>.",
+        "distractorBreakdown": {
+          "the Japanese": "Sai nghĩa: \"the Japanese\" dùng để chỉ người dân Nhật Bản nói chung, không dùng sau \"in\" để chỉ ngôn ngữ giao tiếp (trừ khi có chữ \"language\" đi kèm: \"the Japanese language\").",
+          "a Japanese": "Sai nghĩa và ngữ pháp: \"a Japanese\" mang nghĩa \"một người Nhật\", không thể dùng để chỉ ngôn ngữ đàm phán.",
+          "Japaneses": "Sai hình thái từ: Từ \"Japanese\" không thêm đuôi \"-s\" dù chỉ ngôn ngữ hay người Nhật."
         }
       }
     }

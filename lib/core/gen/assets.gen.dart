@@ -163,39 +163,6 @@ class $AssetsDataGrammarGen {
   /// File path: assets/data/grammar/unit_25.json
   String get unit25 => 'assets/data/grammar/unit_25.json';
 
-  /// File path: assets/data/grammar/unit_26.json
-  String get unit26 => 'assets/data/grammar/unit_26.json';
-
-  /// File path: assets/data/grammar/unit_27.json
-  String get unit27 => 'assets/data/grammar/unit_27.json';
-
-  /// File path: assets/data/grammar/unit_28.json
-  String get unit28 => 'assets/data/grammar/unit_28.json';
-
-  /// File path: assets/data/grammar/unit_29.json
-  String get unit29 => 'assets/data/grammar/unit_29.json';
-
-  /// File path: assets/data/grammar/unit_30.json
-  String get unit30 => 'assets/data/grammar/unit_30.json';
-
-  /// File path: assets/data/grammar/unit_31.json
-  String get unit31 => 'assets/data/grammar/unit_31.json';
-
-  /// File path: assets/data/grammar/unit_32.json
-  String get unit32 => 'assets/data/grammar/unit_32.json';
-
-  /// File path: assets/data/grammar/unit_33.json
-  String get unit33 => 'assets/data/grammar/unit_33.json';
-
-  /// File path: assets/data/grammar/unit_34.json
-  String get unit34 => 'assets/data/grammar/unit_34.json';
-
-  /// File path: assets/data/grammar/unit_35.json
-  String get unit35 => 'assets/data/grammar/unit_35.json';
-
-  /// File path: assets/data/grammar/unit_36.json
-  String get unit36 => 'assets/data/grammar/unit_36.json';
-
   /// List of all assets
   List<String> get values => [
     unit01,
@@ -223,17 +190,6 @@ class $AssetsDataGrammarGen {
     unit23,
     unit24,
     unit25,
-    unit26,
-    unit27,
-    unit28,
-    unit29,
-    unit30,
-    unit31,
-    unit32,
-    unit33,
-    unit34,
-    unit35,
-    unit36,
   ];
 }
 

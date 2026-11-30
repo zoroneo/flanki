@@ -22,8 +22,23 @@ class ExamMediaImage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final cached = ExamMediaHelper.resolveCachedFile(imageUrl);
-    final Widget img = cached != null
+    final isAsset = ExamMediaHelper.isBundledAsset(imageUrl);
+    final cached = isAsset ? null : ExamMediaHelper.resolveCachedFile(imageUrl);
+    final Widget img = isAsset
+        ? m.Image.asset(
+            imageUrl.trim(),
+            fit: BoxFit.contain,
+            errorBuilder: (_, _, _) => Padding(
+              padding: const EdgeInsets.all(AppSpacing.md),
+              child: Text(
+                'Image unavailable',
+                style: theme.typography.xSmall.copyWith(
+                  color: theme.colorScheme.mutedForeground,
+                ),
+              ),
+            ),
+          )
+        : cached != null
         ? m.Image.file(cached, fit: BoxFit.contain)
         : m.Image.network(
             ExamMediaHelper.resolvePublicUrl(imageUrl),
@@ -46,7 +61,7 @@ class ExamMediaImage extends StatelessWidget {
           );
 
     return GestureDetector(
-      onTap: () => _showZoomDialog(context, cached != null),
+      onTap: () => _showZoomDialog(context, isAsset, cached != null),
       child: Container(
         constraints: BoxConstraints(maxHeight: maxHeight),
         width: double.infinity,
@@ -82,8 +97,8 @@ class ExamMediaImage extends StatelessWidget {
     );
   }
 
-  void _showZoomDialog(BuildContext context, bool useFile) {
-    final cached = ExamMediaHelper.resolveCachedFile(imageUrl);
+  void _showZoomDialog(BuildContext context, bool isAsset, bool useFile) {
+    final cached = isAsset ? null : ExamMediaHelper.resolveCachedFile(imageUrl);
     m.showDialog<void>(
       context: context,
       builder: (ctx) => m.Dialog(
@@ -91,7 +106,9 @@ class ExamMediaImage extends StatelessWidget {
         child: m.InteractiveViewer(
           minScale: 0.8,
           maxScale: 4.0,
-          child: useFile && cached != null
+          child: isAsset
+              ? m.Image.asset(imageUrl.trim(), fit: BoxFit.contain)
+              : useFile && cached != null
               ? m.Image.file(cached, fit: BoxFit.contain)
               : m.Image.network(
                   ExamMediaHelper.resolvePublicUrl(imageUrl),

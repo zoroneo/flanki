@@ -68,10 +68,15 @@ class ExamAudioPlayerBar extends HookWidget {
         return;
       }
       if (!isLoaded.value) {
-        final cached = ExamMediaHelper.resolveCachedFile(audioUrl);
-        final Source src = cached != null
-            ? DeviceFileSource(cached.path)
-            : UrlSource(ExamMediaHelper.resolvePublicUrl(audioUrl));
+        final Source src;
+        if (ExamMediaHelper.isBundledAsset(audioUrl)) {
+          src = AssetSource(ExamMediaHelper.toAssetSourcePath(audioUrl));
+        } else {
+          final cached = ExamMediaHelper.resolveCachedFile(audioUrl);
+          src = cached != null
+              ? DeviceFileSource(cached.path)
+              : UrlSource(ExamMediaHelper.resolvePublicUrl(audioUrl));
+        }
         await player.play(src);
         await player.setPlaybackRate(_speeds[speedIndex.value]);
         isLoaded.value = true;

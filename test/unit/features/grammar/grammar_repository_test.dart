@@ -109,10 +109,7 @@ void main() {
         ),
       );
 
-      final summary = repo.getUnitSummary(
-        'unit-01',
-        totalExercises: GrammarConstants.exercisesPerUnit,
-      );
+      final summary = repo.getUnitSummary('unit-01', totalExercises: 15);
 
       expect(summary.completedCount, equals(3));
       expect(summary.ghostCount, equals(1));
@@ -145,5 +142,45 @@ void main() {
       final summary = repo.getUnitSummary('unit-01');
       expect(summary.completedCount, equals(0));
     });
+
+    test(
+      'pruneStaleUnits soft-deletes orphan unitIds while keeping valid ones',
+      () async {
+        final now = DateTime.now().toUtc();
+        await repo.saveProgress(
+          GrammarProgressModel(
+            unitId: 'unit-01-present-simple-vs-continuous',
+            exerciseId: 'ex_01',
+            isCompleted: true,
+            updatedAt: now,
+          ),
+        );
+        await repo.saveProgress(
+          GrammarProgressModel(
+            unitId: 'unit-01-tenses',
+            exerciseId: 'ex_01',
+            isCompleted: true,
+            updatedAt: now,
+          ),
+        );
+
+        final removedCount = await repo.pruneStaleUnits({'unit-01-tenses'});
+        expect(removedCount, equals(1));
+        expect(
+          repo.getProgress('unit-01-present-simple-vs-continuous', 'ex_01'),
+          isNull,
+        );
+        expect(repo.getProgress('unit-01-tenses', 'ex_01'), isNotNull);
+
+        // Re-init fresh repository from the same DB to confirm persistence
+        final repo2 = GrammarRepository(db);
+        await repo2.init();
+        expect(
+          repo2.getProgress('unit-01-present-simple-vs-continuous', 'ex_01'),
+          isNull,
+        );
+        expect(repo2.getProgress('unit-01-tenses', 'ex_01'), isNotNull);
+      },
+    );
   });
 }

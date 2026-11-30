@@ -40,17 +40,19 @@ class GrammarTheoryMobileTabs extends HookWidget {
     }
 
     return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         _buildHeaderBanner(theme, l10n),
-        AppGaps.v6,
+        AppGaps.v10,
         _buildTabBar(
+          context,
           theme,
           l10n,
           availableTabs,
           activeIndex.value,
           onTabSelected,
         ),
-        AppGaps.v6,
+        AppGaps.v8,
         Expanded(
           child: PageView.builder(
             controller: pageController,
@@ -77,73 +79,43 @@ class GrammarTheoryMobileTabs extends HookWidget {
 
   Widget _buildHeaderBanner(ThemeData theme, AppLocalizations l10n) {
     final levelLabel = unit.level.getLocalizedName(l10n);
-    final levelColor = unit.level.color;
+    final countLabel = l10n.grammarQuestionsCountPill(unit.totalExercises);
+    final strippedTitle = unit.title
+        .replaceFirst(
+          RegExp(r'^Unit\s+\d+\s*[:.-]\s*', caseSensitive: false),
+          '',
+        )
+        .trim();
+    final displayTitle = strippedTitle.isNotEmpty ? strippedTitle : unit.title;
 
-    return Container(
-      margin: const EdgeInsets.fromLTRB(
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(
         AppSpacing.md,
         AppSpacing.sm,
         AppSpacing.md,
-        0,
-      ),
-      padding: AppEdgeInsets.all12,
-      decoration: BoxDecoration(
-        color: theme.colorScheme.card,
-        borderRadius: AppRadius.borderMd,
-        border: Border.all(
-          color: theme.colorScheme.border.withValues(alpha: 0.7),
-        ),
+        AppSpacing.xxs,
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,
         children: [
-          Row(
-            children: [
-              Container(
-                padding: AppEdgeInsets.h8v2,
-                decoration: BoxDecoration(
-                  color: levelColor.withValues(alpha: 0.12),
-                  borderRadius: AppRadius.borderSm,
-                  border: Border.all(color: levelColor.withValues(alpha: 0.3)),
-                ),
-                child: Text(
-                  levelLabel,
-                  style: TextStyle(
-                    fontSize: AppTypography.caption,
-                    fontWeight: FontWeight.bold,
-                    color: levelColor,
-                  ),
-                ),
-              ),
-              AppGaps.h8,
-              Container(
-                padding: AppEdgeInsets.h8v2,
-                decoration: BoxDecoration(
-                  color: theme.colorScheme.muted.withValues(alpha: 0.5),
-                  borderRadius: AppRadius.borderSm,
-                  border: Border.all(
-                    color: theme.colorScheme.border.withValues(alpha: 0.5),
-                  ),
-                ),
-                child: Text(
-                  unit.category.code.toUpperCase(),
-                  style: TextStyle(
-                    fontSize: AppTypography.caption,
-                    fontWeight: FontWeight.w600,
-                    color: theme.colorScheme.mutedForeground,
-                  ),
-                ),
-              ),
-            ],
-          ),
-          AppGaps.v8,
           Text(
-            unit.title,
+            unit.totalExercises > 0 ? '$levelLabel · $countLabel' : levelLabel,
             style: TextStyle(
-              fontSize: AppTypography.navPlus,
+              fontSize: AppTypography.nav,
+              fontWeight: FontWeight.w500,
+              color: theme.colorScheme.mutedForeground,
+              fontFeatures: const [FontFeature.tabularFigures()],
+            ),
+          ),
+          AppGaps.v4,
+          Text(
+            displayTitle,
+            style: TextStyle(
+              fontSize: AppTypography.xLarge,
               fontWeight: FontWeight.w700,
-              height: 1.3,
+              height: 1.25,
+              letterSpacing: -0.4,
               color: theme.colorScheme.foreground,
             ),
           ),
@@ -153,41 +125,31 @@ class GrammarTheoryMobileTabs extends HookWidget {
   }
 
   Widget _buildTabBar(
+    BuildContext context,
     ThemeData theme,
     AppLocalizations l10n,
     List<GrammarTheoryTabType> availableTabs,
     int activeIndex,
     ValueChanged<int> onSelect,
   ) {
+    final colors = context.colors;
     return Container(
       margin: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
-      padding: const EdgeInsets.all(AppSpacing.s3),
+      padding: AppEdgeInsets.all4,
       decoration: BoxDecoration(
-        color: theme.colorScheme.muted.withValues(alpha: 0.35),
-        borderRadius: AppRadius.borderMd,
+        color: colors.surfaceSubtle,
+        borderRadius: AppRadius.borderLg,
       ),
       child: Row(
         children: availableTabs.asMap().entries.map((entry) {
           final index = entry.key;
           final tabType = entry.value;
           final isSelected = activeIndex == index;
-          final (IconData icon, String label) = switch (tabType) {
-            GrammarTheoryTabType.concept => (
-              LucideIcons.lightbulb,
-              l10n.grammarTabConcept,
-            ),
-            GrammarTheoryTabType.formulas => (
-              LucideIcons.sigma,
-              l10n.grammarTabFormulas,
-            ),
-            GrammarTheoryTabType.traps => (
-              LucideIcons.triangleAlert,
-              l10n.grammarTabTraps,
-            ),
-            GrammarTheoryTabType.guides => (
-              LucideIcons.bookOpen,
-              l10n.grammarTabGuides,
-            ),
+          final label = switch (tabType) {
+            GrammarTheoryTabType.concept => l10n.grammarTabConcept,
+            GrammarTheoryTabType.formulas => l10n.grammarTabFormulas,
+            GrammarTheoryTabType.traps => l10n.grammarTabTraps,
+            GrammarTheoryTabType.guides => l10n.grammarTabGuides,
           };
 
           return Expanded(
@@ -196,52 +158,36 @@ class GrammarTheoryMobileTabs extends HookWidget {
               behavior: HitTestBehavior.opaque,
               child: AnimatedContainer(
                 duration: AppDurations.short,
-                padding: const EdgeInsets.symmetric(vertical: AppSpacing.s7),
+                padding: const EdgeInsets.symmetric(vertical: AppSpacing.s10),
                 decoration: BoxDecoration(
                   color: isSelected
                       ? theme.colorScheme.card
                       : AppColors.transparent,
-                  borderRadius: AppRadius.borderSm,
+                  borderRadius: AppRadius.borderMd,
                   boxShadow: isSelected
                       ? [
                           BoxShadow(
                             color: theme.colorScheme.foreground.withValues(
-                              alpha: 0.06,
+                              alpha: 0.05,
                             ),
-                            blurRadius: 3,
+                            blurRadius: 2,
                             offset: const Offset(0, 1),
                           ),
                         ]
                       : null,
                 ),
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    Icon(
-                      icon,
-                      size: AppIconSize.xs,
-                      color: isSelected
-                          ? theme.colorScheme.primary
-                          : theme.colorScheme.mutedForeground,
-                    ),
-                    AppGaps.h4,
-                    Flexible(
-                      child: Text(
-                        label,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: TextStyle(
-                          fontSize: AppTypography.xSmall,
-                          fontWeight: isSelected
-                              ? FontWeight.w600
-                              : FontWeight.w500,
-                          color: isSelected
-                              ? theme.colorScheme.foreground
-                              : theme.colorScheme.mutedForeground,
-                        ),
-                      ),
-                    ),
-                  ],
+                child: Text(
+                  label,
+                  textAlign: TextAlign.center,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    fontSize: AppTypography.navPlus,
+                    fontWeight: isSelected ? FontWeight.w600 : FontWeight.w500,
+                    color: isSelected
+                        ? theme.colorScheme.foreground
+                        : theme.colorScheme.mutedForeground,
+                  ),
                 ),
               ),
             ),

@@ -2,14 +2,16 @@ import 'dart:io';
 
 import 'package:cupertino_ui/cupertino_ui.dart'
     show GlobalCupertinoLocalizations;
+import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart'
     show GlobalWidgetsLocalizations;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
-import 'package:shadcn_flutter/shadcn_flutter.dart';
+import 'package:shadcn_flutter/shadcn_flutter.dart' hide ShadcnLocalizationsVi;
 
 import 'package:flanki/core/localization/shadcn_localizations_vi.dart';
+import 'package:flanki/features/grammar/data/grammar_service.dart';
 import 'package:flanki/features/grammar/models/grammar_models.dart';
 import 'package:flanki/features/grammar/providers/grammar_session_notifier.dart';
 import 'package:flanki/core/database/database_service.dart';
@@ -248,4 +250,162 @@ void main() {
       expect(repo.getAllGhosts().length, equals(0));
     },
   );
+
+  testWidgets(
+    'GrammarPracticeMode.due cross-unit flow updates original unitIds cleanly',
+    (tester) async {
+      tester.view.physicalSize = const Size(1024, 768);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(() {
+        tester.view.resetPhysicalSize();
+        tester.view.resetDevicePixelRatio();
+      });
+
+      const unitA = GrammarUnit(
+        unitId: 'u_due_a',
+        title: 'Unit Due A',
+        category: GrammarCategory.tenses,
+        level: GrammarLevel.foundation,
+        coreConcept: 'Core A',
+        formulas: {},
+        commonTraps: [],
+        exercises: [
+          GrammarExercise(
+            id: 'ex_a1',
+            type: GrammarExerciseType.choice,
+            difficulty: GrammarDifficulty.recognition,
+            prompt: 'Due A: She ___ daily.',
+            options: ['works', 'work'],
+            correctAnswer: 'works',
+            explanation: GrammarExplanation(
+              translation: 'Cô ấy làm việc hằng ngày.',
+              keySignal: 'daily',
+              rule: 'Present Simple',
+              whyCorrect: 'works đi với She',
+            ),
+          ),
+        ],
+      );
+      const unitB = GrammarUnit(
+        unitId: 'u_due_b',
+        title: 'Unit Due B',
+        category: GrammarCategory.voice,
+        level: GrammarLevel.foundation,
+        coreConcept: 'Core B',
+        formulas: {},
+        commonTraps: [],
+        exercises: [
+          GrammarExercise(
+            id: 'ex_b1',
+            type: GrammarExerciseType.choice,
+            difficulty: GrammarDifficulty.recognition,
+            prompt: 'Due B: The report was ___ yesterday.',
+            options: ['signed', 'sign'],
+            correctAnswer: 'signed',
+            explanation: GrammarExplanation(
+              translation: 'Báo cáo đã được ký hôm qua.',
+              keySignal: 'was ___',
+              rule: 'Passive Voice',
+              whyCorrect: 'signed là V3/ed',
+            ),
+          ),
+        ],
+      );
+
+      final container = ProviderContainer(
+        overrides: [
+          grammarServiceProvider.overrideWithValue(
+            _FakeGrammarService([unitA, unitB]),
+          ),
+        ],
+      );
+      addTearDown(container.dispose);
+
+      final repo = container.read(grammarRepositoryProvider);
+      final pastDue = DateTime.now().toUtc().subtract(const Duration(hours: 3));
+      await tester.runAsync(() async {
+        await repo.init();
+        await repo.saveProgress(
+          GrammarProgressModel(
+            unitId: 'u_due_a',
+            exerciseId: 'ex_a1',
+            due: pastDue,
+            isCompleted: true,
+            updatedAt: pastDue,
+          ),
+        );
+        await repo.saveProgress(
+          GrammarProgressModel(
+            unitId: 'u_due_b',
+            exerciseId: 'ex_b1',
+            due: pastDue,
+            isCompleted: true,
+            updatedAt: pastDue,
+          ),
+        );
+      });
+
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: container,
+          child: const ShadcnApp(
+            locale: Locale('vi'),
+            supportedLocales: AppLocalizations.supportedLocales,
+            localizationsDelegates: [
+              AppLocalizations.delegate,
+              ShadcnLocalizationsViDelegate(),
+              GlobalMaterialLocalizations.delegate,
+              GlobalWidgetsLocalizations.delegate,
+              GlobalCupertinoLocalizations.delegate,
+            ],
+            home: GrammarPracticeScreen(
+              unitId: GrammarConstants.globalReviewUnitId,
+              mode: GrammarPracticeMode.due,
+            ),
+          ),
+        ),
+      );
+      await tester.pump();
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 100));
+
+      expect(find.text('Câu 1 / 2'), findsOneWidget);
+      await tester.tap(find.text('works'));
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Câu Tiếp Theo'));
+      await tester.pumpAndSettle();
+
+      expect(find.text('Câu 2 / 2'), findsOneWidget);
+      await tester.tap(find.text('signed'));
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Xem Tổng Kết Bài Học'));
+      await tester.pumpAndSettle();
+
+      expect(find.text('Tổng Kết Phiên Luyện Tập'), findsOneWidget);
+      expect(repo.getProgress('u_due_a', 'ex_a1')?.lastUserAnswer, 'works');
+      expect(repo.getProgress('u_due_b', 'ex_b1')?.lastUserAnswer, 'signed');
+      expect(
+        repo.getProgress(GrammarConstants.globalReviewUnitId, 'ex_a1'),
+        isNull,
+      );
+      expect(repo.getAllDue(), isEmpty);
+    },
+  );
+}
+
+class _FakeGrammarService extends GrammarService {
+  final List<GrammarUnit> _units;
+  _FakeGrammarService(this._units);
+
+  @override
+  Future<List<GrammarUnit>> loadAllUnits({AssetBundle? bundle}) async => _units;
 }

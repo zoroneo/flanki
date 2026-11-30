@@ -1,6 +1,7 @@
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../exam/ui/widgets/exam_audio_player_bar.dart';
 import '../../models/grammar_models.dart';
 import '../../providers/grammar_session_notifier.dart';
 import 'choice_question_widget.dart';
@@ -33,21 +34,47 @@ class GrammarPracticeQuestionContent extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final colors = context.colors;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        // Question counter
-        Text(
-          l10n.grammarQuestionCounter(currentIndex + 1, totalQuestions),
-          style: theme.typography.small.copyWith(
-            fontWeight: FontWeight.bold,
-            color: theme.colorScheme.mutedForeground,
-          ),
+        // Question counter & type badge
+        Row(
+          children: [
+            Expanded(
+              child: Text(
+                l10n.grammarQuestionCounter(currentIndex + 1, totalQuestions),
+                style: TextStyle(
+                  fontSize: AppTypography.nav,
+                  fontWeight: FontWeight.w600,
+                  color: theme.colorScheme.mutedForeground,
+                ),
+              ),
+            ),
+            Container(
+              padding: AppEdgeInsets.countBadge,
+              decoration: BoxDecoration(
+                color: colors.surfaceSubtle,
+                borderRadius: AppRadius.borderSm,
+              ),
+              child: Text(
+                currentExercise.type.getLocalizedLabel(l10n),
+                style: context.textStyles.subBold,
+              ),
+            ),
+          ],
         ),
-        AppGaps.v8,
+        AppGaps.v10,
+
+        if (currentExercise.audioUrl != null &&
+            currentExercise.audioUrl!.trim().isNotEmpty) ...[
+          ExamAudioPlayerBar(audioUrl: currentExercise.audioUrl!),
+          AppGaps.v12,
+        ],
 
         // Dynamic Question Formats
-        if (currentExercise.type == GrammarExerciseType.choice)
+        if (currentExercise.type == GrammarExerciseType.choice ||
+            currentExercise.type == GrammarExerciseType.listening)
           ChoiceQuestionWidget(
             exercise: currentExercise,
             selectedAnswer: selectedAnswer,

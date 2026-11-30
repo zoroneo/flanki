@@ -13,6 +13,7 @@ import '../data/grammar_repository.dart';
 import '../data/grammar_service.dart';
 import '../models/grammar_models.dart';
 import 'widgets/grammar_catalog_stats.dart';
+import 'widgets/grammar_cheatsheet_modal.dart';
 import 'widgets/grammar_level_filters.dart';
 import 'widgets/grammar_unit_card.dart';
 
@@ -26,6 +27,8 @@ class GrammarCatalogScreen extends HookConsumerWidget {
     final l10n = context.l10n;
     final grammarAsync = ref.watch(grammarUnitsProvider);
     final repo = ref.watch(grammarRepositoryProvider);
+    ref.watch(grammarProgressChangesProvider);
+    final bookmarkedIds = ref.watch(grammarBookmarksProvider);
 
     final selectedLevel = useState<GrammarLevel?>(null);
     final searchQuery = useState<String>('');
@@ -67,24 +70,32 @@ class GrammarCatalogScreen extends HookConsumerWidget {
       }).toList();
     }, [allUnits, selectedLevel.value, searchQuery.value, l10n]);
 
+    final validUnitIds = useMemoized(
+      () => allUnits.map((u) => u.unitId).toSet(),
+      [allUnits],
+    );
     useEffect(() {
-      repo.init();
+      Future<void>.microtask(() async {
+        await repo.init();
+        if (validUnitIds.isNotEmpty) {
+          await repo.pruneStaleUnits(validUnitIds);
+        }
+      });
       return null;
-    }, const []);
-
-    final totalGhosts = repo.totalGhostCount;
-    final totalDues = repo.totalDueCount;
-    final totalCompleted = repo.totalCompletedCount;
+    }, [validUnitIds]);
+    final totalGhosts = repo.countGhosts(validUnitIds: validUnitIds);
+    final totalDues = repo.countDue(validUnitIds: validUnitIds);
+    final totalCompleted = repo.countCompleted(validUnitIds: validUnitIds);
     final catalogUnitCount = allUnits.isNotEmpty
         ? allUnits.length
-        : GrammarConstants.totalUnits;
+        : GrammarConstants.defaultUnitCountFallback;
     final computedExercises = allUnits.fold<int>(
       0,
       (sum, unit) => sum + unit.totalExercises,
     );
     final totalExercises = computedExercises > 0
         ? computedExercises
-        : GrammarConstants.totalExercises;
+        : GrammarConstants.defaultTotalExercisesFallback;
     final textScale = MediaQuery.textScalerOf(context).scale(1.0);
 
     return ResponsiveBuilder(
@@ -121,6 +132,7 @@ class GrammarCatalogScreen extends HookConsumerWidget {
               l10n,
               theme,
               colors,
+              allUnits: allUnits,
               unitCount: catalogUnitCount,
               questionCount: totalExercises,
               isMobile: isMobile,
@@ -195,6 +207,7 @@ class GrammarCatalogScreen extends HookConsumerWidget {
                         _buildUnitsGrid(
                           filteredUnits: filteredUnits,
                           repo: repo,
+                          bookmarkedIds: bookmarkedIds,
                           horizontalPadding: horizontalPadding,
                           crossAxisCount: crossAxisCount,
                           spacing: spacing,
@@ -217,6 +230,7 @@ class GrammarCatalogScreen extends HookConsumerWidget {
     AppLocalizations l10n,
     ThemeData theme,
     AppColorsExtension colors, {
+    required List<GrammarUnit> allUnits,
     required int unitCount,
     required int questionCount,
     required bool isMobile,
@@ -262,12 +276,33 @@ class GrammarCatalogScreen extends HookConsumerWidget {
           ],
         ),
         trailing: [
-          FlankiStatusPill(
-            label: l10n.grammarQuestionsCountPill(questionCount),
-            tone: FlankiPillTone.neutral,
-            foregroundColor: theme.colorScheme.mutedForeground,
-            padding: AppEdgeInsets.h8v4,
-          ),
+          if (allUnits.isNotEmpty)
+            isMobile
+                ? IconButton.outline(
+                    icon: const Icon(
+                      LucideIcons.bookMarked,
+                      size: AppIconSize.sm,
+                    ),
+                    onPressed: () =>
+                        GrammarCheatsheetModal.show(context, units: allUnits),
+                  )
+                : OutlineButton(
+                    size: ButtonSize.small,
+                    leading: const Icon(
+                      LucideIcons.bookMarked,
+                      size: AppIconSize.xs,
+                    ),
+                    onPressed: () =>
+                        GrammarCheatsheetModal.show(context, units: allUnits),
+                    child: Text(l10n.grammarCheatsheetButton),
+                  ),
+          if (!isMobile)
+            FlankiStatusPill(
+              label: l10n.grammarQuestionsCountPill(questionCount),
+              tone: FlankiPillTone.neutral,
+              foregroundColor: theme.colorScheme.mutedForeground,
+              padding: AppEdgeInsets.h8v4,
+            ),
         ],
       ),
     );
@@ -313,6 +348,7 @@ class GrammarCatalogScreen extends HookConsumerWidget {
   Widget _buildUnitsGrid({
     required List<GrammarUnit> filteredUnits,
     required GrammarRepository repo,
+    required Set<String> bookmarkedIds,
     required double horizontalPadding,
     required int crossAxisCount,
     required double spacing,
@@ -332,11 +368,17 @@ class GrammarCatalogScreen extends HookConsumerWidget {
           separatorBuilder: (_, _) => AppGaps.v12,
           itemBuilder: (context, index) {
             final unit = filteredUnits[index];
-            final summary = repo.getUnitSummary(unit.unitId);
+            final summary = repo.getUnitSummary(
+              unit.unitId,
+              totalExercises: unit.totalExercises > 0
+                  ? unit.totalExercises
+                  : GrammarConstants.defaultExercisesPerUnitFallback,
+            );
             return GrammarUnitCard(
               unit: unit,
               summary: summary,
               isMobile: true,
+              isBookmarked: bookmarkedIds.contains(unit.unitId),
             );
           },
         ),
@@ -359,8 +401,18 @@ class GrammarCatalogScreen extends HookConsumerWidget {
         ),
         delegate: SliverChildBuilderDelegate((context, index) {
           final unit = filteredUnits[index];
-          final summary = repo.getUnitSummary(unit.unitId);
-          return GrammarUnitCard(unit: unit, summary: summary, isMobile: false);
+          final summary = repo.getUnitSummary(
+            unit.unitId,
+            totalExercises: unit.totalExercises > 0
+                ? unit.totalExercises
+                : GrammarConstants.defaultExercisesPerUnitFallback,
+          );
+          return GrammarUnitCard(
+            unit: unit,
+            summary: summary,
+            isMobile: false,
+            isBookmarked: bookmarkedIds.contains(unit.unitId),
+          );
         }, childCount: filteredUnits.length),
       ),
     );

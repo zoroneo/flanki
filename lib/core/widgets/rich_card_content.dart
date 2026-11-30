@@ -201,7 +201,44 @@ class RichCardContent extends HookWidget {
                 };
               }
               if (element.localName == 'table') {
-                return {'margin': '8px auto', 'border-collapse': 'collapse'};
+                return {
+                  'width': '100%',
+                  'margin': '8px 0 12px 0',
+                  'border-collapse': 'collapse',
+                };
+              }
+              if (element.localName == 'thead') {
+                final isDarkTheme = theme.brightness == Brightness.dark;
+                return {
+                  'background-color': isDarkTheme
+                      ? 'rgba(255, 255, 255, 0.04)'
+                      : 'rgba(0, 0, 0, 0.03)',
+                };
+              }
+              if (element.localName == 'th') {
+                final isDarkTheme = theme.brightness == Brightness.dark;
+                return {
+                  'padding': '8px 5px',
+                  'font-size': '11.5px',
+                  'font-weight': '600',
+                  'text-align': 'left',
+                  'vertical-align': 'bottom',
+                  'color': isDarkTheme ? '#a1a1aa' : '#52525b',
+                  'border-bottom': isDarkTheme
+                      ? '1px solid #27272a'
+                      : '1px solid #e4e4e7',
+                };
+              }
+              if (element.localName == 'td') {
+                final isDarkTheme = theme.brightness == Brightness.dark;
+                return {
+                  'padding': '9px 5px',
+                  'font-size': '13px',
+                  'vertical-align': 'top',
+                  'border-bottom': isDarkTheme
+                      ? '1px solid rgba(255, 255, 255, 0.07)'
+                      : '1px solid rgba(0, 0, 0, 0.06)',
+                };
               }
               if (element.localName == 'mark') {
                 final isDarkTheme = theme.brightness == Brightness.dark;
@@ -226,7 +263,7 @@ class RichCardContent extends HookWidget {
                   'padding': '2px 6px',
                   'border-radius': '4px',
                   'font-family': 'monospace',
-                  'font-size': '0.9em',
+                  'font-size': '0.93em',
                 };
               }
               if (element.localName == 'u') {

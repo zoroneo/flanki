@@ -27,6 +27,7 @@ lcov.info
 *$py.class
 __pycache__/
 tool/__pycache__/
+tool/data_backup/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/

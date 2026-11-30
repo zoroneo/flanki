@@ -1,380 +1,563 @@
 {
-  "unitId": "unit-08-modal-verbs",
-  "title": "Unit 08: Modal Verbs (Động từ khuyết thiếu: Khả năng, Nghĩa vụ, Cấm đoán, và Suy đoán quá khứ với Modal Perfect)",
-  "category": "modals",
-  "level": 2,
-  "coreConcept": "Tư duy cốt lõi của người bản xứ khi sử dụng <b>Động từ khuyết thiếu</b> không nhằm miêu tả một hành động khách quan độc lập, mà phản ánh trực tiếp THÁI ĐỘ, GÓC NHÌN VÀ SỰ ĐÁNH GIÁ CHỦ QUAN CỦA NGƯỜI NÓI (Speaker's Stance & Subjective Assessment) đối với hành động đó qua 3 bình diện thực chiến:<br/><br/>1. <b>Mức độ chắc chắn và khả năng xảy ra</b> (<b>Degrees of Certainty & Probability</b>):<br/>- Không có một sự thật tuyệt đối trong giao tiếp; người bản xứ dùng modal verbs như một 'thước đo độ tin cậy' của nhận định:<br/>&nbsp;&nbsp;• Must (95-99% chắc chắn): Khẳng định gần như tuyệt đối dựa trên suy luận logic và bằng chứng nhãn tiền ('His car is still in the parking lot; he must be working late tonight').<br/>&nbsp;&nbsp;• Should / Ought to (75-80% kỳ vọng hợp lý): Nhận định điều gì đó 'có thể sẽ xảy ra' theo đúng kế hoạch, lịch trình hoặc kỳ vọng thông thường ('The express courier should arrive before 3:00 PM').<br/>&nbsp;&nbsp;• Can / Could / May / Might (30-50% khả năng): Đưa ra phỏng đoán trung lập, thiếu dữ kiện chắc chắn hoặc chỉ một khả năng lý thuyết ('The client might approve the contract revisions, but nothing has been confirmed').<br/>&nbsp;&nbsp;• Can't / Couldn't (99% chắc chắn không thể): Khẳng định phủ định chắc chắn, điều đó là bất khả thi dựa trên các sự thật đối lập ('She can't be at home; I just spoke with her in the conference room five minutes ago').<br/><br/>2. Nghĩa vụ và Bắt buộc (Obligation & Necessity): Phân biệt chiều sâu giữa 'Must' và 'Have to':<br/>- 'Must' (Nghĩa vụ nội tại &mdash; Internal Obligation): Xuất phát từ phán đoán chủ quan, cảm xúc cá nhân hoặc quyền hạn áp đặt trực tiếp của người nói ('I must finish this report tonight because I want to enjoy my weekend' hoặc mệnh lệnh của sếp: 'You must adhere to data security protocols').<br/>- 'Have to' (Nghĩa vụ ngoại cảnh &mdash; External Obligation): Xuất phát từ hoàn cảnh bên ngoài, nội quy cơ quan, thủ tục hành chính hoặc luật pháp quốc gia mà người nói không thể tự ý thay đổi ('All international passengers have to clear customs before exiting the terminal').<br/><br/>3. <b>Cấm đoán</b> (<b>Prohibition) đối lập hoàn toàn với Không cần thiết (Lack of Obligation</b>):<br/>- 'Mustn't' (Tuyệt đối cấm): Chỉ một hành vi bị nghiêm cấm theo luật lệ hoặc có thể dẫn đến hậu quả nghiêm trọng; người nghe <b>KHÔNG</b> ĐƯỢC PHÉP làm ('Technicians mustn't touch live electrical wiring without protective equipment').<br/>- 'Don't have to / Needn't' (Không bắt buộc / Tùy ý): Chỉ sự thiếu tính cần thiết; người nghe có toàn quyền tự do làm hoặc không làm ('You don't have to print the agenda because everyone has received the digital copy via email').",
-  "formulas": {
-    "presentFutureModals": "CÔNG THỨC & QUY TẮC SỬ DỤNG MODAL VERBS Ở HIỆN TẠI VÀ TƯƠNG LAI:<br/>1. <b>Cấu trúc ngữ pháp cơ bản (Nguyên tắc bất biến:</b> <code>Modal Verb + Bare Infinitive):</code><br/><b>Thể khẳng định:</b> <code>S + modal verb + V-bare (Ví dụ: The manager can approve purchases up to $5,000).</code><br/><b>Thể phủ định:</b> <code>S + modal verb + NOT + V-bare (Ví dụ: You must not disclose client information).</code><br/><b>Thể nghi vấn:</b> <code>Modal verb + S + V-bare? (Ví dụ: Could you review the quarterly budget draft?).</code><br/><b>Thể bị động:</b> <code>S + modal verb + BE + V3/ed (Ví dụ: Confidential documents must be shredded after use).</code><br/>2. <b>Bảng phân loại 4 nhóm chức năng thực chiến trong đề thi:</b> <br/>- Nhóm 1: Khả năng (Ability & Possibility): Can (khả năng chung ở hiện tại), Could (khả năng chung ở quá khứ), Be able to (khả năng xoay xở thành công trong một tình huống cụ thể).<br/>- Nhóm 2: Nghĩa vụ & Lời khuyên (Obligation & Advice): Must (bắt buộc nội tại), Have to (bắt buộc ngoại cảnh), Should / Ought to (lời khuyên nên làm), Had better (lời khuyên khẩn thiết kèm cảnh báo hậu quả tiêu cực nếu không nghe theo).<br/>- Nhóm 3: Cấm đoán & Không cần thiết: Mustn't (Cấm tiệt) vs. Don't have to / Needn't (Không bắt buộc, làm hay không tùy ý).<br/>- Nhóm 4: Lịch sự & Xin phép (Polite Requests & Permission): May I...? (trang trọng nhất), Could you please...? (lịch sự trong công sở), Would you mind + V-ing...? (bạn có phiền không khi...).",
-    "modalPerfect": "CÔNG THỨC & BẢN CHẤT TƯ DUY MODAL PERFECT (MODAL + HAVE + V3/ed):<br/>1. <b>Nguyên lý hình thành:</b> <br/>- Vì bản thân các Modal Verbs không có hình thái quá khứ hoàn chỉnh, người bản xứ mượn trợ động từ 'HAVE' kết hợp với quá khứ phân từ 'V3/ed' để đẩy hành động về quá khứ và đánh giá tính 'hoàn tất/đã rồi' của sự việc.<br/><b>Cấu trúc chủ động:</b> <code>S + modal verb + HAVE + V3/ed</code><br/><b>Cấu trúc bị động:</b> <code>S + modal verb + HAVE BEEN + V3/ed</code><br/>2. <b>Hệ thống 5 cấu trúc Modal Perfect trọng tâm:</b> <br/>- Must have + V3/ed: Chắc hẳn là đã... (Suy đoán chắc chắn 95% về sự việc quá khứ dựa trên bằng chứng cụ thể).<br/>- Can't / Couldn't have + V3/ed: Chắc hẳn là đã không thể... (Khẳng định sự việc không thể nào xảy ra trong quá khứ do có bằng chứng mâu thuẫn).<br/>- Should have + V3/ed: Đáng lẽ ra nên làm... (nhưng thực tế đã KHÔNG làm - diễn tả sự tiếc nuối hoặc phê bình trong công việc).<br/>- Should not have + V3/ed: Đáng lẽ ra không nên làm... (nhưng thực tế đã LỠ LÀM RỒI - diễn tả sai sót đã phạm phải).<br/>- Needn't have + V3/ed: Đáng lẽ ra không cần làm... (nhưng thực tế đã làm rồi - chỉ sự lãng phí công sức).<br/>- May / Might / Could have + V3/ed: Có lẽ / có thể là đã... (Suy đoán không chắc chắn khoảng 30-50% về một khả năng trong quá khứ)."
+  "unitId": "unit-08-subject-verb-agreement",
+  "title": "Unit 08: Hòa hợp chủ-vị & Chia động từ (SVA & Verb Forms)",
+  "category": "subject_verb_agreement",
+  "level": 1,
+  "kind": "lesson",
+  "coreConcept": "<b>1. Hòa hợp Chủ - Vị (SVA) với cụm giới từ bổ nghĩa</b><br/>• Cấu trúc chuẩn: <code>Chủ ngữ (Noun) + (Cụm giới từ) + Động từ chính</code>. Phải xác định đúng danh từ làm chủ ngữ chính đứng đầu câu trước cụm giới từ để chia động từ số ít, số nhiều hay không đếm được (Ex: <i><u>Attendance</u> at the annual technology conference <u>is</u> mandatory</i>; <i>The <u>images</u> in the brochure <u>are</u>...</i>).<br/>• Ngược lại, khi chọn danh từ sau <i>the / all the</i>, phải nhìn động từ chia phía sau (<i>are</i> → danh từ số nhiều; <i>has been sent</i> → danh từ số ít / không đếm được như <i>correspondence</i>).<br/><br/><b>2. Nhận diện Động từ &amp; Phân biệt đuôi <code>-ed</code> / <code>-ing</code></b><br/>• <b>Đuôi động từ thường gặp:</b> <code>-fy / -ify</code> (<i>satisfy</i>), <code>-ate</code> (<i>communicate</i>), <code>-ize</code> (<i>memorize</i>).<br/>• <b>3 chức năng của đuôi <code>-ed</code>:</b> (1) Động từ quá khứ đơn (<code>V2</code>), (2) Quá khứ phân từ trong thì hoàn thành / bị động (<code>V3</code>), (3) Tính từ bị động + Danh từ (<code>Adj-ed + Noun</code>).<br/>• <b>2 chức năng của đuôi <code>-ing</code>:</b> (1) Động từ tiếp diễn (<code>V-ing</code>), (2) Tính từ chủ động + Danh từ (<code>Adj-ing + Noun</code>).<br/><br/><b>3. Chia dạng Động từ với <code>Be</code>, Ngoại động từ &amp; Giới từ</b><br/>• <b><code>Be + Adj gốc</code>:</b> Diễn tả trạng thái chủ ngữ (<i>was hesitant</i>).<br/>• <b><code>Be + V-ing</code> vs <code>Be + V-ed/V3</code>:</b> Dùng <code>V-ing</code> cho thì tiếp diễn chủ động (<i>is acknowledging that...</i>) và <code>V-ed/V3</code> cho câu bị động (<i>can be filmed</i>).<br/>• <b><code>Be / Have been + Adv + V-ed/V3</code>:</b> Trạng từ đứng giữa trợ động từ và phân từ để bổ nghĩa cho động từ (<i>have only been partially completed</i>, <i>are actively involved</i>).<br/>• <b><code>Verb + Noun</code> &amp; <code>Giới từ + V-ing + Tân ngữ</code>:</b> Ngoại động từ cần danh từ làm tân ngữ (<i>obtain certification</i>); sau giới từ nếu có tân ngữ đi kèm phải dùng <code>V-ing</code> (<i>in charge of improving the organization</i>).",
+  "contrastMatrix": {
+    "left": {
+      "example": "Barsan Photo <u>is acknowledging</u> that their latest printer will not be available.",
+      "meaning": "Chủ ngữ tự thực hiện hành động, thường có tân ngữ hoặc mệnh đề <i>that</i> theo sau.",
+      "nature": "Chủ ngữ thực hiện hành động (tiếp diễn) hoặc ngoại động từ tác động lên tân ngữ phía sau.",
+      "subtitle": "Be + V-ing / Ngoại động từ + Tân ngữ",
+      "title": "Động từ dạng Chủ động (Active)"
+    },
+    "right": {
+      "example": "The video <u>can be filmed</u> next week. / Contracts have only <u>been partially completed</u>.",
+      "meaning": "Chủ ngữ chịu tác động của hành động, không có tân ngữ trực tiếp phía sau.",
+      "nature": "Chủ ngữ nhận tác động; trạng từ (nếu có) đứng kẹp giữa trợ động từ và <code>V-ed/V3</code>.",
+      "subtitle": "Be + (Adv) + V-ed/V3",
+      "title": "Động từ dạng Bị động (Passive)"
+    }
   },
-  "modalPerfectGuide": "<b>HƯỚNG DẪN CHI TIẾT VỀ MODAL PERFECT (SUY ĐOÁN VÀ ĐÁNH GIÁ TRONG QUÁ KHỨ):</b><br/><br/>1. <b>'Must have + V3/ed'</b> (<b>Suy đoán khẳng định chắc chắn trong quá khứ</b>):<br/>• Ý nghĩa: Người nói dựa vào một bằng chứng rõ ràng ở hiện tại hoặc sự kiện khác để kết luận chắc chắn sự việc đã xảy ra.<br/>• Dấu hiệu: Thường đi kèm câu cung cấp chứng cứ quá khứ ('The safe was completely empty', 'The document was already signed').<br/>- <i>Ví dụ:</i> The printer queue is cleared and the reports are neatly stacked on the director's desk; the administrative assistant must have worked late yesterday.<br/><br/>2. <b>'Can't / Couldn't have + V3/ed'</b> (<b>Suy đoán phủ định bất khả thi trong quá khứ</b>):<br/>• Ý nghĩa: Khẳng định một sự việc không thể nào đã xảy ra vì có bằng chứng chứng minh điều ngược lại (bằng chứng ngoại phạm, rào cản vật lý).<br/>• ĐẶC BIỆT LƯU Ý: Phủ định của 'Must have V3/ed' là 'Can't / Couldn't have V3/ed', tuyệt đối KHÔNG DÙNG 'Mustn't have V3/ed'!<br/>- <i>Ví dụ:</i> Mr. Davies couldn't have signed the revised contract yesterday afternoon because he was boarded on a transatlantic flight to Frankfurt without internet access.<br/><br/>3. <b>'Should have + V3/ed' vs. 'Should not have + V3/ed'</b> (<b>Tiếc nuối và Trách móc trong quá khứ</b>):<br/>• 'Should have V3/ed': Một bổn phận hoặc việc làm lẽ ra phải hoàn thành trong quá khứ, nhưng người thực hiện đã bỏ quên hoặc trì hoãn (Hành động KHÔNG diễn ra).<br/>&nbsp;&nbsp;↳ Ví dụ: The IT department should have backed up the database before migrating the servers, but they neglected to do so.<br/>• 'Should not have V3/ed': Lẽ ra không nên làm nhưng trong thực tế đã trót làm, gây ra kết quả tiêu cực.<br/>&nbsp;&nbsp;↳ Ví dụ: You shouldn't have emailed the confidential financial spreadsheet to the external marketing agency.<br/><br/>4. <b>'Needn't have + V3/ed' vs. 'Didn't need to + V'</b> (<b>Phân biệt 2 cấp độ không cần thiết trong quá khứ</b>):<br/>• 'Needn't have + V3/ed' (Đã làm việc thừa thãi): Người thực hiện KHÔNG CẦN LÀM, nhưng vì không biết trước hoặc quá lo lắng nên ĐÃ LÀM XONG RỒI. Khi phát hiện ra thì công sức đã bị lãng phí.<br/>&nbsp;&nbsp;↳ Ví dụ: We needn't have rushed to the airport; the corporate charter flight was delayed by four hours anyway.<br/>• 'Didn't need to + V' (Biết không cần và ĐÃ KHÔNG LÀM): Người thực hiện BIẾT RÕ việc đó không cần thiết từ trước, và do đó THỰC TẾ ĐÃ KHÔNG LÀM.<br/>&nbsp;&nbsp;↳ Ví dụ: Since the client already had an electronic copy, the secretary didn't need to print the 100-page presentation.<br/><br/>5. <b>'May / Might / Could have + V3/ed'</b> (<b>Khả năng không chắc chắn trong quá khứ</b>):<br/>• Ý nghĩa: Một sự việc có thể đã diễn ra nhưng người nói hoàn toàn không có đủ bằng chứng để khẳng định (xác suất 30-50%).<br/>- <i>Ví dụ:</i> The courier might have delivered the package to the wrong reception desk, but we are still checking the logbook.",
+  "formulas": {
+    "svaSubjectPrepositionPhrase": "<code>Chủ ngữ chính (Noun) + (Cụm giới từ) + Động từ chính</code><br/><i>Ví dụ:</i> <b>Attendance</b> at the conference <b>is</b> mandatory. / The <b>images</b> in the brochure <b>are</b>...",
+    "verbRecognitionSuffixes": "<b>Đuôi Verb:</b> <code>-fy / -ify</code>, <code>-ate</code>, <code>-ize</code><br/><b>Đuôi <code>-ed</code>:</b> V2 (quá khứ) | V3 (hoàn thành / bị động) | Adj-ed + Noun<br/><b>Đuôi <code>-ing</code>:</b> V-ing (tiếp diễn) | Adj-ing + Noun",
+    "bePlusVerbOrAdjForms": "<code>Be + V-ing</code> (Chủ động tiếp diễn: <i>is acknowledging that...</i>)<br/><code>Be + V-ed/V3</code> (Bị động: <i>can be filmed</i>)<br/><code>Be + Adj gốc</code> (Trạng thái: <i>was hesitant</i>)",
+    "advBetweenAuxAndParticiple": "<code>Be / Have been + Adv + V-ed/V3</code><br/><i>Ví dụ:</i> ...have only been <b>partially</b> completed. / ...are <b>actively</b> involved.",
+    "transitiveVerbAndPrepVing": "<code>Ngoại động từ + Noun (tân ngữ)</code> (<i>obtain certification</i>, <i>record attendance</i>)<br/><code>Giới từ + V-ing + Tân ngữ (Cụm Noun)</code> (<i>in charge of improving the organization</i>)"
+  },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Nhầm lẫn giữa 'Mustn't' (Cấm đoán tuyệt đối) và 'Don't have to / Needn't' (Không bắt buộc, tùy ý lựa chọn)",
-      "exampleWrong": "Because tomorrow is an official corporate holiday, employees <u>mustn't</u> report to the headquarters unless they wish to do so.",
-      "exampleRight": "Because tomorrow is an official corporate holiday, employees <u>don't have to</u> report to the headquarters unless they wish to do so.",
-      "note": "Đề thi TOEIC/THPTQG thường đánh vào tâm lý dịch từ tiếng Việt: 'không phải làm gì' bị dịch nhầm thành 'mustn't'. Hãy nhớ rằng 'mustn't' là CẤM TIỆT (vi phạm sẽ bị kỷ luật hoặc phạm pháp). Khi ngữ cảnh nói về việc 'không có nghĩa vụ bắt buộc, làm hay không tùy ý', bắt buộc phải dùng 'don't have to' hoặc 'needn't'."
+      "trap": "Chia động từ theo danh từ trong cụm giới từ đứng sau chủ ngữ (bẫy SVA)",
+      "exampleWrong": "The <u>image</u> in the brochure <u>are</u> an accurate representation. / <u>Attendance</u> at the conference <u>are</u> mandatory.",
+      "exampleRight": "The <u>images</u> in the brochure <u>are</u> an accurate representation. / <u>Attendance</u> at the conference <u>is</u> mandatory.",
+      "note": "Khi giữa chủ ngữ và động từ chính có cụm giới từ bổ nghĩa (<i>in the brochure</i>, <i>at the conference</i>), phải bỏ qua cụm giới từ để chia động từ theo danh từ chủ ngữ chính (<i>images → are</i>, <i>Attendance → is</i>)."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Nhầm lẫn kinh điển giữa 'Needn't have + V3' (Đã trót làm thừa) và 'Didn't need to + V' (Không cần làm và đã không làm)",
-      "exampleWrong": "The client informed us in advance that translation was unnecessary, so the associate <u>needn't have translated</u> the documentation.",
-      "exampleRight": "The client informed us in advance that translation was unnecessary, so the associate <u>didn't need to translate</u> the documentation.",
-      "note": "Nếu có dấu hiệu 'biết trước' ('informed in advance', 'was informed beforehand') dẫn đến việc KHÔNG TIẾN HÀNH hành động, ta phải dùng 'didn't need to + V'. Ngược lại, chỉ dùng 'needn't have + V3' khi câu thể hiện sự bất ngờ, vỡ lẽ sau khi hành động đã được thực hiện xong một cách lãng phí công sức ('We prepared 50 meals, but only 10 guests showed up; we needn't have cooked so much')."
+      "trap": "Chọn danh từ sau động từ to-be khi phía sau có mệnh đề tân ngữ that",
+      "exampleWrong": "Barsan Photo <u>is acknowledgement</u> that their latest printer will not be available.",
+      "exampleRight": "Barsan Photo <u>is acknowledging</u> that their latest printer will not be available.",
+      "note": "Sau động từ <code>be</code> (<i>is</i>) nếu phía sau có mệnh đề tân ngữ (<i>that...</i>) thì phải chọn <code>V-ing</code> để tạo thì tiếp diễn chủ động, không chọn danh từ."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Dùng nhầm 'Mustn't have + V3' để phủ định suy đoán quá khứ thay vì 'Can't / Couldn't have + V3'",
-      "exampleWrong": "The building was securely locked and guarded all night, so the burglar <u>mustn't</u> have entered through the front lobby.",
-      "exampleRight": "The building was securely locked and guarded all night, so the burglar <u>couldn't</u> have entered through the front lobby.",
-      "note": "Đây là bẫy ngữ pháp có tỷ lệ thí sinh mất điểm cao nhất. Trong tiếng Anh chuẩn, 'must not have + V3' KHÔNG BAO GIỜ được dùng để đưa ra suy đoán phủ định trong quá khứ. Khi muốn khẳng định một sự việc 'chắc hẳn là đã không thể xảy ra' dựa trên bằng chứng logic, hình thức chính xác duy nhất là 'can't have + V3' hoặc 'couldn't have + V3'."
+      "trap": "Nhìn thấy be liền chọn tính từ mà bỏ qua V-ed/V3 đứng ngay sau chỗ trống",
+      "exampleWrong": "The contracts have only been <u>partial</u> completed. / Employees are <u>active</u> involved.",
+      "exampleRight": "The contracts have only been <u>partially</u> completed. / Employees are <u>actively</u> involved.",
+      "note": "Thấy <code>be</code> hoặc <code>have been</code> nhưng ngay sau chỗ trống có <code>V-ed/V3</code> (<i>completed, involved</i>) thì chỗ trống cần <b>trạng từ</b> bổ nghĩa cho động từ/phân từ, không chọn tính từ gốc."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Lẫn lộn giữa khả năng bẩm sinh/năng lực chung (Could) và nỗ lực thành công trong tình huống cụ thể (Managed to / Was able to)",
-      "exampleWrong": "Although the software system crashed during the live presentation, the technician <u>could</u> restore all presentation slides within five minutes.",
-      "exampleRight": "Although the software system crashed during the live presentation, the technician <u>was able to</u> restore all presentation slides within five minutes.",
-      "note": "Khi nói về năng lực chung trong quá khứ (biết bơi, biết nói tiếng Pháp), ta dùng 'could'. Nhưng khi nói về một nỗ lực cụ thể, vượt qua khó khăn để thành công trong một tình huống xác định trong quá khứ ('managed to do sth'), ngữ pháp chuẩn bắt buộc dùng 'was/were able to' hoặc 'managed to', KHÔNG ĐƯỢC dùng 'could' ở thể khẳng định."
+      "trap": "Chọn danh từ thuần thay vì V-ing sau giới từ khi có tân ngữ theo sau",
+      "exampleWrong": "Ms. Turner is in charge of <u>improvement</u> the organization of records.",
+      "exampleRight": "Ms. Turner is in charge of <u>improving</u> the organization of records.",
+      "note": "Sau giới từ (<i>of</i>) nếu vẫn còn cụm danh từ làm tân ngữ (<i>the organization of records</i>) thì phải dùng <code>V-ing</code> để giữ chức năng ngoại động từ, không dùng danh từ thuần."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Only one of our gifted students ____ to participate in the final competition.",
+      "options": [
+        "has been chosen",
+        "have been chosen",
+        "were choosing",
+        "chosen"
+      ],
+      "correctAnswer": "has been chosen",
+      "explanation": {
+        "translation": "Chỉ một trong số những học sinh có năng khiếu của chúng tôi đã được chọn tham gia cuộc thi chung kết.",
+        "keySignal": "Only one of our gifted students",
+        "rule": "Hòa hợp chủ-vị: (Only) one of + N (số nhiều) + V (số ít). Kết hợp bị động hiện tại hoàn thành: has been + V3/ed.",
+        "whyCorrect": "Chủ ngữ chính của câu là \"Only one\" (số ít) chứ không phải \"students\", nên động từ chia số ít \"has\"; học sinh được chọn nên dùng bị động \"has been chosen\".",
+        "distractorBreakdown": {
+          "have been chosen": "Bẫy chia theo danh từ số nhiều \"students\" đứng gần chỗ trống thay vì chủ ngữ chính \"Only one\".",
+          "were choosing": "Sai cả hòa hợp chủ-vị (số nhiều) lẫn dạng chủ động.",
+          "chosen": "Chỉ là phân từ V3, thiếu trợ động từ để tạo thành động từ chính hoàn chỉnh cho câu."
+        }
+      },
+      "id": "ex_01"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "So much progress __________ that there may be space-frights to Mars",
+      "options": [
+        "is being made",
+        "are being made",
+        "was made",
+        "made"
+      ],
+      "correctAnswer": "is being made",
+      "explanation": {
+        "translation": "Rất nhiều tiến bộ đang được tạo ra đến mức có thể sẽ có những chuyến bay vào không gian tới sao Hỏa.",
+        "keySignal": "So much progress ... that there may be",
+        "rule": "Danh từ không đếm được (progress) luôn đi với động từ số ít. Bị động hiện tại tiếp diễn: is + being + V3/ed (cụm cố định: make progress).",
+        "whyCorrect": "\"Progress\" là danh từ không đếm được (có dấu hiệu \"much\") nên động từ phải chia số ít, loại \"are being made\"; kết hợp cụm bị động của \"make progress\" và ngữ cảnh hiện tại dẫn tới \"there may be\" nên chọn \"is being made\".",
+        "distractorBreakdown": {
+          "are being made": "Sai hòa hợp chủ-vị vì \"progress\" (sự tiến bộ) là danh từ không đếm được, không chia số nhiều \"are\".",
+          "was made": "Thì quá khứ đơn, không phù hợp với kết quả hiện tại/tương lai \"there may be\".",
+          "made": "Dạng quá khứ đơn chủ động, vừa sai thì vừa sai nghĩa bị động của cụm \"make progress\"."
+        }
+      },
+      "id": "ex_02"
+    },
+    {
       "type": "choice",
       "difficulty": 1,
-      "prompt": "According to the industrial chemical plant's strict safety code, unauthorized staff <u>_______</u> enter the hazardous materials warehouse without certified respirators under any circumstances.",
+      "prompt": "Please ______ all your calls to your mobile phone so I can keep in touch with you when I have more inquiries.",
       "options": [
-        "mustn't",
-        "don't have to",
-        "needn't",
-        "shouldn't have"
+        "forward",
+        "forwards",
+        "forwarding",
+        "to forward"
       ],
-      "correctAnswer": "mustn't",
+      "correctAnswer": "forward",
       "explanation": {
-        "translation": "Theo quy chuẩn an toàn nghiêm ngặt của nhà máy hóa chất công nghiệp, nhân viên không có thẩm quyền tuyệt đối không được vào kho vật liệu nguy hiểm mà không có mặt nạ phòng độc đã qua kiểm định trong bất kỳ trường hợp nào.",
-        "keySignal": "Cụm từ quy định an toàn nghiêm ngặt <mark>strict safety code</mark> và cụm từ nhấn mạnh tính tuyệt đối <mark>under any circumstances</mark> (trong bất kỳ hoàn cảnh nào).",
-        "rule": "Cấm đoán tuyệt đối (Strict Prohibition): Dùng 'mustn't + V-bare' để chỉ hành vi bị nghiêm cấm hoàn toàn.",
-        "whyCorrect": "Ngữ cảnh an toàn lao động trong kho hóa chất nguy hiểm đòi hỏi một lệnh cấm tuyệt đối, không có ngoại lệ. Do đó phương án chính xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'mustn't'</span>.",
+        "translation": "Vui lòng chuyển tiếp tất cả các cuộc gọi của bạn sang điện thoại di động để tôi có thể giữ liên lạc với bạn khi có thêm thắc mắc.",
+        "keySignal": "Please ______ all your calls",
+        "rule": "Please + V (nguyên mẫu): cấu trúc câu mệnh lệnh/yêu cầu lịch sự.",
+        "whyCorrect": "Đây là câu mệnh lệnh bắt đầu bằng \"Please\", nên động từ theo sau bắt buộc phải ở dạng nguyên mẫu không \"to\" là \"forward\".",
         "distractorBreakdown": {
-          "don't have to": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'don't have to' chỉ sự không bắt buộc (thích vào thì vào, không vào thì thôi), mâu thuẫn hoàn toàn với quy định an toàn hóa chất nguy hiểm.",
-          "needn't": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì đồng nghĩa với 'don't have to' (không cần thiết), không mang tính chất răn đe, cấm đoán bắt buộc.",
-          "shouldn't have": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'shouldn't have + V3' dùng để phê phán hành động đã lỡ làm trong quá khứ, trong khi ở đây là quy định an toàn chung ở hiện tại và tương lai."
+          "forwards": "Động từ thêm -s không dùng trong câu mệnh lệnh.",
+          "forwarding": "Dạng V-ing không tạo thành câu mệnh lệnh hoàn chỉnh sau \"Please\".",
+          "to forward": "Dạng to-V không dùng cho câu mệnh lệnh bắt đầu bằng \"Please\"."
         }
-      }
+      },
+      "id": "ex_03"
     },
     {
-      "id": "ex_02",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "The senior compliance auditor discovered that all disputed financial ledgers were officially signed, stamped, and archived by 4:30 PM yesterday, which means the accounting supervisor <u>_______</u> the quarterly audit before leaving the premises.",
+      "prompt": "Financial analysts at Yorkshire, Inc. in Toronto ______ the effects on shareholder value when a company sells",
       "options": [
-        "must have finalized",
-        "should have finalized",
-        "can't have finalized",
-        "might finalize"
+        "part of its assets. a. researches",
+        "have researched",
+        "researching",
+        "will be researched"
       ],
-      "correctAnswer": "must have finalized",
+      "correctAnswer": "have researched",
       "explanation": {
-        "translation": "Chuyên viên kiểm toán tuân thủ cấp cao phát hiện ra rằng tất cả các sổ cái tài chính đang tranh chấp đã được ký tên, đóng dấu và lưu trữ chính thức trước 4:30 chiều hôm qua, điều đó có nghĩa là người giám sát kế toán chắc hẳn đã hoàn tất kỳ kiểm toán quý trước khi rời khỏi cơ quan.",
-        "keySignal": "Bằng chứng quá khứ rõ ràng <mark>all disputed financial ledgers were officially signed, stamped, and archived by 4:30 PM yesterday</mark> kết hợp mốc thời gian quá khứ <mark>before leaving the premises</mark>.",
-        "rule": "Suy đoán khẳng định chắc chắn trong quá khứ: S + must have + V3/ed (chắc hẳn là đã làm gì, dựa trên bằng chứng xác thực).",
-        "whyCorrect": "Hồ sơ sổ sách đã được ký và đóng dấu hoàn chỉnh là bằng chứng nhãn tiền không thể chối cãi, dẫn đến suy đoán chắc chắn 99% rằng người giám sát kế toán đã hoàn thành công việc trước khi ra về.",
+        "translation": "Các chuyên viên phân tích tài chính tại Yorkshire, Inc. ở Toronto đã nghiên cứu tác động lên giá trị cổ đông khi một công ty bán một phần tài sản của mình.",
+        "keySignal": "Chủ ngữ số nhiều \"Financial analysts at Yorkshire, Inc. in Toronto\" + tân ngữ \"the effects on shareholder value\"",
+        "rule": "Câu chưa có động từ chính; chủ ngữ số nhiều + có tân ngữ phía sau -> chọn động từ chính chia số nhiều ở thể chủ động.",
+        "whyCorrect": "\"have researched\" là động từ chính chia ở thì hiện tại hoàn thành số nhiều (hợp với \"Financial analysts\") và ở thể chủ động (hợp với tân ngữ \"the effects\").",
         "distractorBreakdown": {
-          "should have finalized": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'should have + V3' mang nghĩa 'đáng lẽ ra nên làm nhưng thực tế đã không làm', mâu thuẫn trực tiếp với sự thật là sổ sách đã được ký và đóng dấu xong xuôi.",
-          "can't have finalized": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'can't have + V3' mang nghĩa 'chắc hẳn là đã không thể làm được', đối lập hoàn toàn với bằng chứng sổ sách đã hoàn tất.",
-          "might finalize": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì 'might + V-bare' diễn tả khả năng ở hiện tại hoặc tương lai, không dùng cho sự việc đã hoàn tất hôm qua ('yesterday')."
+          "part of its assets. a. researches": "Chứa động từ chia số ít \"researches\", sai hòa hợp với chủ ngữ số nhiều \"Financial analysts\". (Lưu ý: phương án này bị dính phần cuối câu gốc do lỗi tách dòng).",
+          "researching": "Dạng V-ing không có trợ động từ đi kèm nên không thể làm động từ chính của câu.",
+          "will be researched": "Mang nghĩa bị động, sai vì phía sau chỗ trống có tân ngữ trực tiếp \"the effects on shareholder value\"."
         }
-      }
+      },
+      "id": "ex_04"
     },
     {
-      "id": "ex_03",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "Given that Dr. Harrison was delivering an uninterrupted keynote lecture at the medical summit in Zurich all morning yesterday, she <u>_______</u> the complex neurosurgery in Chicago at that exact time.",
-      "options": [
-        "couldn't have performed",
-        "mustn't have performed",
-        "shouldn't have performed",
-        "wouldn't perform"
-      ],
-      "correctAnswer": "couldn't have performed",
-      "explanation": {
-        "translation": "Xét thấy Bác sĩ Harrison đang thuyết trình bài diễn văn chủ đề liên tục tại hội nghị y khoa ở Zurich suốt buổi sáng hôm qua, bà ấy chắc chắn không thể nào đã thực hiện ca phẫu thuật thần kinh phức tạp ở Chicago vào đúng thời điểm đó.",
-        "keySignal": "Bằng chứng ngoại phạm không thể bác bỏ: <mark>was delivering an uninterrupted keynote lecture at the medical summit in Zurich all morning yesterday</mark>.",
-        "rule": "Suy đoán phủ định điều bất khả thi trong quá khứ: S + can't / couldn't have + V3/ed (chắc hẳn là không thể nào đã diễn ra).",
-        "whyCorrect": "Một người không thể cùng lúc ở Thụy Sĩ và Mỹ. Bằng chứng ngoại phạm tuyệt đối này khiến hành động phẫu thuật ở Chicago là hoàn toàn bất khả thi trong quá khứ, do đó phải dùng <span style=\"color: #22c55e; font-weight: bold;\">'couldn't have performed'</span>.",
-        "distractorBreakdown": {
-          "mustn't have performed": "Bẫy kinh điển: Trong tiếng Anh chuẩn, 'mustn't have + V3' không bao giờ được dùng để đưa ra phán đoán phủ định trong quá khứ.",
-          "shouldn't have performed": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'shouldn't have + V3' mang nghĩa 'lẽ ra không nên làm nhưng thực tế đã lỡ làm', ngụ ý bà ấy đã làm ca phẫu thuật đó trong khi thực tế bà đang ở Thụy Sĩ.",
-          "wouldn't perform": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'would not + V-bare' không diễn tả suy đoán logic dựa trên chứng cứ quá khứ đã hoàn tất."
-        }
-      }
-    },
-    {
-      "id": "ex_04",
-      "type": "choice",
-      "difficulty": 3,
-      "prompt": "The administrative department printed three hundred physical copies of the comprehensive training manual, but the instructor informed everyone that interactive digital tablets would be provided; they <u>_______</u> so much paper and toner.",
-      "options": [
-        "needn't have wasted",
-        "didn't need to waste",
-        "mustn't have wasted",
-        "shouldn't waste"
-      ],
-      "correctAnswer": "needn't have wasted",
-      "explanation": {
-        "translation": "Phòng hành chính đã in ba trăm bản tài liệu đào tạo toàn diện, nhưng giảng viên lại thông báo cho mọi người rằng máy tính bảng kỹ thuật số tương tác sẽ được cung cấp; đáng lẽ ra họ không cần phải lãng phí nhiều giấy và mực in như vậy.",
-        "keySignal": "Sự việc đã thực tế diễn ra trong quá khứ (<mark>printed three hundred physical copies</mark>) nhưng sau đó mới vỡ lẽ ra là không cần thiết (<mark>the instructor informed everyone that... tablets would be provided</mark>).",
-        "rule": "Hành động đã làm trong quá khứ nhưng thực tế là thừa thãi, lãng phí: S + needn't have + V3/ed.",
-        "whyCorrect": "Phòng hành chính đã thực sự in xong 300 cuốn tài liệu rồi mới biết việc đó không cần thiết. Cấu trúc chuẩn xác để diễn tả sự lãng phí công sức đã rồi là <span style=\"color: #22c55e; font-weight: bold;\">'needn't have wasted'</span>.",
-        "distractorBreakdown": {
-          "didn't need to waste": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'didn't need to + V' diễn đạt việc biết trước không cần thiết nên đã KHÔNG làm, trái ngược với câu đề bài nêu rõ họ 'printed three hundred physical copies'.",
-          "mustn't have wasted": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp vì 'mustn't have + V3' không tồn tại trong cấu trúc suy đoán hoặc đánh giá hành vi quá khứ.",
-          "shouldn't waste": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì vì 'shouldn't waste' chỉ lời khuyên ở hiện tại hoặc tương lai, không đánh giá sự việc đã in xong trong quá khứ."
-        }
-      }
-    },
-    {
-      "id": "ex_05",
-      "type": "choice",
-      "difficulty": 3,
-      "prompt": "The global shipping conglomerate lost a multimillion-dollar logistics contract simply because our customer service department failed to acknowledge the client's urgent inquiry for five days; we <u>_______</u> that critical communication within twenty-four hours.",
-      "options": [
-        "should have answered",
-        "must have answered",
-        "might have answered",
-        "had to answer"
-      ],
-      "correctAnswer": "should have answered",
-      "explanation": {
-        "translation": "Tập đoàn vận tải toàn cầu đã mất một hợp đồng logistics trị giá hàng triệu đô la chỉ vì bộ phận chăm sóc khách hàng của chúng ta không phản hồi yêu cầu khẩn cấp của đối tác trong suốt năm ngày; đáng lẽ ra chúng ta phải hồi đáp thông tin liên lạc quan trọng đó trong vòng hai mươi tư giờ.",
-        "keySignal": "Kết quả tiêu cực đã xảy ra trong quá khứ (<mark>lost a multimillion-dollar contract</mark>, <mark>failed to acknowledge... for five days</mark>) thể hiện sự hối tiếc và phê bình nghiêm khắc.",
-        "rule": "Đánh giá nghĩa vụ đáng lẽ nên làm trong quá khứ nhưng thực tế đã không làm: S + should have + V3/ed.",
-        "whyCorrect": "Trong thực tế bộ phận hỗ trợ đã không trả lời trong 5 ngày ('failed to acknowledge'), dẫn đến hậu quả mất hợp đồng. Câu văn thể hiện sự nuối tiếc/trách móc về một hành động lẽ ra phải làm trong quá khứ, nên đáp án bắt buộc là <span style=\"color: #22c55e; font-weight: bold;\">'should have answered'</span>.",
-        "distractorBreakdown": {
-          "must have answered": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'must have answered' mang nghĩa 'chắc hẳn là đã trả lời rồi', mâu thuẫn hoàn toàn với mệnh đề 'failed to acknowledge for five days'.",
-          "might have answered": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'might have answered' chỉ một khả năng không chắc chắn ('có lẽ đã trả lời'), không truyền tải được hàm ý trách móc/bổn phận bị bỏ lỡ.",
-          "had to answer": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'had to answer' khẳng định một nghĩa vụ đã được thực hiện trong quá khứ ('đã phải trả lời'), trái với thực tế là họ đã không trả lời."
-        }
-      }
-    },
-    {
-      "id": "ex_06",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "Full-time software engineers who [A] telecommute under the hybrid arrangement mustn't [B] attend the Monday morning scrum in person [C] because the team lead provides an interactive video stream [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "translation": "Các kỹ sư phần mềm làm việc toàn thời gian từ xa theo cơ chế làm việc kết hợp không nhất thiết phải tham dự buổi họp nhanh sáng thứ Hai trực tiếp vì trưởng nhóm cung cấp luồng phát video tương tác.",
-        "keySignal": "Vế chỉ nguyên nhân giải thích tính tiện ích <mark>because the team lead provides an interactive video stream</mark>.",
-        "rule": "Phân biệt Cấm đoán (mustn't) vs. Không bắt buộc (don't have to / needn't).",
-        "whyCorrect": "Phần gạch chân [B] dùng 'mustn't' (tuyệt đối cấm) là sai nghĩa nghiêm trọng. Vì đã có video trực tuyến nên nhân viên không bắt buộc phải có mặt trực tiếp (làm hay không tùy ý). Cần sửa thành 'don't have to' hoặc 'needn't'.",
-        "distractorBreakdown": {
-          "A (who)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Đại từ quan hệ 'who' thay thế hoàn hảo cho danh từ chỉ người 'Full-time software engineers' làm chủ ngữ cho mệnh đề quan hệ.",
-          "C (in person)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm trạng từ 'in person' (trực tiếp / đích thân) bổ nghĩa tự nhiên cho động từ 'attend'.",
-          "D (interactive video stream)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ kết hợp tính từ 'interactive' bổ nghĩa cho 'video stream' hoàn toàn chuẩn xác.",
-          "B (mustn't)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> nghĩa ngữ pháp: Phải đổi thành 'don't have to' hoặc 'needn't' để biểu thị tính không bắt buộc."
-        }
-      }
-    },
-    {
-      "id": "ex_07",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "The cargo inspection report confirms [A] that all industrial transformers arrived at the warehouse intact, so the sensitive electrical coils mustn't have been damaged [B] during maritime [C] freight transit across the Atlantic [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "translation": "Báo cáo kiểm định hàng hóa xác nhận rằng tất cả các máy biến áp công nghiệp đã cập kho nguyên vẹn, do đó các cuộn dây điện nhạy cảm chắc chắn không thể nào đã bị hư hỏng trong quá trình vận chuyển đường biển qua Đại Tây Dương.",
-        "keySignal": "Bằng chứng thực tế xác nhận máy móc còn nguyên vẹn: <mark>The cargo inspection report confirms that all industrial transformers arrived at the warehouse intact</mark>.",
-        "rule": "Phủ định của suy đoán chắc chắn trong quá khứ là 'can't / couldn't have + V3/ed', tuyệt đối không dùng 'mustn't have + V3/ed'.",
-        "whyCorrect": "Phần gạch chân [B] sai bẫy kinh điển: dùng 'mustn't have been damaged'. Vì có bằng chứng máy biến áp còn nguyên vẹn, suy đoán chắc chắn 99% mang tính phủ định phải sửa thành: 'couldn't have been damaged' hoặc 'can't have been damaged'.",
-        "distractorBreakdown": {
-          "A (confirms)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở thì Hiện tại đơn hòa hợp chính xác với chủ ngữ số ít 'The cargo inspection report'.",
-          "C (maritime)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Tính từ 'maritime' (thuộc về hàng hải/đường biển) bổ nghĩa chuẩn xác cho danh từ 'freight transit'.",
-          "D (across the Atlantic)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ nơi chốn phương hướng hoàn toàn chính xác.",
-          "B (mustn't have been damaged)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp suy đoán quá khứ: Phải sửa thành 'couldn't have been damaged' hoặc 'can't have been damaged'."
-        }
-      }
-    },
-    {
-      "id": "ex_08",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "Because the symposium director explicitly announced [A] two days prior that all speech transcripts would be published digitally [B], registered delegates needn't have purchased [C] bulky printed booklets at the entrance [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "translation": "Bởi vì giám đốc hội nghị chuyên đề đã thông báo rõ ràng từ hai ngày trước rằng toàn bộ bài phát biểu sẽ được xuất bản kỹ thuật số, các đại biểu đã đăng ký đã không cần phải mua những cuốn sách in cồng kềnh tại lối vào.",
-        "keySignal": "Dấu hiệu biết trước thông tin: <mark>explicitly announced two days prior that all speech transcripts would be published digitally</mark>.",
-        "rule": "Phân biệt 'didn't need to + V' (biết không cần nên không làm) vs. 'needn't have + V3' (đã lỡ làm việc thừa).",
-        "whyCorrect": "Phần gạch chân [C] dùng 'needn't have purchased' là sai vì cấu trúc này chỉ áp dụng khi người ta đã lỡ mua rồi mới biết là thừa thãi. Trong ngữ cảnh này, ban tổ chức đã thông báo công khai từ 2 ngày trước, các đại biểu đã biết trước và không mua. Bắt buộc phải sửa thành: 'didn't need to purchase' (hoặc 'did not have to purchase').",
-        "distractorBreakdown": {
-          "A (explicitly announced)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Trạng từ 'explicitly' bổ nghĩa chính xác cho động từ quá khứ 'announced'.",
-          "B (would be published digitally)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Dạng bị động tương lai trong quá khứ ('would be + V3') đi kèm trạng từ 'digitally'.",
-          "D (at the entrance)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ địa điểm chính xác nơi diễn ra sự kiện.",
-          "C (needn't have purchased)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Ngữ cảnh biết trước không mua phải sửa thành 'didn't need to purchase'."
-        }
-      }
-    },
-    {
-      "id": "ex_09",
-      "type": "error_id",
-      "difficulty": 2,
-      "prompt": "To maintain [A] compliance with federal aviation security regulations, all commercial flight attendants must to complete [B] comprehensive emergency evacuation drills [C] on a semiannual basis [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "translation": "Để duy trì sự tuân thủ các quy định an ninh hàng không liên bang, tất cả các tiếp viên hàng không thương mại phải hoàn thành các cuộc diễn tập sơ tán khẩn cấp toàn diện theo định kỳ nửa năm một lần.",
-        "keySignal": "Động từ khuyết thiếu thuần túy <mark>must</mark> đứng trước động từ chính.",
-        "rule": "Nguyên tắc bất biến sau Modal Verbs: S + modal verb + V-bare (Động từ nguyên thể không 'to').",
-        "whyCorrect": "Phần gạch chân [B] mắc lỗi ngữ pháp cơ bản khi chèn giới từ 'to' sau 'must' ('must to complete'). Cần loại bỏ 'to' và sửa thành: 'must complete'.",
-        "distractorBreakdown": {
-          "A (To maintain)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: To-infinitive đứng đầu câu đóng vai trò trạng ngữ chỉ mục đích ('Để duy trì...').",
-          "C (evacuation drills)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ ghép chỉ các cuộc diễn tập sơ tán khẩn cấp.",
-          "D (on a semiannual basis)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm thành ngữ cố định chuẩn xác mang nghĩa 'trên cơ sở định kỳ nửa năm một lần'.",
-          "B (must to complete)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc modal verb: Phải sửa thành 'must complete'."
-        }
-      }
-    },
-    {
-      "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "The confidential strategic merger proposal should have submitted [A] to the executive board of directors before yesterday's closing bell [B], but unforeseen network outages [C] prevented the transmission [D].",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "translation": "Bản đề xuất sáp nhập chiến lược bí mật đáng lẽ ra phải được đệ trình lên hội đồng quản trị điều hành trước giờ đóng cửa ngày hôm qua, nhưng sự cố mất mạng không lường trước đã ngăn cản quá trình truyền tải.",
-        "keySignal": "Chủ ngữ <mark>The confidential strategic merger proposal</mark> (bản đề xuất sáp nhập) là danh từ chỉ vật tiếp nhận hành động, đi kèm mốc thời gian quá khứ 'before yesterday's closing bell'.",
-        "rule": "Thể bị động của Modal Perfect: S + should have BEEN + V3/ed (đáng lẽ ra đã phải được làm gì).",
-        "whyCorrect": "Phần gạch chân [A] sai thể nghiêm trọng vì bản đề xuất không thể tự đệ trình (chủ động 'should have submitted'). Vì mang ý nghĩa bị động trong quá khứ, cấu trúc bắt buộc phải sửa thành: 'should have been submitted'.",
-        "distractorBreakdown": {
-          "B (before yesterday's closing bell)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ mốc thời gian trong quá khứ ('trước giờ đóng cửa ngày hôm qua').",
-          "C (unforeseen network outages)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ với tính từ 'unforeseen' (không lường trước) bổ nghĩa cho 'network outages' (sự cố mất mạng).",
-          "D (prevented the transmission)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở thì Quá khứ đơn diễn tả sự cố đã cản trở việc gửi dữ liệu.",
-          "A (should have submitted)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể bị động: Phải sửa thành 'should have been submitted'."
-        }
-      }
-    },
-    {
-      "id": "ex_11",
-      "type": "cloze",
       "difficulty": 1,
-      "prompt": "Looking at the thick layer of crystalline frost covering the perimeter solar panels at dawn, the ambient temperature overnight must <u>_______</u> (drop) significantly below freezing.",
-      "options": [],
-      "correctAnswer": "have dropped",
+      "prompt": "The senior manager, Mr. Redmayne, ______ all of the statistics that were needed for the report.",
+      "options": [
+        "provided",
+        "provide",
+        "to provide",
+        "providing"
+      ],
+      "correctAnswer": "provided",
       "explanation": {
-        "translation": "Nhìn vào lớp sương giá kết tinh dày đặc bao phủ các tấm pin năng lượng mặt trời xung quanh vào lúc bình minh, nhiệt độ môi trường vào đêm qua chắc hẳn đã giảm xuống đáng kể dưới mức đóng băng.",
-        "keySignal": "Bằng chứng hiện tại ở bình minh (<mark>thick layer of crystalline frost at dawn</mark>) dẫn đến suy đoán về thời điểm đêm qua (<mark>overnight</mark>). Trợ động từ <mark>must</mark> đã có sẵn trước chỗ trống.",
-        "rule": "Suy đoán chắc chắn về một sự kiện trong quá khứ: S + must + HAVE + V3/ed.",
-        "whyCorrect": "Sau 'must' đã cho sẵn trong câu, để diễn tả suy đoán chắc chắn cho sự việc giảm nhiệt độ đã diễn ra đêm qua ('overnight'), cấu trúc bắt buộc là 'have + V3/ed' của động từ 'drop', tức là <span style=\"color: #22c55e; font-weight: bold;\">'have dropped'</span>.",
+        "translation": "Quản lý cấp cao, ông Redmayne, đã cung cấp toàn bộ số liệu thống kê cần thiết cho bản báo cáo.",
+        "keySignal": "Chủ ngữ số ít \"The senior manager, Mr. Redmayne,\" + mệnh đề sau chia quá khứ \"that were needed\"",
+        "rule": "Câu đơn/chính cần động từ chia thì; dựa vào ngữ cảnh quá khứ \"were needed\" ở mệnh đề phụ để chọn động từ chia thì quá khứ đơn (V-ed).",
+        "whyCorrect": "\"provided\" là động từ chính chia ở thì quá khứ đơn, phù hợp với ngữ cảnh hành động đã hoàn tất (\"were needed\").",
         "distractorBreakdown": {
-          "drop (V-bare)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'must drop' chỉ suy đoán hoặc nghĩa vụ ở hiện tại/tương lai, không thể dùng cho sự kiện đêm qua ('overnight').",
-          "had dropped": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì sau modal verb 'must' chỉ có thể đi với nguyên thể 'have', không bao giờ đi với 'had'.",
-          "be dropping": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'must be dropping' diễn tả suy đoán một hành động đang tiếp diễn tại thời điểm nói, không phản ánh sự việc đêm qua."
+          "provide": "Động từ nguyên mẫu/số nhiều không hòa hợp với chủ ngữ số ít \"The senior manager\" và không khớp thì quá khứ \"were needed\".",
+          "to provide": "Dạng to-V không thể đứng làm động từ chính của câu.",
+          "providing": "Dạng V-ing thiếu trợ động từ nên không thể làm động từ chính."
         }
-      }
+      },
+      "id": "ex_05"
     },
     {
-      "id": "ex_12",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Because the regional courier only collected the original signed licensing deed from our London headquarters twenty minutes ago, the legal counsel in Singapore cannot <u>_______</u> (receive) the document yet.",
-      "options": [],
-      "correctAnswer": "have received",
+      "prompt": "Due to the labor dispute at the airport, Mr. Robinson _______ his business trip to New York until he could find alternate transportation.",
+      "options": [
+        "should be postponed",
+        "had to postpone",
+        "to postpone",
+        "postponing"
+      ],
+      "correctAnswer": "had to postpone",
       "explanation": {
-        "translation": "Bởi vì nhân viên chuyển phát khu vực mới chỉ lấy bản hợp đồng cấp phép có chữ ký gốc từ trụ sở chính của chúng ta tại Luân Đôn hai mươi phút trước, cố vấn pháp lý ở Singapore chắc chắn không thể nào đã nhận được tài liệu vào lúc này.",
-        "keySignal": "Căn cứ thời gian vật lý không thể chối cãi: <mark>courier only collected... twenty minutes ago</mark> từ London tới Singapore, kết hợp trạng từ <mark>yet</mark> và modal verb <mark>cannot</mark> đã cho sẵn.",
-        "rule": "Khẳng định điều bất khả thi đã xảy ra: S + cannot + HAVE + V3/ed.",
-        "whyCorrect": "Với khoảng cách từ Luân Đôn đến Singapore thì 20 phút là điều không tưởng để chuyển giao bưu kiện. Sau 'cannot' đã có sẵn trong câu, ta cần dạng hoàn thành <span style=\"color: #22c55e; font-weight: bold;\">'have received'</span> để khẳng định sự việc không thể nào đã xảy ra.",
+        "translation": "Do tranh chấp lao động tại sân bay, ông Robinson đã phải hoãn chuyến công tác đến New York cho đến khi tìm được phương tiện thay thế.",
+        "keySignal": "\"Mr. Robinson _______ his business trip\" + \"until he could find\"",
+        "rule": "Xác định động từ chính của câu: chủ ngữ là người + có tân ngữ trực tiếp -> chọn thể chủ động; mệnh đề sau dùng \"could find\" -> chọn thì quá khứ.",
+        "whyCorrect": "\"had to postpone\" là động từ chính chia ở quá khứ đơn (khớp \"could find\") và ở thể chủ động (hợp với chủ ngữ \"Mr. Robinson\" và tân ngữ \"his business trip\").",
         "distractorBreakdown": {
-          "receive (V-bare)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'cannot receive' chỉ khả năng hiện tại chung chung, không ăn khớp với trạng từ hoàn thành 'yet'.",
-          "be received": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì chủ ngữ là người nhận 'the legal counsel' (thể chủ động), không thể chia bị động.",
-          "had received": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp vì sau modal verb 'cannot' bắt buộc dùng dạng nguyên mẫu 'have', không dùng 'had'."
+          "should be postponed": "Dạng bị động không phù hợp vì chủ ngữ là người (\"Mr. Robinson\") và phía sau có tân ngữ (\"his business trip\").",
+          "to postpone": "To-V không thể làm động từ chính chia thì cho mệnh đề chính.",
+          "postponing": "V-ing đứng một mình không thể làm động từ chính của câu."
         }
-      }
+      },
+      "id": "ex_06"
     },
     {
-      "id": "ex_13",
-      "type": "cloze",
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "The clothing company whose products made it to the European market last year _______ the possibility of making inroads into the Asian market.",
+      "options": [
+        "has been exploring",
+        "explore",
+        "was explored",
+        "exploring"
+      ],
+      "correctAnswer": "has been exploring",
+      "explanation": {
+        "translation": "Công ty may mặc mà sản phẩm đã tiến vào thị trường châu Âu năm ngoái hiện vẫn đang tìm hiểu khả năng thâm nhập thị trường châu Á.",
+        "keySignal": "Chủ ngữ chính số ít \"The clothing company\" (bị ngăn cách bởi mệnh đề quan hệ \"whose products... last year\") + tân ngữ \"the possibility\"",
+        "rule": "Xác định đúng chủ ngữ chính trước mệnh đề quan hệ (The clothing company - số ít) để chia động từ chính số ít; câu có tân ngữ phía sau nên phải chọn thể chủ động.",
+        "whyCorrect": "\"has been exploring\" chia số ít (\"has\") khớp với chủ ngữ chính \"The clothing company\" và ở thể chủ động khớp với tân ngữ \"the possibility\".",
+        "distractorBreakdown": {
+          "explore": "Bẫy hòa hợp chủ-vị: danh từ \"products\" nằm trong mệnh đề quan hệ; chủ ngữ chính là \"The clothing company\" (số ít) nên không đi với \"explore\".",
+          "was explored": "Dạng bị động không phù hợp vì phía sau có tân ngữ trực tiếp \"the possibility\".",
+          "exploring": "V-ing đứng một mình thiếu trợ động từ không thể làm động từ chính cho câu."
+        }
+      },
+      "id": "ex_07"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Our company policy requested that employees ______ in accordance with federal safety regulations at all times.",
+      "options": [
+        "acting",
+        "acted",
+        "are acting",
+        "act"
+      ],
+      "correctAnswer": "act",
+      "explanation": {
+        "translation": "Chính sách công ty chúng tôi đã yêu cầu nhân viên phải hành động tuân thủ các quy định an toàn liên bang vào mọi lúc.",
+        "keySignal": "\"requested that employees ______\"",
+        "rule": "Thức giả định (Subjunctive): sau các động từ yêu cầu/đề nghị (request, require, suggest, recommend, insist...) + that + S + (should) + V-inf (động từ nguyên mẫu không to, bất kể chủ ngữ số ít/nhiều hay thì quá khứ ở mệnh đề chính).",
+        "whyCorrect": "\"act\" là động từ nguyên mẫu không \"to\" đúng chuẩn thức giả định sau cấu trúc \"requested that + S + V-inf\".",
+        "distractorBreakdown": {
+          "acting": "V-ing không làm động từ chính cho mệnh đề danh ngữ sau \"that employees\".",
+          "acted": "Bẫy lùi thì: thấy \"requested\" ở quá khứ dễ chọn \"acted\", nhưng sau động từ cầu khiến \"request + that + S\" phải dùng nguyên mẫu giả định.",
+          "are acting": "Không chia thì hiện tại tiếp diễn trong mệnh đề giả định sau \"requested that\"."
+        }
+      },
+      "id": "ex_08"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Those who want to receive the document should call the manager and request that the document ____ to the office.",
+      "options": [
+        "be sent",
+        "were sent",
+        "is sent",
+        "will send"
+      ],
+      "correctAnswer": "be sent",
+      "explanation": {
+        "translation": "Những ai muốn nhận tài liệu nên gọi cho người quản lý và yêu cầu tài liệu đó được gửi đến văn phòng.",
+        "keySignal": "request that the document ____ to the office",
+        "rule": "Thức giả định: S1 + request/suggest/recommend + that + S2 + (should) + V nguyên mẫu.",
+        "whyCorrect": "Cấu trúc giả định sau động từ request that đòi hỏi động từ ở dạng nguyên mẫu không chia (bare infinitive). Vì tài liệu được gửi đi (bị động), dạng chuẩn là be sent.",
+        "distractorBreakdown": {
+          "were sent": "Sai về cả thì quá khứ và quy tắc thức giả định không chia thì sau request that.",
+          "is sent": "Bẫy chia động từ theo chủ ngữ số ít the document, nhưng sau request that động từ phải ở dạng nguyên mẫu.",
+          "will send": "Sai nghĩa chủ động và không dùng will trong mệnh đề giả định sau request that."
+        }
+      },
+      "id": "ex_09"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Our engineering consortium lost the high-profile municipal tender because the submission portal closed while our team was waiting for file conversion; we should <u>_______</u> (upload) the digital blueprints at least two hours earlier.",
-      "options": [],
-      "correctAnswer": "have uploaded",
+      "prompt": "_____ your travel agent or Hertz to determine the amount of all charges applicable to your rental.",
+      "options": [
+        "Call",
+        "To call",
+        "Calling",
+        "Called"
+      ],
+      "correctAnswer": "Call",
       "explanation": {
-        "translation": "Tập đoàn kỹ thuật của chúng ta đã vuột mất gói thầu đô thị danh giá vì cổng nộp hồ sơ đã đóng trong khi nhóm của chúng ta đang chờ chuyển đổi định dạng tệp; đáng lẽ ra chúng ta phải tải lên các bản thiết kế kỹ thuật số sớm hơn ít nhất hai tiếng.",
-        "keySignal": "Sự việc thất bại đã xảy ra trong quá khứ (<mark>lost the tender</mark>, <mark>portal closed</mark>), đi kèm modal verb <mark>should</mark> biểu thị sự ân hận, nuối tiếc.",
-        "rule": "Chỉ trích / nuối tiếc về một việc đáng lẽ nên làm trong quá khứ nhưng không làm: S + should + HAVE + V3/ed.",
-        "whyCorrect": "Thực tế trong quá khứ nhóm kỹ thuật đã không tải tài liệu lên sớm. Đi với 'should' đã có sẵn trước chỗ trống, hình thức chuẩn xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'have uploaded'</span>.",
+        "translation": "Hãy gọi cho đại lý du lịch của bạn hoặc hãng Hertz để xác định số tiền của tất cả các khoản phí áp dụng cho việc thuê xe của bạn.",
+        "keySignal": "_____ your travel agent or Hertz to determine ...",
+        "rule": "Câu mệnh lệnh (hướng dẫn/đề nghị): bắt đầu trực tiếp bằng động từ nguyên mẫu không to.",
+        "whyCorrect": "Toàn câu không có chủ ngữ và không có động từ chia thì nào khác (to determine chỉ mục đích), nên đây là câu mệnh lệnh, bắt buộc mở đầu bằng động từ nguyên mẫu Call.",
         "distractorBreakdown": {
-          "upload (V-bare)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'should upload' chỉ lời khuyên cho hiện tại hoặc tương lai, trong khi việc nộp thầu đã kết thúc thất bại trong quá khứ.",
-          "be uploaded": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể vì chủ ngữ 'we' là chủ thể thực hiện hành động tải tệp (chủ động), không dùng thể bị động.",
-          "had uploaded": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì sau modal verb 'should' không bao giờ tồn tại hình thái quá khứ 'had'."
+          "To call": "To V đầu câu chỉ mục đích thì phía sau phải có một mệnh đề chính có chủ ngữ và động từ chia thì.",
+          "Calling": "Danh động từ làm chủ ngữ cần động từ chia thì chính phía sau, nhưng to determine chỉ là cụm mục đích.",
+          "Called": "V3/ed đầu câu dùng để rút gọn mệnh đề trạng ngữ bị động, đòi hỏi có mệnh đề chính theo sau."
         }
-      }
+      },
+      "id": "ex_10"
     },
     {
-      "id": "ex_14",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "The logistics supervisor realized upon arrival that he needn't <u>_______</u> (expedite) the freight shipment because the destination seaport was closed for scheduled maintenance until next Tuesday.",
-      "options": [],
-      "correctAnswer": "have expedited",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The current employee handbook _______ detailed guidelines for employee performance reviews.",
+      "options": [
+        "contain",
+        "was contained",
+        "contains",
+        "containing"
+      ],
+      "correctAnswer": "contains",
       "explanation": {
-        "translation": "Người giám sát hậu cần đã nhận ra khi đến nơi rằng anh ấy đáng lẽ không cần phải gửi chuyển phát hỏa tốc lô hàng vì cảng biển đích đã đóng cửa để bảo trì định kỳ cho đến thứ Ba tuần sau.",
-        "keySignal": "Cụm <mark>realized upon arrival</mark> chứng minh người giám sát đã hoàn thành việc gửi hàng hỏa tốc rồi mới nhận ra sự thật là cảng biển đóng cửa. Trợ động từ 'needn't' đã đứng trước khoảng trống.",
-        "rule": "Diễn tả hành động thừa thãi đã trót thực hiện trong quá khứ: S + needn't + HAVE + V3/ed.",
-        "whyCorrect": "Hành vi gửi hỏa tốc đã thực sự xảy ra và gây lãng phí chi phí không cần thiết. Sau 'needn't' có sẵn, dạng thức chuẩn xác là <span style=\"color: #22c55e; font-weight: bold;\">'have expedited'</span>.",
+        "translation": "Cuốn sổ tay nhân viên hiện tại chứa đựng các hướng dẫn chi tiết cho việc đánh giá hiệu suất làm việc của nhân viên.",
+        "keySignal": "The current employee handbook _______ detailed guidelines",
+        "rule": "Chủ ngữ danh từ số ít + động từ hiện tại đơn thêm -s (chủ động khi có tân ngữ theo sau).",
+        "whyCorrect": "Chủ ngữ The current employee handbook là danh từ số ít và có cụm danh từ tân ngữ detailed guidelines phía sau, nên cần động từ chính chia thì hiện tại đơn số ít dạng chủ động là contains.",
         "distractorBreakdown": {
-          "expedite (V-bare)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'needn't expedite' mang ý nghĩa không cần làm ở hiện tại hoặc tương lai, không thể hiện được việc anh ta đã trót gửi hỏa tốc trong quá khứ.",
-          "to expedite": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> nghiêm trọng vì sau 'needn't' đóng vai trò modal verb tuyệt đối không dùng to-infinitive.",
-          "had expedited": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì sau 'needn't' không bao giờ đi với 'had'."
+          "contain": "Động từ dạng số nhiều, không hòa hợp với chủ ngữ số ít handbook.",
+          "was contained": "Thể bị động; phía sau có tân ngữ trực tiếp detailed guidelines nên câu phải ở dạng chủ động.",
+          "containing": "V-ing đứng một mình không làm động từ chính chia thì cho câu."
         }
-      }
+      },
+      "id": "ex_11"
     },
     {
-      "id": "ex_15",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "Since the vault was equipped with biometric scanners and military-grade encryption, the cybercriminals could not <u>_______</u> (breach) the mainframe without obtaining an administrative cryptographic key.",
-      "options": [],
-      "correctAnswer": "have breached",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Northeast Community Finance _______ an online system in order to shorten service lines at branch locations.",
+      "options": [
+        "to be implementing",
+        "has implemented",
+        "is implemented",
+        "have been implementing"
+      ],
+      "correctAnswer": "has implemented",
       "explanation": {
-        "translation": "Vì căn hầm được trang bị máy quét sinh trắc học và mã hóa cấp quân sự, những tên tội phạm mạng chắc chắn không thể nào đã xâm nhập được vào hệ thống máy chủ nếu không có được khóa mật mã quản trị.",
-        "keySignal": "Căn cứ bảo mật tuyệt đối trong quá khứ (<mark>was equipped with biometric scanners and military-grade encryption</mark>), kết hợp modal verb <mark>could not</mark> đã có sẵn.",
-        "rule": "Khẳng định điều bất khả thi đã không thể diễn ra trong quá khứ: S + could not + HAVE + V3/ed.",
-        "whyCorrect": "Hệ thống bảo mật tối tân khiến việc xâm nhập hệ thống trong quá khứ là điều bất khả thi nếu thiếu chìa khóa. Sau 'could not' cho sẵn, dạng thức hoàn thành <span style=\"color: #22c55e; font-weight: bold;\">'have breached'</span> là đáp án duy nhất đúng.",
+        "translation": "Tổ chức Tài chính Cộng đồng Northeast đã triển khai một hệ thống trực tuyến nhằm rút ngắn hàng chờ dịch vụ tại các chi nhánh.",
+        "keySignal": "Northeast Community Finance _______ an online system",
+        "rule": "Tên riêng công ty/tổ chức luôn tính là chủ ngữ số ít; có tân ngữ theo sau thì dùng thể chủ động.",
+        "whyCorrect": "Chủ ngữ Northeast Community Finance là tên một tổ chức (số ít) và có tân ngữ an online system theo sau nên cần động từ chính số ít ở thể chủ động, chỉ có has implemented đáp ứng đủ.",
         "distractorBreakdown": {
-          "breach (V-bare)": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> vì 'could not breach' chỉ khả năng chung hoặc giả định, không nhấn mạnh tính hoàn tất của sự việc suy đoán trong quá khứ.",
-          "be breached": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thể vì chủ ngữ là 'the cybercriminals' (kẻ tấn công - thể chủ động), không dùng thể bị động.",
-          "had breached": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> quy tắc kết hợp thì vì sau modal verb bắt buộc dùng nguyên mẫu không chia 'have'."
+          "to be implementing": "Dạng nguyên mẫu có to, không làm động từ chính cho câu.",
+          "is implemented": "Thể bị động, sai vì phía sau có tân ngữ trực tiếp an online system.",
+          "have been implementing": "Dùng trợ động từ số nhiều have, không hợp với tên công ty số ít Northeast Community Finance."
         }
-      }
+      },
+      "id": "ex_12"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Tokyo International Airport offers a free shuttle bus service for passengers that _______ the international and domestic flight terminals.",
+      "options": [
+        "connect",
+        "connects",
+        "connecting",
+        "connected"
+      ],
+      "correctAnswer": "connects",
+      "explanation": {
+        "translation": "Sân bay Quốc tế Tokyo cung cấp dịch vụ xe buýt đưa đón miễn phí cho hành khách, dịch vụ mà kết nối nhà ga quốc tế và nhà ga nội địa.",
+        "keySignal": "offers a free shuttle bus service for passengers that _______ the international and domestic flight terminals",
+        "rule": "Hòa hợp chủ-vị trong mệnh đề quan hệ: xác định đúng danh từ tiền ngữ thật sự theo nghĩa (service số ít), tránh bẫy danh từ đứng ngay sát trước (passengers).",
+        "whyCorrect": "Xét theo nghĩa, đối tượng kết nối hai nhà ga là dịch vụ xe buýt (a free shuttle bus service - số ít) chứ không phải hành khách (passengers). Do đó động từ trong mệnh đề quan hệ chia số ít hiện tại đơn là connects.",
+        "distractorBreakdown": {
+          "connect": "Bẫy hòa hợp theo danh từ số nhiều passengers đứng ngay trước that, nhưng nghĩa thực chất là dịch vụ xe buýt kết nối hai nhà ga.",
+          "connecting": "V-ing không thể làm động từ chính chia thì cho mệnh đề quan hệ sau đại từ that.",
+          "connected": "Thì quá khứ đơn, không đồng nhất với sự thật hiện tại đang dùng offers ở vế trước."
+        }
+      },
+      "id": "ex_13"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "While he is not enthusiastic about the suggestions, Mr. Shang _______ them.",
+      "options": [
+        "considering",
+        "to consider",
+        "will consider",
+        "consider"
+      ],
+      "correctAnswer": "will consider",
+      "explanation": {
+        "translation": "Mặc dù không mấy hào hứng với các đề xuất đó, ông Shang vẫn sẽ xem xét chúng.",
+        "keySignal": "Mr. Shang _______ them",
+        "rule": "Mệnh đề chính cần một động từ chia thì (finite verb) phù hợp với chủ ngữ số ít Mr. Shang.",
+        "whyCorrect": "Mệnh đề chính có chủ ngữ là Mr. Shang và thiếu động từ chia thì. Trong 4 đáp án, chỉ có will consider là động từ chia thì hợp ngữ pháp (consider sai ngôi số ít, hai dạng còn lại không chia thì).",
+        "distractorBreakdown": {
+          "considering": "V-ing đứng một mình không làm động từ chính chia thì cho chủ ngữ Mr. Shang.",
+          "to consider": "Động từ nguyên mẫu có to, không chia thì làm động từ chính.",
+          "consider": "Động từ nguyên thể/số nhiều, không hợp với chủ ngữ ngôi thứ ba số ít Mr. Shang ở hiện tại đơn."
+        }
+      },
+      "id": "ex_14"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr. Hodges _______ that volunteers sign up to assist with the Hannock River cleanup by Friday.",
+      "options": [
+        "requesting",
+        "to be requested",
+        "requests",
+        "to request"
+      ],
+      "correctAnswer": "requests",
+      "explanation": {
+        "translation": "Ông Hodges yêu cầu rằng các tình nguyện viên đăng ký hỗ trợ dọn dẹp sông Hannock chậm nhất là vào thứ Sáu.",
+        "keySignal": "Mr. Hodges _______ that volunteers sign up",
+        "rule": "Chủ ngữ ngôi thứ ba số ít + động từ chính hiện tại đơn thêm -s (requests).",
+        "whyCorrect": "Câu đang thiếu động từ chính chia thì cho chủ ngữ số ít Mr. Hodges, nên chọn động từ hiện tại đơn số ít requests (mệnh đề sau that dùng thức giả định với động từ nguyên mẫu sign up).",
+        "distractorBreakdown": {
+          "requesting": "V-ing đứng một mình thiếu trợ động từ, không làm động từ chính cho câu.",
+          "to be requested": "Động từ nguyên mẫu có to, không chia thì và sai nghĩa bị động.",
+          "to request": "Động từ nguyên mẫu có to, không làm động từ chính cho chủ ngữ Mr. Hodges."
+        }
+      },
+      "id": "ex_15"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The conference fee _______ admittance to more than twenty workshops and seminars.",
+      "options": [
+        "include",
+        "includes",
+        "is included",
+        "including"
+      ],
+      "correctAnswer": "includes",
+      "explanation": {
+        "translation": "Phí tham dự hội nghị bao gồm quyền vào cửa hơn hai mươi buổi hội thảo và chuyên đề.",
+        "keySignal": "The conference fee _______ admittance to",
+        "rule": "Hòa hợp chủ-vị & Chia động từ: Chủ ngữ danh từ số ít + V-s/es (thì hiện tại đơn, mang nghĩa chủ động khi có tân ngữ theo sau).",
+        "whyCorrect": "Chủ ngữ 'The conference fee' là danh từ số ít, theo sau có tân ngữ 'admittance' nên chia động từ chủ động ở thì hiện tại đơn dạng số ít là 'includes'.",
+        "distractorBreakdown": {
+          "include": "Sai hòa hợp chủ-vị: động từ chia số nhiều không phù hợp với chủ ngữ số ít 'The conference fee'.",
+          "is included": "Sai thể: phía sau có tân ngữ trực tiếp 'admittance' (quyền vào cửa) nên câu mang nghĩa chủ động, không chia bị động.",
+          "including": "Thiếu động từ chính chia thì cho mệnh đề."
+        }
+      },
+      "id": "ex_16"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "This week’s issue includes a review of jogging accessories that ______ in detail the differences in functionality, price, and durability.",
+      "options": [
+        "have analyzed",
+        "analyzes",
+        "analyze",
+        "is analyzed"
+      ],
+      "correctAnswer": "analyzes",
+      "explanation": {
+        "translation": "Số báo tuần này bao gồm một bài đánh giá về các phụ kiện chạy bộ mà phân tích chi tiết những điểm khác biệt về chức năng, giá cả và độ bền.",
+        "keySignal": "a review of jogging accessories that ______ in detail the differences",
+        "rule": "Hòa hợp chủ-vị trong mệnh đề quan hệ (N1 + of + N2 + that + V): xác định đúng danh từ mà 'that' thay thế dựa vào nghĩa để chia động từ theo N1 hay N2.",
+        "whyCorrect": "Bẫy tiền ngữ trong mệnh đề quan hệ: đối tượng 'phân tích chi tiết sự khác biệt' là 'a review' (bài đánh giá - số ít), không phải 'jogging accessories'. Do có tân ngữ 'the differences' nên chia chủ động số ít là 'analyzes'.",
+        "distractorBreakdown": {
+          "have analyzed": "Sai hòa hợp chủ-vị: động từ số nhiều khớp với 'accessories' nhưng không khớp với chủ ngữ thực sự là danh từ số ít 'a review'.",
+          "analyze": "Sai hòa hợp chủ-vị: động từ nguyên mẫu/số nhiều không hòa hợp với tiền ngữ số ít 'a review'.",
+          "is analyzed": "Sai thể: phía sau có tân ngữ trực tiếp 'the differences' nên động từ phải ở thể chủ động, không chia bị động."
+        }
+      },
+      "id": "ex_17"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Authorities _______ a warning to drivers about poor road conditions caused by the recent storm.",
+      "options": [
+        "is issuing",
+        "was issued",
+        "will be issued",
+        "have issued"
+      ],
+      "correctAnswer": "have issued",
+      "explanation": {
+        "translation": "Nhà chức trách đã ban hành cảnh báo cho các tài xế về tình trạng đường xấu do cơn bão gần đây gây ra.",
+        "keySignal": "Authorities _______ a warning to drivers",
+        "rule": "Chủ ngữ danh từ số nhiều (Authorities) đi với động từ chia ở dạng số nhiều; có tân ngữ trực tiếp phía sau (a warning) nên chia thể chủ động.",
+        "whyCorrect": "'Authorities' là chủ ngữ số nhiều và có tân ngữ 'a warning' phía sau, chỉ có 'have issued' vừa chia số nhiều vừa ở thể chủ động.",
+        "distractorBreakdown": {
+          "is issuing": "Động từ số ít 'is', không hòa hợp với chủ ngữ số nhiều 'Authorities'.",
+          "was issued": "Vừa sai số ít ('was'), vừa ở dạng bị động trong khi phía sau có tân ngữ trực tiếp 'a warning'.",
+          "will be issued": "Dạng bị động, không phù hợp vì chủ ngữ 'Authorities' thực hiện hành động và phía sau có tân ngữ 'a warning'."
+        }
+      },
+      "id": "ex_18"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Digital videos _______ larger amount of data than most other applications, especially when they are viewed in high definition.",
+      "options": [
+        "requiring",
+        "to require",
+        "having required",
+        "require"
+      ],
+      "correctAnswer": "require",
+      "explanation": {
+        "translation": "Video kỹ thuật số đòi hỏi lượng dữ liệu lớn hơn hầu hết các ứng dụng khác, đặc biệt là khi được xem ở độ phân giải cao.",
+        "keySignal": "Digital videos _______ larger amount of data than ...",
+        "rule": "Một câu hoàn chỉnh bắt buộc phải có ít nhất một động từ chính chia thì hòa hợp với chủ ngữ (Digital videos là danh từ số nhiều -> V nguyên mẫu ở hiện tại đơn).",
+        "whyCorrect": "Mệnh đề chính chưa có động từ chính. Chủ ngữ Digital videos là số nhiều và câu nêu sự thật hiển nhiên nên chọn động từ chia hiện tại đơn số nhiều: require.",
+        "distractorBreakdown": {
+          "requiring": "Hiện tại phân từ, không thể đứng làm động từ chính chia thì cho câu.",
+          "to require": "Động từ nguyên mẫu có to, không làm động từ chính của mệnh đề.",
+          "having required": "Phân từ hoàn thành, không phải động từ chính chia thì của câu."
+        }
+      },
+      "id": "ex_19"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "prompt": "Some members of the board suggested that the acquisition of JMG Inc. _______ due to the economic situation.",
+      "options": [
+        "were postponed",
+        "be postponed",
+        "should postpone",
+        "has been postponing"
+      ],
+      "correctAnswer": "be postponed",
+      "explanation": {
+        "translation": "Một số thành viên hội đồng quản trị đã đề xuất rằng thương vụ mua lại JMG Inc. nên được hoãn lại do tình hình kinh tế.",
+        "keySignal": "suggested that the acquisition ... _______ due to",
+        "rule": "Thức giả định (Subjunctive): sau các động từ đề xuất/yêu cầu (suggest, recommend, insist, demand, propose...) + that + S + (should) + V nguyên mẫu. Nếu bị động dùng (should) + be + V3/ed.",
+        "whyCorrect": "Sau cấu trúc \"suggested that\", động từ trong mệnh đề phụ phải ở dạng nguyên mẫu giả định (bỏ should). Vì thương vụ bị hoãn (bị động), đáp án chuẩn là be postponed.",
+        "distractorBreakdown": {
+          "were postponed": "Chia thì quá khứ số nhiều, sai cả hòa hợp chủ-vị với acquisition (số ít) lẫn cấu trúc thức giả định sau suggest that.",
+          "should postpone": "Mang nghĩa chủ động, sai vì chủ ngữ the acquisition (thương vụ mua lại) không thể tự trì hoãn mà phải bị hoãn lại.",
+          "has been postponing": "Hiện tại hoàn thành tiếp diễn chủ động, sai cấu trúc giả định và sai nghĩa bị động."
+        }
+      },
+      "id": "ex_20"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "_______ up to five minutes before logging in to your online account again after changing your password.",
+      "options": [
+        "To allow",
+        "Allowing",
+        "Allow",
+        "Allows"
+      ],
+      "correctAnswer": "Allow",
+      "explanation": {
+        "translation": "Hãy chờ tối đa năm phút trước khi đăng nhập lại vào tài khoản trực tuyến của bạn sau khi đổi mật khẩu.",
+        "keySignal": "_______ up to five minutes before logging in...",
+        "rule": "Câu mệnh lệnh (hướng dẫn/yêu cầu) bắt đầu bằng động từ nguyên mẫu không 'to' (V-bare).",
+        "whyCorrect": "Cả câu không có chủ ngữ và động từ chính, là câu mệnh lệnh hướng dẫn thao tác nên đứng đầu câu phải là V-bare 'Allow'.",
+        "distractorBreakdown": {
+          "To allow": "Động từ nguyên mẫu có 'to' chỉ mục đích, không tạo thành câu mệnh lệnh hoàn chỉnh khi thiếu động từ chính.",
+          "Allowing": "Danh động từ làm chủ ngữ cần có động từ chính chia thì theo sau, nhưng cả câu không có động từ chính.",
+          "Allows": "Động từ chia ngôi thứ 3 số ít cần có chủ ngữ đứng trước."
+        }
+      },
+      "id": "ex_21"
     }
   ]
 }

@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Flanki - Danh mục Ngữ pháp</title>
-<meta name="description" content="Danh mục bài học ngữ pháp tiếng Anh theo cấp độ với tiến độ làm bài và hàng đợi ôn lỗi sai." />
+<meta name="description" content="Danh mục 25 chuyên đề ngữ pháp TOEIC Ms. Thanh & Listening Part 1-2 với tiến độ thực, hàng đợi Ghost/Due và Sổ tay tra cứu nhanh." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -14,13 +14,13 @@
 tailwind.config={theme:{extend:{fontFamily:{sans:['"Be Vietnam Pro"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
 </script>
 <style>
-/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.0.0 */
-/* Critique: unified progress+mistake callout card and adaptive-height unit cards replace rigid 185px 4-pill boxes */
-:root{--bg-page:#FCFCFD;--bg-page-blur:rgba(252,252,253,0.95);--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--rating-again-soft:#FEF2F2;--rating-again-ink:#991B1B;--rating-again-line:#FECACA;--rating-hard-soft:#FFFBEB;--rating-hard-ink:#92400E;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
+/* Hallmark · shape: app screen · genre: modern-minimal · built: Flanki · redesign: polish · v2.1.0 */
+/* Critique: updated 25-unit / 902-question catalog, header Cheatsheet action, dual Ghost+Due action strip, Bookmark state, and Listening Part 1 unit card */
+:root{--bg-page:#FCFCFD;--bg-page-blur:rgba(252,252,253,0.95);--bg-card:#FCFCFD;--bg-subtle:#F3F4F7;--brand-primary:#16171D;--brand-soft:#ECEEF2;--brand-ink:#F8F9FB;--ink-primary:#14151B;--ink-muted:#5E616E;--border-hairline:#E2E4EA;--border-focus:#16171D;--rating-again-soft:#FEF2F2;--rating-again-ink:#991B1B;--rating-again-line:#FECACA;--rating-hard-soft:#FFFBEB;--rating-hard-ink:#92400E;--rating-easy-soft:#F0FDF4;--rating-easy-ink:#166534;--rating-good-soft:#EFF6FF;--rating-good-ink:#1E40AF;--shadow-card:0 1px 2px rgba(20,21,27,0.05);--font-sans:"Be Vietnam Pro",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;}
 html,body{overflow-x:clip;margin:0;padding:0;background-color:var(--bg-page);color:var(--ink-primary);font-family:var(--font-sans);min-height:100dvh;}
 .bg-page{background-color:var(--bg-page);}.bg-page-blur{background-color:var(--bg-page-blur);}.bg-card{background-color:var(--bg-card);}.bg-subtle{background-color:var(--bg-subtle);}.bg-brand{background-color:var(--brand-primary);}.bg-brand-soft{background-color:var(--brand-soft);}
-.bg-again-soft{background-color:var(--rating-again-soft);}.bg-hard-soft{background-color:var(--rating-hard-soft);}.bg-easy-soft{background-color:var(--rating-easy-soft);}
-.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}.text-again-ink{color:var(--rating-again-ink);}.text-hard-ink{color:var(--rating-hard-ink);}.text-easy-ink{color:var(--rating-easy-ink);}
+.bg-again-soft{background-color:var(--rating-again-soft);}.bg-hard-soft{background-color:var(--rating-hard-soft);}.bg-easy-soft{background-color:var(--rating-easy-soft);}.bg-good-soft{background-color:var(--rating-good-soft);}
+.text-ink{color:var(--ink-primary);}.text-ink-muted{color:var(--ink-muted);}.text-brand-ink{color:var(--brand-ink);}.text-again-ink{color:var(--rating-again-ink);}.text-hard-ink{color:var(--rating-hard-ink);}.text-easy-ink{color:var(--rating-easy-ink);}.text-good-ink{color:var(--rating-good-ink);}
 .border-hairline{border-color:var(--border-hairline);}.border-again-line{border-color:var(--rating-again-line);}.divide-hairline>:not([hidden])~:not([hidden]){border-color:var(--border-hairline);}
 .shadow-card{box-shadow:var(--shadow-card);}.font-sans{font-family:var(--font-sans);}.font-mono{font-family:var(--font-mono);}
 .hover-subtle:hover{background-color:var(--bg-subtle);}.hover-brand-soft:hover{background-color:var(--brand-soft);}.hover-ink:hover{color:var(--ink-primary);}.ph-muted::placeholder{color:var(--ink-muted);}
@@ -45,62 +45,73 @@ button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-
 <div class="flex items-center gap-2 min-w-0">
 <span class="material-symbols-outlined text-[20px] text-ink shrink-0" aria-hidden="true">menu_book</span>
 <h1 class="text-[18px] font-bold tracking-[-0.02em] text-ink truncate">Ngữ pháp</h1>
-<span class="inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-semibold bg-subtle text-ink-muted tabular-nums whitespace-nowrap shrink-0">36 bài</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-semibold bg-subtle text-ink-muted tabular-nums whitespace-nowrap shrink-0">25 bài</span>
 </div>
-<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-subtle text-ink-muted text-[12px] font-medium tabular-nums whitespace-nowrap shrink-0">540 câu</span>
+<div class="flex items-center gap-2 shrink-0">
+<button type="button" aria-label="Mở sổ tay tra cứu nhanh" class="min-h-[40px] px-2.5 rounded-lg border border-hairline bg-card text-ink text-[12px] font-semibold inline-flex items-center gap-1 hover-subtle transition-colors whitespace-nowrap shrink-0">
+<span class="material-symbols-outlined text-[16px]" aria-hidden="true">dictionary</span>
+<span>Tra cứu</span>
+</button>
+</div>
 </div>
 </header>
 <main class="w-full max-w-[960px] mx-auto px-4 pt-4 pb-6 flex-1 flex flex-col gap-5">
 <section class="w-full rounded-xl border border-hairline bg-card shadow-card overflow-hidden">
 <div class="p-4 flex flex-col gap-2">
 <div class="flex items-center justify-between text-[13px] gap-2">
-<span class="text-ink-muted font-medium">Đã thành thạo <strong class="text-ink font-semibold tabular-nums">148 / 540</strong> câu</span>
-<span class="font-semibold text-ink tabular-nums">27%</span>
+<span class="text-ink-muted font-medium">Đã thành thạo <strong class="text-ink font-semibold tabular-nums">218 / 902</strong> câu</span>
+<span class="font-semibold text-ink tabular-nums">24%</span>
 </div>
-<div class="w-full h-1.5 rounded-full bg-subtle overflow-hidden" role="progressbar" aria-valuenow="27" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ ngữ pháp">
-<div class="h-full bg-brand rounded-full" style="width:27%"></div>
+<div class="w-full h-1.5 rounded-full bg-subtle overflow-hidden" role="progressbar" aria-valuenow="24" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ ngữ pháp">
+<div class="h-full bg-brand rounded-full" style="width:24%"></div>
 </div>
 </div>
-<div class="px-4 py-3 border-t border-hairline bg-again-soft flex items-center justify-between gap-3">
+<div class="px-4 py-3 border-t border-hairline bg-again-soft flex items-center justify-between gap-2">
 <div class="flex items-center gap-2 min-w-0">
 <span class="material-symbols-outlined text-[18px] text-again-ink shrink-0" aria-hidden="true">replay</span>
-<span class="text-[13px] font-semibold text-again-ink truncate">5 lỗi sai và 12 câu cần ôn</span>
+<span class="text-[13px] font-semibold text-again-ink truncate">5 lỗi sai, 12 cần ôn</span>
 </div>
-<a href="#ghost-review" class="whitespace-nowrap inline-flex items-center gap-1 min-h-[36px] px-2.5 rounded-lg text-again-ink text-[13px] font-semibold shrink-0 hover-subtle transition-colors">
+<div class="flex items-center gap-1 shrink-0">
+<a href="#due-review" class="whitespace-nowrap inline-flex items-center min-h-[36px] px-2 rounded-lg text-ink text-[12px] font-semibold hover-subtle transition-colors">Cần ôn</a>
+<a href="#ghost-review" class="whitespace-nowrap inline-flex items-center gap-0.5 min-h-[36px] px-2 rounded-lg text-again-ink text-[12px] font-semibold hover-subtle transition-colors">
 <span>Ôn lỗi sai</span>
 <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
 </a>
+</div>
 </div>
 </section>
 <section class="flex flex-col gap-3">
 <div class="relative w-full">
 <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[20px] text-ink-muted pointer-events-none" aria-hidden="true">search</span>
-<input type="search" aria-label="Tìm bài ngữ pháp" placeholder="Tìm bài ngữ pháp, chủ đề..." class="w-full h-11 pl-10 pr-3 rounded-lg border border-hairline bg-card text-[14px] text-ink ph-muted transition-colors" />
+<input type="search" aria-label="Tìm bài ngữ pháp" placeholder="Tìm bài ngữ pháp, chủ đề TOEIC..." class="w-full h-11 pl-10 pr-3 rounded-lg border border-hairline bg-card text-[14px] text-ink ph-muted transition-colors" />
 </div>
 <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
-<button type="button" class="min-h-[36px] px-3.5 rounded-full bg-brand-soft border border-hairline text-ink text-[13px] font-semibold whitespace-nowrap shrink-0 tabular-nums">Tất cả 36</button>
-<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink-muted text-[13px] font-medium whitespace-nowrap shrink-0 tabular-nums transition-colors">Cơ bản 8</button>
-<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink-muted text-[13px] font-medium whitespace-nowrap shrink-0 tabular-nums transition-colors">Trung cấp 17</button>
-<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink-muted text-[13px] font-medium whitespace-nowrap shrink-0 tabular-nums transition-colors">Nâng cao 11</button>
+<button type="button" class="min-h-[36px] px-3.5 rounded-full bg-brand-soft border border-hairline text-ink text-[13px] font-semibold whitespace-nowrap shrink-0 tabular-nums">Tất cả 25</button>
+<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink-muted text-[13px] font-medium whitespace-nowrap shrink-0 tabular-nums transition-colors">Cơ bản 16</button>
+<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink-muted text-[13px] font-medium whitespace-nowrap shrink-0 tabular-nums transition-colors">Trung cấp 5</button>
+<button type="button" class="min-h-[36px] px-3.5 rounded-full border border-hairline bg-card hover-subtle text-ink-muted text-[13px] font-medium whitespace-nowrap shrink-0 tabular-nums transition-colors">Nâng cao 4</button>
 </div>
 </section>
 <section class="flex flex-col gap-3">
 <div class="flex items-center justify-between">
-<h2 class="text-[16px] font-bold text-ink tabular-nums">Thì tiếng Anh (12)</h2>
+<h2 class="text-[16px] font-bold text-ink tabular-nums">Giáo trình Ms. Thanh (16)</h2>
 <span class="text-[12px] text-ink-muted font-medium">Lộ trình ưu tiên</span>
 </div>
 <article class="unit-card">
 <div class="flex items-center justify-between gap-2">
-<span class="text-[12px] font-medium text-ink-muted">Unit 01 · Cơ bản</span>
-<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-again-soft text-again-ink text-[12px] font-semibold tabular-nums whitespace-nowrap shrink-0">3 lỗi sai</span>
+<span class="text-[12px] font-medium text-ink-muted truncate">Unit 01 · Cơ bản</span>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-again-soft text-again-ink text-[12px] font-semibold tabular-nums whitespace-nowrap">2 lỗi sai</span>
+<span class="material-symbols-outlined text-[16px] text-ink" style="font-variation-settings:'FILL' 1" aria-hidden="true">bookmark</span>
+</div>
 </div>
 <div class="min-w-0">
-<h3 class="text-[16px] font-semibold text-ink leading-snug">Present Simple vs. Present Continuous</h3>
-<p class="text-[13px] text-ink-muted mt-0.5">Hiện tại đơn và Hiện tại tiếp diễn</p>
+<h3 class="text-[16px] font-semibold text-ink leading-snug">Thì trong tiếng Anh</h3>
+<p class="text-[13px] text-ink-muted mt-0.5">Tenses &amp; Bảng ĐT bất quy tắc</p>
 </div>
 <div class="flex items-center gap-3">
-<div class="flex-1 h-1.5 rounded-full bg-subtle overflow-hidden"><div class="h-full bg-brand rounded-full" style="width:73%"></div></div>
-<span class="text-[12px] text-ink-muted font-medium tabular-nums whitespace-nowrap shrink-0">11/15 câu · 73%</span>
+<div class="flex-1 h-1.5 rounded-full bg-subtle overflow-hidden"><div class="h-full bg-brand rounded-full" style="width:34%"></div></div>
+<span class="text-[12px] text-ink-muted font-medium tabular-nums whitespace-nowrap shrink-0">24/71 câu · 34%</span>
 </div>
 <div class="flex items-center gap-2 pt-1">
 <a href="#theory-01" class="unit-btn-sec flex-1"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">auto_stories</span><span>Lý thuyết</span></a>
@@ -109,38 +120,38 @@ button:disabled{background-color:var(--bg-subtle);color:var(--ink-muted);border-
 </article>
 <article class="unit-card">
 <div class="flex items-center justify-between gap-2">
-<span class="text-[12px] font-medium text-ink-muted">Unit 02 · Cơ bản</span>
-<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-easy-soft text-easy-ink text-[12px] font-semibold whitespace-nowrap shrink-0">Đã thuộc</span>
+<span class="text-[12px] font-medium text-ink-muted truncate">Unit 15 · Cơ bản</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg bg-good-soft text-good-ink text-[12px] font-semibold whitespace-nowrap shrink-0"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">headphones</span>Audio &amp; Tranh</span>
 </div>
 <div class="min-w-0">
-<h3 class="text-[16px] font-semibold text-ink leading-snug">Past Simple vs. Past Continuous</h3>
-<p class="text-[13px] text-ink-muted mt-0.5">Quá khứ đơn và Quá khứ tiếp diễn</p>
+<h3 class="text-[16px] font-semibold text-ink leading-snug">Listening Part 1: Mô tả tranh</h3>
+<p class="text-[13px] text-ink-muted mt-0.5">Test 1 đến 4, Chiến lược Hành động &amp; Trạng thái</p>
 </div>
 <div class="flex items-center gap-3">
-<div class="flex-1 h-1.5 rounded-full bg-subtle overflow-hidden"><div class="h-full bg-brand rounded-full" style="width:100%"></div></div>
-<span class="text-[12px] text-easy-ink font-semibold tabular-nums whitespace-nowrap shrink-0">15/15 câu · 100%</span>
+<div class="flex-1 h-1.5 rounded-full bg-subtle overflow-hidden"><div class="h-full bg-brand rounded-full" style="width:33%"></div></div>
+<span class="text-[12px] text-ink-muted font-medium tabular-nums whitespace-nowrap shrink-0">4/12 câu · 33%</span>
 </div>
 <div class="flex items-center justify-between pt-1 border-t border-hairline">
-<a href="#theory-02" class="unit-link"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">auto_stories</span><span>Xem lại lý thuyết</span></a>
-<a href="#practice-02" class="unit-link text-ink"><span>Làm lại</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span></a>
+<a href="#theory-15" class="unit-link"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">auto_stories</span><span>Mẹo nghe</span></a>
+<a href="#practice-15" class="unit-link text-ink"><span>Nghe tiếp</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span></a>
 </div>
 </article>
 <article class="unit-card">
 <div class="flex items-center justify-between gap-2">
-<span class="text-[12px] font-medium text-ink-muted">Unit 03 · Trung cấp</span>
-<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-hard-soft text-hard-ink text-[12px] font-semibold tabular-nums whitespace-nowrap shrink-0">4 cần ôn</span>
+<span class="text-[12px] font-medium text-ink-muted truncate">Unit 17 · Trung cấp</span>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-easy-soft text-easy-ink text-[12px] font-semibold whitespace-nowrap shrink-0">Đã thuộc</span>
 </div>
 <div class="min-w-0">
-<h3 class="text-[16px] font-semibold text-ink leading-snug">Present Perfect vs. Past Simple</h3>
-<p class="text-[13px] text-ink-muted mt-0.5">Hiện tại hoàn thành và Quá khứ đơn</p>
+<h3 class="text-[16px] font-semibold text-ink leading-snug">Động từ khuyết thiếu &amp; Suy đoán</h3>
+<p class="text-[13px] text-ink-muted mt-0.5">Modal Verbs &amp; Modal Perfect</p>
 </div>
 <div class="flex items-center gap-3">
-<div class="flex-1 h-1.5 rounded-full bg-subtle overflow-hidden"><div class="h-full bg-brand rounded-full" style="width:53%"></div></div>
-<span class="text-[12px] text-ink-muted font-medium tabular-nums whitespace-nowrap shrink-0">8/15 câu · 53%</span>
+<div class="flex-1 h-1.5 rounded-full bg-subtle overflow-hidden"><div class="h-full bg-brand rounded-full" style="width:100%"></div></div>
+<span class="text-[12px] text-easy-ink font-semibold tabular-nums whitespace-nowrap shrink-0">20/20 câu · 100%</span>
 </div>
 <div class="flex items-center justify-between pt-1 border-t border-hairline">
-<a href="#theory-03" class="unit-link"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">auto_stories</span><span>Lý thuyết</span></a>
-<a href="#practice-03" class="unit-link text-ink"><span>Tiếp tục làm bài</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span></a>
+<a href="#theory-17" class="unit-link"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">auto_stories</span><span>Xem lại lý thuyết</span></a>
+<a href="#practice-17" class="unit-link text-ink"><span>Làm lại</span><span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span></a>
 </div>
 </article>
 </section>

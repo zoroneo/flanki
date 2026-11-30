@@ -54,6 +54,9 @@ class GrammarExercise {
   final List<String> options;
   @JsonKey(defaultValue: '')
   final String correctAnswer;
+  final String? audioUrl;
+  final String? imageUrl;
+  final String? transcript;
   @JsonKey(readValue: _readExplanation)
   final GrammarExplanation explanation;
 
@@ -64,6 +67,9 @@ class GrammarExercise {
     required this.prompt,
     required this.options,
     required this.correctAnswer,
+    this.audioUrl,
+    this.imageUrl,
+    this.transcript,
     required this.explanation,
   });
 

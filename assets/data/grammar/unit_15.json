@@ -1,214 +1,238 @@
 {
-  "unitId": "unit-15-subject-verb-agreement",
-  "title": "Unit 15: Subject-Verb Agreement (Sự hòa hợp giữa Chủ ngữ và Động từ)",
-  "category": "subject_verb_agreement",
-  "level": 2,
-  "coreConcept": "Tư duy bản xứ về Sự hòa hợp giữa Chủ ngữ và Động từ (Subject-Verb Agreement &mdash; SVA) không dừng lại ở việc đếm số lượng 'nhiều' hay 'ít' một cách cảm tính, mà dựa trên 3 TRỤ CỘT NHẬN THỨC CÚ PHÁP CỐT LÕI:<br/><br/>1. <b>Ảo giác tiếp giáp tuyến tính</b> (<b>Linear Proximity Illusion) vs Danh từ trung tâm (Head Noun</b>):<br/>- Bản chất ảo giác: Trong quá trình làm bài thi (đặc biệt là ETS TOEIC Part 5 & THPTQG Chuyên), thí sinh thường có phản xạ tự nhiên nhìn vào từ nằm ngay sát trước khoảng trống và chia động từ theo từ đó. Đây là 'bẫy khoảng cách' phổ biến nhất.<br/>- Bản chất cú pháp bản xứ: Chủ ngữ quyết định hình thái động từ luôn luôn là DANH TỪ TRUNG TÂM (<i>Head Noun</i>) đứng ở đầu cụm chủ ngữ. Toàn bộ các thành phần đứng xen giữa Head Noun và Động từ vị ngữ chỉ là THÀNH PHẦN NHIỄU CAN THIỆP (<i>Intervening Modifiers</i>), bao gồm: Cụm giới từ (Prepositional Phrases: of, with, in, for, on, under...), Mệnh đề quan hệ xác định hoặc không xác định (Relative Clauses: who, which, that...), Cụm phân từ rút gọn (Participle Phrases: V-ing / V-ed), hoặc Ngữ đồng vị (Appositives nằm giữa hai dấu phẩy).<br/>- Kỹ thuật giải quyết triệt để: Rèn luyện kỹ năng 'Đóng ngoặc đơn tư duy' (<i>Mental Parenthesizing</i>) &mdash; lập tức gạch bỏ hoặc bỏ qua toàn bộ cụm bổ ngữ can thiệp để nối trực tiếp Head Noun với Động từ chính.<br/><br/>2. <b>Đơn vị thống nhất</b> (<b>Single Unit) vs Thành viên riêng lẻ (Individual Members) trong Danh từ tập hợp (Collective Nouns</b>):<br/>- Bản chất nhận thức: Danh từ tập thể (committee, board, jury, team, audience, staff, council, orchestra, family...) đại diện cho một nhóm người hoặc cá thể. Người bản ngữ xác định dạng động từ dựa trên 'Tâm thế hành động' (<i>Action Framing</i>):<br/>&nbsp;&nbsp;• Khi tập thể đó hành động như MỘT KHỐI THỐNG NHẤT (Single Entity) với một quyết định chung, một ý chí đồng thuận (unanimous decision, collective policy) &rarr; Động từ chia SỐ ÍT.<br/>&nbsp;&nbsp;• Khi các thành viên trong tập thể hành động ĐỘC LẬP, RỜI RẠC hoặc CÓ SỰ BẤT ĐỒNG QUAN ĐIỂM (individual actions, divided opinions, performing separate tasks) &rarr; Động từ chia SỐ NHIỀU (trong văn phong quốc tế trang trọng, người ta thường thêm 'members of...' để cấu trúc tự nhiên tuyệt đối).<br/><br/>3. <b>Đại lượng đo lường trọn gói</b> (<b>Lump-sum Measurements as a Singular Block</b>):<br/>- Bản chất nhận thức: Các cụm từ chỉ Tiền tệ (<i>Five million dollars</i>), Thời gian (<i>Three weeks</i>), Khoảng cách (<i>Ten kilometers</i>), Khối lượng (<i>Fifty kilograms</i>) tuy mang hình thức số nhiều với hậu tố '-s', nhưng trong tư duy người bản xứ, chúng được tri giác như MỘT KHỐI LƯỢNG / MỘT GÓI DUY NHẤT (<i>A Single Package / Singular Block of Quantity</i>). 5 triệu đô-la được nhìn nhận là 'một khoản tiền', 3 tuần là 'một kỳ hạn'. Do đó, toàn bộ các đại lượng đo lường trọn gói này LUÔN LUÔN đi kèm ĐỘNG TỪ SỐ ÍT.",
+  "unitId": "unit-15-listening-part-1",
+  "title": "Unit 15: Listening Part 1 — Mô tả tranh (Tests 1–4)",
+  "category": "capstone",
+  "level": 1,
+  "kind": "listening",
+  "coreConcept": "<b>Chiến lược làm TOEIC Listening Part 1 (Ms. Thanh):</b><br/><br/>1. <b>Phân tích tranh có người (People):</b><br/>- Quan sát nhanh <b>Hành động đang diễn ra</b> (tay, mắt, tư thế -> <code>is/are + V-ing</code>) và <b>Trang phục / Vị trí</b>.<br/><br/>2. <b>Phân tích tranh vật/cảnh (Objects/Scenes):</b><br/>- Không có người -> loại ngay câu có chủ ngữ <code>He/She/They</code> hoặc cấu trúc bị động tiếp diễn <code>is being + V3</code>!<br/>- Tập trung vị trí (<code>next to, stacked on, leaning against</code>) và trạng thái tĩnh (<code>is/are + V3/ed</code>).",
+  "contrastMatrix": {
+    "left": {
+      "title": "Đang xảy ra (Active)",
+      "subtitle": "is/are + V-ing",
+      "nature": "Phải thấy người đang trực tiếp thực hiện hành động trong tranh",
+      "example": "She is wearing safety glasses.",
+      "meaning": "Đang đeo hoặc mang trên người"
+    },
+    "right": {
+      "title": "Trạng thái (State)",
+      "subtitle": "is/are + V3/ed (No being)",
+      "nature": "Mô tả kết quả/vị trí tĩnh của đồ vật khi không có người tác động",
+      "example": "Boxes are stacked on the shelf.",
+      "meaning": "Các hộp được xếp sẵn trên kệ"
+    }
+  },
   "formulas": {
-    "correlativeAndIntervening": "CÁC CẤU TRÚC HÔ ỨNG VÀ THÀNH PHẦN CAN THIỆP (CORRELATIVE & INTERVENING STRUCTURES):<br/>1. <b><b><b>Quy tắc tiếp cận gần nhất với Liên từ hô ứng (Proximity Rule):</b> </b> </b><br/>- Either S1 or S2 + Verb (chia theo S2 - Chủ ngữ đứng sát động từ nhất)<br/>- Neither S1 nor S2 + Verb (chia theo S2)<br/>- Not only S1 but also S2 + Verb (chia theo S2)<br/>- S1 or S2 + Verb (chia theo S2)<br/>* Bản chất: Trọng tâm thông tin cuối câu (End-focus) và nhịp điệu phát âm tự nhiên khiến động từ bị chi phối trực tiếp bởi danh từ tiếp giáp ngay trước nó.<br/>Ví dụ 1: Either the project manager or the software developers ARE responsible for system testing.<br/>Ví dụ 2: Neither the marketing directors nor the chief executive IS attending the global summit.<br/>2. <b><b><b>Phụ ngữ can thiệp đi kèm chủ ngữ thứ nhất (Intervening Parenthetical Modifiers):</b> </b> </b><br/>- S1 + [along with / together with / as well as / accompanied by / in addition to / with / including / besides / except for] + S2 + Verb (LUÔN CHIA THEO S1)<br/>* Bản chất: Các liên từ giả (pseudo-conjunctions) này về bản chất ngữ pháp chỉ là CỤM GIỚI TỪ hoặc PHỤ NGỮ CHÈN GIỮA, hoàn toàn không có năng lực liên kết đẳng lập để tạo ra chủ ngữ số nhiều như liên từ 'and'. Chủ ngữ danh chính ngôn thuận duy nhất của mệnh đề vẫn là S1.<br/>Ví dụ: The chief executive officer, along with six regional vice presidents, HAS approved the merger agreement.<br/>3. <b><b><b>Liên từ đẳng lập song hành:</b> </b> </b><br/>- Both S1 and S2 + PLURAL VERB (Luôn luôn chia động từ số nhiều vì biểu thị hai thực thể độc lập được cộng gộp).<br/>- S1 and S2 + PLURAL VERB (Ngoại lệ: Khi hai danh từ nối bằng 'and' cùng chỉ MỘT THỰC THỂ DUY NHẤT, MỘT CHỨC DANH KÉP hoặc MỘT KHÁI NIỆM/MÓN ĂN KẾT HỢP KHÔNG TÁCH RỜI -> Chia động từ số ít: 'The CEO and Founder of the enterprise IS...', 'Bread and butter IS...').",
-    "quantifiersAndIndefinite": "TỪ ĐỊNH LƯỢNG, PHÂN SỐ VÀ ĐẠI TỪ BẤT ĐỊNH (QUANTIFIERS, FRACTIONS & INDEFINITE PRONOUNS):<br/>1. <b><b><b>Phân biệt kinh điển:</b> </b> </b> 'A number of' vs 'The number of':<br/>- A NUMBER OF + Plural Noun + PLURAL VERB: 'A number of' đóng vai trò là cụm từ định lượng (= Many / Several - Nhiều / Một số lượng những...). Danh từ số nhiều đứng sau chính là chủ thể thực hiện hành động.<br/>Ví dụ: A number of financial analysts HAVE upgraded their price target for the technology stock.<br/>- THE NUMBER OF + Plural Noun + SINGULAR VERB: 'The number' (= Con số / Tổng số lượng cụ thể) chính là Head Noun số ít của câu. Cụm 'of + Plural Noun' chỉ là cụm giới từ bổ nghĩa.<br/>Ví dụ: The number of international applicants seeking work visas HAS declined by 12% this quarter.<br/>2. <b><b><b>Quy tắc chia động từ với 'OF' (Phân số, Phần trăm, Tổng lượng):</b> </b> </b><br/>- (Fraction / Percentage / All / Most / Some / None / Half / A majority of / A minority of) + OF + NOUN + VERB:<br/>+ Nếu Noun sau 'OF' là Danh từ đếm được số nhiều -> Động từ chia SỐ NHIỀU.<br/>Ví dụ: Approximately 40% of the manufacturing components ARE sourced from local suppliers.<br/>+ Nếu Noun sau 'OF' là Danh từ không đếm được -> Động từ chia SỐ ÍT.<br/>Ví dụ: More than two-thirds of the agricultural land WAS inundated by monsoon floodwaters.<br/>* Bản chất: Các từ chỉ tỷ lệ hoặc phân số không thể tự đại diện cho một khối lượng độc lập mà phụ thuộc hoàn toàn vào bản chất đếm được hay không đếm được của đối tượng gốc đứng sau giới từ 'of'.<br/>3. <b><b><b>Đại từ bất định (Indefinite Pronouns) & Cấu trúc 'Each / Every':</b> </b> </b><br/>- Each / Every + Singular Countable Noun + SINGULAR VERB.<br/>- Each of + Plural Noun / Pronoun + SINGULAR VERB (Nhấn mạnh từng cá thể riêng biệt trong nhóm).<br/>- Every S1 and every S2 + SINGULAR VERB (Dù nối bằng 'and', việc xuất hiện 'every' biến từng phần tử thành các thực thể độc lập đơn lẻ).<br/>- Đại từ bất định (Everyone, everybody, someone, somebody, anyone, anybody, no one, nobody, everything, something, anything, nothing) + SINGULAR VERB (Luôn chia số ít).",
-    "specialNounsAndMeasurements": "DANH TỪ ĐẶC BIỆT, ĐẠI LƯỢNG ĐO LƯỜNG VÀ CẤU TRÚC 'THE + ADJECTIVE':\n\n1. Danh từ có tận cùng bằng đuôi '-s' nhưng mang nghĩa số ít (Singular in meaning):\n- Tên các môn học & ngành nghiên cứu: Economics (Kinh tế học), Mathematics / Maths (Toán học), Physics (Vật lý học), Politics (Chính trị học), Linguistics (Ngôn ngữ học), Statistics (khi chỉ môn Thống kê học)...\n- Tin tức & Bệnh tật: News (Tin tức), Diabetes (Bệnh tiểu đường), Measles (Bệnh sởi), Mumps (Bệnh quai bị), Rabies (Bệnh dại)...\n- Trò chơi & Môn thể thao: Billiards (Bida), Darts (Phi tiêu), Aerobics (Thể dục nhịp điệu), Gymnastics (Thể dục dụng cụ)...\n* Bẫy phân biệt Statistics / Politics: Khi 'Statistics' chỉ môn học -> Chia số ít ('Statistics is a required course'); khi 'Statistics' chỉ các con số thống kê cụ thể -> Chia số nhiều ('Recent employment statistics show that...').\n\n2. Danh từ số nhiều bất quy tắc gốc Hy Lạp / La Tinh & Danh từ tập thể luôn số nhiều:\n- Gốc Hy Lạp / La Tinh:\n  + Criterion (Số ít: Tiêu chí) -> CRITERIA (Số nhiều: Các tiêu chí -> Plural Verb)\n  + Phenomenon (Số ít: Hiện tượng) -> PHENOMENA (Số nhiều: Các hiện tượng -> Plural Verb)\n  + Medium (Số ít: Phương tiện) -> MEDIA (Số nhiều: Truyền thông / Các phương tiện -> Plural Verb)\n  + Datum (Số ít: Dữ liệu) -> DATA (Trong ngữ pháp chuẩn mực học thuật là Số nhiều -> Plural Verb)\n  + Analysis (Số ít) -> ANALYSES (Số nhiều)<br/>Crisis (Số ít) -> CRISES (Số nhiều)\n- Danh từ tập thể mang bản chất số nhiều (Không có đuôi -s nhưng luôn chia động từ số nhiều):\n  + Police (Lực lượng cảnh sát), Personnel (Nhân sự / Cán bộ nhân viên), Cattle (Gia súc), Poultry (Gia cầm), People (Người ta / Mọi người).\n  Ví dụ: The internal security personnel ARE reviewing access logs across all server nodes.\n\n3. Đại lượng đo lường trọn gói (Lump-sum Measurements):\n- Tiền tệ (Ten million dollars), Quãng đường (Fifty kilometers), Thời gian (Four months), Khối lượng (Twenty kilograms) -> LUÔN CHIA SỐ ÍT khi đóng vai trò là một lượng duy nhất.\n  Ví dụ: Twenty-five thousand dollars WAS wire-transferred to the escrow account yesterday.\n\n4. Cấu trúc 'The + Adjective':\n- The + Adjective (The elderly, the unemployed, the disadvantaged, the wealthy, the injured, the underprivileged) = Chỉ tập hợp toàn bộ những người mang đặc điểm đó -> LUÔN CHIA ĐỘNG TỪ SỐ NHIỀU.\n  Ví dụ: The elderly ARE increasingly vulnerable to sophisticated digital banking fraud."
+    "part1ActionVsState": "<b>Hành động có người:</b> <code>S + is/are + V-ing</code><br/><b>Bị động đang tác động (có người):</b> <code>S + is/are + being + V3/ed</code><br/><b>Trạng thái tĩnh (không người):</b> <code>S + is/are + V3/ed</code>"
   },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Bị cụm giới từ xen giữa (Prepositional Phrase Intrusion) đánh lừa thị giác khiến chia động từ theo danh từ nằm sát khoảng trống",
-      "exampleWrong": "The initial shipment of high-precision microchips for advanced radar systems <u>have</u> arrived at the designated aerospace assembly warehouse.",
-      "exampleRight": "The initial shipment of high-precision microchips for advanced radar systems <u>has</u> arrived at the designated aerospace assembly warehouse.",
-      "note": "Thí sinh nhìn thấy danh từ số nhiều 'microchips' hoặc 'systems' đứng ngay trước chỗ trống nên vội vã chia trợ động từ số nhiều 'have arrived'. Tuy nhiên, 'of high-precision microchips' và 'for advanced radar systems' chỉ là hai cụm giới từ bổ nghĩa xen giữa. Danh từ trung tâm (Head Noun) làm chủ ngữ thực sự của câu là 'The initial shipment' (danh từ số ít đếm được). Do đó, động từ bắt buộc phải chia ở ngôi thứ ba số ít: 'has arrived'."
+      "trap": "Bẫy 1: Bị động tiếp diễn <code>being + V3</code> trong tranh không có người",
+      "exampleWrong": "The chairs <u>are being arranged</u> in rows (tranh phòng họp trống).",
+      "exampleRight": "The chairs <u>have been arranged</u> / <u>are arranged</u> in rows.",
+      "note": "Trong Part 1, nếu trong tranh không có người tác động trực tiếp thì mọi câu chứa <code>being</code> đều sai."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Nhầm lẫn giữa 'A number of' (chia động từ số nhiều) và 'The number of' (chia động từ số ít)",
-      "exampleWrong": "The number of certified cybersecurity engineers specializing in cloud defense infrastructure <u>are</u> increasing rapidly this quarter.",
-      "exampleRight": "The number of certified cybersecurity engineers specializing in cloud defense infrastructure <u>is</u> increasing rapidly this quarter.",
-      "note": "'A number of' mang nghĩa 'nhiều / một số lượng', đóng vai trò là cụm từ định lượng (quantifier) bổ nghĩa cho danh từ số nhiều đứng sau &rarr; chia động từ SỐ NHIỀU. Ngược lại, 'The number of' mang nghĩa 'con số / tổng số lượng cụ thể' &rarr; Head Noun thực sự là danh từ trừu tượng số ít 'The number', do đó bắt buộc phải chia động từ SỐ ÍT ('is increasing')."
-    },
-    {
-      "trap": "<b>Bẫy 3:</b> Đánh đồng quy tắc chia động từ của 'as well as / along with / together with' với liên từ đẳng lập 'and'",
-      "exampleWrong": "The managing partner of the international law firm, as well as several senior legal associates, <u>were</u> invited to arbitrate the commercial dispute.",
-      "exampleRight": "The managing partner of the international law firm, as well as several senior legal associates, <u>was</u> invited to arbitrate the commercial dispute.",
-      "note": "Liên từ 'and' liên kết hai danh từ để tạo nên một chủ ngữ kép số nhiều (S1 and S2 + Plural Verb). Tuy nhiên, các cụm từ như 'as well as', 'along with', 'together with', 'accompanied by', 'in addition to' chỉ là CỤM PHỤ NGỮ CHÈN GIỮA (Parenthetical Phrases). Quy tắc ngữ pháp bất biến quy định động từ phải chia hòa hợp duy nhất với chủ ngữ thứ nhất (S1). Vì S1 'The managing partner' là số ít, động từ đúng phải là 'was invited'."
-    },
-    {
-      "trap": "<b>Bẫy 4:</b> Nhầm lẫn hình thái số ít/số nhiều của danh từ gốc Hy Lạp/La Tinh (Criteria, Phenomena) hoặc các đại lượng đo lường trọn gói",
-      "exampleWrong": "The primary qualitative criteria applied by the venture capital investment committee <u>was</u> clearly outlined in the prospectus.",
-      "exampleRight": "The primary qualitative criteria applied by the venture capital investment committee <u>were</u> clearly outlined in the prospectus.",
-      "note": "Từ 'Criteria' là hình thái số nhiều bất quy tắc gốc Hy Lạp của danh từ số ít 'Criterion' (tương tự 'Phenomena' là số nhiều của 'Phenomenon'). Nhiều thí sinh nhầm lẫn do không thấy đuôi '-s' nên chia động từ số ít 'was'. Ngược lại, đối với đại lượng tiền tệ hoặc thời gian có đuôi '-s' ('Five million dollars', 'Three hours'), người học lại nhầm thành số nhiều trong khi bản chất của chúng là một khối lượng trọn gói (Singular Block) đòi hỏi động từ số ít."
+      "trap": "Bẫy 2: Bẫy động từ đồng âm hoặc danh từ xuất hiện trong tranh nhưng sai hành động",
+      "exampleWrong": "The woman <u>is putting on</u> her coat (trong tranh cô ấy đang mặc sẵn áo khoác).",
+      "exampleRight": "The woman <u>is wearing</u> a coat.",
+      "note": "Phân biệt rõ hành động chuyển tiếp (<i>put on, take off</i>) với trạng thái đang duy trì (<i>wear, hold</i>)."
     }
   ],
   "exercises": [
     {
       "id": "ex_01",
-      "type": "choice",
+      "type": "listening",
       "difficulty": 1,
-      "prompt": "The comprehensive feasibility study on offshore wind farm installations across five coastal provinces <u>_______</u> formally submitted to the national energy regulatory commission yesterday.",
+      "prompt": "",
       "options": [
-        "was",
-        "were",
-        "are",
-        "have been"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "correctAnswer": "was",
+      "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part1_test1.mp3",
+      "imageUrl": "toeic/foundation/images/part1_img_01_4337bf0c9a69.webp",
+      "transcript": "(A) They're putting on safety glasses.\n(B) They're writing on a blackboard.\n(C) They're looking at a book.\n(D) They're opening a box.",
       "explanation": {
-        "translation": "Báo cáo nghiên cứu khả thi toàn diện về việc lắp đặt các trang trại điện gió ngoài khơi tại năm tỉnh ven biển đã chính thức được đệ trình lên ủy ban điều tiết năng lượng quốc gia vào ngày hôm qua.",
-        "keySignal": "Head Noun là danh từ số ít <mark>The comprehensive feasibility study</mark>. Thành phần can thiệp gồm hai cụm giới từ <mark>on offshore wind farm installations</mark> và <mark>across five coastal provinces</mark>. Trạng từ thời gian là <mark>yesterday</mark>.",
-        "rule": "Subject-Verb Agreement với Intervening Prepositional Phrases: Động từ hòa hợp với Danh từ trung tâm (Head Noun), bỏ qua các cụm giới từ can thiệp xen giữa; trạng từ 'yesterday' yêu cầu thì Quá khứ đơn.",
-        "whyCorrect": "Chủ ngữ cốt lõi của câu là 'The comprehensive feasibility study' (số ít). Các danh từ số nhiều 'installations' và 'provinces' chỉ nằm trong các cụm giới từ bổ nghĩa. Kết hợp với dấu mốc thời gian quá khứ xác định 'yesterday', dạng động từ bị động quá khứ số ít chính xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'was'</span>.",
+        "translation": "(A) Họ đang đeo kính bảo hộ vào.\n(B) Họ đang viết lên bảng đen.\n(C) Họ đang nhìn vào một quyển sách.\n(D) Họ đang mở một chiếc hộp.",
+        "keySignal": "looking at a book, holding an open book, two people standing",
+        "rule": "Phân biệt động từ chỉ trạng thái đang có (wearing) với động từ chỉ hành động đang thực hiện (putting on); loại ngay phương án chứa danh từ không có trong trọng tâm bức tranh (blackboard, box).",
+        "whyCorrect": "Hai người mặc áo blouse đang đứng cạnh nhau và cùng hướng mắt nhìn xuống quyển sách/sổ tay mở trên tay người phụ nữ.",
         "distractorBreakdown": {
-          "were": "Bẫy tiếp giáp tuyến tính (Linear Proximity Trap): Thí sinh nhìn thấy danh từ số nhiều đứng sát trước khoảng trống ('provinces' hoặc 'installations') nên vội vàng chia động từ số nhiều 'were'.",
-          "are": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cả về số lượng lẫn thì: 'are' là động từ số nhiều và ở thì hiện tại, mâu thuẫn hoàn toàn với chủ ngữ số ít và trạng từ thời gian quá khứ 'yesterday'.",
-          "have been": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì và số lượng: 'have been' ở thì Hiện tại hoàn thành và dành cho chủ ngữ số nhiều, không thể kết hợp với trạng từ thời gian xác định trong quá khứ ('yesterday')."
+          "A": "Sai hành động (putting on = đang đeo vào): người phụ nữ đã đeo kính sẵn, người đàn ông không đeo kính, cả hai không thực hiện động tác đeo kính bảo hộ.",
+          "B": "Không xuất hiện bảng đen (blackboard) hay hành động viết lên bảng trong tranh.",
+          "D": "Không có ai đang mở hộp (opening a box); hộp/thùng chỉ đặt trên kệ ở góc phải phía sau."
         }
       }
     },
     {
       "id": "ex_02",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "Although consumer demand for commercial electric vehicles has surged dramatically, the number of certified high-voltage battery technicians <u>_______</u> inadequate to handle warranty inspections.",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
       "options": [
-        "remains",
-        "remain",
-        "are remaining",
-        "have remained"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "correctAnswer": "remains",
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part1_test1.mp3",
+      "imageUrl": "toeic/foundation/images/part1_img_02_0a6f2804c41c.webp",
+      "transcript": "(A) There's some bread on a counter.\n(B) There are some cups stacked on a tray.\n(C) He's washing a knife in a sink.\n(D) He's stirring a pot on a stove.",
       "explanation": {
-        "translation": "Mặc dù nhu cầu của người tiêu dùng đối với xe điện thương mại đã tăng vọt đáng kể, số lượng kỹ thuật viên pin cao áp được cấp chứng chỉ vẫn chưa đủ để xử lý các cuộc kiểm tra bảo hành.",
-        "keySignal": "Cụm chủ ngữ bắt đầu bằng <mark>The number of certified high-voltage battery technicians</mark> đi với liên từ thời hiện tại <mark>has surged</mark>.",
-        "rule": "The number of + Plural Noun + SINGULAR VERB (Chỉ con số, số lượng cụ thể); A number of + Plural Noun + PLURAL VERB (Chỉ số lượng nhiều đối tượng).",
-        "whyCorrect": "Cấu trúc 'The number of' có Head Noun là 'The number' (danh từ số ít chỉ một con số thống kê), do đó động từ chính bắt buộc phải chia ở ngôi thứ ba số ít. Ở thì Hiện tại đơn với linking verb diễn tả thực trạng hiện tại, đáp án đúng duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'remains'</span>.",
+        "translation": "(A) Có một ít bánh mì trên quầy.\n(B) Có một vài chiếc cốc xếp chồng lên nhau trên khay.\n(C) Anh ấy đang rửa một con dao trong bồn rửa.\n(D) Anh ấy đang khuấy một cái nồi trên bếp.",
+        "keySignal": "bread on a counter, loaves of bread, cutting board",
+        "rule": "Với tranh có cả người và nhiều vật dụng, đáp án đúng thường là cấu trúc miêu tả sự vật hiện diện rõ ràng (There is/are + N + vị trí) thay vì bẫy hành động sai ngữ cảnh (washing, stirring).",
+        "whyCorrect": "Trên quầy đặt rõ một ổ bánh mì tròn lớn ở phía trước và bánh mì đang được người đàn ông cắt trên thớt, khớp hoàn toàn với 'There's some bread on a counter'.",
         "distractorBreakdown": {
-          "remain": "Bẫy 'A number of': Thí sinh nhầm lẫn 'The number of' với 'A number of', hoặc bị danh từ số nhiều 'technicians' đứng sát khoảng trống đánh lừa nên chia động từ nguyên mẫu số nhiều 'remain'.",
-          "are remaining": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> về hòa hợp chủ vị: 'are remaining' chia ở số nhiều, trong khi chủ ngữ 'The number' đòi hỏi động từ số ít; đồng thời động từ nối 'remain' chỉ trạng thái thường không ưu tiên chia ở thì tiếp diễn trong ngữ cảnh này.",
-          "have remained": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> về hòa hợp chủ vị: Trợ động từ 'have' chỉ dùng cho chủ ngữ số nhiều, không thể đi với Head Noun số ít 'The number'."
+          "B": "Trên quầy có các chồng bát/đĩa nhỏ, không có cốc (cups) xếp trên khay (tray).",
+          "C": "Người đàn ông đang dùng dao cắt bánh trên thớt, không có bồn rửa (sink) hay hành động rửa dao.",
+          "D": "Không có nồi (pot) hay bếp (stove) trong cảnh này."
         }
       }
     },
     {
       "id": "ex_03",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "The senior vice president of strategic partnerships, as well as three regional marketing directors, <u>_______</u> scheduled to deliver the keynote address at tomorrow's technology symposium.",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
       "options": [
-        "is",
-        "are",
-        "were",
-        "have been"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "D",
+      "audioUrl": "toeic/foundation/audio/part1_test1.mp3",
+      "imageUrl": "toeic/foundation/images/part1_img_03_c36d6c0798e6.webp",
+      "transcript": "(A) One of the women is seated at a table.\n(B) One of the women is closing a door.\n(C) The women are paying for some umbrellas.\n(D) The women are standing near some chairs.",
       "explanation": {
-        "translation": "Phó chủ tịch cấp cao phụ trách quan hệ đối tác chiến lược, cùng với ba giám đốc tiếp thị khu vực, dự kiến sẽ trình bày bài phát biểu khai mạc tại hội nghị chuyên đề công nghệ vào ngày mai.",
-        "keySignal": "Cấu trúc chủ ngữ có chứa phụ ngữ can thiệp: <mark>The senior vice president... [as well as three regional marketing directors]...</mark>. Dấu mốc thời gian là 'tomorrow's technology symposium'.",
-        "rule": "S1 + as well as / along with / together with + S2 + Verb (chia hòa hợp theo S1). Cấu trúc 'be scheduled to do sth' diễn tả lịch trình tương lai.",
-        "whyCorrect": "Cụm từ 'as well as...' chỉ là thành phần phụ ngữ chèn giữa đặt giữa hai dấu phẩy, không có giá trị cộng gộp chủ ngữ. Động từ bắt buộc phải chia hòa hợp với S1 là 'The senior vice president' (ngôi thứ ba số ít). Kết hợp với lịch trình cho sự kiện ngày mai ('tomorrow'), động từ số ít ở thì Hiện tại đơn mang nghĩa lịch trình tương lai là <span style=\"color: #22c55e; font-weight: bold;\">'is'</span>.",
+        "translation": "(A) Một trong những người phụ nữ đang ngồi tại bàn.\n(B) Một trong những người phụ nữ đang đóng cửa.\n(C) Những người phụ nữ đang trả tiền mua mấy chiếc ô.\n(D) Những người phụ nữ đang đứng gần vài chiếc ghế.",
+        "keySignal": "standing near some chairs, three women, patio chairs, umbrella",
+        "rule": "Chú ý tư thế nhân vật (standing vs. seated) và tránh bẫy suy diễn hành động thương mại (paying for) khi nhân vật chỉ đang chạm vào đồ vật (umbrella).",
+        "whyCorrect": "Cả ba người phụ nữ đều đang đứng cạnh những chiếc ghế tựa đặt quanh chiếc bàn tròn có ô che nắng.",
         "distractorBreakdown": {
-          "are": "Bẫy liên từ 'and': Thí sinh nhầm lẫn cụm 'as well as' tương đương với liên từ đẳng lập 'and' nên cộng S1 với S2 để chia động từ số nhiều 'are'.",
-          "were": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì và số lượng: 'were' vừa là động từ số nhiều, vừa ở thì quá khứ, hoàn toàn mâu thuẫn với sự kiện diễn ra vào ngày mai ('tomorrow').",
-          "have been": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì và số lượng: 'have been' chia theo chủ ngữ số nhiều và ở thì Hiện tại hoàn thành, không phù hợp với cấu trúc ấn định lịch trình tương lai 'be scheduled to'."
+          "A": "Cả ba người phụ nữ đều đang đứng, không có ai ngồi (seated) tại bàn.",
+          "B": "Không có ai đang đóng cửa (closing a door); họ đang giữ và điều chỉnh chiếc ô che nắng.",
+          "C": "Suy diễn sai hành động (paying for = trả tiền mua): họ đang lắp/chỉnh ô ở khu vực bàn ghế ngoài trời chứ không phải mua bán."
         }
       }
     },
     {
       "id": "ex_04",
-      "type": "choice",
-      "difficulty": 2,
-      "prompt": "Neither the internal compliance auditor nor the independent forensic accountants <u>_______</u> able to uncover the sophisticated embezzlement scheme during the preliminary investigation.",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
       "options": [
-        "were",
-        "was",
-        "is",
-        "has been"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "correctAnswer": "were",
+      "correctAnswer": "D",
+      "audioUrl": "toeic/foundation/audio/part1_test2.mp3",
+      "imageUrl": "toeic/foundation/images/part1_img_04_6354fc5f2107.webp",
+      "transcript": "(A) She's polishing a window.\n(B) She's making a phone call.\n(C) She's examining a tire.\n(D) She's getting into an automobile.",
       "explanation": {
-        "translation": "Cả kiểm toán viên tuân thủ nội bộ lẫn các kế toán viên pháp y độc lập đều không thể phát hiện ra thủ đoạn tham ô tinh vi trong cuộc điều tra sơ bộ.",
-        "keySignal": "Cặp liên từ hô ứng <mark>Neither S1 nor S2</mark>, trong đó S2 là <mark>the independent forensic accountants</mark> (danh từ số nhiều). Dấu mốc thời gian là <mark>during the preliminary investigation</mark> (sự việc đã hoàn tất trong quá khứ).",
-        "rule": "Proximity Rule (Quy tắc gần nhất): Neither S1 nor S2 + Verb chia theo S2 (chủ ngữ đứng sát động từ nhất).",
-        "whyCorrect": "Theo quy tắc tiếp cận gần nhất (Proximity Rule), khi sử dụng cấu trúc 'Neither... nor...', động từ vị ngữ phải hòa hợp với chủ ngữ đứng liền kề nó (S2). Ở đây S2 là 'the independent forensic accountants' (số nhiều). Do hành động điều tra sơ bộ đã diễn ra trong quá khứ ('during the preliminary investigation'), dạng quá khứ số nhiều chính xác là <span style=\"color: #22c55e; font-weight: bold;\">'were'</span>.",
+        "translation": "(A) Cô ấy đang lau bóng cửa sổ.\n(B) Cô ấy đang gọi điện thoại.\n(C) Cô ấy đang kiểm tra lốp xe.\n(D) Cô ấy đang bước vào trong một chiếc ô tô.",
+        "keySignal": "woman holding car door open, getting into an automobile, parking lot",
+        "rule": "Part 1 tả người: Nghe kỹ động từ chính (action verb) ở thì hiện tại tiếp diễn và đối chiếu tư thế/vị trí tay của nhân vật; cẩn thận từ đồng nghĩa rộng hơn như \"automobile\" thay cho \"car\".",
+        "whyCorrect": "Trong tranh, người phụ nữ đứng ngay sát cửa xe ô tô màu trắng đã mở sẵn, một tay nắm vào khung cửa để chuẩn bị bước vào xe — khớp chính xác với \"getting into an automobile\".",
         "distractorBreakdown": {
-          "was": "Bẫy chia theo S1: Thí sinh chia động từ theo chủ ngữ thứ nhất 'the internal compliance auditor' (số ít), vi phạm quy tắc tiếp cận gần nhất của liên từ 'neither... nor'.",
-          "is": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì và số lượng: 'is' là động từ số ít ở thì hiện tại, mâu thuẫn hoàn toàn với chủ ngữ số nhiều S2 và ngữ cảnh quá khứ của cuộc điều tra sơ bộ.",
-          "has been": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì và số lượng: 'has been' là trợ động từ số ít ở thì Hiện tại hoàn thành, không hòa hợp với chủ ngữ số nhiều 'accountants' và ngữ cảnh quá khứ dứt khoát."
+          "A": "Bẫy hành động sai: người phụ nữ đang mở cửa xe, không có khăn hay dụng cụ để lau bóng cửa sổ (\"polishing a window\").",
+          "B": "Bẫy hành động không có trong tranh: tay cô ấy đang giữ cửa xe, không cầm điện thoại hay gọi điện (\"making a phone call\").",
+          "C": "Bẫy danh từ liên quan đến xe (tire): cô ấy đứng thẳng cạnh cửa xe chứ không cúi xuống kiểm tra lốp xe (\"examining a tire\")."
         }
       }
     },
     {
       "id": "ex_05",
-      "type": "choice",
-      "difficulty": 3,
-      "prompt": "According to the municipal water authority's annual environmental report, approximately sixty percent of the agricultural land in the drought-affected delta <u>_______</u> suffered severe salinization over the past three fiscal quarters.",
+      "type": "listening",
+      "difficulty": 1,
+      "prompt": "",
       "options": [
-        "has",
-        "have",
-        "are",
-        "were"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "correctAnswer": "has",
+      "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part1_test2.mp3",
+      "imageUrl": "toeic/foundation/images/part1_img_05_3a9b5a46b367.webp",
+      "transcript": "(A) They're fixing a truck door.\n(B) They're boarding a bus.\n(C) They're handling a package.\n(D) They're paving a driveway.",
       "explanation": {
-        "translation": "Theo báo cáo môi trường hàng năm của cơ quan quản lý nguồn nước thành phố, khoảng sáu mươi phần trăm diện tích đất nông nghiệp ở vùng đồng bằng bị hạn hán đã phải chịu tình trạng xâm nhập mặn nghiêm trọng trong ba quý tài chính vừa qua.",
-        "keySignal": "Cụm chủ ngữ chỉ tỷ lệ phần trăm: <mark>sixty percent of the agricultural land</mark>, theo sau bởi quá khứ phân từ <mark>suffered</mark> và cụm trạng từ chỉ thời gian kéo dài <mark>over the past three fiscal quarters</mark>.",
-        "rule": "Percentage / Fraction + OF + Uncountable Noun + SINGULAR VERB. 'Over the past + khoảng thời gian' yêu cầu thì Hiện tại hoàn thành.",
-        "whyCorrect": "Đối với phân số và phần trăm đi với giới từ 'of', động từ hòa hợp theo danh từ đứng sau 'of'. Danh từ 'land' (đất đai) là danh từ không đếm được, do đó phân số của nó vẫn là một lượng không đếm được và bắt buộc đi với động từ số ít. Cụm thời gian 'over the past three fiscal quarters' đòi hỏi thì Hiện tại hoàn thành chủ động ('has + V3/ed'). Do đó, đáp án đúng duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'has'</span>.",
+        "translation": "(A) Họ đang sửa cửa xe tải.\n(B) Họ đang lên xe buýt.\n(C) Họ đang xử lý một kiện hàng.\n(D) Họ đang lát một lối xe chạy vào nhà.",
+        "keySignal": "two men, delivery truck, holding/passing a box, handling a package",
+        "rule": "Cẩn thận bẫy nhắc đúng danh từ có trong tranh (\"truck door\") nhưng ghép với động từ sai (\"fixing\"). Hãy dùng nghĩa khái quát hơn như \"handling a package\" (xử lý/chuyển một kiện hàng) cho hành động cầm/đưa thùng carton.",
+        "whyCorrect": "Trong tranh, hai người đàn ông đứng cạnh cửa xe tải đang mở và cùng cầm/trao nhau một thùng hàng carton — khớp với mô tả \"handling a package\".",
         "distractorBreakdown": {
-          "have": "Bẫy con số phần trăm: Thí sinh thấy con số 'sixty percent' (60%) có giá trị lớn hơn 1 nên tưởng là số nhiều, chọn 'have'. Quy tắc chuẩn mực là phải chia theo danh từ sau 'of' ('land' - không đếm được).",
-          "are": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì và cấu trúc: 'are' là thì Hiện tại đơn số nhiều, không thể kết hợp với phân từ 'suffered' để diễn tả hành động chủ động trong thì Hiện tại hoàn thành.",
-          "were": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì và số lượng: 'were' là thì Quá khứ đơn số nhiều, không phù hợp với cấu trúc Hiện tại hoàn thành được kích hoạt bởi 'over the past three fiscal quarters'."
+          "A": "Bẫy danh từ có thật trong tranh (truck door): cửa xe tải đang mở, nhưng hai người đang cầm/chuyền thùng hàng chứ không sửa cửa (\"fixing a truck door\").",
+          "B": "Bẫy phương tiện gần giống: đây là xe tải giao hàng chứa hàng hóa chứ không phải xe buýt, và họ không bước lên xe (\"boarding a bus\").",
+          "D": "Bẫy hành động sai bối cảnh: không có hoạt động lát đường/trải nhựa lối đi (\"paving a driveway\")."
         }
       }
     },
     {
       "id": "ex_06",
-      "type": "error_id",
+      "type": "listening",
       "difficulty": 1,
-      "prompt": "The rapid expansion [A] of advanced automated fulfillment centers across suburban industrial zones have significantly accelerated [B] same-day delivery schedules for [C] regional e-commerce consumers [D].",
+      "prompt": "",
       "options": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part1_test2.mp3",
+      "imageUrl": "toeic/foundation/images/part1_img_06_f395ddd33fbc.webp",
+      "transcript": "(A) Some people are playing instruments.\n(B) Some people are carrying bags.\n(C) Some people are watching a performance.\n(D) Some people are watering some trees.",
       "explanation": {
-        "translation": "Sự mở rộng nhanh chóng của các trung tâm hoàn tất đơn hàng tự động tiên tiến trên khắp các khu công nghiệp ngoại ô đã đẩy nhanh đáng kể tiến độ giao hàng trong ngày cho người tiêu dùng thương mại điện tử trong khu vực.",
-        "keySignal": "Head Noun là <mark>The rapid expansion</mark> (số ít). Thành phần can thiệp là hai cụm giới từ <mark>of advanced automated fulfillment centers</mark> và <mark>across suburban industrial zones</mark>. Động từ ở vị trí [B] đang chia là <mark>have significantly accelerated</mark>.",
-        "rule": "Subject-Verb Agreement: Danh từ trung tâm số ít (expansion) bắt buộc phải đi với trợ động từ số ít (has).",
-        "whyCorrect": "Vị trí [B] sai vì phạm lỗi hòa hợp chủ vị do ảo giác tiếp giáp tuyến tính (Linear Proximity Trap). Người viết nhìn thấy các danh từ số nhiều 'centers' và 'zones' đứng liền trước nên chia nhầm thành 'have accelerated'. Chủ ngữ thực sự là danh từ số ít 'The rapid expansion', do đó phải sửa 'have significantly accelerated' thành 'has significantly accelerated'.",
+        "translation": "(A) Một vài người đang chơi nhạc cụ.\n(B) Một vài người đang mang túi.\n(C) Một vài người đang xem một buổi biểu diễn.\n(D) Một vài người đang tưới một số cây.",
+        "keySignal": "five people outdoors, music stands, playing brass instruments",
+        "rule": "Với tranh nhóm người có đạo cụ rõ ràng (nhạc cụ, giá nhạc), xác định đúng chủ thể đang thực hiện hành động (\"playing instruments\") thay vì bị đánh lừa bởi khán giả (\"watching a performance\") hoặc vật thể nền (\"trees\").",
+        "whyCorrect": "Trong tranh có 5 người đứng và ngồi ngoài trời trước giá nhạc, đều đang cầm và thổi các nhạc cụ bộ đồng (kèn trumpet, French horn, tuba, trombone) — khớp chính xác với \"playing instruments\".",
         "distractorBreakdown": {
-          "A (expansion)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ trừu tượng đếm được số ít làm chủ ngữ trung tâm, đi kèm mạo từ xác định 'The' và tính từ 'rapid'.",
-          "C (for)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ chỉ đối tượng hưởng lợi chuẩn xác ('schedules for consumers').",
-          "D (regional e-commerce consumers)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ hoàn chỉnh đóng vai trò làm tân ngữ cho giới từ 'for'."
+          "B": "Bẫy danh từ/đồ vật gần giống: dưới đất có hộp đựng nhạc cụ mở nắp, nhưng mọi người không hề xách túi (\"carrying bags\").",
+          "C": "Bẫy đổi vai trò chủ động thành bị động/khán giả: những người trong ảnh đang trực tiếp biểu diễn, không phải khán giả đang xem (\"watching a performance\").",
+          "D": "Bẫy bối cảnh xung quanh: phía sau có cây xanh nhưng không có ai tưới cây (\"watering some trees\")."
         }
       }
     },
     {
       "id": "ex_07",
-      "type": "error_id",
+      "type": "listening",
       "difficulty": 2,
-      "prompt": "The chief enterprise architect [A], along with several senior cloud infrastructure engineers [B], are evaluating [C] the cybersecurity vulnerabilities of the newly deployed microservices architecture [D].",
+      "prompt": "",
       "options": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
+      "audioUrl": "toeic/foundation/audio/part1_test3.mp3",
+      "imageUrl": "toeic/foundation/images/part1_img_07_2279d5899521.webp",
+      "transcript": "(A) She's searching in her handbag.\n(B) She's looking in a display case.\n(C) She's paying for a purchase.\n(D) She's holding some flowers.",
       "explanation": {
-        "translation": "Kiến trúc sư trưởng doanh nghiệp, cùng với một số kỹ sư cơ sở hạ tầng đám mây cấp cao, đang đánh giá các lỗ hổng an ninh mạng của kiến trúc vi dịch vụ mới được triển khai.",
-        "keySignal": "Chủ ngữ thứ nhất là <mark>The chief enterprise architect</mark> (danh từ số ít), theo sau bởi cụm phụ ngữ <mark>along with several senior cloud infrastructure engineers</mark> đặt giữa hai dấu phẩy.",
-        "rule": "S1 + along with / together with / as well as + S2 + Verb (chia hòa hợp duy nhất với S1).",
-        "whyCorrect": "Vị trí [C] sai vì 'along with...' chỉ là một cụm giới từ chèn giữa (Parenthetical phrase), không làm biến đổi chủ ngữ thành số nhiều như liên từ 'and'. Chủ ngữ danh chính ngôn thuận duy nhất là 'The chief enterprise architect' (ngôi thứ ba số ít). Do đó, động từ 'are evaluating' phải được sửa thành 'is evaluating'.",
+        "translation": "(A) Cô ấy đang tìm kiếm trong túi xách của mình.\n(B) Cô ấy đang nhìn vào tủ trưng bày.\n(C) Cô ấy đang thanh toán cho món hàng mua.\n(D) Cô ấy đang cầm một ít hoa.",
+        "keySignal": "looking in, display case",
+        "rule": "Cẩn thận bẫy kết hợp danh từ có thật trong tranh (handbag, flowers) với hành động sai lệch (searching, holding); tập trung vào hướng nhìn và vị trí tay của nhân vật chính.",
+        "whyCorrect": "Trong tranh, người phụ nữ đang đứng mở nhẹ cửa kính và nhìn vào bên trong tủ trưng bày chứa các bình hoa (display case).",
         "distractorBreakdown": {
-          "A (chief enterprise architect)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ chức danh nghề nghiệp số ít làm chủ ngữ chính của câu.",
-          "B (engineers)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ số nhiều đứng sau từ định lượng 'several' trong cụm giới từ phụ ngữ 'along with'.",
-          "D (newly deployed)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Trạng từ 'newly' bổ nghĩa đúng cho quá khứ phân từ 'deployed' làm tính từ cho danh từ 'architecture'."
+          "A": "Bẫy suy diễn danh từ xuất hiện trong tranh: có túi xách (handbag) đặt trong xe đẩy hàng gần đó, nhưng người phụ nữ không hề lục lọi trong túi.",
+          "C": "Sai hành động: người phụ nữ đang đứng trước tủ trưng bày hoa chứ không ở quầy thu ngân để thanh toán (paying for a purchase).",
+          "D": "Bẫy danh từ xuất hiện trong tranh: có nhiều bình hoa (flowers) bên trong tủ kính, nhưng tay cô ấy đang nắm tay cầm cửa tủ chứ không cầm hoa."
         }
       }
     },
     {
       "id": "ex_08",
-      "type": "error_id",
+      "type": "listening",
       "difficulty": 2,
-      "prompt": "The number [A] of multinational corporations relocating [B] their regional headquarters to Singapore have increased [C] substantially over the past two fiscal quarters [D].",
+      "prompt": "",
       "options": [
         "A",
         "B",
@@ -216,47 +240,80 @@
         "D"
       ],
       "correctAnswer": "C",
+      "audioUrl": "toeic/foundation/audio/part1_test3.mp3",
+      "imageUrl": "toeic/foundation/images/part1_img_08_e6c08eb22d9e.webp",
+      "transcript": "(A) The man is switching off a lamp.\n(B) The man is opening some curtains.\n(C) The man is seated by a window.\n(D) The man is hanging some photographs on the wall.",
       "explanation": {
-        "translation": "Số lượng các tập đoàn đa quốc gia chuyển trụ sở khu vực đến Singapore đã tăng lên đáng kể trong hai quý tài chính vừa qua.",
-        "keySignal": "Cụm chủ ngữ mở đầu bằng <mark>The number of multinational corporations relocating...</mark>. Động từ ở vị trí [C] đang chia là <mark>have increased</mark>.",
-        "rule": "The number of + Plural Noun + SINGULAR VERB; A number of + Plural Noun + PLURAL VERB.",
-        "whyCorrect": "Vị trí [C] sai vì chủ ngữ của câu là 'The number' (biểu thị một con số thống kê cụ thể - danh từ số ít). Cụm 'of multinational corporations' chỉ là cụm giới từ chỉ đối tượng của con số đó. Theo quy tắc chuẩn mực, 'The number of + N' luôn đi với động từ số ít. Do đó, phải sửa 'have increased' thành 'has increased'.",
+        "translation": "(A) Người đàn ông đang tắt đèn.\n(B) Người đàn ông đang mở rèm cửa.\n(C) Người đàn ông đang ngồi cạnh cửa sổ.\n(D) Người đàn ông đang treo vài bức ảnh lên tường.",
+        "keySignal": "seated by, window",
+        "rule": "Đáp án đúng Part 1 thường mô tả trạng thái/vị trí đơn giản và chắc chắn (is seated by a window) thay vì hành động cụ thể không diễn ra đối với các đồ vật xung quanh (lamp, curtains).",
+        "whyCorrect": "Người đàn ông đang ngồi trên ghế ngay sát bên khung cửa sổ sáng (seated by a window) để làm việc với vải/đồ may.",
         "distractorBreakdown": {
-          "A (The number)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm từ chỉ số lượng cụ thể, đóng vai trò Head Noun số ít.",
-          "B (relocating)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Hiện tại phân từ (V-ing) đóng vai trò mệnh đề quan hệ rút gọn ở thể chủ động bổ nghĩa cho 'corporations' ('who are relocating').",
-          "D (over the past two fiscal quarters)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm trạng từ thời gian chuẩn xác kích hoạt thì Hiện tại hoàn thành."
+          "A": "Bẫy danh từ trong tranh: trên bàn có đèn (lamp), nhưng người đàn ông không chạm vào hay tắt đèn.",
+          "B": "Bẫy danh từ trong tranh: phía sau có rèm cửa (curtains), nhưng hai tay ông đang cầm vật dụng/vải để khâu chứ không kéo mở rèm.",
+          "D": "Sai hoàn toàn: không có bức ảnh nào hay hành động treo ảnh lên tường trong tranh."
         }
       }
     },
     {
       "id": "ex_09",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "The rigorous environmental sustainability criteria [A] recently enacted by the municipal zoning board requires [B] all commercial real estate developers to install [C] solar energy harvesting panels [D].",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
       "options": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part1_test3.mp3",
+      "imageUrl": "toeic/foundation/images/part1_img_09_64c9a57b3058.webp",
+      "transcript": "(A) Some chairs are arranged in a circle.\n(B) Some stairs are being cleaned.\n(C) A roof is being repaired.\n(D) A tree is being trimmed.",
       "explanation": {
-        "translation": "Các tiêu chí nghiêm ngặt về tính bền vững môi trường được hội đồng quy hoạch thành phố ban hành gần đây yêu cầu tất cả các nhà phát triển bất động sản thương mại phải lắp đặt các tấm pin thu năng lượng mặt trời.",
-        "keySignal": "Chủ ngữ là <mark>The rigorous environmental sustainability criteria</mark> [A]. Mệnh đề phân từ rút gọn bổ nghĩa là <mark>recently enacted by the municipal zoning board</mark>. Động từ chính ở vị trí [B] là <mark>requires</mark>.",
-        "rule": "Danh từ số nhiều bất quy tắc gốc Hy Lạp: Criterion (số ít) -> CRITERIA (số nhiều) + PLURAL VERB.",
-        "whyCorrect": "Vị trí [B] sai vì danh từ 'criteria' là hình thái số nhiều bất quy tắc của 'criterion' (các tiêu chí). Mặc dù không có hậu tố '-s', danh từ này vẫn mang bản chất số nhiều và đòi hỏi động từ chính phải chia ở dạng số nhiều không có đuôi 's'. Phải sửa 'requires' thành 'require'.",
+        "translation": "(A) Một số chiếc ghế được xếp thành vòng tròn.\n(B) Một số bậc thang đang được lau dọn.\n(C) Một mái nhà đang được sửa chữa.\n(D) Một cái cây đang được cắt tỉa.",
+        "keySignal": "chairs, arranged in a circle",
+        "rule": "Tranh không có người thì loại ngay các phương án dùng cấu trúc bị động tiếp diễn (is/are being + V3/ed) diễn tả hành động đang được con người thực hiện.",
+        "whyCorrect": "Tranh cho thấy nhiều chiếc ghế tựa màu trắng được xếp thành một vòng tròn ngoài trời quanh khu vực hố lửa.",
         "distractorBreakdown": {
-          "A (criteria)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ số nhiều chuẩn xác trong văn phong pháp lý và chính sách học thuật.",
-          "C (to install)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc 'require somebody to do something' (yêu cầu ai làm gì) đi kèm To-Infinitive.",
-          "D (solar energy harvesting panels)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ ghép kỹ thuật đóng vai trò tân ngữ cho động từ 'install'."
+          "B": "Bẫy bị động tiếp diễn (are being cleaned) dù trong tranh có cầu thang (stairs) ở bên phải nhưng không có người lau dọn.",
+          "C": "Bẫy bị động tiếp diễn (is being repaired) với danh từ mái nhà (roof) có trong ảnh nhưng không có người sửa chữa.",
+          "D": "Bẫy bị động tiếp diễn (is being trimmed) với danh từ cây cối (tree) ở hậu cảnh nhưng không có người cắt tỉa."
         }
       }
     },
     {
       "id": "ex_10",
-      "type": "error_id",
-      "difficulty": 3,
-      "prompt": "Ten million dollars [A] were allocated [B] by the venture capital syndicate to finance [C] the clinical testing of the newly synthesized pharmaceutical compound [D].",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctAnswer": "A",
+      "audioUrl": "toeic/foundation/audio/part1_test4.mp3",
+      "imageUrl": "toeic/foundation/images/part1_img_10_86bdb90035b6.webp",
+      "transcript": "(A) One of the women is wearing a scarf.\n(B) The women are talking to each other.\n(C) The man is pouring coffee into a cup.\n(D) The people are closing their menus.",
+      "explanation": {
+        "translation": "(A) Một trong những người phụ nữ đang đeo một chiếc khăn choàng cổ.\n(B) Những người phụ nữ đang nói chuyện với nhau.\n(C) Người đàn ông đang rót cà phê vào cốc.\n(D) Mọi người đang đóng thực đơn lại.",
+        "keySignal": "One of the women, wearing a scarf (khăn choàng cổ)",
+        "rule": "Tranh có nhiều người: chú ý chi tiết trang phục, phụ kiện (wearing a scarf) của từng cá nhân với cấu trúc 'One of the...' và phân biệt hành động có thật với hành động suy diễn (cầm cốc ≠ rót cà phê, mở thực đơn ≠ đóng thực đơn).",
+        "whyCorrect": "Người phụ nữ ngồi phía trước bên phải bàn đang đeo một chiếc khăn choàng cổ có họa tiết thắt nút trước ngực, khớp chính xác với 'One of the women is wearing a scarf'.",
+        "distractorBreakdown": {
+          "B": "Hai người phụ nữ đều đang cúi nhìn vào thực đơn trên tay, không hề nói chuyện với nhau.",
+          "C": "Người đàn ông chỉ đang cầm một chiếc cốc/bát nhỏ trên tay, không có bình cà phê hay hành động rót cà phê (pouring).",
+          "D": "Hai người phụ nữ đang mở thực đơn ra xem chứ không đóng lại (closing), còn người đàn ông không cầm thực đơn."
+        }
+      }
+    },
+    {
+      "id": "ex_11",
+      "type": "listening",
+      "difficulty": 2,
+      "prompt": "",
       "options": [
         "A",
         "B",
@@ -264,110 +321,45 @@
         "D"
       ],
       "correctAnswer": "B",
+      "audioUrl": "toeic/foundation/audio/part1_test4.mp3",
+      "imageUrl": "toeic/foundation/images/part1_img_11_6d6f37ce69e2.webp",
+      "transcript": "(A) A notice is being hung on a post.\n(B) The women are walking toward a doorway.\n(C) The man is changing a bicycle tire.\n(D) A basket is being removed from a cart.",
       "explanation": {
-        "translation": "Mười triệu đô-la đã được nghiệp đoàn đầu tư mạo hiểm phân bổ để tài trợ cho việc thử nghiệm lâm sàng hợp chất dược phẩm mới được tổng hợp.",
-        "keySignal": "Chủ ngữ là đại lượng tiền tệ <mark>Ten million dollars</mark> [A]. Động từ bị động ở vị trí [B] đang chia là <mark>were allocated</mark>.",
-        "rule": "Đại lượng đo lường trọn gói (Lump-sum Measurements): Tiền tệ, thời gian, khoảng cách, khối lượng luôn được nhìn nhận như một khối thống nhất (Singular Block) -> Chia ĐỘNG TỪ SỐ ÍT.",
-        "whyCorrect": "Vị trí [B] sai vì cụm từ chỉ khoản tiền 'Ten million dollars' biểu thị một tổng số tiền trọn gói duy nhất được phân bổ cho một dự án cụ thể. Người bản ngữ nhìn nhận khoản tiền này như một thể thống nhất nên bắt buộc phải chia động từ số ít. Phải sửa 'were allocated' thành 'was allocated'.",
+        "translation": "(A) Một thông báo đang được treo lên cột.\n(B) Những người phụ nữ đang đi bộ về phía một lối ra vào.\n(C) Người đàn ông đang thay lốp xe đạp.\n(D) Một chiếc giỏ đang được lấy ra khỏi xe đẩy.",
+        "keySignal": "The women, walking toward a doorway (đi bộ về phía cửa ra vào)",
+        "rule": "Cảnh giác bẫy thì hiện tại tiếp diễn dạng bị động (is/are being + V3/ed): trong tranh không có người thực hiện hành động treo thông báo hay dỡ giỏ thì phải loại ngay; đồng thời kiểm tra kỹ hành động thực tế của nhân vật bên cạnh đồ vật (đứng cạnh xe đạp ≠ sửa/thay lốp xe).",
+        "whyCorrect": "Ở bên trái ảnh, hai người phụ nữ đang sải bước tiến về phía khu vực cửa ra vào của tòa nhà phía trước mặt, khớp với mô tả 'The women are walking toward a doorway'.",
         "distractorBreakdown": {
-          "A (Ten million dollars)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ chỉ số tiền với mạo từ/từ chỉ số lượng và danh từ 'dollars' có đuôi '-s'.",
-          "C (to finance)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: To-Infinitive chỉ mục đích hành động phân bổ ngân sách.",
-          "D (compound)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Danh từ đếm được số ít chỉ hợp chất hóa dược, đi kèm mạo từ 'the' và các tính từ bổ nghĩa."
-        }
-      }
-    },
-    {
-      "id": "ex_11",
-      "type": "cloze",
-      "difficulty": 1,
-      "prompt": "Each of the prospective candidates for the chief financial officer position <u>_______</u> (be) required to undergo an exhaustive background check and deliver an executive case presentation.",
-      "options": [],
-      "correctAnswer": "is",
-      "explanation": {
-        "translation": "Mỗi một ứng viên tiềm năng cho vị trí giám đốc tài chính đều được yêu cầu phải trải qua một cuộc kiểm tra lý lịch toàn diện và thực hiện một bài thuyết trình tình huống điều hành.",
-        "keySignal": "Cấu trúc chủ ngữ <mark>Each of + Plural Noun</mark> (<mark>Each of the prospective candidates...</mark>). Động từ gợi ý trong ngoặc là <mark>(be)</mark>.",
-        "rule": "Each of + Plural Noun + SINGULAR VERB: 'Each' mang nghĩa từng cá thể riêng biệt trong một tập thể, luôn luôn đòi hỏi động từ số ít.",
-        "whyCorrect": "Dù danh từ đứng sau 'of' là số nhiều ('candidates'), Head Noun thực sự chi phối ngữ pháp là đại từ phân phối 'Each' (mỗi một cá thể). Ở thể bị động thì Hiện tại đơn diễn tả quy trình tuyển dụng chuẩn tắc của công ty, dạng to be số ít chuẩn xác là <span style=\"color: #22c55e; font-weight: bold;\">'is'</span>.",
-        "distractorBreakdown": {
-          "are": "Bẫy tiếp giáp danh từ: Thí sinh nhìn thấy danh từ số nhiều 'candidates' đứng trước chỗ trống nên chia nhầm động từ số nhiều 'are'.",
-          "were": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì và số lượng: 'were' vừa là dạng quá khứ không phù hợp với quy chế tuyển dụng hiện hành, vừa là số nhiều vi phạm quy tắc của 'Each of'.",
-          "be": "Chưa chia động từ: Để nguyên dạng nguyên mẫu không chia theo chủ ngữ là lỗi ngữ pháp cơ bản."
+          "A": "Bẫy bị động tiếp diễn (is being hung): không có thông báo nào đang được treo lên cột trong ảnh.",
+          "C": "Người đàn ông bên phải chỉ đang đứng giữ tay lái xe đạp kéo theo xe chở giỏ đan, không phải đang thay lốp xe (changing a tire).",
+          "D": "Bẫy bị động tiếp diễn (is being removed): các chiếc giỏ vẫn đang chất trên xe đẩy, không có ai đang dỡ giỏ xuống."
         }
       }
     },
     {
       "id": "ex_12",
-      "type": "cloze",
+      "type": "listening",
       "difficulty": 2,
-      "prompt": "Every retail branch and every regional distribution warehouse in the metropolitan area <u>_______</u> (have) implemented strict energy-conservation measures to reduce operating overhead.",
-      "options": [],
-      "correctAnswer": "has",
+      "prompt": "",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctAnswer": "D",
+      "audioUrl": "toeic/foundation/audio/part1_test4.mp3",
+      "imageUrl": "toeic/foundation/images/part1_img_12_40b797fa66f4.webp",
+      "transcript": "(A) A shop assistant is giving a man some money.\n(B) Some people are entering a supermarket.\n(C) A cashier is putting merchandise into a bag.\n(D) Some customers are waiting in line.",
       "explanation": {
-        "translation": "Mọi chi nhánh bán lẻ và mọi kho phân phối khu vực trong khu vực đô thị đều đã thực hiện các biện pháp bảo tồn năng lượng nghiêm ngặt nhằm cắt giảm chi phí vận hành.",
-        "keySignal": "Cấu trúc chủ ngữ kép có chứa từ định lượng lặp lại: <mark>Every retail branch and every regional distribution warehouse...</mark>. Động từ gợi ý trong ngoặc là <mark>(have)</mark>. Phía sau có quá khứ phân từ <mark>implemented</mark>.",
-        "rule": "Every S1 and every S2 + SINGULAR VERB: Khi các danh từ số ít được bổ nghĩa bởi 'Every' hoặc 'Each', dù được nối với nhau bằng liên từ 'and', động từ vẫn LUÔN CHIA SỐ ÍT.",
-        "whyCorrect": "Theo quy tắc tư duy bản xứ, từ 'Every' biến từng đối tượng trong danh sách thành các thực thể độc lập được xét riêng rẽ (distributive sense). Do đó, sự kết hợp 'Every N1 and every N2' không tạo ra chủ ngữ số nhiều. Kết hợp với quá khứ phân từ 'implemented' trong thì Hiện tại hoàn thành, trợ động từ số ít bắt buộc là <span style=\"color: #22c55e; font-weight: bold;\">'has'</span>.",
+        "translation": "(A) Một nhân viên bán hàng đang đưa tiền cho một người đàn ông.\n(B) Một vài người đang bước vào siêu thị.\n(C) Một nhân viên thu ngân đang cho hàng hóa vào túi.\n(D) Một vài khách hàng đang xếp hàng chờ đợi.",
+        "keySignal": "Some customers, waiting in line (đang xếp hàng đợi)",
+        "rule": "Tranh bối cảnh quầy thu ngân siêu thị: phân biệt hành động thực sự diễn ra trên băng chuyền (chạm/đẩy hàng ≠ cho hàng vào túi, đứng trước máy thanh toán ≠ nhận tiền mặt) và quan sát cả những người đứng phía sau trong hàng chờ (waiting in line).",
+        "whyCorrect": "Tại quầy thu ngân siêu thị, phía sau người đàn ông đang đứng ở máy thanh toán có các khách hàng khác đang đứng xếp hàng nối đuôi nhau chờ đến lượt, khớp chính xác với 'Some customers are waiting in line'.",
         "distractorBreakdown": {
-          "have": "Bẫy liên từ 'and': Thí sinh thấy liên từ 'and' nối hai đối tượng ('branch' và 'warehouse') nên suy diễn máy móc rằng đây là chủ ngữ số nhiều và điền 'have'.",
-          "had": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì: 'had implemented' ở thì Quá khứ hoàn thành chỉ dùng khi có một mốc thời gian hoặc hành động khác trong quá khứ làm mốc so sánh (Past in the Past), không phù hợp với câu thông báo kết quả thực tế hiện hành.",
-          "having": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> dạng ngữ pháp: Dạng V-ing không thể đóng vai trò làm trợ động từ tạo thì Hiện tại hoàn thành cho mệnh đề chính."
-        }
-      }
-    },
-    {
-      "id": "ex_13",
-      "type": "cloze",
-      "difficulty": 2,
-      "prompt": "According to the ministry's revised welfare guidelines, the unemployed <u>_______</u> (be) entitled to subsidized public healthcare and vocational re-skilling programs.",
-      "options": [],
-      "correctAnswer": "are",
-      "explanation": {
-        "translation": "Các hướng dẫn phúc lợi sửa đổi của bộ quy định rằng những người thất nghiệp được hưởng quyền tiếp cận dịch vụ chăm sóc sức khỏe công được trợ cấp và các chương trình đào tạo lại kỹ năng nghề.",
-        "keySignal": "Chủ ngữ của mệnh đề phụ <mark>that</mark> là cụm <mark>the unemployed</mark> (The + Tính từ chỉ một nhóm người trong xã hội). Động từ chính trong mệnh đề chính là <mark>stipulate</mark> (thì Hiện tại đơn).",
-        "rule": "The + Adjective (chỉ tập hợp người) + PLURAL VERB.",
-        "whyCorrect": "Cấu trúc 'The + Adjective' (The unemployed = những người đang trong tình trạng thất nghiệp) đại diện cho một tầng lớp / tập hợp nhiều cá nhân trong xã hội, do đó luôn đòi hỏi động từ số nhiều. Vì động từ mệnh đề chính 'stipulate' ở thì Hiện tại đơn biểu thị quy định chung, dạng động từ 'to be' số nhiều ở thì hiện tại là <span style=\"color: #22c55e; font-weight: bold;\">'are'</span>.",
-        "distractorBreakdown": {
-          "is": "Bẫy từ loại không có '-s': Thí sinh thấy từ 'unemployed' không có đuôi '-s' nên lầm tưởng đây là danh từ trừu tượng số ít và chọn 'is'.",
-          "was": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì và số lượng: 'was' là động từ số ít ở thì quá khứ, mâu thuẫn cả về nguyên tắc hòa hợp 'The + Adj' lẫn thì Hiện tại đơn của câu quy định ('stipulate').",
-          "were": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì: 'were' là động từ số nhiều nhưng ở thì quá khứ, không phù hợp với mệnh đề sau động từ trần thuật hiện tại 'stipulate'."
-        }
-      }
-    },
-    {
-      "id": "ex_14",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "The executive steering committee <u>_______</u> (have) reached a unanimous consensus regarding the acquisition of the overseas manufacturing subsidiary after several rounds of due diligence.",
-      "options": [],
-      "correctAnswer": "has",
-      "explanation": {
-        "translation": "Ủy ban chỉ đạo điều hành đã đạt được sự đồng thuận nhất trí về việc mua lại công ty con sản xuất ở nước ngoài sau nhiều vòng thẩm định chuyên sâu.",
-        "keySignal": "Chủ ngữ là danh từ tập hợp <mark>The executive steering committee</mark>, kết hợp với cụm từ chỉ sự đồng thuận tuyệt đối <mark>a unanimous consensus</mark>. Động từ gợi ý trong ngoặc là <mark>(have)</mark>.",
-        "rule": "Collective Nouns acting as a Single Unified Entity + SINGULAR VERB.",
-        "whyCorrect": "Danh từ tập thể 'committee' (ủy ban) có thể đi với động từ số ít hoặc số nhiều tùy thuộc vào hành động của các thành viên. Trong câu này, việc đạt được 'a unanimous consensus' (sự đồng thuận nhất trí 100%) chứng minh toàn bộ ủy ban đang hành động như MỘT KHỐI THỐNG NHẤT DUY NHẤT. Do đó, tư duy bản xứ bắt buộc phải dùng trợ động từ số ít <span style=\"color: #22c55e; font-weight: bold;\">'has'</span> trong thì Hiện tại hoàn thành ('has reached').",
-        "distractorBreakdown": {
-          "have": "Bẫy ngộ nhận tập thể: Thí sinh nghĩ ủy ban gồm nhiều người nên tự động dùng số nhiều 'have'. Tuy nhiên, khi có dấu hiệu 'unanimous consensus' (nhất trí tuyệt đối), ủy ban được định vị là một pháp nhân duy nhất.",
-          "had": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ cảnh thì: Không có mốc thời gian quá khứ nào để thiết lập thì Quá khứ hoàn thành; câu văn thông báo kết quả vừa đạt được sau quá trình thẩm định.",
-          "having": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> dạng thức: 'having' là dạng phân từ, không thể làm trợ động từ chia thì trong câu độc lập."
-        }
-      }
-    },
-    {
-      "id": "ex_15",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "Behavioral economics <u>_______</u> (provide) indispensable empirical insights into how consumer cognitive biases undermine conventional financial decision-making models.",
-      "options": [],
-      "correctAnswer": "provides",
-      "explanation": {
-        "translation": "Kinh tế học hành vi cung cấp những hiểu biết thực nghiệm không thể thiếu về cách thức mà các thiên kiến nhận thức của người tiêu dùng làm xói mòn các mô hình ra quyết định tài chính truyền thống.",
-        "keySignal": "Chủ ngữ là tên một chuyên ngành học thuật <mark>Behavioral economics</mark> (có đuôi <mark>-s</mark>). Động từ gợi ý trong ngoặc là <mark>(provide)</mark>. Câu diễn tả một sự thật khoa học hiển nhiên ở thì Hiện tại đơn.",
-        "rule": "Nouns ending in '-s' representing academic fields / disciplines + SINGULAR VERB.",
-        "whyCorrect": "Mặc dù danh từ 'economics' (Kinh tế học) kết thúc bằng chữ 's', đây là tên của một phân ngành khoa học, đại diện cho một lĩnh vực tri thức đơn lẻ (Singular entity). Khi diễn đạt chân lý học thuật ở thì Hiện tại đơn, động từ phải thêm '-s' ở ngôi thứ ba số ít. Do đó, dạng đúng duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'provides'</span>.",
-        "distractorBreakdown": {
-          "provide": "Bẫy đuôi '-s': Thí sinh thấy từ 'economics' có chữ 's' ở cuối nên tưởng lầm là danh từ số nhiều và để nguyên động từ không chia ('provide').",
-          "provided": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> thì: Câu văn diễn tả một giá trị thực tiễn và nguyên lý khoa học luôn đúng ở hiện tại, không dùng thì quá khứ đơn 'provided'.",
-          "providing": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp: Dạng V-ing không thể đứng một mình làm động từ vị ngữ chính mà không có trợ động từ 'to be'."
+          "A": "Không có nhân viên bán hàng nào đang đưa tiền mặt cho người đàn ông; người đàn ông đang đứng cạnh máy thanh toán thẻ.",
+          "B": "Mọi người đang đứng ở quầy thu ngân bên trong siêu thị để thanh toán, không phải đang đi từ ngoài bước vào siêu thị.",
+          "C": "Người thu ngân đang đặt tay lên rau củ trên băng chuyền, không có hành động cho hàng hóa vào túi (putting... into a bag)."
         }
       }
     }

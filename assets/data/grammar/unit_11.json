@@ -1,375 +1,1740 @@
 {
-  "unitId": "unit-11-relative-clauses",
-  "title": "Unit 11: Relative Clauses & Reduced Relative Clauses (Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ)",
-  "category": "clauses",
-  "level": 2,
-  "coreConcept": "Tư duy bản xứ về Mệnh đề quan hệ (Relative Clauses) và Rút gọn mệnh đề quan hệ (Reduced Relative Clauses) được xây dựng dựa trên bốn trụ cột ngữ nghĩa và cú pháp nền tảng:<br/><br/>1. <b>Bản chất bản ngữ của Defining</b> (<b>Mệnh đề xác định) vs Non-defining (Mệnh đề không xác định</b>):<br/>- Mệnh đề quan hệ xác định (<i>Defining / Restrictive Clause</i>): Đóng vai trò cung cấp 'thông tin định danh cốt lõi' (<i>essential defining identity</i>). Nếu lược bỏ mệnh đề này, danh từ đi trước sẽ mất đi tính cá biệt, khiến người nghe/người đọc không thể biết chính xác đối tượng được nhắc đến là ai hoặc cái gì. Vì liên kết hữu cơ trực tiếp với danh từ, loại mệnh đề này <b>KHÔNG</b> dùng dấu phẩy, ĐƯỢC PHÉP dùng 'that' thay cho 'who/which', và ĐƯỢC PHÉP lược bỏ đại từ quan hệ khi nó đóng vai trò tân ngữ.<br/>- Mệnh đề quan hệ không xác định (<i>Non-defining / Non-restrictive Clause</i>): Danh từ đi trước vốn đã được xác định hoàn toàn và duy nhất về mặt ngữ cảnh (là danh từ riêng, có tính từ sở hữu 'my/our/their', có đại từ chỉ định 'this/that/these/those', hoặc là đối tượng độc nhất như 'the sun', 'the CEO'). Mệnh đề này chỉ mang tính chất 'chú thích bổ sung ngoài lề' (<i>parenthetical extra info</i>). Về ngữ điệu, người bản xứ hạ giọng và ngắt quãng; về chữ viết, bắt buộc phải kẹp giữa hai dấu phẩy (hoặc một dấu phẩy nếu đứng cuối câu). Vì chỉ là thông tin phụ trợ, TUYỆT ĐỐI <b>KHÔNG</b> dùng 'that' (bởi 'that' trong tiềm thức người bản xứ mang tính gắn kết định danh thiết yếu) và TUYỆT ĐỐI <b>KHÔNG</b> được lược bỏ đại từ quan hệ (để tránh gây đứt gãy cú pháp câu chính).<br/><br/>2. <b>Mệnh đề quan hệ quy chiếu toàn câu</b> (<b>Sentential Relative Clause với ', which'</b>):<br/>- Thay vì bổ nghĩa cho một danh từ riêng lẻ đứng ngay trước nó, người bản xứ dùng cụm ', which' để đại diện và đưa ra lời bình luận, nhận xét (<i>commentary / result</i>) cho TOÀN BỘ Ý NIỆM HOẶC HÀNH ĐỘNG của cả mệnh đề phía trước.<br/>- Dấu hiệu đặc trưng: Luôn có dấu phẩy đứng trước (', which') và động từ theo sau luôn chia ở ngôi thứ 3 số ít (<i>singular verb</i>) vì sự việc/ý niệm phía trước được quy về một đơn vị hành động duy nhất.<br/><br/>3. <b>Giới từ đi kèm Đại từ quan hệ</b> (<b>Preposition + Relative Pronoun</b>):<br/>- Trong văn phong học thuật, pháp lý và thương mại chuyên nghiệp (<i>Formal / Professional Register</i>), người bản ngữ di chuyển giới từ lên đầu mệnh đề quan hệ (<i>fronting preposition</i>) tạo thành cấu trúc: 'prep + whom' (cho người), 'prep + which' (cho vật), 'prep + whose + noun' (chỉ quan hệ sở hữu).<br/>- Quy tắc cấm kỵ: Tuyệt đối <b>KHÔNG</b> đặt giới từ trước 'that' (in that = bởi vì, là liên từ phụ thuộc chứ không phải MĐQH) hoặc trước 'who' (to who &rarr; SAI, bắt buộc phải là to whom).<br/>- Khi kết hợp với các từ chỉ số lượng / tỷ lệ / phân số: 'quantifier + of which / of whom' (ví dụ: two of which, all of whom, neither of which...). Cần phân biệt rõ: 'all of whom' giữ chức năng nối hai mệnh đề bằng dấu phẩy; nếu dùng 'all of them' thì bắt buộc phải có liên từ liên kết 'and' (hoặc tách câu bằng dấu chấm).<br/><br/>4. <b>Phân biệt triệt để 'Where' vs 'Which'</b>:<br/>- 'Where' là TRẠNG TỪ quan hệ chỉ nơi chốn (<i>Relative Adverb</i>), bản chất ngữ nghĩa tương đương 'in / at / on / to which'. Vì 'where' chỉ đóng vai trò trạng ngữ bổ sung không gian, mệnh đề đi sau nó PHẢI LÀ MỘT MỆNH ĐỀ HOÀN CHỈNH (đầy đủ Chủ ngữ &mdash; Động từ &mdash; Tân ngữ, S-V-O).<br/>- 'Which' là ĐẠI TỪ quan hệ (<i>Relative Pronoun</i>). Bản thân 'which' trực tiếp ĐÓNG VAI TRÒ làm Chủ ngữ (<i>S</i>) hoặc Tân ngữ (<i>O</i>) trong mệnh đề quan hệ. Do đó, mệnh đề đi sau 'which' BỊ KHUYẾT Chủ ngữ hoặc khuyết Tân ngữ.<br/>- Phép thử tư duy bản ngữ: Ngay cả khi danh từ đứng trước là một địa điểm (laboratory, factory, city...), nhưng nếu động từ phía sau là một ngoại động từ chưa có tân ngữ (ví dụ: inspect, visit, acquire, lease...), ta BẮT BUỘC dùng 'which', tuyệt đối không được dùng 'where'.",
+  "unitId": "unit-11-word-form-adverbs-comparisons",
+  "title": "Unit 11: Từ loại — Trạng từ & So sánh (Adverbs & Comparisons)",
+  "category": "adjectives_adverbs",
+  "level": 1,
+  "kind": "lesson",
+  "coreConcept": "<b>1. Nhận diện Trạng từ (Adverb) &amp; Quy tắc gốc</b><br/>• Hầu hết trạng từ có đuôi <code>-ly</code> (ex: <i>carefully</i> – cẩn thận).<br/>• Quy tắc suy luận tính từ gốc: <code>Adv - ly = Adj</code> (ex: <i>beautifully - ly = beautiful</i>).<br/><br/><b>2. 10 Trạng từ đặc biệt (ADV + ADV / ADJ)</b><br/>• Danh sách 10 trạng từ cần thuộc: <code>so</code>, <code>too</code>, <code>how</code>, <code>more</code>, <code>most</code>, <code>very</code>, <code>as</code>, <code>less</code>, <code>still</code>, <code>quite</code>.<br/>• Quy tắc chọn từ theo sau phụ thuộc vào động từ gốc phía trước:<br/>- <code>VERB thường + 10 ADV + ADV</code> (ex: <i>works very carefully</i>)<br/>- <code>V thái + 10 ADV + ADJ</code> (ex: <i>looks very careful</i>)<br/><br/><b>3. Phân biệt Trạng từ với 12 Động từ trạng thái (V thái)</b><br/>• 12 V thái gồm 4 cụm: <code>be, become, feel</code> | <code>seem, remain, keep</code> | <code>make, find, appear</code> | <code>look, go, prove</code>.<br/>• Mặc định sau <code>V thái</code> và cấu trúc <code>make / find / keep + O</code> dùng <b>ADJ</b> (không dùng trạng từ <code>-ly</code>).<br/>• Nếu sau V thái <b>đã có sẵn ADJ</b>, chỗ trống đứng trước ADJ đó phải điền <b>ADV</b>: <code>V thái + ADV + ADJ</code> (ex: <i>taste distinguishably different</i>).<br/><br/><b>4. Tính từ so sánh hơn &amp; so sánh nhất (Comparisons)</b><br/>• Đuôi nhận biết tính từ so sánh: <code>-er</code> (so sánh hơn) và <code>-est</code> (so sánh nhất).<br/>• <b>So sánh hơn:</b> <code>Adj (ngắn) + -er + (than)</code> (ex: <i>bigger</i>) | <code>more + Adj (dài) + (than)</code> (ex: <i>more beautiful</i>).<br/>• <b>So sánh nhất:</b> <code>(The) + Adj (ngắn) + -est</code> (ex: <i>biggest</i>) | <code>(The) + most + Adj (dài)</code> (ex: <i>the most beautiful</i>).<br/>• Lưu ý mạo từ: <code>a / an</code> đi với <b>Adj nguyên mẫu + Noun</b> (ex: <i>a firm grasp</i>), không đi với so sánh nhất (<code>-est</code>).",
+  "contrastMatrix": {
+    "left": {
+      "example": "He works very <u>carefully</u>. / taste <u>distinguishably</u> different",
+      "meaning": "Dùng ADV khi động từ gốc phía trước là động từ thường, hoặc khi kẹp giữa V thái và một Tính từ đã có sẵn phía sau.",
+      "nature": "Thường có đuôi -ly; bổ nghĩa cho động từ thường, tính từ hoặc trạng từ khác.",
+      "subtitle": "Bổ nghĩa Động từ thường & Tính từ",
+      "title": "Trạng từ (Adverb)"
+    },
+    "right": {
+      "example": "become <u>effective</u> / a <u>firm</u> grasp (vs <u>the firmest</u>)",
+      "meaning": "Dùng ADJ ngay sau 12 V thái hoặc make/find + O; với so sánh nhất dùng \"the + Adj-est / most + Adj\", không dùng sau \"a/an\".",
+      "nature": "Đi sau V thái (kể cả qua 10 trạng từ mức độ) và mang hình thái so sánh (-er / more, -est / most).",
+      "subtitle": "Sau V thái & Cấu trúc So sánh",
+      "title": "Tính từ (Adjective) & So sánh (Comparison)"
+    }
+  },
   "formulas": {
-    "relativePronounsAndAdverbs": "BẢNG QUY TẮC ĐẠI TỪ VÀ TRẠNG TỪ QUAN HỆ:<br/>1. <b><b><b>Phân loại theo Chức năng Cú pháp:</b> </b> </b><br/>- Who: Thay cho danh từ chỉ người; làm Chủ ngữ (S) hoặc Tân ngữ (O) trong MĐQH.<br/>- Whom: Thay cho danh từ chỉ người; CHỈ làm Tân ngữ (O) trong MĐQH (Văn phong trang trọng; bắt buộc sau giới từ).<br/>- Which: Thay cho danh từ chỉ vật / động vật / sự việc; làm Chủ ngữ (S) hoặc Tân ngữ (O).<br/>- That: Thay cho cả người và vật; CHỈ dùng trong Mệnh đề xác định (Defining Clause). CẤM DÙNG sau dấu phẩy hoặc sau giới từ. Bắt buộc/ưu tiên dùng sau các tiền từ bất định (everything, anything, all, none, little, much) và sau tính từ so sánh nhất.<br/>- Whose: Thay cho tính từ sở hữu / sở hữu cách của cả người và vật. Cấu trúc: ... N (người/vật) + WHOSE + N (vật sở hữu - không có mạo từ the/a/an) + V...<br/>- Where (= in/at/on which): Trạng từ chỉ nơi chốn + Mệnh đề hoàn chỉnh (S + V + O).<br/>- When (= in/on/at which): Trạng từ chỉ thời gian + Mệnh đề hoàn chỉnh (S + V).<br/>- Why (= for which): Trạng từ chỉ lý do sau cụm 'the reason' + Mệnh đề hoàn chỉnh (S + V).<br/>2. <b><b><b>Quy tắc Lược bỏ Đại từ quan hệ (Omission of Relative Pronouns):</b> </b> </b><br/>- Đại từ quan hệ (who, whom, which, that) ĐƯỢC PHÉP LƯỢC BỎ khi và chỉ khi thỏa mãn đồng thời 2 điều kiện:<br/>(1) Nó đóng vai trò làm TÂN NGỮ trong MĐQH (phía sau có ngay S + V).<br/>(2) Nằm trong Mệnh đề xác định (KHÔNG có dấu phẩy) và KHÔNG có giới từ đứng trực tiếp phía trước.",
-    "prepositionsWithRelativePronouns": "QUY TẮC GIỚI TỪ ĐI KÈM ĐẠI TỪ QUAN HỆ:<br/>1. <b>Cấu trúc Giới từ đảo lên trước (Fronted Prepositions):</b> <br/>- Với người: Prep + WHOM (ví dụ: the executive to whom we presented the proposal).<br/>- Với vật: Prep + WHICH (ví dụ: the contractual clause under which penalties apply).<br/>- Với sở hữu: Prep + WHOSE + Noun (ví dụ: the director with whose permission we entered).<br/>- Cấm kỵ tuyệt đối: KHÔNG BAO GIỜ viết 'prep + who' hoặc 'prep + that'.<br/>2. <b>Cấu trúc Định lượng (Quantifiers + of which / whom):</b> <br/><b>Công thức:</b> <code>S1 + V1, + [all / both / each / either / neither / none / several / most / many / number / percentage] + OF + WHOM (người) / WHICH (vật) + V2...</code><br/>- Phân biệt bẫy dấu câu (Comma Splice Trap):<br/>+ Đúng (MĐQH): The firm employed fifty engineers, most of whom graduated from MIT.<br/>+ Đúng (Liên từ kết hợp): The firm employed fifty engineers, and most of them graduated from MIT.<br/>+ Đúng (Tách câu): The firm employed fifty engineers. Most of them graduated from MIT.<br/>+ SAI NGHIÊM TRỌNG: The firm employed fifty engineers, most of them graduated from MIT. (Lỗi nối hai mệnh đề độc lập chỉ bằng dấu phẩy).",
-    "reducedRelativeClauses": "BẢN CHẤT & CÔNG THỨC RÚT GỌN MỆNH ĐỀ QUAN HỆ (REDUCED RELATIVE CLAUSES):<br/>1. <b>Rút gọn Mệnh đề Chủ động -> Hiện tại phân từ (Present Participle:</b> <code>V-ing):</code><br/>- Điều kiện: Động từ trong MĐQH ở thể chủ động.<br/>- Cách làm: Bỏ đại từ quan hệ, bỏ to be (nếu có), đưa động từ chính về dạng V-ing.<br/>- Ví dụ đầy đủ: The regulatory inspectors who monitor the pharmaceutical supply chain have arrived.<br/>- Dạng rút gọn: The regulatory inspectors monitoring the pharmaceutical supply chain have arrived.<br/>2. <b>Rút gọn Mệnh đề Bị động -> Quá khứ phân từ (Past Participle:</b> <code>V3/ed):</code><br/>- Điều kiện: Động từ trong MĐQH ở thể bị động (be + V3/ed).<br/>- Cách làm: Bỏ đại từ quan hệ, bỏ to be, giữ nguyên V3/ed.<br/>- Ví dụ đầy đủ: Financial audits that were conducted by independent forensic accountants revealed no discrepancies.<br/>- Dạng rút gọn: Financial audits conducted by independent forensic accountants revealed no discrepancies.<br/>3. <b>Rút gọn bằng To-infinitive (To-V / To be V3):</b> <br/>- Điều kiện bắt buộc: Danh từ đứng trước đi kèm các từ chỉ thứ tự (the first, the second, the next, the last), từ duy nhất (the only), hoặc tính từ ở cấp so sánh nhất (the best, the most effective...).<br/><b>Thể chủ động:</b> <code>To + V_bare (The first astronaut who set foot on the moon -> The first astronaut to set foot on the moon).</code><br/><b>Thể bị động:</b> <code>To + BE + V3/ed (The only candidate who was shortlisted for the managerial role -> The only candidate to be shortlisted for the managerial role).</code><br/>4. <b>Rút gọn với Cụm tính từ (Adjective Phrase) và Cụm đồng vị danh từ (Appositive Noun Phrase):</b> <br/>- Bỏ đại từ quan hệ và to be, chỉ giữ lại tính từ/cụm giới từ hoặc danh từ bổ nghĩa.<br/>- Cụm tính từ: Products that are available on the market -> Products available on the market.<br/>- Đồng vị ngữ: Dr. Rachel Green, who is our chief medical officer, will deliver the keynote -> Dr. Rachel Green, our chief medical officer, will deliver the keynote."
+    "advToAdj": "<code>Adv - ly = Adj</code> (ví dụ: <i>beautifully - ly = beautiful</i>)",
+    "tenAdvRule": "<code>VERB thường + 10 ADV + ADV</code> | <code>V thái + 10 ADV + ADJ</code>",
+    "linkingVerbAdjVsAdv": "<code>V thái + ADJ</code> | <code>make / find / keep + O + ADJ</code> | <code>V thái + ADV + ADJ</code>",
+    "comparativeAdj": "<code>Adj (ngắn) + -er + (than)</code> | <code>more + Adj (dài) + (than)</code>",
+    "superlativeAdj": "<code>(The) + Adj (ngắn) + -est</code> | <code>(The) + most + Adj (dài)</code>"
   },
   "commonTraps": [
     {
-      "trap": "<b>Bẫy 1:</b> Dùng 'that' trong mệnh đề quan hệ không xác định (sau dấu phẩy) hoặc đứng ngay sau giới từ",
-      "exampleWrong": "The venture capital consortium invested heavily in the clean energy startup, <u>that</u> eventually patented an ultra-efficient battery cell.",
-      "exampleRight": "The venture capital consortium invested heavily in the clean energy startup, <u>which</u> eventually patented an ultra-efficient battery cell.",
-      "note": "Học viên thường quen miệng dùng 'that' thay thế linh hoạt cho 'who' và 'which' trong giao tiếp thường ngày. Tuy nhiên, trong ngữ pháp học thuật và đề thi chuẩn hóa, 'that' tuyệt đối không được đứng sau dấu phẩy (mệnh đề không xác định) hoặc đứng ngay sau giới từ (ví dụ: 'the committee in that we trust' &rarr; SAI; phải sửa thành 'in which' hoặc 'in whom')."
+      "trap": "Dùng Trạng từ (-ly) sau động từ trạng thái hoặc cấu trúc make / find + O",
+      "exampleWrong": "The severe weather makes it <u>impossibly</u> to hold the event outdoors.",
+      "exampleRight": "The severe weather makes it <u>impossible</u> to hold the event outdoors.",
+      "note": "Sau 12 động từ trạng thái (be, become, feel, seem, remain, keep, make, find, appear, look, go, prove) hoặc cấu trúc make / find + O phải dùng Tính từ (ADJ), không dùng Trạng từ đuôi -ly; tránh bị trạng từ đứng cuối câu (như immediately) gây nhiễu."
     },
     {
-      "trap": "<b>Bẫy 2:</b> Nhầm lẫn giữa 'Where' và 'Which' khi danh từ phía trước là địa điểm nhưng mệnh đề sau khuyết tân ngữ hoặc chủ ngữ",
-      "exampleWrong": "The pharmaceutical research laboratory <u>where</u> the multinational conglomerate acquired last quarter specializes in targeted oncology therapies.",
-      "exampleRight": "The pharmaceutical research laboratory <u>which</u> the multinational conglomerate acquired last quarter specializes in targeted oncology therapies.",
-      "note": "Thí sinh thấy danh từ 'laboratory' (phòng nghiên cứu - chỉ địa điểm) nên theo phản xạ vội vàng chọn 'where'. Tuy nhiên, mệnh đề sau có ngoại động từ 'acquired' (mua lại) đang bị khuyết tân ngữ trực tiếp (mua lại cái gì?). 'Where' là trạng từ chỉ nơi chốn (= in which), không thể làm tân ngữ cho động từ. Do đó bắt buộc phải dùng đại từ 'which' (hoặc 'that') để làm tân ngữ cho 'acquired'."
+      "trap": "Thấy 10 trạng từ đặc biệt (so, too, very, more, quite...) liền chọn cố định ADJ hoặc ADV mà quên xét động từ phía trước",
+      "exampleWrong": "He works <u>very careful</u>. / She looks <u>very carefully</u>.",
+      "exampleRight": "He works <u>very carefully</u>. / She looks <u>very careful</u>.",
+      "note": "10 trạng từ (so, too, how, more, most, very, as, less, still, quite) chỉ bổ nghĩa mức độ ở giữa; cần xét động từ gốc phía trước: động từ thường (works) chọn ADV, V thái (looks) chọn ADJ."
     },
     {
-      "trap": "<b>Bẫy 3:</b> Nhầm lẫn giữa V-ing và V3/ed trong rút gọn mệnh đề quan hệ (Bẫy nhận diện ngoại động từ có tân ngữ trực tiếp)",
-      "exampleWrong": "The investigative taskforce submitted a comprehensive dossier <u>detailed</u> several severe environmental infractions committed by the refinery.",
-      "exampleRight": "The investigative taskforce submitted a comprehensive dossier <u>detailing</u> several severe environmental infractions committed by the refinery.",
-      "note": "Nhiều thí sinh nhầm tưởng danh từ 'dossier' (hồ sơ) là vật vô tri nên tự động chia bị động rút gọn thành 'detailed'. Tuy nhiên, ngay phía sau khoảng trống là cụm danh từ đóng vai trò tân ngữ trực tiếp: 'several severe environmental infractions'. Khi một ngoại động từ có tân ngữ trực tiếp theo sau, hành động đó phải ở thể chủ động rút gọn thành V-ing ('detailing' = which details). Ngược lại, nếu theo sau là giới từ (by, in, at) hoặc không có tân ngữ thì mới rút gọn thành V3/ed."
+      "trap": "Thấy V thái (taste) liền chọn ADJ dù phía sau đã có sẵn Tính từ (different)",
+      "exampleWrong": "Sunnyside Chocolates taste <u>distinguishing</u> different from all other chocolates.",
+      "exampleRight": "Sunnyside Chocolates taste <u>distinguishably</u> different from all other chocolates.",
+      "note": "Khi sau động từ trạng thái (taste) đã có sẵn Tính từ (different), vị trí ngay trước tính từ đó cần Trạng từ (ADV) để bổ nghĩa theo công thức V thái + ADV + ADJ."
     },
     {
-      "trap": "<b>Bẫy 4:</b> Bỏ qua các tín hiệu 'the first / the only / the most...' dẫn đến việc chọn nhầm V-ing thay vì To-V khi rút gọn",
-      "exampleWrong": "Dr. Elena Vance was the first biomedical engineer <u>receiving</u> international acclaim for synthesizing biodegradable vascular stents.",
-      "exampleRight": "Dr. Elena Vance was the first biomedical engineer <u>to receive</u> international acclaim for synthesizing biodegradable vascular stents.",
-      "note": "Khi danh từ đứng trước có các từ chỉ thứ tự ('the first', 'the second', 'the last'), từ duy nhất ('the only') hoặc dạng so sánh nhất ('the most promising candidate'), mệnh đề quan hệ rút gọn bắt buộc phải sử dụng dạng To-infinitive ('to receive'), tuyệt đối không dùng hiện tại phân từ V-ing ('receiving')."
+      "trap": "Chọn tính từ so sánh nhất (-est) sau mạo từ a / an",
+      "exampleWrong": "Weiss Landscaping has <u>a firmest</u> grasp on its client base.",
+      "exampleRight": "Weiss Landscaping has <u>a firm</u> grasp on its client base.",
+      "note": "Tính từ so sánh nhất (-est / most) đi với mạo từ xác định \"the\"; khi phía trước là mạo từ \"a / an\" phải chọn tính từ nguyên mẫu."
     }
   ],
   "exercises": [
     {
-      "id": "ex_01",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "The international venture capital syndicate evaluated twenty artificial intelligence startups, three of <u>_______</u> secured substantial Series B funding from sovereign wealth funds.",
+      "difficulty": 1,
+      "prompt": "An extraordinary number of citizens participated ______ in the city’s campaign to reduce water usage.",
       "options": [
-        "which",
-        "them",
-        "whom",
-        "that"
+        "voluntarily",
+        "voluntary",
+        "volunteers",
+        "volunteering"
       ],
-      "correctAnswer": "which",
+      "correctAnswer": "voluntarily",
       "explanation": {
-        "translation": "Ngoại hội đầu tư mạo hiểm quốc tế đã thẩm định hai mươi công ty khởi nghiệp trí tuệ nhân tạo, ba trong số đó đã huy động được nguồn tài trợ vòng Series B đáng kể từ các quỹ đầu tư quốc gia.",
-        "keySignal": "Hai mệnh đề được ngăn cách bằng dấu phẩy, đứng sau cụm từ chỉ số lượng kết hợp giới từ <mark>three of ________</mark>.",
-        "rule": "Cấu trúc lượng từ đi kèm mệnh đề quan hệ chỉ vật: Quantifier + OF + WHICH. Cấm dùng 'that' sau giới từ, và không thể dùng đại từ nhân xưng 'them' nếu không có liên từ liên kết.",
-        "whyCorrect": "Tiền từ đứng trước là 'twenty artificial intelligence startups' (danh từ chỉ vật/doanh nghiệp). Sau giới từ 'of' trong mệnh đề quan hệ chỉ vật, bắt buộc sử dụng đại từ quan hệ <span style=\"color: #22c55e; font-weight: bold;\">'which'</span> ('three of which').",
+        "translation": "Một số lượng lớn bất thường người dân đã tham gia một cách tự nguyện vào chiến dịch giảm sử dụng nước của thành phố.",
+        "keySignal": "citizens participated ______ in the city’s campaign",
+        "rule": "Vị trí trạng từ: S + V (nội động từ) + Adv + giới từ... (trạng từ bổ nghĩa cho động từ).",
+        "whyCorrect": "Chỗ trống đứng ngay sau động từ 'participated' và trước cụm giới từ 'in the city’s campaign', cần một trạng từ bổ nghĩa cho hành động tham gia -> 'voluntarily' (một cách tự nguyện).",
         "distractorBreakdown": {
-          "them": "Bẫy lỗi phẩy nối (Comma Splice): Nếu dùng đại từ nhân xưng 'three of them', câu sẽ chứa 2 mệnh đề độc lập bị nối sai chỉ bằng một dấu phẩy. Muốn dùng 'them', phải có liên từ nối ('and three of them') hoặc tách thành câu mới.",
-          "whom": "Bẫy đối tượng quy chiếu: 'whom' chỉ dùng sau giới từ để thay thế cho danh từ chỉ người, trong khi 'startups' là danh từ chỉ vật/tổ chức doanh nghiệp.",
-          "that": "Bẫy cấm kỵ sau giới từ: Đại từ quan hệ 'that' tuyệt đối không được phép đứng ngay sau giới từ (không bao giờ có 'of that' trong MĐQH)."
+          "voluntary": "Sai từ loại: tính từ dùng bổ nghĩa cho danh từ, không dùng bổ nghĩa trực tiếp cho động từ thường 'participated'.",
+          "volunteers": "Sai từ loại: danh từ số nhiều không thể đứng sau nội động từ 'participated' để bổ nghĩa cách thức hành động.",
+          "volunteering": "Sai từ loại và cấu trúc: danh động từ/hiện tại phân từ không phù hợp để bổ nghĩa cho động từ 'participated' ở vị trí này."
         }
-      }
+      },
+      "id": "ex_01"
     },
     {
-      "id": "ex_02",
       "type": "choice",
       "difficulty": 2,
-      "prompt": "The advanced semiconductor fabrication facility <u>_______</u> the European trade commission inspected last Thursday complies fully with international zero-emission standards.",
+      "prompt": "Mr. Sulaiman prefers training new hires in customer service etiquette ______ after they join his company",
       "options": [
-        "where",
-        "which",
-        "in where",
-        "whose"
+        "personally",
+        "more personal",
+        "personal",
+        "personalizes"
       ],
-      "correctAnswer": "which",
+      "correctAnswer": "personally",
       "explanation": {
-        "translation": "Cơ sở sản xuất chất bán dẫn tiên tiến mà ủy ban thương mại châu Âu đã thanh tra vào thứ Năm tuần trước tuân thủ đầy đủ các tiêu chuẩn quốc tế về phát thải ròng bằng không.",
-        "keySignal": "Danh từ đứng trước là <mark>facility</mark> (chỉ địa điểm), nhưng mệnh đề quan hệ phía sau chứa ngoại động từ <mark>inspected</mark> đang bị khuyết tân ngữ trực tiếp (thanh tra cái gì?).",
-        "rule": "Phân biệt 'Where' và 'Which': 'Where' là trạng từ chỉ nơi chốn, theo sau phải là mệnh đề hoàn chỉnh (S-V-O). Nếu mệnh đề sau bị khuyết chủ ngữ hoặc tân ngữ, bắt buộc phải dùng đại từ quan hệ 'which' (hoặc 'that').",
-        "whyCorrect": "Động từ 'inspected' là ngoại động từ bắt buộc đòi hỏi một tân ngữ theo sau. Đại từ quan hệ <span style=\"color: #22c55e; font-weight: bold;\">'which'</span> đóng vai trò làm tân ngữ trực tiếp cho 'inspected' (the commission inspected the facility). Do đó <span style=\"color: #22c55e; font-weight: bold;\">'which'</span> là phương án chính xác duy nhất.",
+        "translation": "Ông Sulaiman thích trực tiếp đào tạo nhân viên mới về quy tắc ứng xử chăm sóc khách hàng sau khi họ gia nhập công ty.",
+        "keySignal": "prefers training new hires in customer service etiquette ______ after",
+        "rule": "Vị trí trạng từ bổ nghĩa cho động từ: S + V + O + (cụm giới từ) + Adv.",
+        "whyCorrect": "Cấu trúc mệnh đề đã đủ S + V + O ('prefers training new hires in customer service etiquette'). Chỗ trống cần trạng từ bổ nghĩa cho hành động 'training' (đào tạo trực tiếp/đích thân) -> 'personally'.",
         "distractorBreakdown": {
-          "where": "Bẫy chỉ địa điểm: Thí sinh thấy 'facility' (cơ sở/nhà máy) nên chọn 'where', nhưng 'where' là trạng từ, không thể làm tân ngữ cho ngoại động từ 'inspected'.",
-          "in where": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> ngữ pháp hoàn toàn: 'where' vốn đã bằng 'in which', không bao giờ kết hợp giới từ trước 'where' ('in where' là cấu trúc sai).",
-          "whose": "Bẫy quan hệ sở hữu: 'whose' phải đi kèm trực tiếp với một danh từ thuộc sở hữu đứng sau nó (whose + N), không thể đi trực tiếp với cụm chủ ngữ 'the European trade commission'."
+          "more personal": "Sai từ loại và cấu trúc: tính từ so sánh hơn không dùng để bổ nghĩa cho động từ 'training' và không có 'than'.",
+          "personal": "Sai từ loại: tính từ không dùng bổ nghĩa cho động từ/danh động từ 'training' ở vị trí sau tân ngữ.",
+          "personalizes": "Sai từ loại: động từ chia thì không thể đứng vào vị trí đã hoàn chỉnh cấu trúc S + V + O."
         }
-      }
+      },
+      "id": "ex_02"
     },
     {
-      "id": "ex_03",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "A market report indicated that social media marketing reaches young consumers ______ than television advertising",
+      "options": [
+        "effective",
+        "effectively",
+        "more effectively",
+        "effectiveness"
+      ],
+      "correctAnswer": "more effectively",
+      "explanation": {
+        "translation": "Một báo cáo thị trường chỉ ra rằng tiếp thị qua mạng xã hội tiếp cận người tiêu dùng trẻ hiệu quả hơn so với quảng cáo trên truyền hình.",
+        "keySignal": "reaches young consumers ______ than television advertising",
+        "rule": "So sánh hơn với trạng từ: V + O + more + Adv (dài) + than... (trạng từ bổ nghĩa cho động từ thường).",
+        "whyCorrect": "Câu có 'than' nên cần dạng so sánh hơn; đồng thời từ cần điền bổ nghĩa cho động từ 'reaches' (tiếp cận) nên phải dùng trạng từ so sánh hơn -> 'more effectively'.",
+        "distractorBreakdown": {
+          "effective": "Sai từ loại và cấu trúc: thiếu dạng so sánh hơn và tính từ không bổ nghĩa cho động từ 'reaches'.",
+          "effectively": "Thiếu dạng so sánh hơn khi trong câu có từ khóa 'than'.",
+          "effectiveness": "Sai từ loại: danh từ không dùng trong so sánh hơn bổ nghĩa cho động từ 'reaches'."
+        }
+      },
+      "id": "ex_03"
+    },
+    {
       "type": "choice",
       "difficulty": 2,
-      "prompt": "The regional distribution logistics hub consistently exceeded its operational efficiency targets by fifteen percent, <u>_______</u> prompted the executive board to authorize mid-year performance bonuses.",
+      "prompt": "Sales of signs and banners have continued to ______ decline as more businesses move online.",
       "options": [
-        "that",
-        "what",
-        "which",
-        "whereby"
+        "steady",
+        "steadied",
+        "steadily",
+        "steadying"
       ],
-      "correctAnswer": "which",
+      "correctAnswer": "steadily",
       "explanation": {
-        "translation": "Trung tâm hậu cần phân phối khu vực đã liên tục vượt mục tiêu hiệu quả vận hành mười lăm phần trăm, điều này đã thôi thúc ban điều hành phê duyệt các khoản tiền thưởng hiệu suất giữa năm.",
-        "keySignal": "Vị trí cần điền đứng ngay sau dấu phẩy (<mark>, ________ prompted</mark>) và thay thế cho toàn bộ sự việc vượt chỉ tiêu ở mệnh đề phía trước.",
-        "rule": "Mệnh đề quan hệ quy chiếu toàn câu (Sentential Relative Clause): Dùng đại từ ', which' sau dấu phẩy để đại diện cho toàn bộ nội dung/hành động của mệnh đề đứng trước và đóng vai trò làm chủ ngữ cho động từ theo sau.",
-        "whyCorrect": "Cả hành động vượt mục tiêu hiệu quả là nguyên nhân dẫn đến việc ban giám đốc thưởng. Trong tiếng Anh, chỉ có đại từ ', which' mới có chức năng thay thế cho cả một mệnh đề đứng trước dấu phẩy.",
+        "translation": "Doanh số bán biển hiệu và biểu ngữ tiếp tục giảm đều đặn khi ngày càng có nhiều doanh nghiệp chuyển sang trực tuyến.",
+        "keySignal": "continued to ______ decline",
+        "rule": "Vị trí trạng từ chêm giữa 'to' và động từ nguyên mẫu: to + Adv + V0 (trạng từ bổ nghĩa cho V0).",
+        "whyCorrect": "Từ cần điền đứng giữa 'to' và động từ nguyên mẫu 'decline' để bổ nghĩa cho mức độ giảm của động từ, nên phải là trạng từ -> 'steadily' (một cách đều đặn).",
         "distractorBreakdown": {
-          "that": "Bẫy mệnh đề không xác định: Đại từ 'that' tuyệt đối không được dùng sau dấu phẩy và không có chức năng thay thế cho cả một mệnh đề.",
-          "what": "Bẫy mệnh đề danh từ: 'what' đóng vai trò mệnh đề danh từ (= the thing that), không bao giờ dùng làm đại từ quan hệ đứng sau dấu phẩy để bổ nghĩa cho câu trước.",
-          "whereby": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> chức năng cú pháp: 'whereby' là trạng từ quan hệ mang nghĩa 'nhờ đó / bằng cách đó' (= by which), theo sau nó phải là một mệnh đề hoàn chỉnh (S + V), không thể đóng vai trò làm chủ ngữ trực tiếp cho động từ 'prompted'."
+          "steady": "Sai từ loại: tính từ không đứng giữa 'to' và động từ nguyên mẫu 'decline' để bổ nghĩa cho động từ.",
+          "steadied": "Sai từ loại: động từ V2/ed không thể chen giữa 'to' và động từ 'decline'.",
+          "steadying": "Sai từ loại: V-ing không đứng giữa 'to' và V0 để bổ nghĩa cho động từ."
         }
-      }
+      },
+      "id": "ex_04"
     },
     {
-      "id": "ex_04",
       "type": "choice",
-      "difficulty": 2,
-      "prompt": "Commercial airlines <u>_______</u> within domestic sovereign airspace must comply strictly with updated flight telemetry guidelines issued by the civil aviation regulatory agency.",
+      "difficulty": 1,
+      "prompt": "All safety policies will be ______ reviewed by the Human Resources Department before publication.",
       "options": [
-        "operate",
-        "operating",
-        "operated",
-        "are operating"
+        "extensively",
+        "extensive",
+        "extension",
+        "extending"
       ],
-      "correctAnswer": "operating",
+      "correctAnswer": "extensively",
       "explanation": {
-        "translation": "Các hãng hàng không thương mại hoạt động trong không phận quốc gia nội địa phải tuân thủ nghiêm ngặt các hướng dẫn đo đạc từ xa của chuyến bay vừa được cơ quan quản lý hàng không dân dụng ban hành.",
-        "keySignal": "Mệnh đề chính đã có vị ngữ đầy đủ là <mark>must comply strictly with</mark>. Do đó, khoảng trống đứng sau danh từ <mark>Commercial airlines</mark> phải là mệnh đề quan hệ rút gọn.",
-        "rule": "Rút gọn Mệnh đề quan hệ chủ động sang Hiện tại phân từ (Present Participle: V-ing): N + which/who + V(chủ động) -> N + V-ing.",
-        "whyCorrect": "Bản thân các hãng hàng không tự thực hiện hành động vận hành, bay lượn (nội động từ mang tính chủ động: airlines which operate...). Khi rút gọn mệnh đề quan hệ dạng chủ động, động từ chuyển thành hiện tại phân từ <span style=\"color: #22c55e; font-weight: bold;\">'operating'</span>.",
+        "translation": "Tất cả các chính sách an toàn sẽ được Phòng Nhân sự xem xét kỹ lưỡng trước khi ban hành.",
+        "keySignal": "will be ______ reviewed",
+        "rule": "Trong cụm động từ bị động (be + V3/ed), trạng từ được đặt giữa trợ động từ 'be' và phân từ II để bổ nghĩa cho động từ: be + Adv + V3/ed.",
+        "whyCorrect": "Cần trạng từ 'extensively' (một cách sâu rộng/kỹ lưỡng) chen giữa 'will be' và 'reviewed' để bổ nghĩa cho động từ 'reviewed'.",
         "distractorBreakdown": {
-          "operate": "Bẫy thừa động từ vị ngữ: Nếu chọn 'operate', câu sẽ xuất hiện hai động từ chia thì độc lập ('operate' và 'must comply') cùng tranh chấp một chủ ngữ mà không có liên từ nối.",
-          "operated": "Bẫy thể bị động: 'operated' là quá khứ phân từ dùng cho hành động bị tác động, nhưng ở đây các hãng hàng không đóng vai trò chủ thể tự vận hành.",
-          "are operating": "Bẫy động từ chính: Tương tự như 'operate', 'are operating' biến phần bổ nghĩa thành động từ chính thứ hai gây lỗi sai cú pháp cấu trúc câu."
+          "extensive": "Tính từ, không dùng để bổ nghĩa cho phân từ II 'reviewed' trong cụm động từ bị động.",
+          "extension": "Danh từ (sự mở rộng/gia hạn), sai từ loại ở vị trí bổ nghĩa động từ.",
+          "extending": "Dạng V-ing, không dùng chen giữa 'be' và 'reviewed' để bổ nghĩa cho hành động xem xét."
         }
-      }
+      },
+      "id": "ex_05"
     },
     {
-      "id": "ex_05",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The Scratch software will help us migrate our client records ______.",
+      "options": [
+        "simple",
+        "simpler",
+        "simply",
+        "simplicity"
+      ],
+      "correctAnswer": "simply",
+      "explanation": {
+        "translation": "Phần mềm Scratch sẽ giúp chúng ta chuyển dữ liệu hồ sơ khách hàng một cách đơn giản.",
+        "keySignal": "help us migrate our client records ______.",
+        "rule": "Vị trí cuối câu sau cụm 'V + O' thường cần một trạng từ để bổ nghĩa cho động từ chính.",
+        "whyCorrect": "Cần trạng từ 'simply' ở cuối mệnh đề để bổ nghĩa cho động từ 'migrate' (di chuyển/chuyển đổi dữ liệu).",
+        "distractorBreakdown": {
+          "simple": "Tính từ, không dùng để bổ nghĩa cho động từ thường 'migrate'.",
+          "simpler": "Tính từ so sánh hơn, sai từ loại và không có cấu trúc so sánh phù hợp.",
+          "simplicity": "Danh từ (sự đơn giản), không thể đứng sau tân ngữ 'our client records' để bổ nghĩa cho hành động 'migrate'."
+        }
+      },
+      "id": "ex_06"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The new software at Patel Industries has been working ______ since it was installed last year.",
+      "options": [
+        "reliable",
+        "to rely",
+        "more reliable",
+        "reliably"
+      ],
+      "correctAnswer": "reliably",
+      "explanation": {
+        "translation": "Phần mềm mới tại Patel Industries đã hoạt động một cách đáng tin cậy kể từ khi được cài đặt vào năm ngoái.",
+        "keySignal": "has been working ______ since it was installed",
+        "rule": "Nội động từ chỉ hành động (work, operate, run...) được bổ nghĩa bởi trạng từ: V + Adv.",
+        "whyCorrect": "'Has been working' là động từ chỉ cách thức vận hành, cần trạng từ 'reliably' để bổ nghĩa.",
+        "distractorBreakdown": {
+          "reliable": "Tính từ, không dùng sau nội động từ 'work' (hoạt động) khi không phải động từ nối.",
+          "to rely": "Động từ nguyên mẫu có 'to', không hợp cấu trúc và nghĩa sau 'has been working'.",
+          "more reliable": "Tính từ so sánh hơn, vừa sai từ loại vừa không có yếu tố so sánh."
+        }
+      },
+      "id": "ex_07"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The new microwave soup containers are ______ than the previous ones.",
+      "options": [
+        "rigid",
+        "most rigidly",
+        "rigidly",
+        "more rigid"
+      ],
+      "correctAnswer": "more rigid",
+      "explanation": {
+        "translation": "Các hộp đựng súp dùng trong lò vi sóng mới cứng cáp hơn các loại trước đây.",
+        "keySignal": "are ______ than the previous ones",
+        "rule": "Sau động từ nối 'be' (are) dùng tính từ; khi có 'than' thì chia tính từ ở dạng so sánh hơn (more + Adj đối với tính từ dài/2 âm tiết như rigid).",
+        "whyCorrect": "Sau động từ 'are' cần tính từ và có từ 'than' báo hiệu so sánh hơn, nên chọn 'more rigid'.",
+        "distractorBreakdown": {
+          "rigid": "Tính từ nguyên thể, thiếu cấu trúc so sánh hơn khi câu có từ khóa 'than'.",
+          "most rigidly": "Trạng từ so sánh nhất, vừa sai từ loại (sau 'are' cần tính từ) vừa sai cấp so sánh.",
+          "rigidly": "Trạng từ, không đứng sau động từ nối 'are' để miêu tả chủ ngữ 'containers'."
+        }
+      },
+      "id": "ex_08"
+    },
+    {
       "type": "choice",
       "difficulty": 3,
-      "prompt": "Chief Technology Officer Marcus Reynolds was the only senior executive <u>_______</u> serious reservations regarding the aggressive implementation schedule of the enterprise cloud migration.",
+      "prompt": "Justox, Inc. is planning to ______ redesign Model 543Q with its partner in Britain to ensure a better product.",
       "options": [
-        "expressed",
-        "expressing",
-        "to express",
-        "express"
+        "collaboration",
+        "collaborative",
+        "collaboratively",
+        "collaborate"
       ],
-      "correctAnswer": "to express",
+      "correctAnswer": "collaboratively",
       "explanation": {
-        "translation": "Giám đốc công nghệ Marcus Reynolds là lãnh đạo cấp cao duy nhất bày tỏ sự dè dặt nghiêm túc đối với tiến độ triển khai gấp rút của dự án di chuyển dữ liệu đám mây doanh nghiệp.",
-        "keySignal": "Danh từ đi trước chứa cụm từ hạn định duy nhất: <mark>the only senior executive</mark>.",
-        "rule": "Rút gọn mệnh đề quan hệ sau 'the only / the first / the last / so sánh nhất': Bắt buộc rút gọn bằng động từ nguyên mẫu có 'to' (To-infinitive: To + V_bare ở thể chủ động, To be V3/ed ở thể bị động).",
-        "whyCorrect": "Sau cấu trúc 'the only + N', mệnh đề quan hệ chủ động (who expressed...) bắt buộc phải được rút gọn thành <span style=\"color: #22c55e; font-weight: bold;\">'to express'</span>.",
+        "translation": "Justox, Inc. đang lên kế hoạch hợp tác thiết kế lại mẫu Model 543Q cùng đối tác tại Anh để đảm bảo sản phẩm tốt hơn.",
+        "keySignal": "is planning to ______ redesign Model 543Q",
+        "rule": "Cấu trúc chẻ đôi động từ nguyên mẫu (split infinitive): to + Adv + V_bare, trong đó trạng từ bổ nghĩa cho động từ nguyên mẫu đứng ngay sau nó.",
+        "whyCorrect": "Động từ 'redesign' đã đóng vai trò V_bare sau 'to' (với tân ngữ 'Model 543Q'), nên chỗ trống xen giữa cần trạng từ 'collaboratively' bổ nghĩa cho 'redesign'.",
         "distractorBreakdown": {
-          "expressing": "Bẫy rút gọn V-ing thông thường: Thí sinh thấy nghĩa chủ động nên vội vàng chọn 'expressing', nhưng bỏ qua quy tắc tối thượng: khi có 'the only', bắt buộc phải dùng To-V thay vì V-ing.",
-          "expressed": "Bẫy chia thì quá khứ: Mệnh đề đã có động từ chính là 'was'. Nếu chọn 'expressed' câu sẽ bị thừa động từ vị ngữ mà không có đại từ quan hệ.",
-          "express": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc ngữ pháp: Động từ nguyên mẫu không 'to' (bare infinitive) không bao giờ được dùng để rút gọn mệnh đề quan hệ sau danh từ."
+          "collaboration": "Danh từ, không thể chen giữa 'to' và động từ nguyên mẫu 'redesign'.",
+          "collaborative": "Tính từ, không bổ nghĩa cho động từ 'redesign'.",
+          "collaborate": "Bẫy kinh điển 'to + V': phía sau chỗ trống đã có động từ chính của cụm to-V là 'redesign' (tái thiết kế Model 543Q), nên không thể đặt thêm động từ 'collaborate' vào đây."
         }
-      }
+      },
+      "id": "ex_09"
     },
     {
-      "id": "ex_06",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The newly appointed [A] chief operating officer, that [B] previously orchestrated the restructuring of several international subsidiaries, unveiled [C] an aggressive cost containment roadmap [D].",
+      "prompt": "Almost one out of every four employees complained of ______ being tired during the day.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "frequent",
+        "frequently",
+        "frequency",
+        "frequented"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "frequently",
       "explanation": {
-        "translation": "Giám đốc vận hành mới được bổ nhiệm, người từng tổ chức tái cấu trúc thành công một số công ty con quốc tế, đã công bố một lộ trình kiểm soát chi phí quyết liệt.",
-        "keySignal": "Đại từ quan hệ đứng ngay sau dấu phẩy kẹp giữa hai vế câu: <mark>, that [B] previously...</mark>",
-        "rule": "Quy tắc mệnh đề không xác định (Non-defining Relative Clause): Tuyệt đối KHÔNG dùng đại từ 'that' sau dấu phẩy. Đối với danh từ chỉ người ('chief operating officer'), bắt buộc dùng 'who'.",
-        "whyCorrect": "Vị trí [B] sai nghiêm trọng vì 'that' không được dùng trong mệnh đề quan hệ không xác định. Phải sửa 'that' thành 'who'.",
+        "translation": "Gần một phần tư số nhân viên phàn nàn về việc thường xuyên cảm thấy mệt mỏi trong ngày.",
+        "keySignal": "complained of ______ being tired",
+        "rule": "Sau giới từ là cụm danh động từ (V-ing); trạng từ đứng trước V-ing để bổ nghĩa cho hành động/trạng thái đó: Prep + Adv + V-ing.",
+        "whyCorrect": "'Being tired' là cụm danh động từ đi sau giới từ 'of', do đó cần trạng từ 'frequently' đứng trước để bổ nghĩa cho 'being tired'.",
         "distractorBreakdown": {
-          "A (newly appointed)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm phó từ kết hợp quá khứ phân từ ('newly appointed') đóng vai trò tính từ ghép bổ nghĩa chính xác cho chức danh 'chief operating officer'.",
-          "C (unveiled)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ vị ngữ chính của câu được chia ở thì Quá khứ đơn để thuật lại sự kiện công bố lộ trình.",
-          "D (cost containment roadmap)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ ghép chuẩn văn phong doanh nghiệp mang nghĩa 'lộ trình kiểm soát chi phí'."
+          "frequent": "Tính từ, không dùng để bổ nghĩa cho động từ 'being' trong cụm danh động từ.",
+          "frequency": "Bẫy giới từ 'of + N': tuy sau 'of' cần cụm danh từ, nhưng phía sau đã có danh động từ 'being tired' đóng vai trò tân ngữ của 'of', nên không chọn thêm danh từ 'frequency'.",
+          "frequented": "Động từ quá khứ hoặc phân từ II, sai từ loại và nghĩa khi đứng trước 'being tired'."
         }
-      }
+      },
+      "id": "ex_10"
     },
     {
-      "id": "ex_07",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "With the Gema XTI binoculars, users can ________ see objects that are more than 100 meters away.",
+      "options": [
+        "ease",
+        "easy",
+        "easily",
+        "easier"
+      ],
+      "correctAnswer": "easily",
+      "explanation": {
+        "translation": "Với ống nhòm Gema XTI, người dùng có thể dễ dàng nhìn thấy các vật thể cách xa hơn 100 mét.",
+        "keySignal": "users can ________ see objects",
+        "rule": "Trạng từ đứng giữa động từ khuyết thiếu (can/will/must...) và động từ chính để bổ nghĩa cho động từ: Modal + Adv + V_bare.",
+        "whyCorrect": "Cần trạng từ 'easily' xen giữa trợ động từ 'can' và động từ chính 'see' để bổ nghĩa cho hành động nhìn.",
+        "distractorBreakdown": {
+          "ease": "Danh từ hoặc động từ nguyên mẫu, không thể chen giữa 'can' và động từ chính 'see'.",
+          "easy": "Tính từ, không dùng để bổ nghĩa cho động từ thường 'see'.",
+          "easier": "Tính từ so sánh hơn, sai từ loại tại vị trí bổ nghĩa cho động từ 'see'."
+        }
+      },
+      "id": "ex_11"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Most applicants for the entry-level vacancies regarded the arithmetic sections as the ________ part of the aptitude test.",
+      "options": [
+        "easy",
+        "easier",
+        "easily",
+        "easiest"
+      ],
+      "correctAnswer": "easiest",
+      "explanation": {
+        "translation": "Hầu hết ứng viên cho các vị trí mới vào nghề đều coi phần toán học là phần dễ nhất của bài kiểm tra năng khiếu.",
+        "keySignal": "the ________ part of the aptitude test",
+        "rule": "Cấu trúc so sánh nhất với tính từ ngắn: the + Adj-est + N (+ of ...).",
+        "whyCorrect": "Sau mạo từ \"the\" và trước danh từ \"part\", kèm cụm giới từ chỉ phạm vi \"of the aptitude test\" cần tính từ so sánh nhất \"easiest\".",
+        "distractorBreakdown": {
+          "easy": "Tính từ nguyên mẫu, không thể hiện ý so sánh nhất dù có mạo từ \"the\" và phạm vi so sánh \"of the aptitude test\".",
+          "easier": "Tính từ so sánh hơn, thường dùng với \"than\" giữa 2 đối tượng chứ không dùng sau \"the\" trong so sánh nhất.",
+          "easily": "Trạng từ, không thể đứng trước bổ nghĩa cho danh từ \"part\"."
+        }
+      },
+      "id": "ex_12"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The suburban logistics distribution center where [A] the multinational retailer acquired [B] during the commercial property auction requires [C] substantial structural rehabilitation [D].",
+      "prompt": "The labor market is expanding more ________ than it used to.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "slow",
+        "slower",
+        "slowly",
+        "slowest"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "slowly",
       "explanation": {
-        "translation": "Trung tâm phân phối hậu cần ngoại ô mà nhà bán lẻ đa quốc gia đã mua được trong buổi đấu giá bất động sản thương mại đòi hỏi phải phục hồi kết cấu đáng kể.",
-        "keySignal": "Vị trí [A] dùng <mark>where</mark>, nhưng mệnh đề phụ đi kèm có ngoại động từ <mark>acquired</mark> ở vị trí [B] đang bị khuyết tân ngữ trực tiếp.",
-        "rule": "Phân biệt 'Where' vs 'Which': 'Where' là trạng từ chỉ nơi chốn, không thể làm tân ngữ cho một ngoại động từ. Khi mệnh đề thiếu tân ngữ trực tiếp, bắt buộc dùng đại từ quan hệ 'which' hoặc 'that'.",
-        "whyCorrect": "Vị trí [A] sai vì 'acquired' (mua lại) là ngoại động từ chuyển tiếp, cần tân ngữ chỉ vật chịu tác động. Phải sửa 'where' thành 'which' (hoặc 'that').",
+        "translation": "Thị trường lao động đang mở rộng chậm hơn so với trước đây.",
+        "keySignal": "is expanding more ________ than",
+        "rule": "Động từ thường (V) + more + Trạng từ (Adv) + than.",
+        "whyCorrect": "Cần một trạng từ đứng sau \"more\" để tạo so sánh hơn bổ nghĩa cho động từ thường \"is expanding\" -> chọn \"slowly\".",
         "distractorBreakdown": {
-          "B (acquired)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chia ở thì Quá khứ đơn diễn tả giao dịch mua bán đã hoàn tất tại buổi đấu giá trong quá khứ.",
-          "C (requires)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chính chia thì Hiện tại đơn hòa hợp chính xác với chủ ngữ số ít 'The suburban logistics distribution center'.",
-          "D (structural rehabilitation)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm danh từ học thuật chỉ sự phục hồi kết cấu công trình."
+          "slow": "Tính từ (hoặc trạng từ không chuẩn trong cấu trúc so sánh với \"more\"), không dùng dạng \"more slow\" để bổ nghĩa cho động từ \"is expanding\".",
+          "slower": "Tính từ so sánh hơn, không dùng bổ nghĩa cho động từ thường \"is expanding\" và không đi kèm với \"more\".",
+          "slowest": "Tính từ so sánh nhất, sai cả về từ loại (cần trạng từ) lẫn cấu trúc so sánh hơn (\"more ... than\")."
         }
-      }
+      },
+      "id": "ex_13"
     },
     {
-      "id": "ex_08",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Dr. Aris Thorne was the first [A] molecular biophysicist receiving [B] the international research fellowship for deciphering [C] the crystallographic structure of viral RNA [D].",
+      "prompt": "Even the CEO had to admit that Prasma Designs’ win was ________ the result of fortunate wining.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "parts",
+        "partly",
+        "parted",
+        "parting"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "partly",
       "explanation": {
-        "translation": "Tiến sĩ Aris Thorne là nhà vật lý sinh học phân tử đầu tiên nhận được học bổng nghiên cứu quốc tế nhờ giải mã cấu trúc tinh thể học của RNA virus.",
-        "keySignal": "Tín hiệu số thứ tự <mark>the first [A]</mark> đứng trước danh từ chỉ người <mark>molecular biophysicist</mark>.",
-        "rule": "Rút gọn mệnh đề quan hệ sau từ chỉ thứ tự: The first / second / last + N + TO-V (chủ động) hoặc TO BE V3/ed (bị động). Tuyệt đối không dùng V-ing.",
-        "whyCorrect": "Vị trí [B] sai vì sử dụng hiện tại phân từ 'receiving'. Khi đứng sau tiền từ có 'the first', mệnh đề quan hệ rút gọn bắt buộc phải dùng To-infinitive. Phải sửa 'receiving' thành 'to receive'.",
+        "translation": "Ngay cả Giám đốc điều hành cũng phải thừa nhận rằng chiến thắng của Prasma Designs một phần là kết quả của vận may.",
+        "keySignal": "was ________ the result of",
+        "rule": "Be + Trạng từ (Adv) + Cụm danh từ (the result ...): trạng từ bổ nghĩa mức độ cho cả cụm phía sau.",
+        "whyCorrect": "Giữa động từ to be \"was\" và cụm danh từ xác định \"the result\" cần một trạng từ chỉ mức độ để bổ nghĩa -> chọn \"partly\" (một phần).",
         "distractorBreakdown": {
-          "A (the first)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Tín hiệu chỉ số thứ tự chuẩn mực xác định người tiên phong.",
-          "C (for deciphering)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Giới từ 'for' đi kèm danh động từ V-ing ('deciphering') diễn tả nguyên do được trao giải thưởng.",
-          "D (viral RNA)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Thuật ngữ sinh học chuẩn xác chỉ RNA của virus."
+          "parts": "Danh từ số nhiều, đứng trước cụm danh từ \"the result\" sẽ bị dư danh từ không kết nối ngữ pháp.",
+          "parted": "Động từ quá khứ hoặc phân từ, không phù hợp đứng giữa \"was\" và cụm danh từ \"the result\".",
+          "parting": "Danh từ/tính từ mang nghĩa chia ly/tách rời, sai ngữ nghĩa và chức năng ngữ pháp trong câu."
         }
-      }
+      },
+      "id": "ex_14"
     },
     {
-      "id": "ex_09",
-      "type": "error_id",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The stringent environmental protocol by that [A] all chemical processing refineries must abide [B] was enacted [C] to prevent industrial contaminants from seeping [D] into subterranean aquifers.",
+      "prompt": "Send your job application to New Start Association and we will send you a list of openings that most ________ relate to your career experiences.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "closely",
+        "closest",
+        "closed",
+        "closer"
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "closely",
       "explanation": {
-        "translation": "Nghị định thư môi trường nghiêm ngặt mà tất cả các nhà máy lọc hóa chất phải tuân theo đã được ban hành nhằm ngăn ngừa các chất gây ô nhiễm công nghiệp rò rỉ vào các tầng ngậm nước ngầm.",
-        "keySignal": "Giới từ <mark>by</mark> kết hợp trực tiếp với đại từ quan hệ <mark>that</mark> ở vị trí [A]: <mark>by that</mark>.",
-        "rule": "Cấm kỵ tuyệt đối trong mệnh đề quan hệ: KHÔNG BAO GIỜ đặt giới từ trực tiếp trước 'that' (prep + that -> SAI). Sau giới từ chỉ vật, bắt buộc phải dùng 'which' (prep + which).",
-        "whyCorrect": "Vị trí [A] sai quy tắc nghiêm ngặt của ngữ pháp tiếng Anh chuẩn mực. Cấu trúc đi với động từ 'abide by' khi đảo giới từ lên đầu mệnh đề bắt buộc phải là 'by which'. Phải sửa 'by that' thành 'by which'.",
+        "translation": "Hãy gửi đơn xin việc của bạn tới Hiệp hội New Start và chúng tôi sẽ gửi cho bạn danh sách các vị trí tuyển dụng liên quan mật thiết nhất đến kinh nghiệm nghề nghiệp của bạn.",
+        "keySignal": "most ________ relate to",
+        "rule": "most + Trạng từ (Adv) + Động từ thường (V): trạng từ bổ nghĩa cho động từ \"relate\".",
+        "whyCorrect": "Trước động từ thường \"relate\" cần một trạng từ để bổ nghĩa (\"closely relate\": liên quan mật thiết), đi sau \"most\" tạo dạng so sánh nhất của trạng từ dài.",
         "distractorBreakdown": {
-          "B (abide)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ nguyên mẫu đi sau động từ khuyết thiếu 'must' (kết hợp với giới từ đã được đảo ra trước 'by which all refineries must abide').",
-          "C (was enacted)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ vị ngữ chính chia ở thể bị động thì Quá khứ đơn hòa hợp chuẩn xác với chủ ngữ số ít 'The stringent environmental protocol'.",
-          "D (from seeping)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cấu trúc phòng ngừa 'prevent O from doing something'."
+          "closest": "Tính từ/trạng từ so sánh nhất đã có đuôi -est, không đi cùng \"most\" phía trước (\"most closest\" là lỗi lặp so sánh).",
+          "closed": "Tính từ/động từ quá khứ mang nghĩa \"đóng kín\", không bổ nghĩa cho động từ \"relate\" và không đi với \"most\" kiểu này.",
+          "closer": "Dạng so sánh hơn, không kết hợp với \"most\" phía trước."
         }
-      }
+      },
+      "id": "ex_15"
     },
     {
-      "id": "ex_10",
-      "type": "error_id",
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Both his own ________ critic and biggest fan, Richard Leston fulfilled his biggest dream as a politician in the early 1980s.",
+      "options": [
+        "harsher",
+        "harshest",
+        "harshly",
+        "more harsh"
+      ],
+      "correctAnswer": "harshest",
+      "explanation": {
+        "translation": "Vừa là nhà phê bình khắt khe nhất vừa là người hâm mộ lớn nhất của chính mình, Richard Leston đã thực hiện được ước mơ lớn nhất với tư cách một chính trị gia vào đầu thập niên 1980.",
+        "keySignal": "his own ________ critic and biggest fan",
+        "rule": "Cấu trúc song song với \"and\": his own [Adj-est] + N and [Adj-est] + N (sở hữu cách thay thế cho \"the\" trong so sánh nhất).",
+        "whyCorrect": "Cấu trúc song song \"Both ... and ...\" nối với \"biggest fan\" (so sánh nhất) nên trước \"critic\" cũng cần tính từ so sánh nhất -> \"harshest\" (bỏ \"the\" vì đã có sở hữu cách \"his own\").",
+        "distractorBreakdown": {
+          "harsher": "Tính từ so sánh hơn, không song song với cụm so sánh nhất \"biggest fan\" đứng sau \"and\".",
+          "harshly": "Trạng từ, không thể đứng trước bổ nghĩa cho danh từ \"critic\".",
+          "more harsh": "So sánh hơn của \"harsh\" (vốn là tính từ ngắn dùng harsher), đồng thời sai vì câu cần so sánh nhất song song với \"biggest\"."
+        }
+      },
+      "id": "ex_16"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The new printer operates more ________ than the previous model did.",
+      "options": [
+        "quickest",
+        "quickness",
+        "quick",
+        "quickly"
+      ],
+      "correctAnswer": "quickly",
+      "explanation": {
+        "translation": "Máy in mới vận hành nhanh hơn so với mẫu trước đây.",
+        "keySignal": "operates more ________ than",
+        "rule": "Động từ thường (operates) + more + Trạng từ (Adv) + than.",
+        "whyCorrect": "Để bổ nghĩa cho động từ thường \"operates\" trong cấu trúc so sánh hơn \"more ... than\", cần chọn trạng từ -> \"quickly\".",
+        "distractorBreakdown": {
+          "quickest": "Tính từ so sánh nhất, sai cả từ loại (cần trạng từ) lẫn cấu trúc so sánh hơn (\"more ... than\").",
+          "quickness": "Danh từ (sự nhanh chóng), không thể dùng sau \"operates more ... than\".",
+          "quick": "Tính từ, không dùng trong cấu trúc \"more + Adv + than\" để bổ nghĩa cho động từ thường \"operates\"."
+        }
+      },
+      "id": "ex_17"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The team’s contributions to the Ripton Group’s marketing plan were very ________ acknowledged.",
+      "options": [
+        "favor",
+        "favorably",
+        "favorable",
+        "favored"
+      ],
+      "correctAnswer": "favorably",
+      "explanation": {
+        "translation": "Những đóng góp của đội ngũ cho kế hoạch tiếp thị của Tập đoàn Ripton đã được ghi nhận rất tích cực.",
+        "keySignal": "were very ________ acknowledged",
+        "rule": "Trạng từ (Adv) đứng giữa trạng từ chỉ mức độ (very) và quá khứ phân từ (V3/ed) trong câu bị động để bổ nghĩa cho hành động.",
+        "whyCorrect": "favorably là trạng từ bổ nghĩa cho phân từ acknowledged trong cụm bị động were very favorably acknowledged.",
+        "distractorBreakdown": {
+          "favor": "Danh từ/động từ nguyên mẫu, không bổ nghĩa được cho phân từ acknowledged.",
+          "favorable": "Tính từ, không dùng để bổ nghĩa cho động từ phân từ acknowledged.",
+          "favored": "Động từ V2/ed hoặc tính từ, sai từ loại khi đứng giữa trạng từ mức độ very và phân từ acknowledged."
+        }
+      },
+      "id": "ex_18"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Often the first task of any employee is to try and fit in as ________ as possible to relieve some of the anxiety that comes with being in a new environment.",
+      "options": [
+        "quick",
+        "quicker",
+        "quickest",
+        "quickly"
+      ],
+      "correctAnswer": "quickly",
+      "explanation": {
+        "translation": "Thông thường nhiệm vụ đầu tiên của bất kỳ nhân viên nào là cố gắng hòa nhập nhanh nhất có thể để giảm bớt phần nào sự lo âu khi ở trong môi trường mới.",
+        "keySignal": "fit in as ________ as possible",
+        "rule": "Cấu trúc so sánh bằng với động từ thường: V + as + Adv + as possible.",
+        "whyCorrect": "quickly là trạng từ điền giữa cặp as ... as để bổ nghĩa cho động từ fit in.",
+        "distractorBreakdown": {
+          "quick": "Tính từ, không dùng để bổ nghĩa cho cụm động từ fit in.",
+          "quicker": "Tính từ so sánh hơn, sai cấu trúc as ... as và sai từ loại.",
+          "quickest": "Tính từ so sánh nhất, không điền vào cấu trúc so sánh bằng as ... as."
+        }
+      },
+      "id": "ex_19"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Please submit each reimbursement request ________ according to its category, as outlined in last month’s memo.",
+      "options": [
+        "separately",
+        "separateness",
+        "separates",
+        "separate"
+      ],
+      "correctAnswer": "separately",
+      "explanation": {
+        "translation": "Vui lòng nộp riêng từng yêu cầu hoàn tiền theo hạng mục của nó, như đã nêu trong bản ghi nhớ tháng trước.",
+        "keySignal": "submit each reimbursement request ________",
+        "rule": "Cấu trúc mệnh lệnh đầy đủ S/V + O cần trạng từ (Adv) theo sau để bổ nghĩa cách thức thực hiện hành động.",
+        "whyCorrect": "separately là trạng từ chỉ cách thức, bổ nghĩa cho động từ submit trong cụm submit each reimbursement request separately.",
+        "distractorBreakdown": {
+          "separateness": "Danh từ trừu tượng, không thể đứng sau tân ngữ để bổ nghĩa cho động từ submit.",
+          "separates": "Động từ chia ngôi thứ 3 số ít, sai ngữ pháp sau cụm động từ mệnh lệnh đã có tân ngữ.",
+          "separate": "Động từ nguyên mẫu hoặc tính từ, không dùng để bổ nghĩa cho hành động submit."
+        }
+      },
+      "id": "ex_20"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The registration fee is ________ refundable up to two weeks prior to the conference date.",
+      "options": [
+        "fullest",
+        "fuller",
+        "fully",
+        "full"
+      ],
+      "correctAnswer": "fully",
+      "explanation": {
+        "translation": "Phí đăng ký được hoàn lại toàn bộ tối đa hai tuần trước ngày diễn ra hội nghị.",
+        "keySignal": "is ________ refundable",
+        "rule": "Cấu trúc be + Adv + Adj: dùng trạng từ (Adv) để bổ nghĩa mức độ cho tính từ đứng sau.",
+        "whyCorrect": "fully là trạng từ bổ nghĩa cho tính từ refundable (được hoàn lại hoàn toàn).",
+        "distractorBreakdown": {
+          "fullest": "Tính từ so sánh nhất, không bổ nghĩa được cho tính từ refundable.",
+          "fuller": "Tính từ so sánh hơn, không dùng để bổ nghĩa cho tính từ khác.",
+          "full": "Tính từ, không bổ nghĩa cho tính từ refundable."
+        }
+      },
+      "id": "ex_21"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The Southeast Asia Business Convention will feature ________ known and respected leaders from countries across the region.",
+      "options": [
+        "widen",
+        "wider",
+        "widely",
+        "wide"
+      ],
+      "correctAnswer": "widely",
+      "explanation": {
+        "translation": "Hội nghị Kinh doanh Đông Nam Á sẽ có sự góp mặt của các nhà lãnh đạo được biết đến rộng rãi và kính trọng từ các quốc gia trong khu vực.",
+        "keySignal": "________ known and respected leaders",
+        "rule": "Trạng từ (Adv) đứng trước quá khứ phân từ đóng vai trò tính từ (V3/ed) để bổ nghĩa trong cụm danh từ (Adv + Adj + N).",
+        "whyCorrect": "widely là trạng từ tạo thành cụm collocation quen thuộc widely known (được biết đến rộng rãi), bổ nghĩa cho known.",
+        "distractorBreakdown": {
+          "widen": "Động từ nguyên mẫu (mở rộng), sai từ loại khi đứng trước tính từ phân từ known.",
+          "wider": "Tính từ/trạng từ so sánh hơn, không dùng để bổ nghĩa cho phân từ known trong cụm danh từ này.",
+          "wide": "Tính từ, không bổ nghĩa cho phân từ known đứng sau nó."
+        }
+      },
+      "id": "ex_22"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Senior hotel manager salaries differ ________ by company, location, and experience.",
+      "options": [
+        "great",
+        "greater",
+        "greatly",
+        "greatest"
+      ],
+      "correctAnswer": "greatly",
+      "explanation": {
+        "translation": "Mức lương của quản lý khách sạn cấp cao khác biệt rất lớn tùy theo công ty, địa điểm và kinh nghiệm.",
+        "keySignal": "salaries differ ________ by",
+        "rule": "Sau nội động từ (differ) cần trạng từ (Adv) để bổ nghĩa cho mức độ của hành động.",
+        "whyCorrect": "greatly là trạng từ bổ nghĩa trực tiếp cho động từ differ (khác biệt đáng kể).",
+        "distractorBreakdown": {
+          "great": "Tính từ, không bổ nghĩa được cho nội động từ differ.",
+          "greater": "Tính từ so sánh hơn, sai từ loại khi bổ nghĩa cho động từ differ.",
+          "greatest": "Tính từ so sánh nhất, không bổ nghĩa được cho động từ differ."
+        }
+      },
+      "id": "ex_23"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Main Street Restaurant offers a menu of ________ prepared lunch and dinner meals.",
+      "options": [
+        "thoughts",
+        "thoughtfulness",
+        "thought",
+        "thoughtfully"
+      ],
+      "correctAnswer": "thoughtfully",
+      "explanation": {
+        "translation": "Nhà hàng Main Street phục vụ thực đơn gồm các bữa trưa và bữa tối được chuẩn bị chu đáo.",
+        "keySignal": "a menu of ________ prepared lunch and dinner meals",
+        "rule": "Trong cụm danh từ dài sau giới từ, trạng từ (Adv) đứng trước quá khứ phân từ đóng vai trò tính từ (V3/ed) để bổ nghĩa: Adv + V3/ed + N.",
+        "whyCorrect": "thoughtfully là trạng từ bổ nghĩa cho phân từ prepared trong cụm thoughtfully prepared lunch and dinner meals.",
+        "distractorBreakdown": {
+          "thoughts": "Danh từ số nhiều, không bổ nghĩa cho phân từ tính từ prepared.",
+          "thoughtfulness": "Danh từ trừu tượng, không đứng trước để bổ nghĩa cho tính từ phân từ prepared.",
+          "thought": "Danh từ hoặc động từ V2/ed, không bổ nghĩa cho prepared."
+        }
+      },
+      "id": "ex_24"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Prices at Taylor City Books are ________ lower than at other online bookstores.",
+      "options": [
+        "more significant",
+        "significant",
+        "significance",
+        "significantly"
+      ],
+      "correctAnswer": "significantly",
+      "explanation": {
+        "translation": "Giá tại Taylor City Books thấp hơn đáng kể so với các hiệu sách trực tuyến khác.",
+        "keySignal": "are ________ lower than",
+        "rule": "Dùng trạng từ chỉ mức độ (significantly, much, far...) đứng ngay trước tính từ so sánh hơn để nhấn mạnh.",
+        "whyCorrect": "significantly là trạng từ nhấn mạnh mức độ đứng trước tính từ so sánh hơn lower.",
+        "distractorBreakdown": {
+          "more significant": "Tính từ so sánh hơn, gây lỗi so sánh kép khi đứng trước lower và sai từ loại bổ nghĩa cho tính từ.",
+          "significant": "Tính từ, không bổ nghĩa được cho tính từ so sánh hơn lower.",
+          "significance": "Danh từ, không đứng giữa to be (are) và tính từ so sánh hơn (lower)."
+        }
+      },
+      "id": "ex_25"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Supervisors will not ________ approve time off for employees during peak operational months.",
+      "options": [
+        "generalization",
+        "generalize",
+        "generally",
+        "general"
+      ],
+      "correctAnswer": "generally",
+      "explanation": {
+        "translation": "Các giám sát viên nhìn chung sẽ không phê duyệt thời gian nghỉ phép cho nhân viên trong những tháng cao điểm hoạt động.",
+        "keySignal": "will not ________ approve",
+        "rule": "Trợ động từ (will not) + Trạng từ (adv) + Động từ chính (V). Trạng từ đứng giữa để bổ nghĩa cho động từ.",
+        "whyCorrect": "Vị trí giữa trợ động từ 'will not' và động từ chính 'approve' cần một trạng từ bổ nghĩa cho hành động phê duyệt. 'generally' (adv: nhìn chung/thường) là đúng nhất.",
+        "distractorBreakdown": {
+          "generalization": "Danh từ (sự khái quát hóa), không thể chen giữa trợ động từ phủ định 'will not' và động từ chính 'approve'.",
+          "generalize": "Động từ nguyên mẫu, sai ngữ pháp khi đứng trước động từ nguyên mẫu khác là 'approve'.",
+          "general": "Tính từ, không dùng để bổ nghĩa cho động từ thường 'approve'."
+        }
+      },
+      "id": "ex_26"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Sewerd Furnishings is closing some of its showrooms because customers are ________ ordering furniture online.",
+      "options": [
+        "increasing",
+        "increase",
+        "increasingly",
+        "increased"
+      ],
+      "correctAnswer": "increasingly",
+      "explanation": {
+        "translation": "Sewerd Furnishings đang đóng cửa một số phòng trưng bày vì khách hàng ngày càng đặt mua nội thất trực tuyến nhiều hơn.",
+        "keySignal": "are ________ ordering",
+        "rule": "Thì tiếp diễn: be + Trạng từ (adv) + V-ing. Trạng từ đứng giữa trợ động từ 'be' và phân từ hiện tại để bổ nghĩa mức độ.",
+        "whyCorrect": "Chỗ trống nằm giữa 'are' và động từ chính 'ordering', cần một trạng từ bổ nghĩa cho động từ. 'increasingly' (adv: ngày càng) khớp hoàn toàn.",
+        "distractorBreakdown": {
+          "increasing": "Tính từ hoặc V-ing, không đứng giữa 'are' và V-ing 'ordering' để bổ nghĩa cho hành động đặt hàng.",
+          "increase": "Động từ nguyên mẫu hoặc danh từ, sai ngữ pháp trong thì hiện tại tiếp diễn 'are ... ordering'.",
+          "increased": "Động từ V2/ed hoặc tính từ, không bổ nghĩa cho động từ 'ordering'."
+        }
+      },
+      "id": "ex_27"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Inclement weather was ________ responsible for the low turnout at Saturday’s Exton Music Festival.",
+      "options": [
+        "largely",
+        "large",
+        "largest",
+        "larger"
+      ],
+      "correctAnswer": "largely",
+      "explanation": {
+        "translation": "Thời tiết khắc nghiệt phần lớn là nguyên nhân dẫn đến lượng người tham dự thấp tại Lễ hội Âm nhạc Exton hôm thứ Bảy.",
+        "keySignal": "was ________ responsible",
+        "rule": "Động từ liên kết (be) + Trạng từ (adv) + Tính từ (adj). Trạng từ bổ nghĩa mức độ cho tính từ đứng sau.",
+        "whyCorrect": "Trước tính từ 'responsible' cần một trạng từ bổ nghĩa cho mức độ. 'largely' (adv: phần lớn, chủ yếu) kết hợp thành 'be largely responsible for'.",
+        "distractorBreakdown": {
+          "large": "Tính từ gốc, không dùng để bổ nghĩa trực tiếp cho tính từ 'responsible'.",
+          "largest": "Tính từ so sánh nhất, sai từ loại và không có mạo từ 'the' hay danh từ đi kèm.",
+          "larger": "Tính từ so sánh hơn, không dùng để bổ nghĩa cho tính từ 'responsible'."
+        }
+      },
+      "id": "ex_28"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr. Okada met ________ with the building manager to discuss the demolition project.",
+      "options": [
+        "frequent",
+        "frequenting",
+        "frequently",
+        "frequented"
+      ],
+      "correctAnswer": "frequently",
+      "explanation": {
+        "translation": "Ông Okada đã thường xuyên gặp gỡ người quản lý tòa nhà để thảo luận về dự án phá dỡ.",
+        "keySignal": "met ________ with",
+        "rule": "Động từ thường (met) + Trạng từ (adv) chỉ tần suất/cách thức bổ nghĩa cho động từ.",
+        "whyCorrect": "Cần một trạng từ đứng sau động từ 'met' để bổ nghĩa cho tần suất gặp gỡ. 'frequently' (adv: một cách thường xuyên) là đáp án đúng.",
+        "distractorBreakdown": {
+          "frequent": "Tính từ (thường xuyên), không dùng để bổ nghĩa trực tiếp cho động từ thường 'met'.",
+          "frequenting": "Dạng V-ing của động từ 'frequent' (lui tới), sai ngữ pháp khi đứng sau 'met' và trước giới từ 'with'.",
+          "frequented": "Động từ V2/ed của 'frequent', không thể đứng ngay sau động từ 'met' tạo thành hai động từ chính liền nhau."
+        }
+      },
+      "id": "ex_29"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Milane Shoes ________ altered the firm’s marketing strategy after a recent economic shift.",
+      "options": [
+        "quick",
+        "quickest",
+        "quickly",
+        "quicken"
+      ],
+      "correctAnswer": "quickly",
+      "explanation": {
+        "translation": "Milane Shoes đã nhanh chóng thay đổi chiến lược tiếp thị của công ty sau một sự chuyển dịch kinh tế gần đây.",
+        "keySignal": "________ altered",
+        "rule": "Chủ ngữ + Trạng từ (adv) + Động từ chia thì (altered). Trạng từ bổ nghĩa cho động từ đứng ngay sau nó.",
+        "whyCorrect": "Đứng giữa chủ ngữ 'Milane Shoes' và động từ chính 'altered' cần một trạng từ bổ nghĩa cho hành động thay đổi. 'quickly' (adv: nhanh chóng) là đáp án đúng.",
+        "distractorBreakdown": {
+          "quick": "Tính từ, không dùng để bổ nghĩa cho động từ thường 'altered'.",
+          "quickest": "Tính từ so sánh nhất, sai vị trí và từ loại khi đứng trước động từ 'altered'.",
+          "quicken": "Động từ (làm nhanh hơn), không thể đứng ngay trước động từ chia thì 'altered'."
+        }
+      },
+      "id": "ex_30"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Ever since she was hired, Ms. Campbell has proven to be a ________ and more capable disciplinary officer than her predecessor.",
+      "options": [
+        "firmer",
+        "firmly",
+        "firm",
+        "firmest"
+      ],
+      "correctAnswer": "firmer",
+      "explanation": {
+        "translation": "Kể từ khi được tuyển dụng, bà Campbell đã chứng tỏ mình là một cán bộ kỷ luật cứng rắn hơn và có năng lực hơn người tiền nhiệm.",
+        "keySignal": "a ________ and more capable ... than",
+        "rule": "Cấu trúc song song trong so sánh hơn: (adj-er) + and + (more adj) + N + than.",
+        "whyCorrect": "Có từ nối 'and' nối với tính từ so sánh hơn 'more capable' và đi kèm 'than', nên chỗ trống phải là tính từ so sánh hơn tương ứng. 'firmer' (cứng rắn hơn) là chính xác.",
+        "distractorBreakdown": {
+          "firmly": "Trạng từ, không thể kết hợp song song với tính từ 'more capable' qua 'and' để bổ nghĩa cho danh từ 'officer'.",
+          "firm": "Tính từ nguyên mẫu, không song song dạng so sánh hơn với 'more capable ... than'.",
+          "firmest": "Tính từ so sánh nhất, sai cấu trúc so sánh hơn có 'more capable ... than'."
+        }
+      },
+      "id": "ex_31"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Marina Hou ________ considered becoming an actor before deciding to write plays instead",
+      "options": [
+        "briefly",
+        "briefs",
+        "briefing",
+        "briefed"
+      ],
+      "correctAnswer": "briefly",
+      "explanation": {
+        "translation": "Marina Hou đã cân nhắc ngắn gọn việc trở thành diễn viên trước khi quyết định chuyển sang viết kịch.",
+        "keySignal": "Marina Hou ________ considered",
+        "rule": "Chủ ngữ + Trạng từ (adv) + Động từ (considered). Trạng từ bổ nghĩa cho động từ chính.",
+        "whyCorrect": "Vị trí giữa chủ ngữ 'Marina Hou' và động từ 'considered' cần một trạng từ bổ nghĩa cho động từ. 'briefly' (adv: thoáng qua, trong thời gian ngắn) phù hợp hoàn toàn.",
+        "distractorBreakdown": {
+          "briefs": "Động từ chia ngôi thứ 3 số ít hoặc danh từ số nhiều, không thể đứng trước động từ 'considered'.",
+          "briefing": "Danh từ/V-ing (buổi họp ngắn), sai ngữ pháp khi chen giữa chủ ngữ 'Marina Hou' và động từ 'considered'.",
+          "briefed": "Động từ V2/ed, không thể đặt hai động từ chia thì quá khứ 'briefed considered' cạnh nhau."
+        }
+      },
+      "id": "ex_32"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Under a new law, accountants who product false documents are subject to ________ penalties than they were a few years ago.",
+      "options": [
+        "harsh",
+        "harsher",
+        "harshly",
+        "harshest"
+      ],
+      "correctAnswer": "harsher",
+      "explanation": {
+        "translation": "Theo luật mới, các kế toán viên tạo ra tài liệu giả mạo sẽ phải chịu những hình phạt nghiêm khắc hơn so với vài năm trước đây.",
+        "keySignal": "________ penalties than",
+        "rule": "So sánh hơn của tính từ ngắn bổ nghĩa danh từ: adj-er + N + than.",
+        "whyCorrect": "Chỗ trống đứng trước danh từ 'penalties' cần tính từ, đồng thời có 'than' phía sau báo hiệu cấu trúc so sánh hơn. 'harsher' (nghiêm khắc hơn) là đáp án đúng.",
+        "distractorBreakdown": {
+          "harsh": "Tính từ gốc, thiếu hình thức so sánh hơn khi câu có từ khóa 'than'.",
+          "harshly": "Trạng từ, không đứng trước bổ nghĩa trực tiếp cho danh từ 'penalties'.",
+          "harshest": "Tính từ so sánh nhất, sai ngữ pháp khi câu dùng cấu trúc so sánh hơn với 'than'."
+        }
+      },
+      "id": "ex_33"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Walter Keegan was ________ hired as a salesperson, but he soon became head of the marketing department.",
+      "options": [
+        "originally",
+        "originality",
+        "original",
+        "originals"
+      ],
+      "correctAnswer": "originally",
+      "explanation": {
+        "translation": "Walter Keegan ban đầu được thuê làm nhân viên bán hàng, nhưng chẳng bao lâu ông đã trở thành trưởng phòng tiếp thị.",
+        "keySignal": "was ________ hired",
+        "rule": "Câu bị động: be + Trạng từ (adv) + V3/ed. Trạng từ chen giữa trợ động từ và động từ chính để bổ nghĩa.",
+        "whyCorrect": "Giữa trợ động từ bị động 'was' và phân từ hai 'hired' cần một trạng từ bổ nghĩa thời điểm/cách thức. 'originally' (adv: ban đầu) là đáp án chính xác.",
+        "distractorBreakdown": {
+          "originality": "Danh từ (tính độc đáo), không đứng giữa 'was' và V3 'hired'.",
+          "original": "Tính từ, không dùng để bổ nghĩa cho phân từ bị động 'hired'.",
+          "originals": "Danh từ số nhiều (bản gốc), sai từ loại khi đứng giữa trợ động từ 'was' và động từ 'hired'."
+        }
+      },
+      "id": "ex_34"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Having embarked on an ambitious expansion plan 5 years ago, Belting Aluminum is now the world’s ________ manufacturer of metals.",
+      "options": [
+        "large",
+        "larger",
+        "largest",
+        "largely"
+      ],
+      "correctAnswer": "largest",
+      "explanation": {
+        "translation": "Sau khi bắt tay vào một kế hoạch mở rộng đầy tham vọng cách đây 5 năm, Belting Aluminum hiện là nhà sản xuất kim loại lớn nhất thế giới.",
+        "keySignal": "the world’s ________ manufacturer",
+        "rule": "Sở hữu cách xác định (the world's / company's...) có chức năng như \"the\", theo sau thường là tính từ so sánh nhất + danh từ.",
+        "whyCorrect": "\"largest\" là tính từ so sánh nhất đứng giữa sở hữu cách \"the world's\" và danh từ \"manufacturer\" để diễn đạt nghĩa \"nhà sản xuất lớn nhất thế giới\".",
+        "distractorBreakdown": {
+          "large": "Tính từ dạng gốc, không đi trong cấu trúc so sánh nhất với \"the world's\".",
+          "larger": "Tính từ so sánh hơn, thiếu \"than\" và không phù hợp sau cụm sở hữu xác định \"the world's\".",
+          "largely": "Trạng từ (phần lớn, chủ yếu), không dùng để bổ nghĩa trực tiếp cho danh từ \"manufacturer\"."
+        }
+      },
+      "id": "ex_35"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Mr. Cantrell realized he had overbilled the client and ________ contacted her to explain the error.",
+      "options": [
+        "prompt",
+        "prompted",
+        "promptly",
+        "prompts"
+      ],
+      "correctAnswer": "promptly",
+      "explanation": {
+        "translation": "Ông Cantrell nhận ra mình đã tính thừa tiền cho khách hàng và đã nhanh chóng liên hệ với cô ấy để giải thích về sai sót này.",
+        "keySignal": "and ________ contacted her",
+        "rule": "Trạng từ đứng ngay trước động từ thường (V-ed) để bổ nghĩa cho hành động đó.",
+        "whyCorrect": "\"promptly\" là trạng từ (một cách nhanh chóng, ngay lập tức) bổ nghĩa cho động từ quá khứ \"contacted\".",
+        "distractorBreakdown": {
+          "prompt": "Tính từ (nhanh chóng) hoặc động từ nguyên mẫu (thúc giục), không dùng để bổ nghĩa cho động từ \"contacted\".",
+          "prompted": "Động từ chia quá khứ/phân từ, không thể đứng liền trước động từ chính \"contacted\" trong cùng vị ngữ.",
+          "prompts": "Động từ chia ngôi số ít hoặc danh từ số nhiều, sai chức năng bổ nghĩa cho động từ."
+        }
+      },
+      "id": "ex_36"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Everyone agreed that outsourcing the project to an IT specialist would be the ________ and most effective way to deal with the problem.",
+      "options": [
+        "quick",
+        "quicker",
+        "quickest",
+        "quickly"
+      ],
+      "correctAnswer": "quickest",
+      "explanation": {
+        "translation": "Mọi người đều đồng ý rằng thuê ngoài dự án cho một chuyên gia CNTT sẽ là cách nhanh nhất và hiệu quả nhất để giải quyết vấn đề.",
+        "keySignal": "the ________ and most effective way",
+        "rule": "Cấu trúc song song với \"and\": các tính từ cùng bổ nghĩa cho một danh từ phải cùng cấp độ so sánh (\"the + Adj-est and most Adj + N\").",
+        "whyCorrect": "\"quickest\" là tính từ so sánh nhất, tạo cấu trúc song song chuẩn xác với \"most effective\" đứng sau \"the\" và trước danh từ \"way\".",
+        "distractorBreakdown": {
+          "quick": "Tính từ nguyên mẫu, không song song với dạng so sánh nhất \"most effective\" sau liên từ \"and\".",
+          "quicker": "Tính từ so sánh hơn, không đồng dạng với \"the ... and most effective\".",
+          "quickly": "Trạng từ, không thể bổ nghĩa cho danh từ \"way\" và không song song với tính từ \"most effective\"."
+        }
+      },
+      "id": "ex_37"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Your home’s heating system should be checked every six months to ensure that it is operating as ________ as possible.",
+      "options": [
+        "efficiency",
+        "efficient",
+        "efficiently",
+        "more efficient"
+      ],
+      "correctAnswer": "efficiently",
+      "explanation": {
+        "translation": "Hệ thống sưởi trong nhà bạn nên được kiểm tra mỗi sáu tháng một lần để đảm bảo rằng nó đang hoạt động hiệu quả nhất có thể.",
+        "keySignal": "is operating as ________ as possible",
+        "rule": "Động từ thường + as + Trạng từ (Adv) + as possible.",
+        "whyCorrect": "\"efficiently\" là trạng từ ở dạng nguyên cấp, nằm trong cấu trúc so sánh bằng \"as ... as possible\" và bổ nghĩa cho động từ thường \"is operating\".",
+        "distractorBreakdown": {
+          "efficiency": "Danh từ (hiệu suất), không dùng trong cấu trúc \"operate as ... as possible\".",
+          "efficient": "Tính từ (hiệu quả), không bổ nghĩa cho động từ thường \"is operating\".",
+          "more efficient": "Dạng so sánh hơn, sai cấu trúc so sánh bằng \"as ... as\"."
+        }
+      },
+      "id": "ex_38"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Company sales of automobiles this quarter are off to their ________ start in nearly 15 years.",
+      "options": [
+        "slowly",
+        "slowing",
+        "slowest",
+        "slower"
+      ],
+      "correctAnswer": "slowest",
+      "explanation": {
+        "translation": "Doanh số bán ô tô của công ty trong quý này đang có khởi đầu chậm nhất trong gần 15 năm qua.",
+        "keySignal": "their ________ start in nearly 15 years",
+        "rule": "Tính từ sở hữu (my/their/its...) + tính từ so sánh nhất + danh từ, thường đi kèm cụm giới từ chỉ phạm vi thời gian \"in + khoảng thời gian\".",
+        "whyCorrect": "\"slowest\" là tính từ so sánh nhất, đứng sau tính từ sở hữu \"their\" và bổ nghĩa cho danh từ \"start\" để diễn đạt mức chậm nhất trong gần 15 năm.",
+        "distractorBreakdown": {
+          "slowly": "Trạng từ, không thể đứng giữa tính từ sở hữu \"their\" và danh từ \"start\".",
+          "slowing": "Hiện tại phân từ/danh động từ mang nghĩa \"đang chậm lại\", không diễn tả mức độ nhất trong mốc thời gian \"in nearly 15 years\".",
+          "slower": "Tính từ so sánh hơn, không hợp với cụm chỉ phạm vi so sánh nhất \"in nearly 15 years\"."
+        }
+      },
+      "id": "ex_39"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "With its improved design, the city’s transportation system will be able to serve citizens more ________",
+      "options": [
+        "effect",
+        "effective",
+        "effects",
+        "effectively"
+      ],
+      "correctAnswer": "effectively",
+      "explanation": {
+        "translation": "Với thiết kế được cải tiến, hệ thống giao thông của thành phố sẽ có thể phục vụ người dân hiệu quả hơn.",
+        "keySignal": "serve citizens more ________",
+        "rule": "Động từ thường + tân ngữ + more + Trạng từ (Adv) để diễn tả so sánh hơn của hành động.",
+        "whyCorrect": "\"effectively\" là trạng từ (một cách hiệu quả), đi với \"more\" để tạo thành cụm trạng từ so sánh hơn bổ nghĩa cho động từ \"serve\".",
+        "distractorBreakdown": {
+          "effect": "Danh từ (hiệu ứng, tác động), không đi sau \"more\" để bổ nghĩa cho động từ \"serve\".",
+          "effective": "Tính từ (hiệu quả), không bổ nghĩa cho động từ thường \"serve\".",
+          "effects": "Danh từ số nhiều, sai từ loại cần điền."
+        }
+      },
+      "id": "ex_40"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Today, stock markets around the world are showing the ________ drop in value this year.",
+      "options": [
+        "sharply",
+        "sharp",
+        "sharpest",
+        "sharper"
+      ],
+      "correctAnswer": "sharpest",
+      "explanation": {
+        "translation": "Hôm nay, các thị trường chứng khoán trên toàn thế giới đang cho thấy mức sụt giảm mạnh nhất về giá trị trong năm nay.",
+        "keySignal": "the ________ drop in value this year",
+        "rule": "Mạo từ \"the\" + tính từ so sánh nhất + danh từ (+ phạm vi thời gian \"this year\").",
+        "whyCorrect": "\"sharpest\" là tính từ so sánh nhất, đứng sau \"the\" và bổ nghĩa cho danh từ \"drop\" nhằm nhấn mạnh mức giảm mạnh nhất trong năm.",
+        "distractorBreakdown": {
+          "sharply": "Trạng từ, không đứng giữa mạo từ \"the\" và danh từ \"drop\".",
+          "sharp": "Tính từ dạng gốc, kém tự nhiên hơn so sánh nhất khi đi với \"the ... this year\" (mức giảm mạnh nhất trong năm nay).",
+          "sharper": "Tính từ so sánh hơn, không đi với mạo từ \"the\" trong câu không có cấu trúc \"the + so sánh hơn + of the two\"."
+        }
+      },
+      "id": "ex_41"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Reorganizing the entire department to create an additional work shift proved not to be as ________ as some had thought.",
+      "options": [
+        "simple",
+        "simply",
+        "simplicity",
+        "simpler"
+      ],
+      "correctAnswer": "simple",
+      "explanation": {
+        "translation": "Việc tái cơ cấu toàn bộ phòng ban để tạo thêm một ca làm việc hóa ra không đơn giản như một số người từng nghĩ.",
+        "keySignal": "not to be as ________ as some had thought",
+        "rule": "Động từ nối (be) + as + Tính từ dạng gốc (Adj) + as trong cấu trúc so sánh bằng.",
+        "whyCorrect": "\"simple\" là tính từ nguyên mẫu, đứng sau \"to be\" và nằm giữa cặp \"as ... as\" để tạo cấu trúc so sánh bằng.",
+        "distractorBreakdown": {
+          "simply": "Trạng từ, không dùng sau động từ nối \"to be\" trong cấu trúc \"be as ... as\".",
+          "simplicity": "Danh từ (sự đơn giản), không dùng trong cấu trúc so sánh bằng với \"as ... as\" sau \"to be\".",
+          "simpler": "Tính từ so sánh hơn, sai cấu trúc so sánh bằng \"as + Adj gốc + as\"."
+        }
+      },
+      "id": "ex_42"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "According to recent statistical analysis, financial scandals are ________ associated with large firms than they are with small business.",
+      "options": [
+        "more commonly",
+        "common",
+        "commonly",
+        "most commonly"
+      ],
+      "correctAnswer": "more commonly",
+      "explanation": {
+        "translation": "Theo phân tích thống kê gần đây, các vụ bê bối tài chính thường gắn liền với các công ty lớn nhiều hơn là với các doanh nghiệp nhỏ.",
+        "keySignal": "are ________ associated with large firms than",
+        "rule": "Phân biệt cấp so sánh của trạng từ bổ nghĩa cho động từ/phân từ: có \"than\" dùng so sánh hơn \"more + Adv\".",
+        "whyCorrect": "\"more commonly\" là trạng từ so sánh hơn bổ nghĩa cho quá khứ phân từ \"associated\", khớp với liên từ so sánh \"than\" ở vế sau.",
+        "distractorBreakdown": {
+          "common": "Tính từ dạng gốc, không bổ nghĩa cho phân từ \"associated\" và không khớp với \"than\".",
+          "commonly": "Trạng từ dạng gốc, thiếu \"more\" để tương ứng với từ nối so sánh hơn \"than\".",
+          "most commonly": "Trạng từ so sánh nhất, không đi kèm với \"than\"."
+        }
+      },
+      "id": "ex_43"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Because of heavy snow, the arrival of the last train at the station was late by more _____ ninety minutes",
+      "options": [
+        "to",
+        "as",
+        "than",
+        "for"
+      ],
+      "correctAnswer": "than",
+      "explanation": {
+        "translation": "Vì tuyết rơi dày, chuyến tàu cuối cùng đến ga đã bị trễ hơn chín mươi phút.",
+        "keySignal": "more _____ ninety minutes",
+        "rule": "more than + số lượng = nhiều hơn, hơn (mức số lượng đó).",
+        "whyCorrect": "Cấu trúc so sánh hơn đi với số lượng là 'more than + con số' (hơn 90 phút).",
+        "distractorBreakdown": {
+          "to": "Không đi sau 'more' để chỉ sự vượt quá một con số.",
+          "as": "Dùng trong so sánh bằng ('as... as'), không đi sau 'more'.",
+          "for": "Không kết hợp với 'more' để diễn tả nghĩa 'nhiều hơn bao nhiêu'."
+        }
+      },
+      "id": "ex_44"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The PS3 company has ________ not released the annual revenues for the last year.",
+      "options": [
+        "once",
+        "soon",
+        "almost",
+        "still"
+      ],
+      "correctAnswer": "still",
+      "explanation": {
+        "translation": "Công ty PS3 vẫn chưa công bố doanh thu hằng năm cho năm ngoái.",
+        "keySignal": "has ________ not released",
+        "rule": "still + not (hoặc trợ động từ + still + not): vẫn chưa. Vị trí của \"still\" đứng trước \"not\" để nhấn mạnh hành động vẫn chưa xảy ra cho đến hiện tại.",
+        "whyCorrect": "\"still\" là trạng từ đứng giữa trợ động từ \"has\" và \"not\" để diễn tả sự việc kéo dài đến nay vẫn chưa xảy ra (\"vẫn chưa công bố\").",
+        "distractorBreakdown": {
+          "once": "Nghĩa là \"đã từng\" hoặc \"một khi\", không đi trong cấu trúc \"has ___ not V3/ed\" để chỉ việc chưa hoàn thành.",
+          "soon": "Nghĩa là \"sớm\", không đứng trước \"not\" trong câu phủ định thì hiện tại hoàn thành.",
+          "almost": "Nghĩa là \"hầu như / suýt nữa\", không mang nghĩa \"vẫn chưa\" (thường dùng \"almost never\", không dùng \"has almost not released\")."
+        }
+      },
+      "id": "ex_45"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Unless ________ instructed, take this medicine three times daily after meals.",
+      "options": [
+        "instead",
+        "somewhat",
+        "otherwise",
+        "rather"
+      ],
+      "correctAnswer": "otherwise",
+      "explanation": {
+        "translation": "Trừ khi có hướng dẫn khác, hãy uống thuốc này ba lần mỗi ngày sau bữa ăn.",
+        "keySignal": "Unless ________ instructed, take this medicine",
+        "rule": "Cụm cố định trong TOEIC: Unless otherwise + V3/ed (noted/instructed/stated/specified) = Trừ khi được hướng dẫn/quy định khác đi.",
+        "whyCorrect": "\"otherwise\" là trạng từ mang nghĩa \"khác đi\", kết hợp cố định trong mệnh đề rút gọn \"Unless otherwise instructed\".",
+        "distractorBreakdown": {
+          "instead": "Nghĩa là \"thay vào đó\", không kết hợp với \"unless + V3/ed\" theo cụm cố định.",
+          "somewhat": "Trạng từ chỉ mức độ (\"hơi, phần nào\"), sai nghĩa.",
+          "rather": "Nghĩa là \"khá / đúng hơn là\", không mang nghĩa \"khác đi\" trong hướng dẫn sử dụng."
+        }
+      },
+      "id": "ex_46"
+    },
+    {
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "The independent auditing commission submitted [A] a classified investigative dossier detailed [B] extensive fraudulent transactions orchestrated [C] by senior treasury managers [D].",
+      "prompt": "The report from the Accounting Department suggested that company’s spending problem has _______ to be adequately addressed.",
       "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "already",
+        "yet",
+        "always",
+        "never"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "yet",
       "explanation": {
-        "translation": "Ủy ban kiểm toán độc lập đã đệ trình một hồ sơ điều tra mật trình bày chi tiết các giao dịch gian lận quy mô lớn do các nhà quản lý ngân quỹ cấp cao dàn dựng.",
-        "keySignal": "Khoảng trống đứng sau danh từ <mark>dossier</mark>, nhưng ngay phía sau lại có cụm danh từ làm tân ngữ trực tiếp: <mark>extensive fraudulent transactions</mark>.",
-        "rule": "Rút gọn mệnh đề quan hệ dạng Chủ động vs Bị động: Khi động từ có tân ngữ trực tiếp theo sau (ngoại động từ), hành động mang tính chủ động, mệnh đề quan hệ bắt buộc phải rút gọn thành hiện tại phân từ V-ing ('which details...' -> 'detailing').",
-        "whyCorrect": "Vị trí [B] sai vì dùng quá khứ phân từ 'detailed'. Bản thân hồ sơ đóng vai trò trình bày chi tiết các giao dịch (hành động chủ động có tân ngữ). Phải sửa 'detailed' thành 'detailing'.",
+        "translation": "Báo cáo từ Phòng Kế toán cho thấy vấn đề chi tiêu của công ty vẫn chưa được giải quyết một cách thỏa đáng.",
+        "keySignal": "has _______ to be adequately addressed",
+        "rule": "Cấu trúc cố định: have/has + yet + to + V-inf (vẫn chưa làm gì, tương đương với thì hiện tại hoàn thành phủ định).",
+        "whyCorrect": "Cụm 'has yet to be adequately addressed' mang nghĩa 'vẫn chưa được giải quyết thỏa đáng'. Đây là cấu trúc bẫy quen thuộc trong TOEIC khi 'yet' đứng giữa 'has' và 'to V' chứ không đứng cuối câu.",
         "distractorBreakdown": {
-          "A (submitted)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Động từ chính chia ở thì Quá khứ đơn thuật lại việc đệ trình báo cáo.",
-          "C (orchestrated)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Dạng rút gọn bị động V3/ed chuẩn xác bổ nghĩa cho 'fraudulent transactions' (các giao dịch được dàn dựng bởi ban quản lý).",
-          "D (by senior treasury managers)": "<span style=\"color: #22c55e; font-weight: bold;\">Đúng ngữ pháp</span>: Cụm giới từ chỉ tác nhân thực hiện hành vi gian lận sau phân từ bị động."
+          "already": "Trạng từ 'already' (đã rồi) dùng với thì hoàn thành (has already been addressed), không đi với cấu trúc 'has ___ to + V'.",
+          "always": "Trạng từ tần suất 'always' (luôn luôn) không kết hợp thành cụm 'has always to be + V3/ed'.",
+          "never": "'never' (không bao giờ) dùng trực tiếp với V3/ed (has never been addressed), không dùng trong cấu trúc 'has ___ to + V'."
         }
-      }
+      },
+      "id": "ex_47"
     },
     {
-      "id": "ex_11",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Discounted electronic merchandise <u>_______</u> (purchase) during the annual clearance promotional event cannot be exchanged without a valid original register receipt.",
-      "options": [],
-      "correctAnswer": "purchased",
+      "prompt": "Telstra’s wireless network is ______ faster than any other network listed in the brochure.",
+      "options": [
+        "more",
+        "most",
+        "much",
+        "many"
+      ],
+      "correctAnswer": "much",
       "explanation": {
-        "translation": "Hàng hóa điện tử giảm giá được mua trong sự kiện khuyến mãi xả kho hàng năm không thể đổi trả nếu không có hóa đơn thu ngân gốc hợp lệ.",
-        "keySignal": "Chủ ngữ là <mark>Discounted electronic merchandise</mark> (hàng hóa vô tri), câu đã có động từ chính là <mark>cannot be exchanged</mark>.",
-        "rule": "Rút gọn Mệnh đề quan hệ thể Bị động: N + which/that + be + V3/ed -> N + V3/ed.",
-        "whyCorrect": "Hàng hóa không thể tự mua mà phải 'được mua' bởi khách hàng (which was purchased during...). Do đó, mệnh đề quan hệ rút gọn ở thể bị động sử dụng dạng quá khứ phân từ <span style=\"color: #22c55e; font-weight: bold;\">'purchased'</span>.",
+        "translation": "Mạng không dây của Telstra nhanh hơn nhiều so với bất kỳ mạng nào khác được liệt kê trong tập tài liệu quảng cáo.",
+        "keySignal": "is ______ faster than any other network",
+        "rule": "Nhấn mạnh so sánh hơn: much / far / even / a lot + adj/adv-er (hoặc more + adj/adv) + than.",
+        "whyCorrect": "'faster' đã là dạng so sánh hơn nên không thêm 'more'. Để nhấn mạnh mức độ 'nhanh hơn nhiều', ta dùng trạng từ 'much' đứng ngay trước 'faster'.",
         "distractorBreakdown": {
-          "purchasing": "Bẫy thể chủ động: 'purchasing' (V-ing) chỉ dùng khi danh từ đứng trước tự thực hiện hành động mua và có tân ngữ theo sau.",
-          "to purchase": "Bẫy To-V: Không có dấu hiệu số thứ tự hay so sánh nhất để sử dụng dạng To-infinitive.",
-          "was purchased": "Bẫy thừa vị ngữ: Nếu điền 'was purchased', câu sẽ có hai động từ chính chia thì mà không có đại từ quan hệ nối ('merchandise was purchased... cannot be exchanged' -> lỗi cú pháp nặng)."
+          "more": "'faster' đã là tính từ so sánh hơn sẵn rồi, không dùng thêm 'more' phía trước (lỗi lặp so sánh hơn).",
+          "most": "'most' dùng cho so sánh nhất hoặc mang nghĩa 'hầu hết', không dùng để bổ nghĩa nhấn mạnh cho tính từ so sánh hơn 'faster'.",
+          "many": "'many' chỉ đứng trước danh từ đếm được số nhiều, không dùng để nhấn mạnh cho tính từ so sánh hơn."
         }
-      }
+      },
+      "id": "ex_48"
     },
     {
-      "id": "ex_12",
-      "type": "cloze",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Major airlines have _______ been using self-serve ticketing systems to reduce wait times.",
+      "options": [
+        "increases",
+        "increasing",
+        "increased",
+        "increasingly"
+      ],
+      "correctAnswer": "increasingly",
+      "explanation": {
+        "translation": "Các hãng hàng không lớn ngày càng sử dụng nhiều hệ thống bán vé tự phục vụ để giảm thời gian chờ đợi.",
+        "keySignal": "have _______ been using",
+        "rule": "Vị trí trạng từ trong cụm động từ: trợ động từ (have) + trạng từ + been + V-ing/V3.",
+        "whyCorrect": "Giữa trợ động từ 'have' và 'been using' cần trạng từ để bổ nghĩa mức độ cho hành động -> chọn 'increasingly'.",
+        "distractorBreakdown": {
+          "increases": "Động từ chia số ít hoặc danh từ số nhiều, không xen vào giữa cụm trợ động từ 'have ... been using'.",
+          "increasing": "Tính từ/V-ing không đứng giữa 'have' và 'been using' để bổ nghĩa động từ.",
+          "increased": "Động từ V2/ed hoặc tính từ không dùng để bổ nghĩa cho cụm động từ tiếp diễn."
+        }
+      },
+      "id": "ex_49"
+    },
+    {
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "Any international airline passengers <u>_______</u> (carry) cash or negotiable monetary instruments exceeding ten thousand dollars must declare the assets at the customs border control desk.",
-      "options": [],
-      "correctAnswer": "carrying",
+      "prompt": "Noone at the Anshelt Corporation campaigned _______ for expansion of the internship program than Melody Ahn.",
+      "options": [
+        "energetic",
+        "most energetic",
+        "energetically",
+        "more energetically"
+      ],
+      "correctAnswer": "more energetically",
       "explanation": {
-        "translation": "Bất kỳ hành khách đi máy bay quốc tế nào mang theo tiền mặt hoặc các công cụ chuyển nhượng có giá trị vượt quá mười nghìn đô la đều phải khai báo tài sản tại bàn kiểm soát hải quan biên giới.",
-        "keySignal": "Phía sau khoảng trống có cụm danh từ làm tân ngữ trực tiếp: <mark>cash or negotiable monetary instruments</mark>, và câu đã có động từ chính là <mark>must declare</mark>.",
-        "rule": "Rút gọn Mệnh đề quan hệ thể Chủ động: N + who + V(chủ động) + O -> N + V-ing + O.",
-        "whyCorrect": "Hành khách là chủ thể chủ động mang theo tài sản (who carry cash...). Vì là hành động chủ động có tân ngữ theo sau, mệnh đề quan hệ được rút gọn thành hiện tại phân từ <span style=\"color: #22c55e; font-weight: bold;\">'carrying'</span>.",
+        "translation": "Không ai tại Tập đoàn Anshelt vận động nhiệt tình cho việc mở rộng chương trình thực tập hơn Melody Ahn.",
+        "keySignal": "campaigned _______ ... than Melody Ahn",
+        "rule": "Động từ thường đi với trạng từ; câu có 'than' phải dùng so sánh hơn của trạng từ dài: more + adv + than.",
+        "whyCorrect": "Bổ nghĩa cho động từ thường 'campaigned' phải là trạng từ, kết hợp với 'than' nên chọn dạng so sánh hơn 'more energetically'.",
         "distractorBreakdown": {
-          "carried": "Bẫy thể bị động: 'carried' (V3/ed) biểu thị nghĩa bị động, mâu thuẫn hoàn toàn với việc hành khách chủ động mang tài sản và có tân ngữ trực tiếp phía sau.",
-          "to carry": "Bẫy To-infinitive: Không có các tín hiệu thứ tự ('the first') hay duy nhất ('the only') để dùng To-V.",
-          "carry": "Bẫy thừa động từ vị ngữ: Làm xuất hiện hai động từ chia thì tranh chấp cùng một chủ ngữ."
+          "energetic": "Tính từ dạng gốc, không bổ nghĩa cho động từ 'campaigned' và không có dạng so sánh hơn với 'than'.",
+          "most energetic": "Tính từ so sánh nhất, sai từ loại và sai cấu trúc so sánh hơn 'than'.",
+          "energetically": "Trạng từ dạng gốc, thiếu 'more' để ghép với 'than'."
         }
-      }
+      },
+      "id": "ex_50"
     },
     {
-      "id": "ex_13",
-      "type": "cloze",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Skymills Insurance _______ grew from a small business to a midsize company with 350 employees.",
+      "options": [
+        "quick",
+        "quickly",
+        "quicker",
+        "quickest"
+      ],
+      "correctAnswer": "quickly",
+      "explanation": {
+        "translation": "Công ty Bảo hiểm Skymills đã phát triển nhanh chóng từ một doanh nghiệp nhỏ thành một công ty quy mô vừa với 350 nhân viên.",
+        "keySignal": "Skymills Insurance _______ grew",
+        "rule": "Chủ ngữ + Trạng từ + Động từ thường (Adv bổ nghĩa cho V)",
+        "whyCorrect": "Chỗ trống đứng trước động từ thường 'grew' (phát triển) để bổ nghĩa cho hành động này, nên cần một trạng từ. 'Quickly' (một cách nhanh chóng) là đáp án chính xác.",
+        "distractorBreakdown": {
+          "quick": "Tính từ (nhanh chóng), không dùng để bổ nghĩa cho động từ thường 'grew'.",
+          "quicker": "Tính từ/trạng từ dạng so sánh hơn, câu không có đối tượng hay ngữ cảnh so sánh (không có 'than').",
+          "quickest": "Tính từ/trạng từ dạng so sánh nhất, thiếu cấu trúc so sánh nhất (không có 'the')."
+        }
+      },
+      "id": "ex_51"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "In the event of a power failure, unplug computers until power is _______ restored.",
+      "options": [
+        "fully",
+        "fullness",
+        "fullest",
+        "full"
+      ],
+      "correctAnswer": "fully",
+      "explanation": {
+        "translation": "Trong trường hợp mất điện, hãy rút phích cắm máy tính cho đến khi nguồn điện được khôi phục hoàn toàn.",
+        "keySignal": "power is _______ restored",
+        "rule": "be + Trạng từ + V3/ed (Trạng từ chen giữa cụm động từ bị động)",
+        "whyCorrect": "Chỗ trống nằm giữa trợ động từ 'is' và quá khứ phân từ 'restored' trong cấu trúc bị động, do đó cần một trạng từ để bổ nghĩa mức độ cho động từ 'restored'. 'Fully' (hoàn toàn) là đáp án đúng.",
+        "distractorBreakdown": {
+          "fullness": "Danh từ (sự đầy đủ), không đứng giữa 'is' và phân từ 'restored'.",
+          "fullest": "Tính từ dạng so sánh nhất, sai từ loại khi cần trạng từ bổ nghĩa cho động từ 'restored'.",
+          "full": "Tính từ (đầy đủ), không dùng để bổ nghĩa cho động từ bị động 'is restored'."
+        }
+      },
+      "id": "ex_52"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The company’s transition from paper paychecks to electronic paychecks was _______ smooth.",
+      "options": [
+        "impressive",
+        "impression",
+        "impressively",
+        "impress"
+      ],
+      "correctAnswer": "impressively",
+      "explanation": {
+        "translation": "Quá trình chuyển đổi của công ty từ phiếu lương giấy sang phiếu lương điện tử diễn ra suôn sẻ một cách ấn tượng.",
+        "keySignal": "was _______ smooth",
+        "rule": "be + Trạng từ + Tính từ (Adv bổ nghĩa cho Adj)",
+        "whyCorrect": "Phía sau chỗ trống là tính từ 'smooth' (suôn sẻ) đã làm bổ ngữ cho động từ 'was'. Do đó, vị trí trước 'smooth' cần một trạng từ bổ nghĩa mức độ cho tính từ đó -> 'impressively'.",
+        "distractorBreakdown": {
+          "impressive": "Bẫy rất hay gặp: thấy 'was' liền chọn tính từ 'impressive', nhưng phía sau đã có tính từ chính 'smooth' nên chỗ trống phải là trạng từ bổ nghĩa cho 'smooth'.",
+          "impression": "Danh từ (ấn tượng), không đứng trước tính từ 'smooth'.",
+          "impress": "Động từ nguyên mẫu (gây ấn tượng), sai ngữ pháp sau động từ to-be 'was'."
+        }
+      },
+      "id": "ex_53"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Olayinka Boutique _______ hosts special shopping events for members of its loyalty club.",
+      "options": [
+        "occasion",
+        "occasions",
+        "occasional",
+        "occasionally"
+      ],
+      "correctAnswer": "occasionally",
+      "explanation": {
+        "translation": "Cửa hàng Olayinka thỉnh thoảng tổ chức các sự kiện mua sắm đặc biệt dành cho thành viên câu lạc bộ khách hàng thân thiết.",
+        "keySignal": "Olayinka Boutique _______ hosts",
+        "rule": "Chủ ngữ + Trạng từ tần suất + Động từ thường",
+        "whyCorrect": "Chỗ trống đứng giữa chủ ngữ 'Olayinka Boutique' và động từ thường 'hosts', cần một trạng từ chỉ tần suất bổ nghĩa cho hành động tổ chức sự kiện. 'Occasionally' (thỉnh thoảng) là đáp án đúng.",
+        "distractorBreakdown": {
+          "occasion": "Danh từ số ít (dịp), không thể chen giữa chủ ngữ 'Olayinka Boutique' và động từ chia thì 'hosts'.",
+          "occasions": "Danh từ số nhiều/động từ, sai cấu trúc câu khi động từ chính là 'hosts'.",
+          "occasional": "Tính từ (thỉnh thoảng), không dùng để bổ nghĩa cho động từ thường 'hosts'."
+        }
+      },
+      "id": "ex_54"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "The doorways, which arch so _______, were left intact during the renovation of the historic Dersten Building.",
+      "options": [
+        "graceful",
+        "grace",
+        "gracefully",
+        "graces"
+      ],
+      "correctAnswer": "gracefully",
+      "explanation": {
+        "translation": "Những ô cửa ra vào uốn vòm thanh thoát như vậy đã được giữ nguyên vẹn trong quá trình cải tạo Tòa nhà Dersten lịch sử.",
+        "keySignal": "which arch so _______",
+        "rule": "Động từ thường (arch) + so + Trạng từ",
+        "whyCorrect": "Trong mệnh đề quan hệ 'which arch so _______', 'arch' là động từ thường mang nghĩa 'uốn cong thành hình vòm'. Theo sau 'so' để bổ nghĩa cho động từ 'arch' phải là trạng từ 'gracefully' (một cách duyên dáng/thanh thoát).",
+        "distractorBreakdown": {
+          "graceful": "Bẫy tính từ: dễ nhầm 'arch' là động từ nối (linking verb), nhưng 'arch' (uốn cong) là nội động từ chỉ hành động/trạng thái hình dáng nên cần trạng từ bổ nghĩa.",
+          "grace": "Danh từ (sự duyên dáng), không dùng sau 'so' để bổ nghĩa cho động từ 'arch'.",
+          "graces": "Động từ/danh từ số nhiều, sai ngữ pháp sau động từ 'arch' và phó từ 'so'."
+        }
+      },
+      "id": "ex_55"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The advertisement for the Ecosmart car was more _______ than the one for the Greengrave car",
+      "options": [
+        "memorably",
+        "memory",
+        "memorize",
+        "memorable"
+      ],
+      "correctAnswer": "memorable",
+      "explanation": {
+        "translation": "Quảng cáo cho xe Ecosmart đáng nhớ hơn quảng cáo cho xe Greengrave.",
+        "keySignal": "was more _______ than",
+        "rule": "be + more + Tính từ dài + than (So sánh hơn với tính từ)",
+        "whyCorrect": "Câu dùng cấu trúc so sánh hơn sau động từ to-be 'was': 'was more + Adj + than'. Do đó cần tính từ 'memorable' (đáng nhớ).",
+        "distractorBreakdown": {
+          "memorably": "Trạng từ, không dùng làm bổ ngữ sau động từ nối 'was'.",
+          "memory": "Danh từ (ký ức/bộ nhớ), không dùng trong cấu trúc 'be + more + Adj + than'.",
+          "memorize": "Động từ nguyên mẫu (ghi nhớ), không đứng sau 'was more'."
+        }
+      },
+      "id": "ex_56"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "All employees are expected to behave _______ when they are traveling on company business.",
+      "options": [
+        "responsible",
+        "responsibly",
+        "responsibility",
+        "responsibleness"
+      ],
+      "correctAnswer": "responsibly",
+      "explanation": {
+        "translation": "Tất cả nhân viên được kỳ vọng sẽ cư xử có trách nhiệm khi đi công tác cho công ty.",
+        "keySignal": "expected to behave _______",
+        "rule": "Động từ thường (behave) + Trạng từ chỉ cách thức",
+        "whyCorrect": "Động từ 'behave' (cư xử) là nội động từ chỉ hành động, nên cần một trạng từ đi sau để diễn tả cách thức cư xử. 'Responsibly' (một cách có trách nhiệm) là đáp án chính xác.",
+        "distractorBreakdown": {
+          "responsible": "Bẫy tính từ: 'behave' (cư xử) là động từ thường chứ không phải động từ nối (linking verb), nên không đi với tính từ 'responsible'.",
+          "responsibility": "Danh từ (trách nhiệm), sai từ loại khi cần bổ nghĩa cho cách thức thực hiện động từ 'behave'.",
+          "responsibleness": "Danh từ (tính có trách nhiệm), ít dùng và sai từ loại sau động từ thường 'behave'."
+        }
+      },
+      "id": "ex_57"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Arrange the plants as _______ as possible on the aquarium’s floor to create the ideal environment for your fish.",
+      "options": [
+        "densest",
+        "densely",
+        "density",
+        "denser"
+      ],
+      "correctAnswer": "densely",
+      "explanation": {
+        "translation": "Hãy sắp xếp các cây thủy sinh dày đặc nhất có thể trên đáy bể cá để tạo môi trường lý tưởng cho cá của bạn.",
+        "keySignal": "Arrange the plants as _______ as possible",
+        "rule": "Động từ thường + (O) + as + Trạng từ + as possible",
+        "whyCorrect": "Cấu trúc so sánh bằng 'as ... as possible' ở đây dùng để bổ nghĩa cho động từ hành động 'Arrange' (sắp xếp như thế nào), nên vị trí ở giữa phải là trạng từ nguyên mẫu 'densely' (một cách dày đặc).",
+        "distractorBreakdown": {
+          "densest": "Tính từ so sánh nhất, sai cấu trúc so sánh bằng 'as ... as possible'.",
+          "density": "Danh từ (mật độ), không dùng giữa cặp 'as ... as' để bổ nghĩa cho động từ 'Arrange'.",
+          "denser": "Tính từ so sánh hơn, không dùng trong cấu trúc so sánh bằng 'as ... as possible'."
+        }
+      },
+      "id": "ex_58"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Ben Johnson was _______ one of the most influential photographers of the year.",
+      "options": [
+        "easy",
+        "ease",
+        "easily",
+        "easiest"
+      ],
+      "correctAnswer": "easily",
+      "explanation": {
+        "translation": "Ben Johnson hoàn toàn là một trong những nhiếp ảnh gia có sức ảnh hưởng lớn nhất trong năm.",
+        "keySignal": "was _______ one of the most influential",
+        "rule": "Dùng trạng từ 'easily' trước cụm so sánh nhất ('one of the most + Adj + N') để nhấn mạnh ý 'không nghi ngờ gì / hoàn toàn'.",
+        "whyCorrect": "'easily' là trạng từ bổ nghĩa cho cả cụm 'one of the most influential photographers', mang nghĩa thực chiến là 'chắc chắn / hoàn toàn vượt trội'.",
+        "distractorBreakdown": {
+          "easy": "Tính từ; không thể đứng trước để bổ nghĩa cho cụm so sánh nhất 'one of the most influential...'.",
+          "ease": "Danh từ hoặc động từ ('sự dễ dàng / làm dịu'); sai từ loại sau 'was' trong câu này.",
+          "easiest": "Tính từ so sánh nhất; gây nhiễu với 'the most influential' nhưng không thể đi liền trước 'one of the most...'."
+        }
+      },
+      "id": "ex_59"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The release of the SwiftPlay game console was _______ timed to occur at the start of the holiday shopping season.",
+      "options": [
+        "strategy",
+        "strategized",
+        "strategic",
+        "strategically"
+      ],
+      "correctAnswer": "strategically",
+      "explanation": {
+        "translation": "Thời điểm ra mắt máy chơi game SwiftPlay đã được tính toán một cách chiến lược để diễn ra vào đầu mùa mua sắm nghỉ lễ.",
+        "keySignal": "was _______ timed",
+        "rule": "Cấu trúc bị động 'be + Adv + V3/ed': dùng trạng từ chen giữa để bổ nghĩa cho động từ chính.",
+        "whyCorrect": "'strategically' là trạng từ, đứng giữa 'was' và phân từ 'timed' để bổ nghĩa cho hành động chọn thời điểm.",
+        "distractorBreakdown": {
+          "strategy": "Danh từ ('chiến lược'); không thể đứng giữa trợ động từ 'was' và phân từ 'timed'.",
+          "strategized": "Động từ dạng quá khứ/V3; không thể dùng hai V-ed nối tiếp bổ nghĩa cho nhau ở vị trí này.",
+          "strategic": "Tính từ ('mang tính chiến lược'); tính từ không bổ nghĩa cho động từ/phân từ 'timed'."
+        }
+      },
+      "id": "ex_60"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Due to the mild weather, this seems likely to be Jennings Winter Recreation Area’s _______ season of the past fifteen years.",
+      "options": [
+        "shorten",
+        "shortest",
+        "shorter",
+        "shortly"
+      ],
+      "correctAnswer": "shortest",
+      "explanation": {
+        "translation": "Do thời tiết ôn hòa, mùa này dường như sẽ là mùa ngắn nhất trong mười lăm năm qua của Khu giải trí Mùa đông Jennings.",
+        "keySignal": "Area’s _______ season of the past fifteen years",
+        "rule": "Sở hữu cách ('s) + Adj so sánh nhất (không cần 'the') + N + 'of the past + khoảng thời gian'.",
+        "whyCorrect": "'shortest' là tính từ so sánh nhất phù hợp với dấu hiệu 'of the past fifteen years' và đứng sau sở hữu cách 'Area's' nên không cần 'the'.",
+        "distractorBreakdown": {
+          "shorten": "Động từ ('làm ngắn lại'); không thể đứng giữa sở hữu cách và danh từ 'season'.",
+          "shorter": "Tính từ so sánh hơn; câu không có 'than' và có cụm phạm vi 'of the past fifteen years' nên phải dùng so sánh nhất.",
+          "shortly": "Trạng từ ('sớm, chẳng bao lâu'); không dùng trạng từ bổ nghĩa trực tiếp cho danh từ 'season'."
+        }
+      },
+      "id": "ex_61"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "_______ upgraded with the latest hardware, our data centers offer safe, reliable data storage.",
+      "options": [
+        "Frequent",
+        "Frequenting",
+        "Frequency",
+        "Frequently"
+      ],
+      "correctAnswer": "Frequently",
+      "explanation": {
+        "translation": "Được nâng cấp thường xuyên bằng phần cứng mới nhất, các trung tâm dữ liệu của chúng tôi cung cấp dịch vụ lưu trữ dữ liệu an toàn và đáng tin cậy.",
+        "keySignal": "_______ upgraded with the latest hardware, our data centers",
+        "rule": "Mệnh đề rút gọn bị động đầu câu: 'Adv + V3/ed ..., S + V' (trạng từ bổ nghĩa cho phân từ V3/ed).",
+        "whyCorrect": "'Frequently' là trạng từ đứng trước quá khứ phân từ 'upgraded' để bổ nghĩa cho tần suất thực hiện việc nâng cấp.",
+        "distractorBreakdown": {
+          "Frequent": "Tính từ hoặc động từ; không thể bổ nghĩa cho quá khứ phân từ 'upgraded'.",
+          "Frequenting": "Hiện tại phân từ; sai nghĩa và sai chức năng bổ nghĩa cho 'upgraded'.",
+          "Frequency": "Danh từ ('tần suất'); không thể đứng trước phân từ 'upgraded' để bổ nghĩa cho hành động nâng cấp."
+        }
+      },
+      "id": "ex_62"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "With the exception of morning rush hour, the study found that buses are _______ on time throughout the day.",
+      "options": [
+        "general",
+        "generalized",
+        "generally",
+        "generalizing"
+      ],
+      "correctAnswer": "generally",
+      "explanation": {
+        "translation": "Ngoại trừ giờ cao điểm buổi sáng, nghiên cứu cho thấy xe buýt nhìn chung đều chạy đúng giờ trong suốt cả ngày.",
+        "keySignal": "buses are _______ on time",
+        "rule": "Dùng trạng từ đứng giữa động từ 'be' và cụm giới từ ('on time') để bổ nghĩa cho mức độ thường xuyên/tính chất đúng giờ.",
+        "whyCorrect": "'generally' là trạng từ (nhìn chung, thông thường), bổ nghĩa cho cụm tính ngữ 'on time' (đúng giờ).",
+        "distractorBreakdown": {
+          "general": "Tính từ ('chung chung'); không thể bổ nghĩa cho cụm giới từ chỉ trạng thái 'on time'.",
+          "generalized": "Tính từ/V-ed ('được khái quát hóa'); sai nghĩa và sai từ loại khi đặt trước 'on time'.",
+          "generalizing": "V-ing ('khái quát hóa'); sai cấu trúc và sai nghĩa sau 'buses are'."
+        }
+      },
+      "id": "ex_63"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "In her email, the CEO ensured shareholders that she was _______ in control of the situation.",
+      "options": [
+        "filling",
+        "filled",
+        "fuller",
+        "fully"
+      ],
+      "correctAnswer": "fully",
+      "explanation": {
+        "translation": "Trong email của mình, vị CEO đã đảm bảo với các cổ đông rằng bà hoàn toàn kiểm soát được tình hình.",
+        "keySignal": "was _______ in control of the situation",
+        "rule": "Dùng trạng từ 'fully' trước cụm giới từ 'in control of' để nhấn mạnh mức độ 'kiểm soát hoàn toàn'.",
+        "whyCorrect": "'fully' là trạng từ (hoàn toàn), bổ nghĩa cho cụm 'in control of the situation'.",
+        "distractorBreakdown": {
+          "filling": "V-ing/tính từ ('làm đầy'); sai nghĩa và sai từ loại trước cụm giới từ 'in control'.",
+          "filled": "V-ed/tính từ ('được lấp đầy'); không đi với cụm 'in control of'.",
+          "fuller": "Tính từ so sánh hơn ('đầy hơn'); không bổ nghĩa được cho cụm giới từ 'in control'."
+        }
+      },
+      "id": "ex_64"
+    },
+    {
+      "type": "choice",
       "difficulty": 3,
-      "prompt": "The historic municipal clocktower was the last architectural landmark <u>_______</u> (demolish) under the contentious downtown commercial renewal project.",
-      "options": [],
-      "correctAnswer": "to be demolished",
+      "prompt": "Flexible working arrangements are increasingly favored by full-time and part-time workers _______",
+      "options": [
+        "neither",
+        "alike",
+        "both",
+        "same"
+      ],
+      "correctAnswer": "alike",
       "explanation": {
-        "translation": "Tháp đồng hồ thành phố mang tính lịch sử là công trình kiến trúc cuối cùng bị phá dỡ theo dự án đổi mới thương mại khu trung tâm đầy tranh cãi.",
-        "keySignal": "Tiền từ đứng trước chứa từ chỉ thứ tự <mark>the last architectural landmark</mark>, kết hợp với bản chất bị động của công trình kiến trúc đối với hành động <mark>demolish</mark> (phá dỡ).",
-        "rule": "Rút gọn Mệnh đề quan hệ sau 'the last' ở Thể Bị động: The last + N + TO BE + V3/ed.",
-        "whyCorrect": "Khi danh từ đi kèm 'the last', mệnh đề quan hệ rút gọn bắt buộc dùng dạng To-infinitive. Đồng thời, tòa tháp là đối tượng chịu tác động phá dỡ (bị động: which was demolished...). Kết hợp cả hai yếu tố, dạng rút gọn chuẩn xác duy nhất là <span style=\"color: #22c55e; font-weight: bold;\">'to be demolished'</span>.",
+        "translation": "Chế độ làm việc linh hoạt ngày càng được cả nhân viên toàn thời gian lẫn bán thời gian ưa chuộng như nhau.",
+        "keySignal": "by full-time and part-time workers _______",
+        "rule": "A and B alike: cả A lẫn B đều như nhau ('alike' là trạng từ đứng ngay sau cụm 'A and B' ở cuối mệnh đề).",
+        "whyCorrect": "Chỗ trống nằm ở cuối cụm 'full-time and part-time workers', chỉ có trạng từ 'alike' dùng được trong cấu trúc cố định 'A and B alike' (khác với 'both' phải đứng trước A).",
         "distractorBreakdown": {
-          "to demolish": "Bẫy thiếu bị động: 'to demolish' là thể chủ động, sai bản chất vì tòa tháp không thể tự phá dỡ chính nó.",
-          "demolished": "Bẫy rút gọn V3/ed thông thường: Thí sinh thấy bị động nên chọn ngay 'demolished', nhưng quên mất quy tắc bắt buộc phải có 'to be' khi có tín hiệu 'the last'.",
-          "being demolished": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc ngữ pháp: Dạng hiện tại phân từ bị động 'being demolished' không kết hợp sau cấu trúc 'the last'."
+          "neither": "Phải đi trong cặp 'neither A nor B' và đứng trước A, không đứng ở cuối câu sau 'A and B'.",
+          "both": "Phải đứng trước hai đối tượng trong cấu trúc 'both A and B', không đứng ở cuối câu sau danh từ 'workers'.",
+          "same": "Thường dùng như tính từ có 'the' đi kèm ('the same'), không đứng cuối câu sau 'A and B' với nghĩa 'cả hai như nhau'."
         }
-      }
+      },
+      "id": "ex_65"
     },
     {
-      "id": "ex_14",
-      "type": "cloze",
-      "difficulty": 3,
-      "prompt": "Professor Evelyn Vance was recognized by the faculty senate as the most qualified forensic researcher <u>_______</u> (lead) the newly established genomics laboratory.",
-      "options": [],
-      "correctAnswer": "to lead",
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "Edith Stanley says she has _______ regretted switching her university major from finance to engineering.",
+      "options": [
+        "never",
+        "enough",
+        "very",
+        "less"
+      ],
+      "correctAnswer": "never",
       "explanation": {
-        "translation": "Giáo sư Evelyn Vance đã được hội đồng khoa công nhận là nhà nghiên cứu pháp y có đủ năng lực nhất để lãnh đạo phòng thí nghiệm bộ gen mới được thành lập.",
-        "keySignal": "Tiền từ đứng trước chứa cấu trúc so sánh nhất: <mark>the most qualified forensic researcher</mark>, hành động mang tính chủ động (lãnh đạo phòng thí nghiệm).",
-        "rule": "Rút gọn Mệnh đề quan hệ sau Tính từ so sánh nhất: The most + Adj + N + TO + V_bare (chủ động).",
-        "whyCorrect": "Sau cụm so sánh nhất 'the most qualified', mệnh đề quan hệ chủ động (who should lead...) bắt buộc phải được rút gọn bằng động từ nguyên mẫu có 'to' (<span style=\"color: #22c55e; font-weight: bold;\">'to lead'</span>).",
+        "translation": "Edith Stanley nói rằng cô ấy chưa bao giờ hối hận khi chuyển chuyên ngành đại học từ tài chính sang kỹ thuật.",
+        "keySignal": "she has _______ regretted switching",
+        "rule": "Trạng từ tần suất/phủ định (never, always, often...) đứng giữa trợ động từ (have/has) và phân từ hai (V3/ed) trong thì hoàn thành.",
+        "whyCorrect": "Vị trí giữa 'has' và 'regretted' cần một trạng từ tần suất/phủ định phù hợp nghĩa, 'never' ('chưa bao giờ hối hận') đúng cả ngữ pháp lẫn ngữ cảnh.",
         "distractorBreakdown": {
-          "leading": "Bẫy V-ing: Người học thường áp dụng máy móc quy tắc rút gọn chủ động thành V-ing mà không để ý tính từ so sánh nhất 'the most qualified' đòi hỏi To-infinitive.",
-          "led": "Bẫy thì quá khứ/bị động: 'led' sai cả về cấu trúc rút gọn và thể của câu (chủ thể là người chủ động lãnh đạo).",
-          "to be led": "Bẫy thể bị động: Giáo sư là người lãnh đạo phòng lab chứ không phải người bị lãnh đạo."
+          "enough": "Khi bổ nghĩa cho động từ/tính từ/trạng từ, 'enough' đứng phía sau từ được bổ nghĩa, không đứng giữa 'has' và V3 'regretted'.",
+          "very": "Chỉ bổ nghĩa cho tính từ hoặc trạng từ, không bổ nghĩa trực tiếp cho động từ hành động/cảm xúc 'regretted' ở dạng 'has very regretted'.",
+          "less": "Là trạng từ so sánh ('ít hơn'), không hợp vị trí và ngữ nghĩa đứng giữa trợ động từ 'has' và 'regretted' khi không có đối tượng so sánh."
         }
-      }
+      },
+      "id": "ex_66"
     },
     {
-      "id": "ex_15",
-      "type": "cloze",
+      "type": "choice",
       "difficulty": 2,
-      "prompt": "The revised commercial lease agreement <u>_______</u> (sign) by both corporate representatives yesterday afternoon has been submitted to the legal department for formal archival.",
-      "options": [],
-      "correctAnswer": "signed",
+      "prompt": "One way to shorten the preparation time of this dish is by buying cabbage that has _______ been cut into strips.",
+      "options": [
+        "sometimes",
+        "already",
+        "finally",
+        "since"
+      ],
+      "correctAnswer": "already",
       "explanation": {
-        "translation": "Bản hợp đồng thuê mặt bằng thương mại sửa đổi được ký bởi đại diện của cả hai công ty vào chiều hôm qua đã được gửi tới phòng pháp chế để lưu trữ chính thức.",
-        "keySignal": "Chủ ngữ là hợp đồng (<mark>agreement</mark>), theo sau có giới từ chỉ tác nhân <mark>by both corporate representatives</mark>, và vị ngữ chính của câu là <mark>has been submitted</mark>.",
-        "rule": "Rút gọn Mệnh đề quan hệ thể Bị động: N + which was + V3/ed + by O -> N + V3/ed + by O.",
-        "whyCorrect": "Hợp đồng được ký kết (bị động: which was signed by...). Khi rút gọn mệnh đề quan hệ bị động, ta lược bỏ đại từ quan hệ và to be, chỉ giữ lại quá khứ phân từ <span style=\"color: #22c55e; font-weight: bold;\">'signed'</span>.",
+        "translation": "Một cách để rút ngắn thời gian chuẩn bị món ăn này là mua bắp cải đã được thái sợi sẵn.",
+        "keySignal": "\"has _______ been cut into strips\" (thì hiện tại hoàn thành bị động) và ngữ cảnh \"shorten the preparation time\"",
+        "rule": "Trạng từ \"already\" (đã... rồi) thường đứng giữa trợ động từ \"has/have\" và phân từ \"been/V3\" để nhấn mạnh hành động đã hoàn tất trước thời điểm hiện tại.",
+        "whyCorrect": "\"already\" đặt giữa \"has\" và \"been cut\" diễn tả bắp cải \"đã được cắt sẵn rồi\", phù hợp với mục đích rút ngắn thời gian chuẩn bị.",
         "distractorBreakdown": {
-          "signing": "Bẫy thể chủ động: Hợp đồng không thể tự ký kết; ngoài ra có giới từ tác nhân 'by' là dấu hiệu nhận biết thể bị động rõ ràng.",
-          "was signed": "Bẫy động từ vị ngữ: Nếu điền 'was signed', câu sẽ có hai động từ chính chia thì ('was signed' và 'has been submitted') gây lỗi sai cấu trúc câu nghiêm trọng.",
-          "to sign": "<span style=\"color: #ef4444; font-weight: bold;\">Sai</span> cấu trúc: Không có tín hiệu số thứ tự hay so sánh nhất để sử dụng dạng To-V."
+          "sometimes": "Nghĩa \"thỉnh thoảng\", chỉ tần suất lặp lại, không hợp với việc cắt sẵn bắp cải để rút ngắn thời gian nấu ăn.",
+          "finally": "Nghĩa \"cuối cùng\", chỉ trình tự kết thúc, không hợp nghĩa khi nói về nguyên liệu đã được sơ chế sẵn khi mua.",
+          "since": "Là liên từ/giới từ (\"từ khi/bởi vì\") hoặc trạng từ (\"từ đó\"), không đứng giữa \"has\" và \"been cut\" để bổ nghĩa cho hành động đã hoàn tất."
         }
-      }
+      },
+      "id": "ex_67"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "prompt": "The Rinzlite dishwasher was ranked higher _______ all other dishwashers in its class.",
+      "options": [
+        "to",
+        "past",
+        "than",
+        "by"
+      ],
+      "correctAnswer": "than",
+      "explanation": {
+        "translation": "Máy rửa bát Rinzlite được xếp hạng cao hơn tất cả các máy rửa bát khác trong cùng phân khúc.",
+        "keySignal": "Tính từ so sánh hơn \"higher\" ngay trước chỗ trống",
+        "rule": "Cấu trúc so sánh hơn: adj-er / more + adj + than + đối tượng so sánh.",
+        "whyCorrect": "\"higher\" là dạng so sánh hơn của \"high\", bắt buộc đi kèm với \"than\" để giới thiệu đối tượng được đem ra so sánh (\"all other dishwashers\").",
+        "distractorBreakdown": {
+          "to": "Không dùng \"higher to\"; giới từ \"to\" chỉ dùng với các tính từ so sánh gốc Latin như \"superior to\", \"inferior to\".",
+          "past": "Là giới từ chỉ vị trí/thời gian (\"vượt qua/quá\"), không dùng trong cấu trúc so sánh hơn.",
+          "by": "Chỉ tác nhân bị động hoặc mức độ chênh lệch (\"hơn bao nhiêu\"), không dùng để nối đối tượng được so sánh sau tính từ đuôi -er."
+        }
+      },
+      "id": "ex_68"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "Scientists at Lipkin Pharmaceuticals described findings similar to those reported _______.",
+      "options": [
+        "elsewhere",
+        "beyond",
+        "furthermore",
+        "wherever"
+      ],
+      "correctAnswer": "elsewhere",
+      "explanation": {
+        "translation": "Các nhà khoa học tại Lipkin Pharmaceuticals đã mô tả những phát hiện tương tự như những phát hiện được báo cáo ở nơi khác.",
+        "keySignal": "those reported _______",
+        "rule": "Trạng từ chỉ nơi chốn (elsewhere = ở nơi khác) đứng sau phân từ/động từ để bổ nghĩa về địa điểm mà không cần tân ngữ.",
+        "whyCorrect": "Chỗ trống nằm ở cuối câu, đứng sau quá khứ phân từ 'reported' để bổ nghĩa địa điểm cho việc báo cáo. 'elsewhere' là trạng từ chỉ nơi chốn phù hợp nhất cả về ngữ pháp lẫn cụm từ quen thuộc 'reported elsewhere'.",
+        "distractorBreakdown": {
+          "beyond": "Thường là giới từ cần tân ngữ phía sau; nếu dùng làm trạng từ thì mang nghĩa xa hơn/vượt ra ngoài, không tự nhiên với collocation 'reported ___'.",
+          "furthermore": "Là trạng từ liên kết (hơn nữa), thường đứng đầu câu để bổ sung ý chứ không đứng cuối câu bổ nghĩa cho 'reported'.",
+          "wherever": "Là liên từ (bất cứ nơi nào), bắt buộc phải có mệnh đề S + V theo sau."
+        }
+      },
+      "id": "ex_69"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "prompt": "A team of agricultural experts will be brought _______ to try to improve crop harvests.",
+      "options": [
+        "because",
+        "either",
+        "between",
+        "together"
+      ],
+      "correctAnswer": "together",
+      "explanation": {
+        "translation": "Một nhóm các chuyên gia nông nghiệp sẽ được tập hợp lại để cố gắng cải thiện sản lượng thu hoạch cây trồng.",
+        "keySignal": "will be brought _______ to try to improve",
+        "rule": "Cụm động từ 'bring together' (tập hợp, quy tụ lại) kết hợp với trạng từ 'together'.",
+        "whyCorrect": "Động từ 'brought' (dạng bị động của bring) kết hợp với trạng từ 'together' tạo thành cụm động từ 'bring together' (tập hợp/quy tụ lại), hoàn toàn phù hợp với ngữ cảnh tập hợp đội ngũ chuyên gia.",
+        "distractorBreakdown": {
+          "because": "Là liên từ chỉ nguyên nhân, không thể đi liền sau động từ bị động 'be brought' trước cụm 'to try'.",
+          "either": "Là đại từ/từ hạn định/liên từ (hoặc/một trong hai), không kết hợp thành cụm động từ hợp nghĩa với 'bring'.",
+          "between": "Là giới từ cần danh từ/đại từ chỉ hai đối tượng theo sau; không đứng một mình trước 'to try'."
+        }
+      },
+      "id": "ex_70"
     }
-  ]
+  ],
+  "adjAdvDualListGuide": "<b>Những từ vừa làm Tính từ (Adjective) & Trạng từ (Adverb) trong TOEIC</b><br/><table><thead><tr><th>Tính từ (Adjective)</th><th>Trạng từ (Adverb)</th><th>Dịch nghĩa</th></tr></thead><tbody><tr><td>alone</td><td>alone</td><td>cô đơn/một mình</td></tr><tr><td>back</td><td>back</td><td>phía sau</td></tr><tr><td>best (good)</td><td>best (well)</td><td>tốt nhất</td></tr><tr><td>better (good)</td><td>better (well)</td><td>tốt hơn</td></tr><tr><td>cheap</td><td>cheap</td><td>rẻ</td></tr><tr><td>clean</td><td>clean</td><td>sạch sẽ</td></tr><tr><td>clear</td><td>clear</td><td>rõ ràng</td></tr><tr><td>close</td><td>close</td><td>chặt chẽ</td></tr><tr><td>cold</td><td>cold</td><td>lạnh</td></tr><tr><td>daily</td><td>daily</td><td>hàng ngày</td></tr><tr><td>dead</td><td>dead</td><td>hoàn toàn</td></tr><tr><td>deep</td><td>deep</td><td>sâu</td></tr><tr><td>dirty</td><td>dirty</td><td>dơ/dơ bẩn</td></tr><tr><td>early</td><td>early</td><td>sớm</td></tr><tr><td>fair</td><td>fair</td><td>công bằng</td></tr><tr><td>far</td><td>far</td><td>xa</td></tr><tr><td>fast</td><td>fast</td><td>nhanh chóng</td></tr></tbody></table><br/><br/><b>Những từ cùng đóng vai trò làm Tính từ - Trạng từ trong TOEIC</b><br/><table><thead><tr><th>Tính từ (Adj)</th><th>Trạng từ (Adv)</th><th>Nghĩa tiếng Việt</th></tr></thead><tbody><tr><td>fine</td><td>fine</td><td>tốt/hay</td></tr><tr><td>firm</td><td>firm</td><td>vững/vững chắc</td></tr><tr><td>free</td><td>free</td><td>miễn phí</td></tr><tr><td>half</td><td>half</td><td>một nửa</td></tr><tr><td>hard</td><td>hard</td><td>khó khăn/vất vả</td></tr><tr><td>high</td><td>high</td><td>cao</td></tr><tr><td>hourly</td><td>hourly</td><td>hàng giờ</td></tr><tr><td>ill</td><td>ill</td><td>ốm/bệnh</td></tr><tr><td>inside</td><td>inside</td><td>bên trong</td></tr><tr><td>just</td><td>just</td><td>công bằng (adj) – vừa mới (adv)</td></tr><tr><td>last</td><td>last</td><td>cuối cùng</td></tr><tr><td>late</td><td>late</td><td>trễ</td></tr><tr><td>left</td><td>left</td><td>về bên trái</td></tr><tr><td>like</td><td>like</td><td>giống nhau/như nhau</td></tr><tr><td>likely</td><td>likely</td><td>có thể/có khả năng</td></tr><tr><td>little</td><td>little</td><td>ít/một chút</td></tr><tr><td>live</td><td>live</td><td>sống động</td></tr><tr><td>long</td><td>long</td><td>dài/lâu</td></tr><tr><td>loud</td><td>loud</td><td>to/ầm ĩ</td></tr><tr><td>low</td><td>low</td><td>thấp</td></tr><tr><td>monthly</td><td>monthly</td><td>hàng tháng</td></tr><tr><td>near</td><td>near</td><td>gần</td></tr><tr><td>nearby</td><td>nearby</td><td>gần đó/không xa</td></tr><tr><td>only</td><td>only</td><td>duy nhất</td></tr><tr><td>outside</td><td>outside</td><td>bên ngoài</td></tr><tr><td>overseas</td><td>overseas</td><td>nước ngoài</td></tr><tr><td>quarterly</td><td>quarterly</td><td>hàng quý</td></tr><tr><td>past</td><td>past</td><td>quá khứ (adj) – ngang qua (adv)</td></tr><tr><td>pretty</td><td>pretty</td><td>xinh đẹp (adj) – tương đối (adv)</td></tr><tr><td>right</td><td>right</td><td>đúng đắn</td></tr><tr><td>sharp</td><td>sharp</td><td>sắc nhọn (adj) – đúng giờ (adv)</td></tr><tr><td>short</td><td>short</td><td>thiếu sót (adj) – bất chợt (adv)</td></tr><tr><td>straight</td><td>straight</td><td>thẳng</td></tr><tr><td>sure</td><td>sure</td><td>chắc chắn</td></tr><tr><td>thin</td><td>thin</td><td>mảnh/mỏng</td></tr><tr><td>thick</td><td>thick</td><td>dày</td></tr><tr><td>tight</td><td>tight</td><td>chật/chặt</td></tr><tr><td>together</td><td>together</td><td>nề nếp (adj) – cùng nhau (adv)</td></tr><tr><td>weekly</td><td>weekly</td><td>hàng tuần</td></tr><tr><td>wide</td><td>wide</td><td>rộng</td></tr><tr><td>wrong</td><td>wrong</td><td>sai/sai trái</td></tr><tr><td>yearly</td><td>yearly</td><td>hàng năm</td></tr></tbody></table>"
 }

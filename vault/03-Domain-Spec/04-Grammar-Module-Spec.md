@@ -19,9 +19,10 @@ Tài liệu đặc tả toàn diện kiến trúc dữ liệu, thuật toán l�
 
 Module Ngữ Pháp giải quyết bài toán: **Chuyển hóa ngữ pháp từ "nhận biết thụ động" (Passive Recognition) sang "phản xạ sản sinh chuẩn xác" (Active Automaticity)** phục vụ các kỳ thi chuẩn hóa quốc tế (IELTS Band 8.0+, SAT, GRE, GMAT, THPTQG Chuyên).
 
-* **Dung lượng kho dữ liệu**: 36 Units phân theo 3 cấp độ (Level 1: 8 Units Foundation, Level 2: 17 Units Intermediate, Level 3: 11 Units Advanced C1/C2).
-* **Số lượng bài tập**: 540 bài tập chuẩn hóa (15 bài/Unit: 5 Choice, 5 Error ID, 5 Cloze).
-* **100% Offline-First**: Toàn bộ dữ liệu nằm trong Asset Bundle, lưu trữ tiến trình và tính toán thuật toán thực thi cục bộ trên thiết bị qua SQLite (Drift).
+* **Dung lượng kho dữ liệu**: **25 Units** (902 bài tập: **862** `choice` + **40** `listening`), tải động qua `AssetManifest` từ `assets/data/grammar/unit_*.json`, chuẩn hóa theo giáo trình **Khóa TOEIC Căn Bản [VĂN PHẠM & LISTENING] (Ms. Thanh)** (Units 01–16) + 9 chuyên đề nâng cao bổ sung (Units 17–25).
+* **Tra cứu nhanh (Cheatsheet)**: Tích hợp `GrammarCheatsheetModal` từ Catalog & Lý thuyết, cho phép tìm kiếm theo dòng trên 4 Bảng Vàng Ms. Thanh (`irregularVerbsGuide`, `gerundsInfinitivesGuide`, `nounVerbDualListGuide`, `adjAdvDualListGuide`) và toàn bộ 160 công thức/bẫy TOEIC.
+* **Số lượng bài tập**: Linh hoạt theo từng Unit (20–88 câu/unit, ưu tiên `choice` và `listening` theo đề thật; hỗ trợ thêm `error_id`, `cloze` khi cần).
+* **Hybrid Offline-First**: Toàn bộ JSON lý thuyết và bài tập nằm trong Asset Bundle (`assets/data/grammar/unit_*.json`), tiến trình lưu cục bộ SQLite (Drift, tự động dọn mềm các dòng tiến trình mồ côi qua `pruneStaleUnits`); phần media Listening Part 1–2 (`toeic/foundation/audio/`, `toeic/foundation/images/`) lưu trên Supabase Storage `flanki_media` và tự động cache xuống đĩa khi mở bài.
 
 ---
 
@@ -30,25 +31,26 @@ Module Ngữ Pháp giải quyết bài toán: **Chuyển hóa ngữ pháp từ "
 ### 2.1. Cấu Trúc Unit (`GrammarUnit`)
 ```json
 {
-  "unitId": "unit-01-present-simple-vs-continuous",
-  "title": "Unit 01: Present Simple vs. Present Continuous (...)",
+  "unitId": "unit-01-tenses",
+  "title": "Unit 01: Thì trong tiếng Anh (Tenses)",
   "category": "tenses",
   "level": 1,
-  "coreConcept": "Tư duy bản xứ về tính bền vững vs tạm thời...",
+  "kind": "lesson",
+  "coreConcept": "Tư duy bản xứ về các thì tiếng Anh...",
   "formulas": {
-    "presentSimple": "S + V(s/es) | S + do/does + not + V_bare...",
-    "presentContinuous": "S + am/is/are + V-ing..."
+    "presentSimpleForm": "S + V(s/es) | S + do/does + not + V_bare...",
+    "presentContinuousForm": "S + am/is/are + V-ing..."
   },
   "commonTraps": [
     {
-      "trap": "Bẫy 1: 'Always' kết hợp Hiện tại tiếp diễn để phàn nàn",
-      "exampleWrong": "My roommate always forgets to lock the front door...",
-      "exampleRight": "My roommate is always forgetting to lock the front door...",
-      "note": "Diễn tả sự khó chịu, bực tức trước hành động tiêu cực lặp lại..."
+      "trap": "Bẫy 1: Dùng will trong mệnh đề trạng ngữ chỉ thời gian",
+      "exampleWrong": "When he <u>will arrive</u> tomorrow, call me.",
+      "exampleRight": "When he <u>arrives</u> tomorrow, call me.",
+      "note": "Trong mệnh đề thời gian (when, while, before, after, until, as soon as), luôn chia Hiện tại đơn."
     }
   ],
-  "exercises": [ /* 15 Exercise Items */ ],
-  "extraGuides": { /* Hướng dẫn mở rộng: stativeVerbsGuide, modalPerfectGuide... */ }
+  "exercises": [ /* Số lượng câu hỏi linh hoạt theo từng Unit (20–88 câu) */ ],
+  "irregularVerbsGuide": "<table>...</table>"
 }
 ```
 
@@ -56,9 +58,11 @@ Module Ngữ Pháp giải quyết bài toán: **Chuyển hóa ngữ pháp từ "
 Mỗi bài tập gồm các thuộc tính bắt buộc:
 * `id` (`String`): Mã định danh (ví dụ `ex_01` ... `ex_15`).
 * `type` (`GrammarExerciseType`):
-  * `choice`: Trắc nghiệm 4 lựa chọn. `options` chứa 4 chuỗi, `correctAnswer` khớp chính xác 1 trong 4.
-  * `error_id`: Tìm lỗi sai dạng gạch chân. Đoạn văn chứa 4 vị trí gắn thẻ `[A]`, `[B]`, `[C]`, `[D]`. `options` luôn là `['A', 'B', 'C', 'D']`.
-  * `cloze`: Điền từ vào chỗ trống `________ (base_word)`. `options` là rỗng `[]`, `correctAnswer` là đáp án chuẩn xác.
+  * `choice`: Trắc nghiệm 3–4 lựa chọn (`options`, `correctAnswer`).
+  * `listening`: Bài nghe Part 1–2 TOEIC (`audioUrl`, tùy chọn `imageUrl` cho tranh Part 1, `transcript` ẩn trước khi nộp, 3–4 `options`).
+  * `error_id`: Tìm lỗi sai dạng gạch chân `[A]`, `[B]`, `[C]`, `[D]`.
+  * `cloze`: Điền từ vào chỗ trống.
+* `contrastMatrix` (`GrammarContrastData?`, tùy chọn): Dữ liệu đối chiếu 2 cột (`left`/`right`) nằm trực tiếp trong JSON của `GrammarUnit`.
 * `difficulty` (`int`): 1 (Nhận biết), 2 (Thông hiểu), 3 (Vận dụng nâng cao).
 * `prompt` (`String`): Đề bài ngữ cảnh hoàn chỉnh.
 * `explanation` (`GrammarExplanation`):
