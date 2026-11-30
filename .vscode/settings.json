@@ -1,5 +1,5 @@
 {
-  "dart.flutterSdkPath": ".fvm/versions/3.50.1",
+  "dart.flutterSdkPath": "C:/Users/thanh/fvm/versions/3.50.1",
   "search.exclude": {
     "**/.fvm": true,
     "**/build": true,
