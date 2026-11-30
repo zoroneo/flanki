@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:flutter/material.dart' as m;
+import 'package:material_ui/material_ui.dart' as m;
 import 'package:flutter_widget_from_html_core/flutter_widget_from_html_core.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
@@ -174,7 +174,9 @@ class ExamRichText extends StatelessWidget {
         if (!tableHeaderDone) {
           out.write('<thead><tr>');
           for (final c in cells) {
-            out.write('<th style="padding:4px 6px;text-align:left">${_inline(c)}</th>');
+            out.write(
+              '<th style="padding:4px 6px;text-align:left">${_inline(c)}</th>',
+            );
           }
           out.write('</tr></thead><tbody>');
           tableHeaderDone = true;
@@ -196,7 +198,9 @@ class ExamRichText extends StatelessWidget {
       } else if (trimmed.startsWith('## ')) {
         out.write('<p><strong>${_inline(trimmed.substring(3))}</strong></p>');
       } else if (trimmed.startsWith('- ') || trimmed.startsWith('* ')) {
-        out.write('<p style="margin:2px 0">• ${_inline(trimmed.substring(2))}</p>');
+        out.write(
+          '<p style="margin:2px 0">• ${_inline(trimmed.substring(2))}</p>',
+        );
       } else {
         out.write('<p style="margin:3px 0">${_inline(trimmed)}</p>');
       }

@@ -71,12 +71,7 @@ class GrammarUnitCard extends StatelessWidget {
           Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              _buildHeaderRow(
-                context,
-                theme,
-                l10n,
-                '$unitPrefix · $levelText',
-              ),
+              _buildHeaderRow(context, theme, l10n, '$unitPrefix · $levelText'),
               AppGaps.v8,
               Text(
                 parsedTitle.headline,

@@ -39,7 +39,10 @@ class NoteTagEditor extends StatelessWidget {
               spacing: AppSpacing.sm,
               runSpacing: AppSpacing.xs,
               children: tags
-                  .map((tag) => _TagChip(label: tag, onRemove: () => onRemoveTag(tag)))
+                  .map(
+                    (tag) =>
+                        _TagChip(label: tag, onRemove: () => onRemoveTag(tag)),
+                  )
                   .toList(),
             ),
             AppGaps.v10,
@@ -97,7 +100,9 @@ class _TagChip extends StatelessWidget {
     final colors = context.colors;
 
     return Container(
-      constraints: const BoxConstraints(minHeight: AppDimensions.filterChipHeight),
+      constraints: const BoxConstraints(
+        minHeight: AppDimensions.filterChipHeight,
+      ),
       padding: const EdgeInsets.only(
         left: AppSpacing.smPlus,
         right: AppSpacing.xs,

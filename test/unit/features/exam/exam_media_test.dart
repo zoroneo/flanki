@@ -14,101 +14,116 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   group('Exam Media & image_url Integration Tests', () {
-    test('ExamMediaHelper avoids filename collisions and extracts all keys', () {
-      expect(
-        ExamMediaHelper.localCacheFilename('toeic/ets2023/audio/test_01.mp3'),
-        isNot(
-          equals(
-            ExamMediaHelper.localCacheFilename('toeic/ets2024/audio/test_01.mp3'),
+    test(
+      'ExamMediaHelper avoids filename collisions and extracts all keys',
+      () {
+        expect(
+          ExamMediaHelper.localCacheFilename('toeic/ets2023/audio/test_01.mp3'),
+          isNot(
+            equals(
+              ExamMediaHelper.localCacheFilename(
+                'toeic/ets2024/audio/test_01.mp3',
+              ),
+            ),
           ),
-        ),
-      );
+        );
 
-      final keys = ExamMediaHelper.extractMediaKeys([
-        const ExamQuestionModel(
-          id: 'q1',
-          examId: 'e1',
-          sectionId: 's1',
-          questionNumber: 1,
-          questionText: 'Look at the picture.',
-          audioUrl: 'toeic/ets2024/audio/test_01.mp3',
-          imageUrl: 'toeic/ets2024/images/q1.webp',
-          options: [ExamQuestionOption(id: 'A', text: '(Audio)')],
-          correctAnswer: 'A',
-        ),
-        const ExamQuestionModel(
-          id: 'q151',
-          examId: 'e1',
-          sectionId: 's2',
-          questionNumber: 151,
-          questionText: 'What is shown?',
-          contextPassage: 'Notice:\n![Image](toeic/ets2024/images/chart.webp)',
-          options: [ExamQuestionOption(id: 'A', text: 'Opt A')],
-          correctAnswer: 'A',
-        ),
-      ]);
-
-      expect(
-        keys,
-        containsAll([
-          'toeic/ets2024/audio/test_01.mp3',
-          'toeic/ets2024/images/q1.webp',
-          'toeic/ets2024/images/chart.webp',
-        ]),
-      );
-    });
-
-    test('Drift ExamQuestions persists and retrieves imageUrl roundtrip', () async {
-      final db = AppDatabase(NativeDatabase.memory());
-      final dbService = DatabaseService.forTest(db);
-      await dbService.init();
-
-      final now = DateTime.now().toUtc();
-      await dbService.saveExamPaperWithQuestions(
-        ExamPaperModel(
-          id: 'toeic_test_01',
-          title: 'ETS 2024 Test 01',
-          category: ExamCategory.toeic,
-          level: '750+',
-          createdAt: now,
-          updatedAt: now,
-        ),
-        const [
-          ExamSectionModel(id: 'toeic_test_01_lc', examId: 'toeic_test_01', title: 'LC'),
-        ],
-        const [
-          ExamQuestionModel(
+        final keys = ExamMediaHelper.extractMediaKeys([
+          const ExamQuestionModel(
             id: 'q1',
-            examId: 'toeic_test_01',
-            sectionId: 'toeic_test_01_lc',
+            examId: 'e1',
+            sectionId: 's1',
             questionNumber: 1,
             questionText: 'Look at the picture.',
             audioUrl: 'toeic/ets2024/audio/test_01.mp3',
-            imageUrl: 'toeic/ets2024/images/p1.webp',
+            imageUrl: 'toeic/ets2024/images/q1.webp',
             options: [ExamQuestionOption(id: 'A', text: '(Audio)')],
             correctAnswer: 'A',
           ),
-        ],
-      );
+          const ExamQuestionModel(
+            id: 'q151',
+            examId: 'e1',
+            sectionId: 's2',
+            questionNumber: 151,
+            questionText: 'What is shown?',
+            contextPassage:
+                'Notice:\n![Image](toeic/ets2024/images/chart.webp)',
+            options: [ExamQuestionOption(id: 'A', text: 'Opt A')],
+            correctAnswer: 'A',
+          ),
+        ]);
 
-      final qs = await dbService.getExamQuestions('toeic_test_01');
-      expect(qs.length, equals(1));
-      expect(qs.first.imageUrl, equals('toeic/ets2024/images/p1.webp'));
-      expect(qs.first.audioUrl, equals('toeic/ets2024/audio/test_01.mp3'));
+        expect(
+          keys,
+          containsAll([
+            'toeic/ets2024/audio/test_01.mp3',
+            'toeic/ets2024/images/q1.webp',
+            'toeic/ets2024/images/chart.webp',
+          ]),
+        );
+      },
+    );
 
-      final byIds = await dbService.getExamQuestionsByIds(['q1']);
-      expect(byIds['q1']?.imageUrl, equals('toeic/ets2024/images/p1.webp'));
+    test(
+      'Drift ExamQuestions persists and retrieves imageUrl roundtrip',
+      () async {
+        final db = AppDatabase(NativeDatabase.memory());
+        final dbService = DatabaseService.forTest(db);
+        await dbService.init();
 
-      await dbService.close();
-    });
+        final now = DateTime.now().toUtc();
+        await dbService.saveExamPaperWithQuestions(
+          ExamPaperModel(
+            id: 'toeic_test_01',
+            title: 'ETS 2024 Test 01',
+            category: ExamCategory.toeic,
+            level: '750+',
+            createdAt: now,
+            updatedAt: now,
+          ),
+          const [
+            ExamSectionModel(
+              id: 'toeic_test_01_lc',
+              examId: 'toeic_test_01',
+              title: 'LC',
+            ),
+          ],
+          const [
+            ExamQuestionModel(
+              id: 'q1',
+              examId: 'toeic_test_01',
+              sectionId: 'toeic_test_01_lc',
+              questionNumber: 1,
+              questionText: 'Look at the picture.',
+              audioUrl: 'toeic/ets2024/audio/test_01.mp3',
+              imageUrl: 'toeic/ets2024/images/p1.webp',
+              options: [ExamQuestionOption(id: 'A', text: '(Audio)')],
+              correctAnswer: 'A',
+            ),
+          ],
+        );
 
-    testWidgets('ExamPassageCard renders Markdown tables and bold text', (tester) async {
+        final qs = await dbService.getExamQuestions('toeic_test_01');
+        expect(qs.length, equals(1));
+        expect(qs.first.imageUrl, equals('toeic/ets2024/images/p1.webp'));
+        expect(qs.first.audioUrl, equals('toeic/ets2024/audio/test_01.mp3'));
+
+        final byIds = await dbService.getExamQuestionsByIds(['q1']);
+        expect(byIds['q1']?.imageUrl, equals('toeic/ets2024/images/p1.webp'));
+
+        await dbService.close();
+      },
+    );
+
+    testWidgets('ExamPassageCard renders Markdown tables and bold text', (
+      tester,
+    ) async {
       const passage = '**MEMO**\n| Item | Qty |\n|---|---|\n| Pens | 3 |';
       await tester.pumpWidget(
-        ShadcnApp(
+        const ShadcnApp(
           localizationsDelegates: AppLocalizations.localizationsDelegates,
           supportedLocales: AppLocalizations.supportedLocales,
-          home: const Scaffold(
+          home: Scaffold(
             child: SingleChildScrollView(
               child: ExamPassageCard(passage: passage),
             ),

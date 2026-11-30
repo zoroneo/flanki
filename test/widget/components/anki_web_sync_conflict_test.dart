@@ -10,7 +10,7 @@ import 'package:flanki/l10n/generated/app_localizations.dart';
 import 'package:flanki/features/sync/ui/anki_web_auth_sheet.dart';
 import 'package:flanki/features/sync/ui/widgets/sync_conflict_dialog.dart';
 import 'package:flanki/features/sync/ui/sync_flow_coordinator.dart';
-import 'package:flutter/material.dart' as m;
+import 'package:material_ui/material_ui.dart' as m;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
@@ -257,7 +257,10 @@ void main() {
 
         await tester.pumpWidget(
           ShadcnApp(
-            localizationsDelegates: AppLocalizations.localizationsDelegates,
+            localizationsDelegates: [
+              ...AppLocalizations.localizationsDelegates,
+              m.GlobalMaterialLocalizations.delegate,
+            ],
             supportedLocales: AppLocalizations.supportedLocales,
             home: Builder(
               builder: (context) {
@@ -312,7 +315,10 @@ void main() {
 
       await tester.pumpWidget(
         ShadcnApp(
-          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          localizationsDelegates: [
+            ...AppLocalizations.localizationsDelegates,
+            m.GlobalMaterialLocalizations.delegate,
+          ],
           supportedLocales: AppLocalizations.supportedLocales,
           home: Builder(
             builder: (context) {
@@ -366,7 +372,10 @@ void main() {
 
       await tester.pumpWidget(
         ShadcnApp(
-          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          localizationsDelegates: [
+            ...AppLocalizations.localizationsDelegates,
+            m.GlobalMaterialLocalizations.delegate,
+          ],
           supportedLocales: AppLocalizations.supportedLocales,
           home: Builder(
             builder: (context) {
@@ -411,7 +420,10 @@ void main() {
         await tester.pumpWidget(
           ProviderScope(
             child: ShadcnApp(
-              localizationsDelegates: AppLocalizations.localizationsDelegates,
+              localizationsDelegates: [
+                ...AppLocalizations.localizationsDelegates,
+                m.GlobalMaterialLocalizations.delegate,
+              ],
               supportedLocales: AppLocalizations.supportedLocales,
               home: Consumer(
                 builder: (context, ref, _) {

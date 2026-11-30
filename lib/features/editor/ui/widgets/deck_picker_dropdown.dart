@@ -1,4 +1,4 @@
-﻿import 'package:shadcn_flutter/shadcn_flutter.dart';
+import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/models/deck.dart';
 import '../../../../core/theme/app_tokens.dart';
@@ -118,8 +118,8 @@ class DeckPickerDropdown extends StatelessWidget {
               for (final deck in decks) ...[
                 _DeckOptionTile(
                   deck: deck,
-                  countLabel: l10n.browserCardCountPill(deck.totalCount)
-                      as String,
+                  countLabel:
+                      l10n.browserCardCountPill(deck.totalCount) as String,
                   isSelected: deck.id == activeId,
                   surfaceSubtle: colors.surfaceSubtle,
                   onTap: () {

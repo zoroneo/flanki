@@ -104,7 +104,8 @@ class GrammarCatalogScreen extends HookConsumerWidget {
         );
         final baseExtent = isMobile ? 216.0 : 228.0;
         final mainAxisExtent =
-            baseExtent * math.max(1.0, textScale > 1.1 ? textScale * 0.92 : 1.0);
+            baseExtent *
+            math.max(1.0, textScale > 1.1 ? textScale * 0.92 : 1.0);
         final horizontalPadding = getValueForScreenType<double>(
           context: context,
           mobile: AppSpacing.pageMobile,
@@ -359,11 +360,7 @@ class GrammarCatalogScreen extends HookConsumerWidget {
         delegate: SliverChildBuilderDelegate((context, index) {
           final unit = filteredUnits[index];
           final summary = repo.getUnitSummary(unit.unitId);
-          return GrammarUnitCard(
-            unit: unit,
-            summary: summary,
-            isMobile: false,
-          );
+          return GrammarUnitCard(unit: unit, summary: summary, isMobile: false);
         }, childCount: filteredUnits.length),
       ),
     );

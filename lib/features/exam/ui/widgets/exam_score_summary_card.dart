@@ -57,15 +57,18 @@ class ExamScoreSummaryCard extends StatelessWidget {
                   vertical: AppSpacing.xxs,
                 ),
                 decoration: BoxDecoration(
-                  color: (isPassed ? context.colors.success : context.colors.error)
-                      .withValues(alpha: 0.14),
+                  color:
+                      (isPassed ? context.colors.success : context.colors.error)
+                          .withValues(alpha: 0.14),
                   borderRadius: AppRadius.borderFull,
                 ),
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     Icon(
-                      isPassed ? RadixIcons.checkCircled : RadixIcons.crossCircled,
+                      isPassed
+                          ? RadixIcons.checkCircled
+                          : RadixIcons.crossCircled,
                       size: AppIconSize.xs,
                       color: isPassed
                           ? context.colors.success
@@ -142,7 +145,9 @@ class ExamScoreSummaryCard extends StatelessWidget {
             Container(
               padding: const EdgeInsets.only(top: AppSpacing.smPlus),
               decoration: BoxDecoration(
-                border: Border(top: BorderSide(color: theme.colorScheme.border)),
+                border: Border(
+                  top: BorderSide(color: theme.colorScheme.border),
+                ),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -223,8 +228,9 @@ class ExamScoreSummaryCard extends StatelessWidget {
     if (sections.isEmpty || questions.isEmpty) return const [];
     final stats = <_SectionAccuracy>[];
     for (final sec in sections) {
-      final secQuestions =
-          questions.where((q) => q.sectionId == sec.id).toList();
+      final secQuestions = questions
+          .where((q) => q.sectionId == sec.id)
+          .toList();
       if (secQuestions.isEmpty) continue;
       var correct = 0;
       for (final q in secQuestions) {

@@ -126,14 +126,12 @@ class StudyRemindersCard extends ConsumerWidget {
                       builder: (context, setState) {
                         final globalHotkey =
                             DesktopWindowService.instance.globalHotkeyEnabled;
-                        return _buildGlobalHotkeyToggle(
-                          context,
-                          globalHotkey,
-                          (val) async {
-                            await studySettingsNotifier.toggleGlobalHotkey(val);
-                            setState(() {});
-                          },
-                        );
+                        return _buildGlobalHotkeyToggle(context, globalHotkey, (
+                          val,
+                        ) async {
+                          await studySettingsNotifier.toggleGlobalHotkey(val);
+                          setState(() {});
+                        });
                       },
                     ),
                   ],

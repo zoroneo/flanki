@@ -46,7 +46,10 @@ class GrammarCatalogStats extends StatelessWidget {
             children: [
               Expanded(
                 child: Text(
-                  l10n.grammarMasteredProgressLabel(totalCompleted, denominator),
+                  l10n.grammarMasteredProgressLabel(
+                    totalCompleted,
+                    denominator,
+                  ),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: context.textStyles.nav.copyWith(
@@ -120,7 +123,9 @@ class GrammarCatalogStats extends StatelessWidget {
   }) {
     final canReviewGhosts = totalGhosts > 0;
     final bgColor = hasIssues ? colors.ratingAgainSoft : colors.surfaceSubtle;
-    final accentColor = hasIssues ? colors.ratingAgainInk : colors.ratingEasyInk;
+    final accentColor = hasIssues
+        ? colors.ratingAgainInk
+        : colors.ratingEasyInk;
     final labelText = hasIssues
         ? l10n.grammarGhostsAndDueSummary(totalGhosts, totalDues)
         : l10n.grammarNoMistakesSummary;

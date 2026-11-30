@@ -237,7 +237,11 @@ class NoteEditorDesktopLayout extends StatelessWidget {
   ) {
     return Row(
       children: [
-        Icon(icon, size: AppIconSize.smPlus, color: theme.colorScheme.mutedForeground),
+        Icon(
+          icon,
+          size: AppIconSize.smPlus,
+          color: theme.colorScheme.mutedForeground,
+        ),
         AppGaps.h8,
         Text(title, style: context.textStyles.navBold),
       ],

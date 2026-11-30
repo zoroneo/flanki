@@ -31,8 +31,7 @@ class ExamQuestionResultCard extends HookWidget {
         userAns.trim().toUpperCase() ==
             question.correctAnswer.trim().toUpperCase();
 
-    final hasAudio =
-        question.audioUrl != null && question.audioUrl!.isNotEmpty;
+    final hasAudio = question.audioUrl != null && question.audioUrl!.isNotEmpty;
     final userOptionText = _findOptionText(userAns);
     final correctOptionText = _findOptionText(question.correctAnswer);
 

@@ -48,11 +48,7 @@ class SettingsScreen extends StatelessWidget {
         // 4. Giao diện & Hệ thống
         final preferencesAndAboutSection = SettingsSection(
           title: l10n.appPreferences,
-          children: const [
-            AppPreferencesCard(),
-            AppGaps.v16,
-            AboutInfoCard(),
-          ],
+          children: const [AppPreferencesCard(), AppGaps.v16, AboutInfoCard()],
         );
 
         return Scaffold(

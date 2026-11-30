@@ -92,7 +92,9 @@ class StatsScreen extends HookConsumerWidget {
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style:
-                      (isMobile ? context.textStyles.largeBold : context.textStyles.h4)
+                      (isMobile
+                              ? context.textStyles.largeBold
+                              : context.textStyles.h4)
                           .copyWith(fontWeight: FontWeight.w700),
                 ),
                 trailing: [

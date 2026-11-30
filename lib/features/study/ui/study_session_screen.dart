@@ -295,9 +295,9 @@ class StudySessionScreen extends HookConsumerWidget {
                             Text(
                               l10n.studyQueueSummary(queueDueCount),
                               style: context.textStyles.xSmall.copyWith(
-                                color: Theme.of(
-                                  context,
-                                ).colorScheme.mutedForeground,
+                                color: Theme.of(context)
+                                    .colorScheme
+                                    .mutedForeground,
                                 fontFeatures: const [
                                   FontFeature.tabularFigures(),
                                 ],
@@ -306,9 +306,9 @@ class StudySessionScreen extends HookConsumerWidget {
                             Text(
                               l10n.studyQueueNewSummary(queueNewCount),
                               style: context.textStyles.xSmall.copyWith(
-                                color: Theme.of(
-                                  context,
-                                ).colorScheme.mutedForeground,
+                                color: Theme.of(context)
+                                    .colorScheme
+                                    .mutedForeground,
                                 fontFeatures: const [
                                   FontFeature.tabularFigures(),
                                 ],

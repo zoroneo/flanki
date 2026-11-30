@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' as m;
+import 'package:material_ui/material_ui.dart' as m;
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
@@ -134,9 +134,7 @@ class ExamQuestionPalette extends StatelessWidget {
 
     final indexBySection = <String, List<int>>{};
     for (var i = 0; i < state.questions.length; i++) {
-      indexBySection
-          .putIfAbsent(state.questions[i].sectionId, () => [])
-          .add(i);
+      indexBySection.putIfAbsent(state.questions[i].sectionId, () => []).add(i);
     }
 
     final groups = <_SectionGroup>[];

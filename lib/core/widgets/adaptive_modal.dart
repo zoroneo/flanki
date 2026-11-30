@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' as m;
+import 'package:material_ui/material_ui.dart' as m;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../extensions/responsive_extensions.dart';
@@ -150,10 +150,7 @@ class AdaptiveModalFrame extends StatelessWidget {
                   ),
                 ?header,
                 Flexible(
-                  child: SingleChildScrollView(
-                    padding: padding,
-                    child: child,
-                  ),
+                  child: SingleChildScrollView(padding: padding, child: child),
                 ),
               ],
             ),

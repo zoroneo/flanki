@@ -22,20 +22,21 @@ class ExamDao {
     bool pruneMissing = false,
   }) async {
     await _db.transaction(() async {
-      final existingDownloadedIds = (await (_db.select(_db.examPapers)
-            ..where((t) => t.isDownloaded.equals(true)))
-          .get())
-          .map((e) => e.id)
-          .toSet();
+      final existingDownloadedIds =
+          (await (_db.select(
+                _db.examPapers,
+              )..where((t) => t.isDownloaded.equals(true))).get())
+              .map((e) => e.id)
+              .toSet();
 
       if (pruneMissing) {
         final keepIds = exams.map((e) => e.id).toList();
         if (keepIds.isEmpty) {
           await _db.delete(_db.examPapers).go();
         } else {
-          await (_db.delete(_db.examPapers)
-                ..where((t) => t.id.isNotIn(keepIds)))
-              .go();
+          await (_db.delete(
+            _db.examPapers,
+          )..where((t) => t.id.isNotIn(keepIds))).go();
         }
       }
 

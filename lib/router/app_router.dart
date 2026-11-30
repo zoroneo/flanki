@@ -1,7 +1,7 @@
 import '../core/logging/error_logger.dart';
 import '../core/logging/error_severity.dart';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 

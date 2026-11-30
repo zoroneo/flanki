@@ -1,7 +1,7 @@
-﻿import 'package:flutter/foundation.dart';
+import 'package:flutter/foundation.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
+
 // ignore: implementation_imports
-import 'package:shadcn_flutter/src/components/locale/shadcn_localizations_en.dart';
 
 /// Vietnamese localization delegate for shadcn_flutter.
 /// Extends [ShadcnLocalizationsEn] so any untranslated key cleanly falls back to English.

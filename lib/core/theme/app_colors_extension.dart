@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Extension chứa toàn bộ Semantic Color Tokens của Flanki,
 /// hỗ trợ cấu hình động riêng biệt cho Light Theme & Dark Theme

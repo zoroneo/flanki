@@ -1,9 +1,13 @@
 import 'dart:io';
 
-import 'package:flutter/material.dart' as m;
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
+import 'package:material_ui/material_ui.dart' as m;
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import 'package:flanki/core/database/database_service.dart';
@@ -64,141 +68,147 @@ void main() {
     }
   });
 
-  testWidgets('StudySessionScreen renders redesigned front, back, and rating bar', (
-    tester,
-  ) async {
-    tester.view.physicalSize = const Size(390, 844);
-    tester.view.devicePixelRatio = 1.0;
-    addTearDown(tester.view.resetPhysicalSize);
+  testWidgets(
+    'StudySessionScreen renders redesigned front, back, and rating bar',
+    (tester) async {
+      tester.view.physicalSize = const Size(390, 844);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.resetPhysicalSize);
 
-    await tester.pumpWidget(
-      ProviderScope(
-        child: ShadcnApp(
-          locale: const Locale('vi'),
-          localizationsDelegates: const [
-            AppLocalizations.delegate,
-            ShadcnLocalizationsViDelegate(),
-            GlobalMaterialLocalizations.delegate,
-            GlobalWidgetsLocalizations.delegate,
-            GlobalCupertinoLocalizations.delegate,
-          ],
-          supportedLocales: AppLocalizations.supportedLocales,
-          theme: const ThemeData(colorScheme: ColorSchemes.lightZinc, radius: 0.5),
-          builder: (context, inner) => MediaQuery(
-            data: const MediaQueryData(size: Size(390, 844)),
-            child: m.Theme(
-              data: m.ThemeData(extensions: const [AppColorsExtension.light]),
-              child: inner ?? const SizedBox.shrink(),
+      await tester.pumpWidget(
+        ProviderScope(
+          child: ShadcnApp(
+            locale: const Locale('vi'),
+            localizationsDelegates: const [
+              AppLocalizations.delegate,
+              ShadcnLocalizationsViDelegate(),
+              GlobalMaterialLocalizations.delegate,
+              GlobalWidgetsLocalizations.delegate,
+              GlobalCupertinoLocalizations.delegate,
+            ],
+            supportedLocales: AppLocalizations.supportedLocales,
+            theme: const ThemeData(
+              colorScheme: ColorSchemes.lightZinc,
+              radius: 0.5,
             ),
-          ),
-          home: const StudySessionScreen(deckId: 'deck_ielts'),
-        ),
-      ),
-    );
-    await tester.pumpAndSettle();
-
-    expect(find.text('1 / 2 thẻ'), findsOneWidget);
-    expect(find.text('Cờ xanh'), findsOneWidget);
-    expect(find.text('Mặt trước'), findsOneWidget);
-    expect(find.text('Từ vựng IELTS 7.5+'), findsOneWidget);
-    expect(find.text('Pervasive', findRichText: true), findsOneWidget);
-    expect(find.text('Gợi nhớ: per + vadere'), findsOneWidget);
-    expect(find.text('Hàng đợi: 1 cần ôn'), findsOneWidget);
-    expect(find.text('1 thẻ mới'), findsOneWidget);
-    expect(find.text('Hiển thị đáp án'), findsOneWidget);
-
-    await tester.tap(find.text('Hiển thị đáp án'));
-    await tester.pumpAndSettle();
-
-    expect(find.text('Đáp án'), findsOneWidget);
-    expect(
-      find.text('Lan tỏa khắp nơi, tràn ngập.', findRichText: true),
-      findsOneWidget,
-    );
-    expect(find.text('4.5d'), findsOneWidget);
-    expect(find.text('3.2/10'), findsOneWidget);
-    expect(find.text('Lần học trước: 2 ngày'), findsOneWidget);
-    expect(find.text('Học lại'), findsOneWidget);
-    expect(find.text('Khó'), findsOneWidget);
-    expect(find.text('Tốt'), findsOneWidget);
-    expect(find.text('Dễ'), findsOneWidget);
-    expect(
-      find.text('Vuốt thẻ sang trái hoặc phải để đánh giá nhanh'),
-      findsOneWidget,
-    );
-    expect(tester.takeException(), isNull);
-  });
-
-  testWidgets('StudySessionScreen handles fill-in apkg cards cleanly without raw HTML hint or duplicate front', (
-    tester,
-  ) async {
-    tester.view.physicalSize = const Size(390, 844);
-    tester.view.devicePixelRatio = 1.0;
-    addTearDown(tester.view.resetPhysicalSize);
-
-    await DatabaseService.instance.saveDeck(
-      const DeckModel(
-        id: 'deck_4000',
-        title: '4000 Essential English Words - Book 1::Unit 01',
-        description: '',
-        dueCount: 0,
-        newCount: 1,
-        totalCount: 1,
-      ),
-    );
-    await DatabaseService.instance.saveCard(
-      const CardModel(
-        id: 'c_fill',
-        deckId: 'deck_4000',
-        front:
-            '<div>Book 1 - Card No.: 2</div><div>a_ _ _ _ _</div><div>To [...] is to say yes.</div>[[TYPE_INPUT:agree]]',
-        back:
-            '<div>Book 1 - Card No.: 2</div>[[TYPE_RESULT:agree]]<div>[ə\'griː]</div><div>To agree is to say yes.</div>',
-        hint: '<div>a_ _ _ _ _</div>',
-        reps: 0,
-      ),
-    );
-
-    await tester.pumpWidget(
-      ProviderScope(
-        child: ShadcnApp(
-          locale: const Locale('vi'),
-          localizationsDelegates: const [
-            AppLocalizations.delegate,
-            ShadcnLocalizationsViDelegate(),
-            GlobalMaterialLocalizations.delegate,
-            GlobalWidgetsLocalizations.delegate,
-            GlobalCupertinoLocalizations.delegate,
-          ],
-          supportedLocales: AppLocalizations.supportedLocales,
-          theme: const ThemeData(colorScheme: ColorSchemes.lightZinc, radius: 0.5),
-          builder: (context, inner) => MediaQuery(
-            data: const MediaQueryData(size: Size(390, 844)),
-            child: m.Theme(
-              data: m.ThemeData(extensions: const [AppColorsExtension.light]),
-              child: inner ?? const SizedBox.shrink(),
+            builder: (context, inner) => MediaQuery(
+              data: const MediaQueryData(size: Size(390, 844)),
+              child: m.Theme(
+                data: m.ThemeData(extensions: const [AppColorsExtension.light]),
+                child: inner ?? const SizedBox.shrink(),
+              ),
             ),
+            home: const StudySessionScreen(deckId: 'deck_ielts'),
           ),
-          home: const StudySessionScreen(deckId: 'deck_4000'),
         ),
-      ),
-    );
-    await tester.pumpAndSettle();
+      );
+      await tester.pumpAndSettle();
 
-    // Raw HTML tags must never leak in hint strip, and duplicated front hint is suppressed
-    expect(find.textContaining('<div>'), findsNothing);
-    expect(find.textContaining('Gợi nhớ:'), findsNothing);
+      expect(find.text('1 / 2 thẻ'), findsOneWidget);
+      expect(find.text('Cờ xanh'), findsOneWidget);
+      expect(find.text('Mặt trước'), findsOneWidget);
+      expect(find.text('Từ vựng IELTS 7.5+'), findsOneWidget);
+      expect(find.text('Pervasive', findRichText: true), findsOneWidget);
+      expect(find.text('Gợi nhớ: per + vadere'), findsOneWidget);
+      expect(find.text('Hàng đợi: 1 cần ôn'), findsOneWidget);
+      expect(find.text('1 thẻ mới'), findsOneWidget);
+      expect(find.text('Hiển thị đáp án'), findsOneWidget);
 
-    await tester.tap(find.text('Hiển thị đáp án'));
-    await tester.pumpAndSettle();
+      await tester.tap(find.text('Hiển thị đáp án'));
+      await tester.pumpAndSettle();
 
-    // Back view must not duplicate Book 1 header or TYPE_INPUT box
-    expect(find.text('Đáp án'), findsOneWidget);
-    expect(
-      find.text('Book 1 - Card No.: 2', findRichText: true),
-      findsOneWidget,
-    );
-    expect(find.text('agree', findRichText: true), findsAtLeast(1));
-    expect(tester.takeException(), isNull);
-  });
+      expect(find.text('Đáp án'), findsOneWidget);
+      expect(
+        find.text('Lan tỏa khắp nơi, tràn ngập.', findRichText: true),
+        findsOneWidget,
+      );
+      expect(find.text('4.5d'), findsOneWidget);
+      expect(find.text('3.2/10'), findsOneWidget);
+      expect(find.text('Lần học trước: 2 ngày'), findsOneWidget);
+      expect(find.text('Học lại'), findsOneWidget);
+      expect(find.text('Khó'), findsOneWidget);
+      expect(find.text('Tốt'), findsOneWidget);
+      expect(find.text('Dễ'), findsOneWidget);
+      expect(
+        find.text('Vuốt thẻ sang trái hoặc phải để đánh giá nhanh'),
+        findsOneWidget,
+      );
+      expect(tester.takeException(), isNull);
+    },
+  );
+
+  testWidgets(
+    'StudySessionScreen handles fill-in apkg cards cleanly without raw HTML hint or duplicate front',
+    (tester) async {
+      tester.view.physicalSize = const Size(390, 844);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.resetPhysicalSize);
+
+      await DatabaseService.instance.saveDeck(
+        const DeckModel(
+          id: 'deck_4000',
+          title: '4000 Essential English Words - Book 1::Unit 01',
+          description: '',
+          dueCount: 0,
+          newCount: 1,
+          totalCount: 1,
+        ),
+      );
+      await DatabaseService.instance.saveCard(
+        const CardModel(
+          id: 'c_fill',
+          deckId: 'deck_4000',
+          front: '<div>Book 1 - Card No.: 2</div><div>a_ _ _ _ _</div><div>To [...] is to say yes.</div>[[TYPE_INPUT:agree]]',
+          back: '<div>Book 1 - Card No.: 2</div>[[TYPE_RESULT:agree]]<div>[ə\'griː]</div><div>To agree is to say yes.</div>',
+          hint: '<div>a_ _ _ _ _</div>',
+          reps: 0,
+        ),
+      );
+
+      await tester.pumpWidget(
+        ProviderScope(
+          child: ShadcnApp(
+            locale: const Locale('vi'),
+            localizationsDelegates: const [
+              AppLocalizations.delegate,
+              ShadcnLocalizationsViDelegate(),
+              GlobalMaterialLocalizations.delegate,
+              GlobalWidgetsLocalizations.delegate,
+              GlobalCupertinoLocalizations.delegate,
+            ],
+            supportedLocales: AppLocalizations.supportedLocales,
+            theme: const ThemeData(
+              colorScheme: ColorSchemes.lightZinc,
+              radius: 0.5,
+            ),
+            builder: (context, inner) => MediaQuery(
+              data: const MediaQueryData(size: Size(390, 844)),
+              child: m.Theme(
+                data: m.ThemeData(extensions: const [AppColorsExtension.light]),
+                child: inner ?? const SizedBox.shrink(),
+              ),
+            ),
+            home: const StudySessionScreen(deckId: 'deck_4000'),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      // Raw HTML tags must never leak in hint strip, and duplicated front hint is suppressed
+      expect(find.textContaining('<div>'), findsNothing);
+      expect(find.textContaining('Gợi nhớ:'), findsNothing);
+
+      await tester.tap(find.text('Hiển thị đáp án'));
+      await tester.pumpAndSettle();
+
+      // Back view must not duplicate Book 1 header or TYPE_INPUT box
+      expect(find.text('Đáp án'), findsOneWidget);
+      expect(
+        find.text('Book 1 - Card No.: 2', findRichText: true),
+        findsOneWidget,
+      );
+      expect(find.text('agree', findRichText: true), findsAtLeast(1));
+      expect(tester.takeException(), isNull);
+    },
+  );
 }

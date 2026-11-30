@@ -278,7 +278,9 @@ class ExamTakingScreen extends HookConsumerWidget {
                             padding: const EdgeInsets.symmetric(
                               vertical: AppSpacing.md,
                             ),
-                            child: ExamDesktopPaletteSidebar(notifier: notifier),
+                            child: ExamDesktopPaletteSidebar(
+                              notifier: notifier,
+                            ),
                           ),
                         ),
                       ],

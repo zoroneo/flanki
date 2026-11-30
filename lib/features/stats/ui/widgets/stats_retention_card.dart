@@ -185,44 +185,44 @@ class _RetentionProgressSection extends StatelessWidget {
             spacing: AppSpacing.sm,
             runSpacing: AppSpacing.xs,
             children: [
-            Text(
-              l10n.statsRetentionFsrsLabel,
-              style: context.textStyles.xSmallSemiBold.copyWith(
-                color: theme.colorScheme.mutedForeground,
-              ),
-            ),
-            if (isReached)
-              Container(
-                padding: AppEdgeInsets.h8v4,
-                decoration: BoxDecoration(
-                  color: colors.ratingEasySoft,
-                  borderRadius: AppRadius.borderFull,
+              Text(
+                l10n.statsRetentionFsrsLabel,
+                style: context.textStyles.xSmallSemiBold.copyWith(
+                  color: theme.colorScheme.mutedForeground,
                 ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    const FlankiAnimatedEmoji(
-                      emoji: AnimatedEmojis.sparkles,
-                      size: AppIconSize.xsPlus,
-                    ),
-                    AppGaps.h4,
-                    Text(
-                      l10n.targetReached,
-                      style: context.textStyles.subSemiBold.copyWith(
-                        color: colors.ratingEasyInk,
+              ),
+              if (isReached)
+                Container(
+                  padding: AppEdgeInsets.h8v4,
+                  decoration: BoxDecoration(
+                    color: colors.ratingEasySoft,
+                    borderRadius: AppRadius.borderFull,
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const FlankiAnimatedEmoji(
+                        emoji: AnimatedEmojis.sparkles,
+                        size: AppIconSize.xsPlus,
                       ),
-                    ),
-                  ],
+                      AppGaps.h4,
+                      Text(
+                        l10n.targetReached,
+                        style: context.textStyles.subSemiBold.copyWith(
+                          color: colors.ratingEasyInk,
+                        ),
+                      ),
+                    ],
+                  ),
+                )
+              else
+                FlankiStatusPill(
+                  label: l10n.targetNotReached,
+                  tone: FlankiPillTone.brandSoft,
+                  borderRadius: AppRadius.borderFull,
+                  padding: AppEdgeInsets.h8v4,
+                  fontSize: AppTypography.sub,
                 ),
-              )
-            else
-              FlankiStatusPill(
-                label: l10n.targetNotReached,
-                tone: FlankiPillTone.brandSoft,
-                borderRadius: AppRadius.borderFull,
-                padding: AppEdgeInsets.h8v4,
-                fontSize: AppTypography.sub,
-              ),
             ],
           ),
         ),

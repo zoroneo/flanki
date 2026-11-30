@@ -1,5 +1,9 @@
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import 'package:flanki/core/localization/shadcn_localizations_vi.dart';
@@ -732,51 +736,53 @@ void main() {
       expect(delegate.crossAxisCount, equals(2));
     });
 
-    testWidgets('GrammarCatalogScreen renders adaptive single-column list on mobile', (
-      tester,
-    ) async {
-      tester.view.physicalSize = const Size(400, 800);
-      tester.view.devicePixelRatio = 1.0;
-      addTearDown(() {
-        tester.view.resetPhysicalSize();
-        tester.view.resetDevicePixelRatio();
-      });
+    testWidgets(
+      'GrammarCatalogScreen renders adaptive single-column list on mobile',
+      (tester) async {
+        tester.view.physicalSize = const Size(400, 800);
+        tester.view.devicePixelRatio = 1.0;
+        addTearDown(() {
+          tester.view.resetPhysicalSize();
+          tester.view.resetDevicePixelRatio();
+        });
 
-      const unit = GrammarUnit(
-        unitId: 'u1',
-        title: 'Unit 01: Present Simple (Hiện tại đơn)',
-        category: GrammarCategory.tenses,
-        level: GrammarLevel.foundation,
-        coreConcept: 'Core',
-        formulas: {},
-        commonTraps: [],
-        exercises: [],
-      );
+        const unit = GrammarUnit(
+          unitId: 'u1',
+          title: 'Unit 01: Present Simple (Hiện tại đơn)',
+          category: GrammarCategory.tenses,
+          level: GrammarLevel.foundation,
+          coreConcept: 'Core',
+          formulas: {},
+          commonTraps: [],
+          exercises: [],
+        );
 
-      await tester.pumpWidget(
-        ProviderScope(
-          overrides: [
-            grammarUnitsProvider.overrideWith((ref) async => [unit]),
-            grammarUnitProvider(unit.unitId).overrideWith((ref) async => unit),
-            grammarRepositoryProvider.overrideWithValue(repo),
-          ],
-          child: wrapWithTheme(const GrammarCatalogScreen()),
-        ),
-      );
-      await tester.pumpAndSettle();
+        await tester.pumpWidget(
+          ProviderScope(
+            overrides: [
+              grammarUnitsProvider.overrideWith((ref) async => [unit]),
+              grammarUnitProvider(unit.unitId)
+                  .overrideWith((ref) async => unit),
+              grammarRepositoryProvider.overrideWithValue(repo),
+            ],
+            child: wrapWithTheme(const GrammarCatalogScreen()),
+          ),
+        );
+        await tester.pumpAndSettle();
 
-      expect(find.byType(SliverList), findsOneWidget);
-      expect(find.byType(SliverGrid), findsNothing);
-      // On mobile, Wrap is not used for filter
-      expect(find.byType(Wrap), findsNothing);
-      // Unified Stitch progress + mistake status banner + clean split title
-      expect(find.text('Không có lỗi sai cần ôn'), findsOneWidget);
-      expect(find.text('Tất cả'), findsOneWidget);
-      expect(find.text('Cơ bản'), findsOneWidget);
-      expect(find.text('Present Simple'), findsOneWidget);
-      expect(find.text('Hiện tại đơn'), findsOneWidget);
-      expect(find.text('0/15 · 0%'), findsOneWidget);
-    });
+        expect(find.byType(SliverList), findsOneWidget);
+        expect(find.byType(SliverGrid), findsNothing);
+        // On mobile, Wrap is not used for filter
+        expect(find.byType(Wrap), findsNothing);
+        // Unified Stitch progress + mistake status banner + clean split title
+        expect(find.text('Không có lỗi sai cần ôn'), findsOneWidget);
+        expect(find.text('Tất cả'), findsOneWidget);
+        expect(find.text('Cơ bản'), findsOneWidget);
+        expect(find.text('Present Simple'), findsOneWidget);
+        expect(find.text('Hiện tại đơn'), findsOneWidget);
+        expect(find.text('0/15 · 0%'), findsOneWidget);
+      },
+    );
 
     testWidgets(
       'ExplanationSheet renders side panel layout when isSidePanel is true',

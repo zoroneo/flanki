@@ -111,7 +111,9 @@ class _SegmentOptionTile extends StatelessWidget {
               overflow: TextOverflow.ellipsis,
               style: context.textStyles.nav.copyWith(
                 fontWeight: isSelected ? FontWeight.w600 : FontWeight.w500,
-                color: isSelected ? activeFg : theme.colorScheme.mutedForeground,
+                color: isSelected
+                    ? activeFg
+                    : theme.colorScheme.mutedForeground,
               ),
             ),
           ),

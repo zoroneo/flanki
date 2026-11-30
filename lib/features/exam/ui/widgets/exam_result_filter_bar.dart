@@ -44,7 +44,9 @@ class ExamResultFilterBar extends StatelessWidget {
           children: [
             Text(
               l10n.questionDetails,
-              style: theme.typography.base.copyWith(fontWeight: FontWeight.bold),
+              style: theme.typography.base.copyWith(
+                fontWeight: FontWeight.bold,
+              ),
             ),
             Text(
               '$filteredCount / $totalCount',
@@ -84,8 +86,7 @@ class ExamResultFilterBar extends StatelessWidget {
               _FilterChipButton(
                 label: '${l10n.examFilterUnanswered} $unansweredCount',
                 isActive: selectedStatus == ExamResultStatusFilter.unanswered,
-                onTap: () =>
-                    onStatusChanged(ExamResultStatusFilter.unanswered),
+                onTap: () => onStatusChanged(ExamResultStatusFilter.unanswered),
                 theme: theme,
               ),
             ],

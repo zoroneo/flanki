@@ -165,10 +165,7 @@ class NoteEditorScreen extends HookConsumerWidget {
               child: Basic(
                 title: Text(l10n.missingContent),
                 subtitle: Text(l10n.missingContentDesc),
-                leading: Icon(
-                  LucideIcons.triangleAlert,
-                  color: colors.warning,
-                ),
+                leading: Icon(LucideIcons.triangleAlert, color: colors.warning),
                 trailing: IconButton.ghost(
                   icon: const Icon(LucideIcons.x),
                   onPressed: () => overlay.close(),

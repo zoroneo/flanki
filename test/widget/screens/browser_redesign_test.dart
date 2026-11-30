@@ -1,9 +1,13 @@
 import 'dart:io';
 
-import 'package:flutter/material.dart' as m;
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
+import 'package:material_ui/material_ui.dart' as m;
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import 'package:flanki/core/database/database_service.dart';
@@ -196,22 +200,23 @@ void main() {
     },
   );
 
-  testWidgets('Desktop browser keeps 2-pane layout with filter chips and sort', (
-    tester,
-  ) async {
-    const size = Size(1200, 800);
-    tester.view.physicalSize = size;
-    tester.view.devicePixelRatio = 1.0;
-    addTearDown(tester.view.resetPhysicalSize);
+  testWidgets(
+    'Desktop browser keeps 2-pane layout with filter chips and sort',
+    (tester) async {
+      const size = Size(1200, 800);
+      tester.view.physicalSize = size;
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.resetPhysicalSize);
 
-    await tester.pumpWidget(_buildTestApp(size));
-    await tester.pumpAndSettle();
+      await tester.pumpWidget(_buildTestApp(size));
+      await tester.pumpAndSettle();
 
-    expect(find.text('5 thẻ'), findsOneWidget);
-    expect(find.text('Sắp xếp'), findsOneWidget);
-    expect(find.byType(DesktopCardDetailPane), findsOneWidget);
-    expect(find.text('MẶT TRƯỚC'), findsOneWidget);
-    expect(find.text('Hiện đáp án'), findsOneWidget);
-    expect(tester.takeException(), isNull);
-  });
+      expect(find.text('5 thẻ'), findsOneWidget);
+      expect(find.text('Sắp xếp'), findsOneWidget);
+      expect(find.byType(DesktopCardDetailPane), findsOneWidget);
+      expect(find.text('MẶT TRƯỚC'), findsOneWidget);
+      expect(find.text('Hiện đáp án'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    },
+  );
 }

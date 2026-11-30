@@ -1,9 +1,13 @@
 import 'dart:io';
 
-import 'package:flutter/material.dart' as m;
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
+import 'package:material_ui/material_ui.dart' as m;
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import 'package:flanki/core/database/database_service.dart';
@@ -43,7 +47,10 @@ void main() {
           GlobalCupertinoLocalizations.delegate,
         ],
         supportedLocales: AppLocalizations.supportedLocales,
-        theme: const ThemeData(colorScheme: ColorSchemes.lightZinc, radius: 0.5),
+        theme: const ThemeData(
+          colorScheme: ColorSchemes.lightZinc,
+          radius: 0.5,
+        ),
         builder: (context, inner) => MediaQuery(
           data: const MediaQueryData(size: Size(390, 844)),
           child: m.Theme(

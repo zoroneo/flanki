@@ -25,9 +25,10 @@ class NoteTypeSegmentedSelector extends StatelessWidget {
     final theme = Theme.of(context);
     final subtitleHint = switch (currentType) {
       NoteType.basic => l10n.basicNoteSubtitle as String,
-      NoteType.cloze =>
-        l10n.editorClozeHint(l10n.editorInsertClozeAction, '{{c1::...}}')
-            as String,
+      NoteType.cloze => l10n.editorClozeHint(
+        l10n.editorInsertClozeAction,
+        '{{c1::...}}',
+      ) as String,
       NoteType.reversed => l10n.reversedNoteSubtitle as String,
     };
 

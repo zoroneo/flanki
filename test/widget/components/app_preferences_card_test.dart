@@ -1,4 +1,7 @@
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flanki/core/localization/locale_notifier.dart';
 import 'package:flanki/core/localization/shadcn_localizations_vi.dart';
@@ -7,6 +10,7 @@ import 'package:flanki/core/widgets/flanki_segmented_control.dart';
 import 'package:flanki/features/settings/ui/widgets/app_preferences_card.dart';
 import 'package:flanki/features/settings/ui/widgets/settings_info_rows.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 class TestLocaleNotifier extends LocaleNotifier {
@@ -74,14 +78,8 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      expect(
-        find.byType(FlankiSegmentedControl<String>),
-        findsOneWidget,
-      );
-      expect(
-        find.byType(FlankiSegmentedControl<ThemeMode>),
-        findsOneWidget,
-      );
+      expect(find.byType(FlankiSegmentedControl<String>), findsOneWidget);
+      expect(find.byType(FlankiSegmentedControl<ThemeMode>), findsOneWidget);
 
       final height1 = tester.getSize(find.text('Light')).height;
       final height2 = tester.getSize(find.text('Dark')).height;

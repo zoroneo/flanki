@@ -1,5 +1,7 @@
 import 'dart:io';
 
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
 import 'package:flanki/core/database/database_service.dart';
 import 'package:flanki/core/database/media_storage_service.dart';
 import 'package:flanki/core/localization/shadcn_localizations_vi.dart';
@@ -9,10 +11,12 @@ import 'package:flanki/core/widgets/audio_play_button.dart';
 import 'package:flanki/features/editor/providers/note_editor_notifier.dart';
 import 'package:flanki/features/editor/ui/note_editor_screen.dart';
 import 'package:flanki/features/editor/ui/widgets/deck_picker_dropdown.dart';
-import 'package:flutter/material.dart' as m;
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart' as m;
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 void main() {
@@ -133,9 +137,7 @@ void main() {
             builder: (context, inner) => MediaQuery(
               data: const MediaQueryData(size: size),
               child: m.Theme(
-                data: m.ThemeData(
-                  extensions: const [AppColorsExtension.light],
-                ),
+                data: m.ThemeData(extensions: const [AppColorsExtension.light]),
                 child: inner ?? const SizedBox.shrink(),
               ),
             ),
@@ -178,7 +180,10 @@ void main() {
       await tester.pumpAndSettle();
 
       // Add and remove tag
-      final tagField = find.widgetWithText(TextField, 'Thêm tag (ví dụ: toeic, grammar)...');
+      final tagField = find.widgetWithText(
+        TextField,
+        'Thêm tag (ví dụ: toeic, grammar)...',
+      );
       await tester.enterText(tagField, 'academic');
       await tester.testTextInput.receiveAction(TextInputAction.done);
       await tester.pumpAndSettle();

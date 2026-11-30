@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' as m;
+import 'package:material_ui/material_ui.dart' as m;
 import 'package:json_annotation/json_annotation.dart';
 
 import '../../../core/theme/app_tokens.dart';

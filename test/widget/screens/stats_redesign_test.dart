@@ -1,4 +1,7 @@
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flanki/core/localization/shadcn_localizations_vi.dart';
 import 'package:flanki/core/widgets/flanki_animated_emoji.dart';
@@ -11,6 +14,7 @@ import 'package:flanki/features/stats/ui/widgets/stats_maturity_card.dart';
 import 'package:flanki/features/stats/ui/widgets/stats_retention_card.dart';
 import 'package:flanki/l10n/generated/app_localizations.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../helpers/overflow_test_helper.dart';
@@ -61,7 +65,10 @@ StatsData _sampleStats({
     totalReviews: 410,
     studyTimeMinutes: studyTimeMinutes,
     streakDays: streakDays,
-    heatmapLevels: List.generate(16, (w) => List.generate(7, (d) => (w + d) % 4)),
+    heatmapLevels: List.generate(
+      16,
+      (w) => List.generate(7, (d) => (w + d) % 4),
+    ),
     period: period,
     reviewedYesterday: reviewedYesterday,
     avgSecondsPerCard: avgSecondsPerCard,
@@ -104,40 +111,45 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   group('StatsScreen Stitch redesign', () {
-    testWidgets('renders mobile unified hero, heatmap, maturity breakdown, and animated emojis',
-        (WidgetTester tester) async {
-      setTestViewport(tester, size: TestViewports.standardMobile);
+    testWidgets(
+      'renders mobile unified hero, heatmap, maturity breakdown, and animated emojis',
+      (WidgetTester tester) async {
+        setTestViewport(tester, size: TestViewports.standardMobile);
 
-      final fakeNotifier = _FakeStatsNotifier(_sampleStats());
-      await tester.pumpWidget(_buildStatsHarness(statsNotifier: fakeNotifier));
-      await tester.pumpAndSettle();
+        final fakeNotifier = _FakeStatsNotifier(_sampleStats());
+        await tester.pumpWidget(
+          _buildStatsHarness(statsNotifier: fakeNotifier),
+        );
+        await tester.pumpAndSettle();
 
-      expect(find.byType(StatsRetentionCard), findsOneWidget);
-      expect(find.byType(StatsHeatmapGrid), findsOneWidget);
-      expect(find.byType(StatsMaturityCard), findsOneWidget);
-      expect(find.byType(FlankiAnimatedEmoji), findsNWidgets(2));
+        expect(find.byType(StatsRetentionCard), findsOneWidget);
+        expect(find.byType(StatsHeatmapGrid), findsOneWidget);
+        expect(find.byType(StatsMaturityCard), findsOneWidget);
+        expect(find.byType(FlankiAnimatedEmoji), findsNWidgets(2));
 
-      expect(find.text('92.4%'), findsOneWidget);
-      expect(find.text('Đạt mục tiêu'), findsOneWidget);
-      expect(find.text('65 thẻ'), findsOneWidget);
-      expect(find.text('+12 so với hôm qua'), findsOneWidget);
-      expect(find.text('24 phút'), findsOneWidget);
-      expect(find.text('Trung bình 22s / thẻ'), findsOneWidget);
-      expect(find.text('14 ngày liên tục'), findsOneWidget);
+        expect(find.text('92.4%'), findsOneWidget);
+        expect(find.text('Đạt mục tiêu'), findsOneWidget);
+        expect(find.text('65 thẻ'), findsOneWidget);
+        expect(find.text('+12 so với hôm qua'), findsOneWidget);
+        expect(find.text('24 phút'), findsOneWidget);
+        expect(find.text('Trung bình 22s / thẻ'), findsOneWidget);
+        expect(find.text('14 ngày liên tục'), findsOneWidget);
 
-      // Card maturity totals & breakdown (380 + 140 + 115 = 635)
-      expect(find.text('Trạng thái thẻ nhớ'), findsOneWidget);
-      expect(find.text('635 thẻ'), findsOneWidget);
-      expect(find.text('Thuộc vững (21+ ngày)'), findsOneWidget);
-      expect(find.text('380 · 60%'), findsOneWidget);
-      expect(find.text('140 · 22%'), findsOneWidget);
-      expect(find.text('115 · 18%'), findsOneWidget);
+        // Card maturity totals & breakdown (380 + 140 + 115 = 635)
+        expect(find.text('Trạng thái thẻ nhớ'), findsOneWidget);
+        expect(find.text('635 thẻ'), findsOneWidget);
+        expect(find.text('Thuộc vững (21+ ngày)'), findsOneWidget);
+        expect(find.text('380 · 60%'), findsOneWidget);
+        expect(find.text('140 · 22%'), findsOneWidget);
+        expect(find.text('115 · 18%'), findsOneWidget);
 
-      expect(tester.takeException(), isNull);
-    });
+        expect(tester.takeException(), isNull);
+      },
+    );
 
-    testWidgets('mobile period pill opens modal and updates period',
-        (WidgetTester tester) async {
+    testWidgets('mobile period pill opens modal and updates period', (
+      WidgetTester tester,
+    ) async {
       setTestViewport(tester, size: TestViewports.standardMobile);
 
       final fakeNotifier = _FakeStatsNotifier(_sampleStats());
@@ -157,33 +169,39 @@ void main() {
       expect(tester.takeException(), isNull);
     });
 
-    testWidgets('desktop renders 2-pane overview card and inline period filter chips',
-        (WidgetTester tester) async {
-      setTestViewport(tester, size: TestViewports.desktop);
+    testWidgets(
+      'desktop renders 2-pane overview card and inline period filter chips',
+      (WidgetTester tester) async {
+        setTestViewport(tester, size: TestViewports.desktop);
 
-      final fakeNotifier = _FakeStatsNotifier(_sampleStats());
-      await tester.pumpWidget(
-        _buildStatsHarness(
-          statsNotifier: fakeNotifier,
-          locale: const Locale('en'),
-        ),
-      );
-      await tester.pumpAndSettle();
+        final fakeNotifier = _FakeStatsNotifier(_sampleStats());
+        await tester.pumpWidget(
+          _buildStatsHarness(
+            statsNotifier: fakeNotifier,
+            locale: const Locale('en'),
+          ),
+        );
+        await tester.pumpAndSettle();
 
-      expect(find.byType(FlankiFilterChip), findsNWidgets(StatsPeriod.values.length));
-      expect(find.text('Last 7 days'), findsOneWidget);
-      expect(find.text('Last 30 days'), findsOneWidget);
-      expect(find.text('All time'), findsOneWidget);
-      expect(find.text('410 reviews in period'), findsOneWidget);
+        expect(
+          find.byType(FlankiFilterChip),
+          findsNWidgets(StatsPeriod.values.length),
+        );
+        expect(find.text('Last 7 days'), findsOneWidget);
+        expect(find.text('Last 30 days'), findsOneWidget);
+        expect(find.text('All time'), findsOneWidget);
+        expect(find.text('410 reviews in period'), findsOneWidget);
 
-      await tester.tap(find.text('All time'));
-      await tester.pumpAndSettle();
-      expect(fakeNotifier.lastSelectedPeriod, StatsPeriod.all);
-      expect(tester.takeException(), isNull);
-    });
+        await tester.tap(find.text('All time'));
+        await tester.pumpAndSettle();
+        expect(fakeNotifier.lastSelectedPeriod, StatsPeriod.all);
+        expect(tester.takeException(), isNull);
+      },
+    );
 
-    testWidgets('handles empty stats without overflow or division by zero',
-        (WidgetTester tester) async {
+    testWidgets('handles empty stats without overflow or division by zero', (
+      WidgetTester tester,
+    ) async {
       setTestViewport(tester, size: TestViewports.smallMobile);
 
       final fakeNotifier = _FakeStatsNotifier(StatsData.initial());

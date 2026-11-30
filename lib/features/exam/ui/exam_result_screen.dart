@@ -88,9 +88,7 @@ class ExamResultScreen extends HookConsumerWidget {
       );
     }
 
-    final sectionTitles = {
-      for (final sec in sections.value) sec.id: sec.title,
-    };
+    final sectionTitles = {for (final sec in sections.value) sec.id: sec.title};
 
     var wrongCount = 0;
     var correctCount = 0;
@@ -318,10 +316,7 @@ class _SummaryColumn extends StatelessWidget {
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      const Icon(
-                        RadixIcons.bookmark,
-                        size: AppIconSize.xsPlus,
-                      ),
+                      const Icon(RadixIcons.bookmark, size: AppIconSize.xsPlus),
                       AppGaps.h8,
                       Flexible(
                         child: Text(

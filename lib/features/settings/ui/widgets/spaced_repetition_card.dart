@@ -49,13 +49,7 @@ class SpacedRepetitionCard extends ConsumerWidget {
               ),
             ),
             const Divider(height: AppDimensions.hairline),
-            _buildFsrsOptimizerRow(
-              context,
-              theme,
-              colors,
-              l10n,
-              studySettings,
-            ),
+            _buildFsrsOptimizerRow(context, theme, colors, l10n, studySettings),
           ],
           const Divider(height: AppDimensions.hairline),
           Padding(

@@ -79,7 +79,6 @@ env/
 app.*.symbols
 
 # FVM (Flutter Version Management)
-.fvm/*
 !.fvm/fvm_config.json
 
 # Android
@@ -213,3 +212,6 @@ storage/
 
 # Local Screenshot Captures & UI Probes
 screenshots/
+
+# FVM Version Cache
+.fvm/

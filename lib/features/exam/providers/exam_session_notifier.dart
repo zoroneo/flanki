@@ -200,10 +200,7 @@ class ExamSessionNotifier extends Notifier<ExamSessionState> {
 
       final paperId = state.paper?.id ?? 'wrong_notebook_drill';
       final submission = ExamSubmissionModel(
-        id: IdHelper.examSubmissionId(
-          paperId,
-          now.millisecondsSinceEpoch,
-        ),
+        id: IdHelper.examSubmissionId(paperId, now.millisecondsSinceEpoch),
         examId: paperId,
         score: score,
         totalCorrect: totalCorrect,

@@ -5,6 +5,7 @@ import 'package:flanki/features/sync/providers/supabase_auth_notifier.dart';
 import 'package:flanki/features/sync/providers/sync_state_notifier.dart';
 import 'package:flanki/l10n/generated/app_localizations.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
@@ -50,7 +51,10 @@ Widget createTestableWidget({
   return ProviderScope(
     overrides: overrides.cast(),
     child: ShadcnApp(
-      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      localizationsDelegates: [
+        ...AppLocalizations.localizationsDelegates,
+        GlobalMaterialLocalizations.delegate,
+      ],
       supportedLocales: AppLocalizations.supportedLocales,
       home: Scaffold(child: SingleChildScrollView(child: child)),
     ),

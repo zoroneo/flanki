@@ -92,10 +92,7 @@ class StatsMetricCard extends StatelessWidget {
           Row(
             mainAxisSize: MainAxisSize.min,
             children: [
-              if (valueLeading != null) ...[
-                valueLeading!,
-                AppGaps.h4,
-              ],
+              if (valueLeading != null) ...[valueLeading!, AppGaps.h4],
               Flexible(
                 child: Text(
                   value,

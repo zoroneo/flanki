@@ -8,7 +8,9 @@ import '../../../../core/services/desktop_window_service.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/flanki_hairline_card.dart';
 import '../../../../core/widgets/flanki_label_divider.dart';
+
 import 'package:flanki/core/widgets/rich_card_content.dart';
+
 import 'draggable_quick_focus_tag.dart';
 import 'study_card_metadata.dart';
 

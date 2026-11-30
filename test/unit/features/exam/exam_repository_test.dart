@@ -50,8 +50,18 @@ void main() {
         updatedAt: now,
       ),
       const [
-        ExamSectionModel(id: 'sec_1', examId: 'exam_test_01', title: 'Vocab', orderIndex: 1),
-        ExamSectionModel(id: 'sec_2', examId: 'exam_test_01', title: 'Grammar', orderIndex: 2),
+        ExamSectionModel(
+          id: 'sec_1',
+          examId: 'exam_test_01',
+          title: 'Vocab',
+          orderIndex: 1,
+        ),
+        ExamSectionModel(
+          id: 'sec_2',
+          examId: 'exam_test_01',
+          title: 'Grammar',
+          orderIndex: 2,
+        ),
       ],
       const [
         ExamQuestionModel(
@@ -95,13 +105,10 @@ void main() {
   }
 
   group('ExamRepository Unit Tests', () {
-    test(
-      'getExamCatalog returns empty list when database is empty',
-      () async {
-        final catalog = await repo.getExamCatalog();
-        expect(catalog, isEmpty);
-      },
-    );
+    test('getExamCatalog returns empty list when database is empty', () async {
+      final catalog = await repo.getExamCatalog();
+      expect(catalog, isEmpty);
+    });
 
     test(
       'getExamPaper, sections and questions return valid exam structure',
@@ -166,9 +173,7 @@ void main() {
       expect(submissions.first.isPassed, isTrue);
 
       // Check wrong question saved
-      final savedWrongs = await repo.getWrongQuestions(
-        examId: 'exam_test_01',
-      );
+      final savedWrongs = await repo.getWrongQuestions(examId: 'exam_test_01');
       expect(savedWrongs.length, equals(1));
       expect(savedWrongs.first.id, equals('wq_001'));
       expect(savedWrongs.first.status, equals(WrongQuestionStatus.newQuestion));
