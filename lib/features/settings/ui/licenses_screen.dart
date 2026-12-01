@@ -173,10 +173,8 @@ SOFTWARE.''';
                       // Third-party packages header
                       Text(
                         l10n.thirdPartyLicenses(filteredPackages.length),
-                        style: theme.typography.xSmall.copyWith(
+                        style: context.textStyles.xSmallSemiBold.copyWith(
                           color: theme.colorScheme.mutedForeground,
-                          fontWeight: FontWeight.w600,
-                          letterSpacing: 0.5,
                         ),
                       ),
                       AppGaps.v8,

@@ -2585,4 +2585,28 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get grammarCheatsheetNoMatches => 'Không tìm thấy mục phù hợp.';
+
+  @override
+  String examCountPill(int count) {
+    return '$count đề';
+  }
+
+  @override
+  String examWrongStripDesc(int count) {
+    return '$count câu hay làm sai từ đề thi thử';
+  }
+
+  @override
+  String get examReviewAction => 'Ôn tập';
+
+  @override
+  String get examDownloadedBadge => 'Đã tải';
+
+  @override
+  String get examNotDownloadedBadge => 'Chưa tải';
+
+  @override
+  String examLatestScoreLabel(int score, int total) {
+    return 'Lần trước: $score/$total';
+  }
 }

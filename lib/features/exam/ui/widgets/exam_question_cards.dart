@@ -3,6 +3,8 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_status_pill.dart';
 import '../../models/exam_models.dart';
 import 'exam_media_widgets.dart';
 
@@ -14,59 +16,74 @@ class ExamPassageCard extends HookWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
     final isCollapsible = passage.length > 260;
     final isExpanded = useState(true);
 
-    return Card(
-      padding: const EdgeInsets.all(AppSpacing.smPlus),
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.zero,
+      clipAntiAlias: true,
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Text(
-                l10n.readingPassage,
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                  fontWeight: FontWeight.bold,
+          Container(
+            color: colors.surfaceSubtle,
+            padding: AppEdgeInsets.h16v12,
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Text(
+                  l10n.readingPassage,
+                  style: context.textStyles.xSmallSemiBold,
+                ),
+                if (isCollapsible)
+                  GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onTap: () => isExpanded.value = !isExpanded.value,
+                    child: MouseRegion(
+                      cursor: SystemMouseCursors.click,
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Text(
+                            isExpanded.value
+                                ? l10n.examHidePassage
+                                : l10n.examShowPassage,
+                            style: context.textStyles.xSmallSemiBold.copyWith(
+                              color: theme.colorScheme.mutedForeground,
+                            ),
+                          ),
+                          AppGaps.h4,
+                          Icon(
+                            isExpanded.value
+                                ? LucideIcons.chevronUp
+                                : LucideIcons.chevronDown,
+                            size: AppIconSize.xs,
+                            color: theme.colorScheme.mutedForeground,
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+              ],
+            ),
+          ),
+          Divider(
+            height: AppDimensions.hairline,
+            thickness: AppDimensions.hairline,
+            color: colors.borderHairline,
+          ),
+          if (isExpanded.value)
+            Padding(
+              padding: AppEdgeInsets.all16,
+              child: ExamRichText(
+                content: passage,
+                style: context.textStyles.small.copyWith(
+                  height: AppTypography.lineHeightBody,
                 ),
               ),
-              if (isCollapsible)
-                GhostButton(
-                  size: ButtonSize.xSmall,
-                  density: ButtonDensity.compact,
-                  onPressed: () => isExpanded.value = !isExpanded.value,
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Text(
-                        isExpanded.value
-                            ? l10n.examHidePassage
-                            : l10n.examShowPassage,
-                        style: theme.typography.xSmall.copyWith(
-                          color: theme.colorScheme.mutedForeground,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
-                      AppGaps.h4,
-                      Icon(
-                        isExpanded.value
-                            ? RadixIcons.chevronUp
-                            : RadixIcons.chevronDown,
-                        size: AppIconSize.xs,
-                        color: theme.colorScheme.mutedForeground,
-                      ),
-                    ],
-                  ),
-                ),
-            ],
-          ),
-          if (isExpanded.value) ...[
-            AppGaps.v6,
-            ExamRichText(content: passage, style: theme.typography.small),
-          ],
+            ),
         ],
       ),
     );
@@ -88,24 +105,27 @@ class ExamOptionCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
+
     return m.Material(
       type: m.MaterialType.transparency,
       child: m.InkWell(
         onTap: onTap,
-        borderRadius: AppRadius.borderMd,
+        borderRadius: AppRadius.borderLg,
         child: Container(
+          constraints: const BoxConstraints(minHeight: 52),
           padding: AppEdgeInsets.h16v12,
           decoration: BoxDecoration(
-            borderRadius: AppRadius.borderMd,
+            borderRadius: AppRadius.borderLg,
             border: Border.all(
               color: isSelected
                   ? theme.colorScheme.primary
-                  : theme.colorScheme.border,
-              width: isSelected ? 2 : 1,
+                  : colors.borderHairline,
+              width: isSelected
+                  ? AppDimensions.borderSelected
+                  : AppDimensions.hairline,
             ),
-            color: isSelected
-                ? theme.colorScheme.primary.withValues(alpha: 0.08)
-                : theme.colorScheme.card,
+            color: isSelected ? colors.brandSoft : theme.colorScheme.card,
           ),
           child: Row(
             children: [
@@ -117,12 +137,11 @@ class ExamOptionCard extends StatelessWidget {
                   shape: BoxShape.circle,
                   color: isSelected
                       ? theme.colorScheme.primary
-                      : theme.colorScheme.muted,
+                      : colors.surfaceSubtle,
                 ),
                 child: Text(
                   opt.id,
-                  style: theme.typography.small.copyWith(
-                    fontWeight: FontWeight.bold,
+                  style: context.textStyles.navBold.copyWith(
                     color: isSelected
                         ? theme.colorScheme.primaryForeground
                         : theme.colorScheme.foreground,
@@ -133,11 +152,20 @@ class ExamOptionCard extends StatelessWidget {
               Expanded(
                 child: Text(
                   opt.text,
-                  style: theme.typography.base.copyWith(
+                  style: context.textStyles.medium.copyWith(
+                    fontWeight: isSelected ? FontWeight.w600 : FontWeight.w500,
                     color: theme.colorScheme.foreground,
                   ),
                 ),
               ),
+              if (isSelected) ...[
+                AppGaps.h8,
+                Icon(
+                  LucideIcons.circleCheck,
+                  size: AppIconSize.md,
+                  color: theme.colorScheme.primary,
+                ),
+              ],
             ],
           ),
         ),
@@ -161,117 +189,89 @@ class ExamQuestionPromptCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
 
-    return Card(
-      padding: const EdgeInsets.all(AppSpacing.md),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Row(
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Row(
+          children: [
+            Expanded(
+              child: Row(
                 children: [
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: AppSpacing.sm,
-                      vertical: AppSpacing.xxs,
-                    ),
-                    decoration: BoxDecoration(
-                      color: theme.colorScheme.primary.withValues(alpha: 0.1),
-                      borderRadius: AppRadius.borderSm,
-                    ),
-                    child: Text(
-                      l10n.questionNumberPrefix(question.questionNumber),
-                      style: theme.typography.xSmall.copyWith(
-                        fontWeight: FontWeight.bold,
-                        color: theme.colorScheme.primary,
-                      ),
-                    ),
+                  FlankiStatusPill(
+                    label: l10n.questionNumberPrefix(question.questionNumber),
+                    tone: FlankiPillTone.neutral,
+                    padding: AppEdgeInsets.h8v4,
+                    fontSize: AppTypography.sub,
                   ),
                   if (question.points > 0) ...[
                     AppGaps.h8,
                     Text(
                       l10n.examScorePoints(question.points),
-                      style: theme.typography.xSmall.copyWith(
-                        color: theme.colorScheme.mutedForeground,
-                      ),
+                      style: context.textStyles.xSmallMuted,
                     ),
                   ],
                 ],
               ),
-              m.Material(
-                type: m.MaterialType.transparency,
-                child: m.InkWell(
-                  onTap: onToggleBookmark,
-                  borderRadius: AppRadius.borderFull,
-                  child: AnimatedContainer(
-                    duration: AppDurations.short,
-                    height: AppDimensions.filterChipHeight,
-                    alignment: Alignment.center,
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: AppSpacing.smPlus,
-                    ),
-                    decoration: BoxDecoration(
-                      color: isFlagged
-                          ? AppColors.warning.withValues(alpha: 0.15)
-                          : theme.colorScheme.muted.withValues(alpha: 0.35),
-                      borderRadius: AppRadius.borderFull,
-                      border: Border.all(
+            ),
+            AppGaps.h8,
+            GestureDetector(
+              behavior: HitTestBehavior.opaque,
+              onTap: onToggleBookmark,
+              child: MouseRegion(
+                cursor: SystemMouseCursors.click,
+                child: Container(
+                  constraints: const BoxConstraints(
+                    minHeight: AppDimensions.touchTargetMin,
+                  ),
+                  padding: AppEdgeInsets.h12,
+                  decoration: BoxDecoration(
+                    color: isFlagged ? colors.cramAmberBg : colors.surfaceSubtle,
+                    borderRadius: AppRadius.borderMd,
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Icon(
+                        LucideIcons.bookmark,
+                        size: AppIconSize.sm,
                         color: isFlagged
-                            ? AppColors.warning.withValues(alpha: 0.6)
-                            : theme.colorScheme.border.withValues(alpha: 0.5),
-                        width: 1,
+                            ? colors.ratingHardInk
+                            : theme.colorScheme.mutedForeground,
                       ),
-                    ),
-                    child: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Icon(
-                          isFlagged
-                              ? RadixIcons.bookmarkFilled
-                              : RadixIcons.bookmark,
-                          size: AppIconSize.xs,
+                      AppGaps.h6,
+                      Text(
+                        isFlagged
+                            ? l10n.bookmarkedQuestion
+                            : l10n.bookmarkQuestion,
+                        style: context.textStyles.xSmallSemiBold.copyWith(
                           color: isFlagged
-                              ? AppColors.warning
-                              : theme.colorScheme.mutedForeground,
+                              ? colors.ratingHardInk
+                              : theme.colorScheme.foreground,
                         ),
-                        AppGaps.h4,
-                        Text(
-                          isFlagged
-                              ? l10n.bookmarkedQuestion
-                              : l10n.bookmarkQuestion,
-                          style: theme.typography.xSmall.copyWith(
-                            fontWeight: isFlagged
-                                ? FontWeight.w700
-                                : FontWeight.w600,
-                            color: isFlagged
-                                ? AppColors.warning
-                                : theme.colorScheme.foreground,
-                          ),
-                        ),
-                      ],
-                    ),
+                      ),
+                    ],
                   ),
                 ),
               ),
-            ],
-          ),
-          if (question.imageUrl != null && question.imageUrl!.isNotEmpty) ...[
-            AppGaps.v8,
-            ExamMediaImage(imageUrl: question.imageUrl!),
-          ],
-          AppGaps.v8,
-          ExamRichText(
-            content: question.questionText,
-            style: theme.typography.base.copyWith(
-              fontWeight: FontWeight.w600,
-              height: AppTypography.lineHeightNormal,
             ),
-          ),
+          ],
+        ),
+        if (question.imageUrl != null && question.imageUrl!.isNotEmpty) ...[
+          AppGaps.v12,
+          ExamMediaImage(imageUrl: question.imageUrl!),
         ],
-      ),
+        AppGaps.v12,
+        ExamRichText(
+          content: question.questionText,
+          style: context.textStyles.largeSemiBold.copyWith(
+            height: AppTypography.lineHeightNormal,
+          ),
+        ),
+      ],
     );
   }
 }

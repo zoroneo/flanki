@@ -784,5 +784,11 @@
   "grammarCheatsheetTabTables": "4 Bảng vàng",
   "grammarCheatsheetTabFormulas": "Công thức & Bẫy",
   "grammarCheatsheetSearchHint": "Tìm động từ, cặp từ, công thức...",
-  "grammarCheatsheetNoMatches": "Không tìm thấy mục phù hợp."
+  "grammarCheatsheetNoMatches": "Không tìm thấy mục phù hợp.",
+  "examCountPill": "{count} đề",
+  "examWrongStripDesc": "{count} câu hay làm sai từ đề thi thử",
+  "examReviewAction": "Ôn tập",
+  "examDownloadedBadge": "Đã tải",
+  "examNotDownloadedBadge": "Chưa tải",
+  "examLatestScoreLabel": "Lần trước: {score}/{total}"
 }

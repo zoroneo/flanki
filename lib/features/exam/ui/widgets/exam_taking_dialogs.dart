@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
 import '../../providers/exam_session_notifier.dart';
 
 class ExamTakingDialogs {
@@ -27,8 +28,9 @@ class ExamTakingDialogs {
             maxWidth: AppDimensions.dialogSmMaxWidth,
           ),
           margin: const EdgeInsets.symmetric(horizontal: AppSpacing.lg),
-          child: Card(
-            padding: const EdgeInsets.all(AppSpacing.lg),
+          child: FlankiHairlineCard(
+            borderRadius: AppRadius.borderXl,
+            padding: AppEdgeInsets.all20,
             child: Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -36,23 +38,22 @@ class ExamTakingDialogs {
                 Row(
                   children: [
                     Container(
-                      padding: const EdgeInsets.all(AppSpacing.sm),
+                      width: AppDimensions.iconBadgeSize,
+                      height: AppDimensions.iconBadgeSize,
                       decoration: BoxDecoration(
-                        color:
-                            (isWarning
-                                    ? AppColors.warning
-                                    : theme.colorScheme.primary)
-                                .withValues(alpha: 0.12),
-                        shape: BoxShape.circle,
+                        color: isWarning
+                            ? context.colors.cramAmberBg
+                            : context.colors.surfaceSubtle,
+                        borderRadius: AppRadius.borderMd,
                       ),
                       child: Icon(
                         isWarning
-                            ? RadixIcons.exclamationTriangle
-                            : RadixIcons.check,
+                            ? LucideIcons.triangleAlert
+                            : LucideIcons.check,
                         size: AppIconSize.md,
                         color: isWarning
-                            ? AppColors.warning
-                            : theme.colorScheme.primary,
+                            ? context.colors.ratingHardInk
+                            : theme.colorScheme.foreground,
                       ),
                     ),
                     AppGaps.h12,
@@ -126,8 +127,9 @@ class ExamTakingDialogs {
             maxWidth: AppDimensions.dialogSmMaxWidth,
           ),
           margin: const EdgeInsets.symmetric(horizontal: AppSpacing.lg),
-          child: Card(
-            padding: const EdgeInsets.all(AppSpacing.lg),
+          child: FlankiHairlineCard(
+            borderRadius: AppRadius.borderXl,
+            padding: AppEdgeInsets.all20,
             child: Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -135,17 +137,16 @@ class ExamTakingDialogs {
                 Row(
                   children: [
                     Container(
-                      padding: const EdgeInsets.all(AppSpacing.sm),
+                      width: AppDimensions.iconBadgeSize,
+                      height: AppDimensions.iconBadgeSize,
                       decoration: BoxDecoration(
-                        color: theme.colorScheme.destructive.withValues(
-                          alpha: 0.12,
-                        ),
-                        shape: BoxShape.circle,
+                        color: context.colors.ratingAgainSoft,
+                        borderRadius: AppRadius.borderMd,
                       ),
                       child: Icon(
-                        RadixIcons.exclamationTriangle,
+                        LucideIcons.triangleAlert,
                         size: AppIconSize.md,
-                        color: theme.colorScheme.destructive,
+                        color: context.colors.ratingAgainInk,
                       ),
                     ),
                     AppGaps.h12,

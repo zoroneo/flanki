@@ -4,6 +4,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/flanki_animated_emoji.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
 import '../../models/grammar_models.dart';
 
 class SessionSummaryDialog extends StatelessWidget {
@@ -42,31 +43,31 @@ class SessionSummaryDialog extends StatelessWidget {
           maxWidth: AppDimensions.modalDesktopMaxWidth,
         ),
         margin: AppEdgeInsets.all24,
-        child: Card(
-          child: Padding(
-            padding: AppEdgeInsets.all24,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                // Icon Header
-                Container(
-                  width: AppDimensions.summaryIconContainerSize,
-                  height: AppDimensions.summaryIconContainerSize,
-                  decoration: BoxDecoration(
-                    color: isPerfect
-                        ? colors.success.withValues(alpha: 0.15)
-                        : theme.colorScheme.primary.withValues(alpha: 0.1),
-                    shape: BoxShape.circle,
-                  ),
-                  child: Center(
-                    child: FlankiAnimatedEmoji(
-                      emoji: isPerfect
-                          ? AnimatedEmojis.trophy
-                          : AnimatedEmojis.star,
-                      size: AppIconSize.xl,
-                    ),
+        child: FlankiHairlineCard(
+          borderRadius: AppRadius.borderXl,
+          padding: AppEdgeInsets.all24,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              // Icon Header
+              Container(
+                width: AppDimensions.summaryIconContainerSize,
+                height: AppDimensions.summaryIconContainerSize,
+                decoration: BoxDecoration(
+                  color: isPerfect
+                      ? colors.ratingEasySoft
+                      : colors.surfaceSubtle,
+                  borderRadius: AppRadius.borderXl,
+                ),
+                child: Center(
+                  child: FlankiAnimatedEmoji(
+                    emoji: isPerfect
+                        ? AnimatedEmojis.trophy
+                        : AnimatedEmojis.star,
+                    size: AppIconSize.xl,
                   ),
                 ),
+              ),
                 AppGaps.v16,
 
                 Text(
@@ -161,8 +162,7 @@ class SessionSummaryDialog extends StatelessWidget {
                     child: Text(l10n.grammarRestartSession),
                   ),
                 ],
-              ],
-            ),
+            ],
           ),
         ),
       ),
@@ -183,6 +183,7 @@ class SessionSummaryDialog extends StatelessWidget {
           style: theme.typography.h4.copyWith(
             fontWeight: FontWeight.bold,
             color: color,
+            fontFeatures: const [FontFeature.tabularFigures()],
           ),
         ),
         AppGaps.v4,

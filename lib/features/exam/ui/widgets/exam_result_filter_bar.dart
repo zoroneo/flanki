@@ -1,10 +1,13 @@
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_filter_chip.dart';
 import '../../models/exam_models.dart';
 
 enum ExamResultStatusFilter { all, wrong, correct, unanswered }
 
+/// Stitch filter bar using reusable [FlankiFilterChip] controls for status
+/// and exam section breakdown.
 class ExamResultFilterBar extends StatelessWidget {
   final int totalCount;
   final int wrongCount;
@@ -42,16 +45,18 @@ class ExamResultFilterBar extends StatelessWidget {
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            Text(
-              l10n.questionDetails,
-              style: theme.typography.base.copyWith(
-                fontWeight: FontWeight.bold,
+            Expanded(
+              child: Text(
+                l10n.questionDetails,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: context.textStyles.mediumBold,
               ),
             ),
+            AppGaps.h8,
             Text(
               '$filteredCount / $totalCount',
-              style: theme.typography.xSmall.copyWith(
-                fontFamily: 'JetBrainsMono',
+              style: context.textStyles.monoMetric.copyWith(
                 color: theme.colorScheme.mutedForeground,
               ),
             ),
@@ -62,32 +67,32 @@ class ExamResultFilterBar extends StatelessWidget {
           scrollDirection: Axis.horizontal,
           child: Row(
             children: [
-              _FilterChipButton(
-                label: '${l10n.examFilterAll} $totalCount',
-                isActive: selectedStatus == ExamResultStatusFilter.all,
+              FlankiFilterChip(
+                label: l10n.examFilterAll,
+                count: totalCount,
+                isSelected: selectedStatus == ExamResultStatusFilter.all,
                 onTap: () => onStatusChanged(ExamResultStatusFilter.all),
-                theme: theme,
               ),
               AppGaps.h8,
-              _FilterChipButton(
-                label: '${l10n.examFilterWrong} $wrongCount',
-                isActive: selectedStatus == ExamResultStatusFilter.wrong,
+              FlankiFilterChip(
+                label: l10n.examFilterWrong,
+                count: wrongCount,
+                isSelected: selectedStatus == ExamResultStatusFilter.wrong,
                 onTap: () => onStatusChanged(ExamResultStatusFilter.wrong),
-                theme: theme,
               ),
               AppGaps.h8,
-              _FilterChipButton(
-                label: '${l10n.examFilterCorrect} $correctCount',
-                isActive: selectedStatus == ExamResultStatusFilter.correct,
+              FlankiFilterChip(
+                label: l10n.examFilterCorrect,
+                count: correctCount,
+                isSelected: selectedStatus == ExamResultStatusFilter.correct,
                 onTap: () => onStatusChanged(ExamResultStatusFilter.correct),
-                theme: theme,
               ),
               AppGaps.h8,
-              _FilterChipButton(
-                label: '${l10n.examFilterUnanswered} $unansweredCount',
-                isActive: selectedStatus == ExamResultStatusFilter.unanswered,
+              FlankiFilterChip(
+                label: l10n.examFilterUnanswered,
+                count: unansweredCount,
+                isSelected: selectedStatus == ExamResultStatusFilter.unanswered,
                 onTap: () => onStatusChanged(ExamResultStatusFilter.unanswered),
-                theme: theme,
               ),
             ],
           ),
@@ -98,19 +103,17 @@ class ExamResultFilterBar extends StatelessWidget {
             scrollDirection: Axis.horizontal,
             child: Row(
               children: [
-                _FilterChipButton(
+                FlankiFilterChip(
                   label: l10n.examAllSections,
-                  isActive: selectedSectionId == null,
+                  isSelected: selectedSectionId == null,
                   onTap: () => onSectionChanged(null),
-                  theme: theme,
                 ),
                 for (final sec in sections) ...[
                   AppGaps.h8,
-                  _FilterChipButton(
+                  FlankiFilterChip(
                     label: sec.title,
-                    isActive: selectedSectionId == sec.id,
+                    isSelected: selectedSectionId == sec.id,
                     onTap: () => onSectionChanged(sec.id),
-                    theme: theme,
                   ),
                 ],
               ],
@@ -118,52 +121,6 @@ class ExamResultFilterBar extends StatelessWidget {
           ),
         ],
       ],
-    );
-  }
-}
-
-class _FilterChipButton extends StatelessWidget {
-  final String label;
-  final bool isActive;
-  final VoidCallback onTap;
-  final ThemeData theme;
-
-  const _FilterChipButton({
-    required this.label,
-    required this.isActive,
-    required this.onTap,
-    required this.theme,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return GestureDetector(
-      behavior: HitTestBehavior.opaque,
-      onTap: onTap,
-      child: AnimatedContainer(
-        duration: AppDurations.short,
-        height: AppDimensions.filterChipHeight,
-        alignment: Alignment.center,
-        padding: AppEdgeInsets.h12,
-        decoration: BoxDecoration(
-          color: isActive ? theme.colorScheme.primary : theme.colorScheme.card,
-          borderRadius: AppRadius.borderFull,
-          border: Border.all(
-            color: isActive
-                ? theme.colorScheme.primary
-                : theme.colorScheme.border,
-          ),
-        ),
-        child: Text(
-          label,
-          style: theme.typography.xSmall.copyWith(
-            fontWeight: FontWeight.w600,
-            color: isActive
-                ? theme.colorScheme.primaryForeground
-                : theme.colorScheme.mutedForeground,
-          ),
-        ),
-      ),
     );
   }
 }

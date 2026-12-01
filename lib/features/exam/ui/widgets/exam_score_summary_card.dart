@@ -1,8 +1,12 @@
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_status_pill.dart';
 import '../../models/exam_models.dart';
 
+/// Unified Stitch score ledger card with pass/fail status pill, tabular
+/// monospace score, 3-column KPI strip, and section breakdown.
 class ExamScoreSummaryCard extends StatelessWidget {
   final ExamSubmissionModel submission;
   final ExamPaperModel paper;
@@ -22,6 +26,7 @@ class ExamScoreSummaryCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final isPassed = submission.isPassed;
     final mins = submission.durationSeconds ~/ ExamConstants.secondsPerMinute;
     final secs = submission.durationSeconds % ExamConstants.secondsPerMinute;
@@ -32,8 +37,8 @@ class ExamScoreSummaryCard extends StatelessWidget {
         : 0;
     final sectionStats = _computeSectionStats();
 
-    return Card(
-      padding: const EdgeInsets.all(AppSpacing.md),
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.all16,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -44,48 +49,19 @@ class ExamScoreSummaryCard extends StatelessWidget {
                   paper.title,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: theme.typography.small.copyWith(
-                    fontWeight: FontWeight.w600,
+                  style: context.textStyles.xSmallSemiBold.copyWith(
                     color: theme.colorScheme.mutedForeground,
                   ),
                 ),
               ),
               AppGaps.h8,
-              Container(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: AppSpacing.smPlus,
-                  vertical: AppSpacing.xxs,
-                ),
-                decoration: BoxDecoration(
-                  color:
-                      (isPassed ? context.colors.success : context.colors.error)
-                          .withValues(alpha: 0.14),
-                  borderRadius: AppRadius.borderFull,
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Icon(
-                      isPassed
-                          ? RadixIcons.checkCircled
-                          : RadixIcons.crossCircled,
-                      size: AppIconSize.xs,
-                      color: isPassed
-                          ? context.colors.success
-                          : context.colors.error,
-                    ),
-                    AppGaps.h4,
-                    Text(
-                      isPassed ? l10n.examPassed : l10n.examFailed,
-                      style: theme.typography.xSmall.copyWith(
-                        fontWeight: FontWeight.w700,
-                        color: isPassed
-                            ? context.colors.success
-                            : context.colors.error,
-                      ),
-                    ),
-                  ],
-                ),
+              FlankiStatusPill(
+                label: isPassed ? l10n.examPassed : l10n.examFailed,
+                tone: isPassed ? FlankiPillTone.success : FlankiPillTone.due,
+                icon: isPassed ? LucideIcons.circleCheck : LucideIcons.circleX,
+                borderRadius: AppRadius.borderFull,
+                padding: AppEdgeInsets.h8v4,
+                fontSize: AppTypography.sub,
               ),
             ],
           ),
@@ -93,47 +69,56 @@ class ExamScoreSummaryCard extends StatelessWidget {
           Text(
             l10n.examScorePoints(submission.score),
             style: context.textStyles.display.copyWith(
-              fontFamily: 'JetBrainsMono',
+              fontFamily: AppTypography.fontFamilyMono,
+              fontWeight: FontWeight.w700,
               color: theme.colorScheme.foreground,
+              fontFeatures: const [FontFeature.tabularFigures()],
             ),
           ),
           AppGaps.v12,
           Container(
             padding: const EdgeInsets.only(top: AppSpacing.smPlus),
             decoration: BoxDecoration(
-              border: Border(top: BorderSide(color: theme.colorScheme.border)),
+              border: Border(
+                top: BorderSide(
+                  color: colors.borderHairline,
+                  width: AppDimensions.hairline,
+                ),
+              ),
             ),
             child: IntrinsicHeight(
               child: Row(
                 children: [
                   Expanded(
                     child: _buildStatCell(
+                      context,
                       label: l10n.correctCountStat,
                       value:
                           '${submission.totalCorrect}/${submission.totalQuestions}',
-                      theme: theme,
                     ),
                   ),
-                  VerticalDivider(
-                    width: AppSpacing.md,
-                    color: theme.colorScheme.border,
+                  Container(
+                    width: AppDimensions.hairline,
+                    margin: AppEdgeInsets.h12,
+                    color: colors.borderHairline,
                   ),
                   Expanded(
                     child: _buildStatCell(
+                      context,
                       label: l10n.durationStat,
                       value: durationStr,
-                      theme: theme,
                     ),
                   ),
-                  VerticalDivider(
-                    width: AppSpacing.md,
-                    color: theme.colorScheme.border,
+                  Container(
+                    width: AppDimensions.hairline,
+                    margin: AppEdgeInsets.h12,
+                    color: colors.borderHairline,
                   ),
                   Expanded(
                     child: _buildStatCell(
+                      context,
                       label: l10n.examAccuracyStat,
                       value: '$accuracy%',
-                      theme: theme,
                     ),
                   ),
                 ],
@@ -146,7 +131,10 @@ class ExamScoreSummaryCard extends StatelessWidget {
               padding: const EdgeInsets.only(top: AppSpacing.smPlus),
               decoration: BoxDecoration(
                 border: Border(
-                  top: BorderSide(color: theme.colorScheme.border),
+                  top: BorderSide(
+                    color: colors.borderHairline,
+                    width: AppDimensions.hairline,
+                  ),
                 ),
               ),
               child: Column(
@@ -154,39 +142,34 @@ class ExamScoreSummaryCard extends StatelessWidget {
                 children: [
                   Text(
                     l10n.examSectionBreakdown,
-                    style: theme.typography.xSmall.copyWith(
-                      fontWeight: FontWeight.w600,
+                    style: context.textStyles.xSmallSemiBold.copyWith(
                       color: theme.colorScheme.mutedForeground,
                     ),
                   ),
                   AppGaps.v8,
-                  for (final stat in sectionStats)
-                    Padding(
-                      padding: const EdgeInsets.only(bottom: AppSpacing.xs),
-                      child: Row(
-                        children: [
-                          Expanded(
-                            child: Text(
-                              stat.title,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: theme.typography.xSmall.copyWith(
-                                color: theme.colorScheme.mutedForeground,
-                              ),
-                            ),
+                  for (int i = 0; i < sectionStats.length; i++) ...[
+                    Row(
+                      children: [
+                        Expanded(
+                          child: Text(
+                            sectionStats[i].title,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: context.textStyles.xSmallMuted,
                           ),
-                          AppGaps.h8,
-                          Text(
-                            '${stat.correct}/${stat.total}',
-                            style: theme.typography.xSmall.copyWith(
-                              fontFamily: 'JetBrainsMono',
-                              fontWeight: FontWeight.w600,
-                              color: theme.colorScheme.foreground,
-                            ),
+                        ),
+                        AppGaps.h8,
+                        Text(
+                          '${sectionStats[i].correct}/${sectionStats[i].total}',
+                          style: context.textStyles.monoMetric.copyWith(
+                            fontWeight: FontWeight.w600,
+                            color: theme.colorScheme.foreground,
                           ),
-                        ],
-                      ),
+                        ),
+                      ],
                     ),
+                    if (i < sectionStats.length - 1) AppGaps.v6,
+                  ],
                 ],
               ),
             ),
@@ -196,28 +179,29 @@ class ExamScoreSummaryCard extends StatelessWidget {
     );
   }
 
-  Widget _buildStatCell({
+  Widget _buildStatCell(
+    BuildContext context, {
     required String label,
     required String value,
-    required ThemeData theme,
   }) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
       children: [
         Text(
           label,
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
-          style: theme.typography.xSmall.copyWith(
-            color: theme.colorScheme.mutedForeground,
-          ),
+          style: context.textStyles.subMuted,
         ),
         AppGaps.v2,
         Text(
           value,
-          style: theme.typography.base.copyWith(
-            fontFamily: 'JetBrainsMono',
-            fontWeight: FontWeight.bold,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: context.textStyles.mediumBold.copyWith(
+            fontFamily: AppTypography.fontFamilyMono,
+            fontFeatures: const [FontFeature.tabularFigures()],
           ),
         ),
       ],

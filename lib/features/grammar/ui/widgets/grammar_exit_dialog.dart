@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
 
 class GrammarExitDialog extends StatelessWidget {
   const GrammarExitDialog({super.key});
@@ -27,66 +28,66 @@ class GrammarExitDialog extends StatelessWidget {
           maxWidth: AppDimensions.dialogMaxWidth,
         ),
         margin: AppEdgeInsets.all24,
-        child: Card(
-          child: Padding(
-            padding: AppEdgeInsets.all24,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    Container(
-                      padding: AppEdgeInsets.all8,
-                      decoration: BoxDecoration(
-                        color: colors.error.withValues(alpha: 0.1),
-                        shape: BoxShape.circle,
-                      ),
-                      child: Icon(
-                        LucideIcons.triangleAlert,
-                        size: AppIconSize.md,
-                        color: colors.error,
-                      ),
+        child: FlankiHairlineCard(
+          borderRadius: AppRadius.borderXl,
+          padding: AppEdgeInsets.all24,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  Container(
+                    width: AppDimensions.iconBadgeSize,
+                    height: AppDimensions.iconBadgeSize,
+                    decoration: BoxDecoration(
+                      color: colors.ratingAgainSoft,
+                      borderRadius: AppRadius.borderMd,
                     ),
-                    AppGaps.h12,
-                    Expanded(
-                      child: Text(
-                        l10n.grammarExitDialogTitle,
-                        style: theme.typography.large.copyWith(
-                          fontWeight: FontWeight.bold,
-                        ),
-                      ),
+                    child: Icon(
+                      LucideIcons.triangleAlert,
+                      size: AppIconSize.md,
+                      color: colors.ratingAgainInk,
                     ),
-                  ],
-                ),
-                AppGaps.v12,
-                Text(
-                  l10n.grammarExitDialogContent,
-                  style: theme.typography.small.copyWith(
-                    color: theme.colorScheme.mutedForeground,
-                    height: 1.4,
                   ),
-                ),
-                AppGaps.v24,
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.end,
-                  children: [
-                    OutlineButton(
-                      onPressed: () => Navigator.of(context).pop(),
-                      child: Text(l10n.grammarContinueStudying),
+                  AppGaps.h12,
+                  Expanded(
+                    child: Text(
+                      l10n.grammarExitDialogTitle,
+                      style: theme.typography.large.copyWith(
+                        fontWeight: FontWeight.bold,
+                      ),
                     ),
-                    AppGaps.h8,
-                    DestructiveButton(
-                      onPressed: () {
-                        Navigator.of(context).pop();
-                        context.pop();
-                      },
-                      child: Text(l10n.grammarExitConfirm),
-                    ),
-                  ],
+                  ),
+                ],
+              ),
+              AppGaps.v12,
+              Text(
+                l10n.grammarExitDialogContent,
+                style: theme.typography.small.copyWith(
+                  color: theme.colorScheme.mutedForeground,
+                  height: AppTypography.lineHeightNormal,
                 ),
-              ],
-            ),
+              ),
+              AppGaps.v24,
+              Row(
+                mainAxisAlignment: MainAxisAlignment.end,
+                children: [
+                  OutlineButton(
+                    onPressed: () => Navigator.of(context).pop(),
+                    child: Text(l10n.grammarContinueStudying),
+                  ),
+                  AppGaps.h8,
+                  DestructiveButton(
+                    onPressed: () {
+                      Navigator.of(context).pop();
+                      context.pop();
+                    },
+                    child: Text(l10n.grammarExitConfirm),
+                  ),
+                ],
+              ),
+            ],
           ),
         ),
       ),

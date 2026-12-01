@@ -1,38 +1,103 @@
-import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../core/theme/app_tokens.dart';
+import '../../../core/widgets/flanki_hairline_card.dart';
 import '../../../router/app_router.dart';
 
-class PrivacyPolicyScreen extends HookWidget {
+/// Displays Flanki's privacy policy using unified Stitch hairline cards.
+class PrivacyPolicyScreen extends StatelessWidget {
   const PrivacyPolicyScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
+
+    final sections = [
+      (
+        icon: LucideIcons.hardDrive,
+        title: l10n.privacySection1Title,
+        content: l10n.privacySection1Content,
+      ),
+      (
+        icon: LucideIcons.ban,
+        title: l10n.privacySection2Title,
+        content: l10n.privacySection2Content,
+      ),
+      (
+        icon: LucideIcons.cloud,
+        title: l10n.privacySection3Title,
+        content: l10n.privacySection3Content,
+      ),
+      (
+        icon: LucideIcons.refreshCw,
+        title: l10n.privacySection4Title,
+        content: l10n.privacySection4Content,
+      ),
+      (
+        icon: LucideIcons.bell,
+        title: l10n.privacySection5Title,
+        content: l10n.privacySection5Content,
+      ),
+      (
+        icon: LucideIcons.trash2,
+        title: l10n.privacySection6Title,
+        content: l10n.privacySection6Content,
+      ),
+      (
+        icon: LucideIcons.globe,
+        title: l10n.privacySection7Title,
+        content: l10n.privacySection7Content,
+      ),
+    ];
+
+    final hairline = Divider(
+      height: AppDimensions.hairline,
+      thickness: AppDimensions.hairline,
+      color: colors.borderHairline,
+    );
 
     return Scaffold(
       headers: [
-        AppBar(
-          leading: [
-            IconButton.ghost(
-              icon: const Icon(LucideIcons.arrowLeft, size: AppIconSize.md),
-              onPressed: () {
-                if (context.canPop()) {
-                  context.pop();
-                } else {
-                  context.go(AppRoutes.settings);
-                }
-              },
+        Container(
+          decoration: BoxDecoration(
+            border: Border(
+              bottom: BorderSide(
+                color: colors.borderHairline,
+                width: AppDimensions.hairline,
+              ),
             ),
-          ],
-          title: Text(
-            l10n.privacyPolicy,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: theme.typography.base.copyWith(fontWeight: FontWeight.w600),
+          ),
+          child: AppBar(
+            leading: [
+              ConstrainedBox(
+                constraints: const BoxConstraints(
+                  minWidth: AppDimensions.touchTargetMin,
+                  minHeight: AppDimensions.touchTargetMin,
+                ),
+                child: IconButton.ghost(
+                  icon: const Icon(
+                    LucideIcons.arrowLeft,
+                    size: AppIconSize.md,
+                  ),
+                  onPressed: () {
+                    if (context.canPop()) {
+                      context.pop();
+                    } else {
+                      context.go(AppRoutes.settings);
+                    }
+                  },
+                ),
+              ),
+            ],
+            title: Text(
+              l10n.privacyPolicy,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: context.textStyles.largeBold,
+            ),
           ),
         ),
       ],
@@ -44,23 +109,21 @@ class PrivacyPolicyScreen extends HookWidget {
           child: ListView(
             padding: AppEdgeInsets.all16,
             children: [
-              // Summary Header Card
-              Card(
-                padding: AppEdgeInsets.all20,
+              FlankiHairlineCard(
+                padding: AppEdgeInsets.all16,
                 child: Row(
                   children: [
                     Container(
-                      padding: AppEdgeInsets.all8,
+                      width: AppDimensions.iconBadgeSize,
+                      height: AppDimensions.iconBadgeSize,
                       decoration: BoxDecoration(
-                        color: theme.colorScheme.primary.withValues(
-                          alpha: 0.12,
-                        ),
-                        shape: BoxShape.circle,
+                        color: colors.surfaceSubtle,
+                        borderRadius: AppRadius.borderMd,
                       ),
                       child: Icon(
                         LucideIcons.shieldCheck,
-                        size: AppIconSize.lg,
-                        color: theme.colorScheme.primary,
+                        size: AppIconSize.md,
+                        color: theme.colorScheme.foreground,
                       ),
                     ),
                     AppGaps.h12,
@@ -75,9 +138,7 @@ class PrivacyPolicyScreen extends HookWidget {
                           AppGaps.v2,
                           Text(
                             l10n.privacyPolicyTagline,
-                            style: theme.typography.xSmall.copyWith(
-                              color: theme.colorScheme.mutedForeground,
-                            ),
+                            style: context.textStyles.xSmallMuted,
                           ),
                         ],
                       ),
@@ -86,108 +147,54 @@ class PrivacyPolicyScreen extends HookWidget {
                 ),
               ),
               AppGaps.v16,
-
-              _PolicySectionCard(
-                icon: LucideIcons.hardDrive,
-                title: l10n.privacySection1Title,
-                content: l10n.privacySection1Content,
+              FlankiHairlineCard(
+                padding: AppEdgeInsets.zero,
+                clipAntiAlias: true,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    for (int i = 0; i < sections.length; i++) ...[
+                      Padding(
+                        padding: AppEdgeInsets.all16,
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Row(
+                              children: [
+                                Icon(
+                                  sections[i].icon,
+                                  size: AppIconSize.sm,
+                                  color: theme.colorScheme.mutedForeground,
+                                ),
+                                AppGaps.h8,
+                                Expanded(
+                                  child: Text(
+                                    sections[i].title,
+                                    style: context.textStyles.smallSemiBold,
+                                  ),
+                                ),
+                              ],
+                            ),
+                            AppGaps.v8,
+                            Text(
+                              sections[i].content,
+                              style: context.textStyles.small.copyWith(
+                                color: theme.colorScheme.mutedForeground,
+                                height: AppTypography.lineHeightBody,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                      if (i < sections.length - 1) hairline,
+                    ],
+                  ],
+                ),
               ),
-              AppGaps.v12,
-
-              _PolicySectionCard(
-                icon: LucideIcons.ban,
-                title: l10n.privacySection2Title,
-                content: l10n.privacySection2Content,
-              ),
-              AppGaps.v12,
-
-              _PolicySectionCard(
-                icon: LucideIcons.cloud,
-                title: l10n.privacySection3Title,
-                content: l10n.privacySection3Content,
-              ),
-              AppGaps.v12,
-
-              _PolicySectionCard(
-                icon: LucideIcons.refreshCw,
-                title: l10n.privacySection4Title,
-                content: l10n.privacySection4Content,
-              ),
-              AppGaps.v12,
-
-              _PolicySectionCard(
-                icon: LucideIcons.bell,
-                title: l10n.privacySection5Title,
-                content: l10n.privacySection5Content,
-              ),
-              AppGaps.v12,
-
-              _PolicySectionCard(
-                icon: LucideIcons.trash2,
-                title: l10n.privacySection6Title,
-                content: l10n.privacySection6Content,
-              ),
-              AppGaps.v12,
-
-              _PolicySectionCard(
-                icon: LucideIcons.globe,
-                title: l10n.privacySection7Title,
-                content: l10n.privacySection7Content,
-              ),
-              const SizedBox(height: AppSpacing.xxxl),
+              AppGaps.v32,
             ],
           ),
         ),
-      ),
-    );
-  }
-}
-
-class _PolicySectionCard extends StatelessWidget {
-  final IconData icon;
-  final String title;
-  final String content;
-
-  const _PolicySectionCard({
-    required this.icon,
-    required this.title,
-    required this.content,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-
-    return Card(
-      padding: AppEdgeInsets.all16,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            children: [
-              Icon(
-                icon,
-                size: AppIconSize.sm,
-                color: theme.colorScheme.primary,
-              ),
-              AppGaps.h8,
-              Text(
-                title,
-                style: theme.typography.small.copyWith(
-                  fontWeight: FontWeight.w600,
-                ),
-              ),
-            ],
-          ),
-          AppGaps.v8,
-          Text(
-            content,
-            style: theme.typography.small.copyWith(
-              color: theme.colorScheme.mutedForeground,
-              height: 1.45,
-            ),
-          ),
-        ],
       ),
     );
   }

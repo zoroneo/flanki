@@ -3,6 +3,8 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/config/app_config.dart';
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_status_pill.dart';
 
 class PackageLicense {
   final String package;
@@ -82,9 +84,10 @@ class FlankiLicenseCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
 
-    return Card(
+    return FlankiHairlineCard(
       padding: AppEdgeInsets.all16,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -92,15 +95,16 @@ class FlankiLicenseCard extends StatelessWidget {
           Row(
             children: [
               Container(
-                padding: AppEdgeInsets.all8,
+                width: AppDimensions.iconBadgeSize,
+                height: AppDimensions.iconBadgeSize,
                 decoration: BoxDecoration(
-                  color: theme.colorScheme.primary.withValues(alpha: 0.12),
-                  shape: BoxShape.circle,
+                  color: colors.surfaceSubtle,
+                  borderRadius: AppRadius.borderMd,
                 ),
                 child: Icon(
                   LucideIcons.shieldCheck,
                   size: AppIconSize.md,
-                  color: theme.colorScheme.primary,
+                  color: theme.colorScheme.foreground,
                 ),
               ),
               AppGaps.h12,
@@ -110,33 +114,28 @@ class FlankiLicenseCard extends StatelessWidget {
                   children: [
                     Row(
                       children: [
-                        Text(
-                          AppConfig.appName,
-                          style: context.textStyles.bodySemiBold,
+                        Flexible(
+                          child: Text(
+                            AppConfig.appName,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: context.textStyles.bodySemiBold,
+                          ),
                         ),
                         AppGaps.h8,
-                        Container(
+                        FlankiStatusPill(
+                          label: 'v${AppConfig.version}',
+                          tone: FlankiPillTone.neutral,
+                          borderRadius: AppRadius.borderSm,
                           padding: AppEdgeInsets.h8v4,
-                          decoration: BoxDecoration(
-                            color: theme.colorScheme.muted,
-                            borderRadius: AppRadius.borderSm,
-                          ),
-                          child: Text(
-                            'v${AppConfig.version}',
-                            style: theme.typography.xSmall.copyWith(
-                              color: theme.colorScheme.mutedForeground,
-                              fontWeight: FontWeight.w600,
-                            ),
-                          ),
+                          fontSize: AppTypography.sub,
                         ),
                       ],
                     ),
                     AppGaps.v4,
                     Text(
                       'Copyright © 2026 ZoroNeo. MIT License.',
-                      style: theme.typography.xSmall.copyWith(
-                        color: theme.colorScheme.mutedForeground,
-                      ),
+                      style: context.textStyles.xSmallMuted,
                     ),
                   ],
                 ),
@@ -155,7 +154,11 @@ class FlankiLicenseCard extends StatelessWidget {
           ),
           if (isExpanded) ...[
             AppGaps.v12,
-            const Divider(),
+            Divider(
+              height: AppDimensions.hairline,
+              thickness: AppDimensions.hairline,
+              color: colors.borderHairline,
+            ),
             AppGaps.v12,
             LicenseCodeBlock(
               licenseText: licenseText,
@@ -163,7 +166,8 @@ class FlankiLicenseCard extends StatelessWidget {
                 Clipboard.setData(ClipboardData(text: licenseText));
                 showToast(
                   context: context,
-                  builder: (ctx, overlay) => SurfaceCard(
+                  builder: (ctx, overlay) => FlankiHairlineCard(
+                    padding: AppEdgeInsets.h16v12,
                     child: Basic(
                       title: Text(l10n.licenseCopied),
                       trailing: IconButton.ghost(
@@ -199,9 +203,9 @@ class PackageLicenseCard extends StatelessWidget {
     final theme = Theme.of(context);
     final l10n = context.l10n;
 
-    return Card(
+    return FlankiHairlineCard(
       key: AppWidgetKeys.licensePkg(item.package),
-      padding: EdgeInsets.zero,
+      padding: AppEdgeInsets.zero,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -221,7 +225,7 @@ class PackageLicenseCard extends StatelessWidget {
                   Expanded(
                     child: Text(
                       item.package,
-                      style: theme.typography.small.copyWith(
+                      style: context.textStyles.small.copyWith(
                         fontWeight: FontWeight.w500,
                       ),
                     ),
@@ -251,7 +255,8 @@ class PackageLicenseCard extends StatelessWidget {
                   Clipboard.setData(ClipboardData(text: item.text));
                   showToast(
                     context: context,
-                    builder: (ctx, overlay) => SurfaceCard(
+                    builder: (ctx, overlay) => FlankiHairlineCard(
+                      padding: AppEdgeInsets.h16v12,
                       child: Basic(
                         title: Text(l10n.licenseCopied),
                         trailing: IconButton.ghost(

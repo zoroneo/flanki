@@ -5,12 +5,14 @@ import '../../../../core/theme/app_tokens.dart';
 import '../../models/exam_models.dart';
 import '../../providers/exam_session_notifier.dart';
 
+/// Flat Stitch timer badge with semantic status dot and tabular monospace digits.
 class ExamTimerBadge extends ConsumerWidget {
   const ExamTimerBadge({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final remainingSec = ref.watch(
       examSessionProvider.select((s) => s.remainingSeconds),
     );
@@ -21,37 +23,39 @@ class ExamTimerBadge extends ConsumerWidget {
         '${mins.toString().padLeft(2, '0')}:${secs.toString().padLeft(2, '0')}';
     final isUrgent = remainingSec < ExamConstants.urgentTimerSeconds;
 
-    final urgentColor = theme.colorScheme.destructive;
-    final normalTextColor = theme.colorScheme.foreground;
-    final badgeColor = isUrgent
-        ? urgentColor.withValues(alpha: 0.12)
-        : theme.colorScheme.muted.withValues(alpha: 0.45);
-    final borderColor = isUrgent
-        ? urgentColor.withValues(alpha: 0.4)
-        : theme.colorScheme.border.withValues(alpha: 0.5);
-    final contentColor = isUrgent ? urgentColor : normalTextColor;
+    final dotColor = isUrgent ? colors.ratingAgain : colors.ratingEasy;
+    final bgColor = isUrgent ? colors.ratingAgainSoft : colors.surfaceSubtle;
+    final textColor = isUrgent
+        ? colors.ratingAgainInk
+        : theme.colorScheme.foreground;
 
     return Container(
-      padding: const EdgeInsets.symmetric(
-        horizontal: AppSpacing.md,
-        vertical: AppSpacing.xs,
-      ),
+      padding: AppEdgeInsets.h12v6,
       decoration: BoxDecoration(
-        color: badgeColor,
-        borderRadius: AppRadius.borderFull,
-        border: Border.all(color: borderColor, width: AppDimensions.hairline),
+        color: bgColor,
+        borderRadius: AppRadius.borderMd,
+        border: Border.all(
+          color: colors.borderHairline,
+          width: AppDimensions.hairline,
+        ),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Icon(RadixIcons.clock, size: AppIconSize.sm, color: contentColor),
+          Container(
+            width: AppDimensions.statusDotSize,
+            height: AppDimensions.statusDotSize,
+            decoration: BoxDecoration(
+              color: dotColor,
+              borderRadius: AppRadius.borderFull,
+            ),
+          ),
           AppGaps.h8,
           Text(
             timeStr,
-            style: theme.typography.small.copyWith(
-              fontWeight: FontWeight.w700,
-              color: contentColor,
-              fontFeatures: const [FontFeature.tabularFigures()],
+            style: context.textStyles.code.copyWith(
+              fontWeight: FontWeight.w600,
+              color: textColor,
             ),
           ),
         ],

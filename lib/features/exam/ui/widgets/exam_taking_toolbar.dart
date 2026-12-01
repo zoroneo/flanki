@@ -2,6 +2,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
 
+/// Sticky bottom hairline toolbar for Exam Taking navigation and palette sheet.
 class ExamTakingToolbar extends StatelessWidget {
   final bool isFirst;
   final bool isLast;
@@ -27,48 +28,47 @@ class ExamTakingToolbar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
 
     return Container(
       decoration: BoxDecoration(
-        color: theme.colorScheme.card,
-        border: Border(top: BorderSide(color: theme.colorScheme.border)),
+        color: theme.colorScheme.background,
+        border: Border(
+          top: BorderSide(
+            color: colors.borderHairline,
+            width: AppDimensions.hairline,
+          ),
+        ),
       ),
       child: SafeArea(
         top: false,
         child: Padding(
-          padding: const EdgeInsets.symmetric(
-            horizontal: AppSpacing.pageMobile,
-            vertical: AppSpacing.smPlus,
-          ),
+          padding: AppEdgeInsets.h16v12,
           child: SizedBox(
-            height: AppSpacing.xxxl,
+            height: AppDimensions.touchTargetMin,
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Expanded(
                   child: OutlineButton(
                     alignment: Alignment.center,
-                    size: ButtonSize.small,
-                    density: ButtonDensity.compact,
                     onPressed: isFirst ? null : onPrev,
                     child: Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         const Icon(
-                          RadixIcons.arrowLeft,
-                          size: AppIconSize.xsPlus,
+                          LucideIcons.arrowLeft,
+                          size: AppIconSize.sm,
                         ),
-                        AppGaps.h4,
+                        AppGaps.h6,
                         Flexible(
                           child: Text(
                             l10n.previousQuestion,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: theme.typography.xSmall.copyWith(
-                              fontWeight: FontWeight.w600,
-                            ),
+                            style: context.textStyles.nav,
                           ),
                         ),
                       ],
@@ -76,16 +76,38 @@ class ExamTakingToolbar extends StatelessWidget {
                   ),
                 ),
                 AppGaps.h8,
-                SizedBox(
-                  width: AppSpacing.xxxl,
-                  child: OutlineButton(
-                    alignment: Alignment.center,
-                    size: ButtonSize.small,
-                    density: ButtonDensity.compact,
-                    onPressed: onOpenSheet,
-                    child: const Icon(
-                      RadixIcons.viewGrid,
-                      size: AppIconSize.sm,
+                GestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  onTap: onOpenSheet,
+                  child: MouseRegion(
+                    cursor: SystemMouseCursors.click,
+                    child: Container(
+                      padding: AppEdgeInsets.h12,
+                      decoration: BoxDecoration(
+                        color: colors.surfaceSubtle,
+                        borderRadius: AppRadius.borderMd,
+                        border: Border.all(
+                          color: colors.borderHairline,
+                          width: AppDimensions.hairline,
+                        ),
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(
+                            LucideIcons.layoutGrid,
+                            size: AppIconSize.sm,
+                            color: theme.colorScheme.foreground,
+                          ),
+                          AppGaps.h6,
+                          Text(
+                            '$answeredCount/$totalQuestions',
+                            style: context.textStyles.code.copyWith(
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                        ],
+                      ),
                     ),
                   ),
                 ),
@@ -93,8 +115,6 @@ class ExamTakingToolbar extends StatelessWidget {
                 Expanded(
                   child: PrimaryButton(
                     alignment: Alignment.center,
-                    size: ButtonSize.small,
-                    density: ButtonDensity.compact,
                     onPressed: isLast ? onSubmit : onNext,
                     child: Row(
                       mainAxisAlignment: MainAxisAlignment.center,
@@ -105,15 +125,13 @@ class ExamTakingToolbar extends StatelessWidget {
                             isLast ? l10n.submitExam : l10n.nextQuestion,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: theme.typography.xSmall.copyWith(
-                              fontWeight: FontWeight.w700,
-                            ),
+                            style: context.textStyles.navBold,
                           ),
                         ),
-                        AppGaps.h4,
+                        AppGaps.h6,
                         Icon(
-                          isLast ? RadixIcons.check : RadixIcons.arrowRight,
-                          size: AppIconSize.xsPlus,
+                          isLast ? LucideIcons.check : LucideIcons.arrowRight,
+                          size: AppIconSize.sm,
                         ),
                       ],
                     ),

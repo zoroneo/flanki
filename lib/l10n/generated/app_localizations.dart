@@ -4609,6 +4609,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No matching entries found.'**
   String get grammarCheatsheetNoMatches;
+
+  /// No description provided for @examCountPill.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} exams'**
+  String examCountPill(int count);
+
+  /// No description provided for @examWrongStripDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} mistakes to review'**
+  String examWrongStripDesc(int count);
+
+  /// No description provided for @examReviewAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Review'**
+  String get examReviewAction;
+
+  /// No description provided for @examDownloadedBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloaded'**
+  String get examDownloadedBadge;
+
+  /// No description provided for @examNotDownloadedBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Not downloaded'**
+  String get examNotDownloadedBadge;
+
+  /// No description provided for @examLatestScoreLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Last: {score}/{total}'**
+  String examLatestScoreLabel(int score, int total);
 }
 
 class _AppLocalizationsDelegate

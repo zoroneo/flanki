@@ -75,24 +75,15 @@ class CustomStudyModal extends HookWidget {
             : const BorderRadius.vertical(top: Radius.circular(AppSpacing.lg)),
         border: isDesktopMode
             ? Border.all(
-                color: theme.colorScheme.border,
+                color: context.colors.borderHairline,
                 width: AppDimensions.hairline,
               )
             : Border(
                 top: BorderSide(
-                  color: theme.colorScheme.border,
+                  color: context.colors.borderHairline,
                   width: AppDimensions.hairline,
                 ),
               ),
-        boxShadow: [
-          BoxShadow(
-            color: AppColors.black.withValues(
-              alpha: isDesktopMode ? 0.2 : 0.15,
-            ),
-            blurRadius: isDesktopMode ? 24 : 16,
-            offset: isDesktopMode ? const Offset(0, 8) : const Offset(0, -4),
-          ),
-        ],
       ),
       child: SafeArea(
         top: false,

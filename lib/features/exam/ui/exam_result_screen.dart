@@ -5,6 +5,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../core/extensions/responsive_extensions.dart';
 import '../../../core/theme/app_tokens.dart';
+import '../../../core/widgets/flanki_hairline_card.dart';
 import '../../../router/app_router.dart';
 import '../data/exam_repository.dart';
 import '../models/exam_models.dart';
@@ -171,16 +172,59 @@ class ExamResultScreen extends HookConsumerWidget {
       onSectionChanged: (s) => selectedSectionId.value = s,
     );
 
+    final colors = context.colors;
+    final submittedLocal = sub.submittedAt.toLocal();
+    final timeStr =
+        '${submittedLocal.day.toString().padLeft(2, '0')}/${submittedLocal.month.toString().padLeft(2, '0')} · ${submittedLocal.hour.toString().padLeft(2, '0')}:${submittedLocal.minute.toString().padLeft(2, '0')}';
+
     return Scaffold(
       headers: [
-        AppBar(
-          leading: [
-            IconButton.ghost(
-              icon: const Icon(RadixIcons.arrowLeft, size: AppIconSize.smPlus),
-              onPressed: () => context.go(AppRoutes.exams),
+        Container(
+          decoration: BoxDecoration(
+            border: Border(
+              bottom: BorderSide(
+                color: colors.borderHairline,
+                width: AppDimensions.hairline,
+              ),
             ),
-          ],
-          title: Text(l10n.examResultTitle),
+          ),
+          child: AppBar(
+            leading: [
+              ConstrainedBox(
+                constraints: const BoxConstraints(
+                  minWidth: AppDimensions.touchTargetMin,
+                  minHeight: AppDimensions.touchTargetMin,
+                ),
+                child: IconButton.ghost(
+                  icon: const Icon(
+                    LucideIcons.arrowLeft,
+                    size: AppIconSize.md,
+                  ),
+                  onPressed: () {
+                    if (context.canPop()) {
+                      context.pop();
+                    } else {
+                      context.go(AppRoutes.exams);
+                    }
+                  },
+                ),
+              ),
+            ],
+            title: Text(
+              l10n.examResultTitle,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: context.textStyles.largeBold,
+            ),
+            trailing: [
+              Text(
+                timeStr,
+                style: context.textStyles.xSmallMuted.copyWith(
+                  fontFeatures: const [FontFeature.tabularFigures()],
+                ),
+              ),
+            ],
+          ),
         ),
       ],
       child: SafeArea(
@@ -271,8 +315,8 @@ class ExamResultScreen extends HookConsumerWidget {
   ) {
     if (filtered.isEmpty) {
       return SliverToBoxAdapter(
-        child: Card(
-          padding: const EdgeInsets.all(AppSpacing.xl),
+        child: FlankiHairlineCard(
+          padding: AppEdgeInsets.all24,
           child: Center(
             child: Text(
               l10n.examFilterEmpty,

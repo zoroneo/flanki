@@ -2,10 +2,13 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_status_pill.dart';
 import '../../models/exam_models.dart';
 import 'exam_audio_player_bar.dart';
 import 'exam_media_widgets.dart';
 
+/// Stitch hairline result review card with answer contrast and explanation quote.
 class ExamQuestionResultCard extends HookWidget {
   final ExamQuestionModel question;
   final String? userAnswer;
@@ -23,6 +26,7 @@ class ExamQuestionResultCard extends HookWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final showAudio = useState(false);
     final userAns = userAnswer;
     final hasAnswered = userAns != null && userAns.trim().isNotEmpty;
@@ -37,13 +41,12 @@ class ExamQuestionResultCard extends HookWidget {
 
     return Padding(
       padding: const EdgeInsets.only(bottom: AppSpacing.smPlus),
-      child: Card(
-        padding: const EdgeInsets.all(AppSpacing.md),
+      child: FlankiHairlineCard(
+        padding: AppEdgeInsets.all16,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 Expanded(
                   child: Text(
@@ -52,39 +55,63 @@ class ExamQuestionResultCard extends HookWidget {
                         : l10n.questionNumberPrefix(question.questionNumber),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: theme.typography.xSmall.copyWith(
-                      fontWeight: FontWeight.w600,
+                    style: context.textStyles.xSmallSemiBold.copyWith(
                       color: theme.colorScheme.mutedForeground,
+                      fontFeatures: const [FontFeature.tabularFigures()],
                     ),
                   ),
                 ),
                 AppGaps.h8,
                 if (hasAudio) ...[
-                  OutlineButton(
-                    size: ButtonSize.xSmall,
-                    density: ButtonDensity.compact,
-                    onPressed: () => showAudio.value = !showAudio.value,
-                    child: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        const Icon(LucideIcons.volume2, size: AppIconSize.xs),
-                        AppGaps.h4,
-                        Text(
-                          l10n.examReplayAudio,
-                          style: theme.typography.xSmall.copyWith(
-                            fontWeight: FontWeight.w600,
+                  GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onTap: () => showAudio.value = !showAudio.value,
+                    child: MouseRegion(
+                      cursor: SystemMouseCursors.click,
+                      child: Container(
+                        padding: AppEdgeInsets.h8v4,
+                        decoration: BoxDecoration(
+                          color: colors.surfaceSubtle,
+                          borderRadius: AppRadius.borderMd,
+                          border: Border.all(
+                            color: colors.borderHairline,
+                            width: AppDimensions.hairline,
                           ),
                         ),
-                      ],
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Icon(
+                              LucideIcons.volume2,
+                              size: AppIconSize.xs,
+                              color: theme.colorScheme.foreground,
+                            ),
+                            AppGaps.h4,
+                            Text(
+                              l10n.examReplayAudio,
+                              style: context.textStyles.subSemiBold,
+                            ),
+                          ],
+                        ),
+                      ),
                     ),
                   ),
                   AppGaps.h8,
                 ],
-                _buildStatusBadge(
-                  theme: theme,
-                  context: context,
-                  isCorrect: isCorrect,
-                  hasAnswered: hasAnswered,
+                FlankiStatusPill(
+                  label: isCorrect
+                      ? l10n.correctBadge
+                      : (!hasAnswered
+                            ? l10n.examFilterUnanswered
+                            : l10n.incorrectBadge),
+                  tone: isCorrect
+                      ? FlankiPillTone.success
+                      : (!hasAnswered
+                            ? FlankiPillTone.neutral
+                            : FlankiPillTone.due),
+                  borderRadius: AppRadius.borderFull,
+                  padding: AppEdgeInsets.h8v4,
+                  fontSize: AppTypography.sub,
                 ),
               ],
             ),
@@ -96,19 +123,22 @@ class ExamQuestionResultCard extends HookWidget {
               AppGaps.v8,
               ExamMediaImage(imageUrl: question.imageUrl!, maxHeight: 180),
             ],
-            AppGaps.v8,
+            AppGaps.v10,
             ExamRichText(
               content: question.questionText,
-              style: theme.typography.small.copyWith(
-                fontWeight: FontWeight.w600,
+              style: context.textStyles.mediumSemiBold.copyWith(
+                height: AppTypography.lineHeightBody,
               ),
             ),
             AppGaps.v12,
             Container(
-              padding: const EdgeInsets.symmetric(vertical: AppSpacing.sm),
+              padding: AppEdgeInsets.v10,
               decoration: BoxDecoration(
                 border: Border.symmetric(
-                  horizontal: BorderSide(color: theme.colorScheme.border),
+                  horizontal: BorderSide(
+                    color: colors.borderHairline,
+                    width: AppDimensions.hairline,
+                  ),
                 ),
               ),
               child: Column(
@@ -118,7 +148,8 @@ class ExamQuestionResultCard extends HookWidget {
                     children: [
                       Text(
                         l10n.examUserPickLabel,
-                        style: theme.typography.xSmall.copyWith(
+                        style: context.textStyles.nav.copyWith(
+                          fontWeight: FontWeight.w400,
                           color: theme.colorScheme.mutedForeground,
                         ),
                       ),
@@ -126,14 +157,16 @@ class ExamQuestionResultCard extends HookWidget {
                       Expanded(
                         child: Text(
                           hasAnswered
-                              ? '$userAns. $userOptionText'
+                              ? (userOptionText.isNotEmpty
+                                    ? '$userAns. $userOptionText'
+                                    : userAns)
                               : l10n.unansweredPlaceholder,
                           textAlign: TextAlign.end,
-                          style: theme.typography.xSmall.copyWith(
-                            fontWeight: FontWeight.w600,
+                          style: context.textStyles.nav.copyWith(
+                            fontWeight: FontWeight.w500,
                             color: isCorrect
-                                ? context.colors.success
-                                : context.colors.error,
+                                ? colors.ratingEasyInk
+                                : colors.ratingAgainInk,
                           ),
                         ),
                       ),
@@ -146,18 +179,21 @@ class ExamQuestionResultCard extends HookWidget {
                       children: [
                         Text(
                           l10n.examCorrectAnswerLabel,
-                          style: theme.typography.xSmall.copyWith(
+                          style: context.textStyles.nav.copyWith(
+                            fontWeight: FontWeight.w400,
                             color: theme.colorScheme.mutedForeground,
                           ),
                         ),
                         AppGaps.h12,
                         Expanded(
                           child: Text(
-                            '${question.correctAnswer}. $correctOptionText',
+                            correctOptionText.isNotEmpty
+                                ? '${question.correctAnswer}. $correctOptionText'
+                                : question.correctAnswer,
                             textAlign: TextAlign.end,
-                            style: theme.typography.xSmall.copyWith(
-                              fontWeight: FontWeight.w700,
-                              color: context.colors.success,
+                            style: context.textStyles.nav.copyWith(
+                              fontWeight: FontWeight.w600,
+                              color: colors.ratingEasyInk,
                             ),
                           ),
                         ),
@@ -182,7 +218,9 @@ class ExamQuestionResultCard extends HookWidget {
                 ),
                 child: ExamRichText(
                   content: l10n.explanationPrefix(question.explanation),
-                  style: theme.typography.xSmall.copyWith(
+                  style: context.textStyles.nav.copyWith(
+                    fontWeight: FontWeight.w400,
+                    height: AppTypography.lineHeightBody,
                     color: theme.colorScheme.mutedForeground,
                   ),
                 ),
@@ -190,55 +228,6 @@ class ExamQuestionResultCard extends HookWidget {
             ],
           ],
         ),
-      ),
-    );
-  }
-
-  Widget _buildStatusBadge({
-    required ThemeData theme,
-    required BuildContext context,
-    required bool isCorrect,
-    required bool hasAnswered,
-  }) {
-    final Color color;
-    final IconData icon;
-    final String label;
-    if (isCorrect) {
-      color = context.colors.success;
-      icon = RadixIcons.checkCircled;
-      label = l10n.correctBadge;
-    } else if (!hasAnswered) {
-      color = theme.colorScheme.mutedForeground;
-      icon = RadixIcons.minusCircled;
-      label = l10n.examFilterUnanswered;
-    } else {
-      color = context.colors.error;
-      icon = RadixIcons.crossCircled;
-      label = l10n.incorrectBadge;
-    }
-
-    return Container(
-      padding: const EdgeInsets.symmetric(
-        horizontal: AppSpacing.sm,
-        vertical: AppSpacing.xxs,
-      ),
-      decoration: BoxDecoration(
-        color: color.withValues(alpha: 0.12),
-        borderRadius: AppRadius.borderFull,
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Icon(icon, size: AppIconSize.xs, color: color),
-          AppGaps.h4,
-          Text(
-            label,
-            style: theme.typography.xSmall.copyWith(
-              color: color,
-              fontWeight: FontWeight.bold,
-            ),
-          ),
-        ],
       ),
     );
   }

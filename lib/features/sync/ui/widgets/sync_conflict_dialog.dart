@@ -215,17 +215,10 @@ class SyncConflictDialog extends StatelessWidget {
           ),
           border: Border(
             top: BorderSide(
-              color: theme.colorScheme.border,
+              color: context.colors.borderHairline,
               width: AppDimensions.hairline,
             ),
           ),
-          boxShadow: [
-            BoxShadow(
-              color: AppColors.black.withValues(alpha: 0.18),
-              blurRadius: 20,
-              offset: const Offset(0, -6),
-            ),
-          ],
         ),
         child: SafeArea(
           top: false,

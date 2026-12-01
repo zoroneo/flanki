@@ -98,14 +98,14 @@ class ExamAudioPlayerBar extends HookWidget {
     );
 
     return Container(
-      padding: const EdgeInsets.symmetric(
-        horizontal: AppSpacing.smPlus,
-        vertical: AppSpacing.xs,
-      ),
+      padding: AppEdgeInsets.h12v8,
       decoration: BoxDecoration(
         color: theme.colorScheme.card,
-        borderRadius: AppRadius.borderMd,
-        border: Border.all(color: theme.colorScheme.border),
+        borderRadius: AppRadius.borderLg,
+        border: Border.all(
+          color: context.colors.borderHairline,
+          width: AppDimensions.hairline,
+        ),
       ),
       child: m.Material(
         type: m.MaterialType.transparency,

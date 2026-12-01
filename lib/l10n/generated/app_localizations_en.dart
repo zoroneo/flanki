@@ -2586,4 +2586,28 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get grammarCheatsheetNoMatches => 'No matching entries found.';
+
+  @override
+  String examCountPill(int count) {
+    return '$count exams';
+  }
+
+  @override
+  String examWrongStripDesc(int count) {
+    return '$count mistakes to review';
+  }
+
+  @override
+  String get examReviewAction => 'Review';
+
+  @override
+  String get examDownloadedBadge => 'Downloaded';
+
+  @override
+  String get examNotDownloadedBadge => 'Not downloaded';
+
+  @override
+  String examLatestScoreLabel(int score, int total) {
+    return 'Last: $score/$total';
+  }
 }

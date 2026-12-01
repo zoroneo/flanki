@@ -1853,5 +1853,27 @@
   "grammarCheatsheetTabTables": "Reference Tables",
   "grammarCheatsheetTabFormulas": "Formulas & Traps",
   "grammarCheatsheetSearchHint": "Filter verbs, pairs, formulas...",
-  "grammarCheatsheetNoMatches": "No matching entries found."
+  "grammarCheatsheetNoMatches": "No matching entries found.",
+  "examCountPill": "{count} exams",
+  "@examCountPill": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "examWrongStripDesc": "{count} mistakes to review",
+  "@examWrongStripDesc": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "examReviewAction": "Review",
+  "examDownloadedBadge": "Downloaded",
+  "examNotDownloadedBadge": "Not downloaded",
+  "examLatestScoreLabel": "Last: {score}/{total}",
+  "@examLatestScoreLabel": {
+    "placeholders": {
+      "score": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  }
 }

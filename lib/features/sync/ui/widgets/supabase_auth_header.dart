@@ -84,17 +84,6 @@ class SupabaseAuthHeader extends StatelessWidget {
                           ? theme.colorScheme.background
                           : AppColors.transparent,
                       borderRadius: AppRadius.borderSm,
-                      boxShadow: !isSignUp
-                          ? [
-                              BoxShadow(
-                                color: theme.colorScheme.foreground.withValues(
-                                  alpha: 0.05,
-                                ),
-                                blurRadius: 4,
-                                offset: const Offset(0, 1),
-                              ),
-                            ]
-                          : null,
                     ),
                     alignment: Alignment.center,
                     child: Text(
@@ -125,17 +114,6 @@ class SupabaseAuthHeader extends StatelessWidget {
                           ? theme.colorScheme.background
                           : AppColors.transparent,
                       borderRadius: AppRadius.borderSm,
-                      boxShadow: isSignUp
-                          ? [
-                              BoxShadow(
-                                color: theme.colorScheme.foreground.withValues(
-                                  alpha: 0.05,
-                                ),
-                                blurRadius: 4,
-                                offset: const Offset(0, 1),
-                              ),
-                            ]
-                          : null,
                     ),
                     alignment: Alignment.center,
                     child: Text(

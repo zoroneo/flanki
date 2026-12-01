@@ -236,15 +236,19 @@ class ExamTakingScreen extends HookConsumerWidget {
                   children: [
                     Align(
                       alignment: Alignment.centerLeft,
-                      child: IconButton.ghost(
-                        size: ButtonSize.small,
-                        density: ButtonDensity.compact,
-                        icon: const Icon(
-                          RadixIcons.arrowLeft,
-                          size: AppIconSize.sm,
+                      child: ConstrainedBox(
+                        constraints: const BoxConstraints(
+                          minWidth: AppDimensions.touchTargetMin,
+                          minHeight: AppDimensions.touchTargetMin,
                         ),
-                        onPressed: () =>
-                            ExamTakingDialogs.showConfirmExit(context),
+                        child: IconButton.ghost(
+                          icon: const Icon(
+                            LucideIcons.x,
+                            size: AppIconSize.md,
+                          ),
+                          onPressed: () =>
+                              ExamTakingDialogs.showConfirmExit(context),
+                        ),
                       ),
                     ),
                     Align(
@@ -255,14 +259,12 @@ class ExamTakingScreen extends HookConsumerWidget {
                     ),
                     Align(
                       alignment: Alignment.centerRight,
-                      child: PrimaryButton(
-                        size: ButtonSize.normal,
+                      child: OutlineButton(
+                        size: ButtonSize.small,
                         onPressed: triggerConfirmSubmit,
                         child: Text(
                           l10n.submitExam,
-                          style: theme.typography.small.copyWith(
-                            fontWeight: FontWeight.w600,
-                          ),
+                          style: context.textStyles.nav,
                         ),
                       ),
                     ),
