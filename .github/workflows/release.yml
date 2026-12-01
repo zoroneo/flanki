@@ -104,7 +104,11 @@ jobs:
       - name: Package macOS App
         run: |
           cd build/macos/Build/Products/Release
-          zip -r "$GITHUB_WORKSPACE/flanki-macos.zip" Flanki.app
+          ditto -c -k --sequesterRsrc --keepParent Flanki.app "$GITHUB_WORKSPACE/flanki-macos.zip"
+          mkdir -p /tmp/verify-macos
+          ditto -x -k "$GITHUB_WORKSPACE/flanki-macos.zip" /tmp/verify-macos
+          codesign --verify --deep --strict /tmp/verify-macos/Flanki.app
+          rm -rf /tmp/verify-macos
 
       - name: Upload macOS Artifacts
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6

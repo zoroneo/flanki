@@ -260,41 +260,70 @@ class AppDatabase extends _$AppDatabase {
     onCreate: (m) => m.createAll(),
     onUpgrade: (m, from, to) async {
       if (from < 2) {
-        await m.createTable(grammarProgressEntries);
+        await _createTableIfMissing(m, grammarProgressEntries);
       }
       if (from < 3) {
-        await m.createTable(syncOutbox);
-        await m.createTable(syncCursors);
-        await m.addColumn(decks, decks.updatedAtHlc);
-        await m.addColumn(decks, decks.isDeleted);
-        await m.addColumn(cards, cards.updatedAtHlc);
-        await m.addColumn(cards, cards.isDeleted);
-        await m.addColumn(reviewLogs, reviewLogs.clientLogId);
-        await m.addColumn(
+        await _createTableIfMissing(m, syncOutbox);
+        await _createTableIfMissing(m, syncCursors);
+        await _addColumnIfMissing(m, decks, decks.updatedAtHlc);
+        await _addColumnIfMissing(m, decks, decks.isDeleted);
+        await _addColumnIfMissing(m, cards, cards.updatedAtHlc);
+        await _addColumnIfMissing(m, cards, cards.isDeleted);
+        await _addColumnIfMissing(m, reviewLogs, reviewLogs.clientLogId);
+        await _addColumnIfMissing(
+          m,
           grammarProgressEntries,
           grammarProgressEntries.updatedAtHlc,
         );
-        await m.addColumn(
+        await _addColumnIfMissing(
+          m,
           grammarProgressEntries,
           grammarProgressEntries.isDeleted,
         );
       }
       if (from < 4) {
-        await m.createTable(examPapers);
-        await m.createTable(examSections);
-        await m.createTable(examQuestions);
-        await m.createTable(examSubmissions);
-        await m.createTable(wrongQuestionNotebook);
+        await _createTableIfMissing(m, examPapers);
+        await _createTableIfMissing(m, examSections);
+        await _createTableIfMissing(m, examQuestions);
+        await _createTableIfMissing(m, examSubmissions);
+        await _createTableIfMissing(m, wrongQuestionNotebook);
       }
       if (from < 5) {
-        await m.createTable(userMedia);
+        await _createTableIfMissing(m, userMedia);
       }
       if (from < 6) {
-        await m.addColumn(decks, decks.isSyncEnabled);
+        await _addColumnIfMissing(m, decks, decks.isSyncEnabled);
       }
       if (from < 7) {
-        await m.addColumn(examQuestions, examQuestions.imageUrl);
+        await _addColumnIfMissing(m, examQuestions, examQuestions.imageUrl);
       }
     },
   );
+
+  Future<void> _createTableIfMissing(
+    Migrator m,
+    TableInfo<Table, dynamic> table,
+  ) async {
+    final rows = await customSelect(
+      "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?",
+      variables: [Variable.withString(table.actualTableName)],
+    ).get();
+    if (rows.isEmpty) {
+      await m.createTable(table);
+    }
+  }
+
+  Future<void> _addColumnIfMissing(
+    Migrator m,
+    TableInfo<Table, dynamic> table,
+    GeneratedColumn column,
+  ) async {
+    final cols = await customSelect(
+      'PRAGMA table_info("${table.actualTableName}")',
+    ).get();
+    final exists = cols.any((row) => row.read<String>('name') == column.$name);
+    if (!exists) {
+      await m.addColumn(table, column);
+    }
+  }
 }
