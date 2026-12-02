@@ -111,6 +111,7 @@ class CardBrowserScreen extends HookConsumerWidget {
         filteredCards: filteredCards,
         selectedCardId: selectedCardId,
         searchController: searchController,
+        onEditCard: openCardDetail,
       ),
       mobile: (context) => BrowserMobileLayout(
         theme: theme,

@@ -1,63 +1,64 @@
+import 'dart:math' as math;
+
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/models/card.dart';
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_status_pill.dart';
+import '../../../../core/widgets/rich_card_content.dart';
 import '../../providers/card_browser_notifier.dart';
-
-import 'package:flanki/core/widgets/rich_card_content.dart';
 
 class DesktopCardDetailPane extends HookWidget {
   final CardModel card;
   final String? deckTitle;
   final CardBrowserNotifier browserNotifier;
+  final VoidCallback? onEdit;
 
   const DesktopCardDetailPane({
     super.key,
     required this.card,
     this.deckTitle,
     required this.browserNotifier,
+    this.onEdit,
   });
+
+  static const int _matureThresholdDays = 21;
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
-    final showAnswer = useState(false);
     final userTypedAnswer = useState('');
 
     useEffect(() {
-      showAnswer.value = false;
       userTypedAnswer.value = '';
       return null;
     }, [card.id]);
 
     return Column(
       children: [
-        _buildTopActionBar(context, theme, l10n),
+        _buildTopActionBar(context, theme, colors, l10n),
+        const Divider(height: AppDimensions.hairline),
         Expanded(
           child: SingleChildScrollView(
             padding: AppEdgeInsets.all24,
             child: Center(
               child: ConstrainedBox(
-                constraints: const BoxConstraints(
-                  maxWidth: AppDimensions.contentMaxWidth,
-                ),
+                constraints: const BoxConstraints(maxWidth: 760),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    _buildFrontSection(
+                    _buildUnifiedContentCard(
+                      context,
                       theme,
                       l10n,
-                      showAnswer,
                       userTypedAnswer,
                     ),
-                    if (showAnswer.value) ...[
-                      AppGaps.v20,
-                      _buildBackSection(theme, l10n, userTypedAnswer),
-                    ],
-                    AppGaps.v24,
-                    _buildFsrsMetricsGrid(theme, l10n),
+                    AppGaps.v20,
+                    _buildFsrsInspectorCard(context, theme, colors, l10n),
                   ],
                 ),
               ),
@@ -71,251 +72,323 @@ class DesktopCardDetailPane extends HookWidget {
   Widget _buildTopActionBar(
     BuildContext context,
     ThemeData theme,
-    dynamic l10n,
+    AppColorsExtension colors,
+    AppLocalizations l10n,
   ) {
+    final noteTypeLabel = card.noteType == NoteType.cloze
+        ? l10n.clozeNoteType
+        : l10n.basicNoteType;
+
     return Container(
-      padding: const EdgeInsets.symmetric(
-        horizontal: AppSpacing.lg,
-        vertical: AppSpacing.smPlus,
-      ),
-      decoration: BoxDecoration(
-        color: theme.colorScheme.background,
-        border: Border(bottom: BorderSide(color: theme.colorScheme.border)),
-      ),
+      height: 56,
+      padding: const EdgeInsets.symmetric(horizontal: AppSpacing.xl),
+      color: theme.colorScheme.background,
       child: Row(
         children: [
-          Container(
-            padding: AppEdgeInsets.h8v4,
-            decoration: BoxDecoration(
-              color: theme.colorScheme.primary.withValues(alpha: 0.12),
-              borderRadius: AppRadius.borderSm,
-            ),
-            child: Text(
-              deckTitle ?? card.deckId,
-              style: context.textStyles.xSmallSemiBold.copyWith(
-                color: theme.colorScheme.primary,
-              ),
+          Flexible(
+            child: FlankiStatusPill(
+              label: deckTitle ?? card.deckId,
+              tone: FlankiPillTone.brandSoft,
+              foregroundColor: theme.colorScheme.foreground,
+              padding: AppEdgeInsets.h8v4,
+              fontSize: AppTypography.xSmall,
             ),
           ),
           AppGaps.h8,
-          if (card.noteType == NoteType.cloze)
-            Container(
-              padding: AppEdgeInsets.h8v4,
-              decoration: BoxDecoration(
-                color: theme.colorScheme.muted,
-                borderRadius: AppRadius.borderSm,
-              ),
-              child: Text(
-                l10n.clozeDeletion,
-                style: context.textStyles.xSmallSemiBold,
-              ),
-            ),
+          FlankiStatusPill(
+            label: noteTypeLabel,
+            tone: FlankiPillTone.neutral,
+            foregroundColor: theme.colorScheme.mutedForeground,
+            padding: AppEdgeInsets.h8v4,
+            fontSize: AppTypography.xSmall,
+          ),
           const Spacer(),
-          OutlineButton(
+          if (onEdit != null) ...[
+            GhostButton(
+              size: ButtonSize.small,
+              leading: const Icon(LucideIcons.pencil, size: AppIconSize.sm),
+              onPressed: onEdit,
+              child: Text(l10n.editCardContent, maxLines: 1, softWrap: false),
+            ),
+            AppGaps.h4,
+          ],
+          GhostButton(
             size: ButtonSize.small,
             leading: Icon(
-              card.isSuspended ? LucideIcons.play : LucideIcons.pause,
+              card.isSuspended ? LucideIcons.play : LucideIcons.circlePause,
               size: AppIconSize.sm,
             ),
+            onPressed: () => browserNotifier.toggleCardSuspend(card.id),
             child: Text(
               card.isSuspended ? l10n.unsuspendCard : l10n.suspendCard,
+              maxLines: 1,
+              softWrap: false,
             ),
-            onPressed: () => browserNotifier.toggleCardSuspend(card.id),
           ),
-          AppGaps.h8,
-          DestructiveButton(
-            size: ButtonSize.small,
-            leading: const Icon(LucideIcons.trash2, size: AppIconSize.sm),
-            child: Text(l10n.delete),
-            onPressed: () => browserNotifier.deleteCard(card.id),
+          AppGaps.h4,
+          Tooltip(
+            tooltip: (context) => TooltipContainer(child: Text(l10n.delete)),
+            child: SizedBox(
+              width: 36,
+              height: 36,
+              child: IconButton.ghost(
+                icon: Icon(
+                  LucideIcons.trash2,
+                  size: 18,
+                  color: colors.ratingAgainInk,
+                ),
+                onPressed: () => browserNotifier.deleteCard(card.id),
+              ),
+            ),
           ),
         ],
       ),
     );
   }
 
-  Widget _buildFrontSection(
+  Widget _buildUnifiedContentCard(
+    BuildContext context,
     ThemeData theme,
-    dynamic l10n,
-    ValueNotifier<bool> showAnswer,
+    AppLocalizations l10n,
     ValueNotifier<String> userTypedAnswer,
   ) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Row(
-          children: [
-            const Icon(LucideIcons.fileQuestion, size: AppIconSize.sm),
-            AppGaps.h8,
-            Text(
-              l10n.frontSide,
-              style: theme.typography.xSmall.copyWith(
-                fontWeight: FontWeight.w700,
-                letterSpacing: 0.5,
-                color: theme.colorScheme.mutedForeground,
-              ),
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.zero,
+      clipAntiAlias: true,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Padding(
+            padding: AppEdgeInsets.all24,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  l10n.frontSide,
+                  style: context.textStyles.xSmallSemiBold.copyWith(
+                    color: theme.colorScheme.mutedForeground,
+                  ),
+                ),
+                AppGaps.v12,
+                RichCardContent(
+                  content: card.front,
+                  textAlign: TextAlign.left,
+                  typedAnswer: userTypedAnswer.value,
+                  onAnswerChanged: (v) => userTypedAnswer.value = v,
+                ),
+              ],
             ),
-            const Spacer(),
-            GhostButton(
-              size: ButtonSize.small,
-              leading: Icon(
-                showAnswer.value ? LucideIcons.eyeOff : LucideIcons.eye,
-                size: AppIconSize.sm,
-              ),
-              child: Text(showAnswer.value ? l10n.hideAnswer : l10n.showAnswer),
-              onPressed: () => showAnswer.value = !showAnswer.value,
-            ),
-          ],
-        ),
-        AppGaps.v8,
-        SurfaceCard(
-          padding: AppEdgeInsets.all20,
-          child: RichCardContent(
-            content: card.front,
-            textAlign: TextAlign.left,
-            typedAnswer: userTypedAnswer.value,
-            onAnswerChanged: (v) => userTypedAnswer.value = v,
-            onSubmitAnswer: () => showAnswer.value = true,
           ),
-        ),
-      ],
+          const Divider(height: AppDimensions.hairline),
+          Padding(
+            padding: AppEdgeInsets.all24,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  l10n.backSide,
+                  style: context.textStyles.xSmallSemiBold.copyWith(
+                    color: theme.colorScheme.mutedForeground,
+                  ),
+                ),
+                AppGaps.v12,
+                RichCardContent(
+                  content: card.back,
+                  textAlign: TextAlign.left,
+                  typedAnswer: userTypedAnswer.value,
+                ),
+                if (card.tags.isNotEmpty) ...[
+                  AppGaps.v12,
+                  Wrap(
+                    spacing: AppSpacing.sm,
+                    runSpacing: AppSpacing.s6,
+                    children: card.tags
+                        .map(
+                          (tag) => FlankiStatusPill(
+                            label: tag,
+                            tone: FlankiPillTone.neutral,
+                            foregroundColor: theme.colorScheme.mutedForeground,
+                            padding: AppEdgeInsets.h8v2,
+                            fontSize: AppTypography.xSmall,
+                          ),
+                        )
+                        .toList(growable: false),
+                  ),
+                ],
+              ],
+            ),
+          ),
+        ],
+      ),
     );
   }
 
-  Widget _buildBackSection(
+  Widget _buildFsrsInspectorCard(
+    BuildContext context,
     ThemeData theme,
-    dynamic l10n,
-    ValueNotifier<String> userTypedAnswer,
+    AppColorsExtension colors,
+    AppLocalizations l10n,
   ) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Row(
-          children: [
-            const Icon(LucideIcons.circleCheck, size: AppIconSize.sm),
-            AppGaps.h8,
-            Text(
-              l10n.backSide,
-              style: theme.typography.xSmall.copyWith(
-                fontWeight: FontWeight.w700,
-                letterSpacing: 0.5,
-                color: theme.colorScheme.mutedForeground,
-              ),
+    final now = DateTime.now();
+    final (String stateLabel, Color stateColor) = _resolveState(
+      theme,
+      colors,
+      l10n,
+    );
+    final nextReviewLabel = _resolveNextReview(l10n, now);
+    final divider = Container(
+      width: AppDimensions.hairline,
+      color: theme.colorScheme.border,
+    );
+
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.zero,
+      clipAntiAlias: true,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Padding(
+            padding: const EdgeInsets.symmetric(
+              horizontal: AppSpacing.lg,
+              vertical: AppSpacing.smPlus,
             ),
-          ],
-        ),
-        AppGaps.v8,
-        SurfaceCard(
-          padding: AppEdgeInsets.all20,
-          child: RichCardContent(
-            content: card.back,
-            textAlign: TextAlign.left,
-            typedAnswer: userTypedAnswer.value,
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Text(
+                  l10n.fsrsScheduleTitle,
+                  style: context.textStyles.navBold,
+                ),
+                Text(
+                  nextReviewLabel,
+                  style: context.textStyles.xSmallMedium.copyWith(
+                    color: theme.colorScheme.mutedForeground,
+                    fontFeatures: const [FontFeature.tabularFigures()],
+                  ),
+                ),
+              ],
+            ),
           ),
-        ),
-      ],
+          const Divider(height: AppDimensions.hairline),
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(
+                  child: _InspectorCell(
+                    label: l10n.filterAll,
+                    value: stateLabel,
+                    valueColor: stateColor,
+                    isMono: false,
+                  ),
+                ),
+                divider,
+                Expanded(
+                  child: _InspectorCell(
+                    label: l10n.stabilityLabel,
+                    value: '${card.stability.toStringAsFixed(1)}d',
+                    valueColor: theme.colorScheme.foreground,
+                    isMono: true,
+                  ),
+                ),
+                divider,
+                Expanded(
+                  child: _InspectorCell(
+                    label: l10n.difficultyLabel,
+                    value: '${card.difficulty.toStringAsFixed(1)} / 10',
+                    valueColor: theme.colorScheme.foreground,
+                    isMono: true,
+                  ),
+                ),
+                divider,
+                Expanded(
+                  child: _InspectorCell(
+                    label: l10n.repsAndLapsesLabel,
+                    value: '${card.reps} / ${card.lapses}',
+                    valueColor: theme.colorScheme.foreground,
+                    isMono: true,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
     );
   }
 
-  Widget _buildFsrsMetricsGrid(ThemeData theme, dynamic l10n) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Text(
-          l10n.fsrsScheduleTitle,
-          style: theme.typography.xSmall.copyWith(
-            fontWeight: FontWeight.w700,
-            letterSpacing: 0.5,
-            color: theme.colorScheme.mutedForeground,
-          ),
-        ),
-        AppGaps.v8,
-        Row(
-          children: [
-            Expanded(
-              child: MetricCard(
-                title: l10n.stabilityLabel,
-                value: '${card.stability.toStringAsFixed(1)}d',
-                icon: LucideIcons.shieldCheck,
-              ),
-            ),
-            AppGaps.h8,
-            Expanded(
-              child: MetricCard(
-                title: l10n.difficultyLabel,
-                value: '${card.difficulty.toStringAsFixed(1)} / 10',
-                icon: LucideIcons.brain,
-              ),
-            ),
-            AppGaps.h8,
-            Expanded(
-              child: MetricCard(
-                title: l10n.intervalLabel,
-                value: '${card.intervalDays}d',
-                icon: LucideIcons.calendar,
-              ),
-            ),
-            AppGaps.h8,
-            Expanded(
-              child: MetricCard(
-                title: l10n.repsAndLapsesLabel,
-                value: '${card.reps} / ${card.lapses}',
-                icon: LucideIcons.rotateCw,
-              ),
-            ),
-          ],
-        ),
-      ],
-    );
+  (String, Color) _resolveState(
+    ThemeData theme,
+    AppColorsExtension colors,
+    AppLocalizations l10n,
+  ) {
+    if (card.isSuspended) {
+      return (l10n.cardStateSuspended, theme.colorScheme.mutedForeground);
+    }
+    if (card.reps == 0) {
+      return (l10n.cardStateNew, theme.colorScheme.foreground);
+    }
+    if (card.intervalDays >= _matureThresholdDays) {
+      return (l10n.cardStateMature, colors.ratingEasyInk);
+    }
+    if (card.due != null && !card.due!.isAfter(DateTime.now())) {
+      return (l10n.cardStateDue, colors.ratingGoodInk);
+    }
+    return (l10n.cardStateLearning, colors.ratingGoodInk);
+  }
+
+  String _resolveNextReview(AppLocalizations l10n, DateTime now) {
+    if (card.isSuspended) return l10n.cardStateSuspended;
+    if (card.reps == 0 && card.due == null) return l10n.notStudiedYetLabel;
+    if (card.due != null && !card.due!.isAfter(now)) return l10n.dueTodayLabel;
+    if (card.due != null) {
+      final daysLeft = math.max(1, card.due!.difference(now).inDays);
+      return l10n.dueInDaysLabel(daysLeft);
+    }
+    return l10n.dueInDaysLabel(math.max(1, card.intervalDays));
   }
 }
 
-class MetricCard extends StatelessWidget {
-  final String title;
+class _InspectorCell extends StatelessWidget {
+  final String label;
   final String value;
-  final IconData icon;
+  final Color valueColor;
+  final bool isMono;
 
-  const MetricCard({
-    super.key,
-    required this.title,
+  const _InspectorCell({
+    required this.label,
     required this.value,
-    required this.icon,
+    required this.valueColor,
+    required this.isMono,
   });
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-
-    return Container(
-      padding: AppEdgeInsets.all12,
-      decoration: BoxDecoration(
-        color: theme.colorScheme.card,
-        borderRadius: AppRadius.borderMd,
-        border: Border.all(color: theme.colorScheme.border),
-      ),
+    return Padding(
+      padding: AppEdgeInsets.all16,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Row(
-            children: [
-              Icon(
-                icon,
-                size: AppIconSize.sm,
-                color: theme.colorScheme.mutedForeground,
-              ),
-              AppGaps.h8,
-              Expanded(
-                child: Text(
-                  title,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: context.textStyles.captionMuted,
-                ),
-              ),
-            ],
+          Text(
+            label,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: context.textStyles.captionMuted,
           ),
-          AppGaps.v6,
-          Text(value, style: context.textStyles.smallBold),
+          AppGaps.v4,
+          Text(
+            value,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: context.textStyles.smallSemiBold.copyWith(
+              fontFamily: isMono
+                  ? AppTypography.fontFamilyMono
+                  : AppTypography.fontFamilySans,
+              color: valueColor,
+              fontFeatures: const [FontFeature.tabularFigures()],
+            ),
+          ),
         ],
       ),
     );

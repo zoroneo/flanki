@@ -68,10 +68,8 @@ void main() {
 
       // We are now on Browser screen: card front should be displayed
       expect(find.text('Desktop Test Question'), findsWidgets);
-      // Detail pane on right shows Front preview, and reveals Back on Show Answer
+      // Detail pane on right renders unified Front + Back preview immediately
       expect(find.text('FRONT'), findsOneWidget);
-      await tester.tap(find.text('Show Answer').first);
-      await tester.pumpAndSettle();
       expect(find.text('BACK'), findsOneWidget);
       expect(find.text('Desktop Test Answer'), findsWidgets);
 

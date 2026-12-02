@@ -13,32 +13,46 @@ String stripHtml(String text) => CardContentParser.stripHtml(text);
 
 class DesktopCardRowItem extends StatelessWidget {
   final CardModel card;
+  final String? deckTitle;
   final bool isSelected;
   final VoidCallback onTap;
 
   const DesktopCardRowItem({
     super.key,
     required this.card,
+    this.deckTitle,
     required this.isSelected,
     required this.onTap,
   });
+
+  static const int _matureThresholdDays = 21;
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final colors = context.colors;
     final l10n = context.l10n;
+    final now = DateTime.now();
+
+    final rawDeck = (deckTitle ?? card.deckId).trim();
+    final deckLabel = rawDeck.contains('::')
+        ? rawDeck.split('::').last.trim()
+        : rawDeck;
+    final noteTypeLabel = card.noteType == NoteType.cloze
+        ? l10n.clozeNoteType
+        : l10n.basicNoteType;
 
     return Container(
-      margin: const EdgeInsets.only(bottom: AppSpacing.s6),
       decoration: BoxDecoration(
-        color: isSelected
-            ? theme.colorScheme.primary.withValues(alpha: 0.08)
-            : theme.colorScheme.card,
-        borderRadius: AppRadius.borderMd,
-        border: Border.all(
-          color: isSelected ? theme.colorScheme.primary : colors.borderHairline,
-          width: isSelected ? 1.5 : AppDimensions.hairline,
+        color: isSelected ? colors.brandSoft : theme.colorScheme.background,
+        border: Border(
+          left: isSelected
+              ? BorderSide(color: theme.colorScheme.primary, width: 3)
+              : BorderSide.none,
+          bottom: BorderSide(
+            color: colors.borderHairline,
+            width: AppDimensions.hairline,
+          ),
         ),
       ),
       child: MouseRegion(
@@ -48,8 +62,8 @@ class DesktopCardRowItem extends StatelessWidget {
           onTap: onTap,
           child: Padding(
             padding: const EdgeInsets.symmetric(
-              horizontal: AppSpacing.smPlus,
-              vertical: AppSpacing.s10,
+              horizontal: AppSpacing.md,
+              vertical: AppSpacing.smPlus,
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -74,26 +88,16 @@ class DesktopCardRowItem extends StatelessWidget {
                         stripHtml(card.front),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
-                        style:
-                            (isSelected
-                                    ? context.textStyles.navBold
-                                    : context.textStyles.nav)
-                                .copyWith(
-                                  color: theme.colorScheme.foreground,
-                                  decoration: card.isSuspended
-                                      ? TextDecoration.lineThrough
-                                      : null,
-                                ),
+                        style: context.textStyles.smallSemiBold.copyWith(
+                          color: theme.colorScheme.foreground,
+                          decoration: card.isSuspended
+                              ? TextDecoration.lineThrough
+                              : null,
+                        ),
                       ),
                     ),
-                    if (card.isSuspended)
-                      FlankiStatusPill(
-                        label: l10n.filterSuspended,
-                        tone: FlankiPillTone.warning,
-                        padding: AppEdgeInsets.badgeSm,
-                        borderRadius: AppRadius.borderSm,
-                        fontSize: AppTypography.badge,
-                      ),
+                    AppGaps.h8,
+                    _buildRowPill(l10n, now),
                   ],
                 ),
                 AppGaps.v4,
@@ -101,13 +105,78 @@ class DesktopCardRowItem extends StatelessWidget {
                   stripHtml(card.back),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: context.textStyles.subMuted,
+                  style: context.textStyles.xSmallMuted,
+                ),
+                AppGaps.v4,
+                Text(
+                  deckLabel.isNotEmpty
+                      ? '$deckLabel · $noteTypeLabel'
+                      : noteTypeLabel,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: context.textStyles.captionMuted,
                 ),
               ],
             ),
           ),
         ),
       ),
+    );
+  }
+
+  FlankiStatusPill _buildRowPill(AppLocalizations l10n, DateTime now) {
+    if (card.isSuspended) {
+      return FlankiStatusPill(
+        label: l10n.filterSuspended,
+        tone: FlankiPillTone.warning,
+        padding: AppEdgeInsets.h8v2,
+        borderRadius: AppRadius.borderSm,
+        fontSize: AppTypography.caption,
+      );
+    }
+    if (card.due != null && !card.due!.isAfter(now)) {
+      return FlankiStatusPill(
+        label: l10n.dueTodayLabel,
+        tone: FlankiPillTone.info,
+        padding: AppEdgeInsets.h8v2,
+        borderRadius: AppRadius.borderSm,
+        fontSize: AppTypography.caption,
+      );
+    }
+    if (card.difficulty >= 7.0 && card.reps > 0) {
+      return FlankiStatusPill(
+        label: l10n.cardStateLearning,
+        tone: FlankiPillTone.due,
+        padding: AppEdgeInsets.h8v2,
+        borderRadius: AppRadius.borderSm,
+        fontSize: AppTypography.caption,
+      );
+    }
+    if (card.intervalDays >= _matureThresholdDays) {
+      return FlankiStatusPill(
+        label: l10n.dueInDaysLabel(card.intervalDays),
+        tone: FlankiPillTone.success,
+        padding: AppEdgeInsets.h8v2,
+        borderRadius: AppRadius.borderSm,
+        fontSize: AppTypography.caption,
+      );
+    }
+    if (card.due != null) {
+      final daysLeft = math.max(1, card.due!.difference(now).inDays);
+      return FlankiStatusPill(
+        label: l10n.dueInDaysLabel(daysLeft),
+        tone: FlankiPillTone.neutral,
+        padding: AppEdgeInsets.h8v2,
+        borderRadius: AppRadius.borderSm,
+        fontSize: AppTypography.caption,
+      );
+    }
+    return FlankiStatusPill(
+      label: l10n.cardStateNew,
+      tone: FlankiPillTone.neutral,
+      padding: AppEdgeInsets.h8v2,
+      borderRadius: AppRadius.borderSm,
+      fontSize: AppTypography.caption,
     );
   }
 }

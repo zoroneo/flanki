@@ -1,10 +1,8 @@
-import 'package:animated_emoji/animated_emoji.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/models/card.dart';
 import '../../../../core/theme/app_tokens.dart';
-import '../../../../core/widgets/flanki_animated_emoji.dart';
 import '../../../../core/widgets/flanki_sort_button.dart';
 import '../../../../router/app_router.dart';
 import '../../providers/card_browser_notifier.dart';
@@ -28,6 +26,7 @@ class BrowserDesktopLayout extends StatelessWidget {
   final List<CardModel> filteredCards;
   final ValueNotifier<String?> selectedCardId;
   final TextEditingController searchController;
+  final void Function(CardModel card)? onEditCard;
 
   const BrowserDesktopLayout({
     super.key,
@@ -46,6 +45,7 @@ class BrowserDesktopLayout extends StatelessWidget {
     required this.filteredCards,
     required this.selectedCardId,
     required this.searchController,
+    this.onEditCard,
   });
 
   @override
@@ -53,21 +53,17 @@ class BrowserDesktopLayout extends StatelessWidget {
     return Scaffold(
       child: Row(
         children: [
-          // Left Column: Search, Filters & Card Table (Width: 420px)
           SizedBox(
             width: AppDimensions.browserDetailPaneWidth,
             child: Column(
               children: [
-                _buildSearchBar(context),
-                _buildFilterBar(),
+                _buildLeftHeader(context),
                 const Divider(height: AppDimensions.hairline),
-                _buildHeaderCount(context),
                 Expanded(child: _buildCardList()),
               ],
             ),
           ),
           const VerticalDivider(width: AppDimensions.hairline),
-          // Right Column: Detail / Preview Pane (isolated ValueListenableBuilder)
           Expanded(
             child: ValueListenableBuilder<String?>(
               valueListenable: selectedCardId,
@@ -86,6 +82,9 @@ class BrowserDesktopLayout extends StatelessWidget {
                         card: currentSelectedCard,
                         deckTitle: deckMap[currentSelectedCard.deckId],
                         browserNotifier: browserNotifier,
+                        onEdit: onEditCard != null
+                            ? () => onEditCard!(currentSelectedCard)
+                            : null,
                       )
                     : _buildEmptyPreview();
               },
@@ -96,84 +95,84 @@ class BrowserDesktopLayout extends StatelessWidget {
     );
   }
 
-  Widget _buildSearchBar(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(
-        AppSpacing.md,
-        AppSpacing.md,
-        AppSpacing.md,
-        AppSpacing.sm,
-      ),
-      child: SizedBox(
-        height: AppDimensions.searchToolbarHeight,
-        child: Row(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Expanded(
-              child: TextField(
-                controller: searchController,
-                features: [
-                  InputFeature.leading(
-                    Icon(
-                      LucideIcons.search,
-                      size: AppIconSize.sm,
-                      color: theme.colorScheme.mutedForeground,
+  Widget _buildLeftHeader(BuildContext context) {
+    return Container(
+      padding: AppEdgeInsets.all16,
+      color: theme.colorScheme.background,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          SizedBox(
+            height: AppDimensions.touchTargetMin,
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(
+                  child: TextField(
+                    controller: searchController,
+                    features: [
+                      InputFeature.leading(
+                        Icon(
+                          LucideIcons.search,
+                          size: AppIconSize.md,
+                          color: theme.colorScheme.mutedForeground,
+                        ),
+                      ),
+                    ],
+                    placeholder: Text(l10n.searchCardsPlaceholder),
+                    onChanged: browserNotifier.setSearchQuery,
+                  ),
+                ),
+                AppGaps.h8,
+                Tooltip(
+                  tooltip: (context) =>
+                      TooltipContainer(child: Text(l10n.addCard)),
+                  child: SizedBox(
+                    width: AppDimensions.touchTargetMin,
+                    height: AppDimensions.touchTargetMin,
+                    child: IconButton.primary(
+                      icon: const Icon(
+                        LucideIcons.plus,
+                        size: AppIconSize.md,
+                      ),
+                      onPressed: () => context.push(AppRoutes.editor),
                     ),
                   ),
-                ],
-                placeholder: Text(l10n.searchCardsPlaceholder),
-                onChanged: browserNotifier.setSearchQuery,
-              ),
-            ),
-            AppGaps.h8,
-            PrimaryButton(
-              alignment: Alignment.center,
-              leading: const Icon(LucideIcons.plus, size: AppIconSize.sm),
-              child: Text(l10n.addCard, maxLines: 1, softWrap: false),
-              onPressed: () => context.push(AppRoutes.editor),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  Widget _buildFilterBar() {
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: AppSpacing.s6),
-      child: CardBrowserFilterChipsRow(
-        l10n: l10n,
-        filterType: filterType,
-        onFilterChanged: browserNotifier.setFilterType,
-        allCount: allCount,
-        dueCount: dueCount,
-        newCount: newCount,
-        flaggedCount: flaggedCount,
-        suspendedCount: suspendedCount,
-      ),
-    );
-  }
-
-  Widget _buildHeaderCount(BuildContext context) {
-    return Container(
-      padding: AppEdgeInsets.h16v8,
-      color: theme.colorScheme.muted.withValues(alpha: 0.3),
-      child: Row(
-        children: [
-          Text(
-            l10n.browserCardCountPill(filteredCards.length),
-            style: context.textStyles.subSemiBold.copyWith(
-              color: theme.colorScheme.mutedForeground,
-              fontFeatures: const [FontFeature.tabularFigures()],
+                ),
+              ],
             ),
           ),
-          const Spacer(),
-          FlankiSortButton<CardSortOption>(
-            label: l10n.sortLabel,
-            modalTitle: l10n.sortLabel,
-            currentValue: sortOption,
-            options: buildBrowserSortOptions(l10n),
-            onSelected: browserNotifier.setSortOption,
+          AppGaps.v12,
+          CardBrowserFilterChipsRow(
+            l10n: l10n,
+            filterType: filterType,
+            onFilterChanged: browserNotifier.setFilterType,
+            allCount: allCount,
+            dueCount: dueCount,
+            newCount: newCount,
+            flaggedCount: flaggedCount,
+            suspendedCount: suspendedCount,
+            padding: EdgeInsets.zero,
+          ),
+          AppGaps.v12,
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Text(
+                l10n.browserCardCountPill(filteredCards.length),
+                style: context.textStyles.xSmallMedium.copyWith(
+                  color: theme.colorScheme.mutedForeground,
+                  fontFeatures: const [FontFeature.tabularFigures()],
+                ),
+              ),
+              FlankiSortButton<CardSortOption>(
+                label: l10n.sortLabel,
+                modalTitle: l10n.sortLabel,
+                currentValue: sortOption,
+                options: buildBrowserSortOptions(l10n),
+                onSelected: browserNotifier.setSortOption,
+              ),
+            ],
           ),
         ],
       ),
@@ -186,7 +185,11 @@ class BrowserDesktopLayout extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            const FlankiAnimatedEmoji(emoji: AnimatedEmojis.eyes, size: 36.0),
+            Icon(
+              LucideIcons.searchX,
+              size: 32,
+              color: theme.colorScheme.mutedForeground,
+            ),
             AppGaps.v8,
             Text(
               l10n.noCardsFound,
@@ -200,7 +203,6 @@ class BrowserDesktopLayout extends StatelessWidget {
     }
 
     return ListView.builder(
-      padding: AppEdgeInsets.all12,
       itemCount: filteredCards.length,
       itemBuilder: (context, index) {
         final card = filteredCards[index];
@@ -212,6 +214,7 @@ class BrowserDesktopLayout extends StatelessWidget {
             final isSelected = card.id == selectedId;
             return DesktopCardRowItem(
               card: card,
+              deckTitle: deckMap[card.deckId],
               isSelected: isSelected,
               onTap: () => selectedCardId.value = card.id,
             );
