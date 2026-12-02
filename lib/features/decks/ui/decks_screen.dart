@@ -16,6 +16,7 @@ import '../../sync/ui/sync_flow_coordinator.dart';
 import 'widgets/create_deck_modal.dart';
 import 'widgets/custom_study_modal.dart';
 import 'widgets/deck_app_bar.dart';
+import 'widgets/deck_desktop_header.dart';
 import 'widgets/deck_empty_state.dart';
 import 'widgets/deck_import_helper.dart';
 import 'widgets/deck_slivers.dart';
@@ -127,13 +128,29 @@ class DecksScreen extends HookConsumerWidget {
     return ResponsiveBuilder(
       builder: (context, sizingInfo) {
         final isMobile = sizingInfo.deviceScreenType == DeviceScreenType.mobile;
+        final isDesktop =
+            sizingInfo.deviceScreenType == DeviceScreenType.desktop;
         final keyboardBottom = MediaQuery.viewInsetsOf(context).bottom;
         final isKeyboardOpen = keyboardBottom > 0;
 
         return Scaffold(
           resizeToAvoidBottomInset: false,
           headers: [
-            DeckAppBar(isSyncing: isSyncing, onSync: handleSyncTap, l10n: l10n),
+            if (isDesktop)
+              DeckDesktopHeader(
+                deckCount: decks.length,
+                searchQuery: searchQuery,
+                onAddDeck: openCreateDeckModal,
+                onImportApkg: handleApkgImport,
+                onCustomStudy: openCramModal,
+                l10n: l10n,
+              )
+            else
+              DeckAppBar(
+                isSyncing: isSyncing,
+                onSync: handleSyncTap,
+                l10n: l10n,
+              ),
           ],
           child: Stack(
             children: [
@@ -145,7 +162,9 @@ class DecksScreen extends HookConsumerWidget {
                   child: CustomScrollView(
                     slivers: [
                       SliverPadding(
-                        padding: AppEdgeInsets.all16,
+                        padding: isDesktop
+                            ? AppEdgeInsets.all24
+                            : AppEdgeInsets.all16,
                         sliver: SliverToBoxAdapter(
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
@@ -183,18 +202,22 @@ class DecksScreen extends HookConsumerWidget {
                                     desiredRetention: desiredRetention,
                                     reviewedToday: dailyProgress.reviewedToday,
                                     dailyGoal: dailyProgress.totalGoal,
+                                    isDesktop: isDesktop,
                                   );
                                 },
                               ),
-                              AppGaps.v16,
-                              DeckToolbar(
-                                isMobile: isMobile,
-                                searchQuery: searchQuery,
-                                onAddDeck: openCreateDeckModal,
-                                onImportApkg: handleApkgImport,
-                                onCustomStudy: openCramModal,
-                              ),
-                              AppGaps.v20,
+                              if (!isDesktop) ...[
+                                AppGaps.v16,
+                                DeckToolbar(
+                                  isMobile: isMobile,
+                                  searchQuery: searchQuery,
+                                  onAddDeck: openCreateDeckModal,
+                                  onImportApkg: handleApkgImport,
+                                  onCustomStudy: openCramModal,
+                                ),
+                                AppGaps.v20,
+                              ] else
+                                AppGaps.v24,
                               FlankiSectionHeader(
                                 title: l10n.navDecksWithCount(
                                   filteredDecksCount,
@@ -247,12 +270,14 @@ class DecksScreen extends HookConsumerWidget {
                           groupedEntries: groupedEntries,
                           standaloneDecks: standaloneDecks,
                           searchQuery: searchQuery.value,
+                          isDesktop: isDesktop,
                         ),
                       SliverToBoxAdapter(
                         child: SizedBox(
-                          height:
-                              AppDimensions.bottomNavClearanceWithFab +
-                              keyboardBottom,
+                          height: isDesktop
+                              ? AppSpacing.xl
+                              : AppDimensions.bottomNavClearanceWithFab +
+                                    keyboardBottom,
                         ),
                       ),
                     ],

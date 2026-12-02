@@ -29,11 +29,16 @@ class DeckSlivers extends StatelessWidget {
     required List<MapEntry<String, List<DeckModel>>> groupedEntries,
     required List<DeckModel> standaloneDecks,
     required String searchQuery,
+    bool isDesktop = false,
   }) {
+    final horizontalPadding = EdgeInsets.symmetric(
+      horizontal: isDesktop ? AppSpacing.xl : AppSpacing.md,
+    );
+
     return [
       if (groupedEntries.isNotEmpty)
         SliverPadding(
-          padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
+          padding: horizontalPadding,
           sliver: SliverList.separated(
             itemCount: groupedEntries.length,
             separatorBuilder: (context, index) => AppGaps.v12,
@@ -56,27 +61,55 @@ class DeckSlivers extends StatelessWidget {
         const SliverToBoxAdapter(child: AppGaps.v12),
       if (standaloneDecks.isNotEmpty)
         SliverPadding(
-          padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
-          sliver: SliverList.separated(
-            itemCount: standaloneDecks.length,
-            separatorBuilder: (context, index) => AppGaps.v12,
-            itemBuilder: (context, index) {
-              final deck = standaloneDecks[index];
-              return DeckCard(
-                key: AppWidgetKeys.deck(deck.id),
-                deckId: deck.id,
-                title: deck.title,
-                description: deck.description,
-                dueCount: deck.dueCount,
-                newCount: deck.newCount,
-                totalCount: deck.totalCount,
-                isPrimaryCta: groupedEntries.isEmpty && index == 0,
-                onStudy: () {
-                  context.push(AppRoutes.study(deck.id));
-                },
-              );
-            },
-          ),
+          padding: horizontalPadding,
+          sliver: isDesktop
+              ? SliverGrid.builder(
+                  itemCount: standaloneDecks.length,
+                  gridDelegate:
+                      const SliverGridDelegateWithFixedCrossAxisCount(
+                        crossAxisCount: 2,
+                        mainAxisSpacing: AppSpacing.md,
+                        crossAxisSpacing: AppSpacing.md,
+                        mainAxisExtent: 158,
+                      ),
+                  itemBuilder: (context, index) {
+                    final deck = standaloneDecks[index];
+                    return DeckCard(
+                      key: AppWidgetKeys.deck(deck.id),
+                      deckId: deck.id,
+                      title: deck.title,
+                      description: deck.description,
+                      dueCount: deck.dueCount,
+                      newCount: deck.newCount,
+                      totalCount: deck.totalCount,
+                      isPrimaryCta: groupedEntries.isEmpty && index == 0,
+                      isDesktop: true,
+                      onStudy: () {
+                        context.push(AppRoutes.study(deck.id));
+                      },
+                    );
+                  },
+                )
+              : SliverList.separated(
+                  itemCount: standaloneDecks.length,
+                  separatorBuilder: (context, index) => AppGaps.v12,
+                  itemBuilder: (context, index) {
+                    final deck = standaloneDecks[index];
+                    return DeckCard(
+                      key: AppWidgetKeys.deck(deck.id),
+                      deckId: deck.id,
+                      title: deck.title,
+                      description: deck.description,
+                      dueCount: deck.dueCount,
+                      newCount: deck.newCount,
+                      totalCount: deck.totalCount,
+                      isPrimaryCta: groupedEntries.isEmpty && index == 0,
+                      onStudy: () {
+                        context.push(AppRoutes.study(deck.id));
+                      },
+                    );
+                  },
+                ),
         ),
     ];
   }

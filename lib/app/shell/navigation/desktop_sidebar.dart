@@ -6,6 +6,7 @@ import 'package:flanki/app/shell/navigation/widgets/sidebar_nav_item.dart';
 import 'package:flanki/app/shell/navigation/widgets/sidebar_sync_status.dart';
 import 'package:flanki/features/decks/providers/deck_notifier.dart';
 import 'package:flanki/features/sync/providers/auth_notifier.dart';
+import 'package:flanki/features/sync/providers/supabase_auth_notifier.dart';
 
 class DesktopSidebar extends ConsumerWidget {
   final int currentIndex;
@@ -23,9 +24,13 @@ class DesktopSidebar extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final theme = Theme.of(context);
     final totalDue = ref.watch(totalDueCountProvider);
-    final isAuthenticated = ref.watch(
+    final isCloudAuthed = ref.watch(
+      supabaseAuthNotifierProvider.select((s) => s.isAuthenticated),
+    );
+    final isAnkiAuthed = ref.watch(
       authNotifierProvider.select((s) => s.isAuthenticated),
     );
+    final isAuthenticated = isCloudAuthed || isAnkiAuthed;
 
     return Container(
       width: AppDimensions.sidebarWidth,
@@ -38,7 +43,7 @@ class DesktopSidebar extends ConsumerWidget {
           AppGaps.v12,
           _buildNavLinks(context, totalDue, isAuthenticated),
           const Spacer(),
-          SidebarSyncStatus(isAuthenticated: isAuthenticated, l10n: l10n),
+          SidebarSyncStatus(l10n: l10n),
         ],
       ),
     );
