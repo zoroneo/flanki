@@ -214,8 +214,8 @@ void main() {
       expect(find.text('5 thẻ'), findsOneWidget);
       expect(find.text('Sắp xếp'), findsOneWidget);
       expect(find.byType(DesktopCardDetailPane), findsOneWidget);
-      expect(find.text('MẶT TRƯỚC'), findsOneWidget);
-      expect(find.text('MẶT SAU'), findsOneWidget);
+      expect(find.text('Mặt trước'), findsOneWidget);
+      expect(find.text('Mặt sau'), findsOneWidget);
       expect(tester.takeException(), isNull);
     },
   );

@@ -7,6 +7,7 @@ import 'package:flanki/main.dart';
 import 'package:flanki/core/models/card.dart';
 import 'package:flanki/core/models/deck.dart';
 import 'package:flanki/core/database/database_service.dart';
+import 'package:flanki/features/browser/ui/widgets/desktop_card_detail_pane.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -69,8 +70,9 @@ void main() {
       // We are now on Browser screen: card front should be displayed
       expect(find.text('Desktop Test Question'), findsWidgets);
       // Detail pane on right renders unified Front + Back preview immediately
-      expect(find.text('FRONT'), findsOneWidget);
-      expect(find.text('BACK'), findsOneWidget);
+      expect(find.byType(DesktopCardDetailPane), findsOneWidget);
+      expect(find.text('Front'), findsOneWidget);
+      expect(find.text('Back'), findsOneWidget);
       expect(find.text('Desktop Test Answer'), findsWidgets);
 
       // Trigger Ctrl+1 shortcut to switch back to Decks tab
@@ -104,7 +106,7 @@ void main() {
     await tester.pumpAndSettle();
 
     // On mobile (< 900px), 2-pane preview pane should NOT be present
-    expect(find.text('MẶT TRƯỚC / CÂU HỎI'), findsNothing);
+    expect(find.byType(DesktopCardDetailPane), findsNothing);
     // But the card itself is in the single column list
     expect(find.text('Desktop Test Question'), findsOneWidget);
   });

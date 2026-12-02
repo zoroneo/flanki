@@ -200,7 +200,7 @@ void main() {
         );
 
         expect(find.text(l10n.examPassed), findsOneWidget);
-        expect(find.byIcon(RadixIcons.checkCircled), findsOneWidget);
+        expect(find.byIcon(LucideIcons.circleCheck), findsOneWidget);
 
         final failedSubmission = ExamSubmissionModel(
           id: 's2',
@@ -226,7 +226,7 @@ void main() {
         );
 
         expect(find.text(l10n.examFailed), findsOneWidget);
-        expect(find.byIcon(RadixIcons.crossCircled), findsOneWidget);
+        expect(find.byIcon(LucideIcons.circleX), findsOneWidget);
       },
     );
   });

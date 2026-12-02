@@ -3,6 +3,10 @@ import 'dart:io';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:flanki/app/shell/navigation/desktop_sidebar.dart';
+import 'package:flanki/app/shell/navigation/mobile_bottom_nav_bar.dart';
+import 'package:flanki/app/shell/navigation/tablet_nav_rail.dart';
+import 'package:flanki/app/shell/navigation/widgets/sidebar_brand_header.dart';
 import 'package:flanki/main.dart';
 import 'package:flanki/core/database/database_service.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart' show VerticalDivider;
@@ -44,9 +48,11 @@ void main() {
 
     // Desktop view shows vertical divider between sidebar and content
     expect(find.byType(VerticalDivider), findsOneWidget);
-    // Flanki brand and desktop subtitle are visible in sidebar
+    // Flanki brand and FSRS badge are visible in sidebar
+    expect(find.byType(DesktopSidebar), findsOneWidget);
+    expect(find.byType(SidebarBrandHeader), findsOneWidget);
     expect(find.text('Flanki'), findsAtLeast(1));
-    expect(find.text('Desktop • Zinc'), findsOneWidget);
+    expect(find.text('FSRS v5'), findsOneWidget);
     expect(find.text('Ctrl+1'), findsOneWidget);
   });
 
@@ -65,8 +71,10 @@ void main() {
 
       // Tablet view shows vertical divider between rail and content
       expect(find.byType(VerticalDivider), findsOneWidget);
-      // Tablet rail has compact brand icon and does NOT show desktop subtitle
-      expect(find.text('Desktop • Zinc'), findsNothing);
+      // Tablet rail renders compact nav rail and does NOT show desktop sidebar
+      expect(find.byType(TabletNavRail), findsOneWidget);
+      expect(find.byType(DesktopSidebar), findsNothing);
+      expect(find.byType(SidebarBrandHeader), findsNothing);
     },
   );
 
@@ -83,10 +91,11 @@ void main() {
       await tester.pumpWidget(const ProviderScope(child: FlankiApp()));
       await tester.pumpAndSettle();
 
-      // In mobile layout, VerticalDivider is NOT present
+      // In mobile layout, VerticalDivider and sidebar/rail are NOT present
       expect(find.byType(VerticalDivider), findsNothing);
-      // Desktop subtitle is NOT present
-      expect(find.text('Desktop • Zinc'), findsNothing);
+      expect(find.byType(DesktopSidebar), findsNothing);
+      expect(find.byType(TabletNavRail), findsNothing);
+      expect(find.byType(MobileBottomNavBar), findsOneWidget);
     },
   );
 }
