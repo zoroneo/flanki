@@ -13,6 +13,7 @@ import '../../providers/exam_catalog_notifier.dart';
 class ExamPaperCard extends StatelessWidget {
   final ExamPaperModel paper;
   final ExamCatalogNotifier notifier;
+  final bool isDesktop;
   final bool isFeatured;
   final int? latestScore;
 
@@ -20,6 +21,7 @@ class ExamPaperCard extends StatelessWidget {
     super.key,
     required this.paper,
     required this.notifier,
+    this.isDesktop = false,
     this.isFeatured = false,
     this.latestScore,
   });
@@ -31,7 +33,7 @@ class ExamPaperCard extends StatelessWidget {
     final l10n = context.l10n;
 
     return FlankiHairlineCard(
-      padding: AppEdgeInsets.all16,
+      padding: isDesktop ? AppEdgeInsets.all20 : AppEdgeInsets.all16,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         mainAxisSize: MainAxisSize.min,
@@ -115,7 +117,103 @@ class ExamPaperCard extends StatelessWidget {
             ),
           ],
           AppGaps.v12,
-          if (isFeatured)
+          if (isDesktop) ...[
+            Divider(
+              height: AppDimensions.hairline,
+              thickness: AppDimensions.hairline,
+              color: colors.borderHairline,
+            ),
+            AppGaps.v12,
+            Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    latestScore != null
+                        ? l10n.examLatestScoreLabel(
+                            latestScore!,
+                            paper.totalQuestions,
+                          )
+                        : l10n.examDurationAndQuestions(
+                            paper.durationMinutes,
+                            paper.totalQuestions,
+                          ),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: context.textStyles.xSmallMuted.copyWith(
+                      fontFeatures: const [FontFeature.tabularFigures()],
+                    ),
+                  ),
+                ),
+                AppGaps.h8,
+                if (isFeatured)
+                  PrimaryButton(
+                    size: ButtonSize.small,
+                    onPressed: () =>
+                        context.push(AppRoutes.examTaking(paper.id)),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Text(l10n.takeExam, maxLines: 1, softWrap: false),
+                        AppGaps.h4,
+                        const Icon(
+                          LucideIcons.arrowRight,
+                          size: AppIconSize.sm,
+                        ),
+                      ],
+                    ),
+                  )
+                else
+                  GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onTap: paper.isDownloaded
+                        ? () => context.push(AppRoutes.examTaking(paper.id))
+                        : () => notifier.downloadExam(paper.id),
+                    child: MouseRegion(
+                      cursor: SystemMouseCursors.click,
+                      child: Container(
+                        constraints: const BoxConstraints(minHeight: 36),
+                        padding: AppEdgeInsets.h12v8,
+                        decoration: BoxDecoration(
+                          color: colors.surfaceSubtle,
+                          borderRadius: AppRadius.borderMd,
+                        ),
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            if (!paper.isDownloaded) ...[
+                              Icon(
+                                LucideIcons.download,
+                                size: AppIconSize.sm,
+                                color: theme.colorScheme.foreground,
+                              ),
+                              AppGaps.h4,
+                            ],
+                            Text(
+                              paper.isDownloaded
+                                  ? l10n.takeExam
+                                  : l10n.downloadExam,
+                              maxLines: 1,
+                              softWrap: false,
+                              style: context.textStyles.nav.copyWith(
+                                color: theme.colorScheme.foreground,
+                              ),
+                            ),
+                            if (paper.isDownloaded) ...[
+                              AppGaps.h2,
+                              Icon(
+                                LucideIcons.chevronRight,
+                                size: AppIconSize.sm,
+                                color: theme.colorScheme.foreground,
+                              ),
+                            ],
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+              ],
+            ),
+          ] else if (isFeatured)
             SizedBox(
               width: double.infinity,
               child: PrimaryButton(

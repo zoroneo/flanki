@@ -38,7 +38,7 @@ class StudyRatingBar extends StatelessWidget {
             onTap: () => onRate(ReviewRating.again),
           ),
         ),
-        AppGaps.h8,
+        if (isMobile) AppGaps.h8 else AppGaps.h12,
         Expanded(
           child: RatingButton(
             label: l10n.ratingHard,
@@ -52,7 +52,7 @@ class StudyRatingBar extends StatelessWidget {
             onTap: () => onRate(ReviewRating.hard),
           ),
         ),
-        AppGaps.h8,
+        if (isMobile) AppGaps.h8 else AppGaps.h12,
         Expanded(
           child: RatingButton(
             label: l10n.ratingGood,
@@ -66,7 +66,7 @@ class StudyRatingBar extends StatelessWidget {
             onTap: () => onRate(ReviewRating.good),
           ),
         ),
-        AppGaps.h8,
+        if (isMobile) AppGaps.h8 else AppGaps.h12,
         Expanded(
           child: RatingButton(
             label: l10n.ratingEasy,
@@ -171,25 +171,21 @@ class RatingButton extends HookWidget {
         mainAxisSize: MainAxisSize.min,
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
+          if (shortcutHint != null) ...[
+            Text(
+              shortcutHint!,
+              style: context.textStyles.badge.copyWith(
+                fontFamily: AppTypography.fontFamilyMono,
+                color: fg.withValues(alpha: 0.8),
+              ),
+            ),
+            AppGaps.h6,
+          ],
           Text(
             label,
             maxLines: 1,
             style: context.textStyles.navBold.copyWith(color: fg),
           ),
-          if (shortcutHint != null) ...[
-            AppGaps.h4,
-            Container(
-              padding: AppEdgeInsets.ratingKeyBadge,
-              decoration: BoxDecoration(
-                color: fg.withValues(alpha: 0.14),
-                borderRadius: AppRadius.borderSm,
-              ),
-              child: Text(
-                shortcutHint!,
-                style: context.textStyles.badge.copyWith(color: fg),
-              ),
-            ),
-          ],
         ],
       ),
     );

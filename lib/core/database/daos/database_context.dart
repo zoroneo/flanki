@@ -11,8 +11,11 @@ abstract class DatabaseContext {
   AppDatabase get db;
   String get nodeId;
   Hlc advanceHlc({int? wallTime});
+  void updateHlcFromRemote(Hlc remoteHlc);
+  Future<void> persistHlcState();
   void Function()? get onMutationEnqueued;
   Future<void> reloadCache();
+  Future<void> recalculateAllDeckCounts();
 
   List<DeckModel> get cachedDecks;
   set cachedDecks(List<DeckModel> decks);

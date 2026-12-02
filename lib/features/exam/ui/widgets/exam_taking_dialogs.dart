@@ -16,6 +16,7 @@ class ExamTakingDialogs {
   }) {
     final l10n = context.l10n;
     final theme = Theme.of(context);
+    final colors = context.colors;
     final unanswered = state.questions.length - state.answeredCount;
     final isWarning = unanswered > 0;
 
@@ -42,8 +43,8 @@ class ExamTakingDialogs {
                       height: AppDimensions.iconBadgeSize,
                       decoration: BoxDecoration(
                         color: isWarning
-                            ? context.colors.cramAmberBg
-                            : context.colors.surfaceSubtle,
+                            ? colors.cramAmberBg
+                            : colors.surfaceSubtle,
                         borderRadius: AppRadius.borderMd,
                       ),
                       child: Icon(
@@ -52,7 +53,7 @@ class ExamTakingDialogs {
                             : LucideIcons.check,
                         size: AppIconSize.md,
                         color: isWarning
-                            ? context.colors.ratingHardInk
+                            ? colors.ratingHardInk
                             : theme.colorScheme.foreground,
                       ),
                     ),
@@ -117,6 +118,8 @@ class ExamTakingDialogs {
   static void showConfirmExit(BuildContext context) {
     final l10n = context.l10n;
     final theme = Theme.of(context);
+    final colors = context.colors;
+    final router = GoRouter.of(context);
 
     m.showDialog(
       context: context,
@@ -140,13 +143,13 @@ class ExamTakingDialogs {
                       width: AppDimensions.iconBadgeSize,
                       height: AppDimensions.iconBadgeSize,
                       decoration: BoxDecoration(
-                        color: context.colors.ratingAgainSoft,
+                        color: colors.ratingAgainSoft,
                         borderRadius: AppRadius.borderMd,
                       ),
                       child: Icon(
                         LucideIcons.triangleAlert,
                         size: AppIconSize.md,
-                        color: context.colors.ratingAgainInk,
+                        color: colors.ratingAgainInk,
                       ),
                     ),
                     AppGaps.h12,
@@ -187,7 +190,7 @@ class ExamTakingDialogs {
                         alignment: Alignment.center,
                         onPressed: () {
                           Navigator.pop(ctx);
-                          context.pop();
+                          router.pop();
                         },
                         child: Text(l10n.exitExam, textAlign: TextAlign.center),
                       ),

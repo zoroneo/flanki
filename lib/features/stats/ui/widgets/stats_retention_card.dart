@@ -45,13 +45,20 @@ class StatsRetentionCard extends StatelessWidget {
         ? theme.colorScheme.mutedForeground
         : (delta >= 0 ? colors.ratingEasyInk : colors.ratingHardInk);
 
+    final kpiPadding = isDesktop
+        ? const EdgeInsets.symmetric(
+            horizontal: AppSpacing.lg,
+            vertical: AppSpacing.smPlus,
+          )
+        : AppEdgeInsets.all16;
+
     final reviewedTile = StatsMetricCard(
       label: l10n.reviewedToday,
       value: l10n.cardsCount(stats.reviewedToday),
       subtext: deltaText,
       subtextColor: deltaColor,
       horizontal: isDesktop,
-      padding: isDesktop ? AppEdgeInsets.h20 : AppEdgeInsets.all16,
+      padding: kpiPadding,
     );
 
     final studyTimeTile = StatsMetricCard(
@@ -59,7 +66,7 @@ class StatsRetentionCard extends StatelessWidget {
       value: l10n.statsStudyMinutes(stats.studyTimeMinutes),
       subtext: l10n.statsAvgSecondsPerCard(stats.avgSecondsPerCard),
       horizontal: isDesktop,
-      padding: isDesktop ? AppEdgeInsets.h20 : AppEdgeInsets.all16,
+      padding: kpiPadding,
     );
 
     if (isDesktop) {
@@ -72,7 +79,7 @@ class StatsRetentionCard extends StatelessWidget {
             children: [
               Expanded(
                 child: Padding(
-                  padding: AppEdgeInsets.all24,
+                  padding: AppEdgeInsets.all20,
                   child: _RetentionProgressSection(
                     retentionRate: stats.retentionRate,
                     desiredRetention: desiredRetention,
@@ -99,7 +106,7 @@ class StatsRetentionCard extends StatelessWidget {
                           value: l10n.streakDays(stats.streakDays),
                           subtext: '',
                           horizontal: true,
-                          padding: AppEdgeInsets.h20,
+                          padding: kpiPadding,
                           valueLeading: const FlankiAnimatedEmoji(
                             emoji: AnimatedEmojis.fire,
                             size: AppIconSize.smPlus,

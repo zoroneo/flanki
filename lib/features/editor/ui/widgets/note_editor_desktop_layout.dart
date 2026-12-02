@@ -87,7 +87,7 @@ class NoteEditorDesktopLayout extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Expanded(
-          flex: 5,
+          flex: 8,
           child: NoteEditorFields(
             noteType: noteType,
             frontController: frontController,
@@ -112,11 +112,8 @@ class NoteEditorDesktopLayout extends StatelessWidget {
             onRemoveBackAudio: onRemoveBackAudio,
           ),
         ),
-        AppGaps.h20,
-        SizedBox(
-          width: AppDimensions.noteEditorSidebarWidth,
-          child: _buildDesktopSidebar(context),
-        ),
+        AppGaps.h24,
+        Expanded(flex: 4, child: _buildDesktopSidebar(context)),
       ],
     );
   }

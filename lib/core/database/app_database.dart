@@ -47,6 +47,10 @@ class Cards extends Table {
 
   // Sync Metadata
   TextColumn get updatedAtHlc => text().withDefault(const Constant(''))();
+  TextColumn get contentUpdatedAtHlc =>
+      text().withDefault(const Constant(''))();
+  TextColumn get schedulingUpdatedAtHlc =>
+      text().withDefault(const Constant(''))();
   BoolColumn get isDeleted => boolean().withDefault(const Constant(false))();
 
   @override
@@ -296,6 +300,10 @@ class AppDatabase extends _$AppDatabase {
       }
       if (from < 7) {
         await _addColumnIfMissing(m, examQuestions, examQuestions.imageUrl);
+      }
+      if (from < 8) {
+        await _addColumnIfMissing(m, cards, cards.contentUpdatedAtHlc);
+        await _addColumnIfMissing(m, cards, cards.schedulingUpdatedAtHlc);
       }
     },
   );

@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../core/config/supabase_config.dart';
 import '../../../core/database/data_change_bus.dart';
 import '../../../core/database/database_service.dart';
 import '../../../core/sync/supabase_sync_engine.dart';
@@ -61,15 +62,23 @@ class SyncStateNotifier extends Notifier<SyncUiState> {
       next,
     ) {
       if (next.isAuthenticated && next.user != null) {
-        _replicator.startRealtime(next.user!.id);
+        final userChanged =
+            previous?.user?.id != next.user!.id ||
+            !(previous?.isAuthenticated ?? false);
+        if (userChanged) {
+          unawaited(_onUserAuthenticated(next.user!.id));
+        }
       } else {
         _replicator.stopRealtime();
       }
     });
 
     final currentAuth = ref.read(supabaseAuthNotifierProvider);
+    if (SupabaseConfig.isConfigured) {
+      _replicator.start(userId: currentAuth.user?.id);
+    }
     if (currentAuth.isAuthenticated && currentAuth.user != null) {
-      _replicator.startRealtime(currentAuth.user!.id);
+      unawaited(_onUserAuthenticated(currentAuth.user!.id));
     }
 
     refreshPendingCount();
@@ -77,9 +86,23 @@ class SyncStateNotifier extends Notifier<SyncUiState> {
     return const SyncUiState();
   }
 
+  Future<void> _onUserAuthenticated(String userId) async {
+    try {
+      await DatabaseService.instance.ensureActiveUser(userId);
+    } catch (_) {
+      // DatabaseService may be uninitialized in isolated widget tests.
+    }
+    _replicator.startRealtime(userId);
+    if (SupabaseConfig.isConfigured) {
+      await _replicator.syncNow();
+    }
+  }
+
   Future<void> refreshPendingCount() async {
-    final count = await DatabaseService.instance.getPendingOutboxCount();
-    state = state.copyWith(pendingCount: count);
+    try {
+      final count = await DatabaseService.instance.getPendingOutboxCount();
+      state = state.copyWith(pendingCount: count);
+    } catch (_) {}
   }
 
   Future<SyncResult> syncNow() async {

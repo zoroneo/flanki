@@ -10,6 +10,7 @@ import '../../../core/widgets/flanki_status_pill.dart';
 import '../../../router/app_router.dart';
 import '../models/exam_models.dart';
 import '../providers/exam_catalog_notifier.dart';
+import 'widgets/exam_catalog_header.dart';
 import 'widgets/exam_paper_card.dart';
 
 /// Displays the Exam Hub with Wrong Notebook entry strip, search, category
@@ -46,93 +47,110 @@ class ExamCatalogScreen extends HookConsumerWidget {
 
         return Scaffold(
           headers: [
-            Container(
-              decoration: BoxDecoration(
-                border: Border(
-                  bottom: BorderSide(
-                    color: colors.borderHairline,
-                    width: AppDimensions.hairline,
+            if (!isMobile)
+              ExamCatalogDesktopHeader(
+                paperCount: catalogState.papers.length,
+                searchQuery: searchQuery,
+                onRefresh: () => notifier.refreshFromCloud(),
+              )
+            else
+              Container(
+                decoration: BoxDecoration(
+                  border: Border(
+                    bottom: BorderSide(
+                      color: colors.borderHairline,
+                      width: AppDimensions.hairline,
+                    ),
                   ),
                 ),
-              ),
-              child: AppBar(
-                title: Row(
-                  children: [
-                    Flexible(
-                      child: Text(
-                        l10n.examBank,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style:
-                            (isMobile
-                                    ? context.textStyles.largeBold
-                                    : context.textStyles.h4)
-                                .copyWith(fontWeight: FontWeight.w700),
+                child: AppBar(
+                  title: Row(
+                    children: [
+                      Flexible(
+                        child: Text(
+                          l10n.examBank,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: context.textStyles.largeBold.copyWith(
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
                       ),
-                    ),
-                    AppGaps.h8,
-                    FlankiStatusPill(
-                      label: l10n.examCountPill(catalogState.papers.length),
-                      tone: FlankiPillTone.neutral,
-                      padding: AppEdgeInsets.h8v4,
-                      fontSize: AppTypography.sub,
+                      AppGaps.h8,
+                      FlankiStatusPill(
+                        label: l10n.examCountPill(catalogState.papers.length),
+                        tone: FlankiPillTone.neutral,
+                        padding: AppEdgeInsets.h8v4,
+                        fontSize: AppTypography.sub,
+                      ),
+                    ],
+                  ),
+                  trailing: [
+                    Tooltip(
+                      tooltip: (context) =>
+                          TooltipContainer(child: Text(l10n.refreshTooltip)),
+                      child: ConstrainedBox(
+                        constraints: const BoxConstraints(
+                          minWidth: AppDimensions.touchTargetMin,
+                          minHeight: AppDimensions.touchTargetMin,
+                        ),
+                        child: IconButton.ghost(
+                          icon: const Icon(
+                            LucideIcons.rotateCw,
+                            size: AppIconSize.md,
+                          ),
+                          onPressed: () => notifier.refreshFromCloud(),
+                        ),
+                      ),
                     ),
                   ],
                 ),
-                trailing: [
-                  Tooltip(
-                    tooltip: (context) =>
-                        TooltipContainer(child: Text(l10n.refreshTooltip)),
-                    child: ConstrainedBox(
-                      constraints: const BoxConstraints(
-                        minWidth: AppDimensions.touchTargetMin,
-                        minHeight: AppDimensions.touchTargetMin,
-                      ),
-                      child: IconButton.ghost(
-                        icon: const Icon(
-                          LucideIcons.rotateCw,
-                          size: AppIconSize.md,
-                        ),
-                        onPressed: () => notifier.refreshFromCloud(),
-                      ),
-                    ),
-                  ),
-                ],
               ),
-            ),
           ],
           child: SingleChildScrollView(
             padding: EdgeInsets.fromLTRB(
               hPadding,
-              AppSpacing.md,
+              isMobile ? AppSpacing.md : AppSpacing.xl,
               hPadding,
-              AppDimensions.bottomNavClearance,
+              isMobile ? AppDimensions.bottomNavClearance : AppSpacing.xxl,
             ),
             child: Center(
               child: ConstrainedBox(
                 constraints: BoxConstraints(
-                  maxWidth: isDesktop
-                      ? AppDimensions.wideContentMaxWidth
+                  maxWidth: !isMobile
+                      ? AppDimensions.wideCatalogMaxWidth
                       : AppDimensions.deckGridMaxWidth,
                 ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    _WrongNotebookStrip(
-                      unresolvedCount: catalogState.unresolvedWrongCount,
-                      onTap: () => context.push(AppRoutes.wrongNotebook),
-                    ),
-                    AppGaps.v16,
-                    TextField(
-                      features: const [
-                        InputFeature.leading(
-                          Icon(LucideIcons.search, size: AppIconSize.sm),
-                        ),
-                      ],
-                      placeholder: Text(l10n.searchExamsPlaceholder),
-                      onChanged: (val) => searchQuery.value = val,
-                    ),
-                    AppGaps.v12,
+                    if (!isMobile)
+                      ExamCatalogDesktopStatsStrip(
+                        completedCount: catalogState.latestScores.length,
+                        totalPapers: catalogState.papers.length,
+                        unresolvedCount: catalogState.unresolvedWrongCount,
+                        onOpenWrongNotebook: () =>
+                            context.push(AppRoutes.wrongNotebook),
+                      )
+                    else
+                      ExamWrongNotebookStrip(
+                        unresolvedCount: catalogState.unresolvedWrongCount,
+                        onTap: () => context.push(AppRoutes.wrongNotebook),
+                      ),
+                    if (isMobile) ...[
+                      AppGaps.v16,
+                      TextField(
+                        features: const [
+                          InputFeature.leading(
+                            Icon(LucideIcons.search, size: AppIconSize.sm),
+                          ),
+                        ],
+                        placeholder: Text(l10n.searchExamsPlaceholder),
+                        onChanged: (val) => searchQuery.value = val,
+                      ),
+                      AppGaps.v12,
+                    ] else
+                      AppGaps.v20,
                     SingleChildScrollView(
                       scrollDirection: Axis.horizontal,
                       child: Row(
@@ -175,9 +193,8 @@ class ExamCatalogScreen extends HookConsumerWidget {
                               notifier: notifier,
                               isFeatured:
                                   i == 0 && filteredPapers[i].isDownloaded,
-                              latestScore:
-                                  catalogState.latestScores[filteredPapers[i]
-                                      .id],
+                              latestScore: catalogState
+                                  .latestScores[filteredPapers[i].id],
                             ),
                             if (i < filteredPapers.length - 1) AppGaps.v12,
                           ],
@@ -186,7 +203,7 @@ class ExamCatalogScreen extends HookConsumerWidget {
                     else
                       LayoutBuilder(
                         builder: (context, gridConstraints) {
-                          final cols = gridConstraints.maxWidth >= 1060 ? 3 : 2;
+                          final cols = gridConstraints.maxWidth >= 900 ? 3 : 2;
                           final cardWidth =
                               (gridConstraints.maxWidth -
                                   AppSpacing.md * (cols - 1)) /
@@ -195,22 +212,18 @@ class ExamCatalogScreen extends HookConsumerWidget {
                             spacing: AppSpacing.md,
                             runSpacing: AppSpacing.md,
                             children: [
-                              for (
-                                int i = 0;
-                                i < filteredPapers.length;
-                                i++
-                              )
+                              for (int i = 0; i < filteredPapers.length; i++)
                                 SizedBox(
                                   width: cardWidth,
                                   child: ExamPaperCard(
                                     paper: filteredPapers[i],
                                     notifier: notifier,
+                                    isDesktop: true,
                                     isFeatured:
                                         i == 0 &&
                                         filteredPapers[i].isDownloaded,
-                                    latestScore:
-                                        catalogState
-                                            .latestScores[filteredPapers[i].id],
+                                    latestScore: catalogState
+                                        .latestScores[filteredPapers[i].id],
                                   ),
                                 ),
                             ],
@@ -252,100 +265,6 @@ class ExamCatalogScreen extends HookConsumerWidget {
             style: context.textStyles.smallMuted,
           ),
         ],
-      ),
-    );
-  }
-}
-
-class _WrongNotebookStrip extends StatelessWidget {
-  final int unresolvedCount;
-  final VoidCallback onTap;
-
-  const _WrongNotebookStrip({
-    required this.unresolvedCount,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final colors = context.colors;
-    final l10n = context.l10n;
-
-    return Semantics(
-      button: true,
-      label: l10n.wrongNotebook,
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: onTap,
-        child: MouseRegion(
-          cursor: SystemMouseCursors.click,
-          child: Container(
-            padding: AppEdgeInsets.all16,
-            decoration: BoxDecoration(
-              color: colors.surfaceSubtle,
-              borderRadius: AppRadius.borderLg,
-            ),
-            child: Row(
-              children: [
-                Container(
-                  width: AppDimensions.iconBadgeSize,
-                  height: AppDimensions.iconBadgeSize,
-                  decoration: BoxDecoration(
-                    color: colors.ratingAgainSoft,
-                    borderRadius: AppRadius.borderMd,
-                  ),
-                  child: Icon(
-                    LucideIcons.filePenLine,
-                    size: AppIconSize.md,
-                    color: colors.ratingAgainInk,
-                  ),
-                ),
-                AppGaps.h12,
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Text(
-                        l10n.wrongNotebook,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: context.textStyles.smallSemiBold,
-                      ),
-                      AppGaps.v2,
-                      Text(
-                        l10n.examWrongStripDesc(unresolvedCount),
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: context.textStyles.xSmallMuted.copyWith(
-                          fontFeatures: const [FontFeature.tabularFigures()],
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                AppGaps.h8,
-                Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(
-                      l10n.examReviewAction,
-                      style: context.textStyles.nav.copyWith(
-                        color: colors.ratingAgainInk,
-                      ),
-                    ),
-                    AppGaps.h2,
-                    Icon(
-                      LucideIcons.chevronRight,
-                      size: AppIconSize.sm,
-                      color: colors.ratingAgainInk,
-                    ),
-                  ],
-                ),
-              ],
-            ),
-          ),
-        ),
       ),
     );
   }

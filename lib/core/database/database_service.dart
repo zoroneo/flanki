@@ -1,11 +1,15 @@
 import 'dart:async';
 import 'dart:io';
+import 'dart:math' as math;
 
 import 'package:drift/drift.dart';
 import 'package:drift/native.dart';
 import 'package:drift_flutter/drift_flutter.dart';
 
 import '../config/app_config.dart';
+import '../config/supabase_config.dart';
+import '../logging/error_logger.dart';
+import '../logging/error_severity.dart';
 import '../models/card.dart';
 import '../models/custom_study_mode.dart';
 import '../models/deck.dart';
@@ -47,6 +51,7 @@ class DatabaseService implements DatabaseContext {
 
   // Hybrid Logical Clock (HLC) & Node Identity
   String _nodeId = IdHelper.generateNodeId();
+  bool _nodeIdConfigured = false;
   Hlc? _lastHlc;
 
   @override
@@ -55,6 +60,7 @@ class DatabaseService implements DatabaseContext {
 
   void configureNodeId(String id) {
     _nodeId = id;
+    _nodeIdConfigured = true;
   }
 
   @override
@@ -63,8 +69,31 @@ class DatabaseService implements DatabaseContext {
     return _lastHlc!;
   }
 
+  @override
   void updateHlcFromRemote(Hlc remoteHlc) {
-    _lastHlc = Hlc.recv(_lastHlc, remoteHlc, _nodeId);
+    try {
+      _lastHlc = Hlc.recv(_lastHlc, remoteHlc, _nodeId);
+    } on ClockDriftException catch (e, st) {
+      ErrorLogger.instance.captureException(
+        e,
+        stackTrace: st,
+        context: 'DatabaseService.updateHlcFromRemote',
+        severity: ErrorSeverity.warning,
+      );
+      final maxMillis = math.max(_lastHlc?.millis ?? 0, remoteHlc.millis);
+      final nextCounter =
+          math.max(_lastHlc?.counter ?? 0, remoteHlc.counter) + 1;
+      _lastHlc = Hlc(maxMillis, nextCounter, _nodeId);
+    }
+  }
+
+  @override
+  Future<void> persistHlcState() async {
+    if (_db == null || _lastHlc == null) return;
+    await _syncOutboxDao.setSyncCursor(
+      SupabaseConfig.metaKeyLastHlc,
+      _lastHlc!.pack(),
+    );
   }
 
   /// Optional listener triggered whenever a local mutation is enqueued into the outbox.
@@ -143,8 +172,28 @@ class DatabaseService implements DatabaseContext {
       }
     }
 
+    await _loadPersistedHlcState();
     await reloadCache();
     unawaited(deduplicateDecks());
+  }
+
+  Future<void> _loadPersistedHlcState() async {
+    final storedNodeId = await _syncOutboxDao.getSyncCursor(
+      SupabaseConfig.metaKeyNodeId,
+    );
+    if (!_nodeIdConfigured && storedNodeId != null && storedNodeId.isNotEmpty) {
+      _nodeId = storedNodeId;
+    } else {
+      await _syncOutboxDao.setSyncCursor(SupabaseConfig.metaKeyNodeId, _nodeId);
+    }
+
+    final storedHlc = await _syncOutboxDao.getSyncCursor(
+      SupabaseConfig.metaKeyLastHlc,
+    );
+    final parsed = Hlc.tryParse(storedHlc);
+    if (parsed != null) {
+      _lastHlc = parsed;
+    }
   }
 
   @override
@@ -208,6 +257,7 @@ class DatabaseService implements DatabaseContext {
   Future<void> toggleDeckSync(String deckId, bool enabled) =>
       _deckDao.toggleDeckSync(deckId, enabled);
 
+  @override
   Future<void> recalculateAllDeckCounts() =>
       _deckDao.recalculateAllDeckCounts();
 
@@ -328,6 +378,7 @@ class DatabaseService implements DatabaseContext {
     List<Map<String, dynamic>> examSubmissions = const [],
     List<Map<String, dynamic>> wrongQuestions = const [],
     List<Map<String, dynamic>> userMedia = const [],
+    List<Map<String, dynamic>> userSettings = const [],
   }) => _syncOutboxDao.applyRemoteDeltasBatch(
     decks: decks,
     cards: cards,
@@ -336,6 +387,7 @@ class DatabaseService implements DatabaseContext {
     examSubmissions: examSubmissions,
     wrongQuestions: wrongQuestions,
     userMedia: userMedia,
+    userSettings: userSettings,
   );
 
   Future<Map<String, dynamic>> exportDatabaseSnapshot() =>
@@ -343,6 +395,14 @@ class DatabaseService implements DatabaseContext {
 
   Future<void> restoreDatabaseSnapshot(Map<String, dynamic> data) =>
       _syncOutboxDao.restoreDatabaseSnapshot(data);
+
+  Future<void> clearUserDataForSignOut() async {
+    _lastHlc = null;
+    await _syncOutboxDao.clearUserDataForSignOut();
+  }
+
+  Future<bool> ensureActiveUser(String userId) =>
+      _syncOutboxDao.ensureActiveUser(userId);
 
   // --- User Media Delegation ---
   static String lookupMimeType(String filename) =>
@@ -372,6 +432,12 @@ class DatabaseService implements DatabaseContext {
 
   Future<void> deleteMediaLocal(String filename) =>
       _userMediaDao.deleteMediaLocal(filename);
+
+  Future<List<UserMediaData>> getDeletedUserMedia() =>
+      _userMediaDao.getDeletedUserMedia();
+
+  Future<void> markMediaRemoteRemoved(String filename) =>
+      _userMediaDao.markMediaRemoteRemoved(filename);
 
   // --- Exam Bank Delegation ---
   Future<void> saveExamCatalog(

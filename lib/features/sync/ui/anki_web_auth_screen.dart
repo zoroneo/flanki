@@ -1,7 +1,10 @@
+import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
+import '../../../core/extensions/responsive_extensions.dart';
 import '../../../core/theme/app_tokens.dart';
+import '../../../core/widgets/flanki_desktop_header.dart';
 import '../../../router/app_router.dart';
 import 'anki_web_auth_sheet.dart';
 
@@ -13,63 +16,106 @@ class AnkiWebAuthScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final colors = context.colors;
+    final isDesktop = context.isDesktop;
 
-    return Scaffold(
-      headers: [
-        Container(
-          decoration: BoxDecoration(
-            border: Border(
-              bottom: BorderSide(
-                color: colors.borderHairline,
-                width: AppDimensions.hairline,
-              ),
-            ),
-          ),
-          child: AppBar(
-            leading: [
-              ConstrainedBox(
-                constraints: const BoxConstraints(
-                  minWidth: AppDimensions.touchTargetMin,
-                  minHeight: AppDimensions.touchTargetMin,
+    return CallbackShortcuts(
+      bindings: {
+        const SingleActivator(LogicalKeyboardKey.escape): () =>
+            _handleBack(context),
+      },
+      child: Focus(
+        autofocus: true,
+        child: Scaffold(
+          headers: [
+            if (isDesktop)
+              FlankiDesktopHeader(
+                maxWidth: AppDimensions.wideContentMaxWidth,
+                child: Row(
+                  children: [
+                    GhostButton(
+                      size: ButtonSize.small,
+                      leading: const Icon(
+                        LucideIcons.arrowLeft,
+                        size: AppIconSize.md,
+                      ),
+                      onPressed: () => _handleBack(context),
+                      child: Text(l10n.navSettings),
+                    ),
+                    AppGaps.h8,
+                    Text('/', style: context.textStyles.smallMuted),
+                    AppGaps.h8,
+                    Expanded(
+                      child: Text(
+                        l10n.authScreenTitle,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: context.textStyles.bodySemiBold.copyWith(
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
-                child: IconButton.ghost(
-                  icon: const Icon(
-                    LucideIcons.chevronLeft,
-                    size: AppIconSize.md,
+              )
+            else
+              Container(
+                decoration: BoxDecoration(
+                  border: Border(
+                    bottom: BorderSide(
+                      color: colors.borderHairline,
+                      width: AppDimensions.hairline,
+                    ),
                   ),
-                  onPressed: () {
-                    if (context.canPop()) {
-                      context.pop();
-                    } else {
-                      context.go(AppRoutes.decks);
-                    }
-                  },
+                ),
+                child: AppBar(
+                  leading: [
+                    ConstrainedBox(
+                      constraints: const BoxConstraints(
+                        minWidth: AppDimensions.touchTargetMin,
+                        minHeight: AppDimensions.touchTargetMin,
+                      ),
+                      child: IconButton.ghost(
+                        icon: const Icon(
+                          LucideIcons.chevronLeft,
+                          size: AppIconSize.md,
+                        ),
+                        onPressed: () => _handleBack(context),
+                      ),
+                    ),
+                  ],
+                  title: Text(
+                    l10n.authScreenTitle,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: context.textStyles.largeBold,
+                  ),
                 ),
               ),
-            ],
-            title: Text(
-              l10n.authScreenTitle,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: context.textStyles.largeBold,
+          ],
+          child: Center(
+            child: SingleChildScrollView(
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppSpacing.lg,
+                vertical: AppSpacing.xl,
+              ),
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(
+                  maxWidth: AppDimensions.authFormMaxWidth,
+                ),
+                child: const AnkiWebAuthSheet(isDesktop: true),
+              ),
             ),
-          ),
-        ),
-      ],
-      child: Center(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.symmetric(
-            horizontal: AppSpacing.lg,
-            vertical: AppSpacing.xl,
-          ),
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(
-              maxWidth: AppDimensions.authFormMaxWidth,
-            ),
-            child: const AnkiWebAuthSheet(isDesktop: true),
           ),
         ),
       ),
     );
+  }
+
+  void _handleBack(BuildContext context) {
+    if (context.canPop()) {
+      context.pop();
+    } else {
+      context.go(AppRoutes.decks);
+    }
   }
 }

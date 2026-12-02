@@ -127,10 +127,9 @@ class DeckDao {
       }
     }
 
-    final hlcStr = _context.advanceHlc().pack();
-
     await _db.transaction(() async {
       for (final deck in decks) {
+        final hlcStr = _context.advanceHlc().pack();
         await _db
             .into(_db.decks)
             .insertOnConflictUpdate(
@@ -359,11 +358,15 @@ class DeckDao {
     }
     _context.cachedDecks = updatedList;
 
-    final allDecks = await _db.select(_db.decks).get();
+    final allDecks = await (_db.select(
+      _db.decks,
+    )..where((tbl) => tbl.isDeleted.equals(false))).get();
     for (final d in allDecks) {
-      final deckCards = await (_db.select(
-        _db.cards,
-      )..where((tbl) => tbl.deckId.equals(d.id))).get();
+      final deckCards =
+          await (_db.select(_db.cards)..where(
+                (tbl) => tbl.deckId.equals(d.id) & tbl.isDeleted.equals(false),
+              ))
+              .get();
 
       int total = deckCards.length;
       int newC = 0;

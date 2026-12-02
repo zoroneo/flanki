@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:crypto/crypto.dart';
+
 import '../logging/error_severity.dart';
 import '../logging/error_logger.dart';
 
@@ -23,7 +25,7 @@ class DefaultSupabaseStorageBridge implements SupabaseStorageBridge {
   final String _bucket;
 
   DefaultSupabaseStorageBridge(this._client, {String? bucket})
-    : _bucket = bucket ?? SupabaseConfig.mediaBucket;
+    : _bucket = bucket ?? SupabaseConfig.userMediaBucket;
 
   StorageFileApi get _storage => _client.storage.from(_bucket);
 
@@ -117,65 +119,83 @@ class SupabaseMediaSyncService {
 
   String? get currentUserId => _userIdProvider?.call();
 
-  /// Uploads all pending local media files to Supabase Storage in user-partitioned path.
+  /// Uploads all pending local media files to Supabase Storage in paginated batches.
   Future<int> uploadPendingMedia({
     String? userId,
     void Function(int done, int total)? onProgress,
+    int batchSize = 50,
   }) async {
     final uid = userId ?? currentUserId;
     if (uid == null) return 0;
 
-    final pending = await _dbService.getPendingUploadMedia();
-    if (pending.isEmpty) return 0;
-
+    final attempted = <String>{};
     int uploaded = 0;
     int processed = 0;
 
-    for (int i = 0; i < pending.length; i += maxConcurrent) {
-      final chunk = pending.skip(i).take(maxConcurrent).toList();
-      final results = await Future.wait(
-        chunk.map((item) async {
-          final file = _mediaStorage.resolveMediaFile(item.filename);
+    while (true) {
+      final rawBatch = await _dbService.getPendingUploadMedia(limit: batchSize);
+      final pending = rawBatch
+          .where((item) => attempted.add(item.filename))
+          .toList();
+      if (pending.isEmpty) break;
 
-          if (file != null && file.existsSync()) {
-            try {
-              final bytes = await file.readAsBytes();
-              final storagePath = '$uid/${item.filename}';
+      final totalEstimate =
+          processed + pending.length + (rawBatch.length >= batchSize ? 1 : 0);
 
-              await _storage.uploadBinary(
-                storagePath,
-                bytes,
-                contentType: item.mimeType.isNotEmpty
-                    ? item.mimeType
-                    : SupabaseConfig.defaultBinaryContentType,
-              );
-              await _dbService.markMediaUploaded(item.filename);
-              return true;
-            } catch (e, st) {
-              debugPrint('$_logTag Failed to upload ${item.filename}: $e');
-              ErrorLogger.instance.captureException(
-                e,
-                stackTrace: st,
-                context: 'SupabaseMediaSyncService: upload ${item.filename}',
-                severity: ErrorSeverity.warning,
-              );
+      for (int i = 0; i < pending.length; i += maxConcurrent) {
+        final chunk = pending.skip(i).take(maxConcurrent).toList();
+        final results = await Future.wait(
+          chunk.map((item) async {
+            final file = _mediaStorage.resolveMediaFile(item.filename);
+
+            if (file != null && file.existsSync()) {
+              try {
+                final bytes = await file.readAsBytes();
+                final storagePath = '$uid/${item.filename}';
+
+                await _storage.uploadBinary(
+                  storagePath,
+                  bytes,
+                  contentType: item.mimeType.isNotEmpty
+                      ? item.mimeType
+                      : SupabaseConfig.defaultBinaryContentType,
+                );
+                await _dbService.markMediaUploaded(item.filename);
+                return true;
+              } catch (e, st) {
+                debugPrint('$_logTag Failed to upload ${item.filename}: $e');
+                ErrorLogger.instance.captureException(
+                  e,
+                  stackTrace: st,
+                  context: 'SupabaseMediaSyncService: upload ${item.filename}',
+                  severity: ErrorSeverity.warning,
+                );
+              }
             }
-          }
-          return false;
-        }),
-      );
+            return false;
+          }),
+        );
 
-      for (final success in results) {
-        if (success) uploaded++;
-        processed++;
-        onProgress?.call(processed, pending.length);
+        for (final success in results) {
+          if (success) uploaded++;
+          processed++;
+          onProgress?.call(
+            processed,
+            rawBatch.length < batchSize && processed >= pending.length
+                ? processed
+                : totalEstimate,
+          );
+        }
       }
+
+      if (rawBatch.length < batchSize) break;
     }
 
     return uploaded;
   }
 
-  /// Downloads media files that exist in the remote registry but are missing locally.
+  /// Downloads media files that exist in the remote registry but are missing locally
+  /// or whose local SHA-256 hash does not match the remote manifest.
   Future<int> downloadMissingMedia({
     String? userId,
     void Function(int done, int total)? onProgress,
@@ -184,10 +204,25 @@ class SupabaseMediaSyncService {
     if (uid == null) return 0;
 
     final allMedia = await _dbService.getAllUserMedia();
-    final missing = allMedia.where((item) {
+    final missing = <dynamic>[];
+    for (final item in allMedia) {
       final file = _mediaStorage.resolveMediaFile(item.filename);
-      return file == null || !file.existsSync() || file.lengthSync() == 0;
-    }).toList();
+      if (file == null || !file.existsSync() || file.lengthSync() == 0) {
+        missing.add(item);
+        continue;
+      }
+      if (item.hashSha256.isNotEmpty) {
+        try {
+          final localBytes = await file.readAsBytes();
+          final localHash = sha256.convert(localBytes).toString();
+          if (localHash != item.hashSha256) {
+            missing.add(item);
+          }
+        } catch (_) {
+          missing.add(item);
+        }
+      }
+    }
 
     if (missing.isEmpty) return 0;
 
@@ -229,7 +264,37 @@ class SupabaseMediaSyncService {
     return downloaded;
   }
 
-  /// Executes a full two-way binary media sync: Uploads pending -> Downloads missing.
+  /// Cleans up soft-deleted media files from local disk and remote storage bucket.
+  Future<int> cleanupDeletedMedia({String? userId}) async {
+    final uid = userId ?? currentUserId;
+    if (uid == null) return 0;
+
+    final deleted = await _dbService.getDeletedUserMedia();
+    if (deleted.isEmpty) return 0;
+
+    int cleaned = 0;
+    for (final item in deleted) {
+      await _mediaStorage.deleteMediaFile(item.filename);
+      if (item.isUploaded) {
+        try {
+          await _storage.remove(['$uid/${item.filename}']);
+          await _dbService.markMediaRemoteRemoved(item.filename);
+          cleaned++;
+        } catch (e, st) {
+          debugPrint('$_logTag Failed to remove ${item.filename}: $e');
+          ErrorLogger.instance.captureException(
+            e,
+            stackTrace: st,
+            context: 'SupabaseMediaSyncService: remove ${item.filename}',
+            severity: ErrorSeverity.warning,
+          );
+        }
+      }
+    }
+    return cleaned;
+  }
+
+  /// Executes a full two-way binary media sync: Uploads pending -> Downloads missing -> Cleans up deleted.
   Future<MediaTransferSummary> syncMedia({
     String? userId,
     void Function(int completed, int total)? onProgress,
@@ -241,6 +306,7 @@ class SupabaseMediaSyncService {
 
     final uploaded = await uploadPendingMedia(userId: uid);
     final downloaded = await downloadMissingMedia(userId: uid);
+    await cleanupDeletedMedia(userId: uid);
 
     return MediaTransferSummary(
       uploadedCount: uploaded,

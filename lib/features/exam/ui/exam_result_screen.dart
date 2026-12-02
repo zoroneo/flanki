@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
@@ -5,13 +6,14 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../core/extensions/responsive_extensions.dart';
 import '../../../core/theme/app_tokens.dart';
+import '../../../core/widgets/flanki_desktop_header.dart';
 import '../../../core/widgets/flanki_hairline_card.dart';
 import '../../../router/app_router.dart';
 import '../data/exam_repository.dart';
 import '../models/exam_models.dart';
 import 'widgets/exam_question_result_card.dart';
 import 'widgets/exam_result_filter_bar.dart';
-import 'widgets/exam_score_summary_card.dart';
+import 'widgets/exam_result_summary_column.dart';
 
 class ExamResultScreen extends HookConsumerWidget {
   final String examId;
@@ -150,13 +152,17 @@ class ExamResultScreen extends HookConsumerWidget {
       };
     }).toList();
 
-    final summaryBlock = _SummaryColumn(
+    final isDesktop = context.isDesktop;
+
+    final summaryBlock = ExamResultSummaryColumn(
       sub: sub,
       paper: p,
       sections: sections.value,
       questions: questions.value,
       examId: examId,
       l10n: l10n,
+      isDesktop: isDesktop,
+      wrongCount: wrongCount,
     );
 
     final filterBar = ExamResultFilterBar(
@@ -177,133 +183,181 @@ class ExamResultScreen extends HookConsumerWidget {
     final timeStr =
         '${submittedLocal.day.toString().padLeft(2, '0')}/${submittedLocal.month.toString().padLeft(2, '0')} · ${submittedLocal.hour.toString().padLeft(2, '0')}:${submittedLocal.minute.toString().padLeft(2, '0')}';
 
-    return Scaffold(
-      headers: [
-        Container(
-          decoration: BoxDecoration(
-            border: Border(
-              bottom: BorderSide(
-                color: colors.borderHairline,
-                width: AppDimensions.hairline,
-              ),
-            ),
-          ),
-          child: AppBar(
-            leading: [
-              ConstrainedBox(
-                constraints: const BoxConstraints(
-                  minWidth: AppDimensions.touchTargetMin,
-                  minHeight: AppDimensions.touchTargetMin,
+    return CallbackShortcuts(
+      bindings: {
+        const SingleActivator(LogicalKeyboardKey.escape): () =>
+            _handleBack(context),
+      },
+      child: Focus(
+        autofocus: true,
+        child: Scaffold(
+          headers: [
+            if (isDesktop)
+              FlankiDesktopHeader(
+                maxWidth: AppDimensions.wideCatalogMaxWidth,
+                child: Row(
+                  children: [
+                    GhostButton(
+                      size: ButtonSize.small,
+                      leading: const Icon(
+                        LucideIcons.arrowLeft,
+                        size: AppIconSize.md,
+                      ),
+                      onPressed: () => _handleBack(context),
+                      child: Text(l10n.examBank),
+                    ),
+                    AppGaps.h8,
+                    Text('/', style: context.textStyles.smallMuted),
+                    AppGaps.h8,
+                    Expanded(
+                      child: Text(
+                        '${l10n.examResultTitle} · ${p.title}',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: context.textStyles.bodySemiBold,
+                      ),
+                    ),
+                    AppGaps.h16,
+                    Text(
+                      timeStr,
+                      style: context.textStyles.xSmallMuted.copyWith(
+                        fontFeatures: const [FontFeature.tabularFigures()],
+                      ),
+                    ),
+                  ],
                 ),
-                child: IconButton.ghost(
-                  icon: const Icon(
-                    LucideIcons.arrowLeft,
-                    size: AppIconSize.md,
+              )
+            else
+              Container(
+                decoration: BoxDecoration(
+                  border: Border(
+                    bottom: BorderSide(
+                      color: colors.borderHairline,
+                      width: AppDimensions.hairline,
+                    ),
                   ),
-                  onPressed: () {
-                    if (context.canPop()) {
-                      context.pop();
-                    } else {
-                      context.go(AppRoutes.exams);
-                    }
-                  },
                 ),
-              ),
-            ],
-            title: Text(
-              l10n.examResultTitle,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: context.textStyles.largeBold,
-            ),
-            trailing: [
-              Text(
-                timeStr,
-                style: context.textStyles.xSmallMuted.copyWith(
-                  fontFeatures: const [FontFeature.tabularFigures()],
-                ),
-              ),
-            ],
-          ),
-        ),
-      ],
-      child: SafeArea(
-        child: context.isDesktop
-            ? Center(
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(
-                    maxWidth: AppDimensions.wideContentMaxWidth,
-                  ),
-                  child: Padding(
-                    padding: const EdgeInsets.all(AppSpacing.pageDesktop),
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        SizedBox(
-                          width: AppDimensions.noteEditorSidebarWidth,
-                          child: SingleChildScrollView(child: summaryBlock),
+                child: AppBar(
+                  leading: [
+                    ConstrainedBox(
+                      constraints: const BoxConstraints(
+                        minWidth: AppDimensions.touchTargetMin,
+                        minHeight: AppDimensions.touchTargetMin,
+                      ),
+                      child: IconButton.ghost(
+                        icon: const Icon(
+                          LucideIcons.arrowLeft,
+                          size: AppIconSize.md,
                         ),
-                        AppGaps.h24,
-                        Expanded(
-                          child: CustomScrollView(
-                            slivers: [
-                              SliverToBoxAdapter(child: filterBar),
-                              const SliverToBoxAdapter(child: AppGaps.v12),
-                              _buildReviewSliver(
-                                filteredQuestions,
-                                sub,
-                                sectionTitles,
-                                l10n,
-                                theme,
+                        onPressed: () => _handleBack(context),
+                      ),
+                    ),
+                  ],
+                  title: Text(
+                    l10n.examResultTitle,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: context.textStyles.largeBold,
+                  ),
+                  trailing: [
+                    Text(
+                      timeStr,
+                      style: context.textStyles.xSmallMuted.copyWith(
+                        fontFeatures: const [FontFeature.tabularFigures()],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+          ],
+          child: SafeArea(
+            child: isDesktop
+                ? Center(
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(
+                        maxWidth: AppDimensions.wideCatalogMaxWidth,
+                      ),
+                      child: Padding(
+                        padding: AppEdgeInsets.all24,
+                        child: Row(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Expanded(
+                              flex: 4,
+                              child: SingleChildScrollView(child: summaryBlock),
+                            ),
+                            AppGaps.h32,
+                            Expanded(
+                              flex: 8,
+                              child: CustomScrollView(
+                                slivers: [
+                                  SliverToBoxAdapter(child: filterBar),
+                                  const SliverToBoxAdapter(child: AppGaps.v12),
+                                  _buildReviewSliver(
+                                    filteredQuestions,
+                                    sub,
+                                    sectionTitles,
+                                    l10n,
+                                    theme,
+                                  ),
+                                ],
                               ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  )
+                : CustomScrollView(
+                    slivers: [
+                      SliverPadding(
+                        padding: const EdgeInsets.fromLTRB(
+                          AppSpacing.md,
+                          AppSpacing.md,
+                          AppSpacing.md,
+                          AppSpacing.none,
+                        ),
+                        sliver: SliverToBoxAdapter(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              summaryBlock,
+                              AppGaps.v20,
+                              filterBar,
+                              AppGaps.v12,
                             ],
                           ),
                         ),
-                      ],
-                    ),
-                  ),
-                ),
-              )
-            : CustomScrollView(
-                slivers: [
-                  SliverPadding(
-                    padding: const EdgeInsets.fromLTRB(
-                      AppSpacing.md,
-                      AppSpacing.md,
-                      AppSpacing.md,
-                      AppSpacing.none,
-                    ),
-                    sliver: SliverToBoxAdapter(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: [
-                          summaryBlock,
-                          AppGaps.v20,
-                          filterBar,
-                          AppGaps.v12,
-                        ],
                       ),
-                    ),
+                      SliverPadding(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: AppSpacing.md,
+                        ),
+                        sliver: _buildReviewSliver(
+                          filteredQuestions,
+                          sub,
+                          sectionTitles,
+                          l10n,
+                          theme,
+                        ),
+                      ),
+                      const SliverPadding(
+                        padding: EdgeInsets.only(bottom: AppSpacing.xl),
+                      ),
+                    ],
                   ),
-                  SliverPadding(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: AppSpacing.md,
-                    ),
-                    sliver: _buildReviewSliver(
-                      filteredQuestions,
-                      sub,
-                      sectionTitles,
-                      l10n,
-                      theme,
-                    ),
-                  ),
-                  const SliverPadding(
-                    padding: EdgeInsets.only(bottom: AppSpacing.xl),
-                  ),
-                ],
-              ),
+          ),
+        ),
       ),
     );
+  }
+
+  void _handleBack(BuildContext context) {
+    if (context.canPop()) {
+      context.pop();
+    } else {
+      context.go(AppRoutes.exams);
+    }
   }
 
   Widget _buildReviewSliver(
@@ -341,97 +395,6 @@ class ExamResultScreen extends HookConsumerWidget {
           sectionTitle: sectionTitles[q.sectionId],
         );
       },
-    );
-  }
-}
-
-class _SummaryColumn extends StatelessWidget {
-  final ExamSubmissionModel sub;
-  final ExamPaperModel paper;
-  final List<ExamSectionModel> sections;
-  final List<ExamQuestionModel> questions;
-  final String examId;
-  final AppLocalizations l10n;
-
-  const _SummaryColumn({
-    required this.sub,
-    required this.paper,
-    required this.sections,
-    required this.questions,
-    required this.examId,
-    required this.l10n,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        ExamScoreSummaryCard(
-          submission: sub,
-          paper: paper,
-          l10n: l10n,
-          sections: sections,
-          questions: questions,
-        ),
-        AppGaps.v12,
-        IntrinsicHeight(
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Expanded(
-                child: OutlineButton(
-                  alignment: Alignment.center,
-                  onPressed: () => context.push(AppRoutes.wrongNotebook),
-                  child: Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      const Icon(RadixIcons.bookmark, size: AppIconSize.xsPlus),
-                      AppGaps.h8,
-                      Flexible(
-                        child: Text(
-                          l10n.wrongNotebook,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-              AppGaps.h12,
-              Expanded(
-                child: PrimaryButton(
-                  alignment: Alignment.center,
-                  onPressed: () {
-                    if (paper.id == 'wrong_notebook_drill') {
-                      context.pop();
-                    } else {
-                      context.pushReplacement('/exams/$examId/taking');
-                    }
-                  },
-                  child: Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      const Icon(RadixIcons.reload, size: AppIconSize.xsPlus),
-                      AppGaps.h8,
-                      Flexible(
-                        child: Text(
-                          paper.id == 'wrong_notebook_drill'
-                              ? l10n.backButton
-                              : l10n.retakeExam,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ],
-          ),
-        ),
-      ],
     );
   }
 }

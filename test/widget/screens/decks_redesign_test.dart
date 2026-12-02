@@ -39,10 +39,7 @@ void main() {
     }
   });
 
-  Widget wrapScreen({
-    required Widget child,
-    Size size = const Size(390, 844),
-  }) {
+  Widget wrapScreen({required Widget child, Size size = const Size(390, 844)}) {
     return ProviderScope(
       child: ShadcnApp(
         locale: const Locale('vi'),
@@ -148,43 +145,44 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('DeckStatsBar desktop renders 1-row summary without animated emoji', (
-    tester,
-  ) async {
-    const desktopSize = Size(1280, 800);
-    tester.view.physicalSize = desktopSize;
-    tester.view.devicePixelRatio = 1.0;
-    addTearDown(tester.view.resetPhysicalSize);
+  testWidgets(
+    'DeckStatsBar desktop renders 1-row summary without animated emoji',
+    (tester) async {
+      const desktopSize = Size(1280, 800);
+      tester.view.physicalSize = desktopSize;
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.resetPhysicalSize);
 
-    await tester.pumpWidget(
-      wrapScreen(
-        size: desktopSize,
-        child: const Scaffold(
-          child: Padding(
-            padding: AppEdgeInsets.all24,
-            child: DeckStatsBar(
-              totalDue: 48,
-              totalNew: 12,
-              streakDays: 14,
-              desiredRetention: 0.9,
-              reviewedToday: 34,
-              dailyGoal: 40,
-              isDesktop: true,
+      await tester.pumpWidget(
+        wrapScreen(
+          size: desktopSize,
+          child: const Scaffold(
+            child: Padding(
+              padding: AppEdgeInsets.all24,
+              child: DeckStatsBar(
+                totalDue: 48,
+                totalNew: 12,
+                streakDays: 14,
+                desiredRetention: 0.9,
+                reviewedToday: 34,
+                dailyGoal: 40,
+                isDesktop: true,
+              ),
             ),
           ),
         ),
-      ),
-    );
-    await tester.pumpAndSettle();
+      );
+      await tester.pumpAndSettle();
 
-    expect(find.byType(FlankiAnimatedEmoji), findsNothing);
-    expect(find.text('14 Ngày Streak'), findsOneWidget);
-    expect(find.text('48'), findsOneWidget);
-    expect(find.text('12'), findsOneWidget);
-    expect(find.text('34/40'), findsOneWidget);
-    expect(find.text('85%'), findsOneWidget);
-    expect(tester.takeException(), isNull);
-  });
+      expect(find.byType(FlankiAnimatedEmoji), findsNothing);
+      expect(find.text('14 Ngày Streak'), findsOneWidget);
+      expect(find.text('48'), findsOneWidget);
+      expect(find.text('12'), findsOneWidget);
+      expect(find.text('34/40'), findsOneWidget);
+      expect(find.text('85%'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    },
+  );
 
   testWidgets('DecksScreen desktop renders unified header and 2-column grid', (
     tester,

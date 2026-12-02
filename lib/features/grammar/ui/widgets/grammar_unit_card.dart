@@ -102,7 +102,11 @@ class GrammarUnitCard extends StatelessWidget {
                 _buildMasteryBar(context, theme, colors),
                 AppGaps.v12,
               ],
-              _buildActionButtons(context, l10n),
+              if (!isMobile) ...[
+                const Divider(height: AppDimensions.hairline),
+                AppGaps.v12,
+              ],
+              _buildActionButtons(context, theme, colors, l10n),
             ],
           ),
         ],
@@ -205,7 +209,69 @@ class GrammarUnitCard extends StatelessWidget {
     );
   }
 
-  Widget _buildActionButtons(BuildContext context, AppLocalizations l10n) {
+  Widget _buildActionButtons(
+    BuildContext context,
+    ThemeData theme,
+    AppColorsExtension colors,
+    AppLocalizations l10n,
+  ) {
+    if (!isMobile) {
+      final desktopTheoryButton = GhostButton(
+        size: ButtonSize.small,
+        leading: const Icon(LucideIcons.fileText, size: AppIconSize.sm),
+        onPressed: () => context.push(AppRoutes.grammarTheory(unit.unitId)),
+        child: Text(l10n.grammarTheoryButton, maxLines: 1, softWrap: false),
+      );
+
+      if (unit.isReferenceOnly) {
+        return Align(
+          alignment: Alignment.centerLeft,
+          child: desktopTheoryButton,
+        );
+      }
+
+      return Row(
+        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        children: [
+          desktopTheoryButton,
+          MouseRegion(
+            cursor: SystemMouseCursors.click,
+            child: GestureDetector(
+              behavior: HitTestBehavior.opaque,
+              onTap: () => context.push(AppRoutes.grammarPractice(unit.unitId)),
+              child: Container(
+                constraints: const BoxConstraints(minHeight: 36),
+                padding: AppEdgeInsets.h12v8,
+                decoration: BoxDecoration(
+                  color: colors.surfaceSubtle,
+                  borderRadius: AppRadius.borderMd,
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(
+                      l10n.grammarPracticeButton,
+                      maxLines: 1,
+                      softWrap: false,
+                      style: context.textStyles.nav.copyWith(
+                        color: theme.colorScheme.foreground,
+                      ),
+                    ),
+                    AppGaps.h4,
+                    Icon(
+                      LucideIcons.arrowRight,
+                      size: AppIconSize.sm,
+                      color: theme.colorScheme.foreground,
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ],
+      );
+    }
+
     final theoryButton = OutlineButton(
       size: ButtonSize.small,
       alignment: Alignment.center,

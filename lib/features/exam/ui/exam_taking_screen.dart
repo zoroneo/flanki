@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
@@ -5,7 +6,6 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../core/extensions/responsive_extensions.dart';
 import '../../../core/theme/app_tokens.dart';
-import '../../../core/widgets/flanki_status_pill.dart';
 import '../models/exam_models.dart';
 import '../providers/exam_session_notifier.dart';
 import 'widgets/exam_audio_player_bar.dart';
@@ -14,9 +14,8 @@ import 'widgets/exam_question_palette.dart';
 import 'widgets/exam_questions_sheet.dart';
 import 'widgets/exam_section_header.dart';
 import 'widgets/exam_taking_dialogs.dart';
+import 'widgets/exam_taking_header.dart';
 import 'widgets/exam_taking_toolbar.dart';
-import 'widgets/exam_time_progress_bar.dart';
-import 'widgets/exam_timer_badge.dart';
 
 class ExamTakingScreen extends HookConsumerWidget {
   final String examId;
@@ -209,6 +208,7 @@ class ExamTakingScreen extends HookConsumerWidget {
           isLast: currentIndex == questionsLength - 1,
           answeredCount: answeredCount,
           totalQuestions: questionsLength,
+          isDesktop: isDesktop,
           onPrev: () => notifier.prevQuestion(),
           onNext: () => notifier.nextQuestion(),
           onSubmit: triggerConfirmSubmit,
@@ -222,94 +222,84 @@ class ExamTakingScreen extends HookConsumerWidget {
       ],
     );
 
-    return Scaffold(
-      headers: [
-        Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            AppBar(
-              child: SizedBox(
-                height: AppDimensions.touchTargetMin,
-                child: Stack(
-                  alignment: Alignment.center,
-                  children: [
-                    Align(
-                      alignment: Alignment.centerLeft,
-                      child: ConstrainedBox(
-                        constraints: const BoxConstraints(
-                          minWidth: AppDimensions.touchTargetMin,
-                          minHeight: AppDimensions.touchTargetMin,
-                        ),
-                        child: IconButton.ghost(
-                          icon: const Icon(
-                            LucideIcons.x,
-                            size: AppIconSize.md,
-                          ),
-                          onPressed: () =>
-                              ExamTakingDialogs.showConfirmExit(context),
-                        ),
-                      ),
-                    ),
-                    Align(
-                      alignment: Alignment.center,
-                      child: drillQuestions != null
-                          ? FlankiStatusPill(label: l10n.wrongNotebook)
-                          : const ExamTimerBadge(),
-                    ),
-                    Align(
-                      alignment: Alignment.centerRight,
-                      child: OutlineButton(
-                        size: ButtonSize.small,
-                        onPressed: triggerConfirmSubmit,
-                        child: Text(
-                          l10n.submitExam,
-                          style: context.textStyles.nav,
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
+    final digitKeys = [
+      LogicalKeyboardKey.digit1,
+      LogicalKeyboardKey.digit2,
+      LogicalKeyboardKey.digit3,
+      LogicalKeyboardKey.digit4,
+    ];
+    final shortcuts = <ShortcutActivator, VoidCallback>{
+      const SingleActivator(LogicalKeyboardKey.escape): () =>
+          ExamTakingDialogs.showConfirmExit(context),
+      const SingleActivator(LogicalKeyboardKey.keyF): () =>
+          notifier.toggleFlag(question.id),
+      const SingleActivator(LogicalKeyboardKey.arrowLeft): () {
+        if (currentIndex > 0) notifier.prevQuestion();
+      },
+      const SingleActivator(LogicalKeyboardKey.arrowRight): () {
+        if (currentIndex < questionsLength - 1) notifier.nextQuestion();
+      },
+      for (int i = 0; i < question.options.length && i < digitKeys.length; i++)
+        SingleActivator(digitKeys[i]): () =>
+            notifier.selectAnswer(question.id, question.options[i].id),
+    };
+
+    final headerSubtitle = [
+      if (paperTitle != null && paperTitle.trim().isNotEmpty) paperTitle.trim(),
+      if (sectionTitle.trim().isNotEmpty) sectionTitle.trim(),
+    ].join(' · ');
+
+    return CallbackShortcuts(
+      bindings: shortcuts,
+      child: Focus(
+        autofocus: true,
+        child: Scaffold(
+          headers: [
+            ExamTakingHeader(
+              isDesktop: isDesktop,
+              isDrill: drillQuestions != null,
+              headerSubtitle: headerSubtitle,
+              isFlagged: isFlagged,
+              onToggleFlag: () => notifier.toggleFlag(question.id),
+              onSubmit: triggerConfirmSubmit,
             ),
-            const ExamTimeProgressBar(),
           ],
-        ),
-      ],
-      child: SafeArea(
-        top: false,
-        child: isDesktop
-            ? Center(
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(
-                    maxWidth: AppDimensions.wideContentMaxWidth,
-                  ),
-                  child: Padding(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: AppSpacing.pageDesktop,
-                    ),
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        Expanded(child: questionStage),
-                        AppGaps.h24,
-                        SizedBox(
-                          width: AppDimensions.grammarTocSidebarWidth,
-                          child: Padding(
-                            padding: const EdgeInsets.symmetric(
-                              vertical: AppSpacing.md,
-                            ),
-                            child: ExamDesktopPaletteSidebar(
-                              notifier: notifier,
-                            ),
-                          ),
+          child: SafeArea(
+            top: false,
+            child: isDesktop
+                ? Center(
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(
+                        maxWidth: AppDimensions.wideCatalogMaxWidth,
+                      ),
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: AppSpacing.xl,
                         ),
-                      ],
+                        child: Row(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            Expanded(flex: 8, child: questionStage),
+                            AppGaps.h32,
+                            Expanded(
+                              flex: 4,
+                              child: Padding(
+                                padding: const EdgeInsets.symmetric(
+                                  vertical: AppSpacing.md,
+                                ),
+                                child: ExamDesktopPaletteSidebar(
+                                  notifier: notifier,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
                     ),
-                  ),
-                ),
-              )
-            : questionStage,
+                  )
+                : questionStage,
+          ),
+        ),
       ),
     );
   }

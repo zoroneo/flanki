@@ -340,7 +340,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cardActionTitle => 'Card Options';
 
   @override
-  String get flagSelector => 'MARK WITH FLAG';
+  String get flagSelector => 'Flag card';
 
   @override
   String get buryCard => 'Bury card';
@@ -358,10 +358,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cancel => 'Cancel';
 
   @override
-  String get frontSide => 'FRONT';
+  String get frontSide => 'Front';
 
   @override
-  String get backSide => 'BACK';
+  String get backSide => 'Back';
 
   @override
   String get addCardTitle => 'Add New Card';
@@ -392,7 +392,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Create an ad-hoc session filtered by tags or flags. Does not affect original FSRS schedules.';
 
   @override
-  String get filterMode => 'CARD FILTER';
+  String get filterMode => 'Card filter';
 
   @override
   String get byTag => 'By Tag';
@@ -404,7 +404,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get reviewAhead => 'Review Ahead';
 
   @override
-  String get cardLimit => 'CARD LIMIT';
+  String get cardLimit => 'Card limit';
 
   @override
   String get startCram => 'Start cram session';
@@ -428,7 +428,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get cramTagInputLabel => 'TAG NAME TO STUDY';
+  String get cramTagInputLabel => 'Tag to study';
 
   @override
   String cardsCountUnit(int count) {
@@ -602,13 +602,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get createDeckDesc => 'Create a new deck to organize your flashcards.';
 
   @override
-  String get deckNameLabel => 'DECK NAME';
+  String get deckNameLabel => 'Deck name';
 
   @override
   String get deckNamePlaceholder => 'e.g. English::Vocabulary';
 
   @override
-  String get deckDescLabel => 'DESCRIPTION (OPTIONAL)';
+  String get deckDescLabel => 'Description (optional)';
 
   @override
   String get deckDescPlaceholder => 'Short description of this deck...';
@@ -2610,4 +2610,64 @@ class AppLocalizationsEn extends AppLocalizations {
   String examLatestScoreLabel(int score, int total) {
     return 'Last: $score/$total';
   }
+
+  @override
+  String get vocabLibrary => 'Vocab Library';
+
+  @override
+  String get vocabLibrarySubtitle =>
+      'ETS TOEIC 2023–2025 vocabulary by score band';
+
+  @override
+  String get vocabBandAll => 'All';
+
+  @override
+  String get vocabBand500 => 'Core 500+';
+
+  @override
+  String get vocabBand650 => 'Intermediate 650+';
+
+  @override
+  String get vocabBand800 => 'Advanced 800+';
+
+  @override
+  String get vocabAddDeck => 'Add';
+
+  @override
+  String get vocabDeckAdded => 'Added';
+
+  @override
+  String vocabImportSuccess(int added, String title) {
+    return 'Added $added cards to $title';
+  }
+
+  @override
+  String vocabImportAlreadyUpToDate(String title) {
+    return '$title is already up to date';
+  }
+
+  @override
+  String vocabImportError(String error) {
+    return 'Failed to import deck: $error';
+  }
+
+  @override
+  String vocabCardCount(int count) {
+    return '$count cards';
+  }
+
+  @override
+  String get vocabLibraryEmpty => 'No vocabulary decks available in this band.';
+
+  @override
+  String get vocabLibraryLoadError => 'Could not load vocabulary library.';
+
+  @override
+  String get vocabLibraryRetry => 'Retry';
+
+  @override
+  String get statsForecastTitle => '7-Day Forecast';
+
+  @override
+  String get statsForecastToday => 'Today';
 }

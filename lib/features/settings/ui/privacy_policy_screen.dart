@@ -1,7 +1,10 @@
+import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
+import '../../../core/extensions/responsive_extensions.dart';
 import '../../../core/theme/app_tokens.dart';
+import '../../../core/widgets/flanki_desktop_header.dart';
 import '../../../core/widgets/flanki_hairline_card.dart';
 import '../../../router/app_router.dart';
 
@@ -59,143 +62,193 @@ class PrivacyPolicyScreen extends StatelessWidget {
       color: colors.borderHairline,
     );
 
-    return Scaffold(
-      headers: [
-        Container(
-          decoration: BoxDecoration(
-            border: Border(
-              bottom: BorderSide(
-                color: colors.borderHairline,
-                width: AppDimensions.hairline,
-              ),
-            ),
-          ),
-          child: AppBar(
-            leading: [
-              ConstrainedBox(
-                constraints: const BoxConstraints(
-                  minWidth: AppDimensions.touchTargetMin,
-                  minHeight: AppDimensions.touchTargetMin,
-                ),
-                child: IconButton.ghost(
-                  icon: const Icon(
-                    LucideIcons.arrowLeft,
-                    size: AppIconSize.md,
-                  ),
-                  onPressed: () {
-                    if (context.canPop()) {
-                      context.pop();
-                    } else {
-                      context.go(AppRoutes.settings);
-                    }
-                  },
-                ),
-              ),
-            ],
-            title: Text(
-              l10n.privacyPolicy,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: context.textStyles.largeBold,
-            ),
-          ),
-        ),
-      ],
-      child: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(
-            maxWidth: AppDimensions.contentMaxWidth,
-          ),
-          child: ListView(
-            padding: AppEdgeInsets.all16,
-            children: [
-              FlankiHairlineCard(
-                padding: AppEdgeInsets.all16,
+    final isDesktop = context.isDesktop;
+    final cardPadding = isDesktop ? AppEdgeInsets.all20 : AppEdgeInsets.all16;
+
+    return CallbackShortcuts(
+      bindings: {
+        const SingleActivator(LogicalKeyboardKey.escape): () =>
+            _handleBack(context),
+      },
+      child: Focus(
+        autofocus: true,
+        child: Scaffold(
+          headers: [
+            if (isDesktop)
+              FlankiDesktopHeader(
+                maxWidth: AppDimensions.wideContentMaxWidth,
                 child: Row(
                   children: [
-                    Container(
-                      width: AppDimensions.iconBadgeSize,
-                      height: AppDimensions.iconBadgeSize,
-                      decoration: BoxDecoration(
-                        color: colors.surfaceSubtle,
-                        borderRadius: AppRadius.borderMd,
-                      ),
-                      child: Icon(
-                        LucideIcons.shieldCheck,
+                    GhostButton(
+                      size: ButtonSize.small,
+                      leading: const Icon(
+                        LucideIcons.arrowLeft,
                         size: AppIconSize.md,
-                        color: theme.colorScheme.foreground,
                       ),
+                      onPressed: () => _handleBack(context),
+                      child: Text(l10n.navSettings),
                     ),
-                    AppGaps.h12,
+                    AppGaps.h8,
+                    Text('/', style: context.textStyles.smallMuted),
+                    AppGaps.h8,
                     Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            l10n.privacyPolicy,
-                            style: context.textStyles.bodySemiBold,
-                          ),
-                          AppGaps.v2,
-                          Text(
-                            l10n.privacyPolicyTagline,
-                            style: context.textStyles.xSmallMuted,
-                          ),
-                        ],
+                      child: Text(
+                        l10n.privacyPolicy,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: context.textStyles.bodySemiBold.copyWith(
+                          fontWeight: FontWeight.w700,
+                        ),
                       ),
                     ),
                   ],
                 ),
+              )
+            else
+              Container(
+                decoration: BoxDecoration(
+                  border: Border(
+                    bottom: BorderSide(
+                      color: colors.borderHairline,
+                      width: AppDimensions.hairline,
+                    ),
+                  ),
+                ),
+                child: AppBar(
+                  leading: [
+                    ConstrainedBox(
+                      constraints: const BoxConstraints(
+                        minWidth: AppDimensions.touchTargetMin,
+                        minHeight: AppDimensions.touchTargetMin,
+                      ),
+                      child: IconButton.ghost(
+                        icon: const Icon(
+                          LucideIcons.arrowLeft,
+                          size: AppIconSize.md,
+                        ),
+                        onPressed: () => _handleBack(context),
+                      ),
+                    ),
+                  ],
+                  title: Text(
+                    l10n.privacyPolicy,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: context.textStyles.largeBold,
+                  ),
+                ),
               ),
-              AppGaps.v16,
-              FlankiHairlineCard(
-                padding: AppEdgeInsets.zero,
-                clipAntiAlias: true,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    for (int i = 0; i < sections.length; i++) ...[
-                      Padding(
-                        padding: AppEdgeInsets.all16,
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Row(
+          ],
+          child: Center(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(
+                maxWidth: AppDimensions.contentMaxWidth,
+              ),
+              child: ListView(
+                padding: isDesktop
+                    ? const EdgeInsets.symmetric(
+                        horizontal: AppSpacing.xl,
+                        vertical: AppSpacing.xxl,
+                      )
+                    : AppEdgeInsets.all16,
+                children: [
+                  FlankiHairlineCard(
+                    padding: cardPadding,
+                    child: Row(
+                      children: [
+                        Container(
+                          width: AppDimensions.iconBadgeSize,
+                          height: AppDimensions.iconBadgeSize,
+                          decoration: BoxDecoration(
+                            color: colors.surfaceSubtle,
+                            borderRadius: AppRadius.borderMd,
+                          ),
+                          child: Icon(
+                            LucideIcons.shieldCheck,
+                            size: AppIconSize.md,
+                            color: theme.colorScheme.foreground,
+                          ),
+                        ),
+                        AppGaps.h12,
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                l10n.privacyPolicy,
+                                style: context.textStyles.bodySemiBold,
+                              ),
+                              AppGaps.v2,
+                              Text(
+                                l10n.privacyPolicyTagline,
+                                style: context.textStyles.xSmallMuted,
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  AppGaps.v16,
+                  FlankiHairlineCard(
+                    padding: AppEdgeInsets.zero,
+                    clipAntiAlias: true,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        for (int i = 0; i < sections.length; i++) ...[
+                          Padding(
+                            padding: cardPadding,
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Icon(
-                                  sections[i].icon,
-                                  size: AppIconSize.sm,
-                                  color: theme.colorScheme.mutedForeground,
+                                Row(
+                                  children: [
+                                    Icon(
+                                      sections[i].icon,
+                                      size: AppIconSize.sm,
+                                      color: theme.colorScheme.mutedForeground,
+                                    ),
+                                    AppGaps.h8,
+                                    Expanded(
+                                      child: Text(
+                                        sections[i].title,
+                                        style: context.textStyles.smallSemiBold,
+                                      ),
+                                    ),
+                                  ],
                                 ),
-                                AppGaps.h8,
-                                Expanded(
-                                  child: Text(
-                                    sections[i].title,
-                                    style: context.textStyles.smallSemiBold,
+                                AppGaps.v8,
+                                Text(
+                                  sections[i].content,
+                                  style: context.textStyles.small.copyWith(
+                                    color: theme.colorScheme.mutedForeground,
+                                    height: AppTypography.lineHeightBody,
                                   ),
                                 ),
                               ],
                             ),
-                            AppGaps.v8,
-                            Text(
-                              sections[i].content,
-                              style: context.textStyles.small.copyWith(
-                                color: theme.colorScheme.mutedForeground,
-                                height: AppTypography.lineHeightBody,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                      if (i < sections.length - 1) hairline,
-                    ],
-                  ],
-                ),
+                          ),
+                          if (i < sections.length - 1) hairline,
+                        ],
+                      ],
+                    ),
+                  ),
+                  AppGaps.v32,
+                ],
               ),
-              AppGaps.v32,
-            ],
+            ),
           ),
         ),
       ),
     );
+  }
+
+  void _handleBack(BuildContext context) {
+    if (context.canPop()) {
+      context.pop();
+    } else {
+      context.go(AppRoutes.settings);
+    }
   }
 }

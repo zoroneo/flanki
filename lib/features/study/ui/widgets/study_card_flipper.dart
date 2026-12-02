@@ -15,6 +15,7 @@ class StudyCardFlipper extends StatelessWidget {
   final ValueChanged<String> onAnswerChanged;
   final VoidCallback onSubmitAnswer;
   final double cardHorizontalPadding;
+  final double maxWidth;
   final double dragOffset;
   final Offset? quickFocusTagOffset;
   final ValueChanged<Offset>? onQuickFocusTagOffsetChanged;
@@ -29,6 +30,7 @@ class StudyCardFlipper extends StatelessWidget {
     required this.onAnswerChanged,
     required this.onSubmitAnswer,
     required this.cardHorizontalPadding,
+    this.maxWidth = AppDimensions.cardMaxWidth,
     this.dragOffset = 0.0,
     this.quickFocusTagOffset,
     this.onQuickFocusTagOffsetChanged,
@@ -71,9 +73,7 @@ class StudyCardFlipper extends StatelessWidget {
 
         return Center(
           child: ConstrainedBox(
-            constraints: const BoxConstraints(
-              maxWidth: AppDimensions.cardMaxWidth,
-            ),
+            constraints: BoxConstraints(maxWidth: maxWidth),
             child: Padding(
               padding: EdgeInsets.symmetric(
                 horizontal: cardHorizontalPadding,

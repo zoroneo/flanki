@@ -239,7 +239,7 @@ class AppConfig {
   static const int errorLogMaxStackTraceLength = 8192;
 
   /// Local Drift Database schema and defaults
-  static const int currentDatabaseSchemaVersion = 7;
+  static const int currentDatabaseSchemaVersion = 8;
   static const String defaultNoteType = 'basic';
   static const String defaultQuestionStatus = 'new';
 

@@ -1,19 +1,16 @@
 import 'dart:math' as math;
 
-import 'package:animated_emoji/animated_emoji.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:responsive_builder/responsive_builder.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../core/theme/app_tokens.dart';
-import '../../../core/widgets/flanki_animated_emoji.dart';
-import '../../../core/widgets/flanki_status_pill.dart';
 import '../data/grammar_repository.dart';
 import '../data/grammar_service.dart';
 import '../models/grammar_models.dart';
+import 'widgets/grammar_catalog_header.dart';
 import 'widgets/grammar_catalog_stats.dart';
-import 'widgets/grammar_cheatsheet_modal.dart';
 import 'widgets/grammar_level_filters.dart';
 import 'widgets/grammar_unit_card.dart';
 
@@ -23,7 +20,6 @@ class GrammarCatalogScreen extends HookConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final theme = Theme.of(context);
-    final colors = context.colors;
     final l10n = context.l10n;
     final grammarAsync = ref.watch(grammarUnitsProvider);
     final repo = ref.watch(grammarRepositoryProvider);
@@ -127,15 +123,12 @@ class GrammarCatalogScreen extends HookConsumerWidget {
 
         return Scaffold(
           headers: [
-            _buildAppBar(
-              context,
-              l10n,
-              theme,
-              colors,
+            GrammarCatalogAppBar(
               allUnits: allUnits,
               unitCount: catalogUnitCount,
               questionCount: totalExercises,
               isMobile: isMobile,
+              searchQuery: searchQuery,
             ),
           ],
           child: switch (grammarAsync) {
@@ -169,13 +162,17 @@ class GrammarCatalogScreen extends HookConsumerWidget {
                               ),
                             ),
                             vSpacing,
-                            Padding(
-                              padding: EdgeInsets.symmetric(
-                                horizontal: horizontalPadding,
+                            if (isMobile) ...[
+                              Padding(
+                                padding: EdgeInsets.symmetric(
+                                  horizontal: horizontalPadding,
+                                ),
+                                child: GrammarCatalogSearchField(
+                                  searchQuery: searchQuery,
+                                ),
                               ),
-                              child: _buildSearchField(l10n, searchQuery),
-                            ),
-                            AppGaps.v12,
+                              AppGaps.v12,
+                            ],
                             if (isMobile)
                               GrammarLevelFilters(
                                 selectedLevel: selectedLevel,
@@ -225,107 +222,6 @@ class GrammarCatalogScreen extends HookConsumerWidget {
     );
   }
 
-  Widget _buildAppBar(
-    BuildContext context,
-    AppLocalizations l10n,
-    ThemeData theme,
-    AppColorsExtension colors, {
-    required List<GrammarUnit> allUnits,
-    required int unitCount,
-    required int questionCount,
-    required bool isMobile,
-  }) {
-    return Container(
-      decoration: BoxDecoration(
-        color: theme.colorScheme.background,
-        border: Border(
-          bottom: BorderSide(
-            color: colors.borderHairline,
-            width: AppDimensions.hairline,
-          ),
-        ),
-      ),
-      child: AppBar(
-        title: Row(
-          children: [
-            Icon(
-              LucideIcons.bookOpen,
-              size: AppIconSize.md,
-              color: theme.colorScheme.foreground,
-            ),
-            AppGaps.h8,
-            Flexible(
-              child: Text(
-                l10n.navGrammar,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style:
-                    (isMobile
-                            ? context.textStyles.largeBold
-                            : context.textStyles.h4)
-                        .copyWith(letterSpacing: -0.36),
-              ),
-            ),
-            AppGaps.h8,
-            FlankiStatusPill(
-              label: l10n.grammarUnitsShortCount(unitCount),
-              tone: FlankiPillTone.neutral,
-              foregroundColor: theme.colorScheme.mutedForeground,
-              padding: AppEdgeInsets.countBadge,
-            ),
-          ],
-        ),
-        trailing: [
-          if (allUnits.isNotEmpty)
-            isMobile
-                ? IconButton.outline(
-                    icon: const Icon(
-                      LucideIcons.bookMarked,
-                      size: AppIconSize.sm,
-                    ),
-                    onPressed: () =>
-                        GrammarCheatsheetModal.show(context, units: allUnits),
-                  )
-                : OutlineButton(
-                    size: ButtonSize.small,
-                    leading: const Icon(
-                      LucideIcons.bookMarked,
-                      size: AppIconSize.xs,
-                    ),
-                    onPressed: () =>
-                        GrammarCheatsheetModal.show(context, units: allUnits),
-                    child: Text(l10n.grammarCheatsheetButton),
-                  ),
-          if (!isMobile)
-            FlankiStatusPill(
-              label: l10n.grammarQuestionsCountPill(questionCount),
-              tone: FlankiPillTone.neutral,
-              foregroundColor: theme.colorScheme.mutedForeground,
-              padding: AppEdgeInsets.h8v4,
-            ),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildSearchField(
-    AppLocalizations l10n,
-    ValueNotifier<String> searchQuery,
-  ) {
-    return ConstrainedBox(
-      constraints: const BoxConstraints(
-        minHeight: AppDimensions.touchTargetMin,
-      ),
-      child: TextField(
-        features: const [
-          InputFeature.leading(Icon(LucideIcons.search, size: AppIconSize.sm)),
-        ],
-        placeholder: Text(l10n.grammarSearchPlaceholder),
-        onChanged: (val) => searchQuery.value = val,
-      ),
-    );
-  }
-
   Widget _buildEmptyState(ThemeData theme, AppLocalizations l10n) {
     return SliverFillRemaining(
       hasScrollBody: false,
@@ -333,7 +229,11 @@ class GrammarCatalogScreen extends HookConsumerWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            const FlankiAnimatedEmoji(emoji: AnimatedEmojis.eyes, size: 48.0),
+            Icon(
+              LucideIcons.searchX,
+              size: 36,
+              color: theme.colorScheme.mutedForeground,
+            ),
             AppGaps.v12,
             Text(
               l10n.grammarUnitNotFound,

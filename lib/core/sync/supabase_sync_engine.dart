@@ -221,6 +221,7 @@ class SupabaseSyncEngine {
           _dbService.advanceHlc(wallTime: serverTime.millisecondsSinceEpoch);
         }
       }
+      await _dbService.persistHlcState();
 
       final processed = pushResponse.processedCount ?? ackIds.length;
       totalPushed += processed;
@@ -231,165 +232,226 @@ class SupabaseSyncEngine {
     return totalPushed;
   }
 
-  /// Pulls deltas for all registered entities that have occurred after the stored cursors.
+  /// Pulls all pending deltas for all registered entities across paginated batches.
   Future<int> pullDeltas({
     int batchLimit = SupabaseConfig.defaultPullBatchLimit,
+    int maxPages = 100,
   }) async {
     final user = _client.currentUser;
     if (user == null) {
       throw const AuthException(SupabaseConfig.errUserMustBeLoggedInToPull);
     }
 
-    final deckCursor =
-        await _dbService.getSyncCursor(SupabaseConfig.entityDeck) ?? '';
-    final cardCursor =
-        await _dbService.getSyncCursor(SupabaseConfig.entityCard) ?? '';
-    final grammarCursor =
-        await _dbService.getSyncCursor(SupabaseConfig.entityGrammarProgress) ??
-        '';
-    final revlogCursor =
-        await _dbService.getSyncCursor(SupabaseConfig.entityReviewLog) ??
-        SupabaseConfig.initialSyncCursorEpoch;
-    final examCursor =
-        await _dbService.getSyncCursor(SupabaseConfig.entityExamSubmission) ??
-        '';
-    final wrongCursor =
-        await _dbService.getSyncCursor(SupabaseConfig.entityWrongQuestion) ??
-        '';
-    final mediaCursor =
-        await _dbService.getSyncCursor(SupabaseConfig.entityUserMedia) ?? '';
+    int totalPulled = 0;
 
-    final cursorsPayload = {
-      SupabaseConfig.entityDeck: deckCursor,
-      SupabaseConfig.entityCard: cardCursor,
-      SupabaseConfig.entityGrammarProgress: grammarCursor,
-      SupabaseConfig.entityReviewLog: revlogCursor,
-      SupabaseConfig.entityExamSubmission: examCursor,
-      SupabaseConfig.entityWrongQuestion: wrongCursor,
-      SupabaseConfig.entityUserMedia: mediaCursor,
-    };
+    for (int page = 0; page < maxPages; page++) {
+      final deckCursor =
+          await _dbService.getSyncCursor(SupabaseConfig.entityDeck) ?? '';
+      final cardCursor =
+          await _dbService.getSyncCursor(SupabaseConfig.entityCard) ?? '';
+      final grammarCursor =
+          await _dbService.getSyncCursor(
+            SupabaseConfig.entityGrammarProgress,
+          ) ??
+          '';
+      final revlogCursor =
+          await _dbService.getSyncCursor(SupabaseConfig.entityReviewLog) ??
+          SupabaseConfig.initialReviewLogCursor;
+      final examCursor =
+          await _dbService.getSyncCursor(SupabaseConfig.entityExamSubmission) ??
+          '';
+      final wrongCursor =
+          await _dbService.getSyncCursor(SupabaseConfig.entityWrongQuestion) ??
+          '';
+      final mediaCursor =
+          await _dbService.getSyncCursor(SupabaseConfig.entityUserMedia) ?? '';
+      final settingsCursor =
+          await _dbService.getSyncCursor(SupabaseConfig.entityUserSettings) ??
+          '';
 
-    final response = await _client.rpc(
-      SupabaseConfig.rpcPullDeltas,
-      params: {
-        SupabaseConfig.paramCursors: cursorsPayload,
-        SupabaseConfig.paramBatchLimit: batchLimit,
-      },
-    );
+      final cursorsPayload = {
+        SupabaseConfig.entityDeck: deckCursor,
+        SupabaseConfig.entityCard: cardCursor,
+        SupabaseConfig.entityGrammarProgress: grammarCursor,
+        SupabaseConfig.entityReviewLog: revlogCursor,
+        SupabaseConfig.entityExamSubmission: examCursor,
+        SupabaseConfig.entityWrongQuestion: wrongCursor,
+        SupabaseConfig.entityUserMedia: mediaCursor,
+        SupabaseConfig.entityUserSettings: settingsCursor,
+      };
 
-    final respBytes = response != null
-        ? utf8.encode(jsonEncode(response)).length
-        : 0;
-    SyncBandwidthTracker.instance.recordTransfer(received: respBytes);
+      final response = await _client.rpc(
+        SupabaseConfig.rpcPullDeltas,
+        params: {
+          SupabaseConfig.paramCursors: cursorsPayload,
+          SupabaseConfig.paramBatchLimit: batchLimit,
+        },
+      );
 
-    final respMap = response is Map<String, dynamic>
-        ? response
-        : (response is String
-              ? jsonDecode(response) as Map<String, dynamic>
-              : <String, dynamic>{});
+      final respBytes = response != null
+          ? utf8.encode(jsonEncode(response)).length
+          : 0;
+      SyncBandwidthTracker.instance.recordTransfer(received: respBytes);
 
-    final pullResponse = PullDeltasResponseDto.fromJson(respMap);
-    final decks = pullResponse.decks;
-    final cards = pullResponse.cards;
-    final reviewLogs = pullResponse.reviewLogs;
-    final grammarProgress = pullResponse.grammarProgress;
-    final examSubmissions = pullResponse.examSubmissions;
-    final wrongQuestions = pullResponse.wrongQuestions;
-    final userMedia = pullResponse.userMedia;
+      final respMap = response is Map<String, dynamic>
+          ? response
+          : (response is String
+                ? jsonDecode(response) as Map<String, dynamic>
+                : <String, dynamic>{});
 
-    await _dbService.applyRemoteDeltasBatch(
-      decks: decks,
-      cards: cards,
-      reviewLogs: reviewLogs,
-      grammarProgress: grammarProgress,
-      examSubmissions: examSubmissions,
-      wrongQuestions: wrongQuestions,
-      userMedia: userMedia,
-    );
+      final pullResponse = PullDeltasResponseDto.fromJson(respMap);
+      final decks = pullResponse.decks;
+      final cards = pullResponse.cards;
+      final reviewLogs = pullResponse.reviewLogs;
+      final grammarProgress = pullResponse.grammarProgress;
+      final examSubmissions = pullResponse.examSubmissions;
+      final wrongQuestions = pullResponse.wrongQuestions;
+      final userMedia = pullResponse.userMedia;
+      final userSettings = pullResponse.userSettings;
 
-    // Advance cursors to the latest HLC / timestamp received
-    if (decks.isNotEmpty) {
-      final maxHlc = decks
-          .map((d) => d['updated_at_hlc'] as String? ?? '')
-          .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
-      if (maxHlc.isNotEmpty) {
-        await _dbService.setSyncCursor(SupabaseConfig.entityDeck, maxHlc);
+      await _dbService.applyRemoteDeltasBatch(
+        decks: decks,
+        cards: cards,
+        reviewLogs: reviewLogs,
+        grammarProgress: grammarProgress,
+        examSubmissions: examSubmissions,
+        wrongQuestions: wrongQuestions,
+        userMedia: userMedia,
+        userSettings: userSettings,
+      );
+
+      bool anyCursorAdvanced = false;
+
+      if (decks.isNotEmpty) {
+        final maxHlc = decks
+            .map((d) => d['updated_at_hlc'] as String? ?? '')
+            .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
+        if (maxHlc.isNotEmpty && maxHlc != deckCursor) {
+          await _dbService.setSyncCursor(SupabaseConfig.entityDeck, maxHlc);
+          anyCursorAdvanced = true;
+        }
       }
+
+      if (cards.isNotEmpty) {
+        final maxHlc = cards
+            .map((c) => c['updated_at_hlc'] as String? ?? '')
+            .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
+        if (maxHlc.isNotEmpty && maxHlc != cardCursor) {
+          await _dbService.setSyncCursor(SupabaseConfig.entityCard, maxHlc);
+          anyCursorAdvanced = true;
+        }
+      }
+
+      if (grammarProgress.isNotEmpty) {
+        final maxHlc = grammarProgress
+            .map((g) => g['updated_at_hlc'] as String? ?? '')
+            .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
+        if (maxHlc.isNotEmpty && maxHlc != grammarCursor) {
+          await _dbService.setSyncCursor(
+            SupabaseConfig.entityGrammarProgress,
+            maxHlc,
+          );
+          anyCursorAdvanced = true;
+        }
+      }
+
+      if (reviewLogs.isNotEmpty) {
+        int maxId = int.tryParse(revlogCursor) ?? 0;
+        for (final r in reviewLogs) {
+          final rawId = r['id'];
+          final parsedId = rawId is num
+              ? rawId.toInt()
+              : int.tryParse(rawId?.toString() ?? '');
+          if (parsedId != null && parsedId > maxId) {
+            maxId = parsedId;
+          }
+        }
+        final nextCursor = maxId.toString();
+        if (maxId > 0 && nextCursor != revlogCursor) {
+          await _dbService.setSyncCursor(
+            SupabaseConfig.entityReviewLog,
+            nextCursor,
+          );
+          anyCursorAdvanced = true;
+        }
+      }
+
+      if (examSubmissions.isNotEmpty) {
+        final maxHlc = examSubmissions
+            .map((s) => s['updated_at_hlc'] as String? ?? '')
+            .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
+        if (maxHlc.isNotEmpty && maxHlc != examCursor) {
+          await _dbService.setSyncCursor(
+            SupabaseConfig.entityExamSubmission,
+            maxHlc,
+          );
+          anyCursorAdvanced = true;
+        }
+      }
+
+      if (wrongQuestions.isNotEmpty) {
+        final maxHlc = wrongQuestions
+            .map((w) => w['updated_at_hlc'] as String? ?? '')
+            .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
+        if (maxHlc.isNotEmpty && maxHlc != wrongCursor) {
+          await _dbService.setSyncCursor(
+            SupabaseConfig.entityWrongQuestion,
+            maxHlc,
+          );
+          anyCursorAdvanced = true;
+        }
+      }
+
+      if (userMedia.isNotEmpty) {
+        final maxHlc = userMedia
+            .map((m) => m['updated_at_hlc'] as String? ?? '')
+            .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
+        if (maxHlc.isNotEmpty && maxHlc != mediaCursor) {
+          await _dbService.setSyncCursor(
+            SupabaseConfig.entityUserMedia,
+            maxHlc,
+          );
+          anyCursorAdvanced = true;
+        }
+      }
+
+      if (userSettings.isNotEmpty) {
+        final maxHlc = userSettings
+            .map((s) => s['updated_at_hlc'] as String? ?? '')
+            .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
+        if (maxHlc.isNotEmpty && maxHlc != settingsCursor) {
+          await _dbService.setSyncCursor(
+            SupabaseConfig.entityUserSettings,
+            maxHlc,
+          );
+          anyCursorAdvanced = true;
+        }
+      }
+
+      totalPulled +=
+          decks.length +
+          cards.length +
+          reviewLogs.length +
+          grammarProgress.length +
+          examSubmissions.length +
+          wrongQuestions.length +
+          userMedia.length +
+          userSettings.length;
+
+      final hasMore =
+          decks.length >= batchLimit ||
+          cards.length >= batchLimit ||
+          reviewLogs.length >= batchLimit ||
+          grammarProgress.length >= batchLimit ||
+          examSubmissions.length >= batchLimit ||
+          wrongQuestions.length >= batchLimit ||
+          userMedia.length >= batchLimit ||
+          userSettings.length >= batchLimit;
+
+      if (!hasMore || !anyCursorAdvanced) break;
     }
 
-    if (cards.isNotEmpty) {
-      final maxHlc = cards
-          .map((c) => c['updated_at_hlc'] as String? ?? '')
-          .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
-      if (maxHlc.isNotEmpty) {
-        await _dbService.setSyncCursor(SupabaseConfig.entityCard, maxHlc);
-      }
-    }
-
-    if (grammarProgress.isNotEmpty) {
-      final maxHlc = grammarProgress
-          .map((g) => g['updated_at_hlc'] as String? ?? '')
-          .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
-      if (maxHlc.isNotEmpty) {
-        await _dbService.setSyncCursor(
-          SupabaseConfig.entityGrammarProgress,
-          maxHlc,
-        );
-      }
-    }
-
-    if (reviewLogs.isNotEmpty) {
-      final maxReviewTime = reviewLogs
-          .map((r) => r['review_time'] as String? ?? '')
-          .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
-      if (maxReviewTime.isNotEmpty) {
-        await _dbService.setSyncCursor(
-          SupabaseConfig.entityReviewLog,
-          maxReviewTime,
-        );
-      }
-    }
-
-    if (examSubmissions.isNotEmpty) {
-      final maxHlc = examSubmissions
-          .map((s) => s['updated_at_hlc'] as String? ?? '')
-          .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
-      if (maxHlc.isNotEmpty) {
-        await _dbService.setSyncCursor(
-          SupabaseConfig.entityExamSubmission,
-          maxHlc,
-        );
-      }
-    }
-
-    if (wrongQuestions.isNotEmpty) {
-      final maxHlc = wrongQuestions
-          .map((w) => w['updated_at_hlc'] as String? ?? '')
-          .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
-      if (maxHlc.isNotEmpty) {
-        await _dbService.setSyncCursor(
-          SupabaseConfig.entityWrongQuestion,
-          maxHlc,
-        );
-      }
-    }
-
-    if (userMedia.isNotEmpty) {
-      final maxHlc = userMedia
-          .map((m) => m['updated_at_hlc'] as String? ?? '')
-          .reduce((a, b) => a.compareTo(b) > 0 ? a : b);
-      if (maxHlc.isNotEmpty) {
-        await _dbService.setSyncCursor(SupabaseConfig.entityUserMedia, maxHlc);
-      }
-    }
-
-    return decks.length +
-        cards.length +
-        reviewLogs.length +
-        grammarProgress.length +
-        examSubmissions.length +
-        wrongQuestions.length +
-        userMedia.length;
+    return totalPulled;
   }
 
   // --- Sparse Sync Operations (On-Demand Fetching) ---

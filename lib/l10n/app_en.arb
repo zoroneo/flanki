@@ -197,14 +197,14 @@
   },
   "studyAgain": "Study again",
   "cardActionTitle": "Card Options",
-  "flagSelector": "MARK WITH FLAG",
+  "flagSelector": "Flag card",
   "buryCard": "Bury card",
   "suspendCard": "Suspend",
   "editCardContent": "Edit card content",
   "saveChanges": "Save changes",
   "cancel": "Cancel",
-  "frontSide": "FRONT",
-  "backSide": "BACK",
+  "frontSide": "Front",
+  "backSide": "Back",
   "addCardTitle": "Add New Card",
   "saveCard": "Save card",
   "noteType": "NOTE TYPE",
@@ -214,11 +214,11 @@
   "addTagPlaceholder": "Add tag (e.g. toeic, grammar)...",
   "cramModeTitle": "Custom Cram Study",
   "cramModeDesc": "Create an ad-hoc session filtered by tags or flags. Does not affect original FSRS schedules.",
-  "filterMode": "CARD FILTER",
+  "filterMode": "Card filter",
   "byTag": "By Tag",
   "flaggedCards": "Flagged",
   "reviewAhead": "Review Ahead",
-  "cardLimit": "CARD LIMIT",
+  "cardLimit": "Card limit",
   "startCram": "Start cram session",
   "cramDeckCreated": "Cram Deck Created",
   "cramDeckCreatedDesc": "Filtered {count} cards for cram study (#{tag}).",
@@ -249,7 +249,7 @@
       }
     }
   },
-  "cramTagInputLabel": "TAG NAME TO STUDY",
+  "cramTagInputLabel": "Tag to study",
   "cardsCountUnit": "{count} cards",
   "@cardsCountUnit": {
     "placeholders": {
@@ -388,9 +388,9 @@
   "ankiRustCore": "Anki Rust Core",
   "createDeckTitle": "Create Deck",
   "createDeckDesc": "Create a new deck to organize your flashcards.",
-  "deckNameLabel": "DECK NAME",
+  "deckNameLabel": "Deck name",
   "deckNamePlaceholder": "e.g. English::Vocabulary",
-  "deckDescLabel": "DESCRIPTION (OPTIONAL)",
+  "deckDescLabel": "Description (optional)",
   "deckDescPlaceholder": "Short description of this deck...",
   "deckCreatedSuccess": "Deck Created",
   "deckCreatedSuccessDesc": "Deck \"{name}\" has been created.",
@@ -1875,5 +1875,43 @@
       "score": { "type": "int" },
       "total": { "type": "int" }
     }
-  }
+  },
+  "vocabLibrary": "Vocab Library",
+  "vocabLibrarySubtitle": "ETS TOEIC 2023–2025 vocabulary by score band",
+  "vocabBandAll": "All",
+  "vocabBand500": "Core 500+",
+  "vocabBand650": "Intermediate 650+",
+  "vocabBand800": "Advanced 800+",
+  "vocabAddDeck": "Add",
+  "vocabDeckAdded": "Added",
+  "vocabImportSuccess": "Added {added} cards to {title}",
+  "@vocabImportSuccess": {
+    "placeholders": {
+      "added": { "type": "int" },
+      "title": { "type": "String" }
+    }
+  },
+  "vocabImportAlreadyUpToDate": "{title} is already up to date",
+  "@vocabImportAlreadyUpToDate": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "vocabImportError": "Failed to import deck: {error}",
+  "@vocabImportError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "vocabCardCount": "{count} cards",
+  "@vocabCardCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "vocabLibraryEmpty": "No vocabulary decks available in this band.",
+  "vocabLibraryLoadError": "Could not load vocabulary library.",
+  "vocabLibraryRetry": "Retry",
+  "statsForecastTitle": "7-Day Forecast",
+  "statsForecastToday": "Today"
 }

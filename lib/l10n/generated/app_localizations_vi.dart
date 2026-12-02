@@ -335,7 +335,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get cardActionTitle => 'Tùy Chọn Thẻ Học';
 
   @override
-  String get flagSelector => 'CẮM CỜ ĐÁNH DẤU';
+  String get flagSelector => 'Cắm cờ đánh dấu';
 
   @override
   String get buryCard => 'Hoãn thẻ';
@@ -353,10 +353,10 @@ class AppLocalizationsVi extends AppLocalizations {
   String get cancel => 'Hủy';
 
   @override
-  String get frontSide => 'MẶT TRƯỚC';
+  String get frontSide => 'Mặt trước';
 
   @override
-  String get backSide => 'MẶT SAU';
+  String get backSide => 'Mặt sau';
 
   @override
   String get addCardTitle => 'Thêm Thẻ Mới';
@@ -387,7 +387,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Tạo phiên học lọc theo nhu cầu cấp tốc trước kỳ thi. Không làm thay đổi lịch thuật toán FSRS gốc.';
 
   @override
-  String get filterMode => 'CHẾ ĐỘ LỌC THẺ';
+  String get filterMode => 'Chế độ lọc thẻ';
 
   @override
   String get byTag => 'Theo Tag';
@@ -399,7 +399,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get reviewAhead => 'Ôn Trước';
 
   @override
-  String get cardLimit => 'GIỚI HẠN SỐ THẺ';
+  String get cardLimit => 'Giới hạn số thẻ';
 
   @override
   String get startCram => 'Bắt đầu ôn tập cấp tốc';
@@ -423,7 +423,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get cramTagInputLabel => 'TÊN TAG CẦN ÔN';
+  String get cramTagInputLabel => 'Tên tag cần ôn';
 
   @override
   String cardsCountUnit(int count) {
@@ -598,13 +598,13 @@ class AppLocalizationsVi extends AppLocalizations {
       'Tạo bộ thẻ mới để phân loại và ôn tập flashcard.';
 
   @override
-  String get deckNameLabel => 'TÊN BỘ THẺ';
+  String get deckNameLabel => 'Tên bộ thẻ';
 
   @override
   String get deckNamePlaceholder => 'Ví dụ: Tiếng Anh::Từ vựng';
 
   @override
-  String get deckDescLabel => 'MÔ TẢ (TÙY CHỌN)';
+  String get deckDescLabel => 'Mô tả (tùy chọn)';
 
   @override
   String get deckDescPlaceholder => 'Mô tả ngắn về bộ thẻ này...';
@@ -2609,4 +2609,64 @@ class AppLocalizationsVi extends AppLocalizations {
   String examLatestScoreLabel(int score, int total) {
     return 'Lần trước: $score/$total';
   }
+
+  @override
+  String get vocabLibrary => 'Thư viện Từ vựng';
+
+  @override
+  String get vocabLibrarySubtitle =>
+      'Bộ từ vựng TOEIC ETS 2023–2025 theo band điểm';
+
+  @override
+  String get vocabBandAll => 'Tất cả';
+
+  @override
+  String get vocabBand500 => 'Core 500+';
+
+  @override
+  String get vocabBand650 => 'Trung cấp 650+';
+
+  @override
+  String get vocabBand800 => 'Nâng cao 800+';
+
+  @override
+  String get vocabAddDeck => 'Thêm';
+
+  @override
+  String get vocabDeckAdded => 'Đã thêm';
+
+  @override
+  String vocabImportSuccess(int added, String title) {
+    return 'Đã thêm $added thẻ vào $title';
+  }
+
+  @override
+  String vocabImportAlreadyUpToDate(String title) {
+    return '$title đã có đủ thẻ mới nhất';
+  }
+
+  @override
+  String vocabImportError(String error) {
+    return 'Không thể tải bộ thẻ: $error';
+  }
+
+  @override
+  String vocabCardCount(int count) {
+    return '$count thẻ';
+  }
+
+  @override
+  String get vocabLibraryEmpty => 'Chưa có bộ từ vựng nào trong mục này.';
+
+  @override
+  String get vocabLibraryLoadError => 'Không thể tải thư viện từ vựng.';
+
+  @override
+  String get vocabLibraryRetry => 'Thử lại';
+
+  @override
+  String get statsForecastTitle => 'Dự báo 7 ngày tới';
+
+  @override
+  String get statsForecastToday => 'Hôm nay';
 }

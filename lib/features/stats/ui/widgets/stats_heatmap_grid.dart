@@ -12,6 +12,7 @@ class StatsHeatmapGrid extends StatelessWidget {
   final int streakDays;
   final int? totalReviews;
   final bool showTotalReviews;
+  final bool isDesktop;
 
   const StatsHeatmapGrid({
     super.key,
@@ -19,6 +20,7 @@ class StatsHeatmapGrid extends StatelessWidget {
     required this.streakDays,
     this.totalReviews,
     this.showTotalReviews = false,
+    this.isDesktop = false,
   });
 
   @override
@@ -32,7 +34,7 @@ class StatsHeatmapGrid extends StatelessWidget {
         : heatmapLevels;
 
     return FlankiHairlineCard(
-      padding: AppEdgeInsets.all16,
+      padding: isDesktop ? AppEdgeInsets.all20 : AppEdgeInsets.all16,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,
@@ -48,26 +50,35 @@ class StatsHeatmapGrid extends StatelessWidget {
                 ),
               ),
               AppGaps.h8,
-              Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  const FlankiAnimatedEmoji(
-                    emoji: AnimatedEmojis.fire,
-                    size: AppIconSize.smPlus,
-                    interactive: true,
-                  ),
-                  AppGaps.h4,
+              if (isDesktop) ...[
+                if (showTotalReviews && totalReviews != null)
                   Text(
-                    l10n.streakDays(streakDays),
-                    style: context.textStyles.xSmallSemiBold.copyWith(
-                      color: streakDays > 0
-                          ? colors.streakFlame
-                          : theme.colorScheme.mutedForeground,
+                    l10n.statsTotalReviewsInPeriod(totalReviews!),
+                    style: context.textStyles.xSmallMuted.copyWith(
                       fontFeatures: const [FontFeature.tabularFigures()],
                     ),
                   ),
-                ],
-              ),
+              ] else
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const FlankiAnimatedEmoji(
+                      emoji: AnimatedEmojis.fire,
+                      size: AppIconSize.smPlus,
+                      interactive: true,
+                    ),
+                    AppGaps.h4,
+                    Text(
+                      l10n.streakDays(streakDays),
+                      style: context.textStyles.xSmallSemiBold.copyWith(
+                        color: streakDays > 0
+                            ? colors.streakFlame
+                            : theme.colorScheme.mutedForeground,
+                        fontFeatures: const [FontFeature.tabularFigures()],
+                      ),
+                    ),
+                  ],
+                ),
             ],
           ),
           AppGaps.v12,
@@ -120,7 +131,7 @@ class StatsHeatmapGrid extends StatelessWidget {
           AppGaps.v12,
           Row(
             children: [
-              if (showTotalReviews && totalReviews != null)
+              if (!isDesktop && showTotalReviews && totalReviews != null)
                 Expanded(
                   child: Text(
                     l10n.statsTotalReviewsInPeriod(totalReviews!),

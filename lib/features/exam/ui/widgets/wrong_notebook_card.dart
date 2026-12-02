@@ -11,11 +11,13 @@ import '../../models/wrong_notebook_state.dart';
 class WrongNotebookCard extends StatelessWidget {
   final WrongNotebookItem item;
   final ValueChanged<WrongQuestionStatus> onMarkStatus;
+  final bool isDesktop;
 
   const WrongNotebookCard({
     super.key,
     required this.item,
     required this.onMarkStatus,
+    this.isDesktop = false,
   });
 
   @override
@@ -54,7 +56,7 @@ class WrongNotebookCard extends StatelessWidget {
         : (question?.explanation.trim() ?? '');
 
     return FlankiHairlineCard(
-      padding: AppEdgeInsets.all16,
+      padding: isDesktop ? AppEdgeInsets.all20 : AppEdgeInsets.all16,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,

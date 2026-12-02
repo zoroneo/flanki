@@ -13,6 +13,7 @@ class ExamScoreSummaryCard extends StatelessWidget {
   final AppLocalizations l10n;
   final List<ExamSectionModel> sections;
   final List<ExamQuestionModel> questions;
+  final bool isDesktop;
 
   const ExamScoreSummaryCard({
     super.key,
@@ -21,6 +22,7 @@ class ExamScoreSummaryCard extends StatelessWidget {
     required this.l10n,
     this.sections = const [],
     this.questions = const [],
+    this.isDesktop = false,
   });
 
   @override
@@ -38,7 +40,7 @@ class ExamScoreSummaryCard extends StatelessWidget {
     final sectionStats = _computeSectionStats();
 
     return FlankiHairlineCard(
-      padding: AppEdgeInsets.all16,
+      padding: isDesktop ? AppEdgeInsets.all20 : AppEdgeInsets.all16,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [

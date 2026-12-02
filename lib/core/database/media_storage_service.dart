@@ -133,6 +133,18 @@ class MediaStorageService {
     return resolveMediaFile(filename) != null;
   }
 
+  /// Deletes a media file from local disk if it exists.
+  Future<bool> deleteMediaFile(String filename) async {
+    final file = resolveMediaFile(filename);
+    if (file == null || !file.existsSync()) return false;
+    try {
+      await file.delete();
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
   /// Normalizes `<img src="...">` paths, stripping any absolute `file://` temporary
   /// paths back to clean standard relative filenames.
   String resolveHtmlMedia(String html) {

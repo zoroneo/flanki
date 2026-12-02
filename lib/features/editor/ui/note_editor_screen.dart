@@ -18,6 +18,7 @@ import '../../../core/providers/shared_deck_provider.dart';
 import '../../../core/theme/app_tokens.dart';
 import '../providers/note_editor_notifier.dart';
 import 'widgets/note_editor_desktop_layout.dart';
+import 'widgets/note_editor_header.dart';
 import 'widgets/note_editor_mobile_layout.dart';
 
 class NoteEditorScreen extends HookConsumerWidget {
@@ -259,12 +260,8 @@ class NoteEditorScreen extends HookConsumerWidget {
         autofocus: true,
         child: Scaffold(
           headers: [
-            _buildAppBar(
-              context,
-              l10n,
-              theme,
-              colors,
-              isDesktop,
+            NoteEditorAppBar(
+              isDesktop: isDesktop,
               onSave: () => handleSave(),
               onSaveAndNext: () => handleSave(continueAdding: true),
             ),
@@ -275,7 +272,7 @@ class NoteEditorScreen extends HookConsumerWidget {
                 maxWidth: context.responsive(
                   mobile: AppDimensions.contentMaxWidth,
                   tablet: AppDimensions.cardMaxWidth,
-                  desktop: AppDimensions.wideContentMaxWidth - 80,
+                  desktop: 1120.0,
                 ),
               ),
               child: SingleChildScrollView(
@@ -384,88 +381,6 @@ class NoteEditorScreen extends HookConsumerWidget {
             ),
           ),
         ),
-      ),
-    );
-  }
-
-  Widget _buildAppBar(
-    BuildContext context,
-    dynamic l10n,
-    ThemeData theme,
-    AppColorsExtension colors,
-    bool isDesktop, {
-    required VoidCallback onSave,
-    required VoidCallback onSaveAndNext,
-  }) {
-    return Container(
-      decoration: BoxDecoration(
-        color: theme.colorScheme.background,
-        border: Border(
-          bottom: BorderSide(
-            color: colors.borderHairline,
-            width: AppDimensions.hairline,
-          ),
-        ),
-      ),
-      child: AppBar(
-        leading: [
-          Semantics(
-            button: true,
-            label: l10n.editorCloseTooltip as String,
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(
-                minWidth: AppDimensions.touchTargetMin,
-                minHeight: AppDimensions.touchTargetMin,
-              ),
-              child: Center(
-                child: IconButton.ghost(
-                  icon: const Icon(LucideIcons.x),
-                  onPressed: () {
-                    if (context.canPop()) context.pop();
-                  },
-                ),
-              ),
-            ),
-          ),
-        ],
-        title: Text(
-          l10n.addCardTitle,
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-          style: context.textStyles.largeBold.copyWith(
-            fontSize: isDesktop ? AppTypography.large : AppTypography.large - 1,
-            letterSpacing: -0.34,
-          ),
-        ),
-        trailing: [
-          if (isDesktop) ...[
-            Padding(
-              padding: const EdgeInsets.only(right: AppSpacing.xs),
-              child: Text(
-                AppKeyboardShortcuts.saveNote,
-                style: context.textStyles.codeSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                ),
-              ),
-            ),
-            OutlineButton(
-              size: ButtonSize.small,
-              onPressed: onSaveAndNext,
-              child: Text(
-                l10n.editorSaveAndAddAnother as String,
-                maxLines: 1,
-                softWrap: false,
-              ),
-            ),
-            AppGaps.h8,
-          ],
-          PrimaryButton(
-            size: ButtonSize.small,
-            alignment: Alignment.center,
-            onPressed: onSave,
-            child: Text(l10n.saveCard, maxLines: 1, softWrap: false),
-          ),
-        ],
       ),
     );
   }

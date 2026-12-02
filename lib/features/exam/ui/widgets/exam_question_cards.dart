@@ -229,7 +229,9 @@ class ExamQuestionPromptCard extends StatelessWidget {
                   ),
                   padding: AppEdgeInsets.h12,
                   decoration: BoxDecoration(
-                    color: isFlagged ? colors.cramAmberBg : colors.surfaceSubtle,
+                    color: isFlagged
+                        ? colors.cramAmberBg
+                        : colors.surfaceSubtle,
                     borderRadius: AppRadius.borderMd,
                   ),
                   child: Row(

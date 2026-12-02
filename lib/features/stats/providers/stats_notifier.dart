@@ -44,6 +44,10 @@ class StatsNotifier extends _$StatsNotifier {
   }
 
   StatsData _computeStats() {
+    final now = DateTime.now();
+    final todayStart = DateTime(now.year, now.month, now.day);
+    final forecast = List<int>.filled(7, 0);
+
     final cards = DatabaseService.instance.getAllCards();
     int matureCount = 0;
     int learningCount = 0;
@@ -57,6 +61,17 @@ class StatsNotifier extends _$StatsNotifier {
       } else {
         learningCount++;
       }
+      final due = card.due;
+      if (due != null) {
+        final dueLocal = due.toLocal();
+        final dueDay = DateTime(dueLocal.year, dueLocal.month, dueLocal.day);
+        final diffDays = dueDay.difference(todayStart).inDays;
+        if (diffDays <= 0) {
+          forecast[0]++;
+        } else if (diffDays < 7) {
+          forecast[diffDays]++;
+        }
+      }
     }
 
     final logs = DatabaseService.instance.getAllReviewLogs();
@@ -66,11 +81,10 @@ class StatsNotifier extends _$StatsNotifier {
         matureCardsCount: matureCount,
         learningCardsCount: learningCount,
         newCardsCount: newCount,
+        forecastNext7Days: forecast,
       );
     }
 
-    final now = DateTime.now();
-    final todayStart = DateTime(now.year, now.month, now.day);
     final yesterdayStart = todayStart.subtract(AppDurations.day1);
     final periodCutoff = _period.days > 0
         ? todayStart.subtract(Duration(days: _period.days - 1))
@@ -177,6 +191,7 @@ class StatsNotifier extends _$StatsNotifier {
       matureCardsCount: matureCount,
       learningCardsCount: learningCount,
       newCardsCount: newCount,
+      forecastNext7Days: forecast,
     );
   }
 }

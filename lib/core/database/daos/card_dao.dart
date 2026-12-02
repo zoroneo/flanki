@@ -8,7 +8,6 @@ import '../../config/app_config.dart';
 import '../../config/supabase_config.dart';
 import '../../models/card.dart';
 import '../../models/custom_study_mode.dart';
-import '../../models/sync_payloads.dart';
 import '../app_database.dart';
 import 'database_context.dart';
 
@@ -163,6 +162,53 @@ class CardDao {
     }
   }
 
+  ({String contentHlc, String schedulingHlc}) _resolveCardFieldHlcs(
+    Card? existing,
+    CardModel incoming,
+    String newHlc,
+  ) {
+    if (existing == null || newHlc.isEmpty) {
+      return (contentHlc: newHlc, schedulingHlc: newHlc);
+    }
+
+    final existingTags = existing.tags.isNotEmpty
+        ? existing.tags.split(',')
+        : const <String>[];
+    final contentChanged =
+        existing.deckId != incoming.deckId ||
+        existing.front != incoming.front ||
+        existing.back != incoming.back ||
+        existing.hint != incoming.hint ||
+        existing.noteType != incoming.noteType.value ||
+        existing.flag != incoming.flag.value ||
+        !const ListEquality<String>().equals(existingTags, incoming.tags);
+
+    final schedulingChanged =
+        existing.isSuspended != incoming.isSuspended ||
+        existing.isBuried != incoming.isBuried ||
+        existing.intervalDays != incoming.intervalDays ||
+        existing.stability != incoming.stability ||
+        existing.difficulty != incoming.difficulty ||
+        existing.reps != incoming.reps ||
+        existing.lapses != incoming.lapses ||
+        existing.due != incoming.due ||
+        existing.lastStudied != incoming.lastStudied;
+
+    final prevContent = existing.contentUpdatedAtHlc.isNotEmpty
+        ? existing.contentUpdatedAtHlc
+        : existing.updatedAtHlc;
+    final prevSched = existing.schedulingUpdatedAtHlc.isNotEmpty
+        ? existing.schedulingUpdatedAtHlc
+        : existing.updatedAtHlc;
+
+    return (
+      contentHlc: contentChanged || prevContent.isEmpty ? newHlc : prevContent,
+      schedulingHlc: schedulingChanged || prevSched.isEmpty
+          ? newHlc
+          : prevSched,
+    );
+  }
+
   Future<void> saveCard(CardModel card, {bool markOutbox = true}) async {
     final parentDeck = _context.cachedDecks.firstWhereOrNull(
       (d) => d.id == card.deckId,
@@ -180,6 +226,11 @@ class CardDao {
     final hlcStr = shouldMarkOutbox ? _context.advanceHlc().pack() : '';
 
     await _db.transaction(() async {
+      final existing = await (_db.select(
+        _db.cards,
+      )..where((tbl) => tbl.id.equals(card.id))).getSingleOrNull();
+      final fieldHlcs = _resolveCardFieldHlcs(existing, card, hlcStr);
+
       await _db
           .into(_db.cards)
           .insertOnConflictUpdate(
@@ -203,11 +254,16 @@ class CardDao {
               lastStudied: Value(card.lastStudied),
               createdAt: Value(card.createdAt ?? DateTime.now()),
               updatedAtHlc: Value(hlcStr),
+              contentUpdatedAtHlc: Value(fieldHlcs.contentHlc),
+              schedulingUpdatedAtHlc: Value(fieldHlcs.schedulingHlc),
               isDeleted: const Value(false),
             ),
           );
 
       if (shouldMarkOutbox) {
+        final payload = card.toJson()
+          ..['content_updated_at_hlc'] = fieldHlcs.contentHlc
+          ..['scheduling_updated_at_hlc'] = fieldHlcs.schedulingHlc;
         await _db
             .into(_db.syncOutbox)
             .insertOnConflictUpdate(
@@ -220,7 +276,7 @@ class CardDao {
                 entityType: SupabaseConfig.entityCard,
                 entityId: card.id,
                 operation: SupabaseConfig.opUpsert,
-                payloadJson: jsonEncode(card.toJson()),
+                payloadJson: jsonEncode(payload),
                 hlc: hlcStr,
               ),
             );
@@ -255,6 +311,10 @@ class CardDao {
         final shouldMarkOutbox =
             markOutbox && (parentDeck?.isSyncEnabled != false);
         final hlcStr = shouldMarkOutbox ? _context.advanceHlc().pack() : '';
+        final existing = await (_db.select(
+          _db.cards,
+        )..where((tbl) => tbl.id.equals(card.id))).getSingleOrNull();
+        final fieldHlcs = _resolveCardFieldHlcs(existing, card, hlcStr);
 
         await _db
             .into(_db.cards)
@@ -279,12 +339,17 @@ class CardDao {
                 lastStudied: Value(card.lastStudied),
                 createdAt: Value(card.createdAt ?? DateTime.now()),
                 updatedAtHlc: Value(hlcStr),
+                contentUpdatedAtHlc: Value(fieldHlcs.contentHlc),
+                schedulingUpdatedAtHlc: Value(fieldHlcs.schedulingHlc),
                 isDeleted: const Value(false),
               ),
             );
 
         if (shouldMarkOutbox) {
           anyOutboxEnqueued = true;
+          final payload = card.toJson()
+            ..['content_updated_at_hlc'] = fieldHlcs.contentHlc
+            ..['scheduling_updated_at_hlc'] = fieldHlcs.schedulingHlc;
           await _db
               .into(_db.syncOutbox)
               .insertOnConflictUpdate(
@@ -297,7 +362,7 @@ class CardDao {
                   entityType: SupabaseConfig.entityCard,
                   entityId: card.id,
                   operation: SupabaseConfig.opUpsert,
-                  payloadJson: jsonEncode(card.toJson()),
+                  payloadJson: jsonEncode(payload),
                   hlc: hlcStr,
                 ),
               );
@@ -378,6 +443,10 @@ class CardDao {
       );
 
       if (shouldMarkOutbox) {
+        final payload = <String, dynamic>{
+          'id': cardId,
+          if (cardToDelete != null) 'deck_id': cardToDelete.deckId,
+        };
         await _db
             .into(_db.syncOutbox)
             .insertOnConflictUpdate(
@@ -390,7 +459,7 @@ class CardDao {
                 entityType: SupabaseConfig.entityCard,
                 entityId: cardId,
                 operation: SupabaseConfig.opDelete,
-                payloadJson: jsonEncode(SyncIdPayload(id: cardId).toJson()),
+                payloadJson: jsonEncode(payload),
                 hlc: hlcStr,
               ),
             );

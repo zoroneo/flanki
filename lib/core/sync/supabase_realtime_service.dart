@@ -4,6 +4,8 @@ import 'package:flutter/foundation.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../config/supabase_config.dart';
+import '../database/database_service.dart';
+import 'hlc.dart';
 
 /// Service that subscribes to Supabase Realtime WebSocket changes on business tables
 /// filtered by `user_id`. When remote changes occur (e.g. studied on another device),
@@ -13,6 +15,7 @@ class SupabaseRealtimeService {
 
   final SupabaseClient? _client;
   final Duration debounceDuration;
+  final String Function()? _localNodeIdProvider;
 
   RealtimeChannel? _channel;
   Timer? _debounceTimer;
@@ -27,6 +30,7 @@ class SupabaseRealtimeService {
     SupabaseClient? client,
     this.debounceDuration = SupabaseConfig.defaultRealtimeDebounce,
     this.onStatusChanged,
+    this._localNodeIdProvider,
   }) : _client = client ?? _getSupabaseClientSafe();
 
   static SupabaseClient? _getSupabaseClientSafe() {
@@ -106,12 +110,30 @@ class SupabaseRealtimeService {
     }
   }
 
-  /// Handles incoming Postgres CDC event and debounces sync trigger.
+  /// Handles incoming Postgres CDC event, suppresses self-echo from the same nodeId,
+  /// and debounces sync trigger.
   void _handlePostgresChange(PostgresChangePayload payload) {
+    final remoteHlcStr = payload.newRecord['updated_at_hlc'] as String?;
+    if (shouldIgnoreSelfEcho(remoteHlcStr)) {
+      debugPrint(
+        '$_logTag Suppressed self-echo on table ${payload.table} ($remoteHlcStr)',
+      );
+      return;
+    }
     debugPrint(
       '$_logTag Received change on table ${payload.table} (${payload.eventType})',
     );
     notifyRemoteEvent();
+  }
+
+  @visibleForTesting
+  bool shouldIgnoreSelfEcho(String? remoteHlcStr) {
+    if (remoteHlcStr == null || remoteHlcStr.isEmpty) return false;
+    final parsed = Hlc.tryParse(remoteHlcStr);
+    if (parsed == null) return false;
+    final localNodeId =
+        _localNodeIdProvider?.call() ?? DatabaseService.instance.nodeId;
+    return parsed.nodeId == localNodeId;
   }
 
   /// Notifies with debounce to prevent flood during batch inserts/updates.

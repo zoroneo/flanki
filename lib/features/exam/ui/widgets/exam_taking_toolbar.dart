@@ -8,6 +8,7 @@ class ExamTakingToolbar extends StatelessWidget {
   final bool isLast;
   final int answeredCount;
   final int totalQuestions;
+  final bool isDesktop;
   final VoidCallback? onPrev;
   final VoidCallback onNext;
   final VoidCallback onSubmit;
@@ -19,6 +20,7 @@ class ExamTakingToolbar extends StatelessWidget {
     required this.isLast,
     required this.answeredCount,
     required this.totalQuestions,
+    this.isDesktop = false,
     required this.onPrev,
     required this.onNext,
     required this.onSubmit,
@@ -30,6 +32,45 @@ class ExamTakingToolbar extends StatelessWidget {
     final theme = Theme.of(context);
     final colors = context.colors;
     final l10n = context.l10n;
+
+    if (isDesktop) {
+      return Container(
+        decoration: BoxDecoration(
+          color: theme.colorScheme.background,
+          border: Border(
+            top: BorderSide(
+              color: colors.borderHairline,
+              width: AppDimensions.hairline,
+            ),
+          ),
+        ),
+        padding: const EdgeInsets.symmetric(vertical: AppSpacing.smPlus),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            OutlineButton(
+              onPressed: isFirst ? null : onPrev,
+              leading: const Icon(LucideIcons.arrowLeft, size: AppIconSize.sm),
+              child: Text(l10n.previousQuestion),
+            ),
+            PrimaryButton(
+              onPressed: isLast ? onSubmit : onNext,
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(isLast ? l10n.submitExam : l10n.nextQuestion),
+                  AppGaps.h6,
+                  Icon(
+                    isLast ? LucideIcons.check : LucideIcons.arrowRight,
+                    size: AppIconSize.sm,
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      );
+    }
 
     return Container(
       decoration: BoxDecoration(
@@ -58,17 +99,17 @@ class ExamTakingToolbar extends StatelessWidget {
                       mainAxisAlignment: MainAxisAlignment.center,
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        const Icon(
-                          LucideIcons.arrowLeft,
-                          size: AppIconSize.sm,
-                        ),
+                        const Icon(LucideIcons.arrowLeft, size: AppIconSize.sm),
                         AppGaps.h6,
                         Flexible(
                           child: Text(
                             l10n.previousQuestion,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: context.textStyles.nav,
+                            style: const TextStyle(
+                              fontSize: AppTypography.nav,
+                              fontWeight: FontWeight.w600,
+                            ),
                           ),
                         ),
                       ],
@@ -125,7 +166,10 @@ class ExamTakingToolbar extends StatelessWidget {
                             isLast ? l10n.submitExam : l10n.nextQuestion,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: context.textStyles.navBold,
+                            style: const TextStyle(
+                              fontSize: AppTypography.nav,
+                              fontWeight: FontWeight.w700,
+                            ),
                           ),
                         ),
                         AppGaps.h6,

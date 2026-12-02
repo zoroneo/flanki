@@ -2,10 +2,11 @@ import 'package:flutter/services.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
+import 'package:flanki/core/theme/app_tokens.dart';
 import 'package:flanki/core/widgets/adaptive_modal.dart';
 import 'package:flanki/core/widgets/form_focus_helper.dart';
-import 'package:flanki/core/theme/app_tokens.dart';
 
+/// Adaptive modal for creating a deck: bottom sheet on mobile, dialog on desktop.
 class CreateDeckModal extends HookWidget {
   final void Function(String name, String description) onCreateDeck;
   final List<String> existingDeckNames;
@@ -18,7 +19,6 @@ class CreateDeckModal extends HookWidget {
     this.isDesktop = false,
   });
 
-  /// Hiển thị modal tạo bộ thẻ thích ứng: bottom sheet trên mobile, dialog trên desktop.
   static Future<void> show(
     BuildContext context, {
     required void Function(String name, String description) onCreateDeck,
@@ -26,7 +26,7 @@ class CreateDeckModal extends HookWidget {
   }) {
     return showAdaptiveModal(
       context: context,
-      useRootNavigator: false,
+      useRootNavigator: true,
       desktopMaxWidth: 460,
       builder: (ctx, isDesktop) => CreateDeckModal(
         onCreateDeck: onCreateDeck,
@@ -39,10 +39,12 @@ class CreateDeckModal extends HookWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
     final nameController = useTextEditingController();
     final descController = useTextEditingController();
     final errorMessage = useState<String?>(null);
+    final hPad = isDesktop ? AppSpacing.lg : AppSpacing.md;
 
     void handleCreate() {
       final name = nameController.text.trim();
@@ -70,232 +72,156 @@ class CreateDeckModal extends HookWidget {
     final nameFocusNode = focusNodes[0];
     final descFocusNode = focusNodes[1];
 
-    final viewInsets = MediaQuery.of(context).viewInsets;
-    final isDesktopMode = isDesktop;
-
-    return AnimatedPadding(
-      padding: EdgeInsets.only(bottom: viewInsets.bottom),
-      duration: AppDurations.short,
-      curve: Curves.easeOut,
-      child: Container(
-        decoration: BoxDecoration(
-          color: theme.colorScheme.card,
-          borderRadius: isDesktopMode
-              ? AppRadius.borderXl
-              : const BorderRadius.vertical(
-                  top: Radius.circular(AppSpacing.xl),
-                ),
-          border: isDesktopMode
-              ? Border.all(
-                  color: context.colors.borderHairline,
-                  width: AppDimensions.hairline,
-                )
-              : Border(
-                  top: BorderSide(
-                    color: context.colors.borderHairline,
-                    width: AppDimensions.hairline,
-                  ),
-                ),
-        ),
-        child: SafeArea(
-          top: false,
-          bottom: !isDesktopMode,
-          child: SingleChildScrollView(
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.stretch,
+    return AdaptiveModalFrame(
+      isDesktop: isDesktop,
+      padding: isDesktop ? AppEdgeInsets.all20 : AppEdgeInsets.all16,
+      header: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Padding(
+            padding: EdgeInsets.fromLTRB(
+              hPad,
+              isDesktop ? AppSpacing.md : AppSpacing.xs,
+              AppSpacing.sm,
+              AppSpacing.smPlus,
+            ),
+            child: Row(
               children: [
-                if (!isDesktopMode)
-                  // Top drag grab handle
-                  Center(
-                    child: Container(
-                      width: AppDimensions.modalGrabHandleWidth,
-                      height: AppDimensions.modalGrabHandleHeight,
-                      margin: AppEdgeInsets.modalGrabHandle,
-                      decoration: BoxDecoration(
-                        color: theme.colorScheme.mutedForeground.withValues(
-                          alpha: 0.25,
-                        ),
-                        borderRadius: AppRadius.borderXs,
-                      ),
-                    ),
-                  ),
-
-                if (isDesktopMode) AppGaps.v16,
-
-                // Header with icon, title, subtitle & close button
-                Padding(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: AppSpacing.lg,
-                  ),
-                  child: Row(
-                    children: [
-                      Container(
-                        padding: AppEdgeInsets.all8,
-                        decoration: BoxDecoration(
-                          color: theme.colorScheme.primary.withValues(
-                            alpha: 0.1,
-                          ),
-                          borderRadius: AppRadius.borderMd,
-                        ),
-                        child: Icon(
-                          LucideIcons.folderPlus,
-                          color: theme.colorScheme.primary,
-                          size: AppIconSize.md,
-                        ),
-                      ),
-                      AppGaps.h12,
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              l10n.createDeckTitle,
-                              style: theme.typography.h4.copyWith(
-                                fontWeight: FontWeight.w700,
-                              ),
-                            ),
-                            AppGaps.v2,
-                            Text(
-                              l10n.createDeckDesc,
-                              style: theme.typography.xSmall.copyWith(
-                                color: theme.colorScheme.mutedForeground,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                AppGaps.v12,
-                Divider(
-                  height: 1,
-                  color: theme.colorScheme.border.withValues(alpha: 0.6),
-                ),
-
-                // Form fields & actions
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(
-                    AppSpacing.lg,
-                    AppSpacing.md,
-                    AppSpacing.lg,
-                    AppSpacing.md,
-                  ),
+                Expanded(
                   child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      // Field 1: Deck Name Input
-                      Text(l10n.deckNameLabel, style: context.textStyles.nav),
-                      AppGaps.v6,
-                      TextField(
-                        controller: nameController,
-                        focusNode: nameFocusNode,
-                        textInputAction: TextInputAction.next,
-                        onEditingComplete: () => descFocusNode.requestFocus(),
-                        padding: AppEdgeInsets.textField,
-                        placeholder: Text(l10n.deckNamePlaceholder),
-                        features: [
-                          InputFeature.leading(
-                            Icon(
-                              LucideIcons.folder,
-                              size: AppIconSize.sm,
-                              color: theme.colorScheme.mutedForeground,
-                            ),
-                          ),
-                        ],
-                        onChanged: (_) {
-                          if (errorMessage.value != null) {
-                            errorMessage.value = null;
-                          }
-                        },
-                        onSubmitted: (_) => descFocusNode.requestFocus(),
-                      ),
-                      AppGaps.v4,
                       Text(
-                        l10n.deckHierarchyTip,
-                        style: context.textStyles.subMuted,
+                        l10n.createDeckTitle,
+                        style: context.textStyles.largeBold,
                       ),
-
-                      if (errorMessage.value != null) ...[
-                        AppGaps.v8,
-                        Row(
-                          children: [
-                            Icon(
-                              LucideIcons.circleAlert,
-                              size: AppIconSize.sm,
-                              color: context.colors.error,
-                            ),
-                            AppGaps.h8,
-                            Expanded(
-                              child: Text(
-                                errorMessage.value!,
-                                style: theme.typography.xSmall.copyWith(
-                                  color: context.colors.error,
-                                ),
-                              ),
-                            ),
-                          ],
-                        ),
-                      ],
-
-                      AppGaps.v16,
-
-                      // Field 2: Deck Description Input
-                      Text(l10n.deckDescLabel, style: context.textStyles.nav),
-                      AppGaps.v6,
-                      TextField(
-                        controller: descController,
-                        focusNode: descFocusNode,
-                        padding: AppEdgeInsets.h12v8,
-                        placeholder: Text(l10n.deckDescPlaceholder),
-                        minLines: 2,
-                        maxLines: 3,
-                      ),
-
-                      AppGaps.v24,
-
-                      // Action Buttons
-                      IntrinsicHeight(
-                        child: Row(
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: [
-                            Expanded(
-                              child: OutlineButton(
-                                alignment: Alignment.center,
-                                onPressed: () => Navigator.of(context).pop(),
-                                child: Text(l10n.cancel),
-                              ),
-                            ),
-                            AppGaps.h12,
-                            Expanded(
-                              child: PrimaryButton(
-                                alignment: Alignment.center,
-                                onPressed: handleCreate,
-                                child: Row(
-                                  mainAxisSize: MainAxisSize.min,
-                                  mainAxisAlignment: MainAxisAlignment.center,
-                                  children: [
-                                    const Icon(
-                                      LucideIcons.plus,
-                                      size: AppIconSize.sm,
-                                    ),
-                                    AppGaps.h8,
-                                    Text(l10n.createDeckTitle),
-                                  ],
-                                ),
-                              ),
-                            ),
-                          ],
-                        ),
+                      AppGaps.v2,
+                      Text(
+                        l10n.createDeckDesc,
+                        style: context.textStyles.xSmallMuted,
                       ),
                     ],
+                  ),
+                ),
+                AppGaps.h8,
+                ConstrainedBox(
+                  constraints: const BoxConstraints(
+                    minWidth: AppDimensions.touchTargetMin,
+                    minHeight: AppDimensions.touchTargetMin,
+                  ),
+                  child: IconButton.ghost(
+                    icon: const Icon(LucideIcons.x, size: AppIconSize.sm),
+                    onPressed: () => Navigator.of(context).pop(),
                   ),
                 ),
               ],
             ),
           ),
-        ),
+          Divider(
+            height: AppDimensions.hairline,
+            thickness: AppDimensions.hairline,
+            color: colors.borderHairline,
+          ),
+        ],
+      ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(l10n.deckNameLabel, style: context.textStyles.xSmallSemiBold),
+          AppGaps.v6,
+          TextField(
+            controller: nameController,
+            focusNode: nameFocusNode,
+            textInputAction: TextInputAction.next,
+            onEditingComplete: () => descFocusNode.requestFocus(),
+            padding: AppEdgeInsets.textField,
+            style: context.textStyles.small,
+            placeholder: Text(
+              l10n.deckNamePlaceholder,
+              style: context.textStyles.smallMuted,
+            ),
+            features: [
+              InputFeature.leading(
+                Icon(
+                  LucideIcons.folder,
+                  size: AppIconSize.sm,
+                  color: theme.colorScheme.mutedForeground,
+                ),
+              ),
+            ],
+            onChanged: (_) {
+              if (errorMessage.value != null) {
+                errorMessage.value = null;
+              }
+            },
+            onSubmitted: (_) => descFocusNode.requestFocus(),
+          ),
+          AppGaps.v4,
+          Text(l10n.deckHierarchyTip, style: context.textStyles.subMuted),
+          if (errorMessage.value != null) ...[
+            AppGaps.v8,
+            Row(
+              children: [
+                Icon(
+                  LucideIcons.circleAlert,
+                  size: AppIconSize.sm,
+                  color: colors.error,
+                ),
+                AppGaps.h8,
+                Expanded(
+                  child: Text(
+                    errorMessage.value!,
+                    style: context.textStyles.xSmall.copyWith(
+                      color: colors.error,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ],
+          AppGaps.v16,
+          Text(l10n.deckDescLabel, style: context.textStyles.xSmallSemiBold),
+          AppGaps.v6,
+          TextField(
+            controller: descController,
+            focusNode: descFocusNode,
+            padding: AppEdgeInsets.h12v8,
+            style: context.textStyles.small,
+            placeholder: Text(
+              l10n.deckDescPlaceholder,
+              style: context.textStyles.smallMuted,
+            ),
+            minLines: 2,
+            maxLines: 3,
+          ),
+          AppGaps.v20,
+          SizedBox(
+            height: AppDimensions.touchTargetMin,
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(
+                  child: OutlineButton(
+                    alignment: Alignment.center,
+                    onPressed: () => Navigator.of(context).pop(),
+                    child: Text(l10n.cancel),
+                  ),
+                ),
+                AppGaps.h12,
+                Expanded(
+                  child: PrimaryButton(
+                    alignment: Alignment.center,
+                    onPressed: handleCreate,
+                    leading: const Icon(LucideIcons.plus, size: AppIconSize.sm),
+                    child: Text(l10n.createDeckTitle),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
       ),
     );
   }

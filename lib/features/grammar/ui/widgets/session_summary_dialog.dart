@@ -68,100 +68,99 @@ class SessionSummaryDialog extends StatelessWidget {
                   ),
                 ),
               ),
-                AppGaps.v16,
+              AppGaps.v16,
 
-                Text(
-                  isGhostChallenge
-                      ? l10n.grammarGhostChallengeCompleted
-                      : (isPerfect
-                            ? l10n.grammarPerfectScoreTitle
-                            : l10n.grammarUnitSessionCompleted),
-                  style: theme.typography.h3.copyWith(
-                    fontWeight: FontWeight.bold,
-                  ),
-                  textAlign: TextAlign.center,
+              Text(
+                isGhostChallenge
+                    ? l10n.grammarGhostChallengeCompleted
+                    : (isPerfect
+                          ? l10n.grammarPerfectScoreTitle
+                          : l10n.grammarUnitSessionCompleted),
+                style: theme.typography.h3.copyWith(
+                  fontWeight: FontWeight.bold,
                 ),
-                AppGaps.v8,
-                Text(
-                  isGhostChallenge
-                      ? l10n.grammarGhostChallengeCompletedSubtitle
-                      : l10n.grammarUnitSessionCompletedSubtitle,
-                  style: theme.typography.small.copyWith(
-                    color: theme.colorScheme.mutedForeground,
-                  ),
-                  textAlign: TextAlign.center,
+                textAlign: TextAlign.center,
+              ),
+              AppGaps.v8,
+              Text(
+                isGhostChallenge
+                    ? l10n.grammarGhostChallengeCompletedSubtitle
+                    : l10n.grammarUnitSessionCompletedSubtitle,
+                style: theme.typography.small.copyWith(
+                  color: theme.colorScheme.mutedForeground,
                 ),
-                AppGaps.v24,
+                textAlign: TextAlign.center,
+              ),
+              AppGaps.v24,
 
-                // Stats Row
-                Container(
-                  padding: const EdgeInsets.symmetric(
-                    vertical: AppSpacing.lg,
-                    horizontal: AppSpacing.xl,
-                  ),
-                  decoration: BoxDecoration(
-                    color: theme.colorScheme.muted.withValues(alpha: 0.4),
-                    borderRadius: AppRadius.borderLg,
-                  ),
+              // Stats Row
+              Container(
+                padding: const EdgeInsets.symmetric(
+                  vertical: AppSpacing.lg,
+                  horizontal: AppSpacing.xl,
+                ),
+                decoration: BoxDecoration(
+                  color: theme.colorScheme.muted.withValues(alpha: 0.4),
+                  borderRadius: AppRadius.borderLg,
+                ),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceAround,
+                  children: [
+                    _buildStatColumn(
+                      context,
+                      label: l10n.grammarStatCorrectCount,
+                      value: '$correctCount / $totalQuestions',
+                      color: colors.success,
+                    ),
+                    _buildStatColumn(
+                      context,
+                      label: l10n.grammarStatAccuracy,
+                      value: '${accuracy.toStringAsFixed(1)}%',
+                      color: accuracy >= GrammarConstants.passAccuracyThreshold
+                          ? colors.success
+                          : colors.warning,
+                    ),
+                    if (!isGhostChallenge)
+                      _buildStatColumn(
+                        context,
+                        label: l10n.grammarStatGhostsToFix,
+                        value: '$ghostCount',
+                        color: ghostCount > 0 ? colors.error : colors.success,
+                      ),
+                  ],
+                ),
+              ),
+              AppGaps.v24,
+
+              // Action Buttons
+              if (ghostCount > 0 && !isGhostChallenge) ...[
+                PrimaryButton(
+                  onPressed: onStartGhostChallenge,
                   child: Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceAround,
+                    mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      _buildStatColumn(
-                        context,
-                        label: l10n.grammarStatCorrectCount,
-                        value: '$correctCount / $totalQuestions',
-                        color: colors.success,
-                      ),
-                      _buildStatColumn(
-                        context,
-                        label: l10n.grammarStatAccuracy,
-                        value: '${accuracy.toStringAsFixed(1)}%',
-                        color:
-                            accuracy >= GrammarConstants.passAccuracyThreshold
-                            ? colors.success
-                            : colors.warning,
-                      ),
-                      if (!isGhostChallenge)
-                        _buildStatColumn(
-                          context,
-                          label: l10n.grammarStatGhostsToFix,
-                          value: '$ghostCount',
-                          color: ghostCount > 0 ? colors.error : colors.success,
-                        ),
+                      const Icon(LucideIcons.flame, size: AppIconSize.md),
+                      AppGaps.h8,
+                      Text(l10n.grammarFixGhostsNow(ghostCount)),
                     ],
                   ),
                 ),
-                AppGaps.v24,
-
-                // Action Buttons
-                if (ghostCount > 0 && !isGhostChallenge) ...[
-                  PrimaryButton(
-                    onPressed: onStartGhostChallenge,
-                    child: Row(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      children: [
-                        const Icon(LucideIcons.flame, size: AppIconSize.md),
-                        AppGaps.h8,
-                        Text(l10n.grammarFixGhostsNow(ghostCount)),
-                      ],
-                    ),
-                  ),
-                  AppGaps.v12,
-                  OutlineButton(
-                    onPressed: onReturnCatalog,
-                    child: Text(l10n.grammarBackToCatalog),
-                  ),
-                ] else ...[
-                  PrimaryButton(
-                    onPressed: onReturnCatalog,
-                    child: Text(l10n.grammarBackToCatalog),
-                  ),
-                  AppGaps.v12,
-                  GhostButton(
-                    onPressed: onRestart,
-                    child: Text(l10n.grammarRestartSession),
-                  ),
-                ],
+                AppGaps.v12,
+                OutlineButton(
+                  onPressed: onReturnCatalog,
+                  child: Text(l10n.grammarBackToCatalog),
+                ),
+              ] else ...[
+                PrimaryButton(
+                  onPressed: onReturnCatalog,
+                  child: Text(l10n.grammarBackToCatalog),
+                ),
+                AppGaps.v12,
+                GhostButton(
+                  onPressed: onRestart,
+                  child: Text(l10n.grammarRestartSession),
+                ),
+              ],
             ],
           ),
         ),

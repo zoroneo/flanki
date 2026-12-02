@@ -15,7 +15,9 @@ import 'package:flanki/features/settings/ui/licenses_screen.dart';
 import 'package:flanki/features/settings/ui/privacy_policy_screen.dart';
 import 'package:flanki/features/sync/ui/anki_web_auth_screen.dart';
 import 'package:flanki/l10n/generated/app_localizations.dart';
+import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:material_ui/material_ui.dart' as m;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../helpers/overflow_test_helper.dart';
@@ -119,7 +121,8 @@ List<ExamQuestionModel> _sampleQuestions() {
       examId: 'toeic_01',
       sectionId: 'part5',
       questionNumber: 33,
-      questionText: 'Ms. Takahashi will review the report ------- submitting it.',
+      questionText:
+          'Ms. Takahashi will review the report ------- submitting it.',
       options: [
         ExamQuestionOption(id: 'A', text: 'before'),
         ExamQuestionOption(id: 'B', text: 'during'),
@@ -258,6 +261,69 @@ void main() {
           size: TestViewports.smallMobile,
           textScale: 1.3,
         );
+      },
+    );
+
+    testWidgets(
+      'ExamTakingScreen confirm exit dialog dismisses cleanly without deactivated ancestor error',
+      (WidgetTester tester) async {
+        setTestViewport(tester, size: TestViewports.standardMobile);
+
+        final questions = _sampleQuestions();
+        final router = GoRouter(
+          initialLocation: '/home',
+          routes: [
+            GoRoute(
+              path: '/home',
+              builder: (context, _) => Scaffold(
+                child: Center(
+                  child: PrimaryButton(
+                    onPressed: () => context.push('/taking'),
+                    child: const Text('Start'),
+                  ),
+                ),
+              ),
+            ),
+            GoRoute(
+              path: '/taking',
+              builder: (_, _) => ExamTakingScreen(
+                examId: 'wrong_notebook_drill',
+                drillQuestions: questions,
+              ),
+            ),
+          ],
+        );
+
+        await tester.pumpWidget(
+          ProviderScope(
+            child: ShadcnApp.router(
+              routerConfig: router,
+              locale: const Locale('en'),
+              supportedLocales: AppLocalizations.supportedLocales,
+              localizationsDelegates: const [
+                ...AppLocalizations.localizationsDelegates,
+                ShadcnLocalizationsViDelegate(),
+                m.DefaultMaterialLocalizations.delegate,
+              ],
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+
+        await tester.tap(find.text('Start'));
+        await tester.pumpAndSettle();
+        expect(find.byType(ExamTakingScreen), findsOneWidget);
+
+        await tester.tap(find.byIcon(LucideIcons.x));
+        await tester.pumpAndSettle();
+        expect(find.text('Exit Exam?'), findsOneWidget);
+
+        await tester.tap(find.text('Exit'));
+        await tester.pumpAndSettle();
+
+        expect(find.byType(ExamTakingScreen), findsNothing);
+        expect(find.text('Start'), findsOneWidget);
+        expect(tester.takeException(), isNull);
       },
     );
   });

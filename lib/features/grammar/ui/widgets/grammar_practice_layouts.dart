@@ -1,6 +1,7 @@
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_progress_bar.dart';
 import '../../models/grammar_models.dart';
 import '../../providers/grammar_session_notifier.dart';
 import 'explanation_sheet.dart';
@@ -137,31 +138,26 @@ class GrammarPracticeDesktopLayout extends StatelessWidget {
 
     return Column(
       children: [
-        LinearProgressIndicator(
-          value: progressFraction,
-          minHeight: AppSpacing.xs,
-        ),
+        FlankiProgressBar(value: progressFraction, height: AppSpacing.s3),
         Expanded(
           child: currentExercise == null
               ? const Center(child: CircularProgressIndicator())
               : Center(
                   child: Container(
-                    constraints: const BoxConstraints(
-                      maxWidth: AppDimensions.wideContentMaxWidth,
-                    ),
+                    constraints: const BoxConstraints(maxWidth: 1120.0),
                     height: double.infinity,
                     padding: const EdgeInsets.symmetric(
                       horizontal: AppSpacing.xl,
-                      vertical: AppSpacing.lg,
+                      vertical: AppSpacing.xl,
                     ),
                     child: Row(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
                         Expanded(
-                          flex: 55,
+                          flex: 7,
                           child: SingleChildScrollView(
                             padding: const EdgeInsets.only(
-                              right: AppSpacing.md,
+                              right: AppSpacing.sm,
                             ),
                             child: GrammarPracticeQuestionContent(
                               theme: theme,
@@ -176,9 +172,9 @@ class GrammarPracticeDesktopLayout extends StatelessWidget {
                             ),
                           ),
                         ),
-                        AppGaps.h16,
+                        AppGaps.h24,
                         Expanded(
-                          flex: 45,
+                          flex: 5,
                           child: isSubmitted
                               ? ExplanationSheet(
                                   exercise: currentExercise!,

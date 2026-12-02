@@ -23,6 +23,7 @@ import 'widgets/deck_slivers.dart';
 import 'widgets/deck_speed_dial.dart';
 import 'widgets/deck_stats_bar.dart';
 import 'widgets/deck_toolbar.dart';
+import 'widgets/vocab_library_modal.dart';
 
 class DecksScreen extends HookConsumerWidget {
   const DecksScreen({super.key});
@@ -122,6 +123,7 @@ class DecksScreen extends HookConsumerWidget {
     }
 
     void openCramModal() => _showCramModal(context, deckNotifier, l10n);
+    void openVocabLibrary() => VocabLibraryModal.show(context);
     void openCreateDeckModal() =>
         _showCreateDeckModal(context, decks, deckNotifier, l10n);
 
@@ -142,6 +144,7 @@ class DecksScreen extends HookConsumerWidget {
                 searchQuery: searchQuery,
                 onAddDeck: openCreateDeckModal,
                 onImportApkg: handleApkgImport,
+                onOpenVocabLibrary: openVocabLibrary,
                 onCustomStudy: openCramModal,
                 l10n: l10n,
               )
@@ -258,6 +261,7 @@ class DecksScreen extends HookConsumerWidget {
                                 DeckEmptyState(
                                   l10n: l10n,
                                   onAddDeck: openCreateDeckModal,
+                                  onOpenVocabLibrary: openVocabLibrary,
                                   showAddButton: !isMobile,
                                 ),
                             ],
@@ -308,6 +312,10 @@ class DecksScreen extends HookConsumerWidget {
                     onImportApkg: () {
                       isDialOpen.value = false;
                       handleApkgImport();
+                    },
+                    onOpenVocabLibrary: () {
+                      isDialOpen.value = false;
+                      openVocabLibrary();
                     },
                     onCram: () {
                       isDialOpen.value = false;

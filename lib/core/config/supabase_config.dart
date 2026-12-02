@@ -20,10 +20,16 @@ class SupabaseConfig {
   /// Returns true if valid credentials are configured.
   static bool get isConfigured => url.isNotEmpty && anonKey.isNotEmpty;
 
-  /// Media bucket name in Supabase Storage.
+  /// Media bucket name in Supabase Storage (public exam bank media).
   static const String mediaBucket = String.fromEnvironment(
     'SUPABASE_MEDIA_BUCKET',
     defaultValue: 'flanki_media',
+  );
+
+  /// Private user media bucket name in Supabase Storage.
+  static const String userMediaBucket = String.fromEnvironment(
+    'SUPABASE_USER_MEDIA_BUCKET',
+    defaultValue: 'flanki_user_media',
   );
 
   /// Backups bucket name in Supabase Storage.
@@ -53,6 +59,16 @@ class SupabaseConfig {
   /// Initial fallback timestamp cursor for delta synchronization.
   static const String initialSyncCursorEpoch = '1970-01-01T00:00:00.000Z';
 
+  /// Initial monotonic ID cursor for append-only review logs.
+  static const String initialReviewLogCursor = '0';
+
+  /// Metadata keys stored in `sync_cursors` table.
+  static const String metaKeyNodeId = '_meta_node_id';
+  static const String metaKeyLastHlc = '_meta_last_hlc';
+  static const String metaKeyLastUserId = '_meta_last_user_id';
+  static const String metaKeyUserSettingsJson = '_meta_user_settings_json';
+  static const String metaKeyUserSettingsHlc = '_meta_user_settings_hlc';
+
   /// Remote Postgres RPC function names.
   static const String rpcPushMutations = 'sync_push_mutations';
   static const String rpcPullDeltas = 'sync_pull_deltas';
@@ -76,6 +92,7 @@ class SupabaseConfig {
   static const String entityExamSubmission = 'exam_submission';
   static const String entityWrongQuestion = 'wrong_question';
   static const String entityUserMedia = 'user_media';
+  static const String entityUserSettings = 'user_settings';
 
   /// Database schemas and core column identifiers.
   static const String schemaPublic = 'public';
@@ -87,6 +104,9 @@ class SupabaseConfig {
   static const String tableReviewLogs = 'review_logs';
   static const String tableGrammarProgress = 'grammar_progress';
   static const String tableUserMedia = 'user_media';
+  static const String tableExamSubmissions = 'exam_submissions';
+  static const String tableWrongQuestionNotebook = 'wrong_question_notebook';
+  static const String tableUserSettings = 'user_settings';
   static const String tableAppErrorLogs = 'app_error_logs';
 
   /// Tables subscribed by default for Realtime push synchronization.
@@ -96,6 +116,9 @@ class SupabaseConfig {
     tableReviewLogs,
     tableGrammarProgress,
     tableUserMedia,
+    tableExamSubmissions,
+    tableWrongQuestionNotebook,
+    tableUserSettings,
   ];
 
   /// Media sync concurrency limit.

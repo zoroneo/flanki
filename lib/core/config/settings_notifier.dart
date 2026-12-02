@@ -1,11 +1,15 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
-import 'app_config.dart';
+import '../database/data_change_bus.dart';
+import '../database/database_service.dart';
 import '../services/desktop_window_service.dart';
 import '../models/settings_state.dart';
+import 'app_config.dart';
+import 'supabase_config.dart';
 
 export '../models/settings_state.dart';
 
@@ -27,11 +31,130 @@ const String _kFsrsCustomWeightsKey = AppConfig.storageKeyFsrsCustomWeights;
 @Riverpod(keepAlive: true, name: 'studySettingsProvider')
 class StudySettingsNotifier extends _$StudySettingsNotifier {
   final _storage = const FlutterSecureStorage();
+  StreamSubscription<DataScope>? _dataChangeSub;
 
   @override
   StudySettings build() {
+    _dataChangeSub?.cancel();
+    _dataChangeSub = DataChangeBus.instance.stream.listen((scope) {
+      if (scope == DataScope.settings || scope == DataScope.all) {
+        unawaited(_applySyncedSettingsFromDb());
+      }
+    });
+    ref.onDispose(() {
+      _dataChangeSub?.cancel();
+    });
     _loadPreferences();
     return const StudySettings();
+  }
+
+  Future<void> _enqueueSettingsSync(StudySettings settings) async {
+    try {
+      final hlcStr = DatabaseService.instance.advanceHlc().pack();
+      final syncMap = <String, dynamic>{
+        'fsrsEnabled': settings.fsrsEnabled,
+        'desiredRetention': settings.desiredRetention,
+        'newCardsPerDay': settings.newCardsPerDay,
+        'maxReviewsPerDay': settings.maxReviewsPerDay,
+        'reminderEnabled': settings.reminderEnabled,
+        'reminderHour': settings.reminderHour,
+        'reminderMinute': settings.reminderMinute,
+        'streakSaverEnabled': settings.streakSaverEnabled,
+        'fsrsCustomParameters': settings.fsrsCustomParameters,
+      };
+      await DatabaseService.instance.setSyncCursor(
+        SupabaseConfig.metaKeyUserSettingsJson,
+        jsonEncode(syncMap),
+      );
+      await DatabaseService.instance.setSyncCursor(
+        SupabaseConfig.metaKeyUserSettingsHlc,
+        hlcStr,
+      );
+      await DatabaseService.instance.enqueueOutbox(
+        entityType: SupabaseConfig.entityUserSettings,
+        entityId: 'default',
+        operation: SupabaseConfig.opUpsert,
+        payload: {'settings_json': syncMap},
+        hlc: hlcStr,
+      );
+    } catch (_) {
+      // Ignore when DatabaseService is uninitialized (e.g. isolated widget tests)
+    }
+  }
+
+  Future<void> _applySyncedSettingsFromDb() async {
+    try {
+      final raw = await DatabaseService.instance.getSyncCursor(
+        SupabaseConfig.metaKeyUserSettingsJson,
+      );
+      if (raw == null || raw.isEmpty) return;
+      final map = jsonDecode(raw);
+      if (map is! Map<String, dynamic>) return;
+
+      final synced = StudySettings.fromJson({
+        ...state.toJson(),
+        ...map,
+        'minimizeToTrayOnClose': state.minimizeToTrayOnClose,
+        'launchAtStartup': state.launchAtStartup,
+      });
+      await _persistToSecureStorage(synced);
+      if (ref.mounted) {
+        state = synced;
+      }
+    } catch (_) {}
+  }
+
+  Future<void> _persistToSecureStorage(StudySettings settings) async {
+    try {
+      await _storage.write(
+        key: _kFsrsEnabledKey,
+        value: settings.fsrsEnabled ? 'true' : 'false',
+      );
+      await _storage.write(
+        key: _kDesiredRetentionKey,
+        value: settings.desiredRetention.toStringAsFixed(2),
+      );
+      await _storage.write(
+        key: _kNewCardsPerDayKey,
+        value: settings.newCardsPerDay.toString(),
+      );
+      await _storage.write(
+        key: _kMaxReviewsPerDayKey,
+        value: settings.maxReviewsPerDay.toString(),
+      );
+      await _storage.write(
+        key: _kReminderEnabledKey,
+        value: settings.reminderEnabled ? 'true' : 'false',
+      );
+      await _storage.write(
+        key: _kReminderHourKey,
+        value: settings.reminderHour.toString(),
+      );
+      await _storage.write(
+        key: _kReminderMinuteKey,
+        value: settings.reminderMinute.toString(),
+      );
+      await _storage.write(
+        key: _kStreakSaverEnabledKey,
+        value: settings.streakSaverEnabled ? 'true' : 'false',
+      );
+      await _storage.write(
+        key: _kMinimizeToTrayKey,
+        value: settings.minimizeToTrayOnClose ? 'true' : 'false',
+      );
+      await _storage.write(
+        key: _kLaunchAtStartupKey,
+        value: settings.launchAtStartup ? 'true' : 'false',
+      );
+      if (settings.fsrsCustomParameters != null) {
+        await _storage.write(
+          key: _kFsrsCustomWeightsKey,
+          value: jsonEncode(settings.fsrsCustomParameters),
+        );
+      } else {
+        await _storage.delete(key: _kFsrsCustomWeightsKey);
+      }
+    } catch (_) {}
   }
 
   Future<void> _loadPreferences() async {
@@ -103,6 +226,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
         value: enabled ? 'true' : 'false',
       );
     } catch (_) {}
+    await _enqueueSettingsSync(state);
   }
 
   Future<void> setDesiredRetention(double retention) async {
@@ -117,6 +241,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
         value: clamped.toStringAsFixed(2),
       );
     } catch (_) {}
+    await _enqueueSettingsSync(state);
   }
 
   Future<void> setNewCardsPerDay(int count) async {
@@ -128,6 +253,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     try {
       await _storage.write(key: _kNewCardsPerDayKey, value: clamped.toString());
     } catch (_) {}
+    await _enqueueSettingsSync(state);
   }
 
   Future<void> setMaxReviewsPerDay(int count) async {
@@ -142,6 +268,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
         value: clamped.toString(),
       );
     } catch (_) {}
+    await _enqueueSettingsSync(state);
   }
 
   Future<void> toggleReminder(bool enabled) async {
@@ -152,6 +279,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
         value: enabled ? 'true' : 'false',
       );
     } catch (_) {}
+    await _enqueueSettingsSync(state);
   }
 
   Future<void> setReminderTime(int hour, int minute) async {
@@ -160,6 +288,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
       await _storage.write(key: _kReminderHourKey, value: hour.toString());
       await _storage.write(key: _kReminderMinuteKey, value: minute.toString());
     } catch (_) {}
+    await _enqueueSettingsSync(state);
   }
 
   Future<void> toggleStreakSaver(bool enabled) async {
@@ -170,6 +299,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
         value: enabled ? 'true' : 'false',
       );
     } catch (_) {}
+    await _enqueueSettingsSync(state);
   }
 
   Future<void> toggleMinimizeToTray(bool enabled) async {
@@ -209,56 +339,8 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     DesktopWindowService.instance.minimizeToTrayOnClose =
         settings.minimizeToTrayOnClose;
     await DesktopWindowService.instance.setAutoStart(settings.launchAtStartup);
-    try {
-      await _storage.write(
-        key: _kFsrsEnabledKey,
-        value: settings.fsrsEnabled ? 'true' : 'false',
-      );
-      await _storage.write(
-        key: _kDesiredRetentionKey,
-        value: settings.desiredRetention.toStringAsFixed(2),
-      );
-      await _storage.write(
-        key: _kNewCardsPerDayKey,
-        value: settings.newCardsPerDay.toString(),
-      );
-      await _storage.write(
-        key: _kMaxReviewsPerDayKey,
-        value: settings.maxReviewsPerDay.toString(),
-      );
-      await _storage.write(
-        key: _kReminderEnabledKey,
-        value: settings.reminderEnabled ? 'true' : 'false',
-      );
-      await _storage.write(
-        key: _kReminderHourKey,
-        value: settings.reminderHour.toString(),
-      );
-      await _storage.write(
-        key: _kReminderMinuteKey,
-        value: settings.reminderMinute.toString(),
-      );
-      await _storage.write(
-        key: _kStreakSaverEnabledKey,
-        value: settings.streakSaverEnabled ? 'true' : 'false',
-      );
-      await _storage.write(
-        key: _kMinimizeToTrayKey,
-        value: settings.minimizeToTrayOnClose ? 'true' : 'false',
-      );
-      await _storage.write(
-        key: _kLaunchAtStartupKey,
-        value: settings.launchAtStartup ? 'true' : 'false',
-      );
-      if (settings.fsrsCustomParameters != null) {
-        await _storage.write(
-          key: _kFsrsCustomWeightsKey,
-          value: jsonEncode(settings.fsrsCustomParameters),
-        );
-      } else {
-        await _storage.delete(key: _kFsrsCustomWeightsKey);
-      }
-    } catch (_) {}
+    await _persistToSecureStorage(settings);
+    await _enqueueSettingsSync(settings);
   }
 
   Future<void> saveFsrsCustomParameters(List<double> weights) async {
@@ -269,6 +351,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
         value: jsonEncode(weights),
       );
     } catch (_) {}
+    await _enqueueSettingsSync(state);
   }
 
   Future<void> resetFsrsParameters() async {
@@ -276,6 +359,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     try {
       await _storage.delete(key: _kFsrsCustomWeightsKey);
     } catch (_) {}
+    await _enqueueSettingsSync(state);
   }
 }
 

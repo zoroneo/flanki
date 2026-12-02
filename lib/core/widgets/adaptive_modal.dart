@@ -93,30 +93,23 @@ class AdaptiveModalFrame extends StatelessWidget {
                 ),
           border: isDesktop
               ? Border.all(
-                  color: theme.colorScheme.border,
+                  color: context.colors.borderHairline,
                   width: AppDimensions.hairline,
                 )
               : Border(
                   top: BorderSide(
-                    color: theme.colorScheme.border,
+                    color: context.colors.borderHairline,
                     width: AppDimensions.hairline,
                   ),
                   left: BorderSide(
-                    color: theme.colorScheme.border,
+                    color: context.colors.borderHairline,
                     width: AppDimensions.hairline,
                   ),
                   right: BorderSide(
-                    color: theme.colorScheme.border,
+                    color: context.colors.borderHairline,
                     width: AppDimensions.hairline,
                   ),
                 ),
-          boxShadow: [
-            BoxShadow(
-              color: AppColors.black.withValues(alpha: isDesktop ? 0.2 : 0.15),
-              blurRadius: isDesktop ? 24 : 16,
-              offset: isDesktop ? const Offset(0, 8) : const Offset(0, -4),
-            ),
-          ],
         ),
         child: ClipRRect(
           borderRadius: isDesktop

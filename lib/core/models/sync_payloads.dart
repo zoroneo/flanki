@@ -98,6 +98,8 @@ class PullDeltasResponseDto {
   final List<Map<String, dynamic>> wrongQuestions;
   @JsonKey(defaultValue: [])
   final List<Map<String, dynamic>> userMedia;
+  @JsonKey(defaultValue: [])
+  final List<Map<String, dynamic>> userSettings;
 
   const PullDeltasResponseDto({
     this.decks = const [],
@@ -107,6 +109,7 @@ class PullDeltasResponseDto {
     this.examSubmissions = const [],
     this.wrongQuestions = const [],
     this.userMedia = const [],
+    this.userSettings = const [],
   });
 
   factory PullDeltasResponseDto.fromJson(Map<String, dynamic> json) =>

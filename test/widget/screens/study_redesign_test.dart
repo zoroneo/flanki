@@ -211,4 +211,63 @@ void main() {
       expect(tester.takeException(), isNull);
     },
   );
+
+  testWidgets(
+    'StudySessionScreen desktop renders distraction-free header, 760px stage, and shortcut legend',
+    (tester) async {
+      const desktopSize = Size(1280, 800);
+      tester.view.physicalSize = desktopSize;
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.resetPhysicalSize);
+
+      await tester.pumpWidget(
+        ProviderScope(
+          child: ShadcnApp(
+            locale: const Locale('vi'),
+            localizationsDelegates: const [
+              AppLocalizations.delegate,
+              ShadcnLocalizationsViDelegate(),
+              GlobalMaterialLocalizations.delegate,
+              GlobalWidgetsLocalizations.delegate,
+              GlobalCupertinoLocalizations.delegate,
+            ],
+            supportedLocales: AppLocalizations.supportedLocales,
+            theme: const ThemeData(
+              colorScheme: ColorSchemes.lightZinc,
+              radius: 0.5,
+            ),
+            builder: (context, inner) => MediaQuery(
+              data: const MediaQueryData(size: desktopSize),
+              child: m.Theme(
+                data: m.ThemeData(extensions: const [AppColorsExtension.light]),
+                child: inner ?? const SizedBox.shrink(),
+              ),
+            ),
+            home: const StudySessionScreen(deckId: 'deck_ielts'),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      // Desktop header keycaps, deck title, and compact counter
+      expect(find.text('Esc'), findsOneWidget);
+      expect(find.text('1 / 2'), findsOneWidget);
+      expect(find.text('Từ vựng IELTS 7.5+'), findsWidgets);
+
+      // Keyboard shortcut legend in bottom action area
+      expect(find.text('Space'), findsOneWidget);
+      expect(find.text('1-4'), findsOneWidget);
+      expect(find.text('Z'), findsAtLeast(1));
+
+      // Flip card and verify 4 FSRS rating buttons render with shortcuts 1-4
+      await tester.tap(find.text('Hiển thị đáp án  [Space]'));
+      await tester.pumpAndSettle();
+
+      expect(find.text('Học lại'), findsOneWidget);
+      expect(find.text('Khó'), findsOneWidget);
+      expect(find.text('Tốt'), findsOneWidget);
+      expect(find.text('Dễ'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    },
+  );
 }

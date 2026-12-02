@@ -15,6 +15,7 @@ class StudyCardGestureArea extends StatefulWidget {
   final ValueChanged<String> onAnswerChanged;
   final VoidCallback onSubmitAnswer;
   final double cardHorizontalPadding;
+  final double maxWidth;
   final ValueChanged<ReviewRating> onSwipeRate;
   final Offset? quickFocusTagOffset;
   final ValueChanged<Offset> onQuickFocusTagOffsetChanged;
@@ -30,6 +31,7 @@ class StudyCardGestureArea extends StatefulWidget {
     required this.onAnswerChanged,
     required this.onSubmitAnswer,
     required this.cardHorizontalPadding,
+    this.maxWidth = AppDimensions.cardMaxWidth,
     required this.onSwipeRate,
     required this.quickFocusTagOffset,
     required this.onQuickFocusTagOffsetChanged,
@@ -97,6 +99,7 @@ class _StudyCardGestureAreaState extends State<StudyCardGestureArea> {
             onAnswerChanged: widget.onAnswerChanged,
             onSubmitAnswer: widget.onSubmitAnswer,
             cardHorizontalPadding: widget.cardHorizontalPadding,
+            maxWidth: widget.maxWidth,
             dragOffset: _dragOffset,
             quickFocusTagOffset: widget.quickFocusTagOffset,
             onQuickFocusTagOffsetChanged: widget.onQuickFocusTagOffsetChanged,

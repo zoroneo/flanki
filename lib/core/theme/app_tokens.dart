@@ -388,6 +388,7 @@ abstract final class AppDimensions {
   static const double speedDialOptionSize = 44.0;
   static const double touchTargetMin = 44.0;
   static const double filterChipHeight = 32.0;
+  static const double desktopHeaderHeight = 56.0;
   static const double buttonHeightStandard = 42.0;
   static const double fabMobileSize = 52.0;
 

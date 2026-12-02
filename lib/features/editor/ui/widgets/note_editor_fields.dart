@@ -117,9 +117,9 @@ class NoteEditorFields extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Padding(padding: AppEdgeInsets.all20, child: frontSection),
+            Padding(padding: AppEdgeInsets.all24, child: frontSection),
             const Divider(height: AppDimensions.hairline),
-            Padding(padding: AppEdgeInsets.all20, child: backSection),
+            Padding(padding: AppEdgeInsets.all24, child: backSection),
           ],
         ),
       );
@@ -196,11 +196,37 @@ class NoteEditorFields extends StatelessWidget {
         children: [
           if (isCloze)
             Expanded(
-              child: Text(
-                l10n.editorClozeShortcutHint as String,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: counterStyle,
+              child: Row(
+                children: [
+                  Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 6,
+                      vertical: 2,
+                    ),
+                    decoration: BoxDecoration(
+                      color: context.colors.surfaceSubtle,
+                      borderRadius: AppRadius.borderSm,
+                    ),
+                    child: Text(
+                      'Ctrl+Shift+C',
+                      style: theme.typography.xSmall.copyWith(
+                        fontFamily: AppTypography.fontFamilyMono,
+                        fontSize: 11,
+                        fontWeight: FontWeight.w600,
+                        color: theme.colorScheme.foreground,
+                      ),
+                    ),
+                  ),
+                  AppGaps.h8,
+                  Flexible(
+                    child: Text(
+                      l10n.editorClozeShortcutHint as String,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: counterStyle,
+                    ),
+                  ),
+                ],
               ),
             )
           else

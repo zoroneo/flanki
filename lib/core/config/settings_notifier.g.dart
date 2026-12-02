@@ -42,7 +42,7 @@ final class StudySettingsNotifierProvider
 }
 
 String _$studySettingsNotifierHash() =>
-    r'457b87ae9d90842dd1ce78089909260e4d72e967';
+    r'3a803e3588c2995231173ee1465f6f4a719a2a7a';
 
 abstract class _$StudySettingsNotifier extends $Notifier<StudySettings> {
   StudySettings build();

@@ -8,6 +8,7 @@ class DeckDesktopHeader extends StatelessWidget {
   final ValueNotifier<String> searchQuery;
   final VoidCallback onAddDeck;
   final VoidCallback onImportApkg;
+  final VoidCallback onOpenVocabLibrary;
   final VoidCallback onCustomStudy;
   final dynamic l10n;
 
@@ -17,6 +18,7 @@ class DeckDesktopHeader extends StatelessWidget {
     required this.searchQuery,
     required this.onAddDeck,
     required this.onImportApkg,
+    required this.onOpenVocabLibrary,
     required this.onCustomStudy,
     required this.l10n,
   });
@@ -29,7 +31,7 @@ class DeckDesktopHeader extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         Container(
-          height: 56,
+          height: AppDimensions.desktopHeaderHeight,
           padding: const EdgeInsets.symmetric(horizontal: AppSpacing.xl),
           color: theme.colorScheme.background,
           child: LayoutBuilder(
@@ -109,6 +111,33 @@ class DeckDesktopHeader extends StatelessWidget {
                       ),
                     ),
                   AppGaps.h4,
+                  if (isNarrow)
+                    Tooltip(
+                      tooltip: (context) =>
+                          TooltipContainer(child: Text(l10n.vocabLibrary)),
+                      child: IconButton.ghost(
+                        icon: const Icon(
+                          LucideIcons.bookOpen,
+                          size: AppIconSize.sm,
+                        ),
+                        onPressed: onOpenVocabLibrary,
+                      ),
+                    )
+                  else
+                    GhostButton(
+                      alignment: Alignment.center,
+                      leading: const Icon(
+                        LucideIcons.bookOpen,
+                        size: AppIconSize.sm,
+                      ),
+                      onPressed: onOpenVocabLibrary,
+                      child: Text(
+                        l10n.vocabLibrary,
+                        maxLines: 1,
+                        softWrap: false,
+                      ),
+                    ),
+                  AppGaps.h4,
                   Tooltip(
                     tooltip: (context) =>
                         TooltipContainer(child: Text(l10n.customStudy)),
@@ -120,16 +149,9 @@ class DeckDesktopHeader extends StatelessWidget {
                   AppGaps.h8,
                   PrimaryButton(
                     alignment: Alignment.center,
-                    leading: const Icon(
-                      LucideIcons.plus,
-                      size: AppIconSize.sm,
-                    ),
+                    leading: const Icon(LucideIcons.plus, size: AppIconSize.sm),
                     onPressed: onAddDeck,
-                    child: Text(
-                      l10n.addNewDeck,
-                      maxLines: 1,
-                      softWrap: false,
-                    ),
+                    child: Text(l10n.addNewDeck, maxLines: 1, softWrap: false),
                   ),
                 ],
               );

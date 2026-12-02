@@ -1,7 +1,7 @@
 import 'dart:async';
 
 /// Scope of data that has been mutated in SQLite or via synchronization.
-enum DataScope { all, decks, cards, reviews }
+enum DataScope { all, decks, cards, reviews, grammar, settings }
 
 /// Lightweight event bus notifying active Riverpod notifiers when data changes,
 /// preventing direct cross-feature provider coupling.
@@ -30,6 +30,12 @@ class DataChangeBus {
 
   /// Convenience helper to notify review log changes.
   void notifyReviews() => notify(DataScope.reviews);
+
+  /// Convenience helper to notify grammar progress changes.
+  void notifyGrammar() => notify(DataScope.grammar);
+
+  /// Convenience helper to notify synced user settings changes.
+  void notifySettings() => notify(DataScope.settings);
 
   /// Convenience helper to notify all data changes.
   void notifyAll() => notify(DataScope.all);

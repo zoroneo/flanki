@@ -12,8 +12,8 @@ import '../data/grammar_repository.dart';
 import '../data/grammar_service.dart';
 import '../models/grammar_models.dart';
 import '../providers/grammar_session_notifier.dart';
-import 'widgets/grammar_cheatsheet_modal.dart';
 import 'widgets/grammar_exit_dialog.dart';
+import 'widgets/grammar_practice_header.dart';
 import 'widgets/grammar_practice_layouts.dart';
 import 'widgets/session_summary_dialog.dart';
 
@@ -269,6 +269,8 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
       LogicalKeyboardKey.digit4,
     ];
     final shortcuts = <ShortcutActivator, VoidCallback>{
+      const SingleActivator(LogicalKeyboardKey.escape): () =>
+          GrammarExitDialog.show(context),
       if (isSubmitted) ...{
         const SingleActivator(LogicalKeyboardKey.enter): () =>
             notifier.nextQuestion(),
@@ -288,94 +290,60 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
       },
     };
 
+    final headerTitle = isGhostChallenge
+        ? l10n.grammarGhostReviewScreenTitle
+        : (unitTitle != null
+              ? unitTitle.replaceFirst(
+                  RegExp(r'^Unit\s+(\d+)\s*:\s*'),
+                  r'Unit $1 · ',
+                )
+              : l10n.grammarPracticeScreenTitle);
+
     return CallbackShortcuts(
       bindings: shortcuts,
       child: Focus(
         autofocus: true,
-        child: Scaffold(
-          headers: [
-            AppBar(
-              leading: [
-                IconButton.ghost(
-                  density: ButtonDensity.icon,
-                  icon: const Icon(LucideIcons.x, size: AppIconSize.md),
-                  onPressed: () => GrammarExitDialog.show(context),
+        child: ResponsiveBuilder(
+          builder: (context, sizingInfo) {
+            final isMobile =
+                sizingInfo.deviceScreenType == DeviceScreenType.mobile;
+
+            return Scaffold(
+              headers: [
+                GrammarPracticeHeader(
+                  isMobile: isMobile,
+                  headerTitle: headerTitle,
+                  isGhostChallenge: isGhostChallenge,
+                  currentIndex: questionIndices.$1,
+                  totalQuestions: questionIndices.$2,
                 ),
               ],
-              title: Text(
-                isGhostChallenge
-                    ? l10n.grammarGhostReviewScreenTitle
-                    : (unitTitle != null
-                          ? unitTitle.replaceFirst(
-                              RegExp(r'^Unit\s+(\d+)\s*:\s*'),
-                              r'Unit $1 · ',
-                            )
-                          : l10n.grammarPracticeScreenTitle),
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
-                  fontSize: AppTypography.base,
-                  fontWeight: FontWeight.w600,
-                ),
-              ),
-              trailing: [
-                Builder(
-                  builder: (ctx) {
-                    final allUnits = ref.watch(grammarUnitsProvider).value;
-                    final currentUnit = ref.watch(
-                      grammarSessionNotifierProvider.select((s) => s.unit),
-                    );
-                    final cheatsheetUnits =
-                        (allUnits != null && allUnits.isNotEmpty)
-                        ? allUnits
-                        : (currentUnit != null
-                              ? [currentUnit]
-                              : const <GrammarUnit>[]);
-                    if (cheatsheetUnits.isEmpty) {
-                      return const SizedBox.shrink();
-                    }
-                    return IconButton.ghost(
-                      density: ButtonDensity.icon,
-                      icon: const Icon(
-                        LucideIcons.bookMarked,
-                        size: AppIconSize.md,
-                      ),
-                      onPressed: () => GrammarCheatsheetModal.show(
-                        ctx,
-                        units: cheatsheetUnits,
-                        initialUnitId: currentUnit?.unitId,
-                      ),
-                    );
-                  },
-                ),
-              ],
-            ),
-          ],
-          child: ScreenTypeLayout.builder(
-            mobile: (context) => GrammarPracticeMobileLayout(
-              progressFraction: progressFraction,
-              currentExercise: currentExercise,
-              isSubmitted: isSubmitted,
-              isCurrentCorrect: isCurrentCorrect,
-              isLastQuestion: isLastQuestion,
-              currentIndex: questionIndices.$1,
-              totalQuestions: questionIndices.$2,
-              selectedAnswer: selectedAnswer,
-              notifier: notifier,
-              sheetController: _sheetController,
-            ),
-            desktop: (context) => GrammarPracticeDesktopLayout(
-              progressFraction: progressFraction,
-              currentExercise: currentExercise,
-              isSubmitted: isSubmitted,
-              isCurrentCorrect: isCurrentCorrect,
-              isLastQuestion: isLastQuestion,
-              currentIndex: questionIndices.$1,
-              totalQuestions: questionIndices.$2,
-              selectedAnswer: selectedAnswer,
-              notifier: notifier,
-            ),
-          ),
+              child: isMobile
+                  ? GrammarPracticeMobileLayout(
+                      progressFraction: progressFraction,
+                      currentExercise: currentExercise,
+                      isSubmitted: isSubmitted,
+                      isCurrentCorrect: isCurrentCorrect,
+                      isLastQuestion: isLastQuestion,
+                      currentIndex: questionIndices.$1,
+                      totalQuestions: questionIndices.$2,
+                      selectedAnswer: selectedAnswer,
+                      notifier: notifier,
+                      sheetController: _sheetController,
+                    )
+                  : GrammarPracticeDesktopLayout(
+                      progressFraction: progressFraction,
+                      currentExercise: currentExercise,
+                      isSubmitted: isSubmitted,
+                      isCurrentCorrect: isCurrentCorrect,
+                      isLastQuestion: isLastQuestion,
+                      currentIndex: questionIndices.$1,
+                      totalQuestions: questionIndices.$2,
+                      selectedAnswer: selectedAnswer,
+                      notifier: notifier,
+                    ),
+            );
+          },
         ),
       ),
     );

@@ -1,9 +1,14 @@
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
+import '../../../core/extensions/responsive_extensions.dart';
 import '../../../core/theme/app_tokens.dart';
+import '../../../core/widgets/flanki_desktop_header.dart';
+import '../../../core/widgets/flanki_status_pill.dart';
+import '../../../router/app_router.dart';
 import 'widgets/license_cards.dart';
 
 export 'widgets/license_cards.dart' show PackageLicense;
@@ -103,137 +108,207 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.''';
 
-    return Scaffold(
-      headers: [
-        AppBar(
-          leading: [
-            IconButton.ghost(
-              icon: const Icon(LucideIcons.arrowLeft, size: AppIconSize.md),
-              onPressed: () => context.pop(),
-            ),
-          ],
-          title: Text(
-            l10n.openSourceLicenses,
-            style: theme.typography.base.copyWith(fontWeight: FontWeight.w600),
-          ),
-        ),
-      ],
-      child: Center(
-        child: Container(
-          constraints: const BoxConstraints(
-            maxWidth: AppDimensions.legalPageMaxWidth,
-          ),
-          child: CustomScrollView(
-            slivers: [
-              SliverToBoxAdapter(
-                child: Padding(
-                  padding: const EdgeInsets.all(AppSpacing.md),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      FlankiLicenseCard(
-                        isExpanded: expandedPackages.value.contains('flanki'),
-                        onToggle: () => toggleExpanded('flanki'),
-                        licenseText: flankiLicenseText,
-                      ),
-                      AppGaps.v20,
+    final isDesktop = context.isDesktop;
+    final hPadding = isDesktop ? AppSpacing.xl : AppSpacing.md;
 
-                      // Search & Filter
-                      TextField(
-                        controller: searchController,
-                        placeholder: Text(l10n.searchLicensesPlaceholder),
-                        features: [
-                          InputFeature.leading(
-                            Padding(
-                              padding: const EdgeInsets.only(
-                                left: AppSpacing.xs,
-                                right: AppSpacing.sm,
+    return CallbackShortcuts(
+      bindings: {
+        const SingleActivator(LogicalKeyboardKey.escape): () =>
+            _handleBack(context),
+      },
+      child: Focus(
+        autofocus: true,
+        child: Scaffold(
+          headers: [
+            if (isDesktop)
+              FlankiDesktopHeader(
+                maxWidth: AppDimensions.wideContentMaxWidth,
+                child: Row(
+                  children: [
+                    GhostButton(
+                      size: ButtonSize.small,
+                      leading: const Icon(
+                        LucideIcons.arrowLeft,
+                        size: AppIconSize.md,
+                      ),
+                      onPressed: () => _handleBack(context),
+                      child: Text(l10n.navSettings),
+                    ),
+                    AppGaps.h8,
+                    Text('/', style: context.textStyles.smallMuted),
+                    AppGaps.h8,
+                    Flexible(
+                      child: Text(
+                        l10n.openSourceLicenses,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: context.textStyles.bodySemiBold.copyWith(
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                    ),
+                    if (snapshot.connectionState !=
+                        ConnectionState.waiting) ...[
+                      AppGaps.h8,
+                      FlankiStatusPill(
+                        label: '${filteredPackages.length}',
+                        tone: FlankiPillTone.neutral,
+                        borderRadius: AppRadius.borderMd,
+                        padding: AppEdgeInsets.h8v4,
+                        fontSize: AppTypography.xSmall,
+                      ),
+                    ],
+                  ],
+                ),
+              )
+            else
+              AppBar(
+                leading: [
+                  IconButton.ghost(
+                    icon: const Icon(
+                      LucideIcons.arrowLeft,
+                      size: AppIconSize.md,
+                    ),
+                    onPressed: () => _handleBack(context),
+                  ),
+                ],
+                title: Text(
+                  l10n.openSourceLicenses,
+                  style: theme.typography.base.copyWith(
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+              ),
+          ],
+          child: Center(
+            child: Container(
+              constraints: const BoxConstraints(
+                maxWidth: AppDimensions.legalPageMaxWidth,
+              ),
+              child: CustomScrollView(
+                slivers: [
+                  SliverToBoxAdapter(
+                    child: Padding(
+                      padding: EdgeInsets.symmetric(
+                        horizontal: hPadding,
+                        vertical: isDesktop ? AppSpacing.xl : AppSpacing.md,
+                      ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          FlankiLicenseCard(
+                            isExpanded: expandedPackages.value.contains(
+                              'flanki',
+                            ),
+                            onToggle: () => toggleExpanded('flanki'),
+                            licenseText: flankiLicenseText,
+                          ),
+                          AppGaps.v20,
+
+                          // Search & Filter
+                          TextField(
+                            controller: searchController,
+                            placeholder: Text(l10n.searchLicensesPlaceholder),
+                            features: [
+                              InputFeature.leading(
+                                Padding(
+                                  padding: const EdgeInsets.only(
+                                    left: AppSpacing.xs,
+                                    right: AppSpacing.sm,
+                                  ),
+                                  child: Icon(
+                                    LucideIcons.search,
+                                    size: AppIconSize.sm,
+                                    color: theme.colorScheme.mutedForeground,
+                                  ),
+                                ),
                               ),
-                              child: Icon(
-                                LucideIcons.search,
-                                size: AppIconSize.sm,
-                                color: theme.colorScheme.mutedForeground,
-                              ),
+                              if (searchQuery.value.isNotEmpty)
+                                InputFeature.trailing(
+                                  IconButton.ghost(
+                                    icon: const Icon(
+                                      LucideIcons.x,
+                                      size: AppIconSize.xs,
+                                    ),
+                                    onPressed: () => searchController.clear(),
+                                  ),
+                                ),
+                            ],
+                          ),
+                          AppGaps.v16,
+
+                          // Third-party packages header
+                          Text(
+                            l10n.thirdPartyLicenses(filteredPackages.length),
+                            style: context.textStyles.xSmallSemiBold.copyWith(
+                              color: theme.colorScheme.mutedForeground,
                             ),
                           ),
-                          if (searchQuery.value.isNotEmpty)
-                            InputFeature.trailing(
-                              IconButton.ghost(
-                                icon: const Icon(
-                                  LucideIcons.x,
-                                  size: AppIconSize.xs,
+                          AppGaps.v8,
+
+                          if (snapshot.connectionState ==
+                              ConnectionState.waiting) ...[
+                            const Padding(
+                              padding: AppEdgeInsets.v48,
+                              child: Center(
+                                child: CircularProgressIndicator(
+                                  strokeWidth: AppDimensions.spinnerStrokeWidth,
                                 ),
-                                onPressed: () => searchController.clear(),
                               ),
                             ),
+                          ] else if (filteredPackages.isEmpty) ...[
+                            Padding(
+                              padding: AppEdgeInsets.v48,
+                              child: Center(
+                                child: Text(
+                                  l10n.noLicensesFound,
+                                  style: theme.typography.small.copyWith(
+                                    color: theme.colorScheme.mutedForeground,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ],
                         ],
                       ),
-                      AppGaps.v16,
-
-                      // Third-party packages header
-                      Text(
-                        l10n.thirdPartyLicenses(filteredPackages.length),
-                        style: context.textStyles.xSmallSemiBold.copyWith(
-                          color: theme.colorScheme.mutedForeground,
-                        ),
+                    ),
+                  ),
+                  if (snapshot.connectionState != ConnectionState.waiting &&
+                      filteredPackages.isNotEmpty)
+                    SliverPadding(
+                      padding: EdgeInsets.symmetric(horizontal: hPadding),
+                      sliver: SliverList.separated(
+                        itemCount: filteredPackages.length,
+                        separatorBuilder: (context, index) => AppGaps.v8,
+                        itemBuilder: (context, index) {
+                          final item = filteredPackages[index];
+                          return PackageLicenseCard(
+                            item: item,
+                            isExpanded: expandedPackages.value.contains(
+                              item.package,
+                            ),
+                            onToggle: () => toggleExpanded(item.package),
+                          );
+                        },
                       ),
-                      AppGaps.v8,
-
-                      if (snapshot.connectionState ==
-                          ConnectionState.waiting) ...[
-                        const Padding(
-                          padding: AppEdgeInsets.v48,
-                          child: Center(
-                            child: CircularProgressIndicator(
-                              strokeWidth: AppDimensions.spinnerStrokeWidth,
-                            ),
-                          ),
-                        ),
-                      ] else if (filteredPackages.isEmpty) ...[
-                        Padding(
-                          padding: AppEdgeInsets.v48,
-                          child: Center(
-                            child: Text(
-                              l10n.noLicensesFound,
-                              style: theme.typography.small.copyWith(
-                                color: theme.colorScheme.mutedForeground,
-                              ),
-                            ),
-                          ),
-                        ),
-                      ],
-                    ],
+                    ),
+                  const SliverToBoxAdapter(
+                    child: SizedBox(height: AppSpacing.xxxl),
                   ),
-                ),
+                ],
               ),
-              if (snapshot.connectionState != ConnectionState.waiting &&
-                  filteredPackages.isNotEmpty)
-                SliverPadding(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: AppSpacing.md,
-                  ),
-                  sliver: SliverList.separated(
-                    itemCount: filteredPackages.length,
-                    separatorBuilder: (context, index) => AppGaps.v8,
-                    itemBuilder: (context, index) {
-                      final item = filteredPackages[index];
-                      return PackageLicenseCard(
-                        item: item,
-                        isExpanded: expandedPackages.value.contains(
-                          item.package,
-                        ),
-                        onToggle: () => toggleExpanded(item.package),
-                      );
-                    },
-                  ),
-                ),
-              const SliverToBoxAdapter(
-                child: SizedBox(height: AppSpacing.xxxl),
-              ),
-            ],
+            ),
           ),
         ),
       ),
     );
+  }
+
+  void _handleBack(BuildContext context) {
+    if (context.canPop()) {
+      context.pop();
+    } else {
+      context.go(AppRoutes.settings);
+    }
   }
 }

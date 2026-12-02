@@ -9,6 +9,7 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 import '../../../core/config/app_config.dart';
 import '../../../core/config/supabase_config.dart';
 import '../../../core/database/app_database.dart';
+import '../../../core/database/data_change_bus.dart';
 import '../../../core/database/database_service.dart';
 import '../models/grammar_models.dart';
 
@@ -67,11 +68,18 @@ class GrammarRepository {
   final Set<String> _bookmarkedUnitIds = {};
   final StreamController<int> _changesController =
       StreamController<int>.broadcast();
+  StreamSubscription<DataScope>? _dataChangeSub;
   int _revision = 0;
   bool _isInitialized = false;
 
   GrammarRepository(this._db, {FlutterSecureStorage? storage})
-    : _storage = storage ?? const FlutterSecureStorage();
+    : _storage = storage ?? const FlutterSecureStorage() {
+    _dataChangeSub = DataChangeBus.instance.stream.listen((scope) {
+      if (scope == DataScope.all || scope == DataScope.grammar) {
+        unawaited(reloadFromDb());
+      }
+    });
+  }
 
   Stream<int> get changes => _changesController.stream;
 
@@ -81,7 +89,15 @@ class GrammarRepository {
     }
   }
 
+  void clearMemoryCache() {
+    _cache.clear();
+    _isInitialized = false;
+    _notifyChanged();
+    DatabaseService.instance.onMutationEnqueued?.call();
+  }
+
   void dispose() {
+    _dataChangeSub?.cancel();
     _changesController.close();
   }
 
@@ -109,14 +125,7 @@ class GrammarRepository {
   /// Preload all progress entries into memory cache
   Future<void> init() async {
     if (_isInitialized) return;
-    final entries = await (_db.select(
-      _db.grammarProgressEntries,
-    )..where((tbl) => tbl.isDeleted.equals(false))).get();
-    _cache.clear();
-    for (final entry in entries) {
-      final model = _toModel(entry);
-      _cache[_cacheKey(model.unitId, model.exerciseId)] = model;
-    }
+    await reloadFromDb();
     try {
       final rawBookmarks = await _storage.read(key: _kGrammarBookmarksKey);
       if (rawBookmarks != null && rawBookmarks.isNotEmpty) {
@@ -128,8 +137,24 @@ class GrammarRepository {
         }
       }
     } catch (_) {}
-    _isInitialized = true;
-    _notifyChanged();
+  }
+
+  /// Reloads all non-deleted grammar progress entries from SQLite into memory cache.
+  Future<void> reloadFromDb() async {
+    try {
+      final entries = await (_db.select(
+        _db.grammarProgressEntries,
+      )..where((tbl) => tbl.isDeleted.equals(false))).get();
+      _cache.clear();
+      for (final entry in entries) {
+        final model = _toModel(entry);
+        _cache[_cacheKey(model.unitId, model.exerciseId)] = model;
+      }
+      _isInitialized = true;
+      _notifyChanged();
+    } catch (_) {
+      // Ignore if database has been closed during test teardown.
+    }
   }
 
   /// Synchronous retrieval of a single exercise's progress
@@ -232,6 +257,7 @@ class GrammarRepository {
           );
     });
     _notifyChanged();
+    DatabaseService.instance.onMutationEnqueued?.call();
   }
 
   Iterable<GrammarProgressModel> _activeValues([Set<String>? validUnitIds]) {
@@ -273,20 +299,12 @@ class GrammarRepository {
   Future<void> resetUnit(String unitId) async {
     final toRemove = _cache.values.where((v) => v.unitId == unitId).toList();
     _cache.removeWhere((k, v) => v.unitId == unitId);
-    final hlcStr = DatabaseService.instance.advanceHlc().pack();
 
     await _db.transaction(() async {
-      await (_db.update(
-        _db.grammarProgressEntries,
-      )..where((tbl) => tbl.unitId.equals(unitId))).write(
-        GrammarProgressEntriesCompanion(
-          isDeleted: const Value(true),
-          updatedAtHlc: Value(hlcStr),
-        ),
-      );
-      await _enqueueDeletes(toRemove, hlcStr);
+      await _softDeleteAndEnqueue(toRemove);
     });
     _notifyChanged();
+    DatabaseService.instance.onMutationEnqueued?.call();
   }
 
   /// Soft-deletes orphan progress records whose [unitId] is no longer in [validUnitIds].
@@ -297,30 +315,31 @@ class GrammarRepository {
         .toList();
     if (stale.isEmpty) return 0;
 
-    final staleUnitIds = stale.map((e) => e.unitId).toSet().toList();
     _cache.removeWhere((_, v) => !validUnitIds.contains(v.unitId));
-    final hlcStr = DatabaseService.instance.advanceHlc().pack();
 
     await _db.transaction(() async {
-      await (_db.update(
-        _db.grammarProgressEntries,
-      )..where((tbl) => tbl.unitId.isIn(staleUnitIds))).write(
-        GrammarProgressEntriesCompanion(
-          isDeleted: const Value(true),
-          updatedAtHlc: Value(hlcStr),
-        ),
-      );
-      await _enqueueDeletes(stale, hlcStr);
+      await _softDeleteAndEnqueue(stale);
     });
     _notifyChanged();
+    DatabaseService.instance.onMutationEnqueued?.call();
     return stale.length;
   }
 
-  Future<void> _enqueueDeletes(
-    List<GrammarProgressModel> entries,
-    String hlcStr,
-  ) async {
+  Future<void> _softDeleteAndEnqueue(List<GrammarProgressModel> entries) async {
     for (final entry in entries) {
+      final entryHlc = DatabaseService.instance.advanceHlc().pack();
+      await (_db.update(_db.grammarProgressEntries)..where(
+            (tbl) =>
+                tbl.unitId.equals(entry.unitId) &
+                tbl.exerciseId.equals(entry.exerciseId),
+          ))
+          .write(
+            GrammarProgressEntriesCompanion(
+              isDeleted: const Value(true),
+              updatedAtHlc: Value(entryHlc),
+            ),
+          );
+
       await _db
           .into(_db.syncOutbox)
           .insertOnConflictUpdate(
@@ -328,7 +347,7 @@ class GrammarRepository {
               id: IdHelper.outboxId(
                 prefix: 'grammar_del',
                 entityId: '${entry.unitId}_${entry.exerciseId}',
-                hlc: hlcStr,
+                hlc: entryHlc,
               ),
               entityType: SupabaseConfig.entityGrammarProgress,
               entityId: '${entry.unitId}_${entry.exerciseId}',
@@ -339,7 +358,7 @@ class GrammarRepository {
                   exerciseId: entry.exerciseId,
                 ).toJson(),
               ),
-              hlc: hlcStr,
+              hlc: entryHlc,
             ),
           );
     }

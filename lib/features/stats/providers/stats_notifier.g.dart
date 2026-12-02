@@ -41,7 +41,7 @@ final class StatsNotifierProvider
   }
 }
 
-String _$statsNotifierHash() => r'4d4fc0fa5d5d27f0bf552907cae64616a0def2c6';
+String _$statsNotifierHash() => r'53eb70c51526da0b109d844cdce87a671d227cd8';
 
 abstract class _$StatsNotifier extends $Notifier<StatsData> {
   StatsData build();

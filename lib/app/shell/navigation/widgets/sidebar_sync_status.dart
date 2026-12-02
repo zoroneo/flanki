@@ -22,8 +22,7 @@ class SidebarSyncStatus extends ConsumerWidget {
 
     final isCloudAuthed = cloudAuth.isAuthenticated;
     final isAnkiAuthed = ankiAuth.isAuthenticated;
-    final isConnected =
-        (isCloudAuthed && !syncState.isOffline) || isAnkiAuthed;
+    final isConnected = (isCloudAuthed && !syncState.isOffline) || isAnkiAuthed;
 
     final String title;
     if (syncState.isSyncing) {

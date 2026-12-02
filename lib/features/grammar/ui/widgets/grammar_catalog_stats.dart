@@ -160,6 +160,33 @@ class GrammarCatalogStats extends StatelessWidget {
             ),
           ),
           if (canReview) ...[
+            if (!isCompact && totalGhosts > 0 && totalDues > 0) ...[
+              AppGaps.h8,
+              MouseRegion(
+                cursor: SystemMouseCursors.click,
+                child: GestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  onTap: () => context.push(
+                    AppRoutes.grammarPractice(
+                      GrammarConstants.globalReviewUnitId,
+                      mode: GrammarPracticeMode.due.value,
+                    ),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: AppSpacing.sm,
+                      vertical: AppSpacing.xs,
+                    ),
+                    child: Text(
+                      l10n.dueCards,
+                      style: context.textStyles.navBold.copyWith(
+                        color: theme.colorScheme.foreground,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ],
             AppGaps.h8,
             Row(
               mainAxisSize: MainAxisSize.min,

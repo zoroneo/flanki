@@ -241,5 +241,82 @@ void main() {
         }
       },
     );
+
+    test('uploadPendingMedia paginates across batches and skips missing files without looping', () async {
+      for (int i = 1; i <= 12; i++) {
+        final filename = 'paged_media_$i.png';
+        final data = Uint8List.fromList([i, i + 2]);
+        if (i != 3) {
+          // Skip writing file #3 to disk to verify missing-file guard
+          await MediaStorageService.instance.saveMediaFile(filename, data);
+        }
+        await DatabaseService.instance.registerLocalMedia(
+          filename: filename,
+          bytes: data,
+          mimeType: 'image/png',
+        );
+      }
+
+      final uploaded = await mediaSyncService.uploadPendingMedia(batchSize: 5);
+
+      expect(uploaded, equals(11));
+      expect(fakeStorage.uploadCalls.length, equals(11));
+    });
+
+    test('downloadMissingMedia re-downloads file when local SHA-256 differs from manifest', () async {
+      final expectedBytes = Uint8List.fromList([10, 20, 30, 40]);
+      final corruptedBytes = Uint8List.fromList([99, 99, 99]);
+
+      // Register manifest with expectedBytes SHA-256, then overwrite disk with corruptedBytes
+      await DatabaseService.instance.registerLocalMedia(
+        filename: 'verify_hash.png',
+        bytes: expectedBytes,
+        mimeType: 'image/png',
+      );
+      await MediaStorageService.instance.saveMediaFile(
+        'verify_hash.png',
+        corruptedBytes,
+      );
+      fakeStorage.storage['test_user_456/verify_hash.png'] = expectedBytes;
+
+      final downloaded = await mediaSyncService.downloadMissingMedia();
+      expect(downloaded, equals(1));
+
+      final onDisk = await MediaStorageService.instance
+          .resolveMediaFile('verify_hash.png')!
+          .readAsBytes();
+      expect(onDisk, equals(expectedBytes));
+    });
+
+    test(
+      'cleanupDeletedMedia removes local file and deletes from remote storage',
+      () async {
+        final data = Uint8List.fromList([7, 8, 9]);
+        await MediaStorageService.instance.saveMediaFile('del_me.png', data);
+        await DatabaseService.instance.registerLocalMedia(
+          filename: 'del_me.png',
+          bytes: data,
+          mimeType: 'image/png',
+        );
+        await mediaSyncService.uploadPendingMedia();
+        expect(
+          fakeStorage.storage.containsKey('test_user_456/del_me.png'),
+          isTrue,
+        );
+
+        await DatabaseService.instance.deleteMediaLocal('del_me.png');
+        final cleaned = await mediaSyncService.cleanupDeletedMedia();
+
+        expect(cleaned, equals(1));
+        expect(
+          MediaStorageService.instance.mediaFileExists('del_me.png'),
+          isFalse,
+        );
+        expect(
+          fakeStorage.storage.containsKey('test_user_456/del_me.png'),
+          isFalse,
+        );
+      },
+    );
   });
 }

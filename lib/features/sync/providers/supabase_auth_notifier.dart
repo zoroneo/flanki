@@ -4,10 +4,13 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../../core/config/supabase_config.dart';
+import '../../../core/database/database_service.dart';
 import '../../../core/logging/breadcrumb_tracker.dart';
 import '../../../core/logging/error_logger.dart';
 import '../../../core/logging/error_severity.dart';
+import '../../grammar/data/grammar_repository.dart';
 import '../data/supabase_auth_service.dart';
+import 'sync_state_notifier.dart' show syncReplicatorProvider;
 
 import '../models/supabase_auth_state.dart';
 
@@ -240,6 +243,24 @@ class SupabaseAuthNotifier extends Notifier<SupabaseAuthState> {
           message: 'Signing out user: ${state.user?.id}',
         ),
       );
+      final replicator = ref.read(syncReplicatorProvider);
+      replicator.stopRealtime();
+
+      try {
+        final pending = await DatabaseService.instance.getPendingOutboxCount();
+        if (pending > 0 && SupabaseConfig.isConfigured) {
+          await replicator.syncNow().timeout(const Duration(seconds: 5));
+        }
+      } catch (_) {}
+
+      try {
+        await DatabaseService.instance.clearUserDataForSignOut();
+      } catch (_) {}
+
+      try {
+        ref.read(grammarRepositoryProvider).clearMemoryCache();
+      } catch (_) {}
+
       await _authService.signOut();
       state = const SupabaseAuthState(
         status: SupabaseAuthStatus.unauthenticated,

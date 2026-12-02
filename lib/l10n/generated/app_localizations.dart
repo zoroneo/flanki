@@ -677,7 +677,7 @@ abstract class AppLocalizations {
   /// No description provided for @flagSelector.
   ///
   /// In en, this message translates to:
-  /// **'MARK WITH FLAG'**
+  /// **'Flag card'**
   String get flagSelector;
 
   /// No description provided for @buryCard.
@@ -713,13 +713,13 @@ abstract class AppLocalizations {
   /// No description provided for @frontSide.
   ///
   /// In en, this message translates to:
-  /// **'FRONT'**
+  /// **'Front'**
   String get frontSide;
 
   /// No description provided for @backSide.
   ///
   /// In en, this message translates to:
-  /// **'BACK'**
+  /// **'Back'**
   String get backSide;
 
   /// No description provided for @addCardTitle.
@@ -779,7 +779,7 @@ abstract class AppLocalizations {
   /// No description provided for @filterMode.
   ///
   /// In en, this message translates to:
-  /// **'CARD FILTER'**
+  /// **'Card filter'**
   String get filterMode;
 
   /// No description provided for @byTag.
@@ -803,7 +803,7 @@ abstract class AppLocalizations {
   /// No description provided for @cardLimit.
   ///
   /// In en, this message translates to:
-  /// **'CARD LIMIT'**
+  /// **'Card limit'**
   String get cardLimit;
 
   /// No description provided for @startCram.
@@ -839,7 +839,7 @@ abstract class AppLocalizations {
   /// No description provided for @cramTagInputLabel.
   ///
   /// In en, this message translates to:
-  /// **'TAG NAME TO STUDY'**
+  /// **'Tag to study'**
   String get cramTagInputLabel;
 
   /// No description provided for @cardsCountUnit.
@@ -1133,7 +1133,7 @@ abstract class AppLocalizations {
   /// No description provided for @deckNameLabel.
   ///
   /// In en, this message translates to:
-  /// **'DECK NAME'**
+  /// **'Deck name'**
   String get deckNameLabel;
 
   /// No description provided for @deckNamePlaceholder.
@@ -1145,7 +1145,7 @@ abstract class AppLocalizations {
   /// No description provided for @deckDescLabel.
   ///
   /// In en, this message translates to:
-  /// **'DESCRIPTION (OPTIONAL)'**
+  /// **'Description (optional)'**
   String get deckDescLabel;
 
   /// No description provided for @deckDescPlaceholder.
@@ -4645,6 +4645,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Last: {score}/{total}'**
   String examLatestScoreLabel(int score, int total);
+
+  /// No description provided for @vocabLibrary.
+  ///
+  /// In en, this message translates to:
+  /// **'Vocab Library'**
+  String get vocabLibrary;
+
+  /// No description provided for @vocabLibrarySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'ETS TOEIC 2023–2025 vocabulary by score band'**
+  String get vocabLibrarySubtitle;
+
+  /// No description provided for @vocabBandAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get vocabBandAll;
+
+  /// No description provided for @vocabBand500.
+  ///
+  /// In en, this message translates to:
+  /// **'Core 500+'**
+  String get vocabBand500;
+
+  /// No description provided for @vocabBand650.
+  ///
+  /// In en, this message translates to:
+  /// **'Intermediate 650+'**
+  String get vocabBand650;
+
+  /// No description provided for @vocabBand800.
+  ///
+  /// In en, this message translates to:
+  /// **'Advanced 800+'**
+  String get vocabBand800;
+
+  /// No description provided for @vocabAddDeck.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get vocabAddDeck;
+
+  /// No description provided for @vocabDeckAdded.
+  ///
+  /// In en, this message translates to:
+  /// **'Added'**
+  String get vocabDeckAdded;
+
+  /// No description provided for @vocabImportSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Added {added} cards to {title}'**
+  String vocabImportSuccess(int added, String title);
+
+  /// No description provided for @vocabImportAlreadyUpToDate.
+  ///
+  /// In en, this message translates to:
+  /// **'{title} is already up to date'**
+  String vocabImportAlreadyUpToDate(String title);
+
+  /// No description provided for @vocabImportError.
+  ///
+  /// In en, this message translates to:
+  /// **'Failed to import deck: {error}'**
+  String vocabImportError(String error);
+
+  /// No description provided for @vocabCardCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} cards'**
+  String vocabCardCount(int count);
+
+  /// No description provided for @vocabLibraryEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No vocabulary decks available in this band.'**
+  String get vocabLibraryEmpty;
+
+  /// No description provided for @vocabLibraryLoadError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load vocabulary library.'**
+  String get vocabLibraryLoadError;
+
+  /// No description provided for @vocabLibraryRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry'**
+  String get vocabLibraryRetry;
+
+  /// No description provided for @statsForecastTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'7-Day Forecast'**
+  String get statsForecastTitle;
+
+  /// No description provided for @statsForecastToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get statsForecastToday;
 }
 
 class _AppLocalizationsDelegate

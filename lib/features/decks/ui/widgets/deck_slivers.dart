@@ -65,13 +65,12 @@ class DeckSlivers extends StatelessWidget {
           sliver: isDesktop
               ? SliverGrid.builder(
                   itemCount: standaloneDecks.length,
-                  gridDelegate:
-                      const SliverGridDelegateWithFixedCrossAxisCount(
-                        crossAxisCount: 2,
-                        mainAxisSpacing: AppSpacing.md,
-                        crossAxisSpacing: AppSpacing.md,
-                        mainAxisExtent: 158,
-                      ),
+                  gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+                    crossAxisCount: 2,
+                    mainAxisSpacing: AppSpacing.md,
+                    crossAxisSpacing: AppSpacing.md,
+                    mainAxisExtent: 158,
+                  ),
                   itemBuilder: (context, index) {
                     final deck = standaloneDecks[index];
                     return DeckCard(

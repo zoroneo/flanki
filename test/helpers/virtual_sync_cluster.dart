@@ -18,6 +18,7 @@ class MockSupabaseCloudHub implements SupabaseRpcClient {
   final Map<String, Map<String, dynamic>> grammarProgress = {};
   final Map<String, Map<String, dynamic>> examSubmissions = {};
   final Map<String, Map<String, dynamic>> wrongQuestions = {};
+  final Map<String, Map<String, dynamic>> userSettings = {};
   final List<Map<String, dynamic>> mockPapers = [];
   final Map<String, List<Map<String, dynamic>>> mockSections = {};
   final Map<String, List<Map<String, dynamic>>> mockQuestions = {};
@@ -28,6 +29,7 @@ class MockSupabaseCloudHub implements SupabaseRpcClient {
   bool failPushAfterCommit = false;
   int pushCount = 0;
   int pullCount = 0;
+  int _nextRevlogId = 1;
 
   MockSupabaseCloudHub({User? initialUser})
     : user =
@@ -73,32 +75,130 @@ class MockSupabaseCloudHub implements SupabaseRpcClient {
         if (entityType == 'deck') {
           final existing = decks[entityId];
           final existingHlc = existing?['updated_at_hlc'] as String? ?? '';
-          if (existing == null || hlc.compareTo(existingHlc) >= 0) {
+          if (isDeleted) {
+            if (existing != null && hlc.compareTo(existingHlc) > 0) {
+              decks[entityId] = {
+                ...existing,
+                'updated_at_hlc': hlc,
+                'is_deleted': true,
+              };
+            }
+            for (final entry in cards.entries.toList()) {
+              if (entry.value['deck_id'] == entityId) {
+                final cHlc = entry.value['updated_at_hlc'] as String? ?? '';
+                if (hlc.compareTo(cHlc) > 0) {
+                  cards[entry.key] = {
+                    ...entry.value,
+                    'updated_at_hlc': hlc,
+                    'is_deleted': true,
+                  };
+                }
+              }
+            }
+          } else if (existing == null || hlc.compareTo(existingHlc) > 0) {
             decks[entityId] = {
               ...?existing,
               ...payload,
               'id': entityId,
               'updated_at_hlc': hlc,
-              'is_deleted': isDeleted,
+              'is_deleted': false,
             };
           }
         } else if (entityType == 'card') {
           final existing = cards[entityId];
           final existingHlc = existing?['updated_at_hlc'] as String? ?? '';
-          if (existing == null || hlc.compareTo(existingHlc) >= 0) {
-            cards[entityId] = {
-              ...?existing,
-              ...payload,
-              'id': entityId,
-              'updated_at_hlc': hlc,
-              'is_deleted': isDeleted,
-            };
+          if (isDeleted) {
+            if (existing != null && hlc.compareTo(existingHlc) > 0) {
+              cards[entityId] = {
+                ...existing,
+                'updated_at_hlc': hlc,
+                'is_deleted': true,
+              };
+            }
+          } else {
+            if (payload['deck_id'] == null) {
+              throw const PostgrestException(
+                message: 'null value in column "deck_id" violates not-null constraint',
+                code: '23502',
+              );
+            }
+            final rawContentHlc = payload['content_updated_at_hlc'] as String?;
+            final rawSchedHlc = payload['scheduling_updated_at_hlc'] as String?;
+            final inContentHlc =
+                (rawContentHlc != null && rawContentHlc.isNotEmpty)
+                ? rawContentHlc
+                : hlc;
+            final inSchedHlc = (rawSchedHlc != null && rawSchedHlc.isNotEmpty)
+                ? rawSchedHlc
+                : hlc;
+
+            if (existing == null) {
+              cards[entityId] = {
+                ...payload,
+                'id': entityId,
+                'updated_at_hlc': hlc,
+                'content_updated_at_hlc': inContentHlc,
+                'scheduling_updated_at_hlc': inSchedHlc,
+                'is_deleted': false,
+              };
+            } else {
+              final curContentHlc =
+                  (existing['content_updated_at_hlc'] as String? ?? '')
+                      .isNotEmpty
+                  ? existing['content_updated_at_hlc'] as String
+                  : existingHlc;
+              final curSchedHlc =
+                  (existing['scheduling_updated_at_hlc'] as String? ?? '')
+                      .isNotEmpty
+                  ? existing['scheduling_updated_at_hlc'] as String
+                  : existingHlc;
+
+              final useContent = inContentHlc.compareTo(curContentHlc) > 0;
+              final useSched = inSchedHlc.compareTo(curSchedHlc) > 0;
+
+              if (useContent || useSched || hlc.compareTo(existingHlc) > 0) {
+                cards[entityId] = {
+                  ...existing,
+                  if (useContent) ...{
+                    'deck_id': payload['deck_id'],
+                    'front': payload['front'],
+                    'back': payload['back'],
+                    'hint': payload['hint'],
+                    'note_type': payload['note_type'],
+                    'flag': payload['flag'],
+                    'tags': payload['tags'],
+                    'content_updated_at_hlc': inContentHlc,
+                  },
+                  if (useSched) ...{
+                    'is_suspended': payload['is_suspended'],
+                    'is_buried': payload['is_buried'],
+                    'interval_days': payload['interval_days'],
+                    'stability': payload['stability'],
+                    'difficulty': payload['difficulty'],
+                    'reps': payload['reps'],
+                    'lapses': payload['lapses'],
+                    'due': payload['due'],
+                    'last_studied': payload['last_studied'],
+                    'scheduling_updated_at_hlc': inSchedHlc,
+                  },
+                  'id': entityId,
+                  'updated_at_hlc': hlc.compareTo(existingHlc) > 0
+                      ? hlc
+                      : existingHlc,
+                  'is_deleted': false,
+                };
+              }
+            }
           }
         } else if (entityType == 'review_log') {
-          final clientLogId = payload['client_log_id'] as String? ?? entityId;
+          final rawClientId = payload['client_log_id'] as String?;
+          final clientLogId = (rawClientId != null && rawClientId.isNotEmpty)
+              ? rawClientId
+              : id;
           if (!reviewLogs.containsKey(clientLogId)) {
             reviewLogs[clientLogId] = {
               ...payload,
+              'id': _nextRevlogId++,
               'client_log_id': clientLogId,
               'created_at':
                   payload['review_time'] ??
@@ -132,13 +232,24 @@ class MockSupabaseCloudHub implements SupabaseRpcClient {
         } else if (entityType == 'wrong_question') {
           final existing = wrongQuestions[entityId];
           final existingHlc = existing?['updated_at_hlc'] as String? ?? '';
-          if (existing == null || hlc.compareTo(existingHlc) >= 0) {
+          if (existing == null || hlc.compareTo(existingHlc) > 0) {
             wrongQuestions[entityId] = {
               ...?existing,
               ...payload,
               'id': entityId,
               'updated_at_hlc': hlc,
               'is_deleted': isDeleted,
+            };
+          }
+        } else if (entityType == 'user_settings') {
+          final uid = user!.id;
+          final existing = userSettings[uid];
+          final existingHlc = existing?['updated_at_hlc'] as String? ?? '';
+          if (existing == null || hlc.compareTo(existingHlc) > 0) {
+            userSettings[uid] = {
+              'user_id': uid,
+              'settings_json': payload['settings_json'] ?? payload,
+              'updated_at_hlc': hlc,
             };
           }
         }
@@ -170,64 +281,60 @@ class MockSupabaseCloudHub implements SupabaseRpcClient {
       }
 
       final cursors = (params?['cursors'] as Map<String, dynamic>?) ?? {};
+      final batchLimit = (params?['batch_limit'] as int?) ?? 500;
       final deckCursor = cursors['deck'] as String? ?? '';
       final cardCursor = cursors['card'] as String? ?? '';
-      final revlogCursor =
-          cursors['review_log'] as String? ?? '1970-01-01T00:00:00.000Z';
+      final revlogIdCursor =
+          int.tryParse(cursors['review_log'] as String? ?? '') ?? 0;
       final grammarCursor = cursors['grammar_progress'] as String? ?? '';
       final examCursor = cursors['exam_submission'] as String? ?? '';
       final wrongQuestionCursor = cursors['wrong_question'] as String? ?? '';
+      final settingsCursor = cursors['user_settings'] as String? ?? '';
 
-      final matchedDecks = decks.values
-          .where(
-            (d) =>
-                (d['updated_at_hlc'] as String? ?? '').compareTo(deckCursor) >
-                0,
-          )
-          .toList();
+      List<Map<String, dynamic>> takeByHlc(
+        Iterable<Map<String, dynamic>> values,
+        String cursor,
+      ) {
+        final list =
+            values
+                .where(
+                  (item) =>
+                      (item['updated_at_hlc'] as String? ?? '').compareTo(
+                        cursor,
+                      ) >
+                      0,
+                )
+                .toList()
+              ..sort(
+                (a, b) => (a['updated_at_hlc'] as String? ?? '').compareTo(
+                  b['updated_at_hlc'] as String? ?? '',
+                ),
+              );
+        return list.take(batchLimit).toList();
+      }
 
-      final matchedCards = cards.values
-          .where(
-            (c) =>
-                (c['updated_at_hlc'] as String? ?? '').compareTo(cardCursor) >
-                0,
-          )
-          .toList();
+      final matchedDecks = takeByHlc(decks.values, deckCursor);
+      final matchedCards = takeByHlc(cards.values, cardCursor);
 
-      final matchedLogs = reviewLogs.values
-          .where(
-            (l) =>
-                (l['created_at'] as String? ?? '').compareTo(revlogCursor) > 0,
-          )
-          .toList();
+      final matchedLogs =
+          (reviewLogs.values
+                  .where((l) => ((l['id'] as int?) ?? 0) > revlogIdCursor)
+                  .toList()
+                ..sort(
+                  (a, b) => ((a['id'] as int?) ?? 0).compareTo(
+                    (b['id'] as int?) ?? 0,
+                  ),
+                ))
+              .take(batchLimit)
+              .toList();
 
-      final matchedGrammar = grammarProgress.values
-          .where(
-            (g) =>
-                (g['updated_at_hlc'] as String? ?? '').compareTo(
-                  grammarCursor,
-                ) >
-                0,
-          )
-          .toList();
-
-      final matchedExams = examSubmissions.values
-          .where(
-            (e) =>
-                (e['updated_at_hlc'] as String? ?? '').compareTo(examCursor) >
-                0,
-          )
-          .toList();
-
-      final matchedWrongs = wrongQuestions.values
-          .where(
-            (w) =>
-                (w['updated_at_hlc'] as String? ?? '').compareTo(
-                  wrongQuestionCursor,
-                ) >
-                0,
-          )
-          .toList();
+      final matchedGrammar = takeByHlc(grammarProgress.values, grammarCursor);
+      final matchedExams = takeByHlc(examSubmissions.values, examCursor);
+      final matchedWrongs = takeByHlc(
+        wrongQuestions.values,
+        wrongQuestionCursor,
+      );
+      final matchedSettings = takeByHlc(userSettings.values, settingsCursor);
 
       return {
         'decks': matchedDecks,
@@ -236,6 +343,7 @@ class MockSupabaseCloudHub implements SupabaseRpcClient {
         'grammar_progress': matchedGrammar,
         'exam_submissions': matchedExams,
         'wrong_questions': matchedWrongs,
+        'user_settings': matchedSettings,
       };
     }
 

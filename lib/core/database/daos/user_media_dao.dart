@@ -138,4 +138,18 @@ class UserMediaDao {
       hlc: hlc,
     );
   }
+
+  /// Returns all soft-deleted media records awaiting local/remote file cleanup.
+  Future<List<UserMediaData>> getDeletedUserMedia() async {
+    return (_db.select(
+      _db.userMedia,
+    )..where((tbl) => tbl.isDeleted.equals(true))).get();
+  }
+
+  /// Marks a soft-deleted media record as removed from remote storage.
+  Future<void> markMediaRemoteRemoved(String filename) async {
+    await (_db.update(_db.userMedia)
+          ..where((tbl) => tbl.filename.equals(filename)))
+        .write(const UserMediaCompanion(isUploaded: Value(false)));
+  }
 }

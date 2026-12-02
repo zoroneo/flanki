@@ -8,8 +8,13 @@ import '../../models/stats_state.dart';
 /// hairline-divided Mature / Learning / New counts.
 class StatsMaturityCard extends StatelessWidget {
   final StatsData stats;
+  final bool isDesktop;
 
-  const StatsMaturityCard({super.key, required this.stats});
+  const StatsMaturityCard({
+    super.key,
+    required this.stats,
+    this.isDesktop = false,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -35,7 +40,7 @@ class StatsMaturityCard extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           Padding(
-            padding: AppEdgeInsets.all16,
+            padding: isDesktop ? AppEdgeInsets.all20 : AppEdgeInsets.all16,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisSize: MainAxisSize.min,
@@ -98,6 +103,7 @@ class StatsMaturityCard extends StatelessWidget {
             label: l10n.statsMatureDetailLabel,
             count: stats.matureCardsCount,
             total: total,
+            isDesktop: isDesktop,
           ),
           hairline,
           _MaturityRow(
@@ -105,6 +111,7 @@ class StatsMaturityCard extends StatelessWidget {
             label: l10n.cardStateLearning,
             count: stats.learningCardsCount,
             total: total,
+            isDesktop: isDesktop,
           ),
           hairline,
           _MaturityRow(
@@ -112,6 +119,7 @@ class StatsMaturityCard extends StatelessWidget {
             label: l10n.statsNewCardsLabel,
             count: stats.newCardsCount,
             total: total,
+            isDesktop: isDesktop,
           ),
         ],
       ),
@@ -124,12 +132,14 @@ class _MaturityRow extends StatelessWidget {
   final String label;
   final int count;
   final int total;
+  final bool isDesktop;
 
   const _MaturityRow({
     required this.dotColor,
     required this.label,
     required this.count,
     required this.total,
+    this.isDesktop = false,
   });
 
   @override
@@ -138,7 +148,12 @@ class _MaturityRow extends StatelessWidget {
     final percent = total == 0 ? 0 : (count * 100 / total).round();
 
     return Padding(
-      padding: AppEdgeInsets.h16v12,
+      padding: isDesktop
+          ? const EdgeInsets.symmetric(
+              horizontal: AppSpacing.lg,
+              vertical: AppSpacing.smPlus,
+            )
+          : AppEdgeInsets.h16v12,
       child: Row(
         children: [
           Container(

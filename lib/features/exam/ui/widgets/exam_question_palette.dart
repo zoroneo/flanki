@@ -3,6 +3,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
 import '../../providers/exam_session_notifier.dart';
 
 /// Scrollable, section-grouped question palette for jumping across up to 200+
@@ -22,6 +23,7 @@ class ExamQuestionPalette extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
     final groups = _buildSectionGroups();
 
@@ -39,12 +41,12 @@ class ExamQuestionPalette extends StatelessWidget {
               theme: theme,
             ),
             _LegendDot(
-              color: AppColors.success,
+              color: colors.brandSoft,
               label: l10n.examPaletteLegendAnswered,
               theme: theme,
             ),
             _LegendDot(
-              color: AppColors.warning,
+              color: colors.ratingHardSoft,
               label: l10n.examPaletteLegendFlagged,
               theme: theme,
             ),
@@ -172,8 +174,8 @@ class ExamDesktopPaletteSidebar extends ConsumerWidget {
     final l10n = context.l10n;
     final state = ref.watch(examSessionProvider);
 
-    return Card(
-      padding: const EdgeInsets.all(AppSpacing.md),
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.all20,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -273,17 +275,18 @@ class _PaletteCell extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Color bg = theme.colorScheme.muted;
-    Color fg = theme.colorScheme.foreground;
+    final colors = context.colors;
+    Color bg = colors.surfaceSubtle;
+    Color fg = theme.colorScheme.mutedForeground;
     if (isCurrent) {
       bg = theme.colorScheme.primary;
       fg = theme.colorScheme.primaryForeground;
     } else if (isFlagged) {
-      bg = AppColors.warning;
-      fg = theme.colorScheme.primaryForeground;
+      bg = colors.ratingHardSoft;
+      fg = colors.ratingHardInk;
     } else if (isAnswered) {
-      bg = AppColors.success;
-      fg = theme.colorScheme.primaryForeground;
+      bg = colors.brandSoft;
+      fg = theme.colorScheme.foreground;
     }
 
     return m.Material(

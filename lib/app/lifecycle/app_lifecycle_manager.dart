@@ -10,6 +10,7 @@ import 'package:flanki/features/settings/providers/settings_notifier.dart';
 import 'package:flanki/features/settings/providers/update_notifier.dart';
 import 'package:flanki/features/settings/ui/widgets/update_dialog.dart';
 import 'package:flanki/features/stats/providers/stats_notifier.dart';
+import 'package:flanki/features/sync/providers/sync_state_notifier.dart';
 import 'package:flanki/core/config/app_config.dart';
 import 'package:flanki/core/localization/locale_notifier.dart';
 import 'package:flanki/core/services/desktop_window_service.dart';
@@ -66,6 +67,7 @@ class _AppLifecycleManagerState extends ConsumerState<AppLifecycleManager>
     UpdateDialog.onDialogDismissed = _onUpdateDialogDismissed;
     WidgetsBinding.instance.addObserver(this);
     WidgetsBinding.instance.addPostFrameCallback((_) async {
+      ref.read(syncStateNotifierProvider);
       UpdatePoller.start(ref);
       if (AppConfig.isFlutterTest) {
         await NotificationService.instance.requestPermissions();

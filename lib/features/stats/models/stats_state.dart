@@ -29,6 +29,7 @@ abstract class StatsData with _$StatsData {
     @Default(0) int matureCardsCount,
     @Default(0) int learningCardsCount,
     @Default(0) int newCardsCount,
+    @Default([]) List<int> forecastNext7Days,
   }) = _StatsData;
 
   int get totalTrackedCards =>

@@ -24,7 +24,6 @@ class DeckFooterActions extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final colors = context.colors;
     final l10n = context.l10n;
 
     return Row(
@@ -58,51 +57,31 @@ class DeckFooterActions extends StatelessWidget {
           ),
         ),
         AppGaps.h8,
-        if (isPrimaryCta)
-          PrimaryButton(
-            alignment: Alignment.center,
-            onPressed: onStudy,
-            size: ButtonSize.small,
-            leading: const Icon(LucideIcons.play, size: AppIconSize.sm),
-            child: Text(l10n.studyNow, maxLines: 1, softWrap: false),
-          )
-        else
-          GestureDetector(
-            behavior: HitTestBehavior.opaque,
-            onTap: onStudy,
-            child: MouseRegion(
-              cursor: SystemMouseCursors.click,
-              child: Container(
-                constraints: const BoxConstraints(
-                  minHeight: AppDimensions.buttonHeightStandard,
+        ConstrainedBox(
+          constraints: const BoxConstraints(minWidth: 108),
+          child: isPrimaryCta
+              ? PrimaryButton(
+                  alignment: Alignment.center,
+                  onPressed: onStudy,
+                  size: ButtonSize.small,
+                  leading: const Icon(LucideIcons.play, size: AppIconSize.sm),
+                  child: Text(l10n.studyNow, maxLines: 1, softWrap: false),
+                )
+              : SecondaryButton(
+                  alignment: Alignment.center,
+                  onPressed: onStudy,
+                  size: ButtonSize.small,
+                  trailing: const Icon(
+                    LucideIcons.chevronRight,
+                    size: AppIconSize.sm,
+                  ),
+                  child: Text(
+                    l10n.reviewDeckAction,
+                    maxLines: 1,
+                    softWrap: false,
+                  ),
                 ),
-                padding: AppEdgeInsets.h12v8,
-                decoration: BoxDecoration(
-                  color: colors.surfaceSubtle,
-                  borderRadius: AppRadius.borderMd,
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(
-                      l10n.reviewDeckAction,
-                      maxLines: 1,
-                      softWrap: false,
-                      style: context.textStyles.nav.copyWith(
-                        color: theme.colorScheme.foreground,
-                      ),
-                    ),
-                    AppGaps.h4,
-                    Icon(
-                      LucideIcons.chevronRight,
-                      size: AppIconSize.sm,
-                      color: theme.colorScheme.foreground,
-                    ),
-                  ],
-                ),
-              ),
-            ),
-          ),
+        ),
       ],
     );
   }

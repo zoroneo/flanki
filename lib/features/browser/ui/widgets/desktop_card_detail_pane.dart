@@ -255,10 +255,7 @@ class DesktopCardDetailPane extends HookWidget {
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text(
-                  l10n.fsrsScheduleTitle,
-                  style: context.textStyles.navBold,
-                ),
+                Text(l10n.fsrsScheduleTitle, style: context.textStyles.navBold),
                 Text(
                   nextReviewLabel,
                   style: context.textStyles.xSmallMedium.copyWith(

@@ -1,13 +1,14 @@
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
-import '../../../../core/config/app_config.dart';
-import '../../../../core/models/custom_study_mode.dart';
-
-import 'package:flanki/core/widgets/adaptive_modal.dart';
-import 'package:flanki/core/widgets/form_focus_helper.dart';
+import 'package:flanki/core/config/app_config.dart';
+import 'package:flanki/core/models/custom_study_mode.dart';
 import 'package:flanki/core/theme/app_tokens.dart';
+import 'package:flanki/core/widgets/adaptive_modal.dart';
+import 'package:flanki/core/widgets/flanki_segmented_control.dart';
+import 'package:flanki/core/widgets/form_focus_helper.dart';
 
+/// Adaptive modal for configuring an ad-hoc custom study (cram) session.
 class CustomStudyModal extends HookWidget {
   final void Function(String name, String tag, int limit, CustomStudyMode mode)
   onStartCram;
@@ -19,7 +20,6 @@ class CustomStudyModal extends HookWidget {
     this.isDesktop = false,
   });
 
-  /// Shows the custom study modal adaptively (bottom sheet on mobile, dialog on desktop).
   static Future<void> show(
     BuildContext context, {
     required void Function(
@@ -32,7 +32,7 @@ class CustomStudyModal extends HookWidget {
   }) {
     return showAdaptiveModal(
       context: context,
-      useRootNavigator: false,
+      useRootNavigator: true,
       desktopMaxWidth: 500,
       builder: (ctx, isDesktop) =>
           CustomStudyModal(onStartCram: onStartCram, isDesktop: isDesktop),
@@ -41,12 +41,12 @@ class CustomStudyModal extends HookWidget {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
     final mode = useState<CustomStudyMode>(CustomStudyMode.byTag);
     final tagController = useTextEditingController();
     final limit = useState<int>(20);
-    final isDesktopMode = isDesktop;
+    final hPad = isDesktop ? AppSpacing.lg : AppSpacing.md;
 
     void handleStartCram() {
       final tagName = switch (mode.value) {
@@ -66,232 +66,115 @@ class CustomStudyModal extends HookWidget {
     final cramFocusNodes = useTabFocusChain(1, onSubmit: handleStartCram);
     final tagFocusNode = cramFocusNodes[0];
 
-    return Container(
-      padding: AppEdgeInsets.all24,
-      decoration: BoxDecoration(
-        color: theme.colorScheme.background,
-        borderRadius: isDesktopMode
-            ? AppRadius.borderXl
-            : const BorderRadius.vertical(top: Radius.circular(AppSpacing.lg)),
-        border: isDesktopMode
-            ? Border.all(
-                color: context.colors.borderHairline,
-                width: AppDimensions.hairline,
-              )
-            : Border(
-                top: BorderSide(
-                  color: context.colors.borderHairline,
-                  width: AppDimensions.hairline,
-                ),
-              ),
-      ),
-      child: SafeArea(
-        top: false,
-        bottom: !isDesktopMode,
-        child: SingleChildScrollView(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              if (!isDesktopMode) ...[
-                Center(
-                  child: Container(
-                    width: AppDimensions.modalGrabHandleWidth,
-                    height: AppDimensions.modalGrabHandleHeight,
-                    decoration: BoxDecoration(
-                      color: theme.colorScheme.mutedForeground.withValues(
-                        alpha: 0.3,
+    return AdaptiveModalFrame(
+      isDesktop: isDesktop,
+      padding: isDesktop ? AppEdgeInsets.all20 : AppEdgeInsets.all16,
+      header: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Padding(
+            padding: EdgeInsets.fromLTRB(
+              hPad,
+              isDesktop ? AppSpacing.md : AppSpacing.xs,
+              AppSpacing.sm,
+              AppSpacing.smPlus,
+            ),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        l10n.cramModeTitle,
+                        style: context.textStyles.largeBold,
                       ),
-                      borderRadius: AppRadius.borderXs,
-                    ),
+                      AppGaps.v2,
+                      Text(
+                        l10n.cramModeDesc,
+                        style: context.textStyles.xSmallMuted,
+                      ),
+                    ],
                   ),
                 ),
-                AppGaps.v16,
+                AppGaps.h8,
+                ConstrainedBox(
+                  constraints: const BoxConstraints(
+                    minWidth: AppDimensions.touchTargetMin,
+                    minHeight: AppDimensions.touchTargetMin,
+                  ),
+                  child: IconButton.ghost(
+                    icon: const Icon(LucideIcons.x, size: AppIconSize.sm),
+                    onPressed: () => Navigator.of(context).pop(),
+                  ),
+                ),
               ],
-              Row(
-                children: [
-                  Icon(
-                    LucideIcons.zap,
-                    color: context.colors.cramAmber,
-                    size: AppIconSize.lg,
-                  ),
-                  AppGaps.h8,
-                  Expanded(
-                    child: Text(l10n.cramModeTitle, style: theme.typography.h4),
-                  ),
-                  if (isDesktopMode)
-                    IconButton.ghost(
-                      icon: const Icon(LucideIcons.x, size: AppIconSize.md),
-                      onPressed: () => Navigator.of(context).pop(),
-                    ),
-                ],
-              ),
-              AppGaps.v6,
-              Text(
-                l10n.cramModeDesc,
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                ),
-              ),
-              AppGaps.v20,
-
-              // Mode selector
-              Text(
-                l10n.filterMode,
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                ),
-              ),
-              AppGaps.v8,
-              Row(
-                children: [
-                  Expanded(
-                    child: _ModeButton(
-                      label: l10n.byTag,
-                      isSelected: mode.value == CustomStudyMode.byTag,
-                      onTap: () => mode.value = CustomStudyMode.byTag,
-                    ),
-                  ),
-                  AppGaps.h8,
-                  Expanded(
-                    child: _ModeButton(
-                      label: l10n.flaggedCards,
-                      isSelected: mode.value == CustomStudyMode.flagged,
-                      onTap: () => mode.value = CustomStudyMode.flagged,
-                    ),
-                  ),
-                  AppGaps.h8,
-                  Expanded(
-                    child: _ModeButton(
-                      label: l10n.reviewAhead,
-                      isSelected: mode.value == CustomStudyMode.reviewAhead,
-                      onTap: () => mode.value = CustomStudyMode.reviewAhead,
-                    ),
-                  ),
-                ],
-              ),
-              AppGaps.v16,
-
-              if (mode.value == CustomStudyMode.byTag) ...[
-                Text(
-                  l10n.cramTagInputLabel,
-                  style: theme.typography.xSmall.copyWith(
-                    color: theme.colorScheme.mutedForeground,
-                  ),
-                ),
-                AppGaps.v6,
-                TextField(
-                  controller: tagController,
-                  focusNode: tagFocusNode,
-                  padding: AppEdgeInsets.h12v8,
-                  placeholder: Text(l10n.addTagPlaceholder),
-                  onSubmitted: (_) => handleStartCram(),
-                ),
-                AppGaps.v16,
-              ],
-
-              // Card limit
-              Text(
-                l10n.cardLimit,
-                style: theme.typography.xSmall.copyWith(
-                  color: theme.colorScheme.mutedForeground,
-                ),
-              ),
-              AppGaps.v8,
-              Row(
-                children: AppConfig.cramLimitOptions.map((l) {
-                  final isSelected = limit.value == l;
-                  return Expanded(
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: AppSpacing.xxs,
-                      ),
-                      child: GestureDetector(
-                        behavior: HitTestBehavior.opaque,
-                        onTap: () => limit.value = l,
-                        child: Container(
-                          constraints: const BoxConstraints(
-                            minHeight: AppDimensions.buttonHeightStandard,
-                          ),
-                          padding: AppEdgeInsets.v8,
-                          decoration: BoxDecoration(
-                            color: isSelected
-                                ? theme.colorScheme.primary
-                                : theme.colorScheme.muted,
-                            borderRadius: AppRadius.borderMd,
-                          ),
-                          alignment: Alignment.center,
-                          child: Text(
-                            l10n.cardsCountUnit(l),
-                            style:
-                                (isSelected
-                                        ? context.textStyles.xSmallBold
-                                        : context.textStyles.xSmallMedium)
-                                    .copyWith(
-                                      color: isSelected
-                                          ? theme.colorScheme.primaryForeground
-                                          : theme.colorScheme.foreground,
-                                    ),
-                          ),
-                        ),
-                      ),
-                    ),
-                  );
-                }).toList(),
-              ),
-              AppGaps.v24,
-
-              PrimaryButton(
-                onPressed: handleStartCram,
-                alignment: Alignment.center,
-                leading: const Icon(LucideIcons.play, size: AppIconSize.sm),
-                child: Text(l10n.startCram),
-              ),
-            ],
+            ),
           ),
-        ),
+          Divider(
+            height: AppDimensions.hairline,
+            thickness: AppDimensions.hairline,
+            color: colors.borderHairline,
+          ),
+        ],
       ),
-    );
-  }
-}
-
-class _ModeButton extends StatelessWidget {
-  final String label;
-  final bool isSelected;
-  final VoidCallback onTap;
-
-  const _ModeButton({
-    required this.label,
-    required this.isSelected,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    return GestureDetector(
-      onTap: onTap,
-      child: Container(
-        padding: const EdgeInsets.symmetric(vertical: AppSpacing.sm),
-        decoration: BoxDecoration(
-          color: isSelected
-              ? theme.colorScheme.primary
-              : theme.colorScheme.muted,
-          borderRadius: AppRadius.borderMd,
-        ),
-        alignment: Alignment.center,
-        child: Text(
-          label,
-          style:
-              (isSelected
-                      ? context.textStyles.xSmallBold
-                      : context.textStyles.xSmallMedium)
-                  .copyWith(
-                    color: isSelected
-                        ? theme.colorScheme.primaryForeground
-                        : theme.colorScheme.foreground,
-                  ),
-        ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(l10n.filterMode, style: context.textStyles.xSmallSemiBold),
+          AppGaps.v8,
+          FlankiSegmentedControl<CustomStudyMode>(
+            currentValue: mode.value,
+            options: [
+              (value: CustomStudyMode.byTag, label: l10n.byTag),
+              (value: CustomStudyMode.flagged, label: l10n.flaggedCards),
+              (value: CustomStudyMode.reviewAhead, label: l10n.reviewAhead),
+            ],
+            onChanged: (selected) => mode.value = selected,
+          ),
+          AppGaps.v16,
+          if (mode.value == CustomStudyMode.byTag) ...[
+            Text(
+              l10n.cramTagInputLabel,
+              style: context.textStyles.xSmallSemiBold,
+            ),
+            AppGaps.v6,
+            TextField(
+              controller: tagController,
+              focusNode: tagFocusNode,
+              padding: AppEdgeInsets.textField,
+              style: context.textStyles.small,
+              placeholder: Text(
+                l10n.addTagPlaceholder,
+                style: context.textStyles.smallMuted,
+              ),
+              onSubmitted: (_) => handleStartCram(),
+            ),
+            AppGaps.v16,
+          ],
+          Text(l10n.cardLimit, style: context.textStyles.xSmallSemiBold),
+          AppGaps.v8,
+          FlankiSegmentedControl<int>(
+            currentValue: limit.value,
+            options: [
+              for (final count in AppConfig.cramLimitOptions)
+                (value: count, label: l10n.cardsCountUnit(count)),
+            ],
+            onChanged: (selected) => limit.value = selected,
+          ),
+          AppGaps.v20,
+          SizedBox(
+            height: AppDimensions.touchTargetMin,
+            child: PrimaryButton(
+              onPressed: handleStartCram,
+              alignment: Alignment.center,
+              leading: const Icon(LucideIcons.play, size: AppIconSize.sm),
+              child: Text(l10n.startCram),
+            ),
+          ),
+        ],
       ),
     );
   }

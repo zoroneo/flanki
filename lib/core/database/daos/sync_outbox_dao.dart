@@ -3,12 +3,15 @@ import 'dart:convert';
 
 import 'package:drift/drift.dart';
 
+import '../../config/supabase_config.dart';
 import '../../models/card.dart';
 import '../../models/deck.dart';
 import '../../models/exam_models.dart';
 import '../../models/grammar_progress.dart';
 import '../../models/review_log.dart';
+import '../../sync/hlc.dart';
 import '../app_database.dart';
+import '../data_change_bus.dart';
 import 'database_context.dart';
 
 class SyncOutboxDao {
@@ -90,6 +93,7 @@ class SyncOutboxDao {
     List<Map<String, dynamic>> examSubmissions = const [],
     List<Map<String, dynamic>> wrongQuestions = const [],
     List<Map<String, dynamic>> userMedia = const [],
+    List<Map<String, dynamic>> userSettings = const [],
   }) async {
     if (decks.isEmpty &&
         cards.isEmpty &&
@@ -97,16 +101,39 @@ class SyncOutboxDao {
         grammarProgress.isEmpty &&
         examSubmissions.isEmpty &&
         wrongQuestions.isEmpty &&
-        userMedia.isEmpty) {
+        userMedia.isEmpty &&
+        userSettings.isEmpty) {
       return;
     }
 
+    bool settingsUpdated = false;
+
     await _db.transaction(() async {
+      void advanceRemoteHlc(String hlc) {
+        final parsed = Hlc.tryParse(hlc);
+        if (parsed != null) {
+          _context.updateHlcFromRemote(parsed);
+        }
+      }
+
+      bool shouldApplyLww(String? localHlc, String remoteHlc) {
+        if (localHlc == null || localHlc.isEmpty) return true;
+        if (remoteHlc.isEmpty) return false;
+        return remoteHlc.compareTo(localHlc) > 0;
+      }
+
       // 1. Apply Decks
       for (final raw in decks) {
         final deck = DeckModel.fromJson(raw);
         final hlc = raw['updated_at_hlc'] as String? ?? '';
         final isDeleted = raw['is_deleted'] as bool? ?? false;
+        advanceRemoteHlc(hlc);
+
+        final existing = await (_db.select(
+          _db.decks,
+        )..where((tbl) => tbl.id.equals(deck.id))).getSingleOrNull();
+
+        if (!shouldApplyLww(existing?.updatedAtHlc, hlc)) continue;
 
         await _db
             .into(_db.decks)
@@ -124,40 +151,151 @@ class SyncOutboxDao {
                 isSyncEnabled: Value(deck.isSyncEnabled),
               ),
             );
+
+        if (isDeleted) {
+          await (_db.update(
+            _db.cards,
+          )..where((tbl) => tbl.deckId.equals(deck.id))).write(
+            CardsCompanion(
+              isDeleted: const Value(true),
+              updatedAtHlc: Value(hlc),
+            ),
+          );
+        }
       }
 
-      // 2. Apply Cards
+      // 2. Apply Cards (field-group merge: content vs scheduling)
       for (final raw in cards) {
         final card = CardModel.fromJson(raw);
         final hlc = raw['updated_at_hlc'] as String? ?? '';
+        final remoteContentHlcRaw =
+            raw['content_updated_at_hlc'] as String? ?? '';
+        final remoteSchedHlcRaw =
+            raw['scheduling_updated_at_hlc'] as String? ?? '';
+        final remoteContentHlc = remoteContentHlcRaw.isNotEmpty
+            ? remoteContentHlcRaw
+            : hlc;
+        final remoteSchedHlc = remoteSchedHlcRaw.isNotEmpty
+            ? remoteSchedHlcRaw
+            : hlc;
         final isDeleted = raw['is_deleted'] as bool? ?? false;
+        advanceRemoteHlc(hlc);
+        advanceRemoteHlc(remoteContentHlc);
+        advanceRemoteHlc(remoteSchedHlc);
 
-        await _db
-            .into(_db.cards)
-            .insertOnConflictUpdate(
-              CardsCompanion.insert(
-                id: card.id,
-                deckId: card.deckId,
-                front: card.front,
-                back: card.back,
-                hint: Value(card.hint),
-                noteType: Value(card.noteType.value),
-                flag: Value(card.flag.value),
-                isSuspended: Value(card.isSuspended),
-                isBuried: Value(card.isBuried),
-                tags: Value(card.tags.join(',')),
-                intervalDays: Value(card.intervalDays),
-                stability: Value(card.stability),
-                difficulty: Value(card.difficulty),
-                reps: Value(card.reps),
-                lapses: Value(card.lapses),
-                due: Value(card.due),
-                lastStudied: Value(card.lastStudied),
-                createdAt: Value(card.createdAt ?? DateTime.now()),
-                updatedAtHlc: Value(hlc),
-                isDeleted: Value(isDeleted),
-              ),
-            );
+        final existing = await (_db.select(
+          _db.cards,
+        )..where((tbl) => tbl.id.equals(card.id))).getSingleOrNull();
+
+        if (existing == null) {
+          await _db
+              .into(_db.cards)
+              .insertOnConflictUpdate(
+                CardsCompanion.insert(
+                  id: card.id,
+                  deckId: card.deckId,
+                  front: card.front,
+                  back: card.back,
+                  hint: Value(card.hint),
+                  noteType: Value(card.noteType.value),
+                  flag: Value(card.flag.value),
+                  isSuspended: Value(card.isSuspended),
+                  isBuried: Value(card.isBuried),
+                  tags: Value(card.tags.join(',')),
+                  intervalDays: Value(card.intervalDays),
+                  stability: Value(card.stability),
+                  difficulty: Value(card.difficulty),
+                  reps: Value(card.reps),
+                  lapses: Value(card.lapses),
+                  due: Value(card.due),
+                  lastStudied: Value(card.lastStudied),
+                  createdAt: Value(card.createdAt ?? DateTime.now()),
+                  updatedAtHlc: Value(hlc),
+                  contentUpdatedAtHlc: Value(remoteContentHlc),
+                  schedulingUpdatedAtHlc: Value(remoteSchedHlc),
+                  isDeleted: Value(isDeleted),
+                ),
+              );
+          continue;
+        }
+
+        if (isDeleted) {
+          if (!shouldApplyLww(existing.updatedAtHlc, hlc)) continue;
+          await (_db.update(
+            _db.cards,
+          )..where((tbl) => tbl.id.equals(card.id))).write(
+            CardsCompanion(
+              isDeleted: const Value(true),
+              updatedAtHlc: Value(hlc),
+            ),
+          );
+          continue;
+        }
+
+        final localContentHlc = existing.contentUpdatedAtHlc.isNotEmpty
+            ? existing.contentUpdatedAtHlc
+            : existing.updatedAtHlc;
+        final localSchedHlc = existing.schedulingUpdatedAtHlc.isNotEmpty
+            ? existing.schedulingUpdatedAtHlc
+            : existing.updatedAtHlc;
+
+        final useRemoteContent = shouldApplyLww(
+          localContentHlc,
+          remoteContentHlc,
+        );
+        final useRemoteSched = shouldApplyLww(localSchedHlc, remoteSchedHlc);
+        final useRemoteDeleteFlag = shouldApplyLww(existing.updatedAtHlc, hlc);
+
+        if (!useRemoteContent && !useRemoteSched && !useRemoteDeleteFlag) {
+          continue;
+        }
+
+        final mergedHlc = hlc.compareTo(existing.updatedAtHlc) > 0
+            ? hlc
+            : existing.updatedAtHlc;
+        final mergedContentHlc = useRemoteContent
+            ? remoteContentHlc
+            : localContentHlc;
+        final mergedSchedHlc = useRemoteSched ? remoteSchedHlc : localSchedHlc;
+
+        await (_db.update(
+          _db.cards,
+        )..where((tbl) => tbl.id.equals(card.id))).write(
+          CardsCompanion(
+            deckId: Value(useRemoteContent ? card.deckId : existing.deckId),
+            front: Value(useRemoteContent ? card.front : existing.front),
+            back: Value(useRemoteContent ? card.back : existing.back),
+            hint: Value(useRemoteContent ? card.hint : existing.hint),
+            noteType: Value(
+              useRemoteContent ? card.noteType.value : existing.noteType,
+            ),
+            flag: Value(useRemoteContent ? card.flag.value : existing.flag),
+            tags: Value(useRemoteContent ? card.tags.join(',') : existing.tags),
+            contentUpdatedAtHlc: Value(mergedContentHlc),
+            isSuspended: Value(
+              useRemoteSched ? card.isSuspended : existing.isSuspended,
+            ),
+            isBuried: Value(useRemoteSched ? card.isBuried : existing.isBuried),
+            intervalDays: Value(
+              useRemoteSched ? card.intervalDays : existing.intervalDays,
+            ),
+            stability: Value(
+              useRemoteSched ? card.stability : existing.stability,
+            ),
+            difficulty: Value(
+              useRemoteSched ? card.difficulty : existing.difficulty,
+            ),
+            reps: Value(useRemoteSched ? card.reps : existing.reps),
+            lapses: Value(useRemoteSched ? card.lapses : existing.lapses),
+            due: Value(useRemoteSched ? card.due : existing.due),
+            lastStudied: Value(
+              useRemoteSched ? card.lastStudied : existing.lastStudied,
+            ),
+            schedulingUpdatedAtHlc: Value(mergedSchedHlc),
+            updatedAtHlc: Value(mergedHlc),
+            isDeleted: Value(useRemoteDeleteFlag ? false : existing.isDeleted),
+          ),
+        );
       }
 
       // 3. Apply Review Logs
@@ -194,6 +332,17 @@ class SyncOutboxDao {
         final model = GrammarProgressModel.fromJson(raw);
         final hlc = raw['updated_at_hlc'] as String? ?? '';
         final isDeleted = raw['is_deleted'] as bool? ?? false;
+        advanceRemoteHlc(hlc);
+
+        final existing =
+            await (_db.select(_db.grammarProgressEntries)..where(
+                  (tbl) =>
+                      tbl.unitId.equals(model.unitId) &
+                      tbl.exerciseId.equals(model.exerciseId),
+                ))
+                .getSingleOrNull();
+
+        if (!shouldApplyLww(existing?.updatedAtHlc, hlc)) continue;
 
         await _db
             .into(_db.grammarProgressEntries)
@@ -226,6 +375,13 @@ class SyncOutboxDao {
             : jsonEncode(submission.answers);
         final hlc = raw['updated_at_hlc'] as String? ?? '';
         final isDeleted = raw['is_deleted'] as bool? ?? false;
+        advanceRemoteHlc(hlc);
+
+        final existing = await (_db.select(
+          _db.examSubmissions,
+        )..where((tbl) => tbl.id.equals(submission.id))).getSingleOrNull();
+
+        if (!shouldApplyLww(existing?.updatedAtHlc, hlc)) continue;
 
         await _db
             .into(_db.examSubmissions)
@@ -250,6 +406,13 @@ class SyncOutboxDao {
         final w = WrongQuestionModel.fromJson(raw);
         final hlc = raw['updated_at_hlc'] as String? ?? '';
         final isDeleted = raw['is_deleted'] as bool? ?? false;
+        advanceRemoteHlc(hlc);
+
+        final existing = await (_db.select(
+          _db.wrongQuestionNotebook,
+        )..where((tbl) => tbl.id.equals(w.id))).getSingleOrNull();
+
+        if (!shouldApplyLww(existing?.updatedAtHlc, hlc)) continue;
 
         await _db
             .into(_db.wrongQuestionNotebook)
@@ -279,12 +442,13 @@ class SyncOutboxDao {
         final mime = raw['mime_type'] as String? ?? 'application/octet-stream';
         final hlc = raw['updated_at_hlc'] as String? ?? '';
         final isDeleted = raw['is_deleted'] as bool? ?? false;
+        advanceRemoteHlc(hlc);
 
         final existing = await (_db.select(
           _db.userMedia,
         )..where((tbl) => tbl.filename.equals(filename))).getSingleOrNull();
 
-        if (existing == null || hlc.compareTo(existing.updatedAtHlc) > 0) {
+        if (shouldApplyLww(existing?.updatedAtHlc, hlc)) {
           await _db
               .into(_db.userMedia)
               .insertOnConflictUpdate(
@@ -301,10 +465,38 @@ class SyncOutboxDao {
               );
         }
       }
+
+      // 8. Apply User Settings
+      for (final raw in userSettings) {
+        final hlc = raw['updated_at_hlc'] as String? ?? '';
+        advanceRemoteHlc(hlc);
+        final localSettingsHlc = await getSyncCursor(
+          SupabaseConfig.metaKeyUserSettingsHlc,
+        );
+        if (!shouldApplyLww(localSettingsHlc, hlc)) continue;
+
+        final rawSettings = raw['settings_json'];
+        final settingsStr = rawSettings is String
+            ? rawSettings
+            : jsonEncode(rawSettings ?? <String, dynamic>{});
+        await setSyncCursor(
+          SupabaseConfig.metaKeyUserSettingsJson,
+          settingsStr,
+        );
+        await setSyncCursor(SupabaseConfig.metaKeyUserSettingsHlc, hlc);
+        settingsUpdated = true;
+      }
     });
 
+    await _context.persistHlcState();
     // Reload cache to reflect remote changes immediately
     await _context.reloadCache();
+    if (decks.isNotEmpty || cards.isNotEmpty) {
+      await _context.recalculateAllDeckCounts();
+    }
+    if (settingsUpdated) {
+      DataChangeBus.instance.notifySettings();
+    }
   }
 
   /// Exports all database tables into a JSON-serializable Map for snapshot packaging.
@@ -440,5 +632,38 @@ class SyncOutboxDao {
       wrongQuestions: wrongs,
       userMedia: media,
     );
+  }
+
+  /// Clears all user-scoped tables, outbox mutations, and sync cursors on sign-out
+  /// while preserving the device's persistent `_meta_node_id`.
+  Future<void> clearUserDataForSignOut() async {
+    await _db.transaction(() async {
+      await _db.delete(_db.cards).go();
+      await _db.delete(_db.decks).go();
+      await _db.delete(_db.reviewLogs).go();
+      await _db.delete(_db.grammarProgressEntries).go();
+      await _db.delete(_db.examSubmissions).go();
+      await _db.delete(_db.wrongQuestionNotebook).go();
+      await _db.delete(_db.userMedia).go();
+      await _db.delete(_db.syncOutbox).go();
+      await (_db.delete(_db.syncCursors)..where(
+            (t) => t.entityType.isNotValue(SupabaseConfig.metaKeyNodeId),
+          ))
+          .go();
+    });
+    await _context.reloadCache();
+  }
+
+  /// Ensures local DB belongs to [userId]. Preserves guest offline data on first login,
+  /// and wipes prior user data if switching to a different account.
+  Future<bool> ensureActiveUser(String userId) async {
+    final lastUserId = await getSyncCursor(SupabaseConfig.metaKeyLastUserId);
+    bool wiped = false;
+    if (lastUserId != null && lastUserId.isNotEmpty && lastUserId != userId) {
+      await clearUserDataForSignOut();
+      wiped = true;
+    }
+    await setSyncCursor(SupabaseConfig.metaKeyLastUserId, userId);
+    return wiped;
   }
 }

@@ -839,6 +839,30 @@ class $CardsTable extends Cards with TableInfo<$CardsTable, Card> {
     requiredDuringInsert: false,
     defaultValue: const Constant(''),
   );
+  static const VerificationMeta _contentUpdatedAtHlcMeta =
+      const VerificationMeta('contentUpdatedAtHlc');
+  @override
+  late final GeneratedColumn<String> contentUpdatedAtHlc =
+      GeneratedColumn<String>(
+        'content_updated_at_hlc',
+        aliasedName,
+        false,
+        type: DriftSqlType.string,
+        requiredDuringInsert: false,
+        defaultValue: const Constant(''),
+      );
+  static const VerificationMeta _schedulingUpdatedAtHlcMeta =
+      const VerificationMeta('schedulingUpdatedAtHlc');
+  @override
+  late final GeneratedColumn<String> schedulingUpdatedAtHlc =
+      GeneratedColumn<String>(
+        'scheduling_updated_at_hlc',
+        aliasedName,
+        false,
+        type: DriftSqlType.string,
+        requiredDuringInsert: false,
+        defaultValue: const Constant(''),
+      );
   static const VerificationMeta _isDeletedMeta = const VerificationMeta(
     'isDeleted',
   );
@@ -875,6 +899,8 @@ class $CardsTable extends Cards with TableInfo<$CardsTable, Card> {
     lastStudied,
     createdAt,
     updatedAtHlc,
+    contentUpdatedAtHlc,
+    schedulingUpdatedAtHlc,
     isDeleted,
   ];
   @override
@@ -1020,6 +1046,24 @@ class $CardsTable extends Cards with TableInfo<$CardsTable, Card> {
         ),
       );
     }
+    if (data.containsKey('content_updated_at_hlc')) {
+      context.handle(
+        _contentUpdatedAtHlcMeta,
+        contentUpdatedAtHlc.isAcceptableOrUnknown(
+          data['content_updated_at_hlc']!,
+          _contentUpdatedAtHlcMeta,
+        ),
+      );
+    }
+    if (data.containsKey('scheduling_updated_at_hlc')) {
+      context.handle(
+        _schedulingUpdatedAtHlcMeta,
+        schedulingUpdatedAtHlc.isAcceptableOrUnknown(
+          data['scheduling_updated_at_hlc']!,
+          _schedulingUpdatedAtHlcMeta,
+        ),
+      );
+    }
     if (data.containsKey('is_deleted')) {
       context.handle(
         _isDeletedMeta,
@@ -1111,6 +1155,14 @@ class $CardsTable extends Cards with TableInfo<$CardsTable, Card> {
         DriftSqlType.string,
         data['${effectivePrefix}updated_at_hlc'],
       )!,
+      contentUpdatedAtHlc: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}content_updated_at_hlc'],
+      )!,
+      schedulingUpdatedAtHlc: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}scheduling_updated_at_hlc'],
+      )!,
       isDeleted: attachedDatabase.typeMapping.read(
         DriftSqlType.bool,
         data['${effectivePrefix}is_deleted'],
@@ -1144,6 +1196,8 @@ class Card extends DataClass implements Insertable<Card> {
   final DateTime? lastStudied;
   final DateTime? createdAt;
   final String updatedAtHlc;
+  final String contentUpdatedAtHlc;
+  final String schedulingUpdatedAtHlc;
   final bool isDeleted;
   const Card({
     required this.id,
@@ -1165,6 +1219,8 @@ class Card extends DataClass implements Insertable<Card> {
     this.lastStudied,
     this.createdAt,
     required this.updatedAtHlc,
+    required this.contentUpdatedAtHlc,
+    required this.schedulingUpdatedAtHlc,
     required this.isDeleted,
   });
   @override
@@ -1197,6 +1253,8 @@ class Card extends DataClass implements Insertable<Card> {
       map['created_at'] = Variable<DateTime>(createdAt);
     }
     map['updated_at_hlc'] = Variable<String>(updatedAtHlc);
+    map['content_updated_at_hlc'] = Variable<String>(contentUpdatedAtHlc);
+    map['scheduling_updated_at_hlc'] = Variable<String>(schedulingUpdatedAtHlc);
     map['is_deleted'] = Variable<bool>(isDeleted);
     return map;
   }
@@ -1226,6 +1284,8 @@ class Card extends DataClass implements Insertable<Card> {
           ? const Value.absent()
           : Value(createdAt),
       updatedAtHlc: Value(updatedAtHlc),
+      contentUpdatedAtHlc: Value(contentUpdatedAtHlc),
+      schedulingUpdatedAtHlc: Value(schedulingUpdatedAtHlc),
       isDeleted: Value(isDeleted),
     );
   }
@@ -1255,6 +1315,12 @@ class Card extends DataClass implements Insertable<Card> {
       lastStudied: serializer.fromJson<DateTime?>(json['lastStudied']),
       createdAt: serializer.fromJson<DateTime?>(json['createdAt']),
       updatedAtHlc: serializer.fromJson<String>(json['updatedAtHlc']),
+      contentUpdatedAtHlc: serializer.fromJson<String>(
+        json['contentUpdatedAtHlc'],
+      ),
+      schedulingUpdatedAtHlc: serializer.fromJson<String>(
+        json['schedulingUpdatedAtHlc'],
+      ),
       isDeleted: serializer.fromJson<bool>(json['isDeleted']),
     );
   }
@@ -1281,6 +1347,10 @@ class Card extends DataClass implements Insertable<Card> {
       'lastStudied': serializer.toJson<DateTime?>(lastStudied),
       'createdAt': serializer.toJson<DateTime?>(createdAt),
       'updatedAtHlc': serializer.toJson<String>(updatedAtHlc),
+      'contentUpdatedAtHlc': serializer.toJson<String>(contentUpdatedAtHlc),
+      'schedulingUpdatedAtHlc': serializer.toJson<String>(
+        schedulingUpdatedAtHlc,
+      ),
       'isDeleted': serializer.toJson<bool>(isDeleted),
     };
   }
@@ -1305,6 +1375,8 @@ class Card extends DataClass implements Insertable<Card> {
     Value<DateTime?> lastStudied = const Value.absent(),
     Value<DateTime?> createdAt = const Value.absent(),
     String? updatedAtHlc,
+    String? contentUpdatedAtHlc,
+    String? schedulingUpdatedAtHlc,
     bool? isDeleted,
   }) => Card(
     id: id ?? this.id,
@@ -1326,6 +1398,9 @@ class Card extends DataClass implements Insertable<Card> {
     lastStudied: lastStudied.present ? lastStudied.value : this.lastStudied,
     createdAt: createdAt.present ? createdAt.value : this.createdAt,
     updatedAtHlc: updatedAtHlc ?? this.updatedAtHlc,
+    contentUpdatedAtHlc: contentUpdatedAtHlc ?? this.contentUpdatedAtHlc,
+    schedulingUpdatedAtHlc:
+        schedulingUpdatedAtHlc ?? this.schedulingUpdatedAtHlc,
     isDeleted: isDeleted ?? this.isDeleted,
   );
   Card copyWithCompanion(CardsCompanion data) {
@@ -1359,6 +1434,12 @@ class Card extends DataClass implements Insertable<Card> {
       updatedAtHlc: data.updatedAtHlc.present
           ? data.updatedAtHlc.value
           : this.updatedAtHlc,
+      contentUpdatedAtHlc: data.contentUpdatedAtHlc.present
+          ? data.contentUpdatedAtHlc.value
+          : this.contentUpdatedAtHlc,
+      schedulingUpdatedAtHlc: data.schedulingUpdatedAtHlc.present
+          ? data.schedulingUpdatedAtHlc.value
+          : this.schedulingUpdatedAtHlc,
       isDeleted: data.isDeleted.present ? data.isDeleted.value : this.isDeleted,
     );
   }
@@ -1385,13 +1466,15 @@ class Card extends DataClass implements Insertable<Card> {
           ..write('lastStudied: $lastStudied, ')
           ..write('createdAt: $createdAt, ')
           ..write('updatedAtHlc: $updatedAtHlc, ')
+          ..write('contentUpdatedAtHlc: $contentUpdatedAtHlc, ')
+          ..write('schedulingUpdatedAtHlc: $schedulingUpdatedAtHlc, ')
           ..write('isDeleted: $isDeleted')
           ..write(')'))
         .toString();
   }
 
   @override
-  int get hashCode => Object.hash(
+  int get hashCode => Object.hashAll([
     id,
     deckId,
     front,
@@ -1411,8 +1494,10 @@ class Card extends DataClass implements Insertable<Card> {
     lastStudied,
     createdAt,
     updatedAtHlc,
+    contentUpdatedAtHlc,
+    schedulingUpdatedAtHlc,
     isDeleted,
-  );
+  ]);
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
@@ -1436,6 +1521,8 @@ class Card extends DataClass implements Insertable<Card> {
           other.lastStudied == this.lastStudied &&
           other.createdAt == this.createdAt &&
           other.updatedAtHlc == this.updatedAtHlc &&
+          other.contentUpdatedAtHlc == this.contentUpdatedAtHlc &&
+          other.schedulingUpdatedAtHlc == this.schedulingUpdatedAtHlc &&
           other.isDeleted == this.isDeleted);
 }
 
@@ -1459,6 +1546,8 @@ class CardsCompanion extends UpdateCompanion<Card> {
   final Value<DateTime?> lastStudied;
   final Value<DateTime?> createdAt;
   final Value<String> updatedAtHlc;
+  final Value<String> contentUpdatedAtHlc;
+  final Value<String> schedulingUpdatedAtHlc;
   final Value<bool> isDeleted;
   final Value<int> rowid;
   const CardsCompanion({
@@ -1481,6 +1570,8 @@ class CardsCompanion extends UpdateCompanion<Card> {
     this.lastStudied = const Value.absent(),
     this.createdAt = const Value.absent(),
     this.updatedAtHlc = const Value.absent(),
+    this.contentUpdatedAtHlc = const Value.absent(),
+    this.schedulingUpdatedAtHlc = const Value.absent(),
     this.isDeleted = const Value.absent(),
     this.rowid = const Value.absent(),
   });
@@ -1504,6 +1595,8 @@ class CardsCompanion extends UpdateCompanion<Card> {
     this.lastStudied = const Value.absent(),
     this.createdAt = const Value.absent(),
     this.updatedAtHlc = const Value.absent(),
+    this.contentUpdatedAtHlc = const Value.absent(),
+    this.schedulingUpdatedAtHlc = const Value.absent(),
     this.isDeleted = const Value.absent(),
     this.rowid = const Value.absent(),
   }) : id = Value(id),
@@ -1530,6 +1623,8 @@ class CardsCompanion extends UpdateCompanion<Card> {
     Expression<DateTime>? lastStudied,
     Expression<DateTime>? createdAt,
     Expression<String>? updatedAtHlc,
+    Expression<String>? contentUpdatedAtHlc,
+    Expression<String>? schedulingUpdatedAtHlc,
     Expression<bool>? isDeleted,
     Expression<int>? rowid,
   }) {
@@ -1553,6 +1648,10 @@ class CardsCompanion extends UpdateCompanion<Card> {
       if (lastStudied != null) 'last_studied': lastStudied,
       if (createdAt != null) 'created_at': createdAt,
       if (updatedAtHlc != null) 'updated_at_hlc': updatedAtHlc,
+      if (contentUpdatedAtHlc != null)
+        'content_updated_at_hlc': contentUpdatedAtHlc,
+      if (schedulingUpdatedAtHlc != null)
+        'scheduling_updated_at_hlc': schedulingUpdatedAtHlc,
       if (isDeleted != null) 'is_deleted': isDeleted,
       if (rowid != null) 'rowid': rowid,
     });
@@ -1578,6 +1677,8 @@ class CardsCompanion extends UpdateCompanion<Card> {
     Value<DateTime?>? lastStudied,
     Value<DateTime?>? createdAt,
     Value<String>? updatedAtHlc,
+    Value<String>? contentUpdatedAtHlc,
+    Value<String>? schedulingUpdatedAtHlc,
     Value<bool>? isDeleted,
     Value<int>? rowid,
   }) {
@@ -1601,6 +1702,9 @@ class CardsCompanion extends UpdateCompanion<Card> {
       lastStudied: lastStudied ?? this.lastStudied,
       createdAt: createdAt ?? this.createdAt,
       updatedAtHlc: updatedAtHlc ?? this.updatedAtHlc,
+      contentUpdatedAtHlc: contentUpdatedAtHlc ?? this.contentUpdatedAtHlc,
+      schedulingUpdatedAtHlc:
+          schedulingUpdatedAtHlc ?? this.schedulingUpdatedAtHlc,
       isDeleted: isDeleted ?? this.isDeleted,
       rowid: rowid ?? this.rowid,
     );
@@ -1666,6 +1770,16 @@ class CardsCompanion extends UpdateCompanion<Card> {
     if (updatedAtHlc.present) {
       map['updated_at_hlc'] = Variable<String>(updatedAtHlc.value);
     }
+    if (contentUpdatedAtHlc.present) {
+      map['content_updated_at_hlc'] = Variable<String>(
+        contentUpdatedAtHlc.value,
+      );
+    }
+    if (schedulingUpdatedAtHlc.present) {
+      map['scheduling_updated_at_hlc'] = Variable<String>(
+        schedulingUpdatedAtHlc.value,
+      );
+    }
     if (isDeleted.present) {
       map['is_deleted'] = Variable<bool>(isDeleted.value);
     }
@@ -1697,6 +1811,8 @@ class CardsCompanion extends UpdateCompanion<Card> {
           ..write('lastStudied: $lastStudied, ')
           ..write('createdAt: $createdAt, ')
           ..write('updatedAtHlc: $updatedAtHlc, ')
+          ..write('contentUpdatedAtHlc: $contentUpdatedAtHlc, ')
+          ..write('schedulingUpdatedAtHlc: $schedulingUpdatedAtHlc, ')
           ..write('isDeleted: $isDeleted, ')
           ..write('rowid: $rowid')
           ..write(')'))
@@ -8099,6 +8215,8 @@ typedef $$CardsTableCreateCompanionBuilder = CardsCompanion Function({
   Value<DateTime?> lastStudied,
   Value<DateTime?> createdAt,
   Value<String> updatedAtHlc,
+  Value<String> contentUpdatedAtHlc,
+  Value<String> schedulingUpdatedAtHlc,
   Value<bool> isDeleted,
   Value<int> rowid,
 });
@@ -8122,6 +8240,8 @@ typedef $$CardsTableUpdateCompanionBuilder = CardsCompanion Function({
   Value<DateTime?> lastStudied,
   Value<DateTime?> createdAt,
   Value<String> updatedAtHlc,
+  Value<String> contentUpdatedAtHlc,
+  Value<String> schedulingUpdatedAtHlc,
   Value<bool> isDeleted,
   Value<int> rowid,
 });
@@ -8261,6 +8381,16 @@ class $$CardsTableFilterComposer extends Composer<_$AppDatabase, $CardsTable> {
 
   ColumnFilters<String> get updatedAtHlc => $composableBuilder(
     column: $table.updatedAtHlc,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get contentUpdatedAtHlc => $composableBuilder(
+    column: $table.contentUpdatedAtHlc,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get schedulingUpdatedAtHlc => $composableBuilder(
+    column: $table.schedulingUpdatedAtHlc,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -8417,6 +8547,16 @@ class $$CardsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<String> get contentUpdatedAtHlc => $composableBuilder(
+    column: $table.contentUpdatedAtHlc,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get schedulingUpdatedAtHlc => $composableBuilder(
+    column: $table.schedulingUpdatedAtHlc,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<bool> get isDeleted => $composableBuilder(
     column: $table.isDeleted,
     builder: (column) => ColumnOrderings(column),
@@ -8519,6 +8659,16 @@ class $$CardsTableAnnotationComposer
     builder: (column) => column,
   );
 
+  GeneratedColumn<String> get contentUpdatedAtHlc => $composableBuilder(
+    column: $table.contentUpdatedAtHlc,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<String> get schedulingUpdatedAtHlc => $composableBuilder(
+    column: $table.schedulingUpdatedAtHlc,
+    builder: (column) => column,
+  );
+
   GeneratedColumn<bool> get isDeleted =>
       $composableBuilder(column: $table.isDeleted, builder: (column) => column);
 
@@ -8618,6 +8768,8 @@ class $$CardsTableTableManager
                 Value<DateTime?> lastStudied = const Value.absent(),
                 Value<DateTime?> createdAt = const Value.absent(),
                 Value<String> updatedAtHlc = const Value.absent(),
+                Value<String> contentUpdatedAtHlc = const Value.absent(),
+                Value<String> schedulingUpdatedAtHlc = const Value.absent(),
                 Value<bool> isDeleted = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => CardsCompanion(
@@ -8640,6 +8792,8 @@ class $$CardsTableTableManager
                 lastStudied: lastStudied,
                 createdAt: createdAt,
                 updatedAtHlc: updatedAtHlc,
+                contentUpdatedAtHlc: contentUpdatedAtHlc,
+                schedulingUpdatedAtHlc: schedulingUpdatedAtHlc,
                 isDeleted: isDeleted,
                 rowid: rowid,
               ),
@@ -8664,6 +8818,8 @@ class $$CardsTableTableManager
                 Value<DateTime?> lastStudied = const Value.absent(),
                 Value<DateTime?> createdAt = const Value.absent(),
                 Value<String> updatedAtHlc = const Value.absent(),
+                Value<String> contentUpdatedAtHlc = const Value.absent(),
+                Value<String> schedulingUpdatedAtHlc = const Value.absent(),
                 Value<bool> isDeleted = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => CardsCompanion.insert(
@@ -8686,6 +8842,8 @@ class $$CardsTableTableManager
                 lastStudied: lastStudied,
                 createdAt: createdAt,
                 updatedAtHlc: updatedAtHlc,
+                contentUpdatedAtHlc: contentUpdatedAtHlc,
+                schedulingUpdatedAtHlc: schedulingUpdatedAtHlc,
                 isDeleted: isDeleted,
                 rowid: rowid,
               ),

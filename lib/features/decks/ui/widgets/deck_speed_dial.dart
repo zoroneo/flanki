@@ -9,6 +9,7 @@ class DeckSpeedDial extends HookWidget {
   final VoidCallback onToggle;
   final VoidCallback onCreateDeck;
   final VoidCallback onImportApkg;
+  final VoidCallback onOpenVocabLibrary;
   final VoidCallback onCram;
 
   const DeckSpeedDial({
@@ -17,6 +18,7 @@ class DeckSpeedDial extends HookWidget {
     required this.onToggle,
     required this.onCreateDeck,
     required this.onImportApkg,
+    required this.onOpenVocabLibrary,
     required this.onCram,
   });
 
@@ -74,6 +76,13 @@ class DeckSpeedDial extends HookWidget {
                   iconColor: context.colors.info,
                   label: l10n.importApkgAction,
                   onTap: onImportApkg,
+                ),
+                AppGaps.v12,
+                SpeedDialOption(
+                  icon: LucideIcons.bookOpen,
+                  iconColor: Theme.of(context).colorScheme.primary,
+                  label: l10n.vocabLibrary,
+                  onTap: onOpenVocabLibrary,
                 ),
                 AppGaps.v12,
                 SpeedDialOption(

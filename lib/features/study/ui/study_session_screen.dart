@@ -214,6 +214,8 @@ class StudySessionScreen extends HookConsumerWidget {
     );
 
     final isMobile = context.isMobile;
+    final isDesktop = context.isDesktop;
+    final stageMaxWidth = isDesktop ? 760.0 : AppDimensions.cardMaxWidth;
     final cardPadding = switch (context.deviceScreenType) {
       DeviceScreenType.mobile => AppSpacing.pageMobile,
       DeviceScreenType.tablet => AppSpacing.pageTablet,
@@ -234,11 +236,13 @@ class StudySessionScreen extends HookConsumerWidget {
             StudyAppBar(
               l10n: l10n,
               currentCard: currentCard,
+              deckTitle: deckTitle,
               remainingCount: remainingCount,
               currentPosition: currentPosition,
               totalCount: initialCount,
               canUndo: canUndo,
               isWhiteboardOpen: isWhiteboardOpen.value,
+              isDesktop: isDesktop,
               onUndo: handleUndo,
               onToggleWhiteboard: () =>
                   isWhiteboardOpen.value = !isWhiteboardOpen.value,
@@ -271,6 +275,7 @@ class StudySessionScreen extends HookConsumerWidget {
                       onAnswerChanged: (v) => userTypedAnswer.value = v,
                       onSubmitAnswer: handleFlip,
                       cardHorizontalPadding: cardPadding,
+                      maxWidth: stageMaxWidth,
                       onSwipeRate: handleRate,
                       quickFocusTagOffset: quickFocusTagOffset.value,
                       onQuickFocusTagOffsetChanged: (offset) =>
@@ -279,9 +284,7 @@ class StudySessionScreen extends HookConsumerWidget {
                   ),
                   Center(
                     child: ConstrainedBox(
-                      constraints: const BoxConstraints(
-                        maxWidth: AppDimensions.cardMaxWidth,
-                      ),
+                      constraints: BoxConstraints(maxWidth: stageMaxWidth),
                       child: Padding(
                         padding: EdgeInsets.fromLTRB(
                           cardPadding,
@@ -322,6 +325,8 @@ class StudySessionScreen extends HookConsumerWidget {
                   StudyBottomActionArea(
                     isFlipped: isFlipped,
                     isMobile: isMobile,
+                    isDesktop: isDesktop,
+                    maxWidth: stageMaxWidth,
                     intervals: intervals,
                     onRate: handleRate,
                     onFlip: handleFlip,

@@ -7,12 +7,14 @@ import '../../../../core/widgets/flanki_animated_emoji.dart';
 class DeckEmptyState extends StatelessWidget {
   final dynamic l10n;
   final VoidCallback onAddDeck;
+  final VoidCallback? onOpenVocabLibrary;
   final bool showAddButton;
 
   const DeckEmptyState({
     super.key,
     required this.l10n,
     required this.onAddDeck,
+    this.onOpenVocabLibrary,
     this.showAddButton = true,
   });
 
@@ -37,13 +39,42 @@ class DeckEmptyState extends StatelessWidget {
                 color: theme.colorScheme.mutedForeground,
               ),
             ),
-            if (showAddButton) ...[
+            if (showAddButton || onOpenVocabLibrary != null) ...[
               AppGaps.v16,
-              PrimaryButton(
-                alignment: Alignment.center,
-                onPressed: onAddDeck,
-                leading: const Icon(LucideIcons.plus, size: AppIconSize.sm),
-                child: Text(l10n.addNewDeck, maxLines: 1, softWrap: false),
+              Wrap(
+                spacing: AppSpacing.sm,
+                runSpacing: AppSpacing.sm,
+                alignment: WrapAlignment.center,
+                children: [
+                  if (showAddButton)
+                    PrimaryButton(
+                      alignment: Alignment.center,
+                      onPressed: onAddDeck,
+                      leading: const Icon(
+                        LucideIcons.plus,
+                        size: AppIconSize.sm,
+                      ),
+                      child: Text(
+                        l10n.addNewDeck,
+                        maxLines: 1,
+                        softWrap: false,
+                      ),
+                    ),
+                  if (onOpenVocabLibrary != null)
+                    OutlineButton(
+                      alignment: Alignment.center,
+                      onPressed: onOpenVocabLibrary,
+                      leading: const Icon(
+                        LucideIcons.bookOpen,
+                        size: AppIconSize.sm,
+                      ),
+                      child: Text(
+                        l10n.vocabLibrary,
+                        maxLines: 1,
+                        softWrap: false,
+                      ),
+                    ),
+                ],
               ),
             ],
           ],

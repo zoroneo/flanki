@@ -1,5 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import 'package:flanki/core/sync/hlc.dart';
+import 'package:flanki/core/sync/supabase_realtime_service.dart';
 import 'package:flanki/core/sync/supabase_sync_engine.dart';
 import 'package:flanki/core/sync/sync_replicator.dart';
 
@@ -163,6 +165,21 @@ void main() {
 
       replicator.stopRealtime();
       expect(replicator.isRealtimeActive, isFalse);
+    });
+
+    test('SupabaseRealtimeService suppresses self-echo for same nodeId', () {
+      final realtime = SupabaseRealtimeService(
+        localNodeIdProvider: () => 'node_local_1',
+      );
+      addTearDown(realtime.dispose);
+
+      final localHlc = Hlc.now('node_local_1').pack();
+      final remoteHlc = Hlc.now('node_remote_2').pack();
+
+      expect(realtime.shouldIgnoreSelfEcho(localHlc), isTrue);
+      expect(realtime.shouldIgnoreSelfEcho(remoteHlc), isFalse);
+      expect(realtime.shouldIgnoreSelfEcho(null), isFalse);
+      expect(realtime.shouldIgnoreSelfEcho(''), isFalse);
     });
   });
 }

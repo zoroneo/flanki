@@ -62,6 +62,11 @@ PullDeltasResponseDto _$PullDeltasResponseDtoFromJson(
           ?.map((e) => e as Map<String, dynamic>)
           .toList() ??
       [],
+  userSettings:
+      (json['user_settings'] as List<dynamic>?)
+          ?.map((e) => e as Map<String, dynamic>)
+          .toList() ??
+      [],
 );
 
 Map<String, dynamic> _$PullDeltasResponseDtoToJson(
@@ -74,6 +79,7 @@ Map<String, dynamic> _$PullDeltasResponseDtoToJson(
   'exam_submissions': instance.examSubmissions,
   'wrong_questions': instance.wrongQuestions,
   'user_media': instance.userMedia,
+  'user_settings': instance.userSettings,
 };
 
 _SyncIdPayload _$SyncIdPayloadFromJson(Map<String, dynamic> json) =>

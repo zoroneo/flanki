@@ -2,6 +2,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../models/card.dart';
 import '../../theme/app_tokens.dart';
+import '../flanki_hairline_card.dart';
 
 Color getAnkiFlagColor(BuildContext context, CardFlag flag) {
   final colors = context.colors;
@@ -30,6 +31,7 @@ String getAnkiFlagLabel(AppLocalizations l10n, CardFlag flag) {
   };
 }
 
+/// Responsive 8-option flag picker that fits 320px+ without horizontal overflow.
 class CardFlagSelector extends StatelessWidget {
   final CardFlag currentFlag;
   final ValueChanged<CardFlag> onSelectFlag;
@@ -43,77 +45,115 @@ class CardFlagSelector extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
 
     return Row(
-      mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        GestureDetector(
-          onTap: () => onSelectFlag(CardFlag.none),
-          child: Container(
-            width: AppDimensions.touchTargetMin,
-            height: AppDimensions.touchTargetMin,
-            alignment: Alignment.center,
-            child: Container(
-              width: AppSpacing.xxl,
-              height: AppSpacing.xxl,
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                border: Border.all(
-                  color: currentFlag == CardFlag.none
-                      ? theme.colorScheme.foreground
-                      : theme.colorScheme.border,
-                  width: currentFlag == CardFlag.none ? 2 : 1,
+        Expanded(
+          child: GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTap: () => onSelectFlag(CardFlag.none),
+            child: MouseRegion(
+              cursor: SystemMouseCursors.click,
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(
+                  minHeight: AppDimensions.touchTargetMin,
                 ),
-              ),
-              child: Icon(
-                LucideIcons.ban,
-                size: AppIconSize.sm,
-                color: currentFlag == CardFlag.none
-                    ? theme.colorScheme.foreground
-                    : theme.colorScheme.mutedForeground,
+                child: Center(
+                  child: Container(
+                    width: AppDimensions.statDividerHeight,
+                    height: AppDimensions.statDividerHeight,
+                    decoration: BoxDecoration(
+                      color: colors.surfaceSubtle,
+                      shape: BoxShape.circle,
+                      border: Border.all(
+                        color: currentFlag == CardFlag.none
+                            ? theme.colorScheme.foreground
+                            : colors.borderHairline,
+                        width: currentFlag == CardFlag.none
+                            ? AppDimensions.borderSelected
+                            : AppDimensions.hairline,
+                      ),
+                    ),
+                    child: Icon(
+                      LucideIcons.ban,
+                      size: AppIconSize.xsPlus,
+                      color: currentFlag == CardFlag.none
+                          ? theme.colorScheme.foreground
+                          : theme.colorScheme.mutedForeground,
+                    ),
+                  ),
+                ),
               ),
             ),
           ),
         ),
-        ...CardFlag.values.where((f) => f != CardFlag.none).map((flag) {
-          final isSelected = currentFlag == flag;
-          final c = getAnkiFlagColor(context, flag);
-
-          return GestureDetector(
-            onTap: () => onSelectFlag(flag),
-            child: Container(
-              width: AppDimensions.touchTargetMin,
-              height: AppDimensions.touchTargetMin,
-              alignment: Alignment.center,
-              child: Container(
-                width: AppSpacing.xxl,
-                height: AppSpacing.xxl,
-                decoration: BoxDecoration(
-                  color: c,
-                  shape: BoxShape.circle,
-                  border: isSelected
-                      ? Border.all(
-                          color: theme.colorScheme.foreground,
-                          width: AppDimensions.borderThick,
-                        )
-                      : Border.all(color: c, width: AppDimensions.borderFocus),
-                ),
-                child: isSelected
-                    ? const Icon(
-                        LucideIcons.check,
-                        size: AppIconSize.sm,
-                        color: AppColors.white,
-                      )
-                    : null,
-              ),
+        for (final flag in CardFlag.values.where((f) => f != CardFlag.none))
+          Expanded(
+            child: _FlagDotButton(
+              color: getAnkiFlagColor(context, flag),
+              isSelected: currentFlag == flag,
+              onTap: () => onSelectFlag(flag),
             ),
-          );
-        }),
+          ),
       ],
     );
   }
 }
 
+class _FlagDotButton extends StatelessWidget {
+  final Color color;
+  final bool isSelected;
+  final VoidCallback onTap;
+
+  const _FlagDotButton({
+    required this.color,
+    required this.isSelected,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: onTap,
+      child: MouseRegion(
+        cursor: SystemMouseCursors.click,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(
+            minHeight: AppDimensions.touchTargetMin,
+          ),
+          child: Center(
+            child: Container(
+              width: AppDimensions.statDividerHeight,
+              height: AppDimensions.statDividerHeight,
+              decoration: BoxDecoration(
+                color: color,
+                shape: BoxShape.circle,
+                border: isSelected
+                    ? Border.all(
+                        color: theme.colorScheme.foreground,
+                        width: AppDimensions.borderSelected,
+                      )
+                    : null,
+              ),
+              child: isSelected
+                  ? const Icon(
+                      LucideIcons.check,
+                      size: AppIconSize.xsPlus,
+                      color: AppColors.white,
+                    )
+                  : null,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// 2x2 hairline FSRS stats grid displaying Stability, Difficulty, Reps, Lapses.
 class CardFsrsStatsCard extends StatelessWidget {
   final CardModel card;
 
@@ -122,44 +162,102 @@ class CardFsrsStatsCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
+    final colors = context.colors;
 
-    return Card(
-      padding: AppEdgeInsets.all12,
-      filled: true,
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceAround,
+    final hDivider = Divider(
+      height: AppDimensions.hairline,
+      thickness: AppDimensions.hairline,
+      color: colors.borderHairline,
+    );
+
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.zero,
+      clipAntiAlias: true,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
         children: [
-          _StatMini(
-            label: l10n.stabilityLabel,
-            value: '${card.stability.toStringAsFixed(1)}d',
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(
+                  child: _StatCell(
+                    label: l10n.stabilityLabel,
+                    value: '${card.stability.toStringAsFixed(1)}d',
+                  ),
+                ),
+                Container(
+                  width: AppDimensions.hairline,
+                  color: colors.borderHairline,
+                ),
+                Expanded(
+                  child: _StatCell(
+                    label: l10n.difficultyLabel,
+                    value: card.difficulty.toStringAsFixed(1),
+                  ),
+                ),
+              ],
+            ),
           ),
-          _StatMini(
-            label: l10n.difficultyLabel,
-            value: card.difficulty.toStringAsFixed(1),
+          hDivider,
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(
+                  child: _StatCell(
+                    label: l10n.repsLabel,
+                    value: '${card.reps}',
+                  ),
+                ),
+                Container(
+                  width: AppDimensions.hairline,
+                  color: colors.borderHairline,
+                ),
+                Expanded(
+                  child: _StatCell(
+                    label: l10n.lapsesLabel,
+                    value: '${card.lapses}',
+                  ),
+                ),
+              ],
+            ),
           ),
-          _StatMini(label: l10n.repsLabel, value: '${card.reps}'),
-          _StatMini(label: l10n.lapsesLabel, value: '${card.lapses}'),
         ],
       ),
     );
   }
 }
 
-class _StatMini extends StatelessWidget {
+class _StatCell extends StatelessWidget {
   final String label;
   final String value;
 
-  const _StatMini({required this.label, required this.value});
+  const _StatCell({required this.label, required this.value});
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    return Column(
-      children: [
-        Text(value, style: theme.typography.semiBold),
-        AppGaps.v2,
-        Text(label, style: context.textStyles.captionMuted),
-      ],
+    return Padding(
+      padding: AppEdgeInsets.h16v12,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Text(
+            label,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: context.textStyles.xSmallMuted,
+          ),
+          AppGaps.v2,
+          Text(
+            value,
+            style: context.textStyles.code.copyWith(
+              fontWeight: FontWeight.w700,
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

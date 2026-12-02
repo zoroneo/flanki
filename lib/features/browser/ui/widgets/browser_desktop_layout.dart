@@ -131,10 +131,7 @@ class BrowserDesktopLayout extends StatelessWidget {
                     width: AppDimensions.touchTargetMin,
                     height: AppDimensions.touchTargetMin,
                     child: IconButton.primary(
-                      icon: const Icon(
-                        LucideIcons.plus,
-                        size: AppIconSize.md,
-                      ),
+                      icon: const Icon(LucideIcons.plus, size: AppIconSize.md),
                       onPressed: () => context.push(AppRoutes.editor),
                     ),
                   ),
