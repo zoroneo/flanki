@@ -134,6 +134,14 @@ class ExamTakingScreen extends HookConsumerWidget {
     );
 
     final isDesktop = context.isDesktop;
+    final stageScrollController = useScrollController();
+
+    useEffect(() {
+      if (stageScrollController.hasClients) {
+        stageScrollController.jumpTo(0);
+      }
+      return null;
+    }, [currentIndex]);
 
     final questionStage = Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -150,6 +158,7 @@ class ExamTakingScreen extends HookConsumerWidget {
           ),
         Expanded(
           child: SingleChildScrollView(
+            controller: stageScrollController,
             padding: EdgeInsets.symmetric(
               horizontal: isDesktop ? AppSpacing.none : AppSpacing.pageMobile,
               vertical: AppSpacing.smPlus,

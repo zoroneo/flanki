@@ -7,19 +7,72 @@
   "coreConcept": "<b>1. Phân loại 3 thì của câu điều kiện (IF):</b><br/>• <b>IF Loại 1 (Tương lai):</b> Diễn tả sự việc có khả năng xảy ra ở tương lai.<br/>• <b>IF Loại 2 (Quá khứ):</b> Diễn tả sự việc <b>không có thật ở hiện tại</b>.<br/>• <b>IF Loại 3 (Quá khứ hoàn thành):</b> Diễn tả sự việc <b>không có thật ở quá khứ</b>.<br/><br/><b>2. Quy tắc đảo ngữ thay thế IF:</b><br/>• <code>SHOULD</code> chỉ được thay thế cho <code>IF</code> khi <code>IF</code> ở <b>loại 1</b>.<br/>• <code>WERE</code> chỉ được thay thế cho <code>IF</code> khi <code>IF</code> ở <b>loại 2</b>.<br/>• <code>HAD</code> chỉ được thay thế cho <code>IF</code> khi <code>IF</code> ở <b>loại 3</b>.<br/><br/><b>3. Các liên từ thay thế IF (đứng đầu câu + S + V):</b><br/>• <code>IF</code> (Nếu) = <code>AS LONG AS</code> = <code>ASSUMING</code> (Giả sử) = <code>PROVIDING THAT</code> = <code>SUPPOSING</code> + <code>S + V</code>.<br/>• <code>IF (NOT)</code> = <code>UNLESS + S + V</code> (mang nghĩa <i>nếu không</i>).",
   "contrastMatrix": {
     "left": {
-      "example": "If he has free time, he will play tennis.",
-      "meaning": "Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt.",
-      "nature": "Giữ nguyên liên từ IF (hoặc từ thay thế như As long as, Providing that, Unless) đứng trước S + V ở mệnh đề điều kiện.",
+      "title": "Câu điều kiện thường (Dùng IF)",
       "subtitle": "IF + S + V, S + Modal + V",
-      "title": "Câu điều kiện thường (Dùng IF)"
+      "nature": "Giữ nguyên liên từ <code>IF</code> (hoặc <code>As long as, Providing that, Unless</code>) đứng trước <code>S + V</code> ở mệnh đề điều kiện.",
+      "example": "<u>If</u> he has free time, he will play tennis.",
+      "meaning": "Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt."
     },
     "right": {
-      "example": "Should he have free time, he will play tennis.",
-      "meaning": "Nghĩa tương đương câu IF thường nhưng trang trọng hơn; không dùng lại IF khi đã đảo ngữ.",
-      "nature": "Lược bỏ IF, đưa SHOULD (loại 1), WERE (loại 2, thêm TO trước V thường) hoặc HAD (loại 3) lên đầu câu trước chủ ngữ S.",
+      "title": "Đảo ngữ điều kiện (Bỏ IF)",
       "subtitle": "SHOULD / WERE / HAD + S + ...",
-      "title": "Đảo ngữ điều kiện (Bỏ IF)"
-    }
+      "nature": "Lược bỏ <code>IF</code>, đưa <code>SHOULD</code> (loại 1), <code>WERE</code> (loại 2) hoặc <code>HAD</code> (loại 3) lên đầu câu trước chủ ngữ S.",
+      "example": "<u>Should</u> he have free time, he will play tennis.",
+      "meaning": "Nghĩa tương đương câu IF thường nhưng trang trọng hơn; không dùng lại IF."
+    },
+    "pairs": [
+      {
+        "label": "Câu IF thường vs Đảo ngữ bỏ IF",
+        "left": {
+          "title": "Câu điều kiện thường (Dùng IF)",
+          "subtitle": "IF + S + V, S + Modal + V",
+          "nature": "Giữ nguyên liên từ <code>IF</code> (hoặc <code>As long as, Providing that, Unless</code>) đứng trước <code>S + V</code> ở mệnh đề điều kiện.",
+          "example": "<u>If</u> he has free time, he will play tennis.",
+          "meaning": "Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt."
+        },
+        "right": {
+          "title": "Đảo ngữ điều kiện (Bỏ IF)",
+          "subtitle": "SHOULD / WERE / HAD + S + ...",
+          "nature": "Lược bỏ <code>IF</code>, đưa <code>SHOULD</code> (loại 1), <code>WERE</code> (loại 2) hoặc <code>HAD</code> (loại 3) lên đầu câu trước chủ ngữ S.",
+          "example": "<u>Should</u> he have free time, he will play tennis.",
+          "meaning": "Nghĩa tương đương câu IF thường nhưng trang trọng hơn; không dùng lại IF."
+        }
+      },
+      {
+        "label": "Đảo ngữ SHOULD vs WERE / HAD",
+        "left": {
+          "title": "Đảo ngữ Loại 1 (SHOULD)",
+          "subtitle": "SHOULD + S + V_bare, S + will/can/may + V_bare",
+          "nature": "<code>SHOULD</code> chỉ thay cho <code>IF</code> loại 1 (tương lai), nên vế chính dùng <code>will / can / may + V_bare</code> hoặc mệnh lệnh <code>Please + V_bare</code> (KHÔNG dùng <code>would</code>).",
+          "example": "<u>Should</u> you need help, please <u>contact</u> our support desk.",
+          "meaning": "Nếu bạn cần hỗ trợ, vui lòng liên hệ bộ phận hỗ trợ."
+        },
+        "right": {
+          "title": "Đảo ngữ Loại 2 (WERE) & Loại 3 (HAD)",
+          "subtitle": "WERE + S + to-V/Adj | HAD + S + V3/ed",
+          "nature": "<code>WERE</code> thay cho <code>IF</code> loại 2 (với V thường bắt buộc có <code>TO</code>: <code>Were + S + to V</code>; vế sau <code>would + V0</code>). <code>HAD</code> thay cho <code>IF</code> loại 3 (vế sau <code>would have + V3/ed</code>).",
+          "example": "<u>Were</u> I <u>to learn</u> Russian, I would read it. / <u>Had</u> he trained, he would have won.",
+          "meaning": "Phân biệt rõ thiếu <code>to</code> ở loại 2 và sai thì <code>would have V3</code> ở loại 3."
+        }
+      },
+      {
+        "label": "IF / AS LONG AS vs UNLESS",
+        "left": {
+          "title": "Liên từ điều kiện thuận (= IF)",
+          "subtitle": "AS LONG AS = ASSUMING = PROVIDING THAT = SUPPOSING",
+          "nature": "Các cụm này đều mang nghĩa <i>nếu / miễn là / giả sử</i>, đứng đầu câu <code>+ S + V</code> thay thế trực tiếp cho <code>IF</code>.",
+          "example": "<u>Providing that</u> the contract is signed today, delivery starts Monday.",
+          "meaning": "Miễn là hợp đồng được ký hôm nay, việc giao hàng sẽ bắt đầu vào thứ Hai."
+        },
+        "right": {
+          "title": "UNLESS (= IF ... NOT)",
+          "subtitle": "UNLESS + S + V (thể khẳng định)",
+          "nature": "<code>UNLESS</code> đã mang sẵn nghĩa phủ định (<i>nếu không / trừ phi</i>), nên tuyệt đối <b>KHÔNG dùng phủ định</b> ngay sau <code>UNLESS</code>.",
+          "example": "<u>Unless</u> you <u>hurry</u> (KHÔNG dùng <s>don't hurry</s>), you will miss the train.",
+          "meaning": "Nếu bạn không nhanh lên, bạn sẽ lỡ chuyến tàu."
+        }
+      }
+    ]
   },
   "formulas": {
     "ifType1": "<b>Thường:</b> <code>IF + S + PRESENT SIMPLE, S + WILL / CAN / MAY + V_BARE</code><br/><b>Đảo ngữ:</b> <code>SHOULD + S + V_BARE, PLEASE + V_BARE / S + WILL / CAN / MAY + V_BARE</code><br/><i>Ex:</i> <code>Should he have free time, he'll play tennis.</code> (Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt.)",

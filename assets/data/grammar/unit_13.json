@@ -7,19 +7,89 @@
   "coreConcept": "<b>1. Từ nối theo cặp (Correlative Conjunctions):</b><br/>• <code>NOT ONLY ... BUT ALSO ...</code> / <code>NOT ONLY ... BUT ... AS WELL</code>: <i>Không những ... mà còn</i>.<br/>• <code>EITHER ... OR ...</code>: <i>Hoặc ... hoặc</i> (chọn 1 trong 2) | <code>NEITHER ... NOR ...</code>: <i>Không ... cũng không</i> (0 trong 2).<br/>• <code>BOTH ... AND ...</code>: <i>Cả hai</i> | <code>WHETHER ... OR ...</code>: <i>Liệu rằng ... hay không</i>.<br/><br/><b>2. Liên từ điều kiện (IF / UNLESS) &amp; Đảo ngữ:</b><br/>• <b>IF Loại 1</b> (tương lai) → đảo ngữ bằng <code>SHOULD + S + V_BARE</code>; <b>IF Loại 2</b> (không thật ở hiện tại) → đảo ngữ bằng <code>WERE + S + (TO-V / ADJ)</code>; <b>IF Loại 3</b> (không thật ở quá khứ) → đảo ngữ bằng <code>HAD + S + V3/VED</code>.<br/>• Liên từ thay thế <code>IF</code> (đứng đầu câu <code>+ S + V</code>): <code>AS LONG AS</code> = <code>ASSUMING</code> = <code>PROVIDING THAT</code> = <code>SUPPOSING</code>. Riêng <code>UNLESS = IF ... NOT</code> (không dùng phủ định ngay sau <code>UNLESS</code>).<br/><br/><b>3. Phân biệt Liên từ (+ S + V) và Giới từ (+ Noun / V-ing):</b><br/>• <b>Nhượng bộ (Mặc dù):</b> <code>ALTHOUGH / THOUGH / EVEN IF / EVEN THOUGH + S + V</code> <b>≠</b> <code>DESPITE / IN SPITE OF / NOTWITHSTANDING + NOUN / V-ING</code>.<br/>• <b>Nguyên nhân (Bởi vì):</b> <code>BECAUSE / SINCE / AS / GIVEN THAT / NOW THAT / SEEING THAT + S + V</code> <b>≠</b> <code>BECAUSE OF / OWING TO / DUE TO / GIVEN + NOUN / V-ING</code>.<br/><br/><b>4. Trạng từ liên kết (. ..., S + V) &amp; Cấu trúc chuyển ý:</b><br/>• <b>Tương phản (Tuy nhiên):</b> <code>. HOWEVER / NONETHELESS / NEVERTHELESS, S + V</code>. Dạng mang nghĩa <i>Dù</i>: <code>HOWEVER + ADJ + S + V trạng thái</code> hoặc <code>HOWEVER + ADV + S + V thường</code>.<br/>• <b>Kết quả (Vì vậy) &amp; Mục đích (Để):</b> <code>. THEREFORE / ACCORDINGLY / CONSEQUENTLY / THUS, S + V</code>; <code>HENCE / THUS + NOUN / V-ING</code>. <code>SO</code> (vì vậy) và <code>SO THAT</code> (để) luôn <b>ưu tiên Modal Verb</b> (<code>can/could/will/would/may/might/should/must + V_bare</code>).<br/>• <b>Bổ sung (Hơn thế nữa / Ngoài ra):</b> Trạng từ liên kết <code>. MOREOVER / BESIDES / FURTHERMORE / ADDITIONALLY, S + V</code> <b>≠</b> Giới từ <code>IN ADDITION TO / BESIDES + N / V-ING, S + V</code>.<br/><br/><b>5. Phân biệt BESIDE / BESIDES &amp; Từ nối nâng cao:</b><br/>• <code>BESIDE + N (vị trí)</code> = <i>bên cạnh</i> <b>≠</b> <code>BESIDES (+ N / , S + V)</code> = <i>ngoài ra, hơn thế nữa</i>.<br/>• Từ nối nâng cao: dịch nghĩa logic 2 vế kết hợp xét cấu trúc sau chỗ trống (<code>+ S + V</code>, <code>+ N/V-ing</code>, <code>+ V_bare</code> hoặc dấu câu <code>; ...,</code>), đặc biệt chú ý <code>WHEREAS</code> nối 2 mệnh đề <b>phải cùng 1 thì</b>.",
   "contrastMatrix": {
     "left": {
-      "example": "Although / Because / In case / While + S + V",
-      "meaning": "Dùng khi ngay sau chỗ trống có đủ Chủ ngữ + Động từ chia thì.",
-      "nature": "Nối trực tiếp 2 mệnh đề với nhau (không cần tách câu).",
+      "title": "Liên từ (Conjunctions)",
       "subtitle": "Theo sau bởi Mệnh đề (S + V)",
-      "title": "Liên từ (Conjunctions)"
+      "nature": "Nối trực tiếp 2 mệnh đề với nhau: <code>Although / Though / Even though</code>, <code>Because / Since / As / Given that</code>, <code>In case</code> + <code>S + V</code>.",
+      "example": "<u>Although</u> it rained heavily, the outdoor event continued.",
+      "meaning": "Dùng khi ngay sau chỗ trống có đủ Chủ ngữ + Động từ chia thì."
     },
     "right": {
-      "example": "Despite / Because of / In case of / In addition to + Noun / V-ing",
-      "meaning": "Dùng khi sau chỗ trống chỉ có Cụm danh từ, Đại từ hoặc V-ing.",
-      "nature": "Chỉ đi kèm cụm danh từ hoặc danh động từ, không đi với động từ chia thì.",
+      "title": "Giới từ (Prepositions)",
       "subtitle": "Theo sau bởi Danh từ / V-ing",
-      "title": "Giới từ (Prepositions)"
-    }
+      "nature": "Chỉ đi kèm cụm danh từ, đại từ hoặc V-ing (không viết <code>despite of</code>): <code>Despite / In spite of</code>, <code>Because of / Due to / Owing to / Given</code>, <code>In case of</code>.",
+      "example": "<u>Despite</u> the heavy rain, the outdoor event continued.",
+      "meaning": "Dùng khi sau chỗ trống chỉ có Cụm danh từ hoặc V-ing."
+    },
+    "pairs": [
+      {
+        "label": "Liên từ vs Giới từ",
+        "left": {
+          "title": "Liên từ (Conjunctions)",
+          "subtitle": "Theo sau bởi Mệnh đề (S + V)",
+          "nature": "Nối trực tiếp 2 mệnh đề với nhau: <code>Although / Though / Even though</code>, <code>Because / Since / As / Given that</code>, <code>In case</code> + <code>S + V</code>.",
+          "example": "<u>Although</u> it rained heavily, the outdoor event continued.",
+          "meaning": "Dùng khi ngay sau chỗ trống có đủ Chủ ngữ + Động từ chia thì."
+        },
+        "right": {
+          "title": "Giới từ (Prepositions)",
+          "subtitle": "Theo sau bởi Danh từ / V-ing",
+          "nature": "Chỉ đi kèm cụm danh từ, đại từ hoặc V-ing (không viết <code>despite of</code>): <code>Despite / In spite of</code>, <code>Because of / Due to / Owing to / Given</code>, <code>In case of</code>.",
+          "example": "<u>Despite</u> the heavy rain, the outdoor event continued.",
+          "meaning": "Dùng khi sau chỗ trống chỉ có Cụm danh từ hoặc V-ing."
+        }
+      },
+      {
+        "label": "Liên từ vs Trạng từ liên kết",
+        "left": {
+          "title": "Liên từ nối 2 mệnh đề",
+          "subtitle": "S + V, conj S + V | Conj S + V, S + V",
+          "nature": "Liên từ như <code>Although</code>, <code>Because</code>, <code>While</code>, <code>So</code>, <code>Whereas</code> nối 2 mệnh đề trong cùng một câu chỉ cần dấu phẩy.",
+          "example": "Sales increased in Asia, <u>whereas</u> costs dropped in Europe.",
+          "meaning": "Hai mệnh đề nối với nhau trực tiếp; lưu ý <code>whereas</code> phải cùng 1 thì."
+        },
+        "right": {
+          "title": "Trạng từ liên kết (. ..., / ; ...,)",
+          "subtitle": ". HOWEVER / THEREFORE / OTHERWISE, S + V",
+          "nature": "<code>However</code>, <code>Therefore</code>, <code>Moreover</code>, <code>Besides</code>, <code>Otherwise</code>, <code>Meanwhile</code>, <code>Subsequently</code> không nối bằng dấu phẩy đơn; phải tách câu bằng <code>.</code> hoặc <code>;</code> và có <code>,</code> phía sau.",
+          "example": "Submit the form by Friday<u>; otherwise,</u> it will be rejected.",
+          "meaning": "Nộp biểu mẫu trước thứ Sáu; nếu không, nó sẽ bị từ chối."
+        }
+      },
+      {
+        "label": "Từ nối theo cặp",
+        "left": {
+          "title": "EITHER ... OR · BOTH ... AND · WHETHER ... OR",
+          "subtitle": "Chọn 1 trong 2 / Cả 2 / Liệu rằng",
+          "nature": "<code>EITHER ... OR</code> (1 trong 2), <code>BOTH ... AND</code> (cả 2), <code>WHETHER ... OR</code> (liệu rằng... hay không). Phải khớp đúng từ đi cặp.",
+          "example": "You can <u>either</u> email the form <u>or</u> drop it off in person.",
+          "meaning": "Bạn có thể gửi email biểu mẫu hoặc nộp trực tiếp."
+        },
+        "right": {
+          "title": "NEITHER ... NOR · NOT ONLY ... BUT ALSO",
+          "subtitle": "0 trong 2 / Không những ... mà còn",
+          "nature": "<code>NEITHER ... NOR</code> (0 cái nào trong 2 cái — không dùng kèm <code>or</code>). <code>NOT ONLY ... BUT ALSO</code> (hoặc <code>BUT ... AS WELL</code>).",
+          "example": "<u>Neither</u> John <u>nor</u> Mary attended yesterday's briefing.",
+          "meaning": "Cả John lẫn Mary đều không tham dự buổi họp hôm qua."
+        }
+      },
+      {
+        "label": "Điều kiện & Mục đích",
+        "left": {
+          "title": "IF / AS LONG AS · SO THAT (+ Modal)",
+          "subtitle": "Điều kiện thuận & Mục đích có mệnh đề",
+          "nature": "<code>IF = AS LONG AS = ASSUMING = PROVIDING THAT</code> (+ S + V). <code>SO THAT = IN ORDER THAT + S + V</code> luôn ưu tiên đi kèm Modal Verb (<code>can/will/would...</code>).",
+          "example": "<u>Providing that</u> funding is approved, construction begins in May.",
+          "meaning": "Miễn là nguồn vốn được phê duyệt, việc xây dựng sẽ bắt đầu vào tháng 5."
+        },
+        "right": {
+          "title": "UNLESS / Đảo ngữ IF · IN ORDER TO (+ V0)",
+          "subtitle": "Trừ phi / Bỏ IF / Mục đích + V nguyên mẫu",
+          "nature": "<code>UNLESS = IF ... NOT</code> (không dùng phủ định sau <code>unless</code>). Đảo ngữ <code>SHOULD</code> (loại 1), <code>WERE</code> (loại 2), <code>HAD</code> (loại 3). Mục đích + V0 dùng <code>IN ORDER TO / SO AS TO</code>.",
+          "example": "<u>Should</u> you need assistance, please contact the front desk.",
+          "meaning": "Nếu bạn cần hỗ trợ, vui lòng liên hệ quầy lễ tân (đảo ngữ loại 1)."
+        }
+      }
+    ]
   },
   "formulas": {
     "correlativeConjunctions": "<code>NOT ONLY ... BUT ALSO ...</code> / <code>NOT ONLY ... BUT ... AS WELL</code> <i>(Không những ... mà còn)</i><br/><code>EITHER ... OR ...</code> <i>(1 trong 2)</i> | <code>NEITHER ... NOR ...</code> <i>(0 trong 2)</i><br/><code>BOTH ... AND ...</code> <i>(cả 2)</i> | <code>WHETHER ... OR ...</code> <i>(liệu rằng ... hay không)</i>",

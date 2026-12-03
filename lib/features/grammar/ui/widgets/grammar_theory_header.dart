@@ -62,7 +62,10 @@ class GrammarTheoryAppBar extends StatelessWidget {
               child: GhostButton(
                 size: ButtonSize.small,
                 alignment: Alignment.center,
-                leading: const Icon(LucideIcons.arrowLeft, size: AppIconSize.md),
+                leading: const Icon(
+                  LucideIcons.arrowLeft,
+                  size: AppIconSize.md,
+                ),
                 onPressed: () {
                   if (context.canPop()) context.pop();
                 },
@@ -363,6 +366,7 @@ class GrammarTheoryDesktopLayout extends StatelessWidget {
   final GrammarRepository repo;
   final GrammarUnit unit;
   final int activeSection;
+  final ScrollController scrollController;
   final GlobalKey conceptKey;
   final GlobalKey formulasKey;
   final GlobalKey trapsKey;
@@ -374,6 +378,7 @@ class GrammarTheoryDesktopLayout extends StatelessWidget {
     required this.repo,
     required this.unit,
     required this.activeSection,
+    required this.scrollController,
     required this.conceptKey,
     required this.formulasKey,
     required this.trapsKey,
@@ -418,6 +423,7 @@ class GrammarTheoryDesktopLayout extends StatelessWidget {
               AppGaps.h32,
               Expanded(
                 child: SingleChildScrollView(
+                  controller: scrollController,
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [

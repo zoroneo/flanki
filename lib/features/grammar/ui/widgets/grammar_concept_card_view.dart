@@ -32,6 +32,8 @@ class GrammarConceptCardView extends StatelessWidget {
       unit.contrastMatrix,
     );
 
+    final contentPad = isMobile ? AppEdgeInsets.h16 : AppEdgeInsets.zero;
+
     // Fallback if content doesn't match standard multi-part format
     if (parts.length < 2) {
       return Column(
@@ -43,17 +45,26 @@ class GrammarConceptCardView extends StatelessWidget {
               contrastData: unit.contrastMatrix,
               isMobile: isMobile,
             ),
-            AppGaps.v12,
+            AppGaps.v16,
+            Padding(
+              padding: contentPad,
+              child: Divider(
+                height: 1,
+                thickness: 1,
+                color: colors.borderHairline,
+              ),
+            ),
+            AppGaps.v16,
           ],
-          Card(
-            padding: isMobile ? AppEdgeInsets.h12v8 : AppEdgeInsets.all20,
+          Padding(
+            padding: contentPad,
             child: RichCardContent(
               content: unit.coreConcept,
               crossAxisAlignment: CrossAxisAlignment.start,
               textAlign: TextAlign.start,
               textStyle: TextStyle(
-                fontSize: isMobile ? AppTypography.nav : AppTypography.base,
-                height: 1.5,
+                fontSize: isMobile ? AppTypography.small : AppTypography.base,
+                height: AppTypography.lineHeightBody,
                 color: theme.colorScheme.foreground,
               ),
             ),
@@ -62,8 +73,9 @@ class GrammarConceptCardView extends StatelessWidget {
       );
     }
 
-    final startsWithNumbered = RegExp(r'^(?:<b>)?\d+\.\s')
-        .hasMatch(parts.first.trim());
+    final startsWithNumbered = RegExp(
+      r'^(?:<b>)?\d+\.\s',
+    ).hasMatch(parts.first.trim());
     final leadIntro = startsWithNumbered ? '' : parts.first.trim();
     final sections = startsWithNumbered ? parts : parts.sublist(1);
 
@@ -71,7 +83,16 @@ class GrammarConceptCardView extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         if (leadIntro.isNotEmpty) ...[
-          _buildLeadTakeawayCard(context, theme, colors, l10n, leadIntro),
+          Padding(
+            padding: contentPad,
+            child: _buildLeadTakeawayCard(
+              context,
+              theme,
+              colors,
+              l10n,
+              leadIntro,
+            ),
+          ),
           AppGaps.v12,
         ],
         if (hasContrast) ...[
@@ -80,19 +101,40 @@ class GrammarConceptCardView extends StatelessWidget {
             contrastData: unit.contrastMatrix,
             isMobile: isMobile,
           ),
-          AppGaps.v12,
+          AppGaps.v16,
         ],
-        _ExpandableDetailSection(
-          sections: sections,
-          isMobile: isMobile,
-          theme: theme,
-          colors: colors,
-        ),
+        for (var i = 0; i < sections.length; i++) ...[
+          if (i > 0 || hasContrast || leadIntro.isNotEmpty)
+            Padding(
+              padding: contentPad,
+              child: Divider(
+                height: 1,
+                thickness: 1,
+                color: colors.borderHairline,
+              ),
+            ),
+          Padding(
+            padding: EdgeInsets.symmetric(
+              horizontal: isMobile ? AppSpacing.md : 0,
+              vertical: isMobile ? AppSpacing.smPlus : AppSpacing.md,
+            ),
+            child: RichCardContent(
+              content: sections[i].trim().replaceAll('\n', '<br/>'),
+              crossAxisAlignment: CrossAxisAlignment.start,
+              textAlign: TextAlign.start,
+              textStyle: TextStyle(
+                fontSize: isMobile ? AppTypography.small : AppTypography.base,
+                height: AppTypography.lineHeightBody,
+                color: theme.colorScheme.foreground,
+              ),
+            ),
+          ),
+        ],
       ],
     );
   }
 
-  /// Elegant callout card for the core mindset takeaway
+  /// Callout well for the core mindset takeaway
   Widget _buildLeadTakeawayCard(
     BuildContext context,
     ThemeData theme,
@@ -129,167 +171,6 @@ class GrammarConceptCardView extends StatelessWidget {
             ),
           ),
         ],
-      ),
-    );
-  }
-}
-
-/// Expandable accordion section to prevent wall-of-text fatigue.
-/// Collapsed by default so user sees interactive visual tools first.
-class _ExpandableDetailSection extends StatefulWidget {
-  final List<String> sections;
-  final bool isMobile;
-  final ThemeData theme;
-  final AppColorsExtension colors;
-
-  const _ExpandableDetailSection({
-    required this.sections,
-    required this.isMobile,
-    required this.theme,
-    required this.colors,
-  });
-
-  @override
-  State<_ExpandableDetailSection> createState() =>
-      _ExpandableDetailSectionState();
-}
-
-class _ExpandableDetailSectionState extends State<_ExpandableDetailSection> {
-  late bool _isExpanded;
-
-  @override
-  void initState() {
-    super.initState();
-    _isExpanded = !widget.isMobile;
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = widget.theme;
-    final colors = widget.colors;
-    final isMobile = widget.isMobile;
-
-    if (!isMobile) {
-      // Desktop: Render flat cards directly on the canvas without outer container border or accordion button
-      return Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: widget.sections.asMap().entries.map((entry) {
-          final index = entry.key;
-          final content = entry.value.trim();
-          return Padding(
-            padding: const EdgeInsets.only(bottom: AppSpacing.md),
-            child: _buildSectionCard(
-              context,
-              theme,
-              colors,
-              index,
-              content,
-              false,
-            ),
-          );
-        }).toList(),
-      );
-    }
-
-    // Mobile: Clean subtle toggle + borderless section wells
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        GestureDetector(
-          onTap: () => setState(() => _isExpanded = !_isExpanded),
-          behavior: HitTestBehavior.opaque,
-          child: Container(
-            padding: AppEdgeInsets.h16v12,
-            decoration: BoxDecoration(
-              color: colors.surfaceSubtle,
-              borderRadius: AppRadius.borderLg,
-            ),
-            child: Row(
-              children: [
-                Icon(
-                  LucideIcons.bookOpen,
-                  size: AppIconSize.sm,
-                  color: theme.colorScheme.foreground,
-                ),
-                AppGaps.h8,
-                Expanded(
-                  child: Text(
-                    context.l10n.grammarReadDetailedTheory(
-                      widget.sections.length,
-                    ),
-                    style: TextStyle(
-                      fontSize: AppTypography.small,
-                      fontWeight: FontWeight.w600,
-                      color: theme.colorScheme.foreground,
-                    ),
-                  ),
-                ),
-                Icon(
-                  _isExpanded ? LucideIcons.chevronUp : LucideIcons.chevronDown,
-                  size: AppIconSize.sm,
-                  color: theme.colorScheme.mutedForeground,
-                ),
-              ],
-            ),
-          ),
-        ),
-        AnimatedSize(
-          duration: AppDurations.normal,
-          curve: Curves.easeInOut,
-          alignment: Alignment.topCenter,
-          child: _isExpanded
-              ? Padding(
-                  padding: const EdgeInsets.only(top: AppSpacing.smPlus),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: widget.sections.asMap().entries.map((entry) {
-                      final index = entry.key;
-                      final content = entry.value.trim();
-                      return Padding(
-                        padding: const EdgeInsets.only(
-                          bottom: AppSpacing.smPlus,
-                        ),
-                        child: _buildSectionCard(
-                          context,
-                          theme,
-                          colors,
-                          index,
-                          content,
-                          isMobile,
-                        ),
-                      );
-                    }).toList(),
-                  ),
-                )
-              : const SizedBox.shrink(),
-        ),
-      ],
-    );
-  }
-
-  Widget _buildSectionCard(
-    BuildContext context,
-    ThemeData theme,
-    AppColorsExtension colors,
-    int index,
-    String content,
-    bool isMobile,
-  ) {
-    return Container(
-      padding: isMobile ? AppEdgeInsets.all16 : AppEdgeInsets.all20,
-      decoration: BoxDecoration(
-        color: colors.surfaceSubtle,
-        borderRadius: AppRadius.borderLg,
-      ),
-      child: RichCardContent(
-        content: content.replaceAll('\n', '<br/>'),
-        crossAxisAlignment: CrossAxisAlignment.start,
-        textAlign: TextAlign.start,
-        textStyle: TextStyle(
-          fontSize: isMobile ? AppTypography.small : AppTypography.base,
-          height: AppTypography.lineHeightBody,
-          color: theme.colorScheme.foreground,
-        ),
       ),
     );
   }

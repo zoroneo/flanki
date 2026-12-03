@@ -61,11 +61,7 @@ class GrammarPracticeHeader extends ConsumerWidget {
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text(
-                      l10n.grammarExitConfirm,
-                      maxLines: 1,
-                      softWrap: false,
-                    ),
+                    Text(l10n.grammarExitConfirm, maxLines: 1, softWrap: false),
                     AppGaps.h6,
                     Container(
                       padding: const EdgeInsets.symmetric(

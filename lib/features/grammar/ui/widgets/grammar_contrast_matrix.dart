@@ -1,6 +1,8 @@
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/rich_card_content.dart';
 import '../../models/grammar_models.dart';
 
 class ContrastAspect {
@@ -23,8 +25,9 @@ class ContrastAspect {
   });
 }
 
-/// Adaptive side-by-side comparison matrix contrasting two grammatical concepts.
-class GrammarContrastMatrix extends StatelessWidget {
+/// Adaptive side-by-side comparison matrix contrasting grammatical concepts.
+/// Supports multiple switchable pairs via a horizontal pill selector.
+class GrammarContrastMatrix extends HookWidget {
   final String unitId;
   final GrammarContrastData? contrastData;
   final bool isMobile;
@@ -40,57 +43,65 @@ class GrammarContrastMatrix extends StatelessWidget {
     return data != null || unitId == 'test_structured_concept';
   }
 
-  (ContrastAspect, ContrastAspect)? _resolveAspects(
-    AppColorsExtension colors,
-    AppLocalizations l10n,
-  ) {
+  List<({String label, ContrastAspect left, ContrastAspect right})>
+  _resolvePairs(AppColorsExtension colors, AppLocalizations l10n) {
     if (contrastData != null) {
-      return (
-        ContrastAspect(
-          title: contrastData!.left.title,
-          subtitle: contrastData!.left.subtitle,
-          nature: contrastData!.left.nature,
-          example: contrastData!.left.example,
-          meaning: contrastData!.left.meaning,
-          color: colors.success,
-          icon: LucideIcons.circleCheck,
-        ),
-        ContrastAspect(
-          title: contrastData!.right.title,
-          subtitle: contrastData!.right.subtitle,
-          nature: contrastData!.right.nature,
-          example: contrastData!.right.example,
-          meaning: contrastData!.right.meaning,
-          color: colors.info,
-          icon: LucideIcons.arrowLeftRight,
-        ),
-      );
+      return contrastData!.resolvedPairs
+          .map(
+            (p) => (
+              label: p.label.isNotEmpty
+                  ? p.label
+                  : '${p.left.title} vs ${p.right.title}',
+              left: ContrastAspect(
+                title: p.left.title,
+                subtitle: p.left.subtitle,
+                nature: p.left.nature,
+                example: p.left.example,
+                meaning: p.left.meaning,
+                color: colors.success,
+                icon: LucideIcons.circleCheck,
+              ),
+              right: ContrastAspect(
+                title: p.right.title,
+                subtitle: p.right.subtitle,
+                nature: p.right.nature,
+                example: p.right.example,
+                meaning: p.right.meaning,
+                color: colors.info,
+                icon: LucideIcons.arrowLeftRight,
+              ),
+            ),
+          )
+          .toList(growable: false);
     }
 
     if (unitId == 'test_structured_concept') {
-      return (
-        ContrastAspect(
-          title: l10n.grammarPresentSimple,
-          subtitle: 'Fact / Permanent',
-          nature: l10n.grammarPresentSimpleNature,
-          example: "'I live in Hanoi'",
-          meaning: l10n.grammarPresentSimpleMeaning,
-          color: colors.success,
-          icon: LucideIcons.shieldCheck,
+      return [
+        (
+          label: '',
+          left: ContrastAspect(
+            title: l10n.grammarPresentSimple,
+            subtitle: 'Fact / Permanent',
+            nature: l10n.grammarPresentSimpleNature,
+            example: "'I live in Hanoi'",
+            meaning: l10n.grammarPresentSimpleMeaning,
+            color: colors.success,
+            icon: LucideIcons.shieldCheck,
+          ),
+          right: ContrastAspect(
+            title: l10n.grammarPresentContinuous,
+            subtitle: 'Temporary / Trend',
+            nature: l10n.grammarPresentContinuousNature,
+            example: "'I am living in Hanoi'",
+            meaning: l10n.grammarPresentContinuousMeaning,
+            color: colors.info,
+            icon: LucideIcons.activity,
+          ),
         ),
-        ContrastAspect(
-          title: l10n.grammarPresentContinuous,
-          subtitle: 'Temporary / Trend',
-          nature: l10n.grammarPresentContinuousNature,
-          example: "'I am living in Hanoi'",
-          meaning: l10n.grammarPresentContinuousMeaning,
-          color: colors.info,
-          icon: LucideIcons.activity,
-        ),
-      );
+      ];
     }
 
-    return null;
+    return const [];
   }
 
   @override
@@ -100,29 +111,64 @@ class GrammarContrastMatrix extends StatelessWidget {
     final l10n = context.l10n;
     final isDark = theme.brightness == Brightness.dark;
 
-    final aspects = _resolveAspects(colors, l10n);
-    if (aspects == null) {
+    final selectedIndex = useState<int>(0);
+    useEffect(() {
+      selectedIndex.value = 0;
+      return null;
+    }, [unitId, contrastData]);
+
+    final pairs = _resolvePairs(colors, l10n);
+    if (pairs.isEmpty) {
       return const SizedBox.shrink();
     }
 
-    final (aspect1, aspect2) = aspects;
+    final safeIndex = selectedIndex.value.clamp(0, pairs.length - 1);
+    final current = pairs[safeIndex];
+    final hPad = isMobile ? AppSpacing.md : 0.0;
+    final horizontalInsets = EdgeInsets.symmetric(horizontal: hPad);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text(
-          l10n.grammarQuickContrastTitle,
-          style: TextStyle(
-            fontSize: isMobile ? AppTypography.base : AppTypography.large,
-            fontWeight: FontWeight.w700,
-            color: theme.colorScheme.foreground,
+        Padding(
+          padding: horizontalInsets,
+          child: Text(
+            l10n.grammarQuickContrastTitle,
+            style: TextStyle(
+              fontSize: isMobile ? AppTypography.base : AppTypography.large,
+              fontWeight: FontWeight.w700,
+              color: theme.colorScheme.foreground,
+            ),
           ),
         ),
+        if (pairs.length > 1) ...[
+          AppGaps.v10,
+          _PairSelectorBar(
+            labels: pairs.map((p) => p.label).toList(growable: false),
+            selectedIndex: safeIndex,
+            horizontalPadding: hPad,
+            onSelect: (idx) => selectedIndex.value = idx,
+          ),
+        ],
         AppGaps.v12,
         if (isMobile) ...[
-          _buildWell(aspect: aspect1, theme: theme, colors: colors),
+          Padding(
+            padding: horizontalInsets,
+            child: _buildWell(
+              aspect: current.left,
+              theme: theme,
+              colors: colors,
+            ),
+          ),
           AppGaps.v10,
-          _buildWell(aspect: aspect2, theme: theme, colors: colors),
+          Padding(
+            padding: horizontalInsets,
+            child: _buildWell(
+              aspect: current.right,
+              theme: theme,
+              colors: colors,
+            ),
+          ),
         ] else
           Container(
             decoration: BoxDecoration(
@@ -141,7 +187,7 @@ class GrammarContrastMatrix extends StatelessWidget {
                 children: [
                   Expanded(
                     child: _buildDesktopCell(
-                      aspect: aspect1,
+                      aspect: current.left,
                       theme: theme,
                       colors: colors,
                     ),
@@ -152,7 +198,7 @@ class GrammarContrastMatrix extends StatelessWidget {
                   ),
                   Expanded(
                     child: _buildDesktopCell(
-                      aspect: aspect2,
+                      aspect: current.right,
                       theme: theme,
                       colors: colors,
                     ),
@@ -227,9 +273,9 @@ class GrammarContrastMatrix extends StatelessWidget {
           ],
         ),
         AppGaps.v8,
-        Text(
+        _buildRichOrPlainText(
           aspect.nature,
-          style: TextStyle(
+          TextStyle(
             fontSize: AppTypography.small,
             height: AppTypography.lineHeightBody,
             color: theme.colorScheme.foreground,
@@ -246,9 +292,9 @@ class GrammarContrastMatrix extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
+              _buildRichOrPlainText(
                 aspect.example,
-                style: TextStyle(
+                TextStyle(
                   fontSize: AppTypography.navPlus,
                   fontWeight: FontWeight.w600,
                   color: theme.colorScheme.foreground,
@@ -256,9 +302,9 @@ class GrammarContrastMatrix extends StatelessWidget {
               ),
               if (aspect.meaning.isNotEmpty) ...[
                 AppGaps.v2,
-                Text(
+                _buildRichOrPlainText(
                   aspect.meaning,
-                  style: TextStyle(
+                  TextStyle(
                     fontSize: AppTypography.nav,
                     height: AppTypography.lineHeightNormal,
                     color: theme.colorScheme.mutedForeground,
@@ -269,6 +315,92 @@ class GrammarContrastMatrix extends StatelessWidget {
           ),
         ),
       ],
+    );
+  }
+
+  Widget _buildRichOrPlainText(String content, TextStyle style) {
+    if (content.contains('<')) {
+      return RichCardContent(
+        content: content,
+        textStyle: style,
+        textAlign: TextAlign.start,
+        crossAxisAlignment: CrossAxisAlignment.start,
+      );
+    }
+    return Text(content, style: style);
+  }
+}
+
+class _PairSelectorBar extends StatelessWidget {
+  final List<String> labels;
+  final int selectedIndex;
+  final double horizontalPadding;
+  final ValueChanged<int> onSelect;
+
+  const _PairSelectorBar({
+    required this.labels,
+    required this.selectedIndex,
+    required this.horizontalPadding,
+    required this.onSelect,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final colors = context.colors;
+
+    return SingleChildScrollView(
+      scrollDirection: Axis.horizontal,
+      padding: EdgeInsets.symmetric(horizontal: horizontalPadding),
+      child: Row(
+        children: [
+          for (var i = 0; i < labels.length; i++) ...[
+            MouseRegion(
+              cursor: SystemMouseCursors.click,
+              child: GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                onTap: () => onSelect(i),
+                child: Container(
+                  constraints: const BoxConstraints(
+                    minHeight: AppDimensions.filterChipHeight,
+                  ),
+                  padding: AppEdgeInsets.h12v6,
+                  decoration: BoxDecoration(
+                    color: i == selectedIndex
+                        ? theme.colorScheme.primary
+                        : colors.surfaceSubtle,
+                    borderRadius: AppRadius.borderFull,
+                    border: i == selectedIndex
+                        ? null
+                        : Border.all(
+                            color: colors.borderHairline,
+                            width: AppDimensions.hairline,
+                          ),
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text(
+                        labels[i],
+                        maxLines: 1,
+                        softWrap: false,
+                        style: TextStyle(
+                          fontSize: AppTypography.nav,
+                          fontWeight: FontWeight.w600,
+                          color: i == selectedIndex
+                              ? theme.colorScheme.primaryForeground
+                              : theme.colorScheme.mutedForeground,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+            if (i < labels.length - 1) AppGaps.h8,
+          ],
+        ],
+      ),
     );
   }
 }

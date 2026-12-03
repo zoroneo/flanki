@@ -7,19 +7,72 @@
   "coreConcept": "<b>1. Phân loại Danh từ (Noun)</b><br/>• <b>Danh từ đếm được số ít (N_ÍT)</b>: có <code>a/an</code> đứng trước và <b>KHÔNG thêm <code>-s/-es</code></b> (ví dụ: <code>a pen</code>, <code>a ball</code>, <code>a dish</code>, <code>an article</code>). Không đứng trơ trọi một mình mà phải có từ hạn định đứng trước.<br/>• <b>Danh từ đếm được số nhiều (N_NHIỀU)</b>: thêm đuôi <code>-s/-es</code> (ví dụ: <code>pens</code>, <code>balls</code>, <code>dishes</code>, <code>articles</code>).<br/>• <b>Danh từ không đếm được (N_KĐĐ)</b>: <b>KHÔNG dùng <code>a/an</code> phía trước</b> và <b>KHÔNG thêm <code>-s/-es</code> phía sau</b> (ví dụ: <code>rain</code>, <code>water</code>, <code>sun</code>, <code>money</code>). Chia động từ ở dạng số ít khi làm chủ ngữ.<br/><br/><b>2. Lượng từ &amp; Từ hạn định theo loại Danh từ</b><br/>• <b>Đi với N_ÍT</b>: <code>a</code>, <code>an</code>, <code>one</code>, <code>each</code>, <code>every</code>, <code>another</code>, <code>any</code> (bất kì 1 cái), <code>either</code> (1 trong 2), <code>neither</code> (0 trong 2), <code>single</code>, <code>the</code>, <code>this</code>, <code>that</code>, tính từ sở hữu (<code>my, your...</code>).<br/>• <b>Đi với N_NHIỀU</b>: <code>many</code>, <code>a lot of</code>, <code>lots of</code>, <code>plenty of</code>, <code>a large/great number of</code>, <code>a few</code>, <code>few</code> (hầu như không), <code>fewer</code>, <code>several</code>, <code>some</code>, <code>any</code>, <code>most</code>, <code>all</code>, <code>other</code>, <code>both</code>, <code>enough</code>, <code>more</code>, <code>no</code>, <code>the</code>, <code>these</code>, <code>those</code>, tính từ sở hữu, số đếm (&gt;= 2).<br/>• <b>Đi với N_KĐĐ</b>: <code>much</code>, <code>a lot of</code>, <code>lots of</code>, <code>a little</code>, <code>little</code> (hầu như không), <code>less</code>, <code>an amount of</code>, <code>a great deal of</code>, <code>some</code>, <code>any</code>, <code>all</code>, <code>most</code>, <code>more</code>, <code>no</code>, <code>enough</code>, <code>the</code>, <code>this</code>, <code>that</code>, tính từ sở hữu.<br/><br/><b>3. Trường hợp đặc biệt (dùng cho nhiều loại danh từ)</b><br/>• <b>More</b> (nhiều hơn), <b>Most</b> (hầu hết), <b>None</b> (không): đi được với cả <code>N_KĐĐ</code> (chia <code>V_ÍT</code>) và <code>N_NHIỀU</code> (chia <code>V_NHIỀU</code>).<br/>• <b>Any</b>, <b>Half</b>: đi được với cả <code>N_ÍT</code>, <code>N_NHIỀU</code> và <code>N_KĐĐ</code> (động từ chia theo danh từ đứng sau).",
   "contrastMatrix": {
     "left": {
+      "title": "Lượng từ cho N đếm được số nhiều",
+      "subtitle": "Many, (A) few, Fewer, Several, Both, A number of",
+      "nature": "Đi với danh từ đếm được số nhiều (<code>N_NHIỀU</code>, có đuôi <code>-s/-es</code>) và chia động từ số nhiều (<code>V_NHIỀU</code>).",
       "example": "many candidates, a few pens, fewer items, a large number of articles",
-      "meaning": "Dùng với danh từ đếm được dạng số nhiều (có đuôi -s/-es), chia động từ số nhiều (V_NHIỀU).",
-      "nature": "Lượng từ đi với Danh từ đếm được số nhiều (N_NHIỀU)",
-      "subtitle": "Many, (A) few, Fewer, Several, Both, A (large/great) number of",
-      "title": "Lượng từ cho N đếm được số nhiều"
+      "meaning": "Nhiều ứng viên, một vài cây bút, ít món hơn, số lượng lớn bài viết."
     },
     "right": {
-      "example": "much money, a little water, less information, a great deal of rain",
-      "meaning": "Dùng với danh từ không đếm được (không có a/an, không thêm -s/-es), chia động từ số ít (V_ÍT).",
-      "nature": "Lượng từ đi với Danh từ không đếm được (N_KĐĐ)",
+      "title": "Lượng từ cho N không đếm được",
       "subtitle": "Much, (A) little, Less, An amount of, A great deal of",
-      "title": "Lượng từ cho N không đếm được"
-    }
+      "nature": "Đi với danh từ không đếm được (<code>N_KĐĐ</code>, không có <code>a/an</code>, không thêm <code>-s/-es</code>) và chia động từ số ít (<code>V_ÍT</code>).",
+      "example": "much money, a little water, less information, a great deal of rain",
+      "meaning": "Nhiều tiền, một ít nước, ít thông tin hơn, lượng mưa lớn."
+    },
+    "pairs": [
+      {
+        "label": "N nhiều vs N không đếm được",
+        "left": {
+          "title": "Lượng từ cho N đếm được số nhiều",
+          "subtitle": "Many, (A) few, Fewer, Several, Both, A number of",
+          "nature": "Đi với danh từ đếm được số nhiều (<code>N_NHIỀU</code>, có đuôi <code>-s/-es</code>) và chia động từ số nhiều (<code>V_NHIỀU</code>).",
+          "example": "many candidates, a few pens, fewer items, a large number of articles",
+          "meaning": "Nhiều ứng viên, một vài cây bút, ít món hơn, số lượng lớn bài viết."
+        },
+        "right": {
+          "title": "Lượng từ cho N không đếm được",
+          "subtitle": "Much, (A) little, Less, An amount of, A great deal of",
+          "nature": "Đi với danh từ không đếm được (<code>N_KĐĐ</code>, không có <code>a/an</code>, không thêm <code>-s/-es</code>) và chia động từ số ít (<code>V_ÍT</code>).",
+          "example": "much money, a little water, less information, a great deal of rain",
+          "meaning": "Nhiều tiền, một ít nước, ít thông tin hơn, lượng mưa lớn."
+        }
+      },
+      {
+        "label": "N số ít vs Nhóm dùng chung",
+        "left": {
+          "title": "Từ hạn định cho N đếm được số ít",
+          "subtitle": "A/An, One, Each, Every, Another, Either, Neither, Single",
+          "nature": "Đi với danh từ đếm được số ít (<code>N_ÍT</code>, không thêm <code>-s/-es</code>) và bắt buộc chia động từ số ít (<code>V_ÍT</code>).",
+          "example": "<u>Each</u> candidate <u>has</u> a ticket for the seminar.",
+          "meaning": "Mỗi ứng viên đều có một vé tham dự hội thảo (Each + N ít + V ít)."
+        },
+        "right": {
+          "title": "Nhóm dùng chung (More, Most, None, Any, Half, All)",
+          "subtitle": "Chia V theo danh từ đứng sau",
+          "nature": "<code>More, Most, None, All, Some, A lot of</code> đi được với cả <code>N_NHIỀU</code> (chia <code>V_NHIỀU</code>) và <code>N_KĐĐ</code> (chia <code>V_ÍT</code>); riêng <code>Any, Half</code> dùng cho cả 3 loại.",
+          "example": "Most of the information <u>is</u> accurate, while most candidates <u>are</u> ready.",
+          "meaning": "Hầu hết thông tin là chính xác (N_KĐĐ → V ít), còn đa số ứng viên đã sẵn sàng (N_NHIỀU → V nhiều)."
+        }
+      },
+      {
+        "label": "Another / Other vs Few / A few",
+        "left": {
+          "title": "ANOTHER (+ N ít) vs OTHER (+ N nhiều)",
+          "subtitle": "Một cái khác vs Những cái khác",
+          "nature": "<code>ANOTHER</code> đi với danh từ số ít (1 cái khác); <code>OTHER</code> đi với danh từ số nhiều (những cái khác).",
+          "example": "Please pick <u>another</u> chair or move the <u>other</u> tables.",
+          "meaning": "Vui lòng chọn một chiếc ghế khác hoặc dời những chiếc bàn khác."
+        },
+        "right": {
+          "title": "A FEW / A LITTLE vs FEW / LITTLE",
+          "subtitle": "Có một vài (đủ dùng) vs Hầu như không",
+          "nature": "<code>A few</code> (+ N nhiều) & <code>A little</code> (+ N_KĐĐ) mang nghĩa tích cực (có một chút). Bỏ <code>a</code> thành <code>Few / Little</code> mang nghĩa phủ định (hầu như không có).",
+          "example": "We have <u>a few</u> seats left, but very <u>little</u> time.",
+          "meaning": "Chúng tôi còn một vài chỗ trống, nhưng hầu như không còn thời gian."
+        }
+      }
+    ]
   },
   "formulas": {
     "quantifierSingularNoun": "<code>[a / an / one / each / every / another / either / neither / single + N_ÍT] + V_ÍT</code><br/><code>[the / this / that / tính từ sở hữu (my, your...) + N_ÍT] + V_ÍT</code>",

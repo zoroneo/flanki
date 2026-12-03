@@ -7,19 +7,123 @@
   "coreConcept": "<b>1. Nhóm thì Hiện tại (Present)</b><br/>- <b>Hiện tại đơn:</b> Diễn tả sự thật hiển nhiên, thói quen (<i>always, usually, often, sometimes, seldom, rarely, never...</i>) hoặc hành động tương lai trong mệnh đề thời gian.<br/>- <b>Hiện tại tiếp diễn:</b> Việc <i>đang xảy ra</i> hoặc kế hoạch sắp xếp trước (<i>now, right now, at the moment, at present, gradually</i>).<br/>- <b>Hiện tại hoàn thành:</b> Việc xảy ra trong quá khứ (không rõ thời điểm) kéo dài hoặc còn kết quả ở hiện tại (<i>since, for, just, yet, already, recently/lately, so far/up to now, before/ever/never, in/for/during/over + the past/last + khoảng thời gian, số lần</i>).<br/>- <b>Hiện tại hoàn thành tiếp diễn:</b> Nhấn mạnh tính liên tục từ quá khứ qua hiện tại hướng tới tương lai (<i>+ for + khoảng thời gian</i>).<br/><br/><b>2. Nhóm thì Quá khứ (Past)</b><br/>- <b>Quá khứ đơn:</b> Đã xảy ra và chấm dứt hoàn toàn tại mốc xác định (<i>yesterday, ago, last..., in + năm quá khứ</i>).<br/>- <b>Quá khứ tiếp diễn:</b> Đang xảy ra tại giờ cụ thể (<i>at + giờ</i> quá khứ), 2 việc song song (<i>While</i>), hoặc việc đang diễn ra (<i>While + QKTD</i>) bị việc khác xen vào (<i>When + QKĐ</i>).<br/>- <b>Quá khứ hoàn thành:</b> Việc xảy ra <i>trước</i> một việc khác trong quá khứ (<i>By the time / Before / When + QKĐ, QKHT</i>). Thêm <code>for + khoảng thời gian</code> → dùng <b>Quá khứ hoàn thành tiếp diễn</b>.<br/><br/><b>3. Nhóm thì Tương lai (Future)</b><br/>- <b>Tương lai đơn:</b> Việc sẽ xảy ra trong tương lai (<i>in + thời gian, tomorrow, next...</i>).<br/>- <b>Tương lai tiếp diễn:</b> Đang xảy ra tại thời điểm cụ thể (<i>at + giờ / at this time + tương lai</i>).<br/>- <b>Tương lai hoàn thành:</b> Xảy ra <i>trước</i> một việc khác trong tương lai (<i>By the time / Before + HTĐ, TLHT</i>). Thêm <code>for + khoảng thời gian</code> → dùng <b>Tương lai hoàn thành tiếp diễn</b>.<br/><br/><b>4. Quy tắc thực chiến Ms. Thanh</b><br/>- <b>Quy tắc chữ \"khi\":</b> Vế sau liên từ thời gian (<code>when</code>, <code>while</code>, <code>as soon as</code>, <code>before</code>, <code>after</code>, <code>until</code>, <code>by the time</code>) ở tương lai <b>không</b> dùng <code>will</code> mà phải chia <b>Hiện tại đơn</b>.<br/>- <b>Động từ trạng thái:</b> Các từ như <code>be, like, know, own, understand</code> không chia thì tiếp diễn.",
   "contrastMatrix": {
     "left": {
-      "example": "She watched TV yesterday.",
-      "meaning": "Cô ấy đã xem TV hôm qua (hành động đã kết thúc, có mốc thời gian xác định rõ).",
-      "nature": "Hành động đã xảy ra và chấm dứt hoàn toàn tại thời điểm xác định rõ trong quá khứ (yesterday, ago, last..., in + năm quá khứ).",
+      "title": "Quá khứ đơn (Past Simple)",
       "subtitle": "S + V2/ed | S + was / were",
-      "title": "Quá khứ đơn (Past Simple)"
+      "nature": "Hành động đã xảy ra và chấm dứt hoàn toàn tại thời điểm xác định rõ trong quá khứ (yesterday, ago, last..., in + năm quá khứ).",
+      "example": "She watched TV yesterday.",
+      "meaning": "Cô ấy đã xem TV hôm qua (hành động đã kết thúc, có mốc thời gian xác định rõ)."
     },
     "right": {
-      "example": "We have expanded our market over the last five years.",
-      "meaning": "Chúng tôi đã mở rộng thị trường trong 5 năm qua (tính từ quá khứ đến hiện tại).",
-      "nature": "Hành động xảy ra trong quá khứ (không rõ mốc thời điểm), kéo dài đến hiện tại hoặc để lại kết quả ở hiện tại (since, for, so far, over the last/past + thời gian).",
+      "title": "Hiện tại hoàn thành (Present Perfect)",
       "subtitle": "S + have / has + V3/ed",
-      "title": "Hiện tại hoàn thành (Present Perfect)"
-    }
+      "nature": "Hành động xảy ra trong quá khứ (không rõ mốc thời điểm), kéo dài đến hiện tại hoặc để lại kết quả ở hiện tại (since, for, so far, recently/lately, over the last/past + thời gian).",
+      "example": "We have expanded our market over the last five years.",
+      "meaning": "Chúng tôi đã mở rộng thị trường trong 5 năm qua (tính từ quá khứ đến hiện tại)."
+    },
+    "pairs": [
+      {
+        "label": "QKĐ vs HTHT",
+        "left": {
+          "title": "Quá khứ đơn (Past Simple)",
+          "subtitle": "S + V2/ed | S + was / were",
+          "nature": "Hành động đã xảy ra và chấm dứt hoàn toàn tại thời điểm xác định rõ trong quá khứ (yesterday, ago, last..., in + năm quá khứ).",
+          "example": "She watched TV yesterday.",
+          "meaning": "Cô ấy đã xem TV hôm qua (hành động đã kết thúc, có mốc thời gian xác định rõ)."
+        },
+        "right": {
+          "title": "Hiện tại hoàn thành (Present Perfect)",
+          "subtitle": "S + have / has + V3/ed",
+          "nature": "Hành động xảy ra trong quá khứ (không rõ mốc thời điểm), kéo dài đến hiện tại hoặc để lại kết quả ở hiện tại (since, for, so far, recently/lately, over the last/past + thời gian).",
+          "example": "We have expanded our market over the last five years.",
+          "meaning": "Chúng tôi đã mở rộng thị trường trong 5 năm qua (tính từ quá khứ đến hiện tại)."
+        }
+      },
+      {
+        "label": "HTĐ vs HTTD",
+        "left": {
+          "title": "Hiện tại đơn (Present Simple)",
+          "subtitle": "S + V0 / V(s/es) | am / is / are",
+          "nature": "Diễn tả sự thật hiển nhiên, thói quen (always, usually, often, seldom, never) và hành động tương lai trong mệnh đề thời gian (sau when, while, as soon as, before, after, until KHÔNG dùng will).",
+          "example": "I'll call her as soon as she lands in HCM.",
+          "meaning": "Tôi sẽ gọi cho cô ấy ngay khi cô ấy hạ cánh ở TP.HCM (mệnh đề chứa \"khi\" dùng Hiện tại đơn)."
+        },
+        "right": {
+          "title": "Hiện tại tiếp diễn (Present Continuous)",
+          "subtitle": "S + am / is / are + V-ing",
+          "nature": "Diễn tả sự việc đang diễn ra ở hiện tại (now, right now, at the moment, at present, gradually) hoặc kế hoạch đã sắp xếp trước trong tương lai.",
+          "example": "The company is gradually expanding into Asian markets at present.",
+          "meaning": "Công ty hiện đang dần mở rộng sang các thị trường châu Á (trạng thái đang tiến triển)."
+        }
+      },
+      {
+        "label": "QKĐ vs QKTD",
+        "left": {
+          "title": "Quá khứ đơn (Hành động xen vào)",
+          "subtitle": "When + S + V2/ed",
+          "nature": "Diễn tả hành động ngắn xảy ra đột ngột, cắt ngang một sự việc khác đang diễn ra trong quá khứ (đi sau liên từ When).",
+          "example": "I was taking a bath when the phone rang last night.",
+          "meaning": "Tôi đang tắm thì chuông điện thoại reo tối qua (hành động reo cắt ngang)."
+        },
+        "right": {
+          "title": "Quá khứ tiếp diễn (Đang diễn ra / Song song)",
+          "subtitle": "S + was / were + V-ing",
+          "nature": "Đang xảy ra tại thời điểm cụ thể (at + giờ quá khứ), 2 sự việc song song (While), hoặc làm nền cho hành động khác xen vào.",
+          "example": "While I was playing the piano, Tom was watching TV.",
+          "meaning": "Trong khi tôi đang chơi piano, Tom đang xem TV (2 hành động diễn ra song song)."
+        }
+      },
+      {
+        "label": "QKHT vs QKHTTD",
+        "left": {
+          "title": "Quá khứ hoàn thành (Past Perfect)",
+          "subtitle": "S + had + V3/ed",
+          "nature": "Diễn tả sự việc xảy ra trước một sự việc khác trong quá khứ (By the time = Before / When + Quá khứ đơn, Quá khứ hoàn thành).",
+          "example": "By the time she got back last month, he had left HCM City.",
+          "meaning": "Trước lúc cô ấy quay lại tháng trước, anh ấy đã rời TP.HCM (rời đi xảy ra trước)."
+        },
+        "right": {
+          "title": "Quá khứ hoàn thành tiếp diễn",
+          "subtitle": "S + had + been + V-ing",
+          "nature": "Xảy ra trước một sự việc khác trong quá khứ và nhấn mạnh tính liên tục của hành động (+ for + khoảng thời gian).",
+          "example": "By the time she got back last month, he had been working here for 3 months.",
+          "meaning": "Trước lúc cô ấy quay lại tháng trước, anh ấy đã làm việc liên tục ở đây được 3 tháng."
+        }
+      },
+      {
+        "label": "TLHT vs TLHTTD",
+        "left": {
+          "title": "Tương lai hoàn thành (Future Perfect)",
+          "subtitle": "S + will + have + V3/ed",
+          "nature": "Diễn tả sự việc sẽ hoàn tất trước một sự việc hoặc mốc khác trong tương lai (By the time = Before / When + Hiện tại đơn, Tương lai hoàn thành).",
+          "example": "By the time she gets back next month, he will have finished the report.",
+          "meaning": "Trước lúc cô ấy quay lại tháng tới, anh ấy sẽ hoàn thành báo cáo."
+        },
+        "right": {
+          "title": "Tương lai hoàn thành tiếp diễn",
+          "subtitle": "S + will + have + been + V-ing",
+          "nature": "Xảy ra trước một sự việc khác trong tương lai và nhấn mạnh tính liên tục của hành động (+ for + khoảng thời gian).",
+          "example": "By the time she gets back next month, he will have been working here for 3 months.",
+          "meaning": "Trước lúc cô ấy quay lại tháng tới, anh ấy sẽ làm việc liên tục ở đây được 3 tháng."
+        }
+      },
+      {
+        "label": "HTHT vs HTHTTD",
+        "left": {
+          "title": "Hiện tại hoàn thành (Kết quả)",
+          "subtitle": "S + have / has + V3/ed",
+          "nature": "Nhấn mạnh hành động đã xảy ra trong quá khứ (không rõ thời điểm) còn kết quả đến hiện tại; dùng với động từ trạng thái (be, know, own...) dù có for.",
+          "example": "She has known the director for 10 years.",
+          "meaning": "Cô ấy đã quen biết giám đốc được 10 năm (động từ trạng thái không chia tiếp diễn)."
+        },
+        "right": {
+          "title": "Hiện tại hoàn thành tiếp diễn (Liên tục)",
+          "subtitle": "S + have / has + been + V-ing",
+          "nature": "Xảy ra trong quá khứ, kéo dài đến hiện tại và còn tiếp diễn sang tương lai, nhấn mạnh tính liên tục (+ for + khoảng thời gian).",
+          "example": "Our team has been analyzing the survey data for two hours.",
+          "meaning": "Nhóm chúng tôi đã và đang phân tích dữ liệu khảo sát liên tục được 2 tiếng."
+        }
+      }
+    ]
   },
   "formulas": {
     "presentSimpleForm": "<code>S + V0 / V(s/es)</code> hoặc <code>S + am / is / are</code>",

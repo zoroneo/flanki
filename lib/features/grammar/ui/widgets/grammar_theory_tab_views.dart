@@ -17,9 +17,9 @@ class GrammarConceptTabView extends StatelessWidget {
   Widget build(BuildContext context) {
     return SingleChildScrollView(
       padding: const EdgeInsets.fromLTRB(
-        AppSpacing.md,
+        0,
         AppSpacing.sm,
-        AppSpacing.md,
+        0,
         AppSpacing.lg,
       ),
       child: GrammarConceptCardView(unit: unit, isMobile: true),

@@ -34,11 +34,40 @@ class GrammarContrastAspectData {
 }
 
 @JsonSerializable(explicitToJson: true)
-class GrammarContrastData {
+class GrammarContrastPair {
+  @JsonKey(defaultValue: '')
+  final String label;
   final GrammarContrastAspectData left;
   final GrammarContrastAspectData right;
 
-  const GrammarContrastData({required this.left, required this.right});
+  const GrammarContrastPair({
+    this.label = '',
+    required this.left,
+    required this.right,
+  });
+
+  factory GrammarContrastPair.fromJson(Map<String, dynamic> json) =>
+      _$GrammarContrastPairFromJson(json);
+
+  Map<String, dynamic> toJson() => _$GrammarContrastPairToJson(this);
+}
+
+@JsonSerializable(explicitToJson: true)
+class GrammarContrastData {
+  final GrammarContrastAspectData left;
+  final GrammarContrastAspectData right;
+  @JsonKey(defaultValue: [])
+  final List<GrammarContrastPair> pairs;
+
+  const GrammarContrastData({
+    required this.left,
+    required this.right,
+    this.pairs = const [],
+  });
+
+  List<GrammarContrastPair> get resolvedPairs => pairs.isNotEmpty
+      ? pairs
+      : [GrammarContrastPair(label: '', left: left, right: right)];
 
   factory GrammarContrastData.fromJson(Map<String, dynamic> json) =>
       _$GrammarContrastDataFromJson(json);

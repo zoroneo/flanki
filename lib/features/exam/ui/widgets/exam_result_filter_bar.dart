@@ -19,6 +19,7 @@ class ExamResultFilterBar extends StatelessWidget {
   final List<ExamSectionModel> sections;
   final String? selectedSectionId;
   final ValueChanged<String?> onSectionChanged;
+  final double horizontalPadding;
 
   const ExamResultFilterBar({
     super.key,
@@ -32,39 +33,45 @@ class ExamResultFilterBar extends StatelessWidget {
     required this.sections,
     required this.selectedSectionId,
     required this.onSectionChanged,
+    this.horizontalPadding = 0.0,
   });
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final l10n = context.l10n;
+    final horizontalInsets = EdgeInsets.symmetric(horizontal: horizontalPadding);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            Expanded(
-              child: Text(
-                l10n.questionDetails,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: context.textStyles.mediumBold,
+        Padding(
+          padding: horizontalInsets,
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Expanded(
+                child: Text(
+                  l10n.questionDetails,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: context.textStyles.mediumBold,
+                ),
               ),
-            ),
-            AppGaps.h8,
-            Text(
-              '$filteredCount / $totalCount',
-              style: context.textStyles.monoMetric.copyWith(
-                color: theme.colorScheme.mutedForeground,
+              AppGaps.h8,
+              Text(
+                '$filteredCount / $totalCount',
+                style: context.textStyles.monoMetric.copyWith(
+                  color: theme.colorScheme.mutedForeground,
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
         AppGaps.v10,
         SingleChildScrollView(
           scrollDirection: Axis.horizontal,
+          padding: horizontalInsets,
           child: Row(
             children: [
               FlankiFilterChip(
@@ -91,7 +98,8 @@ class ExamResultFilterBar extends StatelessWidget {
               FlankiFilterChip(
                 label: l10n.examFilterUnanswered,
                 count: unansweredCount,
-                isSelected: selectedStatus == ExamResultStatusFilter.unanswered,
+                isSelected:
+                    selectedStatus == ExamResultStatusFilter.unanswered,
                 onTap: () => onStatusChanged(ExamResultStatusFilter.unanswered),
               ),
             ],
@@ -101,6 +109,7 @@ class ExamResultFilterBar extends StatelessWidget {
           AppGaps.v8,
           SingleChildScrollView(
             scrollDirection: Axis.horizontal,
+            padding: horizontalInsets,
             child: Row(
               children: [
                 FlankiFilterChip(

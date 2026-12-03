@@ -35,6 +35,14 @@ class ExamResultScreen extends HookConsumerWidget {
     final questions = useState<List<ExamQuestionModel>>([]);
     final statusFilter = useState(ExamResultStatusFilter.wrong);
     final selectedSectionId = useState<String?>(null);
+    final reviewScrollController = useScrollController();
+
+    useEffect(() {
+      if (reviewScrollController.hasClients) {
+        reviewScrollController.jumpTo(0);
+      }
+      return null;
+    }, [statusFilter.value, selectedSectionId.value]);
 
     useEffect(() {
       Future.microtask(() async {
@@ -294,6 +302,7 @@ class ExamResultScreen extends HookConsumerWidget {
                             Expanded(
                               flex: 8,
                               child: CustomScrollView(
+                                controller: reviewScrollController,
                                 slivers: [
                                   SliverToBoxAdapter(child: filterBar),
                                   const SliverToBoxAdapter(child: AppGaps.v12),
@@ -321,18 +330,25 @@ class ExamResultScreen extends HookConsumerWidget {
                           AppSpacing.md,
                           AppSpacing.none,
                         ),
-                        sliver: SliverToBoxAdapter(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.stretch,
-                            children: [
-                              summaryBlock,
-                              AppGaps.v20,
-                              filterBar,
-                              AppGaps.v12,
-                            ],
-                          ),
+                        sliver: SliverToBoxAdapter(child: summaryBlock),
+                      ),
+                      const SliverToBoxAdapter(child: AppGaps.v20),
+                      SliverToBoxAdapter(
+                        child: ExamResultFilterBar(
+                          totalCount: questions.value.length,
+                          wrongCount: wrongCount,
+                          correctCount: correctCount,
+                          unansweredCount: unansweredCount,
+                          filteredCount: filteredQuestions.length,
+                          selectedStatus: statusFilter.value,
+                          onStatusChanged: (f) => statusFilter.value = f,
+                          sections: sections.value,
+                          selectedSectionId: selectedSectionId.value,
+                          onSectionChanged: (s) => selectedSectionId.value = s,
+                          horizontalPadding: AppSpacing.md,
                         ),
                       ),
+                      const SliverToBoxAdapter(child: AppGaps.v12),
                       SliverPadding(
                         padding: const EdgeInsets.symmetric(
                           horizontal: AppSpacing.md,

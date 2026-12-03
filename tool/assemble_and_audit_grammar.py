@@ -518,6 +518,20 @@ def audit_units(
         for ti, tr in enumerate(d.get("commonTraps", []), 1):
             if "<u>" not in tr.get("exampleWrong", "") or "<u>" not in tr.get("exampleRight", ""):
                 errors.append(f"{name}: trap #{ti} missing <u>")
+        cm = d.get("contrastMatrix")
+        if cm:
+            pairs = cm.get("pairs", [])
+            for pi, pair in enumerate(pairs, 1):
+                if not (pair.get("label") or "").strip():
+                    errors.append(f"{name}: contrastMatrix.pairs[{pi}] missing label")
+                for side in ("left", "right"):
+                    sp = pair.get(side) or {}
+                    for fld in ("title", "nature", "example"):
+                        val = (sp.get(fld) or "").strip()
+                        if not val or re.search(r"_{4,}", val):
+                            errors.append(
+                                f"{name}: contrastMatrix.pairs[{pi}].{side}.{fld} empty or unfilled"
+                            )
         exs = d.get("exercises", [])
         if not exs:
             errors.append(f"{name}: empty exercises")

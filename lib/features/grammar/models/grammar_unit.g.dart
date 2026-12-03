@@ -26,8 +26,9 @@ Map<String, dynamic> _$GrammarContrastAspectDataToJson(
   'meaning': instance.meaning,
 };
 
-GrammarContrastData _$GrammarContrastDataFromJson(Map<String, dynamic> json) =>
-    GrammarContrastData(
+GrammarContrastPair _$GrammarContrastPairFromJson(Map<String, dynamic> json) =>
+    GrammarContrastPair(
+      label: json['label'] as String? ?? '',
       left: GrammarContrastAspectData.fromJson(
         json['left'] as Map<String, dynamic>,
       ),
@@ -36,11 +37,37 @@ GrammarContrastData _$GrammarContrastDataFromJson(Map<String, dynamic> json) =>
       ),
     );
 
+Map<String, dynamic> _$GrammarContrastPairToJson(
+  GrammarContrastPair instance,
+) => <String, dynamic>{
+  'label': instance.label,
+  'left': instance.left.toJson(),
+  'right': instance.right.toJson(),
+};
+
+GrammarContrastData _$GrammarContrastDataFromJson(Map<String, dynamic> json) =>
+    GrammarContrastData(
+      left: GrammarContrastAspectData.fromJson(
+        json['left'] as Map<String, dynamic>,
+      ),
+      right: GrammarContrastAspectData.fromJson(
+        json['right'] as Map<String, dynamic>,
+      ),
+      pairs:
+          (json['pairs'] as List<dynamic>?)
+              ?.map(
+                (e) => GrammarContrastPair.fromJson(e as Map<String, dynamic>),
+              )
+              .toList() ??
+          [],
+    );
+
 Map<String, dynamic> _$GrammarContrastDataToJson(
   GrammarContrastData instance,
 ) => <String, dynamic>{
   'left': instance.left.toJson(),
   'right': instance.right.toJson(),
+  'pairs': instance.pairs.map((e) => e.toJson()).toList(),
 };
 
 GrammarUnit _$GrammarUnitFromJson(Map<String, dynamic> json) => GrammarUnit(

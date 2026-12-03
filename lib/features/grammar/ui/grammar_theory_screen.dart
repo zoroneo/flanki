@@ -32,15 +32,65 @@ class GrammarTheoryScreen extends HookConsumerWidget {
     final trapsKey = useMemoized(() => GlobalKey());
     final guidesKey = useMemoized(() => GlobalKey());
     final activeSection = useState<int>(0);
+    final scrollController = useScrollController();
+    final isProgrammaticScroll = useRef(false);
+
+    useEffect(() {
+      void onScroll() {
+        if (isProgrammaticScroll.value || !scrollController.hasClients) return;
+        final scrollObj = scrollController.position.context.storageContext
+            .findRenderObject();
+        if (scrollObj is! RenderBox) return;
+
+        final entries = <(int, GlobalKey)>[
+          (0, conceptKey),
+          (1, formulasKey),
+          (2, trapsKey),
+          (3, guidesKey),
+        ];
+
+        final visibleSections = <(int, double)>[];
+        for (final (idx, key) in entries) {
+          final obj = key.currentContext?.findRenderObject();
+          if (obj is RenderBox && obj.attached) {
+            final dy = obj.localToGlobal(Offset.zero, ancestor: scrollObj).dy;
+            visibleSections.add((idx, dy));
+          }
+        }
+        if (visibleSections.isEmpty) return;
+
+        final pos = scrollController.position;
+        int nextIndex = visibleSections.first.$1;
+        if (pos.maxScrollExtent > 0 && pos.pixels >= pos.maxScrollExtent - 16) {
+          nextIndex = visibleSections.last.$1;
+        } else {
+          for (final (idx, dy) in visibleSections) {
+            if (dy <= 120.0) {
+              nextIndex = idx;
+            }
+          }
+        }
+        if (activeSection.value != nextIndex) {
+          activeSection.value = nextIndex;
+        }
+      }
+
+      scrollController.addListener(onScroll);
+      return () => scrollController.removeListener(onScroll);
+    }, [scrollController]);
 
     void scrollTo(GlobalKey key, int sectionIndex) {
       activeSection.value = sectionIndex;
-      if (key.currentContext != null) {
+      final ctx = key.currentContext;
+      if (ctx != null) {
+        isProgrammaticScroll.value = true;
         Scrollable.ensureVisible(
-          key.currentContext!,
+          ctx,
           duration: AppDurations.medium,
           curve: Curves.easeInOut,
-        );
+        ).whenComplete(() {
+          isProgrammaticScroll.value = false;
+        });
       }
     }
 
@@ -102,6 +152,7 @@ class GrammarTheoryScreen extends HookConsumerWidget {
                     repo: repo,
                     unit: unit,
                     activeSection: activeSection.value,
+                    scrollController: scrollController,
                     conceptKey: conceptKey,
                     formulasKey: formulasKey,
                     trapsKey: trapsKey,

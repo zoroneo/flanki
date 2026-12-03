@@ -8,7 +8,7 @@ import '../../providers/exam_session_notifier.dart';
 
 /// Scrollable, section-grouped question palette for jumping across up to 200+
 /// exam questions on both mobile modals and desktop sidebars.
-class ExamQuestionPalette extends StatelessWidget {
+class ExamQuestionPalette extends StatefulWidget {
   final ExamSessionState state;
   final ValueChanged<int> onSelectQuestion;
   final bool compact;
@@ -21,11 +21,37 @@ class ExamQuestionPalette extends StatelessWidget {
   });
 
   @override
+  State<ExamQuestionPalette> createState() => _ExamQuestionPaletteState();
+}
+
+class _ExamQuestionPaletteState extends State<ExamQuestionPalette> {
+  final GlobalKey _currentCellKey = GlobalKey();
+
+  @override
+  void didUpdateWidget(covariant ExamQuestionPalette oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.state.currentIndex != widget.state.currentIndex) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        final ctx = _currentCellKey.currentContext;
+        if (ctx != null && mounted) {
+          Scrollable.ensureVisible(
+            ctx,
+            alignment: 0.5,
+            duration: AppDurations.short,
+            curve: Curves.easeInOut,
+          );
+        }
+      });
+    }
+  }
+
+  @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final colors = context.colors;
     final l10n = context.l10n;
-    final groups = _buildSectionGroups();
+    final state = widget.state;
+    final groups = _buildSectionGroups(state);
 
     return Column(
       mainAxisSize: MainAxisSize.min,
@@ -59,7 +85,7 @@ class ExamQuestionPalette extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 for (final group in groups) ...[
-                  _buildGroupHeader(theme, group),
+                  _buildGroupHeader(theme, state, group),
                   AppGaps.v8,
                   Wrap(
                     spacing: AppSpacing.sm,
@@ -67,6 +93,9 @@ class ExamQuestionPalette extends StatelessWidget {
                     children: [
                       for (final idx in group.indices)
                         _PaletteCell(
+                          key: state.currentIndex == idx
+                              ? _currentCellKey
+                              : null,
                           index: idx,
                           isCurrent: state.currentIndex == idx,
                           isAnswered: state.selectedAnswers.containsKey(
@@ -75,11 +104,11 @@ class ExamQuestionPalette extends StatelessWidget {
                           isFlagged: state.flaggedQuestionIds.contains(
                             state.questions[idx].id,
                           ),
-                          size: compact
+                          size: widget.compact
                               ? AppDimensions.iconBadgeSize
                               : AppDimensions.touchTargetMin,
                           theme: theme,
-                          onTap: () => onSelectQuestion(idx),
+                          onTap: () => widget.onSelectQuestion(idx),
                         ),
                     ],
                   ),
@@ -93,7 +122,11 @@ class ExamQuestionPalette extends StatelessWidget {
     );
   }
 
-  Widget _buildGroupHeader(ThemeData theme, _SectionGroup group) {
+  Widget _buildGroupHeader(
+    ThemeData theme,
+    ExamSessionState state,
+    _SectionGroup group,
+  ) {
     final answered = group.indices
         .where((i) => state.selectedAnswers.containsKey(state.questions[i].id))
         .length;
@@ -124,7 +157,7 @@ class ExamQuestionPalette extends StatelessWidget {
     );
   }
 
-  List<_SectionGroup> _buildSectionGroups() {
+  List<_SectionGroup> _buildSectionGroups(ExamSessionState state) {
     if (state.sections.isEmpty) {
       return [
         _SectionGroup(
@@ -264,6 +297,7 @@ class _PaletteCell extends StatelessWidget {
   final VoidCallback onTap;
 
   const _PaletteCell({
+    super.key,
     required this.index,
     required this.isCurrent,
     required this.isAnswered,

@@ -17,6 +17,7 @@ import 'package:flanki/features/grammar/ui/grammar_catalog_screen.dart';
 import 'package:flanki/features/grammar/ui/grammar_theory_screen.dart';
 import 'package:flanki/features/grammar/ui/widgets/grammar_cheatsheet_modal.dart';
 import 'package:flanki/features/grammar/ui/widgets/grammar_concept_card_view.dart';
+import 'package:flanki/features/grammar/ui/widgets/grammar_contrast_matrix.dart';
 import 'package:flanki/features/grammar/ui/widgets/grammar_key_beautifier.dart';
 import 'package:flanki/core/widgets/rich_card_content.dart';
 import 'package:drift/native.dart';
@@ -518,17 +519,8 @@ void main() {
           findsNothing,
         );
 
-        // Sections are hidden inside collapsed accordion by default to eliminate text wall
-        final accordionButton = find.text('Đọc chi tiết lý thuyết (3 mục)');
-        expect(accordionButton, findsOneWidget);
-        expect(findRichText('1. Hiện tại đơn: Fact / Permanent'), findsNothing);
-
-        // Scroll into view and tap the accordion button reveals the detailed theory sections
-        await tester.scrollUntilVisible(accordionButton, 300);
-        await tester.pumpAndSettle();
-        await tester.tap(accordionButton);
-        await tester.pumpAndSettle();
-
+        // Sections render directly on mobile Cốt lõi tab without redundant accordion
+        expect(find.textContaining('Đọc chi tiết lý thuyết'), findsNothing);
         expect(
           findRichText('1. Hiện tại đơn: Fact / Permanent'),
           findsOneWidget,
@@ -671,9 +663,9 @@ void main() {
           findsOneWidget,
         );
 
-        // Theory accordion remains functional
-        final accordionButton = find.text('Đọc chi tiết lý thuyết (2 mục)');
-        expect(accordionButton, findsOneWidget);
+        // Theory sections render directly without nested accordion
+        expect(find.textContaining('Đọc chi tiết lý thuyết'), findsNothing);
+        expect(findRichText('1. Quá khứ đơn: Completed'), findsOneWidget);
       },
     );
 
@@ -722,7 +714,108 @@ void main() {
           find.text('Bảng so sánh đối đầu (Quick Contrast)'),
           findsOneWidget,
         );
-        expect(find.text('Đọc chi tiết lý thuyết (2 mục)'), findsOneWidget);
+        expect(find.textContaining('Đọc chi tiết lý thuyết'), findsNothing);
+        expect(findRichText('1. Nhóm thì Hiện tại (Present)'), findsOneWidget);
+      },
+    );
+
+    testWidgets(
+      'GrammarContrastMatrix switches multiple pairs via pills, renders HTML tags cleanly, and resets on unitId change',
+      (tester) async {
+        const multiPairData = GrammarContrastData(
+          left: GrammarContrastAspectData(
+            title: 'Quá khứ đơn',
+            subtitle: 'S + V2/ed',
+            nature: 'Đã chấm dứt.',
+            example: 'She watched TV.',
+            meaning: 'Đã xem.',
+          ),
+          right: GrammarContrastAspectData(
+            title: 'Hiện tại hoàn thành',
+            subtitle: 'S + have/has + V3',
+            nature: 'Kéo dài tới hiện tại.',
+            example: 'We have expanded.',
+            meaning: 'Đã mở rộng.',
+          ),
+          pairs: [
+            GrammarContrastPair(
+              label: 'QKĐ vs HTHT',
+              left: GrammarContrastAspectData(
+                title: 'Quá khứ đơn',
+                subtitle: 'S + V2/ed',
+                nature: 'Đã chấm dứt.',
+                example: 'She watched TV.',
+                meaning: 'Đã xem.',
+              ),
+              right: GrammarContrastAspectData(
+                title: 'Hiện tại hoàn thành',
+                subtitle: 'S + have/has + V3',
+                nature: 'Kéo dài tới hiện tại.',
+                example: 'We have expanded.',
+                meaning: 'Đã mở rộng.',
+              ),
+            ),
+            GrammarContrastPair(
+              label: 'HTĐ vs HTTD',
+              left: GrammarContrastAspectData(
+                title: 'Hiện tại đơn',
+                subtitle: 'S + V0/s',
+                nature: 'Dùng sau <code>as soon as</code>.',
+                example: 'She <u>lands</u> tomorrow.',
+                meaning: 'Hạ cánh ngày mai.',
+              ),
+              right: GrammarContrastAspectData(
+                title: 'Hiện tại tiếp diễn',
+                subtitle: 'S + is + V-ing',
+                nature: 'Đang diễn ra.',
+                example: 'It is expanding.',
+                meaning: 'Đang mở rộng.',
+              ),
+            ),
+          ],
+        );
+
+        await tester.pumpWidget(
+          wrapWithTheme(
+            const SingleChildScrollView(
+              child: GrammarContrastMatrix(
+                unitId: 'unit-01-tenses',
+                contrastData: multiPairData,
+                isMobile: false,
+              ),
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+
+        expect(find.text('QKĐ vs HTHT'), findsOneWidget);
+        expect(find.text('HTĐ vs HTTD'), findsOneWidget);
+        expect(find.text('Quá khứ đơn'), findsOneWidget);
+        expect(find.text('Hiện tại đơn'), findsNothing);
+
+        await tester.tap(find.text('HTĐ vs HTTD'));
+        await tester.pumpAndSettle();
+
+        expect(find.text('Hiện tại đơn'), findsOneWidget);
+        expect(findRichText('as soon as'), findsOneWidget);
+        expect(find.textContaining('<code>'), findsNothing);
+
+        // Changing unitId resets active pair back to index 0
+        await tester.pumpWidget(
+          wrapWithTheme(
+            const SingleChildScrollView(
+              child: GrammarContrastMatrix(
+                unitId: 'unit-12-prepositions',
+                contrastData: multiPairData,
+                isMobile: false,
+              ),
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+
+        expect(find.text('Quá khứ đơn'), findsOneWidget);
+        expect(find.text('Hiện tại đơn'), findsNothing);
       },
     );
 

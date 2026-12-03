@@ -7,19 +7,89 @@
   "coreConcept": "<b>1. Phân loại từ nối trong Mệnh đề quan hệ:</b><br/>- <b>Relative Pronoun (Đại từ quan hệ):</b> <code>Who</code>, <code>Whom</code>, <code>Which</code>, <code>That</code>, <code>Whose</code>.<br/>- <b>Relative Adverb (Trạng từ quan hệ):</b> <code>Where</code>, <code>When</code>, <code>Why</code>.<br/>- <b>Conjunction (Từ nối):</b> <code>How</code>, <code>What</code>.<br/><br/><b>2. Đại từ quan hệ (Danh từ + Đại từ quan hệ):</b><br/>- <b>Làm Chủ ngữ (Subject):</b> chỉ vật dùng <code>which / that</code>; chỉ người dùng <code>who / that</code>.<br/>- <b>Làm Tân ngữ (Object):</b> chỉ vật dùng <code>which / that</code>; chỉ người dùng <code>whom / that</code>.<br/>- <b>Sở hữu <code>WHOSE</code> (nghĩa: của):</b> dùng cho cả <b>người</b> và <b>vật</b>, đứng giữa 2 danh từ (<code>N + whose + N</code>).<br/><br/><b>3. Quy tắc dùng <code>THAT</code>:</b><br/>- <b>2 trường hợp KHÔNG BAO GIỜ dùng <code>THAT</code>:</b> (1) Sau dấu phẩy (<code>,</code>); (2) Sau giới từ (<code>in, on, at, of, to...</code>).<br/>- <b>2 trường hợp ƯU TIÊN dùng <code>THAT</code>:</b> (1) Danh từ phía trước chỉ cả <b>người và vật</b>; (2) Cấu trúc <code>The + số thứ tự / so sánh nhất + Noun + that</code>.<br/><br/><b>4. Mệnh đề quan hệ rút gọn (Reduced Relative Clauses):</b><br/>- <b>Điều kiện:</b> Dùng động từ rút gọn khi câu đã có đầy đủ <b>Chủ ngữ + Động từ chính (S + V)</b>.<br/>- <b><code>V-ing</code> (Chủ động):</b> phía sau có <b>Danh từ / Tân ngữ</b>.<br/>- <b><code>V-ed</code> (Bị động):</b> phía sau là <b>Giới từ / Không có tân ngữ</b>.<br/><br/><b>5. Trạng từ quan hệ (Relative Adverbs):</b><br/>- <code>Why</code> (lý do): <code>The reason + why + S + V</code> / <code>That's why + S + V</code>.<br/>- <code>When</code> (thời gian): <code>N (thời gian: schedule, itinerary, timetable...) + when + S + V</code>.<br/>- <code>Where</code> (nơi chốn): <code>N (nơi chốn: hallway, corridor, city, downtown...) + where + S + V</code>.",
   "contrastMatrix": {
     "left": {
-      "example": "The man <b>helping</b> <u>the customer</u> is the manager.",
-      "meaning": "Nhân viên/người thực hiện hành động (chủ động), phía sau có danh từ làm tân ngữ trực tiếp.",
-      "nature": "Chủ động + Danh từ (Tân ngữ trực tiếp) theo sau",
+      "title": "V-ing (Present Participle)",
       "subtitle": "Rút gọn mệnh đề quan hệ chủ động",
-      "title": "V-ing (Present Participle)"
+      "nature": "Chủ động + <b>Danh từ / Tân ngữ trực tiếp</b> theo sau (câu đã có đủ S + V chính).",
+      "example": "The man <b>helping</b> <u>the customer</u> is the manager.",
+      "meaning": "Người thực hiện hành động (chủ động), phía sau có danh từ làm tân ngữ."
     },
     "right": {
-      "example": "The employees <b>concerned</b> <u>about</u> the policy can send inquiries.",
-      "meaning": "Chịu tác động hoặc ở trạng thái bị động, phía sau là giới từ hoặc hết câu (không có tân ngữ).",
-      "nature": "Bị động + Giới từ / Không có tân ngữ theo sau",
+      "title": "V-ed (Past Participle)",
       "subtitle": "Rút gọn mệnh đề quan hệ bị động",
-      "title": "V-ed (Past Participle)"
-    }
+      "nature": "Bị động + <b>Giới từ / Không có tân ngữ</b> theo sau (câu đã có đủ S + V chính).",
+      "example": "The employees <b>concerned</b> <u>about</u> the policy can send inquiries.",
+      "meaning": "Chịu tác động hoặc ở trạng thái bị động, phía sau là giới từ hoặc hết câu."
+    },
+    "pairs": [
+      {
+        "label": "Rút gọn V-ing vs V-ed",
+        "left": {
+          "title": "V-ing (Present Participle)",
+          "subtitle": "Rút gọn mệnh đề quan hệ chủ động",
+          "nature": "Chủ động + <b>Danh từ / Tân ngữ trực tiếp</b> theo sau (câu đã có đủ S + V chính).",
+          "example": "The man <b>helping</b> <u>the customer</u> is the manager.",
+          "meaning": "Người thực hiện hành động (chủ động), phía sau có danh từ làm tân ngữ."
+        },
+        "right": {
+          "title": "V-ed (Past Participle)",
+          "subtitle": "Rút gọn mệnh đề quan hệ bị động",
+          "nature": "Bị động + <b>Giới từ / Không có tân ngữ</b> theo sau (câu đã có đủ S + V chính).",
+          "example": "The employees <b>concerned</b> <u>about</u> the policy can send inquiries.",
+          "meaning": "Chịu tác động hoặc ở trạng thái bị động, phía sau là giới từ hoặc hết câu."
+        }
+      },
+      {
+        "label": "Chủ ngữ vs Tân ngữ",
+        "left": {
+          "title": "Đại từ làm Chủ ngữ (WHO / WHICH / THAT)",
+          "subtitle": "N + WHO / WHICH / THAT + V",
+          "nature": "Ngay sau chỗ trống là <b>Động từ (V)</b>. Chỉ người dùng <code>WHO / THAT</code>; chỉ vật dùng <code>WHICH / THAT</code>.",
+          "example": "I'm looking for a girl <u>who</u> is talking to my cousin.",
+          "meaning": "Cô gái đang nói chuyện với anh họ tôi (sau chỗ trống là động từ 'is talking')."
+        },
+        "right": {
+          "title": "Đại từ làm Tân ngữ (WHOM / WHICH / THAT)",
+          "subtitle": "N + WHOM / WHICH / THAT + S + V",
+          "nature": "Ngay sau chỗ trống là <b>Chủ ngữ + Động từ (S + V)</b>. Chỉ người dùng <code>WHOM / THAT</code>; sau giới từ chỉ dùng <code>WHOM / WHICH</code>.",
+          "example": "... the candidates, most of <u>whom</u> are selected for the interview.",
+          "meaning": "Sau giới từ (most of) chỉ người bắt buộc dùng <code>whom</code>, không dùng who/that."
+        }
+      },
+      {
+        "label": "Quy tắc THAT vs WHOSE",
+        "left": {
+          "title": "Quy tắc CẤM & ƯU TIÊN dùng THAT",
+          "subtitle": "2 Cấm (, / giới từ) · 2 Ưu tiên",
+          "nature": "<b>2 CẤM:</b> (1) Sau dấu phẩy (<code>,</code>); (2) Sau giới từ.<br/><b>2 ƯU TIÊN:</b> (1) N chỉ cả người & vật; (2) <code>The + STT / so sánh nhất + N + THAT</code>.",
+          "example": "She is the best engineer <u>that</u> joined our team.",
+          "meaning": "Sau cấu trúc so sánh nhất (the best engineer) ưu tiên dùng <code>that</code>."
+        },
+        "right": {
+          "title": "Sở hữu WHOSE (nghĩa: của)",
+          "subtitle": "N (người / vật) + WHOSE + N",
+          "nature": "Dùng cho cả <b>người</b> và <b>vật</b>, đứng kẹp giữa 2 danh từ. KHÔNG thêm <code>of</code> trước whose và không dùng <code>of which</code> chen giữa 2 N.",
+          "example": "I really like the house <u>whose</u> structure is antique.",
+          "meaning": "Tôi rất thích ngôi nhà mà cấu trúc của nó cổ kính."
+        }
+      },
+      {
+        "label": "Đại từ QH vs Trạng từ QH",
+        "left": {
+          "title": "Đại từ quan hệ (WHICH / WHO / WHOM)",
+          "subtitle": "Mệnh đề sau THIẾU Chủ ngữ hoặc Tân ngữ",
+          "nature": "Dùng khi mệnh đề phía sau thiếu S hoặc thiếu O (hoặc đi kèm giới từ: <code>in which, on which</code>).",
+          "example": "The city <u>in which</u> I live is very busy.",
+          "meaning": "Có giới từ <code>in</code> đi kèm nên dùng đại từ quan hệ <code>which</code>."
+        },
+        "right": {
+          "title": "Trạng từ quan hệ (WHERE / WHEN / WHY)",
+          "subtitle": "Mệnh đề sau ĐẦY ĐỦ S + V",
+          "nature": "<code>WHERE</code> (nơi chốn: city, hallway), <code>WHEN</code> (thời gian: schedule, itinerary), <code>WHY</code> (the reason) + <code>S + V</code> đầy đủ.",
+          "example": "The city <u>where</u> I live is very busy.",
+          "meaning": "Phía sau đã đủ chủ-vị ('I live') nên dùng trạng từ quan hệ <code>where</code>."
+        }
+      }
+    ]
   },
   "formulas": {
     "relativePronounSubject": "<code>N (vật) + WHICH / THAT + V</code><br/><code>N (người) + WHO / THAT + V</code>",

@@ -108,11 +108,9 @@ class ExamCatalogScreen extends HookConsumerWidget {
               ),
           ],
           child: SingleChildScrollView(
-            padding: EdgeInsets.fromLTRB(
-              hPadding,
-              isMobile ? AppSpacing.md : AppSpacing.xl,
-              hPadding,
-              isMobile ? AppDimensions.bottomNavClearance : AppSpacing.xxl,
+            padding: EdgeInsets.only(
+              top: isMobile ? AppSpacing.md : AppSpacing.xl,
+              bottom: isMobile ? AppDimensions.bottomNavClearance : AppSpacing.xxl,
             ),
             child: Center(
               child: ConstrainedBox(
@@ -124,35 +122,47 @@ class ExamCatalogScreen extends HookConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    if (!isMobile)
-                      ExamCatalogDesktopStatsStrip(
-                        completedCount: catalogState.latestScores.length,
-                        totalPapers: catalogState.papers.length,
-                        unresolvedCount: catalogState.unresolvedWrongCount,
-                        onOpenWrongNotebook: () =>
-                            context.push(AppRoutes.wrongNotebook),
-                      )
-                    else
-                      ExamWrongNotebookStrip(
-                        unresolvedCount: catalogState.unresolvedWrongCount,
-                        onTap: () => context.push(AppRoutes.wrongNotebook),
-                      ),
-                    if (isMobile) ...[
-                      AppGaps.v16,
-                      TextField(
-                        features: const [
-                          InputFeature.leading(
-                            Icon(LucideIcons.search, size: AppIconSize.sm),
-                          ),
+                    Padding(
+                      padding: EdgeInsets.symmetric(horizontal: hPadding),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          if (!isMobile)
+                            ExamCatalogDesktopStatsStrip(
+                              completedCount: catalogState.latestScores.length,
+                              totalPapers: catalogState.papers.length,
+                              unresolvedCount:
+                                  catalogState.unresolvedWrongCount,
+                              onOpenWrongNotebook: () =>
+                                  context.push(AppRoutes.wrongNotebook),
+                            )
+                          else
+                            ExamWrongNotebookStrip(
+                              unresolvedCount:
+                                  catalogState.unresolvedWrongCount,
+                              onTap: () =>
+                                  context.push(AppRoutes.wrongNotebook),
+                            ),
+                          if (isMobile) ...[
+                            AppGaps.v16,
+                            TextField(
+                              features: const [
+                                InputFeature.leading(
+                                  Icon(LucideIcons.search, size: AppIconSize.sm),
+                                ),
+                              ],
+                              placeholder: Text(l10n.searchExamsPlaceholder),
+                              onChanged: (val) => searchQuery.value = val,
+                            ),
+                            AppGaps.v12,
+                          ] else
+                            AppGaps.v20,
                         ],
-                        placeholder: Text(l10n.searchExamsPlaceholder),
-                        onChanged: (val) => searchQuery.value = val,
                       ),
-                      AppGaps.v12,
-                    ] else
-                      AppGaps.v20,
+                    ),
                     SingleChildScrollView(
                       scrollDirection: Axis.horizontal,
+                      padding: EdgeInsets.symmetric(horizontal: hPadding),
                       child: Row(
                         children: [
                           FlankiFilterChip(
@@ -174,62 +184,72 @@ class ExamCatalogScreen extends HookConsumerWidget {
                       ),
                     ),
                     AppGaps.v16,
-                    if (catalogState.isLoading && catalogState.papers.isEmpty)
-                      const Center(
-                        child: Padding(
-                          padding: AppEdgeInsets.all32,
-                          child: CircularProgressIndicator(),
-                        ),
-                      )
-                    else if (filteredPapers.isEmpty)
-                      _buildEmptyState(theme, context)
-                    else if (isMobile)
-                      Column(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: [
-                          for (int i = 0; i < filteredPapers.length; i++) ...[
-                            ExamPaperCard(
-                              paper: filteredPapers[i],
-                              notifier: notifier,
-                              isFeatured:
-                                  i == 0 && filteredPapers[i].isDownloaded,
-                              latestScore: catalogState
-                                  .latestScores[filteredPapers[i].id],
-                            ),
-                            if (i < filteredPapers.length - 1) AppGaps.v12,
-                          ],
-                        ],
-                      )
-                    else
-                      LayoutBuilder(
-                        builder: (context, gridConstraints) {
-                          final cols = gridConstraints.maxWidth >= 900 ? 3 : 2;
-                          final cardWidth =
-                              (gridConstraints.maxWidth -
-                                  AppSpacing.md * (cols - 1)) /
-                              cols;
-                          return Wrap(
-                            spacing: AppSpacing.md,
-                            runSpacing: AppSpacing.md,
-                            children: [
-                              for (int i = 0; i < filteredPapers.length; i++)
-                                SizedBox(
-                                  width: cardWidth,
-                                  child: ExamPaperCard(
+                    Padding(
+                      padding: EdgeInsets.symmetric(horizontal: hPadding),
+                      child: catalogState.isLoading &&
+                              catalogState.papers.isEmpty
+                          ? const Center(
+                              child: Padding(
+                                padding: AppEdgeInsets.all32,
+                                child: CircularProgressIndicator(),
+                              ),
+                            )
+                          : filteredPapers.isEmpty
+                          ? _buildEmptyState(theme, context)
+                          : isMobile
+                          ? Column(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                for (int i = 0; i < filteredPapers.length; i++) ...[
+                                  ExamPaperCard(
                                     paper: filteredPapers[i],
                                     notifier: notifier,
-                                    isDesktop: true,
                                     isFeatured:
-                                        i == 0 &&
-                                        filteredPapers[i].isDownloaded,
+                                        i == 0 && filteredPapers[i].isDownloaded,
                                     latestScore: catalogState
                                         .latestScores[filteredPapers[i].id],
                                   ),
-                                ),
-                            ],
-                          );
-                        },
-                      ),
+                                  if (i < filteredPapers.length - 1)
+                                    AppGaps.v12,
+                                ],
+                              ],
+                            )
+                          : LayoutBuilder(
+                              builder: (context, gridConstraints) {
+                                final cols = gridConstraints.maxWidth >= 900
+                                    ? 3
+                                    : 2;
+                                final cardWidth =
+                                    (gridConstraints.maxWidth -
+                                        AppSpacing.md * (cols - 1)) /
+                                    cols;
+                                return Wrap(
+                                  spacing: AppSpacing.md,
+                                  runSpacing: AppSpacing.md,
+                                  children: [
+                                    for (
+                                      int i = 0;
+                                      i < filteredPapers.length;
+                                      i++
+                                    )
+                                      SizedBox(
+                                        width: cardWidth,
+                                        child: ExamPaperCard(
+                                          paper: filteredPapers[i],
+                                          notifier: notifier,
+                                          isDesktop: true,
+                                          isFeatured:
+                                              i == 0 &&
+                                              filteredPapers[i].isDownloaded,
+                                          latestScore: catalogState
+                                              .latestScores[filteredPapers[i].id],
+                                        ),
+                                      ),
+                                  ],
+                                );
+                              },
+                            ),
+                    ),
                   ],
                 ),
               ),

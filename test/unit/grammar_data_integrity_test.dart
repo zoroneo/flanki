@@ -123,6 +123,33 @@ void main() {
                   '$filename Trap "${trap.trap}": exampleRight must contain <u>',
             );
           }
+
+          // contrastMatrix pairs validation
+          final cm = unit.contrastMatrix;
+          if (cm != null) {
+            final pairs = cm.resolvedPairs;
+            expect(
+              pairs,
+              isNotEmpty,
+              reason: '$filename: contrast pairs empty',
+            );
+            for (var i = 0; i < pairs.length; i++) {
+              final pair = pairs[i];
+              if (pairs.length >= 2) {
+                expect(
+                  pair.label.trim(),
+                  isNotEmpty,
+                  reason: '$filename: pair #$i missing pill label',
+                );
+              }
+              expect(pair.left.title.trim(), isNotEmpty);
+              expect(pair.right.title.trim(), isNotEmpty);
+              expect(pair.left.nature.trim(), isNotEmpty);
+              expect(pair.right.nature.trim(), isNotEmpty);
+              expect(pair.left.example.trim(), isNotEmpty);
+              expect(pair.right.example.trim(), isNotEmpty);
+            }
+          }
         },
       );
     }

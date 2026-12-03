@@ -41,8 +41,10 @@ class FlankiFilterChip extends StatelessWidget {
         child: MouseRegion(
           cursor: SystemMouseCursors.click,
           child: Container(
-            height: AppDimensions.filterChipHeight,
-            padding: const EdgeInsets.symmetric(horizontal: AppSpacing.smPlus),
+            constraints: const BoxConstraints(
+              minHeight: AppDimensions.filterChipHeight,
+            ),
+            padding: AppEdgeInsets.h12v6,
             decoration: BoxDecoration(
               color: isSelected
                   ? theme.colorScheme.primary

@@ -3,6 +3,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/adaptive_modal.dart';
+import '../../../../core/widgets/flanki_filter_chip.dart';
 import '../../../../core/widgets/flanki_segmented_control.dart';
 import '../../../../core/widgets/rich_card_content.dart';
 import '../../models/grammar_models.dart';
@@ -137,13 +138,13 @@ class GrammarCheatsheetModal extends HookWidget {
       initialUnitId ?? (units.isNotEmpty ? units.first.unitId : null),
     );
 
+    final hPad = isDesktop ? AppSpacing.xl : AppSpacing.md;
+
     return AdaptiveModalFrame(
       isDesktop: isDesktop,
-      padding: EdgeInsets.fromLTRB(
-        isDesktop ? AppSpacing.xl : AppSpacing.md,
-        AppSpacing.md,
-        isDesktop ? AppSpacing.xl : AppSpacing.md,
-        isDesktop ? AppSpacing.xl : AppSpacing.lg,
+      padding: EdgeInsets.only(
+        top: AppSpacing.md,
+        bottom: isDesktop ? AppSpacing.xl : AppSpacing.lg,
       ),
       header: _buildHeader(
         context,
@@ -160,6 +161,7 @@ class GrammarCheatsheetModal extends HookWidget {
               theme,
               colors,
               l10n,
+              horizontalPadding: hPad,
               guides: guides,
               selectedGuideKey: selectedGuideKey,
               query: searchQuery.value,
@@ -168,6 +170,7 @@ class GrammarCheatsheetModal extends HookWidget {
               theme,
               colors,
               l10n,
+              horizontalPadding: hPad,
               selectedUnitFilter: selectedUnitFilter,
               query: searchQuery.value,
             ),
@@ -269,54 +272,11 @@ class GrammarCheatsheetModal extends HookWidget {
     );
   }
 
-  Widget _buildFilterChip(
-    ThemeData theme,
-    AppColorsExtension colors,
-    String label,
-    bool selected,
-    VoidCallback onTap,
-  ) {
-    return MouseRegion(
-      cursor: SystemMouseCursors.click,
-      child: GestureDetector(
-        onTap: onTap,
-        child: Container(
-          constraints: const BoxConstraints(
-            minHeight: AppDimensions.searchToolbarHeight,
-          ),
-          alignment: Alignment.center,
-          padding: AppEdgeInsets.h12v8,
-          decoration: BoxDecoration(
-            color: selected
-                ? theme.colorScheme.primary
-                : colors.surfaceSubtle,
-            borderRadius: AppRadius.borderFull,
-            border: selected
-                ? null
-                : Border.all(
-                    color: colors.borderHairline,
-                    width: AppDimensions.hairline,
-                  ),
-          ),
-          child: Text(
-            label,
-            style: TextStyle(
-              fontSize: AppTypography.nav,
-              fontWeight: FontWeight.w600,
-              color: selected
-                  ? theme.colorScheme.primaryForeground
-                  : theme.colorScheme.mutedForeground,
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-
   Widget _buildTablesTab(
     ThemeData theme,
     AppColorsExtension colors,
     AppLocalizations l10n, {
+    required double horizontalPadding,
     required List<({String key, String label, String html})> guides,
     required ValueNotifier<String?> selectedGuideKey,
     required String query,
@@ -326,54 +286,64 @@ class GrammarCheatsheetModal extends HookWidget {
       orElse: () => guides.first,
     );
     final filteredHtml = filterHtmlTablesByQuery(active.html, query);
+    final childInsets = EdgeInsets.symmetric(horizontal: horizontalPadding);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         SingleChildScrollView(
           scrollDirection: Axis.horizontal,
+          padding: childInsets,
           child: Row(
-            children: guides
-                .map(
-                  (g) => Padding(
-                    padding: const EdgeInsets.only(right: AppSpacing.xs),
-                    child: _buildFilterChip(
-                      theme,
-                      colors,
-                      _shortGuideLabel(g.key, g.label),
-                      g.key == active.key,
-                      () => selectedGuideKey.value = g.key,
-                    ),
-                  ),
-                )
-                .toList(),
+            children: [
+              for (var i = 0; i < guides.length; i++) ...[
+                if (i > 0) AppGaps.h8,
+                FlankiFilterChip(
+                  label: _shortGuideLabel(guides[i].key, guides[i].label),
+                  isSelected: guides[i].key == active.key,
+                  onTap: () => selectedGuideKey.value = guides[i].key,
+                ),
+              ],
+            ],
           ),
         ),
         AppGaps.v12,
-        Text(
-          active.label,
-          style: TextStyle(
-            fontSize: AppTypography.small,
-            fontWeight: FontWeight.w600,
-            color: theme.colorScheme.mutedForeground,
+        Padding(
+          padding: childInsets,
+          child: Text(
+            active.label,
+            style: TextStyle(
+              fontSize: AppTypography.small,
+              fontWeight: FontWeight.w600,
+              color: theme.colorScheme.mutedForeground,
+            ),
           ),
         ),
         AppGaps.v10,
-        Divider(height: 1, thickness: 1, color: colors.borderHairline),
-        AppGaps.v12,
-        if (filteredHtml.isEmpty)
-          _buildNoMatches(theme, l10n)
-        else
-          RichCardContent(
-            content: filteredHtml,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            textAlign: TextAlign.start,
-            textStyle: TextStyle(
-              fontSize: AppTypography.small,
-              height: 1.45,
-              color: theme.colorScheme.foreground,
-            ),
+        Padding(
+          padding: childInsets,
+          child: Divider(
+            height: 1,
+            thickness: 1,
+            color: colors.borderHairline,
           ),
+        ),
+        AppGaps.v12,
+        Padding(
+          padding: childInsets,
+          child: filteredHtml.isEmpty
+              ? _buildNoMatches(theme, l10n)
+              : RichCardContent(
+                  content: filteredHtml,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  textAlign: TextAlign.start,
+                  textStyle: TextStyle(
+                    fontSize: AppTypography.small,
+                    height: 1.45,
+                    color: theme.colorScheme.foreground,
+                  ),
+                ),
+        ),
       ],
     );
   }
@@ -382,6 +352,7 @@ class GrammarCheatsheetModal extends HookWidget {
     ThemeData theme,
     AppColorsExtension colors,
     AppLocalizations l10n, {
+    required double horizontalPadding,
     required ValueNotifier<String?> selectedUnitFilter,
     required String query,
   }) {
@@ -424,99 +395,104 @@ class GrammarCheatsheetModal extends HookWidget {
               .title
         : null;
 
+    final childInsets = EdgeInsets.symmetric(horizontal: horizontalPadding);
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         if (q.isEmpty && units.isNotEmpty) ...[
           SingleChildScrollView(
             scrollDirection: Axis.horizontal,
+            padding: childInsets,
             child: Row(
-              children: units.map((u) {
-                final shortName = u.title.split(':').first.trim();
-                return Padding(
-                  padding: const EdgeInsets.only(right: AppSpacing.xs),
-                  child: _buildFilterChip(
-                    theme,
-                    colors,
-                    shortName,
-                    selectedUnitFilter.value == u.unitId,
-                    () => selectedUnitFilter.value = u.unitId,
+              children: [
+                for (var i = 0; i < units.length; i++) ...[
+                  if (i > 0) AppGaps.h8,
+                  FlankiFilterChip(
+                    label: units[i].title.split(':').first.trim(),
+                    isSelected: selectedUnitFilter.value == units[i].unitId,
+                    onTap: () => selectedUnitFilter.value = units[i].unitId,
                   ),
-                );
-              }).toList(),
+                ],
+              ],
             ),
           ),
           AppGaps.v12,
           if (selectedUnitTitle != null) ...[
-            Text(
-              selectedUnitTitle,
-              style: TextStyle(
-                fontSize: AppTypography.small,
-                fontWeight: FontWeight.w600,
-                color: theme.colorScheme.mutedForeground,
+            Padding(
+              padding: childInsets,
+              child: Text(
+                selectedUnitTitle,
+                style: TextStyle(
+                  fontSize: AppTypography.small,
+                  fontWeight: FontWeight.w600,
+                  color: theme.colorScheme.mutedForeground,
+                ),
               ),
             ),
             AppGaps.v8,
           ],
         ],
         if (displayItems.isEmpty)
-          _buildNoMatches(theme, l10n)
+          Padding(
+            padding: childInsets,
+            child: _buildNoMatches(theme, l10n),
+          )
         else
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Divider(
-                height: 1,
-                thickness: 1,
-                color: colors.borderHairline,
-              ),
-              for (var i = 0; i < displayItems.length; i++) ...[
-                if (i > 0)
-                  Divider(
-                    height: 1,
-                    thickness: 1,
-                    color: colors.borderHairline,
-                  ),
-                Padding(
-                  padding: AppEdgeInsets.v12,
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      if (q.isNotEmpty) ...[
+          Padding(
+            padding: childInsets,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Divider(height: 1, thickness: 1, color: colors.borderHairline),
+                for (var i = 0; i < displayItems.length; i++) ...[
+                  if (i > 0)
+                    Divider(
+                      height: 1,
+                      thickness: 1,
+                      color: colors.borderHairline,
+                    ),
+                  Padding(
+                    padding: AppEdgeInsets.v12,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        if (q.isNotEmpty) ...[
+                          Text(
+                            displayItems[i].unitTitle,
+                            style: TextStyle(
+                              fontSize: AppTypography.xSmall,
+                              color: theme.colorScheme.mutedForeground,
+                              fontWeight: FontWeight.w500,
+                            ),
+                          ),
+                          AppGaps.v4,
+                        ],
                         Text(
-                          displayItems[i].unitTitle,
+                          displayItems[i].label,
                           style: TextStyle(
-                            fontSize: AppTypography.xSmall,
-                            color: theme.colorScheme.mutedForeground,
-                            fontWeight: FontWeight.w500,
+                            fontSize: AppTypography.small,
+                            fontWeight: FontWeight.w600,
+                            color: theme.colorScheme.foreground,
                           ),
                         ),
-                        AppGaps.v4,
+                        AppGaps.v6,
+                        RichCardContent(
+                          content: displayItems[i].body,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          textAlign: TextAlign.start,
+                          textStyle: TextStyle(
+                            fontSize: AppTypography.small,
+                            height: 1.5,
+                            color: theme.colorScheme.foreground,
+                          ),
+                        ),
                       ],
-                      Text(
-                        displayItems[i].label,
-                        style: TextStyle(
-                          fontSize: AppTypography.small,
-                          fontWeight: FontWeight.w600,
-                          color: theme.colorScheme.foreground,
-                        ),
-                      ),
-                      AppGaps.v6,
-                      RichCardContent(
-                        content: displayItems[i].body,
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        textAlign: TextAlign.start,
-                        textStyle: TextStyle(
-                          fontSize: AppTypography.small,
-                          height: 1.5,
-                          color: theme.colorScheme.foreground,
-                        ),
-                      ),
-                    ],
+                    ),
                   ),
-                ),
+                ],
               ],
-            ],
+            ),
           ),
       ],
     );

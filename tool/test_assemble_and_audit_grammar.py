@@ -54,6 +54,45 @@ class AssembleAndAuditGrammarTests(unittest.TestCase):
             self.assertTrue(any("unfilled blanks" in e for e in errs))
             self.assertTrue(any("not in options" in e for e in errs))
 
+    def test_audit_units_validates_contrast_matrix_pairs(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            u_path = Path(tmp) / "unit_01.json"
+            u_path.write_text(
+                json.dumps({
+                    "unitId": "unit-01",
+                    "title": "Test",
+                    "category": "tenses",
+                    "level": 1,
+                    "kind": "lesson",
+                    "coreConcept": "<b>1. Core</b>",
+                    "contrastMatrix": {
+                        "left": {"title": "A", "subtitle": "", "nature": "N", "example": "E", "meaning": "M"},
+                        "right": {"title": "B", "subtitle": "", "nature": "N", "example": "E", "meaning": "M"},
+                        "pairs": [
+                            {
+                                "label": "",
+                                "left": {"title": "A", "subtitle": "", "nature": "____", "example": "E", "meaning": "M"},
+                                "right": {"title": "B", "subtitle": "", "nature": "N", "example": "E", "meaning": "M"},
+                            }
+                        ],
+                    },
+                    "formulas": {},
+                    "commonTraps": [],
+                    "exercises": [
+                        {
+                            "id": "ex_01",
+                            "type": "choice",
+                            "options": ["a", "b", "c"],
+                            "correctAnswer": "a",
+                        }
+                    ],
+                }),
+                encoding="utf-8",
+            )
+            errs = audit_units(units_dir=Path(tmp), check_catalog=False)
+            self.assertTrue(any("missing label" in e for e in errs))
+            self.assertTrue(any("left.nature empty or unfilled" in e for e in errs))
+
 
 if __name__ == "__main__":
     unittest.main()

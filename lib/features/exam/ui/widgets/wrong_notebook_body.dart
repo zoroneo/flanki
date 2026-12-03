@@ -1,4 +1,5 @@
 import 'package:animated_emoji/animated_emoji.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
@@ -157,7 +158,7 @@ class WrongNotebookMobileBody extends StatelessWidget {
 }
 
 /// Desktop 4/8 split workspace body for [WrongNotebookScreen].
-class WrongNotebookDesktopBody extends StatelessWidget {
+class WrongNotebookDesktopBody extends HookWidget {
   final WrongNotebookState state;
   final List<WrongNotebookItem> filteredItems;
   final WrongNotebookNotifier notifier;
@@ -173,6 +174,14 @@ class WrongNotebookDesktopBody extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final localizedErr = state.getLocalizedError(l10n);
+    final listScrollController = useScrollController();
+
+    useEffect(() {
+      if (listScrollController.hasClients) {
+        listScrollController.jumpTo(0);
+      }
+      return null;
+    }, [state.filterStatus]);
 
     return Align(
       alignment: Alignment.topCenter,
@@ -216,6 +225,7 @@ class WrongNotebookDesktopBody extends StatelessWidget {
                               hasAnyItems: state.allItems.isNotEmpty,
                             )
                           : ListView.separated(
+                              controller: listScrollController,
                               padding: const EdgeInsets.only(
                                 bottom: AppSpacing.xl,
                               ),

@@ -7,19 +7,72 @@
   "coreConcept": "<b>1. Nhận diện Trạng từ (Adverb) &amp; Quy tắc gốc</b><br/>• Hầu hết trạng từ có đuôi <code>-ly</code> (ex: <i>carefully</i> – cẩn thận).<br/>• Quy tắc suy luận tính từ gốc: <code>Adv - ly = Adj</code> (ex: <i>beautifully - ly = beautiful</i>).<br/><br/><b>2. 10 Trạng từ đặc biệt (ADV + ADV / ADJ)</b><br/>• Danh sách 10 trạng từ cần thuộc: <code>so</code>, <code>too</code>, <code>how</code>, <code>more</code>, <code>most</code>, <code>very</code>, <code>as</code>, <code>less</code>, <code>still</code>, <code>quite</code>.<br/>• Quy tắc chọn từ theo sau phụ thuộc vào động từ gốc phía trước:<br/>- <code>VERB thường + 10 ADV + ADV</code> (ex: <i>works very carefully</i>)<br/>- <code>V thái + 10 ADV + ADJ</code> (ex: <i>looks very careful</i>)<br/><br/><b>3. Phân biệt Trạng từ với 12 Động từ trạng thái (V thái)</b><br/>• 12 V thái gồm 4 cụm: <code>be, become, feel</code> | <code>seem, remain, keep</code> | <code>make, find, appear</code> | <code>look, go, prove</code>.<br/>• Mặc định sau <code>V thái</code> và cấu trúc <code>make / find / keep + O</code> dùng <b>ADJ</b> (không dùng trạng từ <code>-ly</code>).<br/>• Nếu sau V thái <b>đã có sẵn ADJ</b>, chỗ trống đứng trước ADJ đó phải điền <b>ADV</b>: <code>V thái + ADV + ADJ</code> (ex: <i>taste distinguishably different</i>).<br/><br/><b>4. Tính từ so sánh hơn &amp; so sánh nhất (Comparisons)</b><br/>• Đuôi nhận biết tính từ so sánh: <code>-er</code> (so sánh hơn) và <code>-est</code> (so sánh nhất).<br/>• <b>So sánh hơn:</b> <code>Adj (ngắn) + -er + (than)</code> (ex: <i>bigger</i>) | <code>more + Adj (dài) + (than)</code> (ex: <i>more beautiful</i>).<br/>• <b>So sánh nhất:</b> <code>(The) + Adj (ngắn) + -est</code> (ex: <i>biggest</i>) | <code>(The) + most + Adj (dài)</code> (ex: <i>the most beautiful</i>).<br/>• Lưu ý mạo từ: <code>a / an</code> đi với <b>Adj nguyên mẫu + Noun</b> (ex: <i>a firm grasp</i>), không đi với so sánh nhất (<code>-est</code>).",
   "contrastMatrix": {
     "left": {
-      "example": "He works very <u>carefully</u>. / taste <u>distinguishably</u> different",
-      "meaning": "Dùng ADV khi động từ gốc phía trước là động từ thường, hoặc khi kẹp giữa V thái và một Tính từ đã có sẵn phía sau.",
-      "nature": "Thường có đuôi -ly; bổ nghĩa cho động từ thường, tính từ hoặc trạng từ khác.",
+      "title": "Trạng từ (Adverb)",
       "subtitle": "Bổ nghĩa Động từ thường & Tính từ",
-      "title": "Trạng từ (Adverb)"
+      "nature": "Thường có đuôi <code>-ly</code> (quy tắc <code>Adv - ly = Adj</code>). Dùng cho <b>Động từ thường</b> hoặc kẹp giữa <code>V thái + ADV + ADJ</code>.",
+      "example": "He works <u>carefully</u>. / Chocolates taste <u>distinguishably</u> different.",
+      "meaning": "Dùng ADV sau V thường (works), hoặc khi sau V thái đã có sẵn ADJ (different)."
     },
     "right": {
-      "example": "become <u>effective</u> / a <u>firm</u> grasp (vs <u>the firmest</u>)",
-      "meaning": "Dùng ADJ ngay sau 12 V thái hoặc make/find + O; với so sánh nhất dùng \"the + Adj-est / most + Adj\", không dùng sau \"a/an\".",
-      "nature": "Đi sau V thái (kể cả qua 10 trạng từ mức độ) và mang hình thái so sánh (-er / more, -est / most).",
-      "subtitle": "Sau V thái & Cấu trúc So sánh",
-      "title": "Tính từ (Adjective) & So sánh (Comparison)"
-    }
+      "title": "Tính từ (Adjective) sau 12 V thái",
+      "subtitle": "be, become, feel, seem, remain, keep, make, find, appear, look, go, prove",
+      "nature": "Mặc định sau <b>12 V thái</b> hoặc cấu trúc <code>make / find / keep + O</code> bắt buộc dùng <b>ADJ</b>, không dùng trạng từ <code>-ly</code>.",
+      "example": "The severe weather makes it <u>impossible</u> to hold the event.",
+      "meaning": "Cấu trúc <code>make + O + ADJ</code> → chọn <code>impossible</code>."
+    },
+    "pairs": [
+      {
+        "label": "Trạng từ vs Tính từ & 12 V thái",
+        "left": {
+          "title": "Trạng từ (Adverb)",
+          "subtitle": "Bổ nghĩa Động từ thường & Tính từ",
+          "nature": "Thường có đuôi <code>-ly</code> (quy tắc <code>Adv - ly = Adj</code>). Dùng cho <b>Động từ thường</b> hoặc kẹp giữa <code>V thái + ADV + ADJ</code>.",
+          "example": "He works <u>carefully</u>. / Chocolates taste <u>distinguishably</u> different.",
+          "meaning": "Dùng ADV sau V thường (works), hoặc khi sau V thái đã có sẵn ADJ (different)."
+        },
+        "right": {
+          "title": "Tính từ (Adjective) sau 12 V thái",
+          "subtitle": "be, become, feel, seem, remain, keep, make, find, appear, look, go, prove",
+          "nature": "Mặc định sau <b>12 V thái</b> hoặc cấu trúc <code>make / find / keep + O</code> bắt buộc dùng <b>ADJ</b>, không dùng trạng từ <code>-ly</code>.",
+          "example": "The severe weather makes it <u>impossible</u> to hold the event.",
+          "meaning": "Cấu trúc <code>make + O + ADJ</code> → chọn <code>impossible</code>."
+        }
+      },
+      {
+        "label": "10 Trạng từ đặc biệt",
+        "left": {
+          "title": "VERB thường + 10 ADV + ADV",
+          "subtitle": "so, too, how, more, most, very, as, less, still, quite",
+          "nature": "10 trạng từ mức độ chỉ làm từ đệm ở giữa — phải xét động từ gốc phía trước: nếu là <b>Động từ thường</b> thì điền <b>ADV</b>.",
+          "example": "He works very <u>carefully</u> on every financial report.",
+          "meaning": "Động từ gốc là <code>works</code> (động từ thường) → chọn trạng từ <code>carefully</code>."
+        },
+        "right": {
+          "title": "V thái + 10 ADV + ADJ",
+          "subtitle": "Xét động từ gốc trước 10 trạng từ",
+          "nature": "Nếu động từ gốc phía trước là <b>V thái</b> (<code>look, seem, become, feel...</code>), phía sau 10 trạng từ mức độ bắt buộc chọn <b>ADJ</b>.",
+          "example": "She looks very <u>careful</u> during the final inspection.",
+          "meaning": "Động từ gốc là <code>looks</code> (V thái) → chọn tính từ <code>careful</code>."
+        }
+      },
+      {
+        "label": "So sánh hơn vs So sánh nhất",
+        "left": {
+          "title": "So sánh hơn (Comparative)",
+          "subtitle": "Adj (ngắn)-er + (than) | more + Adj (dài) + (than)",
+          "nature": "So sánh 2 đối tượng/mốc với nhau; tính từ ngắn thêm đuôi <code>-er</code> (<i>bigger</i>), tính từ dài dùng <code>more + Adj</code>.",
+          "example": "This model is <u>more efficient</u> than the previous version.",
+          "meaning": "Mẫu này hiệu quả hơn phiên bản trước đó."
+        },
+        "right": {
+          "title": "So sánh nhất (Superlative)",
+          "subtitle": "(The) + Adj-est | (The) + most + Adj",
+          "nature": "Tính từ ngắn thêm <code>-est</code> (<i>the biggest</i>), dài dùng <code>most + Adj</code>. Lưu ý: sau <code>a / an</code> dùng <b>ADJ nguyên mẫu</b>, KHÔNG dùng <code>-est</code>.",
+          "example": "Weiss has <u>a firm</u> grasp (KHÔNG dùng <s>a firmest</s>).",
+          "meaning": "So sánh nhất đi với <code>the</code>; sau <code>a/an</code> phải dùng tính từ gốc."
+        }
+      }
+    ]
   },
   "formulas": {
     "advToAdj": "<code>Adv - ly = Adj</code> (ví dụ: <i>beautifully - ly = beautiful</i>)",
