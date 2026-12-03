@@ -216,11 +216,15 @@ class GrammarUnitCard extends StatelessWidget {
     AppLocalizations l10n,
   ) {
     if (!isMobile) {
-      final desktopTheoryButton = GhostButton(
-        size: ButtonSize.small,
-        leading: const Icon(LucideIcons.fileText, size: AppIconSize.sm),
-        onPressed: () => context.push(AppRoutes.grammarTheory(unit.unitId)),
-        child: Text(l10n.grammarTheoryButton, maxLines: 1, softWrap: false),
+      final desktopTheoryButton = SizedBox(
+        height: AppDimensions.buttonHeightStandard,
+        child: GhostButton(
+          size: ButtonSize.small,
+          alignment: Alignment.center,
+          leading: const Icon(LucideIcons.fileText, size: AppIconSize.sm),
+          onPressed: () => context.push(AppRoutes.grammarTheory(unit.unitId)),
+          child: Text(l10n.grammarTheoryButton, maxLines: 1, softWrap: false),
+        ),
       );
 
       if (unit.isReferenceOnly) {
@@ -240,8 +244,8 @@ class GrammarUnitCard extends StatelessWidget {
               behavior: HitTestBehavior.opaque,
               onTap: () => context.push(AppRoutes.grammarPractice(unit.unitId)),
               child: Container(
-                constraints: const BoxConstraints(minHeight: 36),
-                padding: AppEdgeInsets.h12v8,
+                height: AppDimensions.buttonHeightStandard,
+                padding: AppEdgeInsets.h12,
                 decoration: BoxDecoration(
                   color: colors.surfaceSubtle,
                   borderRadius: AppRadius.borderMd,

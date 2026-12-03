@@ -52,7 +52,8 @@ GrammarExercise _$GrammarExerciseFromJson(Map<String, dynamic> json) =>
       imageUrl: json['imageUrl'] as String?,
       transcript: json['transcript'] as String?,
       explanation: GrammarExplanation.fromJson(
-        _readExplanation(json, 'explanation') as Map<String, dynamic>,
+        GrammarExercise._readExplanation(json, 'explanation')
+            as Map<String, dynamic>,
       ),
     );
 

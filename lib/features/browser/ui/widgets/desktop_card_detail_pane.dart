@@ -104,37 +104,46 @@ class DesktopCardDetailPane extends HookWidget {
           ),
           const Spacer(),
           if (onEdit != null) ...[
-            GhostButton(
-              size: ButtonSize.small,
-              leading: const Icon(LucideIcons.pencil, size: AppIconSize.sm),
-              onPressed: onEdit,
-              child: Text(l10n.editCardContent, maxLines: 1, softWrap: false),
+            SizedBox(
+              height: AppDimensions.buttonHeightStandard,
+              child: GhostButton(
+                size: ButtonSize.small,
+                alignment: Alignment.center,
+                leading: const Icon(LucideIcons.pencil, size: AppIconSize.sm),
+                onPressed: onEdit,
+                child: Text(l10n.editCardContent, maxLines: 1, softWrap: false),
+              ),
             ),
             AppGaps.h4,
           ],
-          GhostButton(
-            size: ButtonSize.small,
-            leading: Icon(
-              card.isSuspended ? LucideIcons.play : LucideIcons.circlePause,
-              size: AppIconSize.sm,
-            ),
-            onPressed: () => browserNotifier.toggleCardSuspend(card.id),
-            child: Text(
-              card.isSuspended ? l10n.unsuspendCard : l10n.suspendCard,
-              maxLines: 1,
-              softWrap: false,
+          SizedBox(
+            height: AppDimensions.buttonHeightStandard,
+            child: GhostButton(
+              size: ButtonSize.small,
+              alignment: Alignment.center,
+              leading: Icon(
+                card.isSuspended ? LucideIcons.play : LucideIcons.circlePause,
+                size: AppIconSize.sm,
+              ),
+              onPressed: () => browserNotifier.toggleCardSuspend(card.id),
+              child: Text(
+                card.isSuspended ? l10n.unsuspendCard : l10n.suspendCard,
+                maxLines: 1,
+                softWrap: false,
+              ),
             ),
           ),
           AppGaps.h4,
           Tooltip(
             tooltip: (context) => TooltipContainer(child: Text(l10n.delete)),
             child: SizedBox(
-              width: 36,
-              height: 36,
+              width: AppDimensions.buttonHeightStandard,
+              height: AppDimensions.buttonHeightStandard,
               child: IconButton.ghost(
+                size: ButtonSize.small,
                 icon: Icon(
                   LucideIcons.trash2,
-                  size: 18,
+                  size: AppIconSize.md,
                   color: colors.ratingAgainInk,
                 ),
                 onPressed: () => browserNotifier.deleteCard(card.id),

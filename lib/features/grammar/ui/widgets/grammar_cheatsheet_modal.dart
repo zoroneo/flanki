@@ -3,6 +3,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/adaptive_modal.dart';
+import '../../../../core/widgets/flanki_segmented_control.dart';
 import '../../../../core/widgets/rich_card_content.dart';
 import '../../models/grammar_models.dart';
 import 'grammar_key_beautifier.dart';
@@ -22,7 +23,7 @@ class GrammarCheatsheetModal extends HookWidget {
     required List<GrammarUnit> units,
     String? initialUnitId,
   }) {
-    return showAdaptiveModal<void>(
+    return AdaptiveModal.show<void>(
       context: context,
       useRootNavigator: true,
       desktopMaxWidth: 880,
@@ -138,12 +139,18 @@ class GrammarCheatsheetModal extends HookWidget {
 
     return AdaptiveModalFrame(
       isDesktop: isDesktop,
-      padding: AppEdgeInsets.all16,
+      padding: EdgeInsets.fromLTRB(
+        isDesktop ? AppSpacing.xl : AppSpacing.md,
+        AppSpacing.md,
+        isDesktop ? AppSpacing.xl : AppSpacing.md,
+        isDesktop ? AppSpacing.xl : AppSpacing.lg,
+      ),
       header: _buildHeader(
         context,
         theme,
         colors,
         l10n,
+        isDesktop: isDesktop,
         activeTab: activeTab,
         searchQuery: searchQuery,
         hasGuides: guides.isNotEmpty,
@@ -172,15 +179,19 @@ class GrammarCheatsheetModal extends HookWidget {
     ThemeData theme,
     AppColorsExtension colors,
     AppLocalizations l10n, {
+    required bool isDesktop,
     required ValueNotifier<int> activeTab,
     required ValueNotifier<String> searchQuery,
     required bool hasGuides,
   }) {
+    final horizontalPad = isDesktop ? AppSpacing.xl : AppSpacing.md;
+    final topPad = isDesktop ? AppSpacing.lg : AppSpacing.xs;
+
     return Container(
-      padding: const EdgeInsets.fromLTRB(
-        AppSpacing.md,
-        AppSpacing.sm,
-        AppSpacing.md,
+      padding: EdgeInsets.fromLTRB(
+        horizontalPad,
+        topPad,
+        horizontalPad,
         AppSpacing.smPlus,
       ),
       decoration: BoxDecoration(
@@ -205,6 +216,8 @@ class GrammarCheatsheetModal extends HookWidget {
               Expanded(
                 child: Text(
                   l10n.grammarCheatsheetTitle,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
                   style: TextStyle(
                     fontSize: AppTypography.large,
                     fontWeight: FontWeight.w700,
@@ -212,15 +225,25 @@ class GrammarCheatsheetModal extends HookWidget {
                   ),
                 ),
               ),
-              IconButton.ghost(
-                density: ButtonDensity.icon,
-                icon: const Icon(LucideIcons.x, size: AppIconSize.md),
-                onPressed: () => Navigator.of(context).pop(),
+              ConstrainedBox(
+                constraints: const BoxConstraints(
+                  minWidth: AppDimensions.touchTargetMin,
+                  minHeight: AppDimensions.touchTargetMin,
+                ),
+                child: IconButton.ghost(
+                  density: ButtonDensity.icon,
+                  icon: const Icon(LucideIcons.x, size: AppIconSize.md),
+                  onPressed: () => Navigator.of(context).pop(),
+                ),
               ),
             ],
           ),
-          AppGaps.v10,
+          AppGaps.v8,
           TextField(
+            style: TextStyle(
+              fontSize: AppTypography.navPlus,
+              color: theme.colorScheme.foreground,
+            ),
             features: const [
               InputFeature.leading(
                 Icon(LucideIcons.search, size: AppIconSize.sm),
@@ -231,62 +254,17 @@ class GrammarCheatsheetModal extends HookWidget {
           ),
           if (hasGuides) ...[
             AppGaps.v10,
-            Container(
-              padding: AppEdgeInsets.all4,
-              decoration: BoxDecoration(
-                color: colors.surfaceSubtle,
-                borderRadius: AppRadius.borderLg,
-              ),
-              child: Row(
-                children: [
-                  _buildSegmentTab(
-                    theme,
-                    l10n.grammarCheatsheetTabTables,
-                    activeTab.value == 0,
-                    () => activeTab.value = 0,
-                  ),
-                  _buildSegmentTab(
-                    theme,
-                    l10n.grammarCheatsheetTabFormulas,
-                    activeTab.value == 1,
-                    () => activeTab.value = 1,
-                  ),
-                ],
-              ),
+            FlankiSegmentedControl<int>(
+              currentValue: activeTab.value,
+              useBrandFillForSelected: false,
+              options: [
+                (value: 0, label: l10n.grammarCheatsheetTabTables),
+                (value: 1, label: l10n.grammarCheatsheetTabFormulas),
+              ],
+              onChanged: (val) => activeTab.value = val,
             ),
           ],
         ],
-      ),
-    );
-  }
-
-  Widget _buildSegmentTab(
-    ThemeData theme,
-    String label,
-    bool isActive,
-    VoidCallback onTap,
-  ) {
-    return Expanded(
-      child: GestureDetector(
-        onTap: onTap,
-        child: Container(
-          padding: AppEdgeInsets.chip,
-          decoration: BoxDecoration(
-            color: isActive ? theme.colorScheme.card : AppColors.transparent,
-            borderRadius: AppRadius.borderMd,
-          ),
-          child: Text(
-            label,
-            textAlign: TextAlign.center,
-            style: TextStyle(
-              fontSize: AppTypography.nav,
-              fontWeight: isActive ? FontWeight.w600 : FontWeight.w500,
-              color: isActive
-                  ? theme.colorScheme.foreground
-                  : theme.colorScheme.mutedForeground,
-            ),
-          ),
-        ),
       ),
     );
   }
@@ -298,26 +276,37 @@ class GrammarCheatsheetModal extends HookWidget {
     bool selected,
     VoidCallback onTap,
   ) {
-    return GestureDetector(
-      onTap: onTap,
-      child: Container(
-        padding: AppEdgeInsets.h12v8,
-        decoration: BoxDecoration(
-          color: selected ? theme.colorScheme.primary : theme.colorScheme.card,
-          borderRadius: AppRadius.borderFull,
-          border: Border.all(
-            color: selected ? theme.colorScheme.primary : colors.borderHairline,
-            width: AppDimensions.hairline,
+    return MouseRegion(
+      cursor: SystemMouseCursors.click,
+      child: GestureDetector(
+        onTap: onTap,
+        child: Container(
+          constraints: const BoxConstraints(
+            minHeight: AppDimensions.searchToolbarHeight,
           ),
-        ),
-        child: Text(
-          label,
-          style: TextStyle(
-            fontSize: AppTypography.nav,
-            fontWeight: FontWeight.w600,
+          alignment: Alignment.center,
+          padding: AppEdgeInsets.h12v8,
+          decoration: BoxDecoration(
             color: selected
-                ? theme.colorScheme.primaryForeground
-                : theme.colorScheme.mutedForeground,
+                ? theme.colorScheme.primary
+                : colors.surfaceSubtle,
+            borderRadius: AppRadius.borderFull,
+            border: selected
+                ? null
+                : Border.all(
+                    color: colors.borderHairline,
+                    width: AppDimensions.hairline,
+                  ),
+          ),
+          child: Text(
+            label,
+            style: TextStyle(
+              fontSize: AppTypography.nav,
+              fontWeight: FontWeight.w600,
+              color: selected
+                  ? theme.colorScheme.primaryForeground
+                  : theme.colorScheme.mutedForeground,
+            ),
           ),
         ),
       ),
@@ -369,31 +358,20 @@ class GrammarCheatsheetModal extends HookWidget {
             color: theme.colorScheme.mutedForeground,
           ),
         ),
-        AppGaps.v8,
+        AppGaps.v10,
+        Divider(height: 1, thickness: 1, color: colors.borderHairline),
+        AppGaps.v12,
         if (filteredHtml.isEmpty)
           _buildNoMatches(theme, l10n)
         else
-          Container(
-            width: double.infinity,
-            clipBehavior: Clip.antiAlias,
-            padding: AppEdgeInsets.all12,
-            decoration: BoxDecoration(
-              color: theme.colorScheme.card,
-              borderRadius: AppRadius.borderLg,
-              border: Border.all(
-                color: colors.borderHairline,
-                width: AppDimensions.hairline,
-              ),
-            ),
-            child: RichCardContent(
-              content: filteredHtml,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              textAlign: TextAlign.start,
-              textStyle: TextStyle(
-                fontSize: AppTypography.small,
-                height: 1.45,
-                color: theme.colorScheme.foreground,
-              ),
+          RichCardContent(
+            content: filteredHtml,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            textAlign: TextAlign.start,
+            textStyle: TextStyle(
+              fontSize: AppTypography.small,
+              height: 1.45,
+              color: theme.colorScheme.foreground,
             ),
           ),
       ],
@@ -484,66 +462,61 @@ class GrammarCheatsheetModal extends HookWidget {
         if (displayItems.isEmpty)
           _buildNoMatches(theme, l10n)
         else
-          Container(
-            decoration: BoxDecoration(
-              color: theme.colorScheme.card,
-              borderRadius: AppRadius.borderLg,
-              border: Border.all(
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Divider(
+                height: 1,
+                thickness: 1,
                 color: colors.borderHairline,
-                width: AppDimensions.hairline,
               ),
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                for (var i = 0; i < displayItems.length; i++) ...[
-                  if (i > 0)
-                    Divider(
-                      height: 1,
-                      thickness: 1,
-                      color: colors.borderHairline,
-                    ),
-                  Padding(
-                    padding: AppEdgeInsets.all16,
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        if (q.isNotEmpty) ...[
-                          Text(
-                            displayItems[i].unitTitle,
-                            style: TextStyle(
-                              fontSize: AppTypography.xSmall,
-                              color: theme.colorScheme.mutedForeground,
-                              fontWeight: FontWeight.w500,
-                            ),
-                          ),
-                          AppGaps.v4,
-                        ],
-                        Text(
-                          displayItems[i].label,
-                          style: TextStyle(
-                            fontSize: AppTypography.small,
-                            fontWeight: FontWeight.w600,
-                            color: theme.colorScheme.foreground,
-                          ),
-                        ),
-                        AppGaps.v6,
-                        RichCardContent(
-                          content: displayItems[i].body,
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          textAlign: TextAlign.start,
-                          textStyle: TextStyle(
-                            fontSize: AppTypography.small,
-                            height: 1.5,
-                            color: theme.colorScheme.foreground,
-                          ),
-                        ),
-                      ],
-                    ),
+              for (var i = 0; i < displayItems.length; i++) ...[
+                if (i > 0)
+                  Divider(
+                    height: 1,
+                    thickness: 1,
+                    color: colors.borderHairline,
                   ),
-                ],
+                Padding(
+                  padding: AppEdgeInsets.v12,
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      if (q.isNotEmpty) ...[
+                        Text(
+                          displayItems[i].unitTitle,
+                          style: TextStyle(
+                            fontSize: AppTypography.xSmall,
+                            color: theme.colorScheme.mutedForeground,
+                            fontWeight: FontWeight.w500,
+                          ),
+                        ),
+                        AppGaps.v4,
+                      ],
+                      Text(
+                        displayItems[i].label,
+                        style: TextStyle(
+                          fontSize: AppTypography.small,
+                          fontWeight: FontWeight.w600,
+                          color: theme.colorScheme.foreground,
+                        ),
+                      ),
+                      AppGaps.v6,
+                      RichCardContent(
+                        content: displayItems[i].body,
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        textAlign: TextAlign.start,
+                        textStyle: TextStyle(
+                          fontSize: AppTypography.small,
+                          height: 1.5,
+                          color: theme.colorScheme.foreground,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
               ],
-            ),
+            ],
           ),
       ],
     );

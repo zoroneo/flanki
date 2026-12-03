@@ -19,7 +19,7 @@ class VocabLibraryModal extends HookConsumerWidget {
   const VocabLibraryModal({super.key, this.isDesktop = false});
 
   static Future<void> show(BuildContext context) {
-    return showAdaptiveModal<void>(
+    return AdaptiveModal.show<void>(
       context: context,
       useRootNavigator: true,
       desktopMaxWidth: 720,

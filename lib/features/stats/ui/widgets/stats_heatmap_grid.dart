@@ -29,9 +29,12 @@ class StatsHeatmapGrid extends StatelessWidget {
     final colors = context.colors;
     final l10n = context.l10n;
 
-    final levels = heatmapLevels.isEmpty
+    final rawLevels = heatmapLevels.isEmpty
         ? List.generate(AppConfig.heatmapTotalWeeks, (_) => List.filled(7, 0))
         : heatmapLevels;
+    final levels = !isDesktop && rawLevels.length > AppConfig.heatmapMobileWeeks
+        ? rawLevels.sublist(rawLevels.length - AppConfig.heatmapMobileWeeks)
+        : rawLevels;
 
     return FlankiHairlineCard(
       padding: isDesktop ? AppEdgeInsets.all20 : AppEdgeInsets.all16,
@@ -85,6 +88,38 @@ class StatsHeatmapGrid extends StatelessWidget {
           LayoutBuilder(
             builder: (context, constraints) {
               final cols = levels.length;
+              if (isDesktop) {
+                return Row(
+                  children: [
+                    for (int w = 0; w < cols; w++) ...[
+                      Expanded(
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            for (int d = 0; d < 7; d++) ...[
+                              AspectRatio(
+                                aspectRatio: 1.0,
+                                child: DecoratedBox(
+                                  decoration: BoxDecoration(
+                                    color: _levelColor(
+                                      context,
+                                      d < levels[w].length ? levels[w][d] : 0,
+                                    ),
+                                    borderRadius: AppRadius.borderSm,
+                                  ),
+                                ),
+                              ),
+                              if (d < 6) AppGaps.v4,
+                            ],
+                          ],
+                        ),
+                      ),
+                      if (w < cols - 1) AppGaps.h4,
+                    ],
+                  ],
+                );
+              }
+
               final gap = constraints.maxWidth >= 560
                   ? AppSpacing.xs
                   : AppSpacing.s3;

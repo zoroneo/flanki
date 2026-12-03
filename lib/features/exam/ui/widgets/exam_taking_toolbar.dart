@@ -48,23 +48,31 @@ class ExamTakingToolbar extends StatelessWidget {
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            OutlineButton(
-              onPressed: isFirst ? null : onPrev,
-              leading: const Icon(LucideIcons.arrowLeft, size: AppIconSize.sm),
-              child: Text(l10n.previousQuestion),
+            SizedBox(
+              height: AppDimensions.buttonHeightStandard,
+              child: OutlineButton(
+                alignment: Alignment.center,
+                onPressed: isFirst ? null : onPrev,
+                leading: const Icon(LucideIcons.arrowLeft, size: AppIconSize.sm),
+                child: Text(l10n.previousQuestion),
+              ),
             ),
-            PrimaryButton(
-              onPressed: isLast ? onSubmit : onNext,
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(isLast ? l10n.submitExam : l10n.nextQuestion),
-                  AppGaps.h6,
-                  Icon(
-                    isLast ? LucideIcons.check : LucideIcons.arrowRight,
-                    size: AppIconSize.sm,
-                  ),
-                ],
+            SizedBox(
+              height: AppDimensions.buttonHeightStandard,
+              child: PrimaryButton(
+                alignment: Alignment.center,
+                onPressed: isLast ? onSubmit : onNext,
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(isLast ? l10n.submitExam : l10n.nextQuestion),
+                    AppGaps.h6,
+                    Icon(
+                      isLast ? LucideIcons.check : LucideIcons.arrowRight,
+                      size: AppIconSize.sm,
+                    ),
+                  ],
+                ),
               ),
             ),
           ],

@@ -65,15 +65,23 @@ class GrammarCatalogAppBar extends StatelessWidget {
             ),
             if (allUnits.isNotEmpty) ...[
               AppGaps.h12,
-              OutlineButton(
-                size: ButtonSize.small,
-                leading: const Icon(
-                  LucideIcons.bookMarked,
-                  size: AppIconSize.xs,
+              SizedBox(
+                height: AppDimensions.buttonHeightStandard,
+                child: OutlineButton(
+                  size: ButtonSize.small,
+                  alignment: Alignment.center,
+                  leading: const Icon(
+                    LucideIcons.bookMarked,
+                    size: AppIconSize.sm,
+                  ),
+                  onPressed: () =>
+                      GrammarCheatsheetModal.show(context, units: allUnits),
+                  child: Text(
+                    l10n.grammarCheatsheetButton,
+                    maxLines: 1,
+                    softWrap: false,
+                  ),
                 ),
-                onPressed: () =>
-                    GrammarCheatsheetModal.show(context, units: allUnits),
-                child: Text(l10n.grammarCheatsheetButton),
               ),
             ],
             AppGaps.h8,

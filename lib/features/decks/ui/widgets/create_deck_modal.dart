@@ -24,7 +24,7 @@ class CreateDeckModal extends HookWidget {
     required void Function(String name, String description) onCreateDeck,
     List<String> existingDeckNames = const [],
   }) {
-    return showAdaptiveModal(
+    return AdaptiveModal.show(
       context: context,
       useRootNavigator: true,
       desktopMaxWidth: 460,
@@ -68,7 +68,7 @@ class CreateDeckModal extends HookWidget {
       onCreateDeck(name, desc);
     }
 
-    final focusNodes = useTabFocusChain(2, onSubmit: handleCreate);
+    final focusNodes = FormFocusHelper.useTabFocusChain(2, onSubmit: handleCreate);
     final nameFocusNode = focusNodes[0];
     final descFocusNode = focusNodes[1];
 

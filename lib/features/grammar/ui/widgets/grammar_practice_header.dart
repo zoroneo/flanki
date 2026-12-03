@@ -51,35 +51,43 @@ class GrammarPracticeHeader extends ConsumerWidget {
         maxWidth: 1120.0,
         child: Row(
           children: [
-            GhostButton(
-              size: ButtonSize.small,
-              leading: const Icon(LucideIcons.x, size: 18),
-              onPressed: () => GrammarExitDialog.show(context),
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(l10n.grammarExitConfirm, maxLines: 1, softWrap: false),
-                  AppGaps.h6,
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 6,
-                      vertical: 2,
+            SizedBox(
+              height: AppDimensions.buttonHeightStandard,
+              child: GhostButton(
+                size: ButtonSize.small,
+                alignment: Alignment.center,
+                leading: const Icon(LucideIcons.x, size: AppIconSize.md),
+                onPressed: () => GrammarExitDialog.show(context),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(
+                      l10n.grammarExitConfirm,
+                      maxLines: 1,
+                      softWrap: false,
                     ),
-                    decoration: BoxDecoration(
-                      color: colors.surfaceSubtle,
-                      borderRadius: AppRadius.borderSm,
-                    ),
-                    child: Text(
-                      'Esc',
-                      style: theme.typography.xSmall.copyWith(
-                        fontFamily: AppTypography.fontFamilyMono,
-                        fontSize: 11,
-                        fontWeight: FontWeight.w600,
-                        color: theme.colorScheme.foreground,
+                    AppGaps.h6,
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 6,
+                        vertical: 2,
+                      ),
+                      decoration: BoxDecoration(
+                        color: colors.surfaceSubtle,
+                        borderRadius: AppRadius.borderSm,
+                      ),
+                      child: Text(
+                        'Esc',
+                        style: theme.typography.xSmall.copyWith(
+                          fontFamily: AppTypography.fontFamilyMono,
+                          fontSize: 11,
+                          fontWeight: FontWeight.w600,
+                          color: theme.colorScheme.foreground,
+                        ),
                       ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
             Expanded(
@@ -111,38 +119,46 @@ class GrammarPracticeHeader extends ConsumerWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 if (cheatsheetUnits.isNotEmpty)
-                  OutlineButton(
-                    size: ButtonSize.small,
-                    leading: const Icon(
-                      LucideIcons.bookMarked,
-                      size: AppIconSize.xs,
-                    ),
-                    onPressed: () => GrammarCheatsheetModal.show(
-                      context,
-                      units: cheatsheetUnits,
-                      initialUnitId: currentUnit?.unitId,
-                    ),
-                    child: Text(
-                      l10n.grammarCheatsheetButton,
-                      maxLines: 1,
-                      softWrap: false,
+                  SizedBox(
+                    height: AppDimensions.buttonHeightStandard,
+                    child: OutlineButton(
+                      size: ButtonSize.small,
+                      alignment: Alignment.center,
+                      leading: const Icon(
+                        LucideIcons.bookMarked,
+                        size: AppIconSize.sm,
+                      ),
+                      onPressed: () => GrammarCheatsheetModal.show(
+                        context,
+                        units: cheatsheetUnits,
+                        initialUnitId: currentUnit?.unitId,
+                      ),
+                      child: Text(
+                        l10n.grammarCheatsheetButton,
+                        maxLines: 1,
+                        softWrap: false,
+                      ),
                     ),
                   ),
                 if (!isGhostChallenge && currentUnit != null) ...[
                   AppGaps.h8,
-                  GhostButton(
-                    size: ButtonSize.small,
-                    leading: const Icon(
-                      LucideIcons.fileText,
-                      size: AppIconSize.sm,
-                    ),
-                    onPressed: () => context.push(
-                      AppRoutes.grammarTheory(currentUnit.unitId),
-                    ),
-                    child: Text(
-                      l10n.grammarTheoryButton,
-                      maxLines: 1,
-                      softWrap: false,
+                  SizedBox(
+                    height: AppDimensions.buttonHeightStandard,
+                    child: GhostButton(
+                      size: ButtonSize.small,
+                      alignment: Alignment.center,
+                      leading: const Icon(
+                        LucideIcons.fileText,
+                        size: AppIconSize.sm,
+                      ),
+                      onPressed: () => context.push(
+                        AppRoutes.grammarTheory(currentUnit.unitId),
+                      ),
+                      child: Text(
+                        l10n.grammarTheoryButton,
+                        maxLines: 1,
+                        softWrap: false,
+                      ),
                     ),
                   ),
                 ],

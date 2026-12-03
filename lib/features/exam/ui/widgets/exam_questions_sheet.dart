@@ -18,8 +18,9 @@ class ExamQuestionsSheet {
     final l10n = context.l10n;
     final maxModalHeight = m.MediaQuery.sizeOf(context).height * 0.72;
 
-    showAdaptiveModal(
+    AdaptiveModal.show(
       context: context,
+      useRootNavigator: true,
       builder: (ctx, isDesktop) {
         return AdaptiveModalFrame(
           isDesktop: isDesktop,

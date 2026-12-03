@@ -15,19 +15,6 @@ export '../models/settings_state.dart';
 
 part 'settings_notifier.g.dart';
 
-const String _kFsrsEnabledKey = AppConfig.storageKeyFsrsEnabled;
-const String _kDesiredRetentionKey = AppConfig.storageKeyDesiredRetention;
-const String _kNewCardsPerDayKey = AppConfig.storageKeyNewCardsPerDay;
-const String _kMaxReviewsPerDayKey = AppConfig.storageKeyMaxReviewsPerDay;
-const String _kReminderEnabledKey = AppConfig.storageKeyReminderEnabled;
-const String _kReminderHourKey = AppConfig.storageKeyReminderHour;
-const String _kReminderMinuteKey = AppConfig.storageKeyReminderMinute;
-const String _kStreakSaverEnabledKey = AppConfig.storageKeyStreakSaverEnabled;
-const String _kMinimizeToTrayKey = AppConfig.storageKeyMinimizeToTray;
-const String _kLaunchAtStartupKey = AppConfig.storageKeyLaunchAtStartup;
-const String _kGlobalHotkeyEnabledKey = 'desktop_global_hotkey_enabled';
-const String _kFsrsCustomWeightsKey = AppConfig.storageKeyFsrsCustomWeights;
-
 @Riverpod(keepAlive: true, name: 'studySettingsProvider')
 class StudySettingsNotifier extends _$StudySettingsNotifier {
   final _storage = const FlutterSecureStorage();
@@ -107,70 +94,92 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
   Future<void> _persistToSecureStorage(StudySettings settings) async {
     try {
       await _storage.write(
-        key: _kFsrsEnabledKey,
+        key: AppConfig.storageKeyFsrsEnabled,
         value: settings.fsrsEnabled ? 'true' : 'false',
       );
       await _storage.write(
-        key: _kDesiredRetentionKey,
+        key: AppConfig.storageKeyDesiredRetention,
         value: settings.desiredRetention.toStringAsFixed(2),
       );
       await _storage.write(
-        key: _kNewCardsPerDayKey,
+        key: AppConfig.storageKeyNewCardsPerDay,
         value: settings.newCardsPerDay.toString(),
       );
       await _storage.write(
-        key: _kMaxReviewsPerDayKey,
+        key: AppConfig.storageKeyMaxReviewsPerDay,
         value: settings.maxReviewsPerDay.toString(),
       );
       await _storage.write(
-        key: _kReminderEnabledKey,
+        key: AppConfig.storageKeyReminderEnabled,
         value: settings.reminderEnabled ? 'true' : 'false',
       );
       await _storage.write(
-        key: _kReminderHourKey,
+        key: AppConfig.storageKeyReminderHour,
         value: settings.reminderHour.toString(),
       );
       await _storage.write(
-        key: _kReminderMinuteKey,
+        key: AppConfig.storageKeyReminderMinute,
         value: settings.reminderMinute.toString(),
       );
       await _storage.write(
-        key: _kStreakSaverEnabledKey,
+        key: AppConfig.storageKeyStreakSaverEnabled,
         value: settings.streakSaverEnabled ? 'true' : 'false',
       );
       await _storage.write(
-        key: _kMinimizeToTrayKey,
+        key: AppConfig.storageKeyMinimizeToTray,
         value: settings.minimizeToTrayOnClose ? 'true' : 'false',
       );
       await _storage.write(
-        key: _kLaunchAtStartupKey,
+        key: AppConfig.storageKeyLaunchAtStartup,
         value: settings.launchAtStartup ? 'true' : 'false',
       );
       if (settings.fsrsCustomParameters != null) {
         await _storage.write(
-          key: _kFsrsCustomWeightsKey,
+          key: AppConfig.storageKeyFsrsCustomWeights,
           value: jsonEncode(settings.fsrsCustomParameters),
         );
       } else {
-        await _storage.delete(key: _kFsrsCustomWeightsKey);
+        await _storage.delete(key: AppConfig.storageKeyFsrsCustomWeights);
       }
     } catch (_) {}
   }
 
   Future<void> _loadPreferences() async {
     try {
-      final fsrsVal = await _storage.read(key: _kFsrsEnabledKey);
-      final retVal = await _storage.read(key: _kDesiredRetentionKey);
-      final newCardsVal = await _storage.read(key: _kNewCardsPerDayKey);
-      final maxReviewsVal = await _storage.read(key: _kMaxReviewsPerDayKey);
-      final remEnabledVal = await _storage.read(key: _kReminderEnabledKey);
-      final remHourVal = await _storage.read(key: _kReminderHourKey);
-      final remMinVal = await _storage.read(key: _kReminderMinuteKey);
-      final streakSaverVal = await _storage.read(key: _kStreakSaverEnabledKey);
-      final minTrayVal = await _storage.read(key: _kMinimizeToTrayKey);
-      final launchStartupVal = await _storage.read(key: _kLaunchAtStartupKey);
-      final hotkeyVal = await _storage.read(key: _kGlobalHotkeyEnabledKey);
-      final weightsVal = await _storage.read(key: _kFsrsCustomWeightsKey);
+      final fsrsVal = await _storage.read(key: AppConfig.storageKeyFsrsEnabled);
+      final retVal = await _storage.read(
+        key: AppConfig.storageKeyDesiredRetention,
+      );
+      final newCardsVal = await _storage.read(
+        key: AppConfig.storageKeyNewCardsPerDay,
+      );
+      final maxReviewsVal = await _storage.read(
+        key: AppConfig.storageKeyMaxReviewsPerDay,
+      );
+      final remEnabledVal = await _storage.read(
+        key: AppConfig.storageKeyReminderEnabled,
+      );
+      final remHourVal = await _storage.read(
+        key: AppConfig.storageKeyReminderHour,
+      );
+      final remMinVal = await _storage.read(
+        key: AppConfig.storageKeyReminderMinute,
+      );
+      final streakSaverVal = await _storage.read(
+        key: AppConfig.storageKeyStreakSaverEnabled,
+      );
+      final minTrayVal = await _storage.read(
+        key: AppConfig.storageKeyMinimizeToTray,
+      );
+      final launchStartupVal = await _storage.read(
+        key: AppConfig.storageKeyLaunchAtStartup,
+      );
+      final hotkeyVal = await _storage.read(
+        key: AppConfig.storageKeyGlobalHotkeyEnabled,
+      );
+      final weightsVal = await _storage.read(
+        key: AppConfig.storageKeyFsrsCustomWeights,
+      );
 
       List<double>? customWeights;
       if (weightsVal != null && weightsVal.isNotEmpty) {
@@ -222,7 +231,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     state = state.copyWith(fsrsEnabled: enabled);
     try {
       await _storage.write(
-        key: _kFsrsEnabledKey,
+        key: AppConfig.storageKeyFsrsEnabled,
         value: enabled ? 'true' : 'false',
       );
     } catch (_) {}
@@ -237,7 +246,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     state = state.copyWith(desiredRetention: clamped);
     try {
       await _storage.write(
-        key: _kDesiredRetentionKey,
+        key: AppConfig.storageKeyDesiredRetention,
         value: clamped.toStringAsFixed(2),
       );
     } catch (_) {}
@@ -251,7 +260,10 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     );
     state = state.copyWith(newCardsPerDay: clamped);
     try {
-      await _storage.write(key: _kNewCardsPerDayKey, value: clamped.toString());
+      await _storage.write(
+        key: AppConfig.storageKeyNewCardsPerDay,
+        value: clamped.toString(),
+      );
     } catch (_) {}
     await _enqueueSettingsSync(state);
   }
@@ -264,7 +276,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     state = state.copyWith(maxReviewsPerDay: clamped);
     try {
       await _storage.write(
-        key: _kMaxReviewsPerDayKey,
+        key: AppConfig.storageKeyMaxReviewsPerDay,
         value: clamped.toString(),
       );
     } catch (_) {}
@@ -275,7 +287,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     state = state.copyWith(reminderEnabled: enabled);
     try {
       await _storage.write(
-        key: _kReminderEnabledKey,
+        key: AppConfig.storageKeyReminderEnabled,
         value: enabled ? 'true' : 'false',
       );
     } catch (_) {}
@@ -285,8 +297,14 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
   Future<void> setReminderTime(int hour, int minute) async {
     state = state.copyWith(reminderHour: hour, reminderMinute: minute);
     try {
-      await _storage.write(key: _kReminderHourKey, value: hour.toString());
-      await _storage.write(key: _kReminderMinuteKey, value: minute.toString());
+      await _storage.write(
+        key: AppConfig.storageKeyReminderHour,
+        value: hour.toString(),
+      );
+      await _storage.write(
+        key: AppConfig.storageKeyReminderMinute,
+        value: minute.toString(),
+      );
     } catch (_) {}
     await _enqueueSettingsSync(state);
   }
@@ -295,7 +313,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     state = state.copyWith(streakSaverEnabled: enabled);
     try {
       await _storage.write(
-        key: _kStreakSaverEnabledKey,
+        key: AppConfig.storageKeyStreakSaverEnabled,
         value: enabled ? 'true' : 'false',
       );
     } catch (_) {}
@@ -307,7 +325,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     DesktopWindowService.instance.minimizeToTrayOnClose = enabled;
     try {
       await _storage.write(
-        key: _kMinimizeToTrayKey,
+        key: AppConfig.storageKeyMinimizeToTray,
         value: enabled ? 'true' : 'false',
       );
     } catch (_) {}
@@ -318,7 +336,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     await DesktopWindowService.instance.setAutoStart(enabled);
     try {
       await _storage.write(
-        key: _kLaunchAtStartupKey,
+        key: AppConfig.storageKeyLaunchAtStartup,
         value: enabled ? 'true' : 'false',
       );
     } catch (_) {}
@@ -328,7 +346,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     await DesktopWindowService.instance.setGlobalHotkeyEnabled(enabled);
     try {
       await _storage.write(
-        key: _kGlobalHotkeyEnabledKey,
+        key: AppConfig.storageKeyGlobalHotkeyEnabled,
         value: enabled ? 'true' : 'false',
       );
     } catch (_) {}
@@ -347,7 +365,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
     state = state.copyWith(fsrsCustomParameters: weights);
     try {
       await _storage.write(
-        key: _kFsrsCustomWeightsKey,
+        key: AppConfig.storageKeyFsrsCustomWeights,
         value: jsonEncode(weights),
       );
     } catch (_) {}
@@ -357,7 +375,7 @@ class StudySettingsNotifier extends _$StudySettingsNotifier {
   Future<void> resetFsrsParameters() async {
     state = state.copyWith(fsrsCustomParameters: null);
     try {
-      await _storage.delete(key: _kFsrsCustomWeightsKey);
+      await _storage.delete(key: AppConfig.storageKeyFsrsCustomWeights);
     } catch (_) {}
     await _enqueueSettingsSync(state);
   }

@@ -4,9 +4,6 @@ import 'grammar_enums.dart';
 
 part 'grammar_exercise.g.dart';
 
-Object? _readExplanation(Map json, String key) =>
-    json['explanation'] ?? const <String, dynamic>{};
-
 @JsonSerializable()
 class GrammarExplanation {
   static const empty = GrammarExplanation(
@@ -57,8 +54,11 @@ class GrammarExercise {
   final String? audioUrl;
   final String? imageUrl;
   final String? transcript;
-  @JsonKey(readValue: _readExplanation)
+  @JsonKey(readValue: GrammarExercise._readExplanation)
   final GrammarExplanation explanation;
+
+  static Object? _readExplanation(Map json, String key) =>
+      json['explanation'] ?? const <String, dynamic>{};
 
   const GrammarExercise({
     required this.id,

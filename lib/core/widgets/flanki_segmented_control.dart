@@ -67,6 +67,7 @@ class _SegmentOptionTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final activeBg = useBrandFill
         ? theme.colorScheme.primary
         : theme.colorScheme.card;
@@ -93,16 +94,11 @@ class _SegmentOptionTile extends StatelessWidget {
             decoration: BoxDecoration(
               color: isSelected ? activeBg : AppColors.transparent,
               borderRadius: AppRadius.borderMd,
-              boxShadow: isSelected && !isDark
-                  ? [
-                      BoxShadow(
-                        color: AppColors.lightInkPrimary.withValues(
-                          alpha: 0.06,
-                        ),
-                        blurRadius: 2,
-                        offset: const Offset(0, 1),
-                      ),
-                    ]
+              border: !useBrandFill && isSelected
+                  ? Border.all(
+                      color: colors.borderHairline,
+                      width: AppDimensions.hairline,
+                    )
                   : null,
             ),
             child: Text(

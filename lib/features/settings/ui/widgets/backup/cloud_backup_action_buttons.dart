@@ -4,6 +4,7 @@ import 'package:file_picker/file_picker.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../../core/theme/app_tokens.dart';
+import '../../../../../core/widgets/flanki_hairline_card.dart';
 import '../../../../sync/providers/cloud_backup_notifier.dart';
 import '../../../../sync/ui/widgets/selective_sync_sheet.dart';
 
@@ -33,7 +34,8 @@ class CloudBackupActionButtons extends StatelessWidget {
                   if (context.mounted) {
                     showToast(
                       context: context,
-                      builder: (context, overlay) => SurfaceCard(
+                      builder: (context, overlay) => FlankiHairlineCard(
+                        padding: AppEdgeInsets.h16v12,
                         child: Basic(
                           title: Text(
                             ok
@@ -113,7 +115,8 @@ class CloudBackupActionButtons extends StatelessWidget {
     if (context.mounted && file != null) {
       showToast(
         context: context,
-        builder: (context, overlay) => SurfaceCard(
+        builder: (context, overlay) => FlankiHairlineCard(
+          padding: AppEdgeInsets.h16v12,
           child: Basic(
             title: Text(l10n.backupSuccess),
             subtitle: Text(file.path),
@@ -134,7 +137,8 @@ class CloudBackupActionButtons extends StatelessWidget {
           final err = backupState.error ?? l10n.importApkgInvalidFormat;
           showToast(
             context: context,
-            builder: (context, overlay) => SurfaceCard(
+            builder: (context, overlay) => FlankiHairlineCard(
+              padding: AppEdgeInsets.h16v12,
               child: Basic(
                 title: Text(ok ? l10n.restoreSuccess : l10n.restoreFailed(err)),
                 leading: Icon(

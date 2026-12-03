@@ -35,11 +35,23 @@ enum AppPlatform {
   }
 }
 
+typedef ProcessRunner =
+    Future<ProcessResult> Function(String executable, List<String> arguments);
+typedef AppExiter = void Function(int code);
+
 class DesktopUpdateService {
   final Dio _dio;
+  final ProcessRunner _runProcess;
+  final AppExiter _exitApp;
   CancelToken? _cancelToken;
 
-  DesktopUpdateService({Dio? dio}) : _dio = dio ?? DioClient.defaultInstance;
+  DesktopUpdateService({
+    Dio? dio,
+    ProcessRunner? runProcess,
+    AppExiter? exitApp,
+  }) : _dio = dio ?? DioClient.defaultInstance,
+       _runProcess = runProcess ?? Process.run,
+       _exitApp = exitApp ?? exit;
 
   /// Cancel any active file download.
   void cancelDownload() {
@@ -110,6 +122,7 @@ class DesktopUpdateService {
     if (assets.isEmpty) return null;
 
     final platform = targetPlatform ?? AppPlatform.current;
+    Map<String, dynamic>? macosZipFallback;
     for (final asset in assets) {
       if (asset is! Map<String, dynamic>) continue;
       final name = (asset['name'] as String? ?? '').toLowerCase();
@@ -124,10 +137,12 @@ class DesktopUpdateService {
           }
           break;
         case AppPlatform.macos:
-          if (name.endsWith(AppConfig.extDmg) ||
-              (name.contains(AppConfig.tokenMac) &&
-                  name.endsWith(AppConfig.extZip))) {
+          if (name.endsWith(AppConfig.extDmg)) {
             return asset;
+          }
+          if (name.contains(AppConfig.tokenMac) &&
+              name.endsWith(AppConfig.extZip)) {
+            macosZipFallback ??= asset;
           }
           break;
         case AppPlatform.linux:
@@ -149,7 +164,7 @@ class DesktopUpdateService {
       }
     }
 
-    return null;
+    return macosZipFallback;
   }
 
   /// Query GitHub Releases for the latest version.
@@ -274,10 +289,14 @@ class DesktopUpdateService {
   }
 
   /// Execute installer and close current application.
-  Future<bool> installAndRestart(String filePath) async {
+  Future<bool> installAndRestart(
+    String filePath, {
+    AppPlatform? targetPlatform,
+  }) async {
     try {
+      final platform = targetPlatform ?? AppPlatform.current;
       final ext = p.extension(filePath).toLowerCase();
-      if (Platform.isWindows) {
+      if (platform == AppPlatform.windows) {
         if (ext == AppConfig.extExe || ext == AppConfig.extMsi) {
           // Launch installer detached so it continues after app exits
           await Process.start(
@@ -286,22 +305,23 @@ class DesktopUpdateService {
             runInShell: true,
             mode: ProcessStartMode.detached,
           );
-          exit(0);
+          _exitApp(0);
+          return true;
         } else {
           // Select file in explorer for user
-          await Process.run(AppConfig.cliExplorer, [
+          await _runProcess(AppConfig.cliExplorer, [
             AppConfig.cliSelectArg,
             filePath,
           ]);
           return true;
         }
-      } else if (Platform.isMacOS) {
-        await Process.run(AppConfig.cliOpen, [filePath]);
-        exit(0);
-      } else if (Platform.isLinux) {
-        await Process.run(AppConfig.cliXdgOpen, [filePath]);
-        exit(0);
-      } else if (Platform.isAndroid) {
+      } else if (platform == AppPlatform.macos) {
+        return await _installOnMacOS(filePath, ext);
+      } else if (platform == AppPlatform.linux) {
+        await _runProcess(AppConfig.cliXdgOpen, [filePath]);
+        _exitApp(0);
+        return true;
+      } else if (platform == AppPlatform.android) {
         const channel = MethodChannel(AppConfig.appUpdaterMethodChannel);
         await channel.invokeMethod(AppConfig.methodInstallApk, {
           AppConfig.paramFilePath: filePath,
@@ -310,5 +330,42 @@ class DesktopUpdateService {
       }
     } catch (_) {}
     return false;
+  }
+
+  Future<bool> _installOnMacOS(String filePath, String ext) async {
+    if (!await File(filePath).exists()) return false;
+
+    if (ext == AppConfig.extZip) {
+      final extractDir = Directory(
+        p.join(p.dirname(filePath), 'flanki_macos_update'),
+      );
+      if (await extractDir.exists()) {
+        await extractDir.delete(recursive: true);
+      }
+      await extractDir.create(recursive: true);
+
+      // Extract with ditto so bundle symlinks and +x permissions stay intact.
+      final extractResult = await _runProcess(AppConfig.cliDitto, [
+        '-x',
+        '-k',
+        filePath,
+        extractDir.path,
+      ]);
+      if (extractResult.exitCode != 0) return false;
+
+      final appBundlePath = p.join(extractDir.path, '${AppConfig.appName}.app');
+      final revealArgs = await Directory(appBundlePath).exists()
+          ? ['-R', appBundlePath]
+          : [extractDir.path];
+      final revealResult = await _runProcess(AppConfig.cliOpen, revealArgs);
+      if (revealResult.exitCode != 0) return false;
+      _exitApp(0);
+      return true;
+    }
+
+    final openResult = await _runProcess(AppConfig.cliOpen, [filePath]);
+    if (openResult.exitCode != 0) return false;
+    _exitApp(0);
+    return true;
   }
 }

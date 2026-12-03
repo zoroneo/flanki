@@ -6,28 +6,6 @@ import 'grammar_trap.dart';
 
 part 'grammar_unit.g.dart';
 
-Object? _readExtraGuides(Map json, String key) {
-  const baseKeys = {
-    'unitId',
-    'title',
-    'category',
-    'level',
-    'kind',
-    'coreConcept',
-    'contrastMatrix',
-    'formulas',
-    'commonTraps',
-    'exercises',
-  };
-  final extraGuides = <String, String>{};
-  json.forEach((k, v) {
-    if (!baseKeys.contains(k) && v is String) {
-      extraGuides[k.toString()] = v;
-    }
-  });
-  return extraGuides;
-}
-
 @JsonSerializable()
 class GrammarContrastAspectData {
   @JsonKey(defaultValue: '')
@@ -93,8 +71,30 @@ class GrammarUnit {
   @JsonKey(defaultValue: [])
   final List<GrammarExercise> exercises;
 
-  @JsonKey(readValue: _readExtraGuides, includeToJson: false)
+  @JsonKey(readValue: GrammarUnit._readExtraGuides, includeToJson: false)
   final Map<String, String> extraGuides;
+
+  static Object? _readExtraGuides(Map json, String key) {
+    const baseKeys = {
+      'unitId',
+      'title',
+      'category',
+      'level',
+      'kind',
+      'coreConcept',
+      'contrastMatrix',
+      'formulas',
+      'commonTraps',
+      'exercises',
+    };
+    final extraGuides = <String, String>{};
+    json.forEach((k, v) {
+      if (!baseKeys.contains(k) && v is String) {
+        extraGuides[k.toString()] = v;
+      }
+    });
+    return extraGuides;
+  }
 
   const GrammarUnit({
     required this.unitId,

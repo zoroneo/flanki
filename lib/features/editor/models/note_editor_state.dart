@@ -4,10 +4,10 @@ import '../../../core/models/card.dart';
 
 part 'note_editor_state.freezed.dart';
 
-final RegExp _clozePattern = RegExp(r'\{\{c(\d+)::');
-
 @freezed
 abstract class NoteEditorState with _$NoteEditorState {
+  static final RegExp _clozePattern = RegExp(r'\{\{c(\d+)::');
+
   const NoteEditorState._();
 
   const factory NoteEditorState({

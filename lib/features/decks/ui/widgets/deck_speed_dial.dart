@@ -150,61 +150,51 @@ class SpeedDialOption extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
 
-    return GestureDetector(
-      behavior: HitTestBehavior.opaque,
-      onTap: onTap,
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Container(
-            padding: AppEdgeInsets.h12v8,
-            decoration: BoxDecoration(
-              color: theme.colorScheme.card,
-              borderRadius: AppRadius.borderMd,
-              border: Border.all(
-                color: theme.colorScheme.border,
-                width: AppDimensions.hairline,
-              ),
-              boxShadow: [
-                BoxShadow(
-                  color: AppColors.black.withValues(alpha: 0.12),
-                  blurRadius: 8,
-                  offset: const Offset(0, 2),
+    return MouseRegion(
+      cursor: SystemMouseCursors.click,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: onTap,
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Container(
+              padding: AppEdgeInsets.h12v8,
+              decoration: BoxDecoration(
+                color: theme.colorScheme.card,
+                borderRadius: AppRadius.borderMd,
+                border: Border.all(
+                  color: colors.borderHairline,
+                  width: AppDimensions.hairline,
                 ),
-              ],
-            ),
-            child: Text(
-              label,
-              style: context.textStyles.nav.copyWith(
-                color: theme.colorScheme.cardForeground,
               ),
-            ),
-          ),
-          AppGaps.h8,
-          Container(
-            width: AppDimensions.speedDialOptionSize,
-            height: AppDimensions.speedDialOptionSize,
-            decoration: BoxDecoration(
-              color: theme.colorScheme.card,
-              shape: BoxShape.circle,
-              border: Border.all(
-                color: theme.colorScheme.border,
-                width: AppDimensions.hairline,
-              ),
-              boxShadow: [
-                BoxShadow(
-                  color: AppColors.black.withValues(alpha: 0.15),
-                  blurRadius: 6,
-                  offset: const Offset(0, 2),
+              child: Text(
+                label,
+                style: context.textStyles.nav.copyWith(
+                  color: theme.colorScheme.cardForeground,
                 ),
-              ],
+              ),
             ),
-            child: Center(
-              child: Icon(icon, color: iconColor, size: AppIconSize.md),
+            AppGaps.h8,
+            Container(
+              width: AppDimensions.speedDialOptionSize,
+              height: AppDimensions.speedDialOptionSize,
+              decoration: BoxDecoration(
+                color: theme.colorScheme.card,
+                shape: BoxShape.circle,
+                border: Border.all(
+                  color: colors.borderHairline,
+                  width: AppDimensions.hairline,
+                ),
+              ),
+              child: Center(
+                child: Icon(icon, color: iconColor, size: AppIconSize.md),
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }

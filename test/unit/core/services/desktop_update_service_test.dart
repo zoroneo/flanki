@@ -9,6 +9,7 @@ import 'package:flanki/features/settings/providers/update_notifier.dart';
 import 'package:flanki/features/settings/data/desktop_update_service.dart';
 import 'package:flanki/core/services/desktop_window_service.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:path/path.dart' as p;
 
 class MockHttpAdapter implements HttpClientAdapter {
   final Future<ResponseBody> Function(RequestOptions options) handler;
@@ -157,6 +158,30 @@ void main() {
     test('Returns null when assets list is empty', () {
       final asset = DesktopUpdateService.findPlatformAsset([]);
       expect(asset, isNull);
+    });
+
+    test('Prefers .dmg over .zip on macOS regardless of asset order', () {
+      final zipFirstAssets = [
+        {
+          'name': 'flanki-macos.zip',
+          'browser_download_url': 'https://download/flanki-macos.zip',
+        },
+        {
+          'name': 'flanki-macos.dmg',
+          'browser_download_url': 'https://download/flanki-macos.dmg',
+        },
+      ];
+
+      final mac = DesktopUpdateService.findPlatformAsset(
+        zipFirstAssets,
+        targetPlatform: AppPlatform.macos,
+      );
+      expect(mac?['name'], 'flanki-macos.dmg');
+
+      final zipOnly = DesktopUpdateService.findPlatformAsset([
+        zipFirstAssets.first,
+      ], targetPlatform: AppPlatform.macos);
+      expect(zipOnly?['name'], 'flanki-macos.zip');
     });
   });
 
@@ -344,6 +369,123 @@ void main() {
         File('${tempDir.path}/test_cancelled_file.zip').existsSync(),
         isFalse,
       );
+    });
+  });
+
+  group('DesktopUpdateService macOS Install Flow Tests', () {
+    late Directory tempDir;
+
+    setUp(() {
+      tempDir = Directory.systemTemp.createTempSync('flanki_macos_install_');
+    });
+
+    tearDown(() {
+      if (tempDir.existsSync()) {
+        tempDir.deleteSync(recursive: true);
+      }
+    });
+
+    test('returns false and does not exit when installer file is missing', () async {
+      final calls = <(String, List<String>)>[];
+      int? exitedCode;
+      final service = DesktopUpdateService(
+        runProcess: (exe, args) async {
+          calls.add((exe, args));
+          return ProcessResult(0, 0, '', '');
+        },
+        exitApp: (code) => exitedCode = code,
+      );
+
+      final result = await service.installAndRestart(
+        '${tempDir.path}/missing.dmg',
+        targetPlatform: AppPlatform.macos,
+      );
+
+      expect(result, isFalse);
+      expect(calls, isEmpty);
+      expect(exitedCode, isNull);
+    });
+
+    test('opens .dmg and exits when open succeeds', () async {
+      final dmgFile = File('${tempDir.path}/flanki-macos.dmg')
+        ..writeAsStringSync('dmg');
+      final calls = <(String, List<String>)>[];
+      int? exitedCode;
+      final service = DesktopUpdateService(
+        runProcess: (exe, args) async {
+          calls.add((exe, args));
+          return ProcessResult(0, 0, '', '');
+        },
+        exitApp: (code) => exitedCode = code,
+      );
+
+      final result = await service.installAndRestart(
+        dmgFile.path,
+        targetPlatform: AppPlatform.macos,
+      );
+
+      expect(result, isTrue);
+      expect(calls, hasLength(1));
+      expect(calls[0].$1, AppConfig.cliOpen);
+      expect(calls[0].$2, [dmgFile.path]);
+      expect(exitedCode, 0);
+    });
+
+    test('returns false and stays open when open fails for .dmg', () async {
+      final dmgFile = File(p.join(tempDir.path, 'flanki-macos.dmg'))
+        ..writeAsStringSync('dmg');
+      int? exitedCode;
+      final service = DesktopUpdateService(
+        runProcess: (_, _) async => ProcessResult(0, 1, '', 'mount failed'),
+        exitApp: (code) => exitedCode = code,
+      );
+
+      final result = await service.installAndRestart(
+        dmgFile.path,
+        targetPlatform: AppPlatform.macos,
+      );
+
+      expect(result, isFalse);
+      expect(exitedCode, isNull);
+    });
+
+    test('extracts .zip fallback with ditto into clean folder and reveals app', () async {
+      final zipFile = File(p.join(tempDir.path, 'flanki-macos.zip'))
+        ..writeAsStringSync('zip');
+      final staleFile = File(
+        p.join(tempDir.path, 'flanki_macos_update', 'stale.txt'),
+      )..createSync(recursive: true);
+      final calls = <(String, List<String>)>[];
+      int? exitedCode;
+      final service = DesktopUpdateService(
+        runProcess: (exe, args) async {
+          calls.add((exe, args));
+          if (exe == AppConfig.cliDitto) {
+            Directory(p.join(args[3], '${AppConfig.appName}.app')).createSync();
+          }
+          return ProcessResult(0, 0, '', '');
+        },
+        exitApp: (code) => exitedCode = code,
+      );
+
+      final result = await service.installAndRestart(
+        zipFile.path,
+        targetPlatform: AppPlatform.macos,
+      );
+
+      expect(result, isTrue);
+      expect(staleFile.existsSync(), isFalse);
+      final expectedExtractDir = p.join(tempDir.path, 'flanki_macos_update');
+      final expectedBundle = p.join(
+        expectedExtractDir,
+        '${AppConfig.appName}.app',
+      );
+      expect(calls, hasLength(2));
+      expect(calls[0].$1, AppConfig.cliDitto);
+      expect(calls[0].$2, ['-x', '-k', zipFile.path, expectedExtractDir]);
+      expect(calls[1].$1, AppConfig.cliOpen);
+      expect(calls[1].$2, ['-R', expectedBundle]);
+      expect(exitedCode, 0);
     });
   });
 }

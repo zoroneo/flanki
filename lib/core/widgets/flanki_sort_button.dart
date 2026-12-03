@@ -88,7 +88,7 @@ class FlankiSortButton<T> extends StatelessWidget {
   }
 
   void _openPicker(BuildContext context) {
-    showAdaptiveModal<void>(
+    AdaptiveModal.show<void>(
       context: context,
       builder: (modalContext, isDesktop) {
         final theme = Theme.of(modalContext);

@@ -6,93 +6,98 @@ import '../../../../core/widgets/adaptive_modal.dart';
 import '../../../../core/widgets/flanki_filter_chip.dart';
 import '../../providers/stats_notifier.dart';
 
-String formatStatsPeriodLabel(AppLocalizations l10n, StatsPeriod period) {
-  return switch (period) {
-    StatsPeriod.days7 => l10n.statsPeriod7Days,
-    StatsPeriod.days30 => l10n.statsPeriod30Days,
-    StatsPeriod.days90 => l10n.statsPeriod90Days,
-    StatsPeriod.all => l10n.statsPeriodAll,
-  };
-}
+/// Shared period label formatting and adaptive picker helpers for stats screens.
+abstract final class StatsPeriodControls {
+  const StatsPeriodControls._();
 
-void showStatsPeriodPicker(
-  BuildContext context,
-  WidgetRef ref,
-  StatsPeriod current,
-) {
-  final l10n = context.l10n;
-  showAdaptiveModal<void>(
-    context: context,
-    builder: (modalContext, isDesktop) {
-      final theme = Theme.of(modalContext);
-      final colors = modalContext.colors;
-      final modalL10n = modalContext.l10n;
+  static String formatLabel(AppLocalizations l10n, StatsPeriod period) {
+    return switch (period) {
+      StatsPeriod.days7 => l10n.statsPeriod7Days,
+      StatsPeriod.days30 => l10n.statsPeriod30Days,
+      StatsPeriod.days90 => l10n.statsPeriod90Days,
+      StatsPeriod.all => l10n.statsPeriodAll,
+    };
+  }
 
-      return AdaptiveModalFrame(
-        isDesktop: isDesktop,
-        header: Padding(
-          padding: EdgeInsets.fromLTRB(
-            AppSpacing.md,
-            isDesktop ? AppSpacing.md : AppSpacing.xs,
-            AppSpacing.md,
-            AppSpacing.smPlus,
+  static void showPicker(
+    BuildContext context,
+    WidgetRef ref,
+    StatsPeriod current,
+  ) {
+    final l10n = context.l10n;
+    AdaptiveModal.show<void>(
+      context: context,
+      builder: (modalContext, isDesktop) {
+        final theme = Theme.of(modalContext);
+        final colors = modalContext.colors;
+        final modalL10n = modalContext.l10n;
+
+        return AdaptiveModalFrame(
+          isDesktop: isDesktop,
+          header: Padding(
+            padding: EdgeInsets.fromLTRB(
+              AppSpacing.md,
+              isDesktop ? AppSpacing.md : AppSpacing.xs,
+              AppSpacing.md,
+              AppSpacing.smPlus,
+            ),
+            child: Text(
+              modalL10n.statsPeriodModalTitle,
+              style: theme.typography.large.copyWith(fontWeight: FontWeight.w700),
+            ),
           ),
-          child: Text(
-            modalL10n.statsPeriodModalTitle,
-            style: theme.typography.large.copyWith(fontWeight: FontWeight.w700),
-          ),
-        ),
-        child: Padding(
-          padding: AppEdgeInsets.h16,
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              for (final p in StatsPeriod.values)
-                GestureDetector(
-                  behavior: HitTestBehavior.opaque,
-                  onTap: () {
-                    ref.read(statsNotifierProvider.notifier).setPeriod(p);
-                    Navigator.of(modalContext).pop();
-                  },
-                  child: Container(
-                    width: double.infinity,
-                    padding: AppEdgeInsets.h12v8,
-                    margin: const EdgeInsets.only(bottom: AppSpacing.xs),
-                    decoration: BoxDecoration(
-                      color: p == current
-                          ? colors.surfaceSubtle
-                          : AppColors.transparent,
-                      borderRadius: AppRadius.borderMd,
-                    ),
-                    child: Row(
-                      children: [
-                        Expanded(
-                          child: Text(
-                            formatStatsPeriodLabel(l10n, p),
-                            style: modalContext.textStyles.small.copyWith(
-                              fontWeight: p == current
-                                  ? FontWeight.w600
-                                  : FontWeight.w400,
+          child: Padding(
+            padding: AppEdgeInsets.h16,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                for (final p in StatsPeriod.values)
+                  GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onTap: () {
+                      ref.read(statsNotifierProvider.notifier).setPeriod(p);
+                      Navigator.of(modalContext).pop();
+                    },
+                    child: Container(
+                      width: double.infinity,
+                      padding: AppEdgeInsets.h12v8,
+                      margin: const EdgeInsets.only(bottom: AppSpacing.xs),
+                      decoration: BoxDecoration(
+                        color: p == current
+                            ? colors.surfaceSubtle
+                            : AppColors.transparent,
+                        borderRadius: AppRadius.borderMd,
+                      ),
+                      child: Row(
+                        children: [
+                          Expanded(
+                            child: Text(
+                              formatLabel(l10n, p),
+                              style: modalContext.textStyles.small.copyWith(
+                                fontWeight: p == current
+                                    ? FontWeight.w600
+                                    : FontWeight.w400,
+                              ),
                             ),
                           ),
-                        ),
-                        if (p == current)
-                          Icon(
-                            LucideIcons.check,
-                            size: AppIconSize.sm,
-                            color: theme.colorScheme.primary,
-                          ),
-                      ],
+                          if (p == current)
+                            Icon(
+                              LucideIcons.check,
+                              size: AppIconSize.sm,
+                              color: theme.colorScheme.primary,
+                            ),
+                        ],
+                      ),
                     ),
                   ),
-                ),
-              AppGaps.v12,
-            ],
+                AppGaps.v12,
+              ],
+            ),
           ),
-        ),
-      );
-    },
-  );
+        );
+      },
+    );
+  }
 }
 
 class StatsMobilePeriodPill extends StatelessWidget {
@@ -173,7 +178,7 @@ class StatsDesktopPeriodSelector extends StatelessWidget {
       children: [
         for (int i = 0; i < StatsPeriod.values.length; i++) ...[
           FlankiFilterChip(
-            label: formatStatsPeriodLabel(l10n, StatsPeriod.values[i]),
+            label: StatsPeriodControls.formatLabel(l10n, StatsPeriod.values[i]),
             isSelected: StatsPeriod.values[i] == selected,
             onTap: () => onSelected(StatsPeriod.values[i]),
           ),

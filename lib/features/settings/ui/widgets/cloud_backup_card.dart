@@ -17,45 +17,45 @@ class CloudBackupCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final theme = Theme.of(context);
+    final colors = context.colors;
 
-    return Card(
-      padding: AppEdgeInsets.all16,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          // Header (Static)
-          Row(
-            children: [
-              Icon(
-                LucideIcons.hardDriveDownload,
-                size: AppIconSize.md,
-                color: theme.colorScheme.primary,
-              ),
-              AppGaps.h8,
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      l10n.cloudBackupTitle,
-                      style: theme.typography.small.copyWith(
-                        fontWeight: FontWeight.w600,
-                      ),
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        // Header (Static)
+        Row(
+          children: [
+            Icon(
+              LucideIcons.hardDriveDownload,
+              size: AppIconSize.md,
+              color: theme.colorScheme.primary,
+            ),
+            AppGaps.h8,
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    l10n.cloudBackupTitle,
+                    style: theme.typography.small.copyWith(
+                      fontWeight: FontWeight.w600,
                     ),
-                    Text(
-                      l10n.cloudBackupSubtitle,
-                      style: theme.typography.xSmall.copyWith(
-                        color: theme.colorScheme.mutedForeground,
-                      ),
+                  ),
+                  Text(
+                    l10n.cloudBackupSubtitle,
+                    style: theme.typography.xSmall.copyWith(
+                      color: theme.colorScheme.mutedForeground,
                     ),
-                  ],
-                ),
+                  ),
+                ],
               ),
-            ],
-          ),
-          AppGaps.v16,
-          const Divider(),
-          AppGaps.v12,
+            ),
+          ],
+        ),
+        AppGaps.v16,
+        Divider(height: 1, thickness: 1, color: colors.borderHairline),
+        AppGaps.v12,
 
           // Storage Breakdown Stats (Isolated)
           Text(
@@ -109,7 +109,11 @@ class CloudBackupCard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   AppGaps.v16,
-                  const Divider(),
+                  Divider(
+                    height: 1,
+                    thickness: 1,
+                    color: colors.borderHairline,
+                  ),
                   AppGaps.v12,
                   Text(
                     l10n.backupStorage,
@@ -119,20 +123,20 @@ class CloudBackupCard extends StatelessWidget {
                     ),
                   ),
                   AppGaps.v8,
-                  ...backups.map(
-                    (backup) => CloudBackupItemRow(
-                      backup: backup,
+                  for (var i = 0; i < backups.length; i++) ...[
+                    if (i > 0) AppGaps.v6,
+                    CloudBackupItemRow(
+                      backup: backups[i],
                       notifier: backupNotifier,
                       backupState: backupState,
                       l10n: l10n,
                     ),
-                  ),
+                  ],
                 ],
               );
             },
           ),
-        ],
-      ),
+      ],
     );
   }
 }

@@ -9,8 +9,6 @@ import '../../../../core/widgets/cards/card_action_sheet.dart';
 import '../../../../core/widgets/flanki_hairline_card.dart';
 import '../../../../core/widgets/flanki_status_pill.dart';
 
-String stripHtml(String text) => CardContentParser.stripHtml(text);
-
 class DesktopCardRowItem extends StatelessWidget {
   final CardModel card;
   final String? deckTitle;
@@ -85,7 +83,7 @@ class DesktopCardRowItem extends StatelessWidget {
                       ),
                     Expanded(
                       child: Text(
-                        stripHtml(card.front),
+                        CardContentParser.stripHtml(card.front),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: context.textStyles.smallSemiBold.copyWith(
@@ -102,7 +100,7 @@ class DesktopCardRowItem extends StatelessWidget {
                 ),
                 AppGaps.v4,
                 Text(
-                  stripHtml(card.back),
+                  CardContentParser.stripHtml(card.back),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: context.textStyles.xSmallMuted,
@@ -235,7 +233,7 @@ class MobileCardRowItem extends StatelessWidget {
 
   Widget _buildFrontText(BuildContext context, ThemeData theme) {
     return Text(
-      stripHtml(card.front),
+      CardContentParser.stripHtml(card.front),
       maxLines: 2,
       overflow: TextOverflow.ellipsis,
       style: context.textStyles.smallSemiBold.copyWith(
@@ -250,7 +248,7 @@ class MobileCardRowItem extends StatelessWidget {
 
   Widget _buildBackText(BuildContext context, ThemeData theme) {
     return Text(
-      stripHtml(card.back),
+      CardContentParser.stripHtml(card.back),
       maxLines: 2,
       overflow: TextOverflow.ellipsis,
       style: context.textStyles.xSmallMuted.copyWith(

@@ -307,8 +307,9 @@ class AccountSyncCard extends ConsumerWidget {
     String email,
     SupabaseAuthNotifier cloudAuthNotifier,
   ) {
-    showAdaptiveModal<void>(
+    AdaptiveModal.show<void>(
       context: context,
+      useRootNavigator: true,
       builder: (modalContext, isDesktop) {
         return AdaptiveModalFrame(
           isDesktop: isDesktop,
@@ -364,12 +365,13 @@ class AccountSyncCard extends ConsumerWidget {
   }
 
   void _showCloudBackupModal(BuildContext context, AppLocalizations l10n) {
-    showAdaptiveModal<void>(
+    AdaptiveModal.show<void>(
       context: context,
+      useRootNavigator: true,
       builder: (modalContext, isDesktop) {
         return AdaptiveModalFrame(
           isDesktop: isDesktop,
-          padding: AppEdgeInsets.all16,
+          padding: EdgeInsets.all(isDesktop ? AppSpacing.xl : AppSpacing.md),
           child: const CloudBackupCard(),
         );
       },

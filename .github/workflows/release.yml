@@ -110,11 +110,26 @@ jobs:
           codesign --verify --deep --strict /tmp/verify-macos/Flanki.app
           rm -rf /tmp/verify-macos
 
+          STAGING_DIR=$(mktemp -d)
+          ditto Flanki.app "$STAGING_DIR/Flanki.app"
+          ln -s /Applications "$STAGING_DIR/Applications"
+          hdiutil create -volname "Flanki" -srcfolder "$STAGING_DIR" -ov -format UDZO "$GITHUB_WORKSPACE/flanki-macos.dmg"
+          rm -rf "$STAGING_DIR"
+
+          MOUNT_DIR=$(mktemp -d)
+          hdiutil attach "$GITHUB_WORKSPACE/flanki-macos.dmg" -nobrowse -readonly -mountpoint "$MOUNT_DIR"
+          codesign --verify --deep --strict "$MOUNT_DIR/Flanki.app"
+          test -L "$MOUNT_DIR/Applications"
+          hdiutil detach "$MOUNT_DIR" || hdiutil detach -force "$MOUNT_DIR"
+          rmdir "$MOUNT_DIR"
+
       - name: Upload macOS Artifacts
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
           name: macos-assets
-          path: flanki-macos.zip
+          path: |
+            flanki-macos.dmg
+            flanki-macos.zip
           if-no-files-found: error
 
   build-linux:
@@ -233,6 +248,7 @@ jobs:
           files: |
             release-assets/flanki-setup-windows.exe
             release-assets/flanki-windows-x64.zip
+            release-assets/flanki-macos.dmg
             release-assets/flanki-macos.zip
             release-assets/flanki-linux.tar.gz
             release-assets/flanki-android.apk

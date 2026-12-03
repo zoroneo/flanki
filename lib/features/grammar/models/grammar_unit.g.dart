@@ -85,9 +85,10 @@ GrammarUnit _$GrammarUnitFromJson(Map<String, dynamic> json) => GrammarUnit(
           .toList() ??
       [],
   extraGuides:
-      (_readExtraGuides(json, 'extraGuides') as Map<String, dynamic>?)?.map(
-        (k, e) => MapEntry(k, e as String),
-      ) ??
+      (GrammarUnit._readExtraGuides(
+        json,
+        'extraGuides',
+      ) as Map<String, dynamic>?)?.map((k, e) => MapEntry(k, e as String)) ??
       const {},
 );
 

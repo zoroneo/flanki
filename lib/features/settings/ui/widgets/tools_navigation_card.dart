@@ -2,6 +2,7 @@ import 'package:go_router/go_router.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
 import '../../../../router/app_router.dart';
 
 class ToolsNavigationCard extends StatelessWidget {
@@ -10,6 +11,7 @@ class ToolsNavigationCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
 
     return Column(
@@ -22,7 +24,7 @@ class ToolsNavigationCard extends StatelessWidget {
           ),
         ),
         AppGaps.v8,
-        Card(
+        FlankiHairlineCard(
           padding: EdgeInsets.zero,
           child: Column(
             children: [
@@ -33,7 +35,7 @@ class ToolsNavigationCard extends StatelessWidget {
                 subtitle: l10n.navStats,
                 onTap: () => context.go(AppRoutes.stats),
               ),
-              const Divider(),
+              Divider(height: 1, thickness: 1, color: colors.borderHairline),
               _buildNavTile(
                 theme: theme,
                 icon: LucideIcons.fileSearch,

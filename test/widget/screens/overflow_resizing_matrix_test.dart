@@ -14,13 +14,16 @@ import 'package:flanki/core/localization/shadcn_localizations_vi.dart';
 import 'package:flanki/features/grammar/models/grammar_models.dart';
 import 'package:flanki/features/grammar/ui/widgets/choice_question_widget.dart';
 import 'package:flanki/features/grammar/ui/widgets/cloze_question_widget.dart';
+import 'package:flanki/features/grammar/ui/widgets/grammar_cheatsheet_modal.dart';
 import 'package:flanki/features/settings/models/update_info.dart';
 import 'package:flanki/features/settings/ui/settings_screen.dart';
+import 'package:flanki/features/settings/ui/widgets/fsrs_optimizer_dialog.dart';
 import 'package:flanki/features/settings/ui/widgets/update_dialog.dart';
 import 'package:flanki/features/stats/ui/stats_screen.dart';
 import 'package:flanki/features/study/ui/widgets/study_rating_bar.dart';
 import 'package:flanki/core/models/card.dart';
 import 'package:flanki/features/sync/ui/anki_web_auth_sheet.dart';
+import 'package:flanki/features/sync/ui/widgets/selective_sync_sheet.dart';
 import 'package:flanki/features/sync/ui/widgets/sync_conflict_dialog.dart';
 import 'package:flanki/l10n/generated/app_localizations.dart';
 import 'package:flanki/main.dart';
@@ -309,6 +312,84 @@ void main() {
           ),
           size: TestViewports.smallMobile,
           textScale: 1.2,
+        );
+      },
+    );
+
+    testWidgets(
+      'FsrsOptimizerDialog renders without overflow on 320px mobile and desktop',
+      (WidgetTester tester) async {
+        await pumpAndAssertNoOverflow(
+          tester,
+          ProviderScope(
+            child: wrapWithTheme(const FsrsOptimizerDialog(isDesktop: false)),
+          ),
+          size: TestViewports.smallMobile,
+          textScale: 1.3,
+        );
+        await pumpAndAssertNoOverflow(
+          tester,
+          ProviderScope(
+            child: wrapWithTheme(const FsrsOptimizerDialog(isDesktop: true)),
+          ),
+          size: TestViewports.desktop,
+          textScale: 1.0,
+        );
+      },
+    );
+
+    testWidgets(
+      'GrammarCheatsheetModal renders without overflow on 320px mobile and desktop',
+      (WidgetTester tester) async {
+        const refUnit = GrammarUnit(
+          unitId: 'unit-01-cheatsheet',
+          title: 'Unit 01: Thì trong tiếng Anh',
+          category: GrammarCategory.tenses,
+          level: GrammarLevel.foundation,
+          coreConcept: 'Core',
+          formulas: {'presentSimpleForm': '<code>S + V(s/es)</code>'},
+          commonTraps: [],
+          extraGuides: {
+            'irregularVerbsGuide':
+                '<table><thead><tr><th>V1</th><th>V2</th><th>V3</th></tr></thead>'
+                '<tbody><tr><td>abide</td><td>abode</td><td>abode</td></tr></tbody></table>',
+          },
+          exercises: [],
+        );
+
+        await pumpAndAssertNoOverflow(
+          tester,
+          wrapWithTheme(const GrammarCheatsheetModal(units: [refUnit])),
+          size: TestViewports.smallMobile,
+          textScale: 1.2,
+        );
+        await pumpAndAssertNoOverflow(
+          tester,
+          wrapWithTheme(const GrammarCheatsheetModal(units: [refUnit])),
+          size: TestViewports.desktop,
+          textScale: 1.0,
+        );
+      },
+    );
+
+    testWidgets(
+      'SelectiveSyncSheet renders without overflow on 320px mobile and desktop',
+      (WidgetTester tester) async {
+        await pumpAndAssertNoOverflow(
+          tester,
+          ProviderScope(
+            child: wrapWithTheme(const SelectiveSyncSheet(isDesktop: false)),
+          ),
+          size: TestViewports.smallMobile,
+          textScale: 1.2,
+        );
+        await pumpAndAssertNoOverflow(
+          tester,
+          ProviderScope(
+            child: wrapWithTheme(const SelectiveSyncSheet(isDesktop: true)),
+          ),
+          size: TestViewports.desktop,
+          textScale: 1.0,
         );
       },
     );

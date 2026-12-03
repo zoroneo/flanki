@@ -38,39 +38,21 @@ class ExplanationSheet extends StatelessWidget {
             color: theme.colorScheme.card,
             borderRadius: AppRadius.borderLg,
             border: Border.all(
-              color: theme.colorScheme.border.withValues(alpha: 0.6),
-              width: 1,
+              color: colors.borderHairline,
+              width: AppDimensions.hairline,
             ),
-            boxShadow: [
-              BoxShadow(
-                color: theme.brightness == Brightness.dark
-                    ? AppColors.transparent
-                    : AppColors.black.withValues(alpha: 0.04),
-                blurRadius: 10,
-                offset: const Offset(0, 2),
-              ),
-            ],
           )
         : BoxDecoration(
             color: theme.colorScheme.card,
             borderRadius: const BorderRadius.vertical(
-              top: Radius.circular(AppSpacing.xl),
+              top: Radius.circular(AppSpacing.lg),
             ),
             border: Border(
               top: BorderSide(
-                color: theme.colorScheme.border.withValues(alpha: 0.6),
-                width: 1,
+                color: colors.borderHairline,
+                width: AppDimensions.hairline,
               ),
             ),
-            boxShadow: [
-              BoxShadow(
-                color: theme.brightness == Brightness.dark
-                    ? AppColors.transparent
-                    : AppColors.black.withValues(alpha: 0.12),
-                blurRadius: 20,
-                offset: const Offset(0, -6),
-              ),
-            ],
           );
 
     final scrollableWidget = SingleChildScrollView(

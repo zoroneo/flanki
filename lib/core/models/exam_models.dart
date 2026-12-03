@@ -60,21 +60,25 @@ enum ExamCategory {
   }
 }
 
-/// Fallback helper for createdAt / updatedAt parsing in JSON models
-DateTime _dateTimeFromJson(Object? val) {
-  if (val is String && val.isNotEmpty) {
-    return DateTime.tryParse(val) ?? DateTime.now();
+/// Fallback helpers for JSON parsing and serialization in exam models.
+abstract final class _ExamJsonHelpers {
+  const _ExamJsonHelpers._();
+
+  static DateTime dateTimeFromJson(Object? val) {
+    if (val is String && val.isNotEmpty) {
+      return DateTime.tryParse(val) ?? DateTime.now();
+    }
+    return DateTime.now();
   }
-  return DateTime.now();
+
+  static String dateTimeToJson(DateTime dt) => dt.toIso8601String();
+
+  static Object? readOptions(Map json, String key) =>
+      json['options_json'] ?? json['options'];
+
+  static Object? readAnswers(Map json, String key) =>
+      json['answers_json'] ?? json['answers'];
 }
-
-String _dateTimeToJson(DateTime dt) => dt.toIso8601String();
-
-Object? _readOptions(Map json, String key) =>
-    json['options_json'] ?? json['options'];
-
-Object? _readAnswers(Map json, String key) =>
-    json['answers_json'] ?? json['answers'];
 
 /// Converts list of ExamQuestionOptions from List or raw JSON String
 class ExamOptionsConverter
@@ -163,9 +167,15 @@ class ExamPaperModel {
   final bool isPublished;
   @JsonKey(defaultValue: false)
   final bool isDownloaded;
-  @JsonKey(fromJson: _dateTimeFromJson, toJson: _dateTimeToJson)
+  @JsonKey(
+    fromJson: _ExamJsonHelpers.dateTimeFromJson,
+    toJson: _ExamJsonHelpers.dateTimeToJson,
+  )
   final DateTime createdAt;
-  @JsonKey(fromJson: _dateTimeFromJson, toJson: _dateTimeToJson)
+  @JsonKey(
+    fromJson: _ExamJsonHelpers.dateTimeFromJson,
+    toJson: _ExamJsonHelpers.dateTimeToJson,
+  )
   final DateTime updatedAt;
 
   const ExamPaperModel({
@@ -283,7 +293,7 @@ class ExamQuestionModel {
   final String? contextPassage;
   final String? audioUrl;
   final String? imageUrl;
-  @JsonKey(name: 'options_json', readValue: _readOptions)
+  @JsonKey(name: 'options_json', readValue: _ExamJsonHelpers.readOptions)
   @ExamOptionsConverter()
   final List<ExamQuestionOption> options;
   @JsonKey(defaultValue: '')
@@ -327,10 +337,13 @@ class ExamSubmissionModel {
   final int totalQuestions;
   @JsonKey(defaultValue: 0)
   final int durationSeconds;
-  @JsonKey(name: 'answers_json', readValue: _readAnswers)
+  @JsonKey(name: 'answers_json', readValue: _ExamJsonHelpers.readAnswers)
   @ExamAnswersConverter()
   final Map<String, String> answers; // questionId -> selectedOptionId
-  @JsonKey(fromJson: _dateTimeFromJson, toJson: _dateTimeToJson)
+  @JsonKey(
+    fromJson: _ExamJsonHelpers.dateTimeFromJson,
+    toJson: _ExamJsonHelpers.dateTimeToJson,
+  )
   final DateTime submittedAt;
   @JsonKey(defaultValue: '')
   final String updatedAtHlc;
@@ -407,9 +420,15 @@ class WrongQuestionModel {
   final String notes;
   @JsonKey(unknownEnumValue: WrongQuestionStatus.newQuestion)
   final WrongQuestionStatus status;
-  @JsonKey(fromJson: _dateTimeFromJson, toJson: _dateTimeToJson)
+  @JsonKey(
+    fromJson: _ExamJsonHelpers.dateTimeFromJson,
+    toJson: _ExamJsonHelpers.dateTimeToJson,
+  )
   final DateTime createdAt;
-  @JsonKey(fromJson: _dateTimeFromJson, toJson: _dateTimeToJson)
+  @JsonKey(
+    fromJson: _ExamJsonHelpers.dateTimeFromJson,
+    toJson: _ExamJsonHelpers.dateTimeToJson,
+  )
   final DateTime updatedAt;
   @JsonKey(defaultValue: '')
   final String updatedAtHlc;

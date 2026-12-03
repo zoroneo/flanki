@@ -42,7 +42,7 @@ class StudyAppBar extends StatelessWidget {
     final colors = context.colors;
     final hasFlag = currentCard != null && currentCard!.hasFlag;
     final flagColor = hasFlag
-        ? getAnkiFlagColor(context, currentCard!.flag)
+        ? CardFlagHelper.getColor(context, currentCard!.flag)
         : null;
 
     if (isDesktop) {
@@ -83,7 +83,7 @@ class StudyAppBar extends StatelessWidget {
             AppGaps.h8,
             FlankiStatusPill(
               icon: LucideIcons.flag,
-              label: getAnkiFlagLabel(l10n, currentCard!.flag),
+              label: CardFlagHelper.getLabel(l10n, currentCard!.flag),
               padding: AppEdgeInsets.h8v2,
               fontSize: AppTypography.xSmall,
               fontWeight: FontWeight.w500,
@@ -149,20 +149,28 @@ class StudyAppBar extends StatelessWidget {
           color: theme.colorScheme.background,
           child: Row(
             children: [
-              GhostButton(
-                size: ButtonSize.small,
-                leading: const Icon(
-                  LucideIcons.arrowLeft,
-                  size: AppIconSize.md,
-                ),
-                onPressed: () => context.pop(),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(l10n.grammarExitConfirm, maxLines: 1, softWrap: false),
-                    AppGaps.h6,
-                    const _KbdCap(label: 'Esc'),
-                  ],
+              SizedBox(
+                height: AppDimensions.buttonHeightStandard,
+                child: GhostButton(
+                  size: ButtonSize.small,
+                  alignment: Alignment.center,
+                  leading: const Icon(
+                    LucideIcons.arrowLeft,
+                    size: AppIconSize.md,
+                  ),
+                  onPressed: () => context.pop(),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text(
+                        l10n.grammarExitConfirm,
+                        maxLines: 1,
+                        softWrap: false,
+                      ),
+                      AppGaps.h6,
+                      const _KbdCap(label: 'Esc'),
+                    ],
+                  ),
                 ),
               ),
               Expanded(
@@ -192,7 +200,7 @@ class StudyAppBar extends StatelessWidget {
                         AppGaps.h8,
                         FlankiStatusPill(
                           icon: LucideIcons.flag,
-                          label: getAnkiFlagLabel(l10n, currentCard!.flag),
+                          label: CardFlagHelper.getLabel(l10n, currentCard!.flag),
                           padding: AppEdgeInsets.h8v2,
                           fontSize: AppTypography.xSmall,
                           fontWeight: FontWeight.w500,
@@ -207,35 +215,40 @@ class StudyAppBar extends StatelessWidget {
               Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  GhostButton(
-                    size: ButtonSize.small,
-                    enabled: canUndo,
-                    onPressed: canUndo ? onUndo : null,
-                    child: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Icon(
-                          LucideIcons.undo2,
-                          size: 18,
-                          color: canUndo
-                              ? theme.colorScheme.mutedForeground
-                              : theme.colorScheme.mutedForeground.withValues(
-                                  alpha: 0.4,
-                                ),
-                        ),
-                        AppGaps.h6,
-                        const _KbdCap(label: 'Z'),
-                      ],
+                  SizedBox(
+                    height: AppDimensions.buttonHeightStandard,
+                    child: GhostButton(
+                      size: ButtonSize.small,
+                      alignment: Alignment.center,
+                      enabled: canUndo,
+                      onPressed: canUndo ? onUndo : null,
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(
+                            LucideIcons.undo2,
+                            size: AppIconSize.md,
+                            color: canUndo
+                                ? theme.colorScheme.mutedForeground
+                                : theme.colorScheme.mutedForeground.withValues(
+                                    alpha: 0.4,
+                                  ),
+                          ),
+                          AppGaps.h6,
+                          const _KbdCap(label: 'Z'),
+                        ],
+                      ),
                     ),
                   ),
                   AppGaps.h4,
                   SizedBox(
-                    width: AppDimensions.touchTargetMin,
-                    height: AppDimensions.touchTargetMin,
+                    width: AppDimensions.buttonHeightStandard,
+                    height: AppDimensions.buttonHeightStandard,
                     child: IconButton.ghost(
+                      size: ButtonSize.small,
                       icon: Icon(
                         LucideIcons.pencil,
-                        size: 18,
+                        size: AppIconSize.md,
                         color: isWhiteboardOpen
                             ? theme.colorScheme.foreground
                             : theme.colorScheme.mutedForeground,
@@ -245,12 +258,13 @@ class StudyAppBar extends StatelessWidget {
                   ),
                   AppGaps.h4,
                   SizedBox(
-                    width: AppDimensions.touchTargetMin,
-                    height: AppDimensions.touchTargetMin,
+                    width: AppDimensions.buttonHeightStandard,
+                    height: AppDimensions.buttonHeightStandard,
                     child: IconButton.ghost(
+                      size: ButtonSize.small,
                       icon: Icon(
                         LucideIcons.flag,
-                        size: 18,
+                        size: AppIconSize.md,
                         color: flagColor ?? theme.colorScheme.mutedForeground,
                       ),
                       onPressed: onOpenActions,

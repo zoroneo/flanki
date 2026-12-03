@@ -32,7 +32,7 @@ class CardActionEditForm extends HookWidget {
       Navigator.of(context).pop();
     }
 
-    final editFocusNodes = useTabFocusChain(2, onSubmit: handleSave);
+    final editFocusNodes = FormFocusHelper.useTabFocusChain(2, onSubmit: handleSave);
     final frontFocusNode = editFocusNodes[0];
     final backFocusNode = editFocusNodes[1];
 

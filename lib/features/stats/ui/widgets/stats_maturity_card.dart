@@ -24,7 +24,7 @@ class StatsMaturityCard extends StatelessWidget {
     final total = stats.totalTrackedCards;
 
     final newDotColor = theme.colorScheme.mutedForeground.withValues(
-      alpha: 0.35,
+      alpha: 0.45,
     );
 
     final hairline = Divider(
@@ -38,6 +38,9 @@ class StatsMaturityCard extends StatelessWidget {
       clipAntiAlias: true,
       child: Column(
         mainAxisSize: MainAxisSize.min,
+        mainAxisAlignment: isDesktop
+            ? MainAxisAlignment.spaceBetween
+            : MainAxisAlignment.start,
         children: [
           Padding(
             padding: isDesktop ? AppEdgeInsets.all20 : AppEdgeInsets.all16,
@@ -97,29 +100,34 @@ class StatsMaturityCard extends StatelessWidget {
               ],
             ),
           ),
-          hairline,
-          _MaturityRow(
-            dotColor: colors.ratingEasy,
-            label: l10n.statsMatureDetailLabel,
-            count: stats.matureCardsCount,
-            total: total,
-            isDesktop: isDesktop,
-          ),
-          hairline,
-          _MaturityRow(
-            dotColor: colors.ratingGood,
-            label: l10n.cardStateLearning,
-            count: stats.learningCardsCount,
-            total: total,
-            isDesktop: isDesktop,
-          ),
-          hairline,
-          _MaturityRow(
-            dotColor: newDotColor,
-            label: l10n.statsNewCardsLabel,
-            count: stats.newCardsCount,
-            total: total,
-            isDesktop: isDesktop,
+          Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              hairline,
+              _MaturityRow(
+                dotColor: colors.ratingEasy,
+                label: l10n.statsMatureDetailLabel,
+                count: stats.matureCardsCount,
+                total: total,
+                isDesktop: isDesktop,
+              ),
+              hairline,
+              _MaturityRow(
+                dotColor: colors.ratingGood,
+                label: l10n.cardStateLearning,
+                count: stats.learningCardsCount,
+                total: total,
+                isDesktop: isDesktop,
+              ),
+              hairline,
+              _MaturityRow(
+                dotColor: newDotColor,
+                label: l10n.statsNewCardsLabel,
+                count: stats.newCardsCount,
+                total: total,
+                isDesktop: isDesktop,
+              ),
+            ],
           ),
         ],
       ),

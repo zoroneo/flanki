@@ -1,24 +1,27 @@
-import 'package:material_ui/material_ui.dart' as m;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/database/database_service.dart';
 import '../../../../core/fsrs/fsrs_optimizer_service.dart';
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/adaptive_modal.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_status_pill.dart';
 import '../../providers/settings_notifier.dart';
 import 'fsrs_optimizer_progress_card.dart';
 import 'fsrs_optimizer_result_view.dart';
 
 class FsrsOptimizerDialog extends ConsumerStatefulWidget {
-  const FsrsOptimizerDialog({super.key});
+  final bool isDesktop;
 
-  static Future<void> show(BuildContext context) async {
-    await m.showDialog(
+  const FsrsOptimizerDialog({super.key, this.isDesktop = false});
+
+  static Future<void> show(BuildContext context) {
+    return AdaptiveModal.show<void>(
       context: context,
-      builder: (context) => const m.Dialog(
-        backgroundColor: AppColors.transparent,
-        child: FsrsOptimizerDialog(),
-      ),
+      useRootNavigator: true,
+      desktopMaxWidth: AppDimensions.modalDesktopMaxWidth,
+      builder: (context, isDesktop) => FsrsOptimizerDialog(isDesktop: isDesktop),
     );
   }
 
@@ -35,6 +38,7 @@ class _FsrsOptimizerDialogState extends ConsumerState<FsrsOptimizerDialog> {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
     final l10n = context.l10n;
 
     // Narrow reactive rebuild scope strictly to custom parameters existence
@@ -47,36 +51,33 @@ class _FsrsOptimizerDialogState extends ConsumerState<FsrsOptimizerDialog> {
     final totalReviews = logs.length;
     final canOptimize = FsrsOptimizerService.canOptimize(totalReviews);
 
-    return ModalContainer(
-      child: Container(
-        constraints: const BoxConstraints(
-          maxWidth: AppDimensions.modalDesktopMaxWidth,
-          maxHeight: AppDimensions.diagnosticsSheetMaxHeight,
-        ),
-        padding: AppEdgeInsets.all20,
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            _buildHeader(theme, l10n, hasCustomWeights),
-            AppGaps.v16,
-            Flexible(
-              child: SingleChildScrollView(
-                child: _isOptimizing
-                    ? _buildLoadingState(theme, l10n)
-                    : _result != null
-                    ? FsrsOptimizerResultView(
-                        result: _result!,
-                        logLossTitle: l10n.fsrsMetricsLogLoss,
-                        rmseTitle: l10n.fsrsMetricsRmse,
-                        defaultLabel: l10n.defaultLabel,
-                      )
-                    : _buildInitialView(theme, l10n, totalReviews, canOptimize),
-              ),
-            ),
-            AppGaps.v16,
+    return AdaptiveModalFrame(
+      isDesktop: widget.isDesktop,
+      header: _buildHeader(theme, colors, l10n, hasCustomWeights),
+      padding: EdgeInsets.fromLTRB(
+        widget.isDesktop ? AppSpacing.xl : AppSpacing.md,
+        AppSpacing.md,
+        widget.isDesktop ? AppSpacing.xl : AppSpacing.md,
+        widget.isDesktop ? AppSpacing.xl : AppSpacing.lg,
+      ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          if (_isOptimizing)
+            _buildLoadingState(theme, l10n)
+          else if (_result != null)
+            FsrsOptimizerResultView(
+              result: _result!,
+              logLossTitle: l10n.fsrsMetricsLogLoss,
+              rmseTitle: l10n.fsrsMetricsRmse,
+              defaultLabel: l10n.defaultLabel,
+            )
+          else
+            _buildInitialView(theme, l10n, totalReviews, canOptimize),
+          if (!_isOptimizing) ...[
+            AppGaps.v20,
             _buildActionFooter(
-              theme,
               l10n,
               canOptimize,
               hasCustomWeights,
@@ -84,53 +85,76 @@ class _FsrsOptimizerDialogState extends ConsumerState<FsrsOptimizerDialog> {
               logs,
             ),
           ],
-        ),
+        ],
       ),
     );
   }
 
-  Widget _buildHeader(ThemeData theme, dynamic l10n, bool hasCustomWeights) {
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-      children: [
-        Row(
-          children: [
-            Icon(
-              LucideIcons.sparkles,
-              size: AppIconSize.md,
-              color: theme.colorScheme.primary,
-            ),
-            AppGaps.h8,
-            Text(
-              l10n.fsrsOptimizerTitle,
-              style: theme.typography.large.copyWith(
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-          ],
-        ),
-        Container(
-          padding: AppEdgeInsets.h8v2,
-          decoration: BoxDecoration(
-            color:
-                (hasCustomWeights
-                        ? theme.colorScheme.primary
-                        : theme.colorScheme.muted)
-                    .withValues(alpha: 0.15),
-            borderRadius: AppRadius.borderSm,
-          ),
-          child: Text(
-            hasCustomWeights
-                ? l10n.fsrsWeightsCustomBadge
-                : l10n.fsrsWeightsDefaultBadge,
-            style: theme.typography.xSmall.copyWith(
-              color: hasCustomWeights
-                  ? theme.colorScheme.primary
-                  : theme.colorScheme.mutedForeground,
-            ),
+  Widget _buildHeader(
+    ThemeData theme,
+    AppColorsExtension colors,
+    AppLocalizations l10n,
+    bool hasCustomWeights,
+  ) {
+    final horizontalPad = widget.isDesktop ? AppSpacing.xl : AppSpacing.md;
+    final topPad = widget.isDesktop ? AppSpacing.lg : AppSpacing.xs;
+
+    return Container(
+      padding: EdgeInsets.fromLTRB(
+        horizontalPad,
+        topPad,
+        horizontalPad,
+        AppSpacing.md,
+      ),
+      decoration: BoxDecoration(
+        border: Border(
+          bottom: BorderSide(
+            color: colors.borderHairline,
+            width: AppDimensions.hairline,
           ),
         ),
-      ],
+      ),
+      child: Row(
+        children: [
+          Expanded(
+            child: Wrap(
+              spacing: AppSpacing.sm,
+              runSpacing: AppSpacing.xs,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: [
+                Text(
+                  l10n.fsrsOptimizerTitle,
+                  style: TextStyle(
+                    fontSize: AppTypography.large,
+                    fontWeight: FontWeight.w700,
+                    color: theme.colorScheme.foreground,
+                  ),
+                ),
+                FlankiStatusPill(
+                  label: hasCustomWeights
+                      ? l10n.fsrsWeightsCustomBadge
+                      : l10n.fsrsWeightsDefaultBadge,
+                  tone: hasCustomWeights
+                      ? FlankiPillTone.brandSoft
+                      : FlankiPillTone.neutral,
+                ),
+              ],
+            ),
+          ),
+          AppGaps.h8,
+          ConstrainedBox(
+            constraints: const BoxConstraints(
+              minWidth: AppDimensions.touchTargetMin,
+              minHeight: AppDimensions.touchTargetMin,
+            ),
+            child: IconButton.ghost(
+              density: ButtonDensity.icon,
+              icon: const Icon(LucideIcons.x, size: AppIconSize.md),
+              onPressed: () => Navigator.of(context).pop(),
+            ),
+          ),
+        ],
+      ),
     );
   }
 
@@ -198,17 +222,12 @@ class _FsrsOptimizerDialogState extends ConsumerState<FsrsOptimizerDialog> {
   }
 
   Widget _buildActionFooter(
-    ThemeData theme,
-    dynamic l10n,
+    AppLocalizations l10n,
     bool canOptimize,
     bool hasCustomWeights,
     StudySettingsNotifier notifier,
     dynamic logs,
   ) {
-    if (_isOptimizing) {
-      return const SizedBox.shrink();
-    }
-
     Future<void> handleReset() async {
       await notifier.resetFsrsParameters();
       if (!mounted) return;
@@ -222,16 +241,16 @@ class _FsrsOptimizerDialogState extends ConsumerState<FsrsOptimizerDialog> {
     );
 
     if (_result != null) {
-      return Row(
-        mainAxisAlignment: MainAxisAlignment.end,
+      return Wrap(
+        alignment: WrapAlignment.end,
+        spacing: AppSpacing.sm,
+        runSpacing: AppSpacing.sm,
         children: [
           closeButton,
-          AppGaps.h8,
           Button.outline(
             onPressed: handleReset,
             child: Text(l10n.fsrsOptimizerReset),
           ),
-          AppGaps.h8,
           Button.primary(
             onPressed: () async {
               await notifier.saveFsrsCustomParameters(
@@ -247,18 +266,17 @@ class _FsrsOptimizerDialogState extends ConsumerState<FsrsOptimizerDialog> {
       );
     }
 
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.end,
+    return Wrap(
+      alignment: WrapAlignment.end,
+      spacing: AppSpacing.sm,
+      runSpacing: AppSpacing.sm,
       children: [
         closeButton,
-        if (hasCustomWeights) ...[
-          AppGaps.h8,
+        if (hasCustomWeights)
           Button.outline(
             onPressed: handleReset,
             child: Text(l10n.fsrsOptimizerReset),
           ),
-        ],
-        AppGaps.h8,
         Button.primary(
           onPressed: canOptimize ? () => _runOptimization(logs) : null,
           child: Text(l10n.fsrsOptimizerStart),
@@ -270,7 +288,8 @@ class _FsrsOptimizerDialogState extends ConsumerState<FsrsOptimizerDialog> {
   void _showToast(String title, IconData icon) {
     showToast(
       context: context,
-      builder: (context, overlay) => SurfaceCard(
+      builder: (context, overlay) => FlankiHairlineCard(
+        padding: AppEdgeInsets.h16v12,
         child: Basic(title: Text(title), leading: Icon(icon)),
       ),
     );

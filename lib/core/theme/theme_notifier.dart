@@ -6,8 +6,6 @@ import '../config/app_config.dart';
 
 part 'theme_notifier.g.dart';
 
-const String _kThemeModeStorageKey = AppConfig.storageKeyThemeMode;
-
 @Riverpod(keepAlive: true, name: 'themeNotifierProvider')
 class ThemeNotifier extends _$ThemeNotifier {
   final _storage = const FlutterSecureStorage();
@@ -20,7 +18,7 @@ class ThemeNotifier extends _$ThemeNotifier {
 
   Future<void> _loadSavedThemeMode() async {
     try {
-      final savedMode = await _storage.read(key: _kThemeModeStorageKey);
+      final savedMode = await _storage.read(key: AppConfig.storageKeyThemeMode);
       if (savedMode != null) {
         state = ThemeMode.values.firstWhere(
           (e) => e.name == savedMode,
@@ -35,7 +33,10 @@ class ThemeNotifier extends _$ThemeNotifier {
   Future<void> setThemeMode(ThemeMode mode) async {
     state = mode;
     try {
-      await _storage.write(key: _kThemeModeStorageKey, value: mode.name);
+      await _storage.write(
+        key: AppConfig.storageKeyThemeMode,
+        value: mode.name,
+      );
     } catch (_) {}
   }
 }

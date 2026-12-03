@@ -1,8 +1,9 @@
-import 'package:material_ui/material_ui.dart' as m;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../../core/services/cloud_backup_service.dart';
 import '../../../../../core/theme/app_tokens.dart';
+import '../../../../../core/widgets/adaptive_modal.dart';
+import '../../../../../core/widgets/flanki_hairline_card.dart';
 import '../../../../sync/providers/cloud_backup_notifier.dart';
 
 class CloudBackupItemRow extends StatelessWidget {
@@ -22,17 +23,22 @@ class CloudBackupItemRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
 
     return Container(
-      padding: AppEdgeInsets.all8,
+      padding: AppEdgeInsets.h12v8,
       decoration: BoxDecoration(
-        color: theme.colorScheme.muted.withValues(alpha: 0.3),
-        borderRadius: AppRadius.borderSm,
+        color: colors.surfaceSubtle,
+        borderRadius: AppRadius.borderLg,
       ),
       child: Row(
         children: [
-          const Icon(LucideIcons.archive, size: AppIconSize.xs),
-          AppGaps.h8,
+          Icon(
+            LucideIcons.archive,
+            size: AppIconSize.sm,
+            color: theme.colorScheme.mutedForeground,
+          ),
+          AppGaps.h10,
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -41,26 +47,40 @@ class CloudBackupItemRow extends StatelessWidget {
                   backup.name,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: theme.typography.xSmall.copyWith(
+                  style: TextStyle(
+                    fontSize: AppTypography.small,
                     fontWeight: FontWeight.w600,
+                    color: theme.colorScheme.foreground,
                   ),
                 ),
                 Text(
                   backup.formattedSize,
-                  style: theme.typography.xSmall.copyWith(
+                  style: TextStyle(
+                    fontSize: AppTypography.xSmall,
+                    fontFamily: 'monospace',
                     color: theme.colorScheme.mutedForeground,
+                    fontFeatures: const [FontFeature.tabularFigures()],
                   ),
                 ),
               ],
             ),
           ),
-          Button.ghost(
+          AppGaps.h8,
+          GhostButton(
+            size: ButtonSize.small,
             onPressed: () => _confirmRestore(context),
             child: Text(l10n.restoreBackup),
           ),
-          IconButton.ghost(
-            icon: const Icon(LucideIcons.trash2, size: AppIconSize.xs),
-            onPressed: () => notifier.deleteCloudBackup(backup.path),
+          ConstrainedBox(
+            constraints: const BoxConstraints(
+              minWidth: AppDimensions.touchTargetMin,
+              minHeight: AppDimensions.touchTargetMin,
+            ),
+            child: IconButton.ghost(
+              density: ButtonDensity.icon,
+              icon: const Icon(LucideIcons.trash2, size: AppIconSize.sm),
+              onPressed: () => notifier.deleteCloudBackup(backup.path),
+            ),
           ),
         ],
       ),
@@ -68,22 +88,55 @@ class CloudBackupItemRow extends StatelessWidget {
   }
 
   Future<void> _confirmRestore(BuildContext context) async {
-    final confirmed = await m.showDialog<bool>(
+    final theme = Theme.of(context);
+    final confirmed = await AdaptiveModal.show<bool>(
       context: context,
-      builder: (context) => m.AlertDialog(
-        title: Text(l10n.restoreConfirmTitle),
-        content: Text(l10n.restoreConfirmMessage),
-        actions: [
-          Button.ghost(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: Text(l10n.cancel),
+      useRootNavigator: true,
+      desktopMaxWidth: 420,
+      builder: (modalCtx, isDesktop) {
+        return AdaptiveModalFrame(
+          isDesktop: isDesktop,
+          padding: EdgeInsets.all(isDesktop ? AppSpacing.xl : AppSpacing.md),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text(
+                l10n.restoreConfirmTitle,
+                style: TextStyle(
+                  fontSize: AppTypography.large,
+                  fontWeight: FontWeight.w700,
+                  color: theme.colorScheme.foreground,
+                ),
+              ),
+              AppGaps.v8,
+              Text(
+                l10n.restoreConfirmMessage,
+                style: TextStyle(
+                  fontSize: AppTypography.small,
+                  height: 1.45,
+                  color: theme.colorScheme.mutedForeground,
+                ),
+              ),
+              AppGaps.v20,
+              Row(
+                mainAxisAlignment: MainAxisAlignment.end,
+                children: [
+                  Button.ghost(
+                    onPressed: () => Navigator.of(modalCtx).pop(false),
+                    child: Text(l10n.cancel),
+                  ),
+                  AppGaps.h8,
+                  Button.primary(
+                    onPressed: () => Navigator.of(modalCtx).pop(true),
+                    child: Text(l10n.restoreBackup),
+                  ),
+                ],
+              ),
+            ],
           ),
-          Button.primary(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: Text(l10n.restoreBackup),
-          ),
-        ],
-      ),
+        );
+      },
     );
 
     if (confirmed == true && context.mounted) {
@@ -92,7 +145,8 @@ class CloudBackupItemRow extends StatelessWidget {
         final err = backupState.error ?? l10n.unknown;
         showToast(
           context: context,
-          builder: (context, overlay) => SurfaceCard(
+          builder: (context, overlay) => FlankiHairlineCard(
+            padding: AppEdgeInsets.h16v12,
             child: Basic(
               title: Text(ok ? l10n.restoreSuccess : l10n.restoreFailed(err)),
               leading: Icon(

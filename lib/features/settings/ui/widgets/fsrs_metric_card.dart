@@ -2,7 +2,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
 
-/// Reusable metric card displaying before/after comparison with percentage improvement.
+/// Reusable metric well displaying before/after comparison with percentage improvement.
 class FsrsMetricCard extends StatelessWidget {
   final String title;
   final double baseline;
@@ -22,45 +22,67 @@ class FsrsMetricCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final colors = context.colors;
 
-    return SurfaceCard(
+    return Container(
       padding: AppEdgeInsets.all12,
+      decoration: BoxDecoration(
+        color: colors.surfaceSubtle,
+        borderRadius: AppRadius.borderLg,
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
             title,
-            style: theme.typography.xSmall.copyWith(
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: TextStyle(
+              fontSize: AppTypography.xSmall,
               fontWeight: FontWeight.w600,
               color: theme.colorScheme.mutedForeground,
             ),
           ),
           AppGaps.v6,
-          Row(
+          Wrap(
+            spacing: AppSpacing.s6,
+            runSpacing: AppSpacing.xxs,
+            crossAxisAlignment: WrapCrossAlignment.center,
             children: [
               Text(
                 optimized.toStringAsFixed(4),
-                style: theme.typography.large.copyWith(
+                style: TextStyle(
+                  fontSize: AppTypography.large,
+                  fontFamily: 'monospace',
                   fontWeight: FontWeight.w700,
+                  color: theme.colorScheme.foreground,
+                  fontFeatures: const [FontFeature.tabularFigures()],
                 ),
               ),
-              AppGaps.h6,
               Text(
                 '(${gainPercent >= 0 ? '-' : '+'}${gainPercent.abs().toStringAsFixed(1)}%)',
-                style: theme.typography.xSmall.copyWith(
+                style: TextStyle(
+                  fontSize: AppTypography.xSmall,
+                  fontFamily: 'monospace',
                   fontWeight: FontWeight.w700,
                   color: gainPercent >= 0
-                      ? theme.colorScheme.primary
+                      ? colors.success
                       : theme.colorScheme.destructive,
+                  fontFeatures: const [FontFeature.tabularFigures()],
                 ),
               ),
             ],
           ),
-          AppGaps.v2,
+          AppGaps.v4,
           Text(
             '$defaultLabel: ${baseline.toStringAsFixed(4)}',
-            style: theme.typography.xSmall.copyWith(
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: TextStyle(
+              fontSize: AppTypography.xSmall,
+              fontFamily: 'monospace',
               color: theme.colorScheme.mutedForeground,
+              fontFeatures: const [FontFeature.tabularFigures()],
             ),
           ),
         ],

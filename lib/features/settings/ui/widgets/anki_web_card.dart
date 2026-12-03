@@ -2,6 +2,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
+import '../../../../core/widgets/flanki_status_pill.dart';
 import '../../../sync/providers/auth_notifier.dart';
 import '../../../sync/ui/anki_web_auth_sheet.dart';
 
@@ -17,7 +19,7 @@ class AnkiWebCard extends ConsumerWidget {
     final theme = Theme.of(context);
     final l10n = context.l10n;
 
-    return Card(
+    return FlankiHairlineCard(
       padding: AppEdgeInsets.all16,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -30,27 +32,24 @@ class AnkiWebCard extends ConsumerWidget {
                 color: theme.colorScheme.mutedForeground,
               ),
               AppGaps.h8,
-              Text(
-                l10n.ankiWebLegacy,
-                style: theme.typography.small.copyWith(
-                  fontWeight: FontWeight.w600,
+              Expanded(
+                child: Text(
+                  l10n.ankiWebLegacy,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: theme.typography.small.copyWith(
+                    fontWeight: FontWeight.w600,
+                  ),
                 ),
               ),
-              const Spacer(),
-              if (ankiAuthState.isAuthenticated)
-                Container(
+              if (ankiAuthState.isAuthenticated) ...[
+                AppGaps.h8,
+                FlankiStatusPill(
+                  label: l10n.linkedBadge,
+                  tone: FlankiPillTone.success,
                   padding: AppEdgeInsets.h8v2,
-                  decoration: BoxDecoration(
-                    color: context.colors.success.withValues(alpha: 0.15),
-                    borderRadius: AppRadius.borderSm,
-                  ),
-                  child: Text(
-                    l10n.linkedBadge,
-                    style: context.textStyles.subSemiBold.copyWith(
-                      color: context.colors.success,
-                    ),
-                  ),
                 ),
+              ],
             ],
           ),
           AppGaps.v8,

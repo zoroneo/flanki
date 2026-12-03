@@ -59,12 +59,16 @@ abstract final class AppRoutes {
   static String examResult(String examId) => '/exams/$examId/result';
 }
 
-final rootNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'root');
+abstract final class AppRouter {
+  const AppRouter._();
+
+  static final rootNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'root');
+}
 
 @Riverpod(keepAlive: true)
 GoRouter appRouter(Ref ref) {
   return GoRouter(
-    navigatorKey: rootNavigatorKey,
+    navigatorKey: AppRouter.rootNavigatorKey,
     initialLocation: AppRoutes.decks,
     observers: [LoggingNavigatorObserver()],
     onException: (context, state, router) {
@@ -144,31 +148,31 @@ GoRouter appRouter(Ref ref) {
       ),
       // Top-level full screen routes (no bottom nav)
       GoRoute(
-        parentNavigatorKey: rootNavigatorKey,
+        parentNavigatorKey: AppRouter.rootNavigatorKey,
         path: AppRoutes.auth,
         name: 'auth',
         builder: (context, state) => const AnkiWebAuthScreen(),
       ),
       GoRoute(
-        parentNavigatorKey: rootNavigatorKey,
+        parentNavigatorKey: AppRouter.rootNavigatorKey,
         path: AppRoutes.editor,
         name: 'editor',
         builder: (context, state) => const NoteEditorScreen(),
       ),
       GoRoute(
-        parentNavigatorKey: rootNavigatorKey,
+        parentNavigatorKey: AppRouter.rootNavigatorKey,
         path: AppRoutes.licenses,
         name: 'licenses',
         builder: (context, state) => const LicensesScreen(),
       ),
       GoRoute(
-        parentNavigatorKey: rootNavigatorKey,
+        parentNavigatorKey: AppRouter.rootNavigatorKey,
         path: AppRoutes.privacyPolicy,
         name: 'privacy-policy',
         builder: (context, state) => const PrivacyPolicyScreen(),
       ),
       GoRoute(
-        parentNavigatorKey: rootNavigatorKey,
+        parentNavigatorKey: AppRouter.rootNavigatorKey,
         path: AppRoutes.studyPattern,
         name: 'study',
         builder: (context, state) {
@@ -177,7 +181,7 @@ GoRouter appRouter(Ref ref) {
         },
       ),
       GoRoute(
-        parentNavigatorKey: rootNavigatorKey,
+        parentNavigatorKey: AppRouter.rootNavigatorKey,
         path: AppRoutes.grammarTheoryPattern,
         name: 'grammar-theory',
         builder: (context, state) {
@@ -186,7 +190,7 @@ GoRouter appRouter(Ref ref) {
         },
       ),
       GoRoute(
-        parentNavigatorKey: rootNavigatorKey,
+        parentNavigatorKey: AppRouter.rootNavigatorKey,
         path: AppRoutes.grammarPracticePattern,
         name: 'grammar-practice',
         builder: (context, state) {
@@ -198,13 +202,13 @@ GoRouter appRouter(Ref ref) {
         },
       ),
       GoRoute(
-        parentNavigatorKey: rootNavigatorKey,
+        parentNavigatorKey: AppRouter.rootNavigatorKey,
         path: AppRoutes.wrongNotebook,
         name: 'wrong-notebook',
         builder: (context, state) => const WrongNotebookScreen(),
       ),
       GoRoute(
-        parentNavigatorKey: rootNavigatorKey,
+        parentNavigatorKey: AppRouter.rootNavigatorKey,
         path: AppRoutes.examTakingPattern,
         name: 'exam-taking',
         builder: (context, state) {
@@ -219,7 +223,7 @@ GoRouter appRouter(Ref ref) {
         },
       ),
       GoRoute(
-        parentNavigatorKey: rootNavigatorKey,
+        parentNavigatorKey: AppRouter.rootNavigatorKey,
         path: AppRoutes.examResultPattern,
         name: 'exam-result',
         builder: (context, state) {

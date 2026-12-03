@@ -146,20 +146,24 @@ class ExamPaperCard extends StatelessWidget {
                 ),
                 AppGaps.h8,
                 if (isFeatured)
-                  PrimaryButton(
-                    size: ButtonSize.small,
-                    onPressed: () =>
-                        context.push(AppRoutes.examTaking(paper.id)),
-                    child: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Text(l10n.takeExam, maxLines: 1, softWrap: false),
-                        AppGaps.h4,
-                        const Icon(
-                          LucideIcons.arrowRight,
-                          size: AppIconSize.sm,
-                        ),
-                      ],
+                  SizedBox(
+                    height: AppDimensions.buttonHeightStandard,
+                    child: PrimaryButton(
+                      size: ButtonSize.small,
+                      alignment: Alignment.center,
+                      onPressed: () =>
+                          context.push(AppRoutes.examTaking(paper.id)),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Text(l10n.takeExam, maxLines: 1, softWrap: false),
+                          AppGaps.h4,
+                          const Icon(
+                            LucideIcons.arrowRight,
+                            size: AppIconSize.sm,
+                          ),
+                        ],
+                      ),
                     ),
                   )
                 else
@@ -171,8 +175,8 @@ class ExamPaperCard extends StatelessWidget {
                     child: MouseRegion(
                       cursor: SystemMouseCursors.click,
                       child: Container(
-                        constraints: const BoxConstraints(minHeight: 36),
-                        padding: AppEdgeInsets.h12v8,
+                        height: AppDimensions.buttonHeightStandard,
+                        padding: AppEdgeInsets.h12,
                         decoration: BoxDecoration(
                           color: colors.surfaceSubtle,
                           borderRadius: AppRadius.borderMd,

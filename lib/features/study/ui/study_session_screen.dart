@@ -204,7 +204,7 @@ class StudySessionScreen extends HookConsumerWidget {
       ],
     );
 
-    final shortcuts = buildStudyShortcuts(
+    final shortcuts = StudyShortcuts.build(
       isFlipped: isFlipped,
       canUndo: canUndo,
       onFlip: handleFlip,

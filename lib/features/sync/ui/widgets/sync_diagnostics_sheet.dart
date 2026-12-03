@@ -18,7 +18,7 @@ class SyncDiagnosticsSheet extends ConsumerWidget {
 
   /// Presents the diagnostics sheet in an adaptive modal/sheet.
   static Future<void> show(BuildContext context) {
-    return showAdaptiveModal<void>(
+    return AdaptiveModal.show<void>(
       context: context,
       desktopMaxWidth: 600,
       builder: (context, isDesktop) =>

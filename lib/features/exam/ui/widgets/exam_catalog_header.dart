@@ -67,9 +67,10 @@ class ExamCatalogDesktopHeader extends StatelessWidget {
             tooltip: (context) =>
                 TooltipContainer(child: Text(l10n.refreshTooltip)),
             child: SizedBox(
-              width: AppDimensions.touchTargetMin,
-              height: AppDimensions.touchTargetMin,
+              width: AppDimensions.buttonHeightStandard,
+              height: AppDimensions.buttonHeightStandard,
               child: IconButton.outline(
+                size: ButtonSize.small,
                 icon: const Icon(LucideIcons.rotateCw, size: AppIconSize.md),
                 onPressed: onRefresh,
               ),

@@ -231,7 +231,7 @@ class NoteEditorScreen extends HookConsumerWidget {
       }
     }
 
-    final editorFocusNodes = useTabFocusChain(3, onSubmit: () => handleSave());
+    final editorFocusNodes = FormFocusHelper.useTabFocusChain(3, onSubmit: () => handleSave());
     frontFocusNode = editorFocusNodes[0];
     final backFocusNode = editorFocusNodes[1];
     final tagFocusNode = editorFocusNodes[2];

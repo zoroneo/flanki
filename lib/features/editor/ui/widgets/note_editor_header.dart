@@ -32,10 +32,11 @@ class NoteEditorAppBar extends StatelessWidget {
               button: true,
               label: l10n.editorCloseTooltip,
               child: SizedBox(
-                width: AppDimensions.touchTargetMin,
-                height: AppDimensions.touchTargetMin,
+                width: AppDimensions.buttonHeightStandard,
+                height: AppDimensions.buttonHeightStandard,
                 child: IconButton.ghost(
-                  icon: const Icon(LucideIcons.x),
+                  size: ButtonSize.small,
+                  icon: const Icon(LucideIcons.x, size: AppIconSize.md),
                   onPressed: () {
                     if (context.canPop()) context.pop();
                   },
@@ -55,35 +56,42 @@ class NoteEditorAppBar extends StatelessWidget {
               ),
             ),
             AppGaps.h12,
-            OutlineButton(
-              size: ButtonSize.small,
-              onPressed: onSaveAndNext,
-              child: Text(
-                l10n.editorSaveAndAddAnother,
-                maxLines: 1,
-                softWrap: false,
+            SizedBox(
+              height: AppDimensions.buttonHeightStandard,
+              child: OutlineButton(
+                size: ButtonSize.small,
+                alignment: Alignment.center,
+                onPressed: onSaveAndNext,
+                child: Text(
+                  l10n.editorSaveAndAddAnother,
+                  maxLines: 1,
+                  softWrap: false,
+                ),
               ),
             ),
             AppGaps.h8,
-            PrimaryButton(
-              size: ButtonSize.small,
-              alignment: Alignment.center,
-              onPressed: onSave,
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(l10n.saveCard, maxLines: 1, softWrap: false),
-                  AppGaps.h8,
-                  Text(
-                    AppKeyboardShortcuts.saveNote,
-                    style: context.textStyles.codeSmall.copyWith(
-                      fontSize: 11,
-                      color: theme.colorScheme.primaryForeground.withValues(
-                        alpha: 0.8,
+            SizedBox(
+              height: AppDimensions.buttonHeightStandard,
+              child: PrimaryButton(
+                size: ButtonSize.small,
+                alignment: Alignment.center,
+                onPressed: onSave,
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(l10n.saveCard, maxLines: 1, softWrap: false),
+                    AppGaps.h8,
+                    Text(
+                      AppKeyboardShortcuts.saveNote,
+                      style: context.textStyles.codeSmall.copyWith(
+                        fontSize: 11,
+                        color: theme.colorScheme.primaryForeground.withValues(
+                          alpha: 0.8,
+                        ),
                       ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
           ],

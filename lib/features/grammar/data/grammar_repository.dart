@@ -15,8 +15,6 @@ import '../models/grammar_models.dart';
 
 part 'grammar_repository.g.dart';
 
-const String _kGrammarBookmarksKey = 'grammar_bookmarked_units';
-
 @Riverpod(keepAlive: true)
 GrammarRepository grammarRepository(Ref ref) {
   final db = DatabaseService.instance.db;
@@ -116,7 +114,7 @@ class GrammarRepository {
     }
     try {
       await _storage.write(
-        key: _kGrammarBookmarksKey,
+        key: AppConfig.storageKeyGrammarBookmarks,
         value: jsonEncode(_bookmarkedUnitIds.toList()),
       );
     } catch (_) {}
@@ -127,7 +125,9 @@ class GrammarRepository {
     if (_isInitialized) return;
     await reloadFromDb();
     try {
-      final rawBookmarks = await _storage.read(key: _kGrammarBookmarksKey);
+      final rawBookmarks = await _storage.read(
+        key: AppConfig.storageKeyGrammarBookmarks,
+      );
       if (rawBookmarks != null && rawBookmarks.isNotEmpty) {
         final decoded = jsonDecode(rawBookmarks);
         if (decoded is List) {

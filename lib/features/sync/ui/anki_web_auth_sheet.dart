@@ -5,6 +5,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../core/theme/app_tokens.dart';
 import '../../../core/widgets/adaptive_modal.dart';
+import '../../../core/widgets/flanki_hairline_card.dart';
 import '../../../core/widgets/form_focus_helper.dart';
 import '../providers/auth_notifier.dart';
 import 'widgets/anki_web_auth_form.dart';
@@ -17,7 +18,7 @@ class AnkiWebAuthSheet extends HookConsumerWidget {
   /// Displays the AnkiWeb authentication sheet/dialog adaptively.
   /// Returns `true` if login was successful.
   static Future<bool?> show(BuildContext context) {
-    return showAdaptiveModal<bool>(
+    return AdaptiveModal.show<bool>(
       context: context,
       useRootNavigator: true,
       desktopMaxWidth: 440,
@@ -66,7 +67,8 @@ class AnkiWebAuthSheet extends HookConsumerWidget {
         showToast(
           context: context,
           builder: (context, overlay) {
-            return SurfaceCard(
+            return FlankiHairlineCard(
+              padding: AppEdgeInsets.h16v12,
               child: Basic(
                 title: Text(l10n.authMissingInfoTitle),
                 subtitle: Text(l10n.authMissingInfoDesc),
@@ -91,7 +93,8 @@ class AnkiWebAuthSheet extends HookConsumerWidget {
         showToast(
           context: context,
           builder: (context, overlay) {
-            return SurfaceCard(
+            return FlankiHairlineCard(
+              padding: AppEdgeInsets.h16v12,
               child: Basic(
                 title: Text(l10n.authSuccessToastTitle),
                 subtitle: Text(l10n.authSuccessToastDesc(email)),
@@ -110,7 +113,7 @@ class AnkiWebAuthSheet extends HookConsumerWidget {
       }
     }
 
-    final focusNodes = useTabFocusChain(2, onSubmit: handleLogin);
+    final focusNodes = FormFocusHelper.useTabFocusChain(2, onSubmit: handleLogin);
     final emailFocusNode = focusNodes[0];
     final passwordFocusNode = focusNodes[1];
 

@@ -26,8 +26,8 @@ ExamPaperModel _$ExamPaperModelFromJson(Map<String, dynamic> json) =>
       version: (json['version'] as num?)?.toInt() ?? 1,
       isPublished: json['is_published'] as bool? ?? true,
       isDownloaded: json['is_downloaded'] as bool? ?? false,
-      createdAt: _dateTimeFromJson(json['created_at']),
-      updatedAt: _dateTimeFromJson(json['updated_at']),
+      createdAt: _ExamJsonHelpers.dateTimeFromJson(json['created_at']),
+      updatedAt: _ExamJsonHelpers.dateTimeFromJson(json['updated_at']),
     );
 
 Map<String, dynamic> _$ExamPaperModelToJson(ExamPaperModel instance) =>
@@ -44,8 +44,8 @@ Map<String, dynamic> _$ExamPaperModelToJson(ExamPaperModel instance) =>
       'version': instance.version,
       'is_published': instance.isPublished,
       'is_downloaded': instance.isDownloaded,
-      'created_at': _dateTimeToJson(instance.createdAt),
-      'updated_at': _dateTimeToJson(instance.updatedAt),
+      'created_at': _ExamJsonHelpers.dateTimeToJson(instance.createdAt),
+      'updated_at': _ExamJsonHelpers.dateTimeToJson(instance.updatedAt),
     };
 
 const _$ExamCategoryEnumMap = {
@@ -97,7 +97,7 @@ ExamQuestionModel _$ExamQuestionModelFromJson(Map<String, dynamic> json) =>
       audioUrl: json['audio_url'] as String?,
       imageUrl: json['image_url'] as String?,
       options: const ExamOptionsConverter().fromJson(
-        _readOptions(json, 'options_json'),
+        _ExamJsonHelpers.readOptions(json, 'options_json'),
       ),
       correctAnswer: json['correct_answer'] as String? ?? '',
       explanation: json['explanation'] as String? ?? '',
@@ -129,9 +129,9 @@ ExamSubmissionModel _$ExamSubmissionModelFromJson(Map<String, dynamic> json) =>
       totalQuestions: (json['total_questions'] as num?)?.toInt() ?? 0,
       durationSeconds: (json['duration_seconds'] as num?)?.toInt() ?? 0,
       answers: const ExamAnswersConverter().fromJson(
-        _readAnswers(json, 'answers_json'),
+        _ExamJsonHelpers.readAnswers(json, 'answers_json'),
       ),
-      submittedAt: _dateTimeFromJson(json['submitted_at']),
+      submittedAt: _ExamJsonHelpers.dateTimeFromJson(json['submitted_at']),
       updatedAtHlc: json['updated_at_hlc'] as String? ?? '',
     );
 
@@ -145,7 +145,7 @@ Map<String, dynamic> _$ExamSubmissionModelToJson(
   'total_questions': instance.totalQuestions,
   'duration_seconds': instance.durationSeconds,
   'answers_json': const ExamAnswersConverter().toJson(instance.answers),
-  'submitted_at': _dateTimeToJson(instance.submittedAt),
+  'submitted_at': _ExamJsonHelpers.dateTimeToJson(instance.submittedAt),
   'updated_at_hlc': instance.updatedAtHlc,
 };
 
@@ -164,8 +164,8 @@ WrongQuestionModel _$WrongQuestionModelFromJson(Map<String, dynamic> json) =>
             unknownValue: WrongQuestionStatus.newQuestion,
           ) ??
           WrongQuestionStatus.newQuestion,
-      createdAt: _dateTimeFromJson(json['created_at']),
-      updatedAt: _dateTimeFromJson(json['updated_at']),
+      createdAt: _ExamJsonHelpers.dateTimeFromJson(json['created_at']),
+      updatedAt: _ExamJsonHelpers.dateTimeFromJson(json['updated_at']),
       updatedAtHlc: json['updated_at_hlc'] as String? ?? '',
     );
 
@@ -178,8 +178,8 @@ Map<String, dynamic> _$WrongQuestionModelToJson(WrongQuestionModel instance) =>
       'explanation': instance.explanation,
       'notes': instance.notes,
       'status': _$WrongQuestionStatusEnumMap[instance.status]!,
-      'created_at': _dateTimeToJson(instance.createdAt),
-      'updated_at': _dateTimeToJson(instance.updatedAt),
+      'created_at': _ExamJsonHelpers.dateTimeToJson(instance.createdAt),
+      'updated_at': _ExamJsonHelpers.dateTimeToJson(instance.updatedAt),
       'updated_at_hlc': instance.updatedAtHlc,
     };
 

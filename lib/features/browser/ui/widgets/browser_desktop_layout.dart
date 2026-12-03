@@ -166,7 +166,7 @@ class BrowserDesktopLayout extends StatelessWidget {
                 label: l10n.sortLabel,
                 modalTitle: l10n.sortLabel,
                 currentValue: sortOption,
-                options: buildBrowserSortOptions(l10n),
+                options: CardBrowserFilterChipsRow.buildSortOptions(l10n),
                 onSelected: browserNotifier.setSortOption,
               ),
             ],

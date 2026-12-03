@@ -175,29 +175,33 @@ SOFTWARE.''',
 
   // 3. Initialize background / secondary platform services post-frame
   WidgetsBinding.instance.addPostFrameCallback((_) {
-    _initSecondaryServices();
+    _AppBootstrap.initSecondaryServices();
   });
 }
 
-void _initSecondaryServices() {
-  CardAudioService.instance.init();
-  if (DesktopWindowService.isDesktop) {
-    DesktopWindowService.instance.init(
-      onOpenStudy: () {
-        rootNavigatorKey.currentContext?.go(AppRoutes.decks);
+abstract final class _AppBootstrap {
+  const _AppBootstrap._();
+
+  static void initSecondaryServices() {
+    CardAudioService.instance.init();
+    if (DesktopWindowService.isDesktop) {
+      DesktopWindowService.instance.init(
+        onOpenStudy: () {
+          AppRouter.rootNavigatorKey.currentContext?.go(AppRoutes.decks);
+        },
+      );
+    }
+    NotificationService.instance.init(
+      onNotificationClick: (payload) async {
+        if (DesktopWindowService.isDesktop) {
+          await DesktopWindowService.instance.showAndFocus();
+        }
+        if (payload != null && payload.isNotEmpty) {
+          AppRouter.rootNavigatorKey.currentContext?.go(payload);
+        }
       },
     );
   }
-  NotificationService.instance.init(
-    onNotificationClick: (payload) async {
-      if (DesktopWindowService.isDesktop) {
-        await DesktopWindowService.instance.showAndFocus();
-      }
-      if (payload != null && payload.isNotEmpty) {
-        rootNavigatorKey.currentContext?.go(payload);
-      }
-    },
-  );
 }
 
 class FlankiApp extends ConsumerWidget {

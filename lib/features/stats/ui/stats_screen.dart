@@ -131,8 +131,9 @@ class StatsScreen extends HookConsumerWidget {
                   ),
                   trailing: [
                     StatsMobilePeriodPill(
-                      label: formatStatsPeriodLabel(l10n, period),
-                      onTap: () => showStatsPeriodPicker(context, ref, period),
+                      label: StatsPeriodControls.formatLabel(l10n, period),
+                      onTap: () =>
+                          StatsPeriodControls.showPicker(context, ref, period),
                     ),
                   ],
                 ),
@@ -156,7 +157,7 @@ class StatsScreen extends HookConsumerWidget {
               child: ConstrainedBox(
                 constraints: BoxConstraints(
                   maxWidth: isDesktop
-                      ? AppDimensions.wideContentMaxWidth
+                      ? AppDimensions.wideContentMaxWidth - 160
                       : AppDimensions.statsMaxWidth,
                 ),
                 child: Column(

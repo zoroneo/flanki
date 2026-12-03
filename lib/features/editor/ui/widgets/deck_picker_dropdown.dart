@@ -83,8 +83,9 @@ class DeckPickerDropdown extends StatelessWidget {
 
   void _openDeckPickerModal(BuildContext context) {
     final activeId = _resolveSelectedDeck()?.id ?? selectedDeckId;
-    showAdaptiveModal<void>(
+    AdaptiveModal.show<void>(
       context: context,
+      useRootNavigator: true,
       builder: (modalContext, isDesktop) {
         final theme = Theme.of(modalContext);
         final colors = modalContext.colors;

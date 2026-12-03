@@ -4,6 +4,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 import '../../../../core/config/app_config.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/flanki_animated_emoji.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
 
 class SyncProgressStatus {
   final String title;
@@ -58,7 +59,7 @@ class SyncProgressToast extends StatelessWidget {
       builder: (context, status, _) {
         final pct = (status.progress * 100).toInt().clamp(0, 100);
 
-        return SurfaceCard(
+        return FlankiHairlineCard(
           padding: AppEdgeInsets.h16v12,
           child: Column(
             mainAxisSize: MainAxisSize.min,

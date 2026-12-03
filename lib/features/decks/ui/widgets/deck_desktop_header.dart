@@ -88,26 +88,34 @@ class DeckDesktopHeader extends StatelessWidget {
                     Tooltip(
                       tooltip: (context) =>
                           TooltipContainer(child: Text(l10n.importApkg)),
-                      child: IconButton.ghost(
-                        icon: const Icon(
+                      child: SizedBox(
+                        width: AppDimensions.buttonHeightStandard,
+                        height: AppDimensions.buttonHeightStandard,
+                        child: IconButton.ghost(
+                          size: ButtonSize.small,
+                          icon: const Icon(
+                            LucideIcons.fileUp,
+                            size: AppIconSize.sm,
+                          ),
+                          onPressed: onImportApkg,
+                        ),
+                      ),
+                    )
+                  else
+                    SizedBox(
+                      height: AppDimensions.buttonHeightStandard,
+                      child: GhostButton(
+                        alignment: Alignment.center,
+                        leading: const Icon(
                           LucideIcons.fileUp,
                           size: AppIconSize.sm,
                         ),
                         onPressed: onImportApkg,
-                      ),
-                    )
-                  else
-                    GhostButton(
-                      alignment: Alignment.center,
-                      leading: const Icon(
-                        LucideIcons.fileUp,
-                        size: AppIconSize.sm,
-                      ),
-                      onPressed: onImportApkg,
-                      child: Text(
-                        l10n.importApkg,
-                        maxLines: 1,
-                        softWrap: false,
+                        child: Text(
+                          l10n.importApkg,
+                          maxLines: 1,
+                          softWrap: false,
+                        ),
                       ),
                     ),
                   AppGaps.h4,
@@ -115,43 +123,66 @@ class DeckDesktopHeader extends StatelessWidget {
                     Tooltip(
                       tooltip: (context) =>
                           TooltipContainer(child: Text(l10n.vocabLibrary)),
-                      child: IconButton.ghost(
-                        icon: const Icon(
+                      child: SizedBox(
+                        width: AppDimensions.buttonHeightStandard,
+                        height: AppDimensions.buttonHeightStandard,
+                        child: IconButton.ghost(
+                          size: ButtonSize.small,
+                          icon: const Icon(
+                            LucideIcons.bookOpen,
+                            size: AppIconSize.sm,
+                          ),
+                          onPressed: onOpenVocabLibrary,
+                        ),
+                      ),
+                    )
+                  else
+                    SizedBox(
+                      height: AppDimensions.buttonHeightStandard,
+                      child: GhostButton(
+                        alignment: Alignment.center,
+                        leading: const Icon(
                           LucideIcons.bookOpen,
                           size: AppIconSize.sm,
                         ),
                         onPressed: onOpenVocabLibrary,
-                      ),
-                    )
-                  else
-                    GhostButton(
-                      alignment: Alignment.center,
-                      leading: const Icon(
-                        LucideIcons.bookOpen,
-                        size: AppIconSize.sm,
-                      ),
-                      onPressed: onOpenVocabLibrary,
-                      child: Text(
-                        l10n.vocabLibrary,
-                        maxLines: 1,
-                        softWrap: false,
+                        child: Text(
+                          l10n.vocabLibrary,
+                          maxLines: 1,
+                          softWrap: false,
+                        ),
                       ),
                     ),
                   AppGaps.h4,
                   Tooltip(
                     tooltip: (context) =>
                         TooltipContainer(child: Text(l10n.customStudy)),
-                    child: IconButton.ghost(
-                      icon: const Icon(LucideIcons.zap, size: AppIconSize.sm),
-                      onPressed: onCustomStudy,
+                    child: SizedBox(
+                      width: AppDimensions.buttonHeightStandard,
+                      height: AppDimensions.buttonHeightStandard,
+                      child: IconButton.ghost(
+                        size: ButtonSize.small,
+                        icon: const Icon(LucideIcons.zap, size: AppIconSize.sm),
+                        onPressed: onCustomStudy,
+                      ),
                     ),
                   ),
                   AppGaps.h8,
-                  PrimaryButton(
-                    alignment: Alignment.center,
-                    leading: const Icon(LucideIcons.plus, size: AppIconSize.sm),
-                    onPressed: onAddDeck,
-                    child: Text(l10n.addNewDeck, maxLines: 1, softWrap: false),
+                  SizedBox(
+                    height: AppDimensions.buttonHeightStandard,
+                    child: PrimaryButton(
+                      alignment: Alignment.center,
+                      leading: const Icon(
+                        LucideIcons.plus,
+                        size: AppIconSize.sm,
+                      ),
+                      onPressed: onAddDeck,
+                      child: Text(
+                        l10n.addNewDeck,
+                        maxLines: 1,
+                        softWrap: false,
+                      ),
+                    ),
                   ),
                 ],
               );

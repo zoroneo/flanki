@@ -4,31 +4,36 @@ import '../../models/card.dart';
 import '../../theme/app_tokens.dart';
 import '../flanki_hairline_card.dart';
 
-Color getAnkiFlagColor(BuildContext context, CardFlag flag) {
-  final colors = context.colors;
-  return switch (flag) {
-    CardFlag.none => AppColors.mutedGrey,
-    CardFlag.red => colors.flagRed,
-    CardFlag.orange => colors.flagOrange,
-    CardFlag.green => colors.flagGreen,
-    CardFlag.blue => colors.flagBlue,
-    CardFlag.pink => colors.flagPink,
-    CardFlag.turquoise => colors.flagTurquoise,
-    CardFlag.purple => colors.flagPurple,
-  };
-}
+/// Shared color and localized label helpers for Anki card flags.
+abstract final class CardFlagHelper {
+  const CardFlagHelper._();
 
-String getAnkiFlagLabel(AppLocalizations l10n, CardFlag flag) {
-  return switch (flag) {
-    CardFlag.none => '',
-    CardFlag.red => l10n.flagRedLabel,
-    CardFlag.orange => l10n.flagOrangeLabel,
-    CardFlag.green => l10n.flagGreenLabel,
-    CardFlag.blue => l10n.flagBlueLabel,
-    CardFlag.pink => l10n.flagPinkLabel,
-    CardFlag.turquoise => l10n.flagTurquoiseLabel,
-    CardFlag.purple => l10n.flagPurpleLabel,
-  };
+  static Color getColor(BuildContext context, CardFlag flag) {
+    final colors = context.colors;
+    return switch (flag) {
+      CardFlag.none => AppColors.mutedGrey,
+      CardFlag.red => colors.flagRed,
+      CardFlag.orange => colors.flagOrange,
+      CardFlag.green => colors.flagGreen,
+      CardFlag.blue => colors.flagBlue,
+      CardFlag.pink => colors.flagPink,
+      CardFlag.turquoise => colors.flagTurquoise,
+      CardFlag.purple => colors.flagPurple,
+    };
+  }
+
+  static String getLabel(AppLocalizations l10n, CardFlag flag) {
+    return switch (flag) {
+      CardFlag.none => '',
+      CardFlag.red => l10n.flagRedLabel,
+      CardFlag.orange => l10n.flagOrangeLabel,
+      CardFlag.green => l10n.flagGreenLabel,
+      CardFlag.blue => l10n.flagBlueLabel,
+      CardFlag.pink => l10n.flagPinkLabel,
+      CardFlag.turquoise => l10n.flagTurquoiseLabel,
+      CardFlag.purple => l10n.flagPurpleLabel,
+    };
+  }
 }
 
 /// Responsive 8-option flag picker that fits 320px+ without horizontal overflow.
@@ -91,7 +96,7 @@ class CardFlagSelector extends StatelessWidget {
         for (final flag in CardFlag.values.where((f) => f != CardFlag.none))
           Expanded(
             child: _FlagDotButton(
-              color: getAnkiFlagColor(context, flag),
+              color: CardFlagHelper.getColor(context, flag),
               isSelected: currentFlag == flag,
               onTap: () => onSelectFlag(flag),
             ),

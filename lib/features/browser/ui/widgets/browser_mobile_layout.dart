@@ -200,7 +200,7 @@ class BrowserMobileLayout extends StatelessWidget {
             modalTitle: l10n.sortLabel,
             iconOnly: true,
             currentValue: sortOption,
-            options: buildBrowserSortOptions(l10n),
+            options: CardBrowserFilterChipsRow.buildSortOptions(l10n),
             onSelected: browserNotifier.setSortOption,
           ),
         ],

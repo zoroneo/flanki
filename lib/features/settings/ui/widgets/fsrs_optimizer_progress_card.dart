@@ -1,7 +1,7 @@
-import 'package:material_ui/material_ui.dart' as m;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_progress_bar.dart';
 
 class FsrsOptimizerProgressCard extends StatelessWidget {
   const FsrsOptimizerProgressCard({
@@ -22,42 +22,52 @@ class FsrsOptimizerProgressCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final progress = (totalReviews / minReviews).clamp(0.0, 1.0);
+    final colors = context.colors;
+    final progress = minReviews > 0 ? (totalReviews / minReviews).clamp(0.0, 1.0) : 0.0;
 
-    return SurfaceCard(
+    return Container(
       padding: AppEdgeInsets.all16,
+      decoration: BoxDecoration(
+        color: colors.surfaceSubtle,
+        borderRadius: AppRadius.borderLg,
+      ),
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
-                canOptimize ? readyMessage : notReadyMessage,
-                style: theme.typography.small.copyWith(
-                  fontWeight: FontWeight.w600,
-                  color: canOptimize
-                      ? theme.colorScheme.primary
-                      : theme.colorScheme.foreground,
+              Expanded(
+                child: Text(
+                  canOptimize ? readyMessage : notReadyMessage,
+                  style: TextStyle(
+                    fontSize: AppTypography.small,
+                    fontWeight: FontWeight.w600,
+                    height: 1.4,
+                    color: canOptimize
+                        ? theme.colorScheme.primary
+                        : theme.colorScheme.foreground,
+                  ),
                 ),
               ),
+              AppGaps.h12,
               Text(
                 '$totalReviews / $minReviews',
-                style: theme.typography.small.copyWith(
+                style: TextStyle(
+                  fontSize: AppTypography.small,
                   fontFamily: 'monospace',
                   fontWeight: FontWeight.w700,
+                  color: theme.colorScheme.foreground,
+                  fontFeatures: const [FontFeature.tabularFigures()],
                 ),
               ),
             ],
           ),
-          AppGaps.v8,
-          m.LinearProgressIndicator(
+          AppGaps.v12,
+          FlankiProgressBar(
             value: progress,
-            backgroundColor: theme.colorScheme.muted,
-            color: canOptimize
-                ? theme.colorScheme.primary
-                : theme.colorScheme.destructive,
-            minHeight: AppDimensions.indicatorDotSize,
+            trackColor: colors.borderHairline,
+            fillColor: theme.colorScheme.primary,
           ),
         ],
       ),

@@ -4,57 +4,61 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 import '../extensions/responsive_extensions.dart';
 import '../theme/app_tokens.dart';
 
-/// Shows an adaptive modal:
+/// Adaptive modal launcher:
 /// - Bottom sheet on mobile (< 600dp)
 /// - Centered dialog on desktop/tablet (>= 600dp)
-Future<T?> showAdaptiveModal<T>({
-  required BuildContext context,
-  required Widget Function(BuildContext context, bool isDesktop) builder,
-  double desktopMaxWidth = AppDimensions.modalDesktopMaxWidth,
-  double desktopMaxHeightFactor = AppDimensions.modalDesktopMaxHeightFactor,
-  bool isDismissible = true,
-  bool useRootNavigator = false,
-}) {
-  final isDesktop = !context.isMobile;
+abstract final class AdaptiveModal {
+  const AdaptiveModal._();
 
-  if (!isDesktop) {
-    return m.showModalBottomSheet<T>(
+  static Future<T?> show<T>({
+    required BuildContext context,
+    required Widget Function(BuildContext context, bool isDesktop) builder,
+    double desktopMaxWidth = AppDimensions.modalDesktopMaxWidth,
+    double desktopMaxHeightFactor = AppDimensions.modalDesktopMaxHeightFactor,
+    bool isDismissible = true,
+    bool useRootNavigator = false,
+  }) {
+    final isDesktop = !context.isMobile;
+
+    if (!isDesktop) {
+      return m.showModalBottomSheet<T>(
+        context: context,
+        useRootNavigator: useRootNavigator,
+        backgroundColor: AppColors.transparent,
+        isScrollControlled: true,
+        isDismissible: isDismissible,
+        constraints: BoxConstraints(
+          maxHeight:
+              MediaQuery.sizeOf(context).height *
+              AppDimensions.modalMobileMaxHeightFactor,
+        ),
+        builder: (ctx) => m.Material(
+          type: m.MaterialType.transparency,
+          child: builder(ctx, false),
+        ),
+      );
+    }
+
+    return m.showDialog<T>(
       context: context,
       useRootNavigator: useRootNavigator,
-      backgroundColor: AppColors.transparent,
-      isScrollControlled: true,
-      isDismissible: isDismissible,
-      constraints: BoxConstraints(
-        maxHeight:
-            MediaQuery.sizeOf(context).height *
-            AppDimensions.modalMobileMaxHeightFactor,
-      ),
-      builder: (ctx) => m.Material(
-        type: m.MaterialType.transparency,
-        child: builder(ctx, false),
+      barrierDismissible: isDismissible,
+      builder: (ctx) => m.Dialog(
+        backgroundColor: AppColors.transparent,
+        insetPadding: AppEdgeInsets.all24,
+        child: ConstrainedBox(
+          constraints: BoxConstraints(
+            maxWidth: desktopMaxWidth,
+            maxHeight: MediaQuery.sizeOf(ctx).height * desktopMaxHeightFactor,
+          ),
+          child: m.Material(
+            type: m.MaterialType.transparency,
+            child: builder(ctx, true),
+          ),
+        ),
       ),
     );
   }
-
-  return m.showDialog<T>(
-    context: context,
-    useRootNavigator: useRootNavigator,
-    barrierDismissible: isDismissible,
-    builder: (ctx) => m.Dialog(
-      backgroundColor: AppColors.transparent,
-      insetPadding: AppEdgeInsets.all24,
-      child: ConstrainedBox(
-        constraints: BoxConstraints(
-          maxWidth: desktopMaxWidth,
-          maxHeight: MediaQuery.sizeOf(ctx).height * desktopMaxHeightFactor,
-        ),
-        child: m.Material(
-          type: m.MaterialType.transparency,
-          child: builder(ctx, true),
-        ),
-      ),
-    ),
-  );
 }
 
 /// Adaptive container styling for sheets (mobile) and dialogs (desktop).

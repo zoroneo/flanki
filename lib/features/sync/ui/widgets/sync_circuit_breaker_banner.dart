@@ -3,6 +3,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/sync/circuit_breaker.dart';
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_hairline_card.dart';
 import '../../providers/sync_state_notifier.dart';
 import '../../providers/sync_telemetry_provider.dart';
 
@@ -82,7 +83,8 @@ class SyncCircuitBreakerBanner extends ConsumerWidget {
                 telemetryNotifier.updateCircuitState(CircuitState.closed);
                 showToast(
                   context: context,
-                  builder: (context, overlay) => SurfaceCard(
+                  builder: (context, overlay) => FlankiHairlineCard(
+                    padding: AppEdgeInsets.h16v12,
                     child: Basic(
                       title: Text(l10n.circuitBreakerResetSuccess),
                       leading: Icon(

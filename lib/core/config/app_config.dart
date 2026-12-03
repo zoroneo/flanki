@@ -188,7 +188,8 @@ class AppConfig {
   static const int heatmapLevel1Threshold = 1;
   static const int heatmapLevel2Threshold = 4;
   static const int heatmapLevel3Threshold = 10;
-  static const int heatmapTotalWeeks = 16;
+  static const int heatmapTotalWeeks = 24;
+  static const int heatmapMobileWeeks = 16;
 
   /// Anki SQLite schema and scheduling constants
   static const int ankiColSchemaVersion = 11;
@@ -275,8 +276,11 @@ class AppConfig {
       'settings_streak_saver_enabled';
   static const String storageKeyMinimizeToTray = 'settings_minimize_to_tray';
   static const String storageKeyLaunchAtStartup = 'settings_launch_at_startup';
+  static const String storageKeyGlobalHotkeyEnabled =
+      'desktop_global_hotkey_enabled';
   static const String storageKeyFsrsCustomWeights =
       'settings_fsrs_custom_weights';
+  static const String storageKeyGrammarBookmarks = 'grammar_bookmarked_units';
 
   /// Anki Reverse-Engineering and parser heuristics
   static const int ankiDueEpochThreshold = 1000000000;
@@ -317,6 +321,7 @@ class AppConfig {
   static const String cliExplorer = 'explorer.exe';
   static const String cliSelectArg = '/select,';
   static const String cliOpen = 'open';
+  static const String cliDitto = 'ditto';
   static const String cliXdgOpen = 'xdg-open';
 
   /// Package file extensions & platform matching tokens for updates

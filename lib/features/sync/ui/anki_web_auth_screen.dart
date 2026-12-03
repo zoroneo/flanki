@@ -32,14 +32,18 @@ class AnkiWebAuthScreen extends StatelessWidget {
                 maxWidth: AppDimensions.wideContentMaxWidth,
                 child: Row(
                   children: [
-                    GhostButton(
-                      size: ButtonSize.small,
-                      leading: const Icon(
-                        LucideIcons.arrowLeft,
-                        size: AppIconSize.md,
+                    SizedBox(
+                      height: AppDimensions.buttonHeightStandard,
+                      child: GhostButton(
+                        size: ButtonSize.small,
+                        alignment: Alignment.center,
+                        leading: const Icon(
+                          LucideIcons.arrowLeft,
+                          size: AppIconSize.md,
+                        ),
+                        onPressed: () => _handleBack(context),
+                        child: Text(l10n.navSettings),
                       ),
-                      onPressed: () => _handleBack(context),
-                      child: Text(l10n.navSettings),
                     ),
                     AppGaps.h8,
                     Text('/', style: context.textStyles.smallMuted),

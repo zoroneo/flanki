@@ -2,6 +2,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/flanki_segmented_control.dart';
 import '../../models/grammar_models.dart';
 import 'grammar_theory_tab_views.dart';
 
@@ -132,67 +133,26 @@ class GrammarTheoryMobileTabs extends HookWidget {
     int activeIndex,
     ValueChanged<int> onSelect,
   ) {
-    final colors = context.colors;
-    return Container(
-      margin: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
-      padding: AppEdgeInsets.all4,
-      decoration: BoxDecoration(
-        color: colors.surfaceSubtle,
-        borderRadius: AppRadius.borderLg,
-      ),
-      child: Row(
-        children: availableTabs.asMap().entries.map((entry) {
-          final index = entry.key;
-          final tabType = entry.value;
-          final isSelected = activeIndex == index;
-          final label = switch (tabType) {
+    final options = [
+      for (var i = 0; i < availableTabs.length; i++)
+        (
+          value: i,
+          label: switch (availableTabs[i]) {
             GrammarTheoryTabType.concept => l10n.grammarTabConcept,
             GrammarTheoryTabType.formulas => l10n.grammarTabFormulas,
             GrammarTheoryTabType.traps => l10n.grammarTabTraps,
             GrammarTheoryTabType.guides => l10n.grammarTabGuides,
-          };
+          },
+        ),
+    ];
 
-          return Expanded(
-            child: GestureDetector(
-              onTap: () => onSelect(index),
-              behavior: HitTestBehavior.opaque,
-              child: AnimatedContainer(
-                duration: AppDurations.short,
-                padding: const EdgeInsets.symmetric(vertical: AppSpacing.s10),
-                decoration: BoxDecoration(
-                  color: isSelected
-                      ? theme.colorScheme.card
-                      : AppColors.transparent,
-                  borderRadius: AppRadius.borderMd,
-                  boxShadow: isSelected
-                      ? [
-                          BoxShadow(
-                            color: theme.colorScheme.foreground.withValues(
-                              alpha: 0.05,
-                            ),
-                            blurRadius: 2,
-                            offset: const Offset(0, 1),
-                          ),
-                        ]
-                      : null,
-                ),
-                child: Text(
-                  label,
-                  textAlign: TextAlign.center,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: TextStyle(
-                    fontSize: AppTypography.navPlus,
-                    fontWeight: isSelected ? FontWeight.w600 : FontWeight.w500,
-                    color: isSelected
-                        ? theme.colorScheme.foreground
-                        : theme.colorScheme.mutedForeground,
-                  ),
-                ),
-              ),
-            ),
-          );
-        }).toList(),
+    return Padding(
+      padding: AppEdgeInsets.h16,
+      child: FlankiSegmentedControl<int>(
+        currentValue: activeIndex,
+        useBrandFillForSelected: false,
+        options: options,
+        onChanged: onSelect,
       ),
     );
   }

@@ -26,7 +26,7 @@ class SyncConflictDialog extends StatelessWidget {
     DateTime? localLastSync,
     DateTime? serverMod,
   }) {
-    return showAdaptiveModal<SyncConflictChoice>(
+    return AdaptiveModal.show<SyncConflictChoice>(
       context: context,
       useRootNavigator: true,
       builder: (ctx, isDesktop) => SyncConflictDialog(

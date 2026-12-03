@@ -57,37 +57,41 @@ class GrammarTheoryAppBar extends StatelessWidget {
         maxWidth: 1120.0,
         child: Row(
           children: [
-            GhostButton(
-              size: ButtonSize.small,
-              leading: const Icon(LucideIcons.arrowLeft, size: 18),
-              onPressed: () {
-                if (context.canPop()) context.pop();
-              },
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(l10n.backToCatalog, maxLines: 1, softWrap: false),
-                  AppGaps.h6,
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 6,
-                      vertical: 2,
-                    ),
-                    decoration: BoxDecoration(
-                      color: colors.surfaceSubtle,
-                      borderRadius: AppRadius.borderSm,
-                    ),
-                    child: Text(
-                      'Esc',
-                      style: theme.typography.xSmall.copyWith(
-                        fontFamily: AppTypography.fontFamilyMono,
-                        fontSize: 11,
-                        fontWeight: FontWeight.w600,
-                        color: theme.colorScheme.foreground,
+            SizedBox(
+              height: AppDimensions.buttonHeightStandard,
+              child: GhostButton(
+                size: ButtonSize.small,
+                alignment: Alignment.center,
+                leading: const Icon(LucideIcons.arrowLeft, size: AppIconSize.md),
+                onPressed: () {
+                  if (context.canPop()) context.pop();
+                },
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(l10n.backToCatalog, maxLines: 1, softWrap: false),
+                    AppGaps.h6,
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 6,
+                        vertical: 2,
+                      ),
+                      decoration: BoxDecoration(
+                        color: colors.surfaceSubtle,
+                        borderRadius: AppRadius.borderSm,
+                      ),
+                      child: Text(
+                        'Esc',
+                        style: theme.typography.xSmall.copyWith(
+                          fontFamily: AppTypography.fontFamilyMono,
+                          fontSize: 11,
+                          fontWeight: FontWeight.w600,
+                          color: theme.colorScheme.foreground,
+                        ),
                       ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
             AppGaps.h12,
@@ -101,34 +105,39 @@ class GrammarTheoryAppBar extends StatelessWidget {
             ),
             AppGaps.h12,
             if (cheatsheetUnits.isNotEmpty) ...[
-              OutlineButton(
-                size: ButtonSize.small,
-                leading: const Icon(
-                  LucideIcons.bookMarked,
-                  size: AppIconSize.xs,
-                ),
-                onPressed: () => GrammarCheatsheetModal.show(
-                  context,
-                  units: cheatsheetUnits,
-                  initialUnitId: unit?.unitId,
-                ),
-                child: Text(
-                  l10n.grammarCheatsheetButton,
-                  maxLines: 1,
-                  softWrap: false,
+              SizedBox(
+                height: AppDimensions.buttonHeightStandard,
+                child: OutlineButton(
+                  size: ButtonSize.small,
+                  alignment: Alignment.center,
+                  leading: const Icon(
+                    LucideIcons.bookMarked,
+                    size: AppIconSize.sm,
+                  ),
+                  onPressed: () => GrammarCheatsheetModal.show(
+                    context,
+                    units: cheatsheetUnits,
+                    initialUnitId: unit?.unitId,
+                  ),
+                  child: Text(
+                    l10n.grammarCheatsheetButton,
+                    maxLines: 1,
+                    softWrap: false,
+                  ),
                 ),
               ),
               AppGaps.h8,
             ],
             SizedBox(
-              width: AppDimensions.touchTargetMin,
-              height: AppDimensions.touchTargetMin,
+              width: AppDimensions.buttonHeightStandard,
+              height: AppDimensions.buttonHeightStandard,
               child: IconButton.outline(
+                size: ButtonSize.small,
                 icon: Icon(
                   isBookmarked
                       ? LucideIcons.bookmarkCheck
                       : LucideIcons.bookmark,
-                  size: 18,
+                  size: AppIconSize.md,
                   color: isBookmarked
                       ? theme.colorScheme.primary
                       : theme.colorScheme.mutedForeground,
@@ -139,30 +148,34 @@ class GrammarTheoryAppBar extends StatelessWidget {
             ),
             if (showDesktopPractice) ...[
               AppGaps.h8,
-              PrimaryButton(
-                size: ButtonSize.small,
-                onPressed: () =>
-                    context.push(AppRoutes.grammarPractice(unitId)),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(
-                      exerciseCount <= 0
-                          ? l10n.grammarPracticeButton
-                          : l10n.grammarPracticeCountButton(exerciseCount),
-                      maxLines: 1,
-                      softWrap: false,
-                      style: context.textStyles.nav.copyWith(
+              SizedBox(
+                height: AppDimensions.buttonHeightStandard,
+                child: PrimaryButton(
+                  size: ButtonSize.small,
+                  alignment: Alignment.center,
+                  onPressed: () =>
+                      context.push(AppRoutes.grammarPractice(unitId)),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text(
+                        exerciseCount <= 0
+                            ? l10n.grammarPracticeButton
+                            : l10n.grammarPracticeCountButton(exerciseCount),
+                        maxLines: 1,
+                        softWrap: false,
+                        style: context.textStyles.nav.copyWith(
+                          color: theme.colorScheme.primaryForeground,
+                        ),
+                      ),
+                      AppGaps.h6,
+                      Icon(
+                        LucideIcons.arrowRight,
+                        size: AppIconSize.sm,
                         color: theme.colorScheme.primaryForeground,
                       ),
-                    ),
-                    AppGaps.h6,
-                    Icon(
-                      LucideIcons.arrowRight,
-                      size: AppIconSize.sm,
-                      color: theme.colorScheme.primaryForeground,
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
               ),
             ],

@@ -59,14 +59,18 @@ class WrongNotebookScreen extends HookConsumerWidget {
                         Expanded(
                           child: Row(
                             children: [
-                              GhostButton(
-                                size: ButtonSize.small,
-                                leading: const Icon(
-                                  LucideIcons.arrowLeft,
-                                  size: AppIconSize.md,
+                              SizedBox(
+                                height: AppDimensions.buttonHeightStandard,
+                                child: GhostButton(
+                                  size: ButtonSize.small,
+                                  alignment: Alignment.center,
+                                  leading: const Icon(
+                                    LucideIcons.arrowLeft,
+                                    size: AppIconSize.md,
+                                  ),
+                                  onPressed: () => _handleBack(context),
+                                  child: Text(l10n.navExams),
                                 ),
-                                onPressed: () => _handleBack(context),
-                                child: Text(l10n.navExams),
                               ),
                               AppGaps.h8,
                               Text('/', style: context.textStyles.smallMuted),
@@ -94,20 +98,28 @@ class WrongNotebookScreen extends HookConsumerWidget {
                           ),
                         ),
                         AppGaps.h16,
-                        PrimaryButton(
-                          onPressed: drillQuestions.isEmpty ? null : startDrill,
-                          child: Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              const Icon(
-                                LucideIcons.play,
-                                size: AppIconSize.xsPlus,
-                              ),
-                              AppGaps.h6,
-                              Text(
-                                l10n.wrongDrillStartCta(drillQuestions.length),
-                              ),
-                            ],
+                        SizedBox(
+                          height: AppDimensions.buttonHeightStandard,
+                          child: PrimaryButton(
+                            alignment: Alignment.center,
+                            onPressed: drillQuestions.isEmpty
+                                ? null
+                                : startDrill,
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                const Icon(
+                                  LucideIcons.play,
+                                  size: AppIconSize.xsPlus,
+                                ),
+                                AppGaps.h6,
+                                Text(
+                                  l10n.wrongDrillStartCta(
+                                    drillQuestions.length,
+                                  ),
+                                ),
+                              ],
+                            ),
                           ),
                         ),
                       ],

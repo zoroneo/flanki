@@ -44,25 +44,29 @@ class ExamTakingHeader extends StatelessWidget {
                 Expanded(
                   child: Row(
                     children: [
-                      GhostButton(
-                        size: ButtonSize.small,
-                        leading: const Icon(
-                          LucideIcons.x,
-                          size: AppIconSize.md,
-                        ),
-                        onPressed: () =>
-                            ExamTakingDialogs.showConfirmExit(context),
-                        child: Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            Text(
-                              l10n.grammarExitConfirm,
-                              maxLines: 1,
-                              softWrap: false,
-                            ),
-                            AppGaps.h6,
-                            const ExamKbdCap(label: 'Esc'),
-                          ],
+                      SizedBox(
+                        height: AppDimensions.buttonHeightStandard,
+                        child: GhostButton(
+                          size: ButtonSize.small,
+                          alignment: Alignment.center,
+                          leading: const Icon(
+                            LucideIcons.x,
+                            size: AppIconSize.md,
+                          ),
+                          onPressed: () =>
+                              ExamTakingDialogs.showConfirmExit(context),
+                          child: Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Text(
+                                l10n.grammarExitConfirm,
+                                maxLines: 1,
+                                softWrap: false,
+                              ),
+                              AppGaps.h6,
+                              const ExamKbdCap(label: 'Esc'),
+                            ],
+                          ),
                         ),
                       ),
                       if (headerSubtitle.isNotEmpty) ...[
@@ -94,8 +98,8 @@ class ExamTakingHeader extends StatelessWidget {
                           behavior: HitTestBehavior.opaque,
                           onTap: onToggleFlag,
                           child: Container(
-                            height: 36,
-                            padding: AppEdgeInsets.h12v8,
+                            height: AppDimensions.buttonHeightStandard,
+                            padding: AppEdgeInsets.h12,
                             decoration: BoxDecoration(
                               color: isFlagged
                                   ? colors.ratingHardSoft
@@ -120,14 +124,18 @@ class ExamTakingHeader extends StatelessWidget {
                         ),
                       ),
                       AppGaps.h8,
-                      OutlineButton(
-                        size: ButtonSize.small,
-                        onPressed: onSubmit,
-                        child: Text(
-                          l10n.submitExam,
-                          style: const TextStyle(
-                            fontSize: AppTypography.nav,
-                            fontWeight: FontWeight.w600,
+                      SizedBox(
+                        height: AppDimensions.buttonHeightStandard,
+                        child: OutlineButton(
+                          size: ButtonSize.small,
+                          alignment: Alignment.center,
+                          onPressed: onSubmit,
+                          child: Text(
+                            l10n.submitExam,
+                            style: const TextStyle(
+                              fontSize: AppTypography.nav,
+                              fontWeight: FontWeight.w600,
+                            ),
                           ),
                         ),
                       ),

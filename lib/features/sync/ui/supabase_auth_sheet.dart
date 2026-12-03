@@ -6,6 +6,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../core/theme/app_tokens.dart';
 import '../../../core/widgets/adaptive_modal.dart';
+import '../../../core/widgets/flanki_hairline_card.dart';
 import '../providers/supabase_auth_notifier.dart';
 import '../providers/sync_state_notifier.dart';
 import 'widgets/social_auth_buttons.dart';
@@ -20,7 +21,7 @@ class SupabaseAuthSheet extends HookConsumerWidget {
   /// Displays the Flanki Cloud authentication sheet/dialog adaptively.
   /// Returns `true` if login or signup was successful.
   static Future<bool?> show(BuildContext context) {
-    return showAdaptiveModal<bool>(
+    return AdaptiveModal.show<bool>(
       context: context,
       useRootNavigator: true,
       desktopMaxWidth: 440,
@@ -102,7 +103,8 @@ class SupabaseAuthSheet extends HookConsumerWidget {
           showToast(
             context: context,
             builder: (context, overlay) {
-              return SurfaceCard(
+              return FlankiHairlineCard(
+                padding: AppEdgeInsets.h16v12,
                 child: Basic(
                   title: Text(l10n.authSuccess),
                   subtitle: Text(
@@ -231,7 +233,8 @@ class SupabaseAuthSheet extends HookConsumerWidget {
                   showToast(
                     context: context,
                     builder: (context, overlay) {
-                      return SurfaceCard(
+                      return FlankiHairlineCard(
+                        padding: AppEdgeInsets.h16v12,
                         child: Basic(
                           title: Text(
                             l10n
@@ -258,7 +261,8 @@ class SupabaseAuthSheet extends HookConsumerWidget {
                 showToast(
                   context: context,
                   builder: (context, overlay) {
-                    return SurfaceCard(
+                    return FlankiHairlineCard(
+                      padding: AppEdgeInsets.h16v12,
                       child: Basic(
                         leading: Icon(
                           LucideIcons.info,

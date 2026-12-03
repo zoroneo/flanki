@@ -8,8 +8,6 @@ export '../extensions/l10n_extension.dart';
 
 part 'locale_notifier.g.dart';
 
-const String _kLocaleStorageKey = AppConfig.storageKeyUserLocale;
-
 enum AppLanguage {
   english('en', 'English'),
   vietnamese('vi', 'Tiếng Việt');
@@ -41,7 +39,7 @@ class LocaleNotifier extends _$LocaleNotifier {
 
   Future<void> _loadSavedLocale() async {
     try {
-      final savedCode = await _storage.read(key: _kLocaleStorageKey);
+      final savedCode = await _storage.read(key: AppConfig.storageKeyUserLocale);
       if (savedCode != null && savedCode.isNotEmpty) {
         state = Locale(savedCode);
       }
@@ -54,10 +52,10 @@ class LocaleNotifier extends _$LocaleNotifier {
     state = locale;
     try {
       if (locale == null) {
-        await _storage.delete(key: _kLocaleStorageKey);
+        await _storage.delete(key: AppConfig.storageKeyUserLocale);
       } else {
         await _storage.write(
-          key: _kLocaleStorageKey,
+          key: AppConfig.storageKeyUserLocale,
           value: locale.languageCode,
         );
       }

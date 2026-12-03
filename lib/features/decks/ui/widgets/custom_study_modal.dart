@@ -30,7 +30,7 @@ class CustomStudyModal extends HookWidget {
     )
     onStartCram,
   }) {
-    return showAdaptiveModal(
+    return AdaptiveModal.show(
       context: context,
       useRootNavigator: true,
       desktopMaxWidth: 500,
@@ -63,7 +63,7 @@ class CustomStudyModal extends HookWidget {
       Navigator.of(context).pop();
     }
 
-    final cramFocusNodes = useTabFocusChain(1, onSubmit: handleStartCram);
+    final cramFocusNodes = FormFocusHelper.useTabFocusChain(1, onSubmit: handleStartCram);
     final tagFocusNode = cramFocusNodes[0];
 
     return AdaptiveModalFrame(

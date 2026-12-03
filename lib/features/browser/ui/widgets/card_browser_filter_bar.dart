@@ -4,21 +4,21 @@ import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/flanki_filter_chip.dart';
 import '../../models/card_browser_state.dart';
 
-/// Shared sort picker options aligned across mobile & desktop card browser.
-List<({CardSortOption value, String label})> buildBrowserSortOptions(
-  AppLocalizations l10n,
-) {
-  return [
-    (value: CardSortOption.newest, label: l10n.sortNewest),
-    (value: CardSortOption.dueSoonest, label: l10n.sortDueSoonest),
-    (value: CardSortOption.stabilityDesc, label: l10n.sortStabilityDesc),
-    (value: CardSortOption.difficultyDesc, label: l10n.sortDifficultyDesc),
-    (value: CardSortOption.alphabetical, label: l10n.sortAlphabetical),
-  ];
-}
-
 /// Horizontal scrollable filter chips shared by mobile and desktop browser.
 class CardBrowserFilterChipsRow extends StatelessWidget {
+  /// Shared sort picker options aligned across mobile & desktop card browser.
+  static List<({CardSortOption value, String label})> buildSortOptions(
+    AppLocalizations l10n,
+  ) {
+    return [
+      (value: CardSortOption.newest, label: l10n.sortNewest),
+      (value: CardSortOption.dueSoonest, label: l10n.sortDueSoonest),
+      (value: CardSortOption.stabilityDesc, label: l10n.sortStabilityDesc),
+      (value: CardSortOption.difficultyDesc, label: l10n.sortDifficultyDesc),
+      (value: CardSortOption.alphabetical, label: l10n.sortAlphabetical),
+    ];
+  }
+
   final AppLocalizations l10n;
   final CardFilterType filterType;
   final ValueChanged<CardFilterType> onFilterChanged;

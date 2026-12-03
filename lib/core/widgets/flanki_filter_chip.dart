@@ -42,7 +42,6 @@ class FlankiFilterChip extends StatelessWidget {
           cursor: SystemMouseCursors.click,
           child: Container(
             height: AppDimensions.filterChipHeight,
-            alignment: Alignment.center,
             padding: const EdgeInsets.symmetric(horizontal: AppSpacing.smPlus),
             decoration: BoxDecoration(
               color: isSelected
@@ -58,6 +57,7 @@ class FlankiFilterChip extends StatelessWidget {
             ),
             child: Row(
               mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.center,
               children: [
                 if (icon != null) ...[
                   Icon(icon, size: AppIconSize.xsPlus, color: foreground),

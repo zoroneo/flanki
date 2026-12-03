@@ -40,7 +40,7 @@ class CardActionSheet extends HookWidget {
     required void Function(String front, String back) onEdit,
     VoidCallback? onDelete,
   }) {
-    return showAdaptiveModal(
+    return AdaptiveModal.show(
       context: context,
       useRootNavigator: true,
       desktopMaxWidth: 520,
@@ -58,7 +58,7 @@ class CardActionSheet extends HookWidget {
 
   /// Returns dynamic semantic flag color based on theme context.
   static Color getFlagColor(BuildContext context, CardFlag flag) =>
-      getAnkiFlagColor(context, flag);
+      CardFlagHelper.getColor(context, flag);
 
   @override
   Widget build(BuildContext context) {
