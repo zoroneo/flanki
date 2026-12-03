@@ -233,6 +233,7 @@ class _BandFilterBar extends StatelessWidget {
       ('500+', l10n.vocabBand500),
       ('650+', l10n.vocabBand650),
       ('800+', l10n.vocabBand800),
+      ('Dictation', l10n.vocabBandDictation),
     ];
 
     return SingleChildScrollView(
@@ -275,6 +276,7 @@ class _PublicDeckRow extends StatelessWidget {
     final bandTone = switch (deck.band) {
       '500+' => FlankiPillTone.brandSoft,
       '650+' => FlankiPillTone.info,
+      'Dictation' => FlankiPillTone.success,
       _ => FlankiPillTone.warning,
     };
 

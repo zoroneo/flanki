@@ -13,23 +13,44 @@ abstract final class ExamMediaHelper {
     caseSensitive: false,
   );
 
+  /// Strips any W3C media fragment (`#t=start,end`) from [keyOrUrl].
+  static String stripMediaFragment(String keyOrUrl) {
+    final trimmed = keyOrUrl.trim();
+    final idx = trimmed.indexOf('#');
+    return idx >= 0 ? trimmed.substring(0, idx).trim() : trimmed;
+  }
+
+  /// Parses `#t=<start>,<end>` or `#t=<start>` seconds from [keyOrUrl].
+  static ({int startSec, int? endSec})? parseAudioRange(String? keyOrUrl) {
+    if (keyOrUrl == null) return null;
+    final idx = keyOrUrl.indexOf('#t=');
+    if (idx < 0) return null;
+    final frag = keyOrUrl.substring(idx + 3).trim();
+    if (frag.isEmpty) return null;
+    final parts = frag.split(',');
+    final start = int.tryParse(parts[0].trim());
+    if (start == null || start < 0) return null;
+    final end = parts.length > 1 ? int.tryParse(parts[1].trim()) : null;
+    return (startSec: start, endSec: (end != null && end > start) ? end : null);
+  }
+
   /// Whether [keyOrUrl] points to a local Flutter bundled asset (`assets/...`).
   static bool isBundledAsset(String? keyOrUrl) {
     if (keyOrUrl == null) return false;
-    return keyOrUrl.trim().startsWith('assets/');
+    return stripMediaFragment(keyOrUrl).startsWith('assets/');
   }
 
   /// Converts a Flutter asset key (`assets/foo/bar.mp3`) into the relative path
   /// expected by `audioplayers`' `AssetSource` (`foo/bar.mp3`).
   static String toAssetSourcePath(String assetKey) {
-    final trimmed = assetKey.trim();
+    final trimmed = stripMediaFragment(assetKey);
     return trimmed.startsWith('assets/') ? trimmed.substring(7) : trimmed;
   }
 
   /// Flattens a storage key (e.g. `toeic/ets2024/audio/test_01.mp3`) into a
   /// collision-free local filename (`toeic_ets2024_audio_test_01.mp3`).
   static String localCacheFilename(String keyOrUrl) {
-    final trimmed = keyOrUrl.trim();
+    final trimmed = stripMediaFragment(keyOrUrl);
     if (trimmed.startsWith(SupabaseConfig.schemeHttp) ||
         trimmed.startsWith(SupabaseConfig.schemeHttps)) {
       final uri = Uri.tryParse(trimmed);
@@ -43,14 +64,15 @@ abstract final class ExamMediaHelper {
   /// Returns a cached local [File] if previously downloaded offline.
   static File? resolveCachedFile(String? keyOrUrl) {
     if (keyOrUrl == null || keyOrUrl.trim().isEmpty) return null;
-    final flat = localCacheFilename(keyOrUrl);
+    final clean = stripMediaFragment(keyOrUrl);
+    final flat = localCacheFilename(clean);
     return MediaStorageService.instance.resolveMediaFile(flat) ??
-        MediaStorageService.instance.resolveMediaFile(keyOrUrl);
+        MediaStorageService.instance.resolveMediaFile(clean);
   }
 
   /// Resolves a storage key or full URL into an HTTP(S) Supabase CDN URL.
   static String resolvePublicUrl(String keyOrUrl) {
-    final trimmed = keyOrUrl.trim();
+    final trimmed = stripMediaFragment(keyOrUrl);
     if (trimmed.startsWith(SupabaseConfig.schemeHttp) ||
         trimmed.startsWith(SupabaseConfig.schemeHttps)) {
       return trimmed;
@@ -67,15 +89,15 @@ abstract final class ExamMediaHelper {
     final keys = <String>{};
     for (final q in questions) {
       if (q.audioUrl != null && q.audioUrl!.trim().isNotEmpty) {
-        keys.add(q.audioUrl!.trim());
+        keys.add(stripMediaFragment(q.audioUrl!));
       }
       if (q.imageUrl != null && q.imageUrl!.trim().isNotEmpty) {
-        keys.add(q.imageUrl!.trim());
+        keys.add(stripMediaFragment(q.imageUrl!));
       }
       for (final text in [q.questionText, q.contextPassage ?? '']) {
         for (final m in _mdImgRegex.allMatches(text)) {
           final raw = m.group(1)?.trim() ?? '';
-          if (raw.isNotEmpty) keys.add(raw);
+          if (raw.isNotEmpty) keys.add(stripMediaFragment(raw));
         }
       }
     }
@@ -85,7 +107,7 @@ abstract final class ExamMediaHelper {
   /// Best-effort download & local cache for remote [keys] (ignores bundled assets).
   static Future<void> cacheMediaKeys(Iterable<String> keys) async {
     final pending = keys
-        .map((k) => k.trim())
+        .map(stripMediaFragment)
         .where(
           (k) =>
               k.isNotEmpty &&

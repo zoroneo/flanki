@@ -117,7 +117,10 @@ class ExamQuestionResultCard extends HookWidget {
             ),
             if (hasAudio && showAudio.value) ...[
               AppGaps.v8,
-              ExamAudioPlayerBar(audioUrl: question.audioUrl!),
+              ExamAudioPlayerBar(
+                audioUrl: question.audioUrl!,
+                clipToRange: true,
+              ),
             ],
             if (question.imageUrl != null && question.imageUrl!.isNotEmpty) ...[
               AppGaps.v8,

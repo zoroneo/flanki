@@ -9,6 +9,7 @@ import 'dart:io';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../config/supabase_config.dart';
+import '../database/app_database.dart';
 import '../database/database_service.dart';
 import '../models/exam_models.dart';
 import '../services/exam_media_helper.dart';
@@ -101,6 +102,12 @@ class DefaultSupabaseRpcClient implements SupabaseRpcClient {
 /// Core sync engine responsible for pushing local outbox mutations and pulling
 /// remote deltas via Supabase RPCs.
 class SupabaseSyncEngine {
+  static const Map<String, String> _fkTableToEntityType = {
+    SupabaseConfig.tableExamSubmissions: SupabaseConfig.entityExamSubmission,
+    SupabaseConfig.tableWrongQuestionNotebook:
+        SupabaseConfig.entityWrongQuestion,
+  };
+
   final SupabaseRpcClient _client;
   final DatabaseService _dbService;
   final SupabaseMediaSyncService _mediaSyncService;
@@ -176,14 +183,8 @@ class SupabaseSyncEngine {
           params: {SupabaseConfig.paramMutations: optimizedPayload},
         );
       } on PostgrestException catch (e) {
-        if (e.code == '23503' && e.message.contains('exam_submissions')) {
-          final orphanIds = batch
-              .where(
-                (item) =>
-                    item.entityType == SupabaseConfig.entityExamSubmission,
-              )
-              .map((item) => item.id)
-              .toList();
+        if (e.code == '23503') {
+          final orphanIds = await _findFkOrphanOutboxIds(batch, e.message);
           if (orphanIds.isNotEmpty) {
             await _dbService.acknowledgeOutboxBatch(orphanIds);
             continue;
@@ -485,11 +486,50 @@ class SupabaseSyncEngine {
       if (papers.isNotEmpty) {
         await _dbService.saveExamCatalog(papers, pruneMissing: pruneMissing);
       }
-      return papers;
+      return await _dbService.getExamCatalog(category: category, level: level);
     } catch (_) {
       // Fall back to local cached catalog
       return _dbService.getExamCatalog(category: category, level: level);
     }
+  }
+
+  /// Resolves outbox mutation IDs responsible for a Postgres 23503 FK violation
+  /// against `exam_papers` so stale local rows do not deadlock sync.
+  Future<List<String>> _findFkOrphanOutboxIds(
+    List<SyncOutboxData> batch,
+    String errorMessage,
+  ) async {
+    String? entityType;
+    for (final entry in _fkTableToEntityType.entries) {
+      if (errorMessage.contains(entry.key)) {
+        entityType = entry.value;
+        break;
+      }
+    }
+    if (entityType == null) return const [];
+
+    final candidates = batch
+        .where((item) => item.entityType == entityType)
+        .toList();
+    if (candidates.isEmpty) return const [];
+
+    final missingExamOrphans = <String>[];
+    for (final item in candidates) {
+      try {
+        final payload = jsonDecode(item.payloadJson) as Map<String, dynamic>;
+        final examId = payload['exam_id'] as String?;
+        if (examId == null ||
+            examId.isEmpty ||
+            await _dbService.getExamPaperById(examId) == null) {
+          missingExamOrphans.add(item.id);
+        }
+      } catch (_) {
+        missingExamOrphans.add(item.id);
+      }
+    }
+
+    if (missingExamOrphans.isNotEmpty) return missingExamOrphans;
+    return candidates.map((item) => item.id).toList();
   }
 
   /// Downloads full questions & sections for an exam paper on-demand and saves into SQLite.

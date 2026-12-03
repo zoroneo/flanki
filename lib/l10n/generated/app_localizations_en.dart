@@ -1526,6 +1526,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get downloadExam => 'Download';
 
   @override
+  String get downloadingExam => 'Downloading...';
+
+  @override
   String get takeExam => 'Start Exam';
 
   @override
@@ -2629,6 +2632,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get vocabBand800 => 'Advanced 800+';
+
+  @override
+  String get vocabBandDictation => 'Dictation';
 
   @override
   String get vocabAddDeck => 'Add';

@@ -2714,6 +2714,12 @@ abstract class AppLocalizations {
   /// **'Download'**
   String get downloadExam;
 
+  /// No description provided for @downloadingExam.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading...'**
+  String get downloadingExam;
+
   /// No description provided for @takeExam.
   ///
   /// In en, this message translates to:
@@ -4681,6 +4687,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Advanced 800+'**
   String get vocabBand800;
+
+  /// No description provided for @vocabBandDictation.
+  ///
+  /// In en, this message translates to:
+  /// **'Dictation'**
+  String get vocabBandDictation;
 
   /// No description provided for @vocabAddDeck.
   ///

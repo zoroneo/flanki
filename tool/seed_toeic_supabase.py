@@ -80,7 +80,7 @@ def collect_referenced_media_keys(exam_dtos: list[dict]) -> set[str]:
         for q in dto.get("questions", []):
             for field in (q.get("audio_url"), q.get("image_url")):
                 if field and str(field).strip():
-                    keys.add(str(field).strip())
+                    keys.add(str(field).split("#", 1)[0].strip())
             for txt in (q.get("question_text") or "", q.get("context_passage") or ""):
                 for m in _MD_IMG_RE.finditer(txt):
                     keys.add(m.group(1).strip())

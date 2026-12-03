@@ -24,16 +24,20 @@ class ExamCatalogNotifier extends Notifier<ExamCatalogState> {
   }
 
   Future<void> loadCatalog() async {
-    state = state.copyWith(isLoading: true, error: null);
+    final reqCategory = state.selectedCategory;
+    final reqLevel = state.selectedLevel;
+    state = state.copyWith(isLoading: state.papers.isEmpty, error: null);
     try {
       final results = await Future.wait([
-        _repository.getExamCatalog(
-          category: state.selectedCategory,
-          level: state.selectedLevel,
-        ),
+        _repository.getExamCatalog(category: reqCategory, level: reqLevel),
         _repository.getLatestExamScores(),
         _repository.getWrongQuestions(),
       ]);
+      if (!ref.mounted ||
+          state.selectedCategory != reqCategory ||
+          state.selectedLevel != reqLevel) {
+        return;
+      }
       final papers = results[0] as List<ExamPaperModel>;
       final latestScores = results[1] as Map<String, int>;
       final allWrongs = results[2] as List<WrongQuestionModel>;
@@ -49,27 +53,39 @@ class ExamCatalogNotifier extends Notifier<ExamCatalogState> {
 
       // Sync latest catalog from cloud in background (falls back to local if offline)
       final onlinePapers = await _repository.refreshOnlineCatalog(
-        category: state.selectedCategory,
-        level: state.selectedLevel,
+        category: reqCategory,
+        level: reqLevel,
       );
-      if (!ref.mounted) return;
+      if (!ref.mounted ||
+          state.selectedCategory != reqCategory ||
+          state.selectedLevel != reqLevel) {
+        return;
+      }
       state = state.copyWith(papers: onlinePapers);
     } catch (e) {
+      if (!ref.mounted) return;
       state = state.copyWith(isLoading: false, error: e.toString());
     }
   }
 
   Future<void> refreshFromCloud() async {
+    final reqCategory = state.selectedCategory;
+    final reqLevel = state.selectedLevel;
     state = state.copyWith(isLoading: true, error: null);
     try {
       final results = await Future.wait([
         _repository.refreshOnlineCatalog(
-          category: state.selectedCategory,
-          level: state.selectedLevel,
+          category: reqCategory,
+          level: reqLevel,
         ),
         _repository.getLatestExamScores(),
         _repository.getWrongQuestions(),
       ]);
+      if (!ref.mounted ||
+          state.selectedCategory != reqCategory ||
+          state.selectedLevel != reqLevel) {
+        return;
+      }
       final papers = results[0] as List<ExamPaperModel>;
       final latestScores = results[1] as Map<String, int>;
       final allWrongs = results[2] as List<WrongQuestionModel>;
@@ -83,6 +99,7 @@ class ExamCatalogNotifier extends Notifier<ExamCatalogState> {
         unresolvedWrongCount: unresolvedCount,
       );
     } catch (e) {
+      if (!ref.mounted) return;
       state = state.copyWith(isLoading: false, error: e.toString());
     }
   }
@@ -92,14 +109,26 @@ class ExamCatalogNotifier extends Notifier<ExamCatalogState> {
   }
 
   Future<void> downloadExam(String examId) async {
+    if (state.downloadingIds.contains(examId)) return;
+    state = state.copyWith(
+      downloadingIds: {...state.downloadingIds, examId},
+      error: null,
+    );
     try {
       final updated = await _repository.downloadExamOffline(examId);
+      if (!ref.mounted) return;
       final updatedList = state.papers
           .map((p) => p.id == examId ? updated : p)
           .toList();
       state = state.copyWith(papers: updatedList);
     } catch (e) {
+      if (!ref.mounted) return;
       state = state.copyWith(error: '$errExamDownloadPrefix$e');
+    } finally {
+      if (ref.mounted) {
+        final nextIds = {...state.downloadingIds}..remove(examId);
+        state = state.copyWith(downloadingIds: nextIds);
+      }
     }
   }
 

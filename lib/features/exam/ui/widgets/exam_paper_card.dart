@@ -15,6 +15,7 @@ class ExamPaperCard extends StatelessWidget {
   final ExamCatalogNotifier notifier;
   final bool isDesktop;
   final bool isFeatured;
+  final bool isDownloading;
   final int? latestScore;
 
   const ExamPaperCard({
@@ -23,14 +24,100 @@ class ExamPaperCard extends StatelessWidget {
     required this.notifier,
     this.isDesktop = false,
     this.isFeatured = false,
+    this.isDownloading = false,
     this.latestScore,
   });
+
+  VoidCallback? _actionTapHandler(BuildContext context) {
+    if (paper.isDownloaded) {
+      return () => context.push(AppRoutes.examTaking(paper.id));
+    }
+    if (isDownloading) return null;
+    return () => notifier.downloadExam(paper.id);
+  }
+
+  Widget _buildDownloadBadge(BuildContext context) {
+    final theme = Theme.of(context);
+    final colors = context.colors;
+    final l10n = context.l10n;
+
+    final Color inkColor = paper.isDownloaded
+        ? colors.ratingEasyInk
+        : theme.colorScheme.mutedForeground;
+    final String label = paper.isDownloaded
+        ? l10n.examDownloadedBadge
+        : l10n.examNotDownloadedBadge;
+
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Icon(
+          paper.isDownloaded
+              ? LucideIcons.circleCheck
+              : LucideIcons.cloudDownload,
+          size: AppIconSize.sm,
+          color: inkColor,
+        ),
+        AppGaps.h4,
+        Text(
+          label,
+          style: context.textStyles.xSmall.copyWith(
+            fontWeight: paper.isDownloaded ? FontWeight.w500 : FontWeight.w400,
+            color: inkColor,
+          ),
+        ),
+      ],
+    );
+  }
+
+  Widget _buildActionContent(BuildContext context) {
+    final theme = Theme.of(context);
+    final l10n = context.l10n;
+    final Color inkColor = isDownloading
+        ? theme.colorScheme.mutedForeground
+        : theme.colorScheme.foreground;
+
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        if (!paper.isDownloaded && isDownloading) ...[
+          const SizedBox(
+            width: AppIconSize.sm,
+            height: AppIconSize.sm,
+            child: CircularProgressIndicator(
+              strokeWidth: AppDimensions.spinnerStrokeWidth,
+            ),
+          ),
+          AppGaps.h4,
+        ] else if (!paper.isDownloaded) ...[
+          Icon(LucideIcons.download, size: AppIconSize.sm, color: inkColor),
+          AppGaps.h4,
+        ],
+        Text(
+          paper.isDownloaded
+              ? l10n.takeExam
+              : (isDownloading ? l10n.downloadingExam : l10n.downloadExam),
+          maxLines: 1,
+          softWrap: false,
+          style: context.textStyles.nav.copyWith(color: inkColor),
+        ),
+        if (paper.isDownloaded) ...[
+          AppGaps.h2,
+          Icon(LucideIcons.chevronRight, size: AppIconSize.sm, color: inkColor),
+        ],
+      ],
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final colors = context.colors;
     final l10n = context.l10n;
+    final onActionTap = _actionTapHandler(context);
+    final actionCursor = isDownloading
+        ? SystemMouseCursors.basic
+        : SystemMouseCursors.click;
 
     return FlankiHairlineCard(
       padding: isDesktop ? AppEdgeInsets.all20 : AppEdgeInsets.all16,
@@ -66,35 +153,10 @@ class ExamPaperCard extends StatelessWidget {
                   ],
                 ),
               ),
-              AppGaps.h8,
-              Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Icon(
-                    paper.isDownloaded
-                        ? LucideIcons.circleCheck
-                        : LucideIcons.cloudDownload,
-                    size: AppIconSize.sm,
-                    color: paper.isDownloaded
-                        ? colors.ratingEasyInk
-                        : theme.colorScheme.mutedForeground,
-                  ),
-                  AppGaps.h4,
-                  Text(
-                    paper.isDownloaded
-                        ? l10n.examDownloadedBadge
-                        : l10n.examNotDownloadedBadge,
-                    style: context.textStyles.xSmall.copyWith(
-                      fontWeight: paper.isDownloaded
-                          ? FontWeight.w500
-                          : FontWeight.w400,
-                      color: paper.isDownloaded
-                          ? colors.ratingEasyInk
-                          : theme.colorScheme.mutedForeground,
-                    ),
-                  ),
-                ],
-              ),
+              if (!isDownloading) ...[
+                AppGaps.h8,
+                _buildDownloadBadge(context),
+              ],
             ],
           ),
           AppGaps.v12,
@@ -126,24 +188,22 @@ class ExamPaperCard extends StatelessWidget {
             AppGaps.v12,
             Row(
               children: [
-                Expanded(
-                  child: Text(
-                    latestScore != null
-                        ? l10n.examLatestScoreLabel(
-                            latestScore!,
-                            paper.totalQuestions,
-                          )
-                        : l10n.examDurationAndQuestions(
-                            paper.durationMinutes,
-                            paper.totalQuestions,
-                          ),
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: context.textStyles.xSmallMuted.copyWith(
-                      fontFeatures: const [FontFeature.tabularFigures()],
+                if (latestScore != null)
+                  Expanded(
+                    child: Text(
+                      l10n.examLatestScoreLabel(
+                        latestScore!,
+                        paper.totalQuestions,
+                      ),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: context.textStyles.xSmallMuted.copyWith(
+                        fontFeatures: const [FontFeature.tabularFigures()],
+                      ),
                     ),
-                  ),
-                ),
+                  )
+                else
+                  const Spacer(),
                 AppGaps.h8,
                 if (isFeatured)
                   SizedBox(
@@ -169,11 +229,9 @@ class ExamPaperCard extends StatelessWidget {
                 else
                   GestureDetector(
                     behavior: HitTestBehavior.opaque,
-                    onTap: paper.isDownloaded
-                        ? () => context.push(AppRoutes.examTaking(paper.id))
-                        : () => notifier.downloadExam(paper.id),
+                    onTap: onActionTap,
                     child: MouseRegion(
-                      cursor: SystemMouseCursors.click,
+                      cursor: actionCursor,
                       child: Container(
                         height: AppDimensions.buttonHeightStandard,
                         padding: AppEdgeInsets.h12,
@@ -181,37 +239,7 @@ class ExamPaperCard extends StatelessWidget {
                           color: colors.surfaceSubtle,
                           borderRadius: AppRadius.borderMd,
                         ),
-                        child: Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            if (!paper.isDownloaded) ...[
-                              Icon(
-                                LucideIcons.download,
-                                size: AppIconSize.sm,
-                                color: theme.colorScheme.foreground,
-                              ),
-                              AppGaps.h4,
-                            ],
-                            Text(
-                              paper.isDownloaded
-                                  ? l10n.takeExam
-                                  : l10n.downloadExam,
-                              maxLines: 1,
-                              softWrap: false,
-                              style: context.textStyles.nav.copyWith(
-                                color: theme.colorScheme.foreground,
-                              ),
-                            ),
-                            if (paper.isDownloaded) ...[
-                              AppGaps.h2,
-                              Icon(
-                                LucideIcons.chevronRight,
-                                size: AppIconSize.sm,
-                                color: theme.colorScheme.foreground,
-                              ),
-                            ],
-                          ],
-                        ),
+                        child: _buildActionContent(context),
                       ),
                     ),
                   ),
@@ -241,62 +269,31 @@ class ExamPaperCard extends StatelessWidget {
             AppGaps.v10,
             Row(
               children: [
-                Expanded(
-                  child: Text(
-                    latestScore != null
-                        ? l10n.examLatestScoreLabel(
-                            latestScore!,
-                            paper.totalQuestions,
-                          )
-                        : (paper.isDownloaded
-                              ? l10n.examDownloadedBadge
-                              : l10n.examNotDownloadedBadge),
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: context.textStyles.xSmallMuted.copyWith(
-                      fontFeatures: const [FontFeature.tabularFigures()],
+                if (latestScore != null)
+                  Expanded(
+                    child: Text(
+                      l10n.examLatestScoreLabel(
+                        latestScore!,
+                        paper.totalQuestions,
+                      ),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: context.textStyles.xSmallMuted.copyWith(
+                        fontFeatures: const [FontFeature.tabularFigures()],
+                      ),
                     ),
-                  ),
-                ),
+                  )
+                else
+                  const Spacer(),
                 AppGaps.h8,
                 GestureDetector(
                   behavior: HitTestBehavior.opaque,
-                  onTap: paper.isDownloaded
-                      ? () => context.push(AppRoutes.examTaking(paper.id))
-                      : () => notifier.downloadExam(paper.id),
+                  onTap: onActionTap,
                   child: MouseRegion(
-                    cursor: SystemMouseCursors.click,
+                    cursor: actionCursor,
                     child: Padding(
                       padding: AppEdgeInsets.v4,
-                      child: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          if (!paper.isDownloaded) ...[
-                            Icon(
-                              LucideIcons.download,
-                              size: AppIconSize.sm,
-                              color: theme.colorScheme.foreground,
-                            ),
-                            AppGaps.h4,
-                          ],
-                          Text(
-                            paper.isDownloaded
-                                ? l10n.takeExam
-                                : l10n.downloadExam,
-                            style: context.textStyles.nav.copyWith(
-                              color: theme.colorScheme.foreground,
-                            ),
-                          ),
-                          if (paper.isDownloaded) ...[
-                            AppGaps.h2,
-                            Icon(
-                              LucideIcons.chevronRight,
-                              size: AppIconSize.sm,
-                              color: theme.colorScheme.foreground,
-                            ),
-                          ],
-                        ],
-                      ),
+                      child: _buildActionContent(context),
                     ),
                   ),
                 ),

@@ -989,6 +989,7 @@
     }
   },
   "downloadExam": "Download",
+  "downloadingExam": "Downloading...",
   "takeExam": "Start Exam",
   "noExamsFoundTitle": "No matching exams found",
   "noExamsFoundDesc": "Try changing your search terms or category filters.",
@@ -1882,6 +1883,7 @@
   "vocabBand500": "Core 500+",
   "vocabBand650": "Intermediate 650+",
   "vocabBand800": "Advanced 800+",
+  "vocabBandDictation": "Dictation",
   "vocabAddDeck": "Add",
   "vocabDeckAdded": "Added",
   "vocabImportSuccess": "Added {added} cards to {title}",

@@ -8,7 +8,9 @@ import 'dart:io';
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/foundation.dart';
 
+import '../config/supabase_config.dart';
 import '../database/media_storage_service.dart';
+import 'exam_media_helper.dart';
 
 /// Centralized audio service for flashcard playback.
 ///
@@ -22,6 +24,8 @@ class CardAudioService {
       ValueNotifier<String?>(null);
   StreamSubscription<void>? _completeSubscription;
   StreamSubscription<PlayerState>? _stateSubscription;
+  StreamSubscription<Duration>? _positionSubscription;
+  int? _activeEndSec;
 
   CardAudioService._({AudioPlayer? player})
     : _player = player ?? AudioPlayer() {
@@ -55,6 +59,7 @@ class CardAudioService {
 
   void _initSubscriptions() {
     _completeSubscription = _player.onPlayerComplete.listen((_) {
+      _activeEndSec = null;
       _playingFilenameNotifier.value = null;
     });
 
@@ -62,8 +67,17 @@ class CardAudioService {
       if (state != PlayerState.playing) {
         if (_playingFilenameNotifier.value != null &&
             state != PlayerState.paused) {
+          _activeEndSec = null;
           _playingFilenameNotifier.value = null;
         }
+      }
+    });
+
+    _positionSubscription = _player.onPositionChanged.listen((pos) {
+      final endSec = _activeEndSec;
+      if (endSec != null && pos.inSeconds >= endSec) {
+        _activeEndSec = null;
+        unawaited(_player.pause());
       }
     });
   }
@@ -99,23 +113,75 @@ class CardAudioService {
     final trimmed = rawFilename.trim();
     if (trimmed.isEmpty) return;
 
-    final file = MediaStorageService.instance.resolveMediaFile(trimmed);
-    if (file == null || !file.existsSync()) {
-      debugPrint('[CardAudioService] Media file not found for: "$trimmed"');
-      _playingFilenameNotifier.value = null;
+    final range = ExamMediaHelper.parseAudioRange(trimmed);
+    final cleanKey = ExamMediaHelper.stripMediaFragment(trimmed);
+    final startPos = range != null ? Duration(seconds: range.startSec) : null;
+
+    final file = MediaStorageService.instance.resolveMediaFile(cleanKey);
+    if (file != null && file.existsSync()) {
+      await playFile(
+        file,
+        filename: trimmed,
+        startPosition: startPos,
+        endSec: range?.endSec,
+      );
       return;
     }
 
-    await playFile(file, filename: trimmed);
+    final isHttp =
+        cleanKey.startsWith(SupabaseConfig.schemeHttp) ||
+        cleanKey.startsWith(SupabaseConfig.schemeHttps);
+    final isRemoteKey = cleanKey.contains('/') || isHttp;
+    final canFetchRemote = SupabaseConfig.isConfigured || isHttp;
+    if (isRemoteKey) {
+      var cached = ExamMediaHelper.resolveCachedFile(cleanKey);
+      if (cached == null && canFetchRemote) {
+        await ExamMediaHelper.cacheMediaKeys([cleanKey]);
+        cached = ExamMediaHelper.resolveCachedFile(cleanKey);
+      }
+      if (cached != null && cached.existsSync()) {
+        await playFile(
+          cached,
+          filename: trimmed,
+          startPosition: startPos,
+          endSec: range?.endSec,
+        );
+        return;
+      }
+      if (canFetchRemote) {
+        try {
+          await _player.stop();
+          _activeEndSec = range?.endSec;
+          _playingFilenameNotifier.value = trimmed;
+          await _player.play(
+            UrlSource(ExamMediaHelper.resolvePublicUrl(cleanKey)),
+            position: startPos,
+          );
+          return;
+        } catch (e, st) {
+          debugPrint('[CardAudioService] Error streaming "$trimmed": $e\n$st');
+        }
+      }
+    }
+
+    debugPrint('[CardAudioService] Media file not found for: "$trimmed"');
+    _activeEndSec = null;
+    _playingFilenameNotifier.value = null;
   }
 
   /// Plays a direct [File] with error handling and state tracking.
-  Future<void> playFile(File file, {String? filename}) async {
+  Future<void> playFile(
+    File file, {
+    String? filename,
+    Duration? startPosition,
+    int? endSec,
+  }) async {
     try {
       // Stop previous playback to release native buffers safely
       await _player.stop();
+      _activeEndSec = endSec;
       _playingFilenameNotifier.value = filename ?? file.path;
-      await _player.play(DeviceFileSource(file.path));
+      await _player.play(DeviceFileSource(file.path), position: startPosition);
     } catch (e, st) {
       debugPrint('[CardAudioService] Error playing ${file.path}: $e\n$st');
       ErrorLogger.instance.captureException(
@@ -124,6 +190,7 @@ class CardAudioService {
         context: 'CardAudioService.playFile',
         severity: ErrorSeverity.warning,
       );
+      _activeEndSec = null;
       _playingFilenameNotifier.value = null;
     }
   }
@@ -135,6 +202,7 @@ class CardAudioService {
     } catch (e) {
       debugPrint('[CardAudioService] Error stopping audio: $e');
     } finally {
+      _activeEndSec = null;
       _playingFilenameNotifier.value = null;
     }
   }
@@ -143,6 +211,7 @@ class CardAudioService {
   void dispose() {
     _completeSubscription?.cancel();
     _stateSubscription?.cancel();
+    _positionSubscription?.cancel();
     _player.dispose();
   }
 }

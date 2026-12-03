@@ -1,9 +1,14 @@
+import 'dart:async';
+
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../../core/config/supabase_config.dart';
 import '../../../core/database/data_change_bus.dart';
 import '../../../core/database/database_service.dart';
 import '../../../core/models/card.dart';
 import '../../../core/models/deck.dart';
+import '../../../core/services/exam_media_helper.dart';
+import '../../../core/widgets/card_content_parser.dart';
 import '../models/public_deck_models.dart';
 
 /// Fetches public vocabulary decks from Supabase and clones them idempotently
@@ -65,25 +70,42 @@ class PublicVocabRepository {
     final remoteCards = prefetchedCards ?? await fetchDeckCards(deck.id);
     final localDeckId = toLocalDeckId(deck.id);
     final existingCards = _database.getCardsForDeck(localDeckId);
-    final existingIds = existingCards.map((c) => c.id).toSet();
+    final existingById = {for (final c in existingCards) c.id: c};
 
     final now = DateTime.now();
     final newCards = <CardModel>[];
+    final updatedCards = <CardModel>[];
+    final audioKeys = <String>{};
+
     for (final rc in remoteCards) {
+      for (final sf in CardContentParser.parse(rc.front).soundFiles) {
+        final cleanKey = ExamMediaHelper.stripMediaFragment(sf);
+        if (!ExamMediaHelper.isBundledAsset(cleanKey) &&
+            (cleanKey.contains('/') ||
+                cleanKey.startsWith(SupabaseConfig.schemeHttp) ||
+                cleanKey.startsWith(SupabaseConfig.schemeHttps))) {
+          audioKeys.add(cleanKey);
+        }
+      }
       final localCardId = toLocalCardId(rc.id);
-      if (existingIds.contains(localCardId)) continue;
-      newCards.add(
-        CardModel(
-          id: localCardId,
-          deckId: localDeckId,
-          front: rc.front,
-          back: rc.back,
-          hint: rc.hint,
-          noteType: NoteType.basic,
-          tags: rc.tags,
-          createdAt: now,
-        ),
-      );
+      final existing = existingById[localCardId];
+      if (existing == null) {
+        newCards.add(
+          CardModel(
+            id: localCardId,
+            deckId: localDeckId,
+            front: rc.front,
+            back: rc.back,
+            hint: rc.hint,
+            noteType: NoteType.basic,
+            tags: rc.tags,
+            createdAt: now,
+          ),
+        );
+      } else if (!CardContentParser.soundRegex.hasMatch(existing.front) &&
+          CardContentParser.soundRegex.hasMatch(rc.front)) {
+        updatedCards.add(existing.copyWith(front: rc.front));
+      }
     }
 
     final totalCount = existingCards.length + newCards.length;
@@ -113,11 +135,19 @@ class PublicVocabRepository {
       ),
     );
 
-    if (newCards.isNotEmpty) {
-      await _database.saveCards(newCards);
+    final cardsToSave = [...newCards, ...updatedCards];
+    if (cardsToSave.isNotEmpty) {
+      await _database.saveCards(cardsToSave);
+    }
+
+    if (prefetchedCards == null && audioKeys.isNotEmpty) {
+      unawaited(ExamMediaHelper.cacheMediaKeys(audioKeys));
     }
 
     DataChangeBus.instance.notify(DataScope.all);
-    return (addedCount: newCards.length, totalCount: totalCount);
+    return (
+      addedCount: newCards.length + updatedCards.length,
+      totalCount: totalCount,
+    );
   }
 }

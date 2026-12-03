@@ -150,4 +150,56 @@ void main() {
     expect(preserved.stability, 12.5);
     expect(preserved.front, '<b>proposal</b>');
   });
+
+  test('importPublicDeck attaches [sound:...] to existing cards while preserving SRS progress', () async {
+    const deck = PublicDeckModel(
+      id: 'ets_vocab_500_02',
+      title: 'ETS TOEIC Vocab::Core 500+ - Phần 2',
+      description: 'Core words',
+      category: 'toeic_vocab',
+      band: '500+',
+      orderIndex: 2,
+      cardCount: 1,
+      version: 2,
+    );
+    const initialCards = [
+      PublicCardModel(
+        id: 'ets_vocab_500_02_c001',
+        deckId: 'ets_vocab_500_02',
+        orderIndex: 1,
+        front: '<b>invoice</b>',
+        back: '<b>hóa đơn</b>',
+      ),
+    ];
+
+    await repo.importPublicDeck(deck, prefetchedCards: initialCards);
+
+    final existing = DatabaseService.instance
+        .getCardsForDeck('pub_ets_vocab_500_02')
+        .first;
+    await DatabaseService.instance.saveCard(
+      existing.copyWith(reps: 4, stability: 12.5),
+    );
+
+    const audioCards = [
+      PublicCardModel(
+        id: 'ets_vocab_500_02_c001',
+        deckId: 'ets_vocab_500_02',
+        orderIndex: 1,
+        front: '<b>invoice</b><br>[sound:toeic/vocab/audio/invoice.mp3]',
+        back: '<b>hóa đơn</b>',
+      ),
+    ];
+
+    final res = await repo.importPublicDeck(deck, prefetchedCards: audioCards);
+    expect(res.addedCount, 1);
+    expect(res.totalCount, 1);
+
+    final updated = DatabaseService.instance
+        .getCardsForDeck('pub_ets_vocab_500_02')
+        .first;
+    expect(updated.front, contains('[sound:toeic/vocab/audio/invoice.mp3]'));
+    expect(updated.reps, 4);
+    expect(updated.stability, 12.5);
+  });
 }

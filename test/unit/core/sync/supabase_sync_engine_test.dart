@@ -6,6 +6,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:flanki/core/database/database_service.dart';
 import 'package:flanki/core/models/deck.dart';
 import 'package:flanki/core/sync/supabase_sync_engine.dart';
+import 'package:flanki/features/exam/models/exam_models.dart';
 
 class FakeSupabaseRpcClient implements SupabaseRpcClient {
   @override
@@ -233,5 +234,89 @@ void main() {
       expect(result.pulledCount, equals(0));
       expect(rpcCalls, equals(['sync_push_mutations', 'sync_pull_deltas']));
     });
+
+    test(
+      'pushMutations() acknowledges orphan wrong_question on 23503 FK error and retries batch',
+      () async {
+        const deck = DeckModel(
+          id: 'deck_valid_fk',
+          title: 'Physics',
+          description: 'Mechanics',
+          dueCount: 0,
+          newCount: 0,
+          totalCount: 0,
+        );
+        await DatabaseService.instance.saveDeck(deck);
+
+        final now = DateTime.utc(2026, 12, 3);
+        await DatabaseService.instance.submitExamResult(
+          ExamSubmissionModel(
+            id: 'sub_orphan_1',
+            examId: 'deleted_exam_1',
+            score: 10,
+            totalCorrect: 1,
+            totalQuestions: 10,
+            durationSeconds: 60,
+            answers: const {},
+            submittedAt: now,
+          ),
+          [
+            WrongQuestionModel(
+              id: 'wq_orphan_1',
+              examId: 'deleted_exam_1',
+              questionId: 'q_1',
+              userAnswer: 'A',
+              createdAt: now,
+              updatedAt: now,
+            ),
+          ],
+        );
+        // Remove the orphan exam_submission from outbox so only deck + wrong_question remain
+        final pending = await DatabaseService.instance.getPendingOutboxBatch();
+        final subIds = pending
+            .where((e) => e.entityType == 'exam_submission')
+            .map((e) => e.id)
+            .toList();
+        await DatabaseService.instance.acknowledgeOutboxBatch(subIds);
+
+        int pushAttempts = 0;
+        fakeRpcClient.rpcHandler = (function, params) async {
+          if (function == 'sync_push_mutations') {
+            pushAttempts++;
+            final mutations = params?['mutations'] as List<dynamic>;
+            final hasOrphanWrongQ = mutations.any(
+              (m) => (m as Map)['entity_type'] == 'wrong_question',
+            );
+            if (hasOrphanWrongQ) {
+              throw const PostgrestException(
+                message:
+                    'insert or update on table "wrong_question_notebook" violates foreign key constraint "wrong_question_notebook_exam_id_fkey"',
+                code: '23503',
+                details: 'Key is not present in table "exam_papers".',
+              );
+            }
+            final ackIds = mutations
+                .map((m) => (m as Map)['id'] as String)
+                .toList();
+            return {
+              'status': 'success',
+              'processed_count': ackIds.length,
+              'rejected_count': 0,
+              'ack_ids': ackIds,
+              'server_timestamp': '2026-12-03T12:00:00.000Z',
+            };
+          }
+          return {};
+        };
+
+        final pushedCount = await syncEngine.pushMutations();
+        expect(pushedCount, equals(1));
+        expect(pushAttempts, equals(2));
+        expect(
+          await DatabaseService.instance.getPendingOutboxCount(),
+          equals(0),
+        );
+      },
+    );
   });
 }

@@ -204,6 +204,8 @@ class ExamCatalogScreen extends HookConsumerWidget {
                                   ExamPaperCard(
                                     paper: filteredPapers[i],
                                     notifier: notifier,
+                                    isDownloading: catalogState.downloadingIds
+                                        .contains(filteredPapers[i].id),
                                     isFeatured:
                                         i == 0 && filteredPapers[i].isDownloaded,
                                     latestScore: catalogState
@@ -238,6 +240,9 @@ class ExamCatalogScreen extends HookConsumerWidget {
                                           paper: filteredPapers[i],
                                           notifier: notifier,
                                           isDesktop: true,
+                                          isDownloading: catalogState
+                                              .downloadingIds
+                                              .contains(filteredPapers[i].id),
                                           isFeatured:
                                               i == 0 &&
                                               filteredPapers[i].isDownloaded,

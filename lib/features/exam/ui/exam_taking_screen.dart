@@ -154,7 +154,10 @@ class ExamTakingScreen extends HookConsumerWidget {
               isDesktop ? AppSpacing.none : AppSpacing.pageMobile,
               AppSpacing.xs,
             ),
-            child: ExamAudioPlayerBar(audioUrl: question.audioUrl!),
+            child: ExamAudioPlayerBar(
+              audioUrl: question.audioUrl!,
+              clipToRange: drillQuestions != null,
+            ),
           ),
         Expanded(
           child: SingleChildScrollView(

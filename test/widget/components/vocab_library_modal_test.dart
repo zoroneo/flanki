@@ -107,7 +107,8 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      expect(find.byType(FlankiFilterChip), findsNWidgets(4));
+      expect(find.byType(FlankiFilterChip), findsNWidgets(5));
+      expect(find.text('Nghe chép'), findsOneWidget);
       expect(find.text('Thư viện Từ vựng'), findsOneWidget);
       expect(find.text('Core 500+ - Phần 1'), findsOneWidget);
       expect(find.text('Trung cấp 650+ - Phần 1'), findsOneWidget);
@@ -132,7 +133,8 @@ void main() {
       await tester.pumpWidget(_buildModalHarness(isDesktop: true));
       await tester.pumpAndSettle();
 
-      expect(find.byType(FlankiFilterChip), findsNWidgets(4));
+      expect(find.byType(FlankiFilterChip), findsNWidgets(5));
+      expect(find.text('Nghe chép'), findsOneWidget);
       expect(find.text('Core 500+ - Phần 1'), findsOneWidget);
       expect(find.text('Nâng cao 800+ - Phần 1'), findsOneWidget);
       expect(tester.takeException(), isNull);

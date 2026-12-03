@@ -61,6 +61,49 @@ void main() {
             'toeic/ets2024/images/chart.webp',
           ]),
         );
+
+        expect(
+          ExamMediaHelper.stripMediaFragment(
+            'toeic/ets2024/audio/test_01.mp3#t=78,104',
+          ),
+          'toeic/ets2024/audio/test_01.mp3',
+        );
+        expect(
+          ExamMediaHelper.localCacheFilename(
+            'toeic/ets2024/audio/test_01.mp3#t=78,104',
+          ),
+          'toeic_ets2024_audio_test_01.mp3',
+        );
+        final parsedRange = ExamMediaHelper.parseAudioRange(
+          'toeic/ets2024/audio/test_01.mp3#t=78,104',
+        );
+        expect(parsedRange, isNotNull);
+        expect(parsedRange!.startSec, 78);
+        expect(parsedRange.endSec, 104);
+
+        final dedupKeys = ExamMediaHelper.extractMediaKeys([
+          const ExamQuestionModel(
+            id: 'q1',
+            examId: 'e1',
+            sectionId: 's1',
+            questionNumber: 1,
+            questionText: 'Q1',
+            audioUrl: 'toeic/ets2024/audio/test_01.mp3#t=10,30',
+            options: [ExamQuestionOption(id: 'A', text: '(Audio)')],
+            correctAnswer: 'A',
+          ),
+          const ExamQuestionModel(
+            id: 'q2',
+            examId: 'e1',
+            sectionId: 's1',
+            questionNumber: 2,
+            questionText: 'Q2',
+            audioUrl: 'toeic/ets2024/audio/test_01.mp3#t=31,55',
+            options: [ExamQuestionOption(id: 'A', text: '(Audio)')],
+            correctAnswer: 'A',
+          ),
+        ]);
+        expect(dedupKeys, equals({'toeic/ets2024/audio/test_01.mp3'}));
       },
     );
 

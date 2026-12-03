@@ -1522,6 +1522,9 @@ class AppLocalizationsVi extends AppLocalizations {
   String get downloadExam => 'Tải về';
 
   @override
+  String get downloadingExam => 'Đang tải...';
+
+  @override
   String get takeExam => 'Vào thi';
 
   @override
@@ -2628,6 +2631,9 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get vocabBand800 => 'Nâng cao 800+';
+
+  @override
+  String get vocabBandDictation => 'Nghe chép';
 
   @override
   String get vocabAddDeck => 'Thêm';

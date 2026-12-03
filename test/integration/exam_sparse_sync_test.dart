@@ -113,6 +113,11 @@ void main() {
       final questions = await nodeA.dbService.getExamQuestions(examId);
       expect(questions.length, equals(2));
       expect(questions.first.questionText, contains('困難'));
+
+      // 4. Subsequent catalog refresh preserves isDownloaded = true (e.g. on tab switch)
+      final refreshedCatalog = await nodeA.engine.fetchExamCatalogOnline();
+      final refreshedPaper = refreshedCatalog.firstWhere((p) => p.id == examId);
+      expect(refreshedPaper.isDownloaded, isTrue);
     });
 
     test(

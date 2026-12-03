@@ -17,6 +17,7 @@ abstract class ExamCatalogState with _$ExamCatalogState {
     @Default('') String searchQuery,
     @Default({}) Map<String, int> latestScores,
     @Default(0) int unresolvedWrongCount,
+    @Default({}) Set<String> downloadingIds,
     String? error,
   }) = _ExamCatalogState;
 
