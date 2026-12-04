@@ -88,28 +88,14 @@ class StudySessionScreen extends HookConsumerWidget {
       };
     }, [deckId]);
 
-    final flipController = useAnimationController(
-      duration: AppDurations.medium,
-    );
     final isWhiteboardOpen = useState<bool>(false);
     final userTypedAnswer = useRef<String>('');
     final quickFocusTagOffset = useState<Offset?>(null);
 
     useEffect(() {
       userTypedAnswer.value = '';
-      flipController.value = 0.0;
-      CardAudioService.instance.stop();
       return null;
     }, [currentCard?.id]);
-
-    useEffect(() {
-      if (isFlipped) {
-        flipController.forward();
-      } else {
-        flipController.reverse();
-      }
-      return null;
-    }, [isFlipped]);
 
     void handleFlip() {
       if (!isFlipped) {
@@ -122,14 +108,12 @@ class StudySessionScreen extends HookConsumerWidget {
       HapticFeedback.mediumImpact();
       DatabaseService.instance.recordDeckStudyProgress(deckId);
       CardAudioService.instance.stop();
-      flipController.value = 0.0;
       sessionNotifier.rateCard(rating);
     }
 
     void handleUndo() {
       HapticFeedback.mediumImpact();
       CardAudioService.instance.stop();
-      flipController.value = 0.0;
       final success = sessionNotifier.undo();
       if (success) {
         showToast(
@@ -159,10 +143,19 @@ class StudySessionScreen extends HookConsumerWidget {
         context,
         card: card,
         onSetFlag: (flagColor) => sessionNotifier.toggleFlag(flagColor),
-        onBury: () => sessionNotifier.buryCurrentCard(),
-        onSuspend: () => sessionNotifier.suspendCurrentCard(),
+        onBury: () {
+          CardAudioService.instance.stop();
+          sessionNotifier.buryCurrentCard();
+        },
+        onSuspend: () {
+          CardAudioService.instance.stop();
+          sessionNotifier.suspendCurrentCard();
+        },
         onEdit: (f, b) => sessionNotifier.editCurrentCard(f, b),
-        onDelete: () => sessionNotifier.deleteCurrentCard(),
+        onDelete: () {
+          CardAudioService.instance.stop();
+          sessionNotifier.deleteCurrentCard();
+        },
       );
     }
 
@@ -270,7 +263,6 @@ class StudySessionScreen extends HookConsumerWidget {
                       deckTitle: deckTitle,
                       isFlipped: isFlipped,
                       isWhiteboardOpen: isWhiteboardOpen.value,
-                      flipController: flipController,
                       typedAnswer: userTypedAnswer.value,
                       onAnswerChanged: (v) => userTypedAnswer.value = v,
                       onSubmitAnswer: handleFlip,

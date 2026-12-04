@@ -10,7 +10,6 @@ class StudyCardGestureArea extends StatefulWidget {
   final String? deckTitle;
   final bool isFlipped;
   final bool isWhiteboardOpen;
-  final AnimationController flipController;
   final String typedAnswer;
   final ValueChanged<String> onAnswerChanged;
   final VoidCallback onSubmitAnswer;
@@ -26,7 +25,6 @@ class StudyCardGestureArea extends StatefulWidget {
     this.deckTitle,
     required this.isFlipped,
     required this.isWhiteboardOpen,
-    required this.flipController,
     required this.typedAnswer,
     required this.onAnswerChanged,
     required this.onSubmitAnswer,
@@ -91,7 +89,6 @@ class _StudyCardGestureAreaState extends State<StudyCardGestureArea> {
         child: KeyedSubtree(
           key: AppWidgetKeys.card(widget.currentCard?.id),
           child: StudyCardFlipper(
-            flipController: widget.flipController,
             currentCard: widget.currentCard,
             deckTitle: widget.deckTitle,
             isFlipped: widget.isFlipped,

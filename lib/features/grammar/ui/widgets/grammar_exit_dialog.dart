@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/adaptive_modal.dart';
 import '../../../../core/widgets/flanki_hairline_card.dart';
 
 class GrammarExitDialog extends StatelessWidget {
@@ -12,7 +13,8 @@ class GrammarExitDialog extends StatelessWidget {
     return m.showDialog(
       context: context,
       barrierDismissible: true,
-      builder: (ctx) => const GrammarExitDialog(),
+      builder: (ctx) =>
+          AdaptiveModal.wrapMaterialTheme(ctx, const GrammarExitDialog()),
     );
   }
 

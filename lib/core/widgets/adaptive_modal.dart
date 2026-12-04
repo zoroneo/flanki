@@ -10,6 +10,33 @@ import '../theme/app_tokens.dart';
 abstract final class AdaptiveModal {
   const AdaptiveModal._();
 
+  /// Synchronizes [m.Theme] and [m.Material] default text color with the active
+  /// `shadcn_flutter` [Theme] inside Material routes (`showDialog`,
+  /// `showModalBottomSheet`) so untinted `theme.typography.*` styles remain
+  /// legible in dark mode.
+  static Widget wrapMaterialTheme(BuildContext ctx, Widget child) {
+    final shadcnTheme = Theme.of(ctx);
+    final baseStyle = DefaultTextStyle.of(ctx).style;
+    final foreground = shadcnTheme.colorScheme.foreground;
+    final baseMaterial = shadcnTheme.brightness == Brightness.dark
+        ? m.ThemeData.dark()
+        : m.ThemeData.light();
+
+    return m.Theme(
+      data: baseMaterial.copyWith(
+        textTheme: baseMaterial.textTheme.apply(
+          bodyColor: foreground,
+          displayColor: foreground,
+        ),
+      ),
+      child: m.Material(
+        type: m.MaterialType.transparency,
+        textStyle: baseStyle.copyWith(color: foreground),
+        child: child,
+      ),
+    );
+  }
+
   static Future<T?> show<T>({
     required BuildContext context,
     required Widget Function(BuildContext context, bool isDesktop) builder,
@@ -32,10 +59,7 @@ abstract final class AdaptiveModal {
               MediaQuery.sizeOf(context).height *
               AppDimensions.modalMobileMaxHeightFactor,
         ),
-        builder: (ctx) => m.Material(
-          type: m.MaterialType.transparency,
-          child: builder(ctx, false),
-        ),
+        builder: (ctx) => wrapMaterialTheme(ctx, builder(ctx, false)),
       );
     }
 
@@ -51,10 +75,7 @@ abstract final class AdaptiveModal {
             maxWidth: desktopMaxWidth,
             maxHeight: MediaQuery.sizeOf(ctx).height * desktopMaxHeightFactor,
           ),
-          child: m.Material(
-            type: m.MaterialType.transparency,
-            child: builder(ctx, true),
-          ),
+          child: wrapMaterialTheme(ctx, builder(ctx, true)),
         ),
       ),
     );

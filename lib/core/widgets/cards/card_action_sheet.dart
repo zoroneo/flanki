@@ -244,74 +244,77 @@ class CardActionSheet extends HookWidget {
     final confirmed = await m.showDialog<bool>(
       context: context,
       barrierDismissible: true,
-      builder: (dialogCtx) => Center(
-        child: Container(
-          constraints: const BoxConstraints(
-            maxWidth: AppDimensions.dialogSmMaxWidth,
-          ),
-          margin: const EdgeInsets.symmetric(horizontal: AppSpacing.lg),
-          child: FlankiHairlineCard(
-            borderRadius: AppRadius.borderXl,
-            padding: AppEdgeInsets.all20,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    Container(
-                      width: AppDimensions.iconBadgeSize,
-                      height: AppDimensions.iconBadgeSize,
-                      decoration: BoxDecoration(
-                        color: colors.ratingAgainSoft,
-                        borderRadius: AppRadius.borderMd,
-                      ),
-                      child: Icon(
-                        LucideIcons.trash2,
-                        size: AppIconSize.md,
-                        color: colors.ratingAgainInk,
-                      ),
-                    ),
-                    AppGaps.h12,
-                    Expanded(
-                      child: Text(
-                        l10n.deleteCardTitle,
-                        style: theme.typography.large.copyWith(
-                          fontWeight: FontWeight.w700,
+      builder: (dialogCtx) => AdaptiveModal.wrapMaterialTheme(
+        dialogCtx,
+        Center(
+          child: Container(
+            constraints: const BoxConstraints(
+              maxWidth: AppDimensions.dialogSmMaxWidth,
+            ),
+            margin: const EdgeInsets.symmetric(horizontal: AppSpacing.lg),
+            child: FlankiHairlineCard(
+              borderRadius: AppRadius.borderXl,
+              padding: AppEdgeInsets.all20,
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      Container(
+                        width: AppDimensions.iconBadgeSize,
+                        height: AppDimensions.iconBadgeSize,
+                        decoration: BoxDecoration(
+                          color: colors.ratingAgainSoft,
+                          borderRadius: AppRadius.borderMd,
+                        ),
+                        child: Icon(
+                          LucideIcons.trash2,
+                          size: AppIconSize.md,
+                          color: colors.ratingAgainInk,
                         ),
                       ),
-                    ),
-                  ],
-                ),
-                AppGaps.v12,
-                Text(
-                  l10n.deleteCardConfirm,
-                  style: theme.typography.small.copyWith(
-                    color: theme.colorScheme.mutedForeground,
-                    height: AppTypography.lineHeightNormal,
+                      AppGaps.h12,
+                      Expanded(
+                        child: Text(
+                          l10n.deleteCardTitle,
+                          style: theme.typography.large.copyWith(
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
-                ),
-                AppGaps.v20,
-                Row(
-                  children: [
-                    Expanded(
-                      child: OutlineButton(
-                        alignment: Alignment.center,
-                        onPressed: () => Navigator.of(dialogCtx).pop(false),
-                        child: Text(l10n.cancel),
-                      ),
+                  AppGaps.v12,
+                  Text(
+                    l10n.deleteCardConfirm,
+                    style: theme.typography.small.copyWith(
+                      color: theme.colorScheme.mutedForeground,
+                      height: AppTypography.lineHeightNormal,
                     ),
-                    AppGaps.h12,
-                    Expanded(
-                      child: DestructiveButton(
-                        alignment: Alignment.center,
-                        onPressed: () => Navigator.of(dialogCtx).pop(true),
-                        child: Text(l10n.delete),
+                  ),
+                  AppGaps.v20,
+                  Row(
+                    children: [
+                      Expanded(
+                        child: OutlineButton(
+                          alignment: Alignment.center,
+                          onPressed: () => Navigator.of(dialogCtx).pop(false),
+                          child: Text(l10n.cancel),
+                        ),
                       ),
-                    ),
-                  ],
-                ),
-              ],
+                      AppGaps.h12,
+                      Expanded(
+                        child: DestructiveButton(
+                          alignment: Alignment.center,
+                          onPressed: () => Navigator.of(dialogCtx).pop(true),
+                          child: Text(l10n.delete),
+                        ),
+                      ),
+                    ],
+                  ),
+                ],
+              ),
             ),
           ),
         ),

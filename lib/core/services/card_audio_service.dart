@@ -20,17 +20,35 @@ class CardAudioService {
   static CardAudioService? _instance;
 
   final AudioPlayer _player;
+  final Future<void> Function(String key) _cacheMedia;
   final ValueNotifier<String?> _playingFilenameNotifier =
       ValueNotifier<String?>(null);
   StreamSubscription<void>? _completeSubscription;
   StreamSubscription<PlayerState>? _stateSubscription;
   StreamSubscription<Duration>? _positionSubscription;
+  int _playbackEpoch = 0;
+  int _activePlayingEpoch = 0;
+  bool _isStartingPlayback = false;
+  int? _activeStartSec;
   int? _activeEndSec;
+  Future<void> _opChain = Future<void>.value();
 
-  CardAudioService._({AudioPlayer? player})
-    : _player = player ?? AudioPlayer() {
+  CardAudioService._({
+    AudioPlayer? player,
+    Future<void> Function(String key)? cacheMedia,
+  }) : _player = player ?? AudioPlayer(),
+       _cacheMedia = cacheMedia ?? _defaultCacheMedia {
     _initSubscriptions();
   }
+
+  @visibleForTesting
+  CardAudioService.forTest({
+    AudioPlayer? player,
+    Future<void> Function(String key)? cacheMedia,
+  }) : this._(player: player, cacheMedia: cacheMedia);
+
+  static Future<void> _defaultCacheMedia(String key) =>
+      ExamMediaHelper.cacheMediaKeys([key]);
 
   static CardAudioService get instance {
     _instance ??= CardAudioService._();
@@ -59,27 +77,40 @@ class CardAudioService {
 
   void _initSubscriptions() {
     _completeSubscription = _player.onPlayerComplete.listen((_) {
-      _activeEndSec = null;
-      _playingFilenameNotifier.value = null;
+      if (_activePlayingEpoch == _playbackEpoch) {
+        _activeStartSec = null;
+        _activeEndSec = null;
+        _playingFilenameNotifier.value = null;
+      }
     });
 
     _stateSubscription = _player.onPlayerStateChanged.listen((state) {
-      if (state != PlayerState.playing) {
-        if (_playingFilenameNotifier.value != null &&
-            state != PlayerState.paused) {
-          _activeEndSec = null;
-          _playingFilenameNotifier.value = null;
-        }
+      if (state != PlayerState.playing &&
+          state != PlayerState.paused &&
+          !_isStartingPlayback &&
+          _activePlayingEpoch == _playbackEpoch &&
+          _playingFilenameNotifier.value != null) {
+        _activeStartSec = null;
+        _activeEndSec = null;
+        _playingFilenameNotifier.value = null;
       }
     });
 
     _positionSubscription = _player.onPositionChanged.listen((pos) {
       final endSec = _activeEndSec;
-      if (endSec != null && pos.inSeconds >= endSec) {
+      if (endSec == null) return;
+      final startSec = _activeStartSec ?? 0;
+      if (pos.inSeconds >= endSec && pos.inSeconds >= startSec) {
         _activeEndSec = null;
         unawaited(_player.pause());
       }
     });
+  }
+
+  Future<void> _enqueuePlayerOp(Future<void> Function() op) {
+    final next = _opChain.catchError((_) {}).then((_) => op());
+    _opChain = next.catchError((_) {});
+    return next;
   }
 
   /// Initialize global audio session and Android focus preferences.
@@ -113,14 +144,16 @@ class CardAudioService {
     final trimmed = rawFilename.trim();
     if (trimmed.isEmpty) return;
 
+    final token = ++_playbackEpoch;
     final range = ExamMediaHelper.parseAudioRange(trimmed);
     final cleanKey = ExamMediaHelper.stripMediaFragment(trimmed);
     final startPos = range != null ? Duration(seconds: range.startSec) : null;
 
     final file = MediaStorageService.instance.resolveMediaFile(cleanKey);
     if (file != null && file.existsSync()) {
-      await playFile(
-        file,
+      await _playSourceWithToken(
+        DeviceFileSource(file.path),
+        token: token,
         filename: trimmed,
         startPosition: startPos,
         endSec: range?.endSec,
@@ -136,12 +169,14 @@ class CardAudioService {
     if (isRemoteKey) {
       var cached = ExamMediaHelper.resolveCachedFile(cleanKey);
       if (cached == null && canFetchRemote) {
-        await ExamMediaHelper.cacheMediaKeys([cleanKey]);
+        await _cacheMedia(cleanKey);
+        if (token != _playbackEpoch) return;
         cached = ExamMediaHelper.resolveCachedFile(cleanKey);
       }
       if (cached != null && cached.existsSync()) {
-        await playFile(
-          cached,
+        await _playSourceWithToken(
+          DeviceFileSource(cached.path),
+          token: token,
           filename: trimmed,
           startPosition: startPos,
           endSec: range?.endSec,
@@ -149,24 +184,23 @@ class CardAudioService {
         return;
       }
       if (canFetchRemote) {
-        try {
-          await _player.stop();
-          _activeEndSec = range?.endSec;
-          _playingFilenameNotifier.value = trimmed;
-          await _player.play(
-            UrlSource(ExamMediaHelper.resolvePublicUrl(cleanKey)),
-            position: startPos,
-          );
-          return;
-        } catch (e, st) {
-          debugPrint('[CardAudioService] Error streaming "$trimmed": $e\n$st');
-        }
+        await _playSourceWithToken(
+          UrlSource(ExamMediaHelper.resolvePublicUrl(cleanKey)),
+          token: token,
+          filename: trimmed,
+          startPosition: startPos,
+          endSec: range?.endSec,
+        );
+        return;
       }
     }
 
     debugPrint('[CardAudioService] Media file not found for: "$trimmed"');
-    _activeEndSec = null;
-    _playingFilenameNotifier.value = null;
+    if (token == _playbackEpoch) {
+      _activeStartSec = null;
+      _activeEndSec = null;
+      _playingFilenameNotifier.value = null;
+    }
   }
 
   /// Plays a direct [File] with error handling and state tracking.
@@ -175,36 +209,74 @@ class CardAudioService {
     String? filename,
     Duration? startPosition,
     int? endSec,
-  }) async {
-    try {
-      // Stop previous playback to release native buffers safely
-      await _player.stop();
-      _activeEndSec = endSec;
-      _playingFilenameNotifier.value = filename ?? file.path;
-      await _player.play(DeviceFileSource(file.path), position: startPosition);
-    } catch (e, st) {
-      debugPrint('[CardAudioService] Error playing ${file.path}: $e\n$st');
-      ErrorLogger.instance.captureException(
-        e,
-        stackTrace: st,
-        context: 'CardAudioService.playFile',
-        severity: ErrorSeverity.warning,
-      );
-      _activeEndSec = null;
-      _playingFilenameNotifier.value = null;
-    }
+  }) {
+    final token = ++_playbackEpoch;
+    return _playSourceWithToken(
+      DeviceFileSource(file.path),
+      token: token,
+      filename: filename ?? file.path,
+      startPosition: startPosition,
+      endSec: endSec,
+    );
   }
 
-  /// Stops current playback if any is active.
-  Future<void> stop() async {
-    try {
-      await _player.stop();
-    } catch (e) {
-      debugPrint('[CardAudioService] Error stopping audio: $e');
-    } finally {
-      _activeEndSec = null;
-      _playingFilenameNotifier.value = null;
-    }
+  Future<void> _playSourceWithToken(
+    Source source, {
+    required int token,
+    required String filename,
+    Duration? startPosition,
+    int? endSec,
+  }) {
+    return _enqueuePlayerOp(() async {
+      if (token != _playbackEpoch) return;
+      try {
+        _isStartingPlayback = true;
+        // Clear active state before stopping so async Platform stopped events
+        // from the prior track cannot clear the newly started track's state.
+        _activeStartSec = null;
+        _activeEndSec = null;
+        _playingFilenameNotifier.value = null;
+        await _player.stop();
+        if (token != _playbackEpoch) return;
+        _activePlayingEpoch = token;
+        _playingFilenameNotifier.value = filename;
+        await _player.play(source, position: startPosition);
+        if (token == _playbackEpoch) {
+          _activeStartSec = startPosition?.inSeconds;
+          _activeEndSec = endSec;
+        }
+      } catch (e, st) {
+        debugPrint('[CardAudioService] Error playing "$filename": $e\n$st');
+        ErrorLogger.instance.captureException(
+          e,
+          stackTrace: st,
+          context: 'CardAudioService.playFile',
+          severity: ErrorSeverity.warning,
+        );
+        if (token == _playbackEpoch) {
+          _activeStartSec = null;
+          _activeEndSec = null;
+          _playingFilenameNotifier.value = null;
+        }
+      } finally {
+        _isStartingPlayback = false;
+      }
+    });
+  }
+
+  /// Stops current playback if any is active and invalidates pending requests.
+  Future<void> stop() {
+    _playbackEpoch++;
+    _activeStartSec = null;
+    _activeEndSec = null;
+    _playingFilenameNotifier.value = null;
+    return _enqueuePlayerOp(() async {
+      try {
+        await _player.stop();
+      } catch (e) {
+        debugPrint('[CardAudioService] Error stopping audio: $e');
+      }
+    });
   }
 
   /// Release subscriptions and underlying audio player.

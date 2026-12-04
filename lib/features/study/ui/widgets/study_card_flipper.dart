@@ -1,13 +1,13 @@
 import 'dart:math' as math;
 
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/models/card.dart';
 import '../../../../core/theme/app_tokens.dart';
 import 'study_card_views.dart';
 
-class StudyCardFlipper extends StatelessWidget {
-  final AnimationController flipController;
+class StudyCardFlipper extends HookWidget {
   final CardModel? currentCard;
   final String? deckTitle;
   final bool isFlipped;
@@ -22,7 +22,6 @@ class StudyCardFlipper extends StatelessWidget {
 
   const StudyCardFlipper({
     super.key,
-    required this.flipController,
     required this.currentCard,
     this.deckTitle,
     this.isFlipped = false,
@@ -39,6 +38,19 @@ class StudyCardFlipper extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final flipController = useAnimationController(
+      duration: AppDurations.medium,
+      initialValue: isFlipped ? 1.0 : 0.0,
+    );
+
+    useEffect(() {
+      if (isFlipped) {
+        flipController.forward();
+      } else {
+        flipController.reverse();
+      }
+      return null;
+    }, [isFlipped]);
 
     // Natural cubic easing curve for organic 3D flip sensation
     final flipAnimation = CurvedAnimation(

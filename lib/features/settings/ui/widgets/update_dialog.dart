@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
+import '../../../../core/widgets/adaptive_modal.dart';
 import '../../models/update_info.dart';
 import '../../providers/update_notifier.dart';
 import '../../data/desktop_update_service.dart';
@@ -23,9 +24,12 @@ class UpdateDialog extends ConsumerWidget {
     try {
       await m.showDialog(
         context: context,
-        builder: (context) => m.Dialog(
-          backgroundColor: AppColors.transparent,
-          child: UpdateDialog(updateInfo: info),
+        builder: (ctx) => AdaptiveModal.wrapMaterialTheme(
+          ctx,
+          m.Dialog(
+            backgroundColor: AppColors.transparent,
+            child: UpdateDialog(updateInfo: info),
+          ),
         ),
       );
     } finally {

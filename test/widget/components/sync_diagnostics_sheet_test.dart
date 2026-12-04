@@ -1,8 +1,10 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart' as m;
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 import 'package:flanki/core/sync/circuit_breaker.dart';
 import 'package:flanki/core/sync/sync_telemetry_service.dart';
+import 'package:flanki/core/widgets/adaptive_modal.dart';
 import 'package:flanki/features/sync/ui/widgets/sync_diagnostics_sheet.dart';
 import 'package:flanki/l10n/generated/app_localizations.dart';
 
@@ -69,4 +71,80 @@ void main() {
     expect(find.text('145ms'), findsOneWidget);
     expect(find.text('100.0%'), findsOneWidget);
   });
+
+  testWidgets(
+    'AdaptiveModal.show preserves dark-mode foreground text color',
+    (tester) async {
+      SyncTelemetryService.instance.recordCycle(
+        durationMs: 315,
+        isSuccess: true,
+        pushedCount: 0,
+        pulledCount: 8,
+        circuitState: CircuitState.closed,
+      );
+
+      late BuildContext rootContext;
+      await tester.pumpWidget(
+        ProviderScope(
+          child: ShadcnApp(
+            theme: const ThemeData(colorScheme: ColorSchemes.lightZinc),
+            darkTheme: const ThemeData(colorScheme: ColorSchemes.darkZinc),
+            themeMode: ThemeMode.dark,
+            localizationsDelegates: [
+              ...AppLocalizations.localizationsDelegates,
+              m.GlobalMaterialLocalizations.delegate,
+            ],
+            supportedLocales: AppLocalizations.supportedLocales,
+            home: Scaffold(
+              child: Builder(
+                builder: (context) {
+                  rootContext = context;
+                  return const SizedBox.shrink();
+                },
+              ),
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      AdaptiveModal.show(
+        context: rootContext,
+        builder: (_, _) => const SyncDiagnosticsSheet(),
+      );
+      await tester.pumpAndSettle();
+
+      for (final label in [
+        'Sync Diagnostics & Telemetry',
+        '100.0%',
+        'Pushed: 0 | Pulled: 8 | Media: 0',
+      ]) {
+        final ctx = tester.element(find.text(label));
+        final expectedForeground = Theme.of(ctx).colorScheme.foreground;
+        final resolvedColor = DefaultTextStyle.of(ctx).style.color;
+        expect(resolvedColor, expectedForeground, reason: label);
+        expect(
+          resolvedColor!.computeLuminance(),
+          greaterThan(0.5),
+          reason: label,
+        );
+      }
+
+      // Nested m.Dialog inside wrapMaterialTheme must also keep foreground text.
+      m.showDialog<void>(
+        context: rootContext,
+        builder: (ctx) => AdaptiveModal.wrapMaterialTheme(
+          ctx,
+          const m.Dialog(child: Text('Nested Material Dialog Text')),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      final dialogCtx = tester.element(find.text('Nested Material Dialog Text'));
+      final dialogExpected = Theme.of(dialogCtx).colorScheme.foreground;
+      final dialogColor = DefaultTextStyle.of(dialogCtx).style.color;
+      expect(dialogColor, dialogExpected);
+      expect(dialogColor!.computeLuminance(), greaterThan(0.5));
+    },
+  );
 }
