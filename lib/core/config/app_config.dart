@@ -34,8 +34,8 @@ class AppConfig {
     return appMediaBaseDirectory;
   }
 
-  static const String defaultVersion = '1.2.7';
-  static const int defaultBuildNumber = 29;
+  static const String defaultVersion = '1.2.8';
+  static const int defaultBuildNumber = 30;
 
   /// Centralized supported locales and default fallback
   static const String localeCodeVi = 'vi';
