@@ -1975,5 +1975,70 @@
       "count": { "type": "int" }
     }
   },
-  "examWeakGrammarPracticeCta": "Review"
+  "examWeakGrammarPracticeCta": "Review",
+  "studyHubTitle": "TOEIC Study Hub",
+  "studyHubTargetBandLabel": "Target {score}+",
+  "@studyHubTargetBandLabel": {
+    "placeholders": {
+      "score": { "type": "int" }
+    }
+  },
+  "studyHubOverallProgress": "{percent}% ready",
+  "@studyHubOverallProgress": {
+    "placeholders": {
+      "percent": { "type": "int" }
+    }
+  },
+  "studyHubNextActionCta": "Continue now",
+  "studyHubActionVocabDue": "Review {count} due flashcards",
+  "@studyHubActionVocabDue": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "studyHubActionClearGhosts": "Fix {count} grammar mistakes",
+  "@studyHubActionClearGhosts": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "studyHubActionWrongNotebook": "Review {count} exam mistakes",
+  "@studyHubActionWrongNotebook": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "studyHubActionNextGrammar": "Study {title}",
+  "@studyHubActionNextGrammar": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "studyHubActionTakeExam": "Take a TOEIC practice test",
+  "studyHubPillarVocab": "Vocabulary",
+  "studyHubPillarGrammar": "Grammar",
+  "studyHubPillarExam": "Mock Exams",
+  "studyHubVocabMetric": "{mature} mature · {due} due",
+  "@studyHubVocabMetric": {
+    "placeholders": {
+      "mature": { "type": "int" },
+      "due": { "type": "int" }
+    }
+  },
+  "studyHubGrammarMetric": "{done}/{total} exercises",
+  "@studyHubGrammarMetric": {
+    "placeholders": {
+      "done": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "studyHubExamMetric": "Best {score}/{target} · {wrongs} mistakes",
+  "@studyHubExamMetric": {
+    "placeholders": {
+      "score": { "type": "int" },
+      "target": { "type": "int" },
+      "wrongs": { "type": "int" }
+    }
+  },
+  "studyHubBannerCta": "Roadmap"
 }

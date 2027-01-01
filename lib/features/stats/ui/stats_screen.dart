@@ -14,6 +14,7 @@ import 'widgets/stats_heatmap_grid.dart';
 import 'widgets/stats_maturity_card.dart';
 import 'widgets/stats_period_controls.dart';
 import 'widgets/stats_retention_card.dart';
+import 'widgets/toeic_study_hub_card.dart';
 
 /// Displays FSRS retention metrics, activity heatmap, and card maturity status.
 class StatsScreen extends HookConsumerWidget {
@@ -163,6 +164,8 @@ class StatsScreen extends HookConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
+                    ToeicStudyHubCard(isDesktop: isDesktop),
+                    sectionGap,
                     Consumer(
                       builder: (context, ref, _) {
                         final stats = ref.watch(statsNotifierProvider);

@@ -2785,4 +2785,70 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get examWeakGrammarPracticeCta => 'Review';
+
+  @override
+  String get studyHubTitle => 'TOEIC Study Hub';
+
+  @override
+  String studyHubTargetBandLabel(int score) {
+    return 'Target $score+';
+  }
+
+  @override
+  String studyHubOverallProgress(int percent) {
+    return '$percent% ready';
+  }
+
+  @override
+  String get studyHubNextActionCta => 'Continue now';
+
+  @override
+  String studyHubActionVocabDue(int count) {
+    return 'Review $count due flashcards';
+  }
+
+  @override
+  String studyHubActionClearGhosts(int count) {
+    return 'Fix $count grammar mistakes';
+  }
+
+  @override
+  String studyHubActionWrongNotebook(int count) {
+    return 'Review $count exam mistakes';
+  }
+
+  @override
+  String studyHubActionNextGrammar(String title) {
+    return 'Study $title';
+  }
+
+  @override
+  String get studyHubActionTakeExam => 'Take a TOEIC practice test';
+
+  @override
+  String get studyHubPillarVocab => 'Vocabulary';
+
+  @override
+  String get studyHubPillarGrammar => 'Grammar';
+
+  @override
+  String get studyHubPillarExam => 'Mock Exams';
+
+  @override
+  String studyHubVocabMetric(int mature, int due) {
+    return '$mature mature · $due due';
+  }
+
+  @override
+  String studyHubGrammarMetric(int done, int total) {
+    return '$done/$total exercises';
+  }
+
+  @override
+  String studyHubExamMetric(int score, int target, int wrongs) {
+    return 'Best $score/$target · $wrongs mistakes';
+  }
+
+  @override
+  String get studyHubBannerCta => 'Roadmap';
 }

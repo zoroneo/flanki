@@ -841,5 +841,21 @@
   "examToeicTotalScore": "{score} / 990",
   "examWeakGrammarTitle": "Điểm yếu ngữ pháp cần ôn",
   "examWeakGrammarWrongCount": "{count} câu sai",
-  "examWeakGrammarPracticeCta": "Ôn ngay"
+  "examWeakGrammarPracticeCta": "Ôn ngay",
+  "studyHubTitle": "Lộ trình mục tiêu TOEIC",
+  "studyHubTargetBandLabel": "Mục tiêu {score}+",
+  "studyHubOverallProgress": "Đạt {percent}%",
+  "studyHubNextActionCta": "Học tiếp ngay",
+  "studyHubActionVocabDue": "Ôn {count} thẻ từ vựng đến hạn",
+  "studyHubActionClearGhosts": "Xóa {count} lỗi sai ngữ pháp",
+  "studyHubActionWrongNotebook": "Ôn {count} câu sai đề thi",
+  "studyHubActionNextGrammar": "Học tiếp: {title}",
+  "studyHubActionTakeExam": "Làm 1 đề thi thử TOEIC",
+  "studyHubPillarVocab": "Từ vựng",
+  "studyHubPillarGrammar": "Ngữ pháp",
+  "studyHubPillarExam": "Luyện đề",
+  "studyHubVocabMetric": "{mature} thuộc vững · {due} đến hạn",
+  "studyHubGrammarMetric": "{done}/{total} bài tập",
+  "studyHubExamMetric": "Cao nhất {score}/{target} · {wrongs} câu sai",
+  "studyHubBannerCta": "Lộ trình"
 }

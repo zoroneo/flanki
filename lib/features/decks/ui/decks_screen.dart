@@ -23,6 +23,7 @@ import 'widgets/deck_slivers.dart';
 import 'widgets/deck_speed_dial.dart';
 import 'widgets/deck_stats_bar.dart';
 import 'widgets/deck_toolbar.dart';
+import 'widgets/toeic_study_hub_banner.dart';
 import 'widgets/vocab_library_modal.dart';
 
 class DecksScreen extends HookConsumerWidget {
@@ -209,6 +210,8 @@ class DecksScreen extends HookConsumerWidget {
                                   );
                                 },
                               ),
+                              AppGaps.v12,
+                              const ToeicStudyHubBanner(),
                               if (!isDesktop) ...[
                                 AppGaps.v16,
                                 DeckToolbar(

@@ -2784,4 +2784,70 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get examWeakGrammarPracticeCta => 'Ôn ngay';
+
+  @override
+  String get studyHubTitle => 'Lộ trình mục tiêu TOEIC';
+
+  @override
+  String studyHubTargetBandLabel(int score) {
+    return 'Mục tiêu $score+';
+  }
+
+  @override
+  String studyHubOverallProgress(int percent) {
+    return 'Đạt $percent%';
+  }
+
+  @override
+  String get studyHubNextActionCta => 'Học tiếp ngay';
+
+  @override
+  String studyHubActionVocabDue(int count) {
+    return 'Ôn $count thẻ từ vựng đến hạn';
+  }
+
+  @override
+  String studyHubActionClearGhosts(int count) {
+    return 'Xóa $count lỗi sai ngữ pháp';
+  }
+
+  @override
+  String studyHubActionWrongNotebook(int count) {
+    return 'Ôn $count câu sai đề thi';
+  }
+
+  @override
+  String studyHubActionNextGrammar(String title) {
+    return 'Học tiếp: $title';
+  }
+
+  @override
+  String get studyHubActionTakeExam => 'Làm 1 đề thi thử TOEIC';
+
+  @override
+  String get studyHubPillarVocab => 'Từ vựng';
+
+  @override
+  String get studyHubPillarGrammar => 'Ngữ pháp';
+
+  @override
+  String get studyHubPillarExam => 'Luyện đề';
+
+  @override
+  String studyHubVocabMetric(int mature, int due) {
+    return '$mature thuộc vững · $due đến hạn';
+  }
+
+  @override
+  String studyHubGrammarMetric(int done, int total) {
+    return '$done/$total bài tập';
+  }
+
+  @override
+  String studyHubExamMetric(int score, int target, int wrongs) {
+    return 'Cao nhất $score/$target · $wrongs câu sai';
+  }
+
+  @override
+  String get studyHubBannerCta => 'Lộ trình';
 }

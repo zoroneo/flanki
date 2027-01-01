@@ -4951,6 +4951,102 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Review'**
   String get examWeakGrammarPracticeCta;
+
+  /// No description provided for @studyHubTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'TOEIC Study Hub'**
+  String get studyHubTitle;
+
+  /// No description provided for @studyHubTargetBandLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Target {score}+'**
+  String studyHubTargetBandLabel(int score);
+
+  /// No description provided for @studyHubOverallProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent}% ready'**
+  String studyHubOverallProgress(int percent);
+
+  /// No description provided for @studyHubNextActionCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue now'**
+  String get studyHubNextActionCta;
+
+  /// No description provided for @studyHubActionVocabDue.
+  ///
+  /// In en, this message translates to:
+  /// **'Review {count} due flashcards'**
+  String studyHubActionVocabDue(int count);
+
+  /// No description provided for @studyHubActionClearGhosts.
+  ///
+  /// In en, this message translates to:
+  /// **'Fix {count} grammar mistakes'**
+  String studyHubActionClearGhosts(int count);
+
+  /// No description provided for @studyHubActionWrongNotebook.
+  ///
+  /// In en, this message translates to:
+  /// **'Review {count} exam mistakes'**
+  String studyHubActionWrongNotebook(int count);
+
+  /// No description provided for @studyHubActionNextGrammar.
+  ///
+  /// In en, this message translates to:
+  /// **'Study {title}'**
+  String studyHubActionNextGrammar(String title);
+
+  /// No description provided for @studyHubActionTakeExam.
+  ///
+  /// In en, this message translates to:
+  /// **'Take a TOEIC practice test'**
+  String get studyHubActionTakeExam;
+
+  /// No description provided for @studyHubPillarVocab.
+  ///
+  /// In en, this message translates to:
+  /// **'Vocabulary'**
+  String get studyHubPillarVocab;
+
+  /// No description provided for @studyHubPillarGrammar.
+  ///
+  /// In en, this message translates to:
+  /// **'Grammar'**
+  String get studyHubPillarGrammar;
+
+  /// No description provided for @studyHubPillarExam.
+  ///
+  /// In en, this message translates to:
+  /// **'Mock Exams'**
+  String get studyHubPillarExam;
+
+  /// No description provided for @studyHubVocabMetric.
+  ///
+  /// In en, this message translates to:
+  /// **'{mature} mature · {due} due'**
+  String studyHubVocabMetric(int mature, int due);
+
+  /// No description provided for @studyHubGrammarMetric.
+  ///
+  /// In en, this message translates to:
+  /// **'{done}/{total} exercises'**
+  String studyHubGrammarMetric(int done, int total);
+
+  /// No description provided for @studyHubExamMetric.
+  ///
+  /// In en, this message translates to:
+  /// **'Best {score}/{target} · {wrongs} mistakes'**
+  String studyHubExamMetric(int score, int target, int wrongs);
+
+  /// No description provided for @studyHubBannerCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Roadmap'**
+  String get studyHubBannerCta;
 }
 
 class _AppLocalizationsDelegate
