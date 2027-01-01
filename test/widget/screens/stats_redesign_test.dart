@@ -8,6 +8,7 @@ import 'package:flanki/core/widgets/flanki_animated_emoji.dart';
 import 'package:flanki/core/widgets/flanki_filter_chip.dart';
 import 'package:flanki/features/settings/providers/settings_notifier.dart';
 import 'package:flanki/features/stats/providers/stats_notifier.dart';
+import 'package:flanki/features/stats/providers/toeic_study_hub_provider.dart';
 import 'package:flanki/features/stats/ui/stats_screen.dart';
 import 'package:flanki/features/stats/ui/widgets/stats_heatmap_grid.dart';
 import 'package:flanki/features/stats/ui/widgets/stats_maturity_card.dart';
@@ -89,6 +90,22 @@ Widget _buildStatsHarness({
       studySettingsProvider.overrideWith(
         () => _FakeSettingsNotifier(
           StudySettings(desiredRetention: desiredRetention),
+        ),
+      ),
+      toeicStudyHubProvider.overrideWithValue(
+        computeToeicStudyHubSummary(
+          band: ToeicTargetBand.band650,
+          decks: const [],
+          matureCards: statsNotifier.initialData.matureCardsCount,
+          totalCards: statsNotifier.initialData.totalTrackedCards,
+          grammarCompletedExercises: 0,
+          grammarTotalExercises: 0,
+          grammarGhostCount: 0,
+          nextUnitId: null,
+          nextUnitTitle: null,
+          nextLessonId: null,
+          bestToeicScore: 0,
+          unmasteredWrongs: 0,
         ),
       ),
     ],

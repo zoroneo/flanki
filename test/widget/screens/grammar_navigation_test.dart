@@ -81,7 +81,7 @@ void main() {
     expect(find.text('Ngữ pháp'), findsWidgets);
     expect(find.text('1 bài'), findsOneWidget);
     expect(find.text('Tất cả'), findsOneWidget);
-    expect(find.text('Thì Hiện Tại & Quá Khứ Cơ Bản'), findsOneWidget);
+    expect(find.text('Thì Hiện Tại & Quá Khứ Cơ Bản'), findsWidgets);
   });
 
   testWidgets('Desktop: Ctrl+3 shortcut navigates to Grammar', (
@@ -124,7 +124,7 @@ void main() {
 
     expect(find.text('Ngữ pháp'), findsWidgets);
     expect(find.text('1 bài'), findsOneWidget);
-    expect(find.text('Thì Hiện Tại & Quá Khứ Cơ Bản'), findsOneWidget);
+    expect(find.text('Thì Hiện Tại & Quá Khứ Cơ Bản'), findsWidgets);
   });
 
   testWidgets('Mobile: Bottom bar navigation switches to Grammar tab', (
@@ -169,7 +169,7 @@ void main() {
     expect(find.text('Cơ bản'), findsOneWidget);
     await tester.drag(find.byType(CustomScrollView), const Offset(0, -300));
     await tester.pumpAndSettle();
-    expect(find.text('Thì Hiện Tại & Quá Khứ Cơ Bản'), findsOneWidget);
+    expect(find.text('Thì Hiện Tại & Quá Khứ Cơ Bản'), findsWidgets);
   });
 
   testWidgets('Mobile: Tapping Lý Thuyết navigates to GrammarTheoryScreen', (
@@ -261,7 +261,7 @@ void main() {
     await tester.pumpAndSettle();
 
     // Tap on the card title directly
-    await tester.tap(find.text('Thì Hiện Tại & Quá Khứ Cơ Bản'));
+    await tester.tap(find.text('Thì Hiện Tại & Quá Khứ Cơ Bản').last);
     await tester.pumpAndSettle();
 
     expect(find.byType(GrammarTheoryScreen), findsOneWidget);

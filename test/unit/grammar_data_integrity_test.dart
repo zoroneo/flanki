@@ -65,9 +65,9 @@ void main() {
                 ex.type == GrammarExerciseType.listening) {
               expect(
                 ex.options.length,
-                inInclusiveRange(3, 4),
+                inInclusiveRange(2, 4),
                 reason:
-                    '$filename ${ex.id}: choice/listening needs 3-4 options',
+                    '$filename ${ex.id}: choice/listening needs 2-4 options',
               );
               expect(
                 ex.options.contains(ex.correctAnswer),

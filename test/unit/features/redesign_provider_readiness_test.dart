@@ -276,6 +276,8 @@ void main() {
     test(
       'ExamCatalog, WrongNotebook enrichment, and Drill mode work',
       () async {
+        final sessionSub = container.listen(examSessionProvider, (_, _) {});
+        addTearDown(sessionSub.close);
         final sessionNotifier = container.read(examSessionProvider.notifier);
         await sessionNotifier.initSession('jlpt_n3_mock_01');
         final questions = container.read(examSessionProvider).questions;
