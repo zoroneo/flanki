@@ -66,6 +66,111 @@
   ],
   "exercises": [
     {
+      "id": "unit-02-passive-voice_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Thể Chủ động):<br/>A man ______ purchasing an item.",
+      "options": [
+        "is",
+        "are"
+      ],
+      "correctAnswer": "is",
+      "explanation": {
+        "translation": "Một người đàn ông đang mua một món đồ (phía sau động từ có tân ngữ 'an item').",
+        "keySignal": "Áp dụng quy tắc: Thể Chủ động",
+        "rule": "Chủ ngữ thực hiện hành động; phía sau động từ CÓ Tân ngữ (Object).",
+        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: A man is purchasing an item.",
+        "distractorBreakdown": {
+          "is": "Đúng cấu trúc \"Thể Chủ động\".",
+          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-02-passive-voice_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Thể Bị động):<br/>An item ______ being purchased by a customer.",
+      "options": [
+        "are",
+        "is"
+      ],
+      "correctAnswer": "is",
+      "explanation": {
+        "translation": "Một món đồ đang được mua bởi một khách hàng (phía sau không có tân ngữ trực tiếp).",
+        "keySignal": "Áp dụng quy tắc: Thể Bị động",
+        "rule": "Chủ ngữ chịu tác động của hành động; phía sau động từ KHÔNG có Tân ngữ (thường theo sau bởi by / to V / giới từ).",
+        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: An item is being purchased by a customer.",
+        "distractorBreakdown": {
+          "is": "Đúng cấu trúc \"Thể Bị động\".",
+          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-02-passive-voice_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Bản chất &amp; Công thức cốt lõi</b>: Với dấu hiệu <i>vegetables ______ organically</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "that are grown",
+        "that grows"
+      ],
+      "correctAnswer": "that are grown",
+      "explanation": {
+        "translation": "Trước tình trạng ngộ độc thực phẩm gia tăng, nhiều người tiêu dùng đã chuyển sang dùng các loại rau được trồng theo phương pháp hữu cơ.",
+        "keySignal": "vegetables ______ organically",
+        "rule": "Danh từ chỉ vật/sản phẩm (vegetables) làm tiền ngữ cho mệnh đề quan hệ + trạng từ chỉ cách thức (organically) -> dùng thể bị động (be + V3/ed) và chia động từ số nhiều theo danh từ chính.",
+        "whyCorrect": "Tiền ngữ \"vegetables\" là danh từ số nhiều chỉ đối tượng được con người canh tác (\"trồng theo phương pháp hữu cơ\"), nên động từ trong mệnh đề quan hệ phải ở dạng bị động số nhiều…",
+        "distractorBreakdown": {
+          "that are grown": "Tiền ngữ \"vegetables\" là danh từ số nhiều chỉ đối tượng được con người canh tác (\"trồng theo phương pháp hữu cơ\"), nên động từ trong mệnh đề quan hệ phải ở dạng bị động số nhiều…",
+          "that grows": "Không khớp với dấu hiệu \"vegetables ______ organically\"."
+        }
+      }
+    },
+    {
+      "id": "unit-02-passive-voice_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Phân loại 2 nhóm thì Bị động</b>: Với dấu hiệu <i>Carbon dioxide ____ as one of the main contributors</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "had identified",
+        "has been identified"
+      ],
+      "correctAnswer": "has been identified",
+      "explanation": {
+        "translation": "Khí carbon dioxide đã được xác định là một trong những tác nhân chính gây ra hiệu ứng nhà kính.",
+        "keySignal": "Carbon dioxide ____ as one of the main contributors",
+        "rule": "Cấu trúc bị động: be identified as + N (được xác định là...). Dùng hiện tại hoàn thành bị động (has been + V3/ed) cho kết quả nghiên cứu đến hiện tại.",
+        "whyCorrect": "Chủ ngữ \"Carbon dioxide\" là danh từ không đếm được (số ít) và chịu tác động của động từ \"identify\" (được xác định là), câu không có mốc quá khứ nào để lùi về quá khứ hoàn thành…",
+        "distractorBreakdown": {
+          "has been identified": "Chủ ngữ \"Carbon dioxide\" là danh từ không đếm được (số ít) và chịu tác động của động từ \"identify\" (được xác định là), câu không có mốc quá khứ nào để lùi về quá khứ hoàn thành…",
+          "had identified": "Không khớp với dấu hiệu \"Carbon dioxide ____ as one of the main contributors\"."
+        }
+      }
+    },
+    {
+      "id": "unit-02-passive-voice_w05_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Cách nhận biết Chủ động vs. Bị động (mẹo TOEIC)</b>: Với dấu hiệu <i>The payments ... should ____ within 10 days</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "be received",
+        "receive"
+      ],
+      "correctAnswer": "be received",
+      "explanation": {
+        "translation": "Các khoản thanh toán cho nhà mới cần được nhận trong vòng 10 ngày kể từ ngày ký hợp đồng.",
+        "keySignal": "The payments ... should ____ within 10 days",
+        "rule": "Bị động với động từ khuyết thiếu (Modal Verbs): Modal + be + V3/ed.",
+        "whyCorrect": "Chủ ngữ \"The payments\" là vật (được nhận) và phía trước có động từ khuyết thiếu \"should\" nên sau đó phải điền \"be + V3/ed\" là \"be received\".",
+        "distractorBreakdown": {
+          "be received": "Chủ ngữ \"The payments\" là vật (được nhận) và phía trước có động từ khuyết thiếu \"should\" nên sau đó phải điền \"be + V3/ed\" là \"be received\".",
+          "receive": "Không khớp với dấu hiệu \"The payments ... should ____ within 10 days\"."
+        }
+      }
+    },
+    {
       "type": "choice",
       "difficulty": 1,
       "prompt": "The headmaster has decided that three lecture halls ____ in our school next semester.",
@@ -1048,6 +1153,80 @@
         }
       },
       "id": "ex_41"
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-02-passive-voice-ml-01",
+      "title": "Thể Chủ động",
+      "summary": "Chủ ngữ thực hiện hành động; phía sau động từ CÓ Tân ngữ (Object).",
+      "example": "A man is purchasing an item.",
+      "exampleBreakdown": "Một người đàn ông đang mua một món đồ (phía sau động từ có tân ngữ 'an item'). · Dấu hiệu: Ms. Allen easily _______ the red suitcase ... when ... officers showed it",
+      "tip": "Chủ ngữ thực hiện hành động; phía sau động từ CÓ Tân ngữ (Object).",
+      "exerciseIds": [
+        "unit-02-passive-voice_w01_01",
+        "ex_37",
+        "ex_28",
+        "ex_01"
+      ]
+    },
+    {
+      "id": "unit-02-passive-voice-ml-02",
+      "title": "Thể Bị động",
+      "summary": "Chủ ngữ chịu tác động của hành động; phía sau động từ KHÔNG có Tân ngữ (thường theo sau bởi by / to V / giới từ).",
+      "example": "An item is being purchased by a customer.",
+      "exampleBreakdown": "Một món đồ đang được mua bởi một khách hàng (phía sau không có tân ngữ trực tiếp). · Dấu hiệu: The price ... has been _______ by 40%",
+      "tip": "Chủ ngữ chịu tác động của hành động; phía sau động từ KHÔNG có Tân ngữ (thường theo sau bởi by / to V / giới từ).",
+      "exerciseIds": [
+        "unit-02-passive-voice_w02_01",
+        "ex_16",
+        "ex_34",
+        "ex_36",
+        "ex_02"
+      ]
+    },
+    {
+      "id": "unit-02-passive-voice-ml-03",
+      "title": "Bản chất & Công thức cốt lõi",
+      "summary": "Cấu trúc cốt lõi của thể bị động luôn là BE + V3/Ved (trong đó động từ be chia theo thì tương ứng của câu).",
+      "example": "Trước tình trạng ngộ độc thực phẩm gia tăng, nhiều người tiêu dùng đã chuyển sang dùng các loại rau được trồng theo phương pháp hữu cơ.",
+      "exampleBreakdown": "Trước tình trạng ngộ độc thực phẩm gia tăng, nhiều người tiêu dùng đã chuyển sang dùng các loại rau được trồng theo phương pháp hữu cơ. · Dấu hiệu: vegetables ______ organically",
+      "tip": "Danh từ chỉ vật/sản phẩm (vegetables) làm tiền ngữ cho mệnh đề quan hệ + trạng từ chỉ cách thức (organically) -> dùng thể bị động (be + V3/ed) và chia động từ số nhiều theo danh…",
+      "exerciseIds": [
+        "unit-02-passive-voice_w03_01",
+        "ex_14",
+        "ex_04",
+        "ex_22"
+      ]
+    },
+    {
+      "id": "unit-02-passive-voice-ml-04",
+      "title": "Phân loại 2 nhóm thì Bị động",
+      "summary": "- Nhóm I — Bị động thì Đơn: Dùng BE + V3/Ved (Hiện tại đơn, Quá khứ đơn, Tương lai đơn, Hiện tại hoàn thành, Quá khứ hoàn thành, Tương lai hoàn thành — các thì hoàn thành có thêm BEEN trước V3/Ved). - Nhóm II — Bị động thì Tiếp diễn: Chèn thêm BEING trước V3/Ved ( BE + BEING + V3/Ved ).",
+      "example": "Khí carbon dioxide đã được xác định là một trong những tác nhân chính gây ra hiệu ứng nhà kính.",
+      "exampleBreakdown": "Khí carbon dioxide đã được xác định là một trong những tác nhân chính gây ra hiệu ứng nhà kính. · Dấu hiệu: Carbon dioxide ____ as one of the main contributors",
+      "tip": "Cấu trúc bị động: be identified as + N (được xác định là...). Dùng hiện tại hoàn thành bị động (has been + V3/ed) cho kết quả nghiên cứu đến hiện tại.",
+      "exerciseIds": [
+        "unit-02-passive-voice_w04_01",
+        "ex_05",
+        "ex_30",
+        "ex_41",
+        "ex_23"
+      ]
+    },
+    {
+      "id": "unit-02-passive-voice-ml-05",
+      "title": "Cách nhận biết Chủ động vs. Bị động (mẹo TOEIC)",
+      "summary": "- V chủ động + Object (phía sau có Tân ngữ). Ví dụ: A man is purchasing an item. - V bị động (phía sau không có Tân ngữ). Ví dụ: An item is being purchased.",
+      "example": "Các khoản thanh toán cho nhà mới cần được nhận trong vòng 10 ngày kể từ ngày ký hợp đồng.",
+      "exampleBreakdown": "Các khoản thanh toán cho nhà mới cần được nhận trong vòng 10 ngày kể từ ngày ký hợp đồng. · Dấu hiệu: The payments ... should ____ within 10 days",
+      "tip": "Bị động với động từ khuyết thiếu (Modal Verbs): Modal + be + V3/ed.",
+      "exerciseIds": [
+        "unit-02-passive-voice_w05_01",
+        "ex_07",
+        "ex_03",
+        "ex_06"
+      ]
     }
   ]
 }

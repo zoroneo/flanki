@@ -55,6 +55,90 @@
   ],
   "exercises": [
     {
+      "id": "unit-22-causative-verbs_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Cầu khiến Chủ động):<br/>______ director had the intern prepare the slides. / She got the vendor to sign the NDA.",
+      "options": [
+        "The",
+        "a"
+      ],
+      "correctAnswer": "The",
+      "explanation": {
+        "translation": "Giám đốc giao thực tập sinh chuẩn bị slide. / Cô ấy thuyết phục nhà cung cấp ký NDA.",
+        "keySignal": "Áp dụng quy tắc: Cầu khiến Chủ động",
+        "rule": "Tân ngữ là NGƯỜI/ĐƠN VỊ trực tiếp làm: have/make/let + Người + V_bare; riêng get + Người + to-V.",
+        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: The director had the intern prepare the slides. / She got the vendor to sign the NDA.",
+        "distractorBreakdown": {
+          "The": "Đúng cấu trúc \"Cầu khiến Chủ động\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-22-causative-verbs_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Cầu khiến Bị động):<br/>The director had the slides prepared. / She got the NDA signed ______ noon.",
+      "options": [
+        "ago",
+        "before"
+      ],
+      "correctAnswer": "before",
+      "explanation": {
+        "translation": "Giám đốc nhờ chuẩn bị xong bộ slide. / Cô ấy lo xong việc ký NDA trước trưa.",
+        "keySignal": "Áp dụng quy tắc: Cầu khiến Bị động",
+        "rule": "Tân ngữ là VẬT/VIỆC chịu tác động (không cần nêu người làm): have/get + Vật + V3/ed.",
+        "whyCorrect": "Đáp án đúng là \"before\" theo mẫu câu: The director had the slides prepared. / She got the NDA signed before noon.",
+        "distractorBreakdown": {
+          "before": "Đúng cấu trúc \"Cầu khiến Bị động\".",
+          "ago": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-22-causative-verbs_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Thể cầu khiến – Cơ bản</b>: Với dấu hiệu <i>Động từ cầu khiến will let + tân ngữ chỉ người staff .</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "work",
+        "to work"
+      ],
+      "correctAnswer": "work",
+      "explanation": {
+        "translation": "Trong thời gian cải tạo văn phòng, ban quản lý sẽ cho phép nhân viên làm việc từ xa vào mỗi thứ Tư và thứ Sáu.",
+        "keySignal": "Động từ cầu khiến will let + tân ngữ chỉ người staff .",
+        "rule": "Cầu khiến cho phép với let : S + let + Người + V_bare .",
+        "whyCorrect": "work là động từ nguyên mẫu không to , phù hợp chuẩn xác với cấu trúc will let + staff + V_bare .",
+        "distractorBreakdown": {
+          "work": "work là động từ nguyên mẫu không to , phù hợp chuẩn xác với cấu trúc will let + staff + V_bare .",
+          "to work": "Không khớp với dấu hiệu \"Động từ cầu khiến will let + tân ngữ chỉ người staff .\"."
+        }
+      }
+    },
+    {
+      "id": "unit-22-causative-verbs_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Thể cầu khiến – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Động từ had + cụm danh từ chỉ vật all of its outdated desktop computers on the fourth floor .</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "replace",
+        "replaced"
+      ],
+      "correctAnswer": "replaced",
+      "explanation": {
+        "translation": "Chi nhánh khu vực đã cho thay thế toàn bộ số máy tính để bàn lỗi thời ở tầng bốn trong dịp cuối tuần.",
+        "keySignal": "Động từ had + cụm danh từ chỉ vật all of its outdated desktop computers on the fourth floor .",
+        "rule": "Khi tân ngữ dài kèm cụm giới từ ( on the fourth floor ), xác định danh từ trung tâm ( computers = Vật) để chia have + Vật + V3/ed .",
+        "whyCorrect": "replaced là quá khứ phân từ ( V3/ed ), khớp chuẩn xác cấu trúc cầu khiến bị động với tân ngữ vật desktop computers .",
+        "distractorBreakdown": {
+          "replaced": "replaced là quá khứ phân từ ( V3/ed ), khớp chuẩn xác cấu trúc cầu khiến bị động với tân ngữ vật desktop computers .",
+          "replace": "Không khớp với dấu hiệu \"Động từ had + cụm danh từ chỉ vật all of its outdated desktop computers on the fourth floor .\"."
+        }
+      }
+    },
+    {
       "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
@@ -533,6 +617,66 @@
           "require": "<b>Sai cấu trúc:</b> Động từ <code>require</code> bắt buộc đi với <code>to-V</code> (<i>require an external engineer to calibrate</i>)."
         }
       }
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-22-causative-verbs-ml-01",
+      "title": "Cầu khiến Chủ động",
+      "summary": "Tân ngữ là NGƯỜI/ĐƠN VỊ trực tiếp làm: have/make/let + Người + V_bare; riêng get + Người + to-V.",
+      "example": "The director had the intern prepare the slides. / She got the vendor to sign the NDA.",
+      "exampleBreakdown": "Giám đốc giao thực tập sinh chuẩn bị slide. / Cô ấy thuyết phục nhà cung cấp ký NDA. · Dấu hiệu: Cụm động từ nguyên mẫu có to to revise sau tân ngữ người the freelance designer .",
+      "tip": "Tân ngữ là NGƯỜI/ĐƠN VỊ trực tiếp làm: have/make/let + Người + V_bare; riêng get + Người + to-V.",
+      "exerciseIds": [
+        "unit-22-causative-verbs_w01_01",
+        "ex_07",
+        "ex_01",
+        "ex_02",
+        "ex_03"
+      ]
+    },
+    {
+      "id": "unit-22-causative-verbs-ml-02",
+      "title": "Cầu khiến Bị động",
+      "summary": "Tân ngữ là VẬT/VIỆC chịu tác động (không cần nêu người làm): have/get + Vật + V3/ed.",
+      "example": "The director had the slides prepared. / She got the NDA signed before noon.",
+      "exampleBreakdown": "Giám đốc nhờ chuẩn bị xong bộ slide. / Cô ấy lo xong việc ký NDA trước trưa. · Dấu hiệu: Động từ get + tân ngữ chỉ vật the signed lease agreement .",
+      "tip": "Tân ngữ là VẬT/VIỆC chịu tác động (không cần nêu người làm): have/get + Vật + V3/ed.",
+      "exerciseIds": [
+        "unit-22-causative-verbs_w02_01",
+        "ex_06",
+        "ex_11",
+        "ex_05",
+        "ex_17"
+      ]
+    },
+    {
+      "id": "unit-22-causative-verbs-ml-03",
+      "title": "Thể cầu khiến – Cơ bản",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Thể cầu khiến.",
+      "example": "Trong thời gian cải tạo văn phòng, ban quản lý sẽ cho phép nhân viên làm việc từ xa vào mỗi thứ Tư và thứ Sáu.",
+      "exampleBreakdown": "Trong thời gian cải tạo văn phòng, ban quản lý sẽ cho phép nhân viên làm việc từ xa vào mỗi thứ Tư và thứ Sáu. · Dấu hiệu: Động từ cầu khiến will let + tân ngữ chỉ người staff .",
+      "tip": "Cầu khiến cho phép với let : S + let + Người + V_bare .",
+      "exerciseIds": [
+        "unit-22-causative-verbs_w03_01",
+        "ex_04",
+        "ex_08",
+        "ex_09"
+      ]
+    },
+    {
+      "id": "unit-22-causative-verbs-ml-04",
+      "title": "Thể cầu khiến – Nhận diện dấu hiệu",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Thể cầu khiến.",
+      "example": "Chi nhánh khu vực đã cho thay thế toàn bộ số máy tính để bàn lỗi thời ở tầng bốn trong dịp cuối tuần.",
+      "exampleBreakdown": "Chi nhánh khu vực đã cho thay thế toàn bộ số máy tính để bàn lỗi thời ở tầng bốn trong dịp cuối tuần. · Dấu hiệu: Động từ had + cụm danh từ chỉ vật all of its outdated desktop computers on the fourth floor .",
+      "tip": "Khi tân ngữ dài kèm cụm giới từ ( on the fourth floor ), xác định danh từ trung tâm ( computers = Vật) để chia have + Vật + V3/ed .",
+      "exerciseIds": [
+        "unit-22-causative-verbs_w04_01",
+        "ex_10",
+        "ex_12",
+        "ex_13"
+      ]
     }
   ]
 }

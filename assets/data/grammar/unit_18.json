@@ -55,6 +55,90 @@
   ],
   "exercises": [
     {
+      "id": "unit-18-articles_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (A / An (Mạo từ bất định)):<br/>Please attach ______ receipt to your monthly expense report.",
+      "options": [
+        "a",
+        "an"
+      ],
+      "correctAnswer": "a",
+      "explanation": {
+        "translation": "Vui lòng đính kèm một hóa đơn vào báo cáo chi phí hàng tháng (bất kỳ hóa đơn hợp lệ nào, không chỉ đích danh một tờ cụ thể).",
+        "keySignal": "Áp dụng quy tắc: A / An (Mạo từ bất định)",
+        "rule": "Chỉ đi với danh từ đếm được số ít; dùng khi nhắc lần đầu, chỉ một đơn vị bất kỳ hoặc nghề nghiệp/chức danh chung, người nghe chưa xác định được cá thể nào cụ thể.",
+        "whyCorrect": "Đáp án đúng là \"a\" theo mẫu câu: Please attach a receipt to your monthly expense report.",
+        "distractorBreakdown": {
+          "a": "Đúng cấu trúc \"A / An (Mạo từ bất định)\".",
+          "an": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-18-articles_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (The (Mạo từ xác định)):<br/>Please attach ______ receipt from yesterday&#x27;s client dinner.",
+      "options": [
+        "a",
+        "the"
+      ],
+      "correctAnswer": "the",
+      "explanation": {
+        "translation": "Vui lòng đính kèm tờ hóa đơn của bữa tối tiếp khách hôm qua (đối tượng cụ thể đã được xác định rõ qua cụm giới từ phía sau).",
+        "keySignal": "Áp dụng quy tắc: The (Mạo từ xác định)",
+        "rule": "Đi được với mọi loại danh từ (số ít, số nhiều, không đếm được); dùng khi đối tượng đã được xác định qua ngữ cảnh, nhắc lại lần hai, cụm bổ nghĩa phía sau hoặc mang tính duy nhất.",
+        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: Please attach the receipt from yesterday's client dinner.",
+        "distractorBreakdown": {
+          "the": "Đúng cấu trúc \"The (Mạo từ xác định)\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-18-articles_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Mạo từ – Cơ bản</b>: Với dấu hiệu <i>Danh từ chỉ đơn vị thời gian hour đứng ngay trước later than scheduled .</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "an",
+        "a"
+      ],
+      "correctAnswer": "an",
+      "explanation": {
+        "translation": "Do công trình thi công cao tốc dày đặc gần cảng, chuyến hàng vận tải đã đến muộn hơn một giờ so với lịch trình.",
+        "keySignal": "Danh từ chỉ đơn vị thời gian hour đứng ngay trước later than scheduled .",
+        "rule": "Các từ có âm h câm ở đầu ( hour, honor, honest, heir ) bắt đầu bằng âm nguyên âm nên luôn đi kèm an .",
+        "whyCorrect": "\"hour\" có chữ \"h\" câm, phát âm là /ˈaʊər/, và trong cụm chỉ mức chênh lệch thời gian \"an hour later\", đáp án đúng là an .",
+        "distractorBreakdown": {
+          "an": "\"hour\" có chữ \"h\" câm, phát âm là /ˈaʊər/, và trong cụm chỉ mức chênh lệch thời gian \"an hour later\", đáp án đúng là an .",
+          "a": "Không khớp với dấu hiệu \"Danh từ chỉ đơn vị thời gian hour đứng ngay trước later than scheduled .\"."
+        }
+      }
+    },
+    {
+      "id": "unit-18-articles_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Mạo từ – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Giới từ chỉ phương thức liên lạc by đứng ngay trước chỗ trống.</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "an email",
+        "email"
+      ],
+      "correctAnswer": "email",
+      "explanation": {
+        "translation": "Mọi thay đổi về lịch trình phải được xác nhận bằng văn bản qua email ít nhất 48 giờ trước giờ khởi hành.",
+        "keySignal": "Giới từ chỉ phương thức liên lạc by đứng ngay trước chỗ trống.",
+        "rule": "Sau giới từ by khi chỉ phương thức giao thông hoặc kênh truyền tin nói chung ( by email, by phone, by train, by air ), áp dụng Zero Article (không dùng mạo từ).",
+        "whyCorrect": "Cụm chuẩn xác trong giao tiếp công sở chỉ phương thức liên lạc là \"by email\" (không mạo từ), nên chọn email .",
+        "distractorBreakdown": {
+          "email": "Cụm chuẩn xác trong giao tiếp công sở chỉ phương thức liên lạc là \"by email\" (không mạo từ), nên chọn email .",
+          "an email": "Không khớp với dấu hiệu \"Giới từ chỉ phương thức liên lạc by đứng ngay trước chỗ trống.\"."
+        }
+      }
+    },
+    {
       "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
@@ -533,6 +617,66 @@
           "Japaneses": "Sai hình thái từ: Từ \"Japanese\" không thêm đuôi \"-s\" dù chỉ ngôn ngữ hay người Nhật."
         }
       }
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-18-articles-ml-01",
+      "title": "A / An (Mạo từ bất định)",
+      "summary": "Chỉ đi với danh từ đếm được số ít; dùng khi nhắc lần đầu, chỉ một đơn vị bất kỳ hoặc nghề nghiệp/chức danh chung, người nghe chưa xác định được cá thể nào cụ thể.",
+      "example": "Please attach a receipt to your monthly expense report.",
+      "exampleBreakdown": "Vui lòng đính kèm một hóa đơn vào báo cáo chi phí hàng tháng (bất kỳ hóa đơn hợp lệ nào, không chỉ đích danh một tờ cụ thể). · Dấu hiệu: Cụm danh từ đếm được số ít MBA degree đứng ngay sau chỗ trống, đi kèm vế song song from an accredited…",
+      "tip": "Chỉ đi với danh từ đếm được số ít; dùng khi nhắc lần đầu, chỉ một đơn vị bất kỳ hoặc nghề nghiệp/chức danh chung, người nghe chưa xác định được cá thể nào cụ thể.",
+      "exerciseIds": [
+        "unit-18-articles_w01_01",
+        "ex_01",
+        "ex_15",
+        "ex_19",
+        "ex_02"
+      ]
+    },
+    {
+      "id": "unit-18-articles-ml-02",
+      "title": "The (Mạo từ xác định)",
+      "summary": "Đi được với mọi loại danh từ (số ít, số nhiều, không đếm được); dùng khi đối tượng đã được xác định qua ngữ cảnh, nhắc lại lần hai, cụm bổ nghĩa phía sau hoặc mang tính duy nhất.",
+      "example": "Please attach the receipt from yesterday's client dinner.",
+      "exampleBreakdown": "Vui lòng đính kèm tờ hóa đơn của bữa tối tiếp khách hôm qua (đối tượng cụ thể đã được xác định rõ qua cụm giới từ phía sau). · Dấu hiệu: Cụm bổ ngữ xác định số ít phía sau: as the company's sole public relations partner (đối tác duy nhất).",
+      "tip": "Đi được với mọi loại danh từ (số ít, số nhiều, không đếm được); dùng khi đối tượng đã được xác định qua ngữ cảnh, nhắc lại lần hai, cụm bổ nghĩa phía sau hoặc mang tính duy nhất.",
+      "exerciseIds": [
+        "unit-18-articles_w02_01",
+        "ex_13",
+        "ex_08",
+        "ex_03",
+        "ex_05"
+      ]
+    },
+    {
+      "id": "unit-18-articles-ml-03",
+      "title": "Mạo từ – Cơ bản",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Mạo từ.",
+      "example": "Do công trình thi công cao tốc dày đặc gần cảng, chuyến hàng vận tải đã đến muộn hơn một giờ so với lịch trình.",
+      "exampleBreakdown": "Do công trình thi công cao tốc dày đặc gần cảng, chuyến hàng vận tải đã đến muộn hơn một giờ so với lịch trình. · Dấu hiệu: Danh từ chỉ đơn vị thời gian hour đứng ngay trước later than scheduled .",
+      "tip": "Các từ có âm h câm ở đầu ( hour, honor, honest, heir ) bắt đầu bằng âm nguyên âm nên luôn đi kèm an .",
+      "exerciseIds": [
+        "unit-18-articles_w03_01",
+        "ex_04",
+        "ex_06",
+        "ex_07"
+      ]
+    },
+    {
+      "id": "unit-18-articles-ml-04",
+      "title": "Mạo từ – Nhận diện dấu hiệu",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Mạo từ.",
+      "example": "Mọi thay đổi về lịch trình phải được xác nhận bằng văn bản qua email ít nhất 48 giờ trước giờ khởi hành.",
+      "exampleBreakdown": "Mọi thay đổi về lịch trình phải được xác nhận bằng văn bản qua email ít nhất 48 giờ trước giờ khởi hành. · Dấu hiệu: Giới từ chỉ phương thức liên lạc by đứng ngay trước chỗ trống.",
+      "tip": "Sau giới từ by khi chỉ phương thức giao thông hoặc kênh truyền tin nói chung ( by email, by phone, by train, by air ), áp dụng Zero Article (không dùng mạo từ).",
+      "exerciseIds": [
+        "unit-18-articles_w04_01",
+        "ex_09",
+        "ex_10",
+        "ex_11"
+      ]
     }
   ]
 }

@@ -55,6 +55,90 @@
   ],
   "exercises": [
     {
+      "id": "unit-24-inversion-and-cleft_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Đảo ngữ Phủ định):<br/>Never have we missed ______ quarterly shipment deadline.",
+      "options": [
+        "a",
+        "an"
+      ],
+      "correctAnswer": "a",
+      "explanation": {
+        "translation": "Nhấn mạnh sắc thái phủ định, hiếm gặp hoặc giới hạn điều kiện; bắt buộc đưa trợ động từ lên trước chủ ngữ ( Aux + S + V ) tại mệnh đề chính.",
+        "keySignal": "Áp dụng quy tắc: Đảo ngữ Phủ định",
+        "rule": "Đảo Aux + S + V để nhấn mạnh phủ định hoặc điều kiện duy nhất",
+        "whyCorrect": "Đáp án đúng là \"a\" theo mẫu câu: Never have we missed a quarterly shipment deadline.",
+        "distractorBreakdown": {
+          "a": "Đúng cấu trúc \"Đảo ngữ Phủ định\".",
+          "an": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-24-inversion-and-cleft_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Câu chẻ Nhấn mạnh):<br/>It ______ the logistics team that resolved the customs delay.",
+      "options": [
+        "were",
+        "was"
+      ],
+      "correctAnswer": "was",
+      "explanation": {
+        "translation": "Tách riêng một đối tượng (chủ ngữ, tân ngữ, thời gian, nơi chốn) để đặt vào tiêu điểm sau It is/was ; mệnh đề sau that giữ nguyên trật tự thuận S + V , không đảo ngữ.",
+        "keySignal": "Áp dụng quy tắc: Câu chẻ Nhấn mạnh",
+        "rule": "Chẻ câu thành 2 vế với that để làm nổi bật trọng tâm, giữ nguyên S + V",
+        "whyCorrect": "Đáp án đúng là \"was\" theo mẫu câu: It was the logistics team that resolved the customs delay.",
+        "distractorBreakdown": {
+          "was": "Đúng cấu trúc \"Câu chẻ Nhấn mạnh\".",
+          "were": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-24-inversion-and-cleft_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Đảo ngữ phủ định &amp; Câu chẻ – Cơ bản</b>: Với dấu hiệu <i>Trạng từ mang nghĩa phủ định Little (hầu như không) đứng đầu câu trước mệnh đề that ... would…</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "did management anticipate",
+        "management anticipated"
+      ],
+      "correctAnswer": "did management anticipate",
+      "explanation": {
+        "translation": "Ban lãnh đạo hầu như không ngờ tới việc nhà cung cấp phá sản lại làm đình trệ dây chuyền lắp ráp suốt ba tuần liên tiếp.",
+        "keySignal": "Trạng từ mang nghĩa phủ định Little (hầu như không) đứng đầu câu trước mệnh đề that ... would…",
+        "rule": "Đảo ngữ phủ định với Little : Little + did + S + V-bare (know / realize / anticipate / expect) + that ... .",
+        "whyCorrect": "did management anticipate đảo chuẩn trợ động từ did trước chủ ngữ management , giữ nguyên mẫu anticipate và phù hợp với would stall .",
+        "distractorBreakdown": {
+          "did management anticipate": "did management anticipate đảo chuẩn trợ động từ did trước chủ ngữ management , giữ nguyên mẫu anticipate và phù hợp với would stall .",
+          "management anticipated": "Không khớp với dấu hiệu \"Trạng từ mang nghĩa phủ định Little (hầu như không) đứng đầu câu trước mệnh đề that ... would…\"."
+        }
+      }
+    },
+    {
+      "id": "unit-24-inversion-and-cleft_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Đảo ngữ phủ định &amp; Câu chẻ – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Trạng từ phủ định Never đứng ở đầu câu mệnh lệnh/quy định công sở.</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "staff should store",
+        "should staff store"
+      ],
+      "correctAnswer": "should staff store",
+      "explanation": {
+        "translation": "Nhân viên tuyệt đối không bao giờ được lưu trữ hồ sơ khách hàng độc quyền trên các thiết bị cá nhân chưa mã hóa.",
+        "keySignal": "Trạng từ phủ định Never đứng ở đầu câu mệnh lệnh/quy định công sở.",
+        "rule": "Đảo ngữ với động từ khuyết thiếu: Never + Modal (should/must/may) + S + V-bare .",
+        "whyCorrect": "should staff store tuân thủ chuẩn công thức đảo ngữ Never + should + S (staff) + V-bare (store) .",
+        "distractorBreakdown": {
+          "should staff store": "should staff store tuân thủ chuẩn công thức đảo ngữ Never + should + S (staff) + V-bare (store) .",
+          "staff should store": "Không khớp với dấu hiệu \"Trạng từ phủ định Never đứng ở đầu câu mệnh lệnh/quy định công sở.\"."
+        }
+      }
+    },
+    {
       "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
@@ -533,6 +617,65 @@
           "are": "Sai thì và số: Mệnh đề phụ chia quá khứ <code>requested</code> và bổ ngữ là danh từ số ít <code>a concise summary</code>, không thể dùng hiện tại số nhiều <code>are</code>."
         }
       }
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-24-inversion-and-cleft-ml-01",
+      "title": "Đảo ngữ Phủ định",
+      "summary": "Đảo Aux + S + V để nhấn mạnh phủ định hoặc điều kiện duy nhất",
+      "example": "Never have we missed a quarterly shipment deadline.",
+      "exampleBreakdown": "Nhấn mạnh sắc thái phủ định, hiếm gặp hoặc giới hạn điều kiện; bắt buộc đưa trợ động từ lên trước chủ ngữ ( Aux + S + V ) tại mệnh đề chính. · Dấu hiệu: Trạng từ mang nghĩa phủ định Seldom đứng đầu câu.",
+      "tip": "Đảo Aux + S + V để nhấn mạnh phủ định hoặc điều kiện duy nhất",
+      "exerciseIds": [
+        "unit-24-inversion-and-cleft_w01_01",
+        "ex_01",
+        "ex_10",
+        "ex_14",
+        "ex_16"
+      ]
+    },
+    {
+      "id": "unit-24-inversion-and-cleft-ml-02",
+      "title": "Câu chẻ Nhấn mạnh",
+      "summary": "Chẻ câu thành 2 vế với that để làm nổi bật trọng tâm, giữ nguyên S + V",
+      "example": "It was the logistics team that resolved the customs delay.",
+      "exampleBreakdown": "Tách riêng một đối tượng (chủ ngữ, tân ngữ, thời gian, nơi chốn) để đặt vào tiêu điểm sau It is/was ; mệnh đề sau that giữ nguyên trật tự thuận S + V , không đảo ngữ. · Dấu hiệu: Cấu trúc câu chẻ Wh-cleft khuyết chủ ngữ trước động từ delayed và nối với động từ chính was .",
+      "tip": "Chẻ câu thành 2 vế với that để làm nổi bật trọng tâm, giữ nguyên S + V",
+      "exerciseIds": [
+        "unit-24-inversion-and-cleft_w02_01",
+        "ex_18",
+        "ex_05",
+        "ex_20"
+      ]
+    },
+    {
+      "id": "unit-24-inversion-and-cleft-ml-03",
+      "title": "Đảo ngữ phủ định & Câu chẻ – Cơ bản",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Đảo ngữ phủ định & Câu chẻ.",
+      "example": "Ban lãnh đạo hầu như không ngờ tới việc nhà cung cấp phá sản lại làm đình trệ dây chuyền lắp ráp suốt ba tuần liên tiếp.",
+      "exampleBreakdown": "Ban lãnh đạo hầu như không ngờ tới việc nhà cung cấp phá sản lại làm đình trệ dây chuyền lắp ráp suốt ba tuần liên tiếp. · Dấu hiệu: Trạng từ mang nghĩa phủ định Little (hầu như không) đứng đầu câu trước mệnh đề that ... would stall .",
+      "tip": "Đảo ngữ phủ định với Little : Little + did + S + V-bare (know / realize / anticipate / expect) + that ... .",
+      "exerciseIds": [
+        "unit-24-inversion-and-cleft_w03_01",
+        "ex_09",
+        "ex_12",
+        "ex_13"
+      ]
+    },
+    {
+      "id": "unit-24-inversion-and-cleft-ml-04",
+      "title": "Đảo ngữ phủ định & Câu chẻ – Nhận diện dấu hiệu",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Đảo ngữ phủ định & Câu chẻ.",
+      "example": "Nhân viên tuyệt đối không bao giờ được lưu trữ hồ sơ khách hàng độc quyền trên các thiết bị cá nhân chưa mã hóa.",
+      "exampleBreakdown": "Nhân viên tuyệt đối không bao giờ được lưu trữ hồ sơ khách hàng độc quyền trên các thiết bị cá nhân chưa mã hóa. · Dấu hiệu: Trạng từ phủ định Never đứng ở đầu câu mệnh lệnh/quy định công sở.",
+      "tip": "Đảo ngữ với động từ khuyết thiếu: Never + Modal (should/must/may) + S + V-bare .",
+      "exerciseIds": [
+        "unit-24-inversion-and-cleft_w04_01",
+        "ex_02",
+        "ex_03",
+        "ex_04"
+      ]
     }
   ]
 }

@@ -137,6 +137,132 @@
   ],
   "exercises": [
     {
+      "id": "unit-12-prepositions_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Nhóm + Khoảng thời gian):<br/>The project ______ completed within two weeks.",
+      "options": [
+        "was",
+        "were"
+      ],
+      "correctAnswer": "was",
+      "explanation": {
+        "translation": "Trong vòng hai tuần (diễn tả độ dài thời gian).",
+        "keySignal": "Áp dụng quy tắc: Nhóm + Khoảng thời gian",
+        "rule": "Đi với khoảng thời gian (Duration): over (trong suốt/hơn), within (trong vòng; cũng đi với khoảng cách), during (trong suốt), for (khoảng).",
+        "whyCorrect": "Đáp án đúng là \"was\" theo mẫu câu: The project was completed within two weeks.",
+        "distractorBreakdown": {
+          "was": "Đúng cấu trúc \"Nhóm + Khoảng thời gian\".",
+          "were": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-12-prepositions_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Nhóm + Mốc thời gian):<br/>______ new policy takes effect as of Monday.",
+      "options": [
+        "a",
+        "The"
+      ],
+      "correctAnswer": "The",
+      "explanation": {
+        "translation": "Chính sách mới có hiệu lực bắt đầu từ thứ Hai (mốc thời gian cụ thể).",
+        "keySignal": "Áp dụng quy tắc: Nhóm + Mốc thời gian",
+        "rule": "Đi với mốc thời gian (Point of Time): as of = effective (bắt đầu từ), prior to (trước), ahead of (trước hạn), by the time , before , after , until .",
+        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: The new policy takes effect as of Monday.",
+        "distractorBreakdown": {
+          "The": "Đúng cấu trúc \"Nhóm + Mốc thời gian\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-12-prepositions_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (OF THE / AMONG (≥ 3) · UP TO (Tối đa)):<br/>Participants may select up to three workshops from ______ list.",
+      "options": [
+        "the",
+        "a"
+      ],
+      "correctAnswer": "the",
+      "explanation": {
+        "translation": "Người tham dự có thể chọn tối đa 3 hội thảo trong danh sách.",
+        "keySignal": "Áp dụng quy tắc: OF THE / AMONG (≥ 3) · UP TO (Tối đa)",
+        "rule": "OF THE + Ns = AMONG + Ns (trong số — từ 3 đối tượng trở lên). UP TO + SỐ chỉ mức trần tối đa.",
+        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: Participants may select up to three workshops from the list.",
+        "distractorBreakdown": {
+          "the": "Đúng cấu trúc \"OF THE / AMONG (≥ 3) · UP TO (Tối đa)\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-12-prepositions_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>BETWEEN (2) · AT LEAST (Tối thiểu)</b>: Với dấu hiệu <i>_______ 25 minutes prior to boarding</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "at much",
+        "at least"
+      ],
+      "correctAnswer": "at least",
+      "explanation": {
+        "translation": "Hành khách phải có mặt tại cửa ra máy bay ít nhất 25 phút trước khi lên chuyến bay của mình.",
+        "keySignal": "_______ 25 minutes prior to boarding",
+        "rule": "Cụm từ chỉ mức tối thiểu trước con số/số lượng: \"at least + số lượng\" (ít nhất là...).",
+        "whyCorrect": "\"at least\" (ít nhất) đứng trước \"25 minutes\" để quy định khoảng thời gian tối thiểu hành khách phải có mặt trước giờ lên máy bay.",
+        "distractorBreakdown": {
+          "at least": "\"at least\" (ít nhất) đứng trước \"25 minutes\" để quy định khoảng thời gian tối thiểu hành khách phải có mặt trước giờ lên máy bay.",
+          "at much": "Không khớp với dấu hiệu \"_______ 25 minutes prior to boarding\"."
+        }
+      }
+    },
+    {
+      "id": "unit-12-prepositions_w05_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (THROUGHOUT (Xuyên suốt)):<br/>Free Wi-Fi ______ available throughout the convention center.",
+      "options": [
+        "is",
+        "are"
+      ],
+      "correctAnswer": "is",
+      "explanation": {
+        "translation": "Wi-Fi miễn phí có ở khắp trung tâm hội nghị.",
+        "keySignal": "Áp dụng quy tắc: THROUGHOUT (Xuyên suốt)",
+        "rule": "Chỉ sự phủ khắp toàn bộ không gian (khắp nơi trong tòa nhà/quốc gia) hoặc toàn bộ quãng thời gian (xuyên suốt cả năm/mùa).",
+        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: Free Wi-Fi is available throughout the convention center.",
+        "distractorBreakdown": {
+          "is": "Đúng cấu trúc \"THROUGHOUT (Xuyên suốt)\".",
+          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-12-prepositions_w06_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>THROUGH (Xuyên qua / Thông qua)</b>: Với dấu hiệu <i>located _______ the central business district</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "on",
+        "in"
+      ],
+      "correctAnswer": "in",
+      "explanation": {
+        "translation": "Chi nhánh Portview của chúng tôi nằm tại khu thương mại trung tâm, giữa đại lộ Burnside và phố Everette.",
+        "keySignal": "located _______ the central business district",
+        "rule": "be located in + khu vực/thành phố/quận/nước: tọa lạc tại một khu vực địa lý.",
+        "whyCorrect": "Danh từ 'the central business district' là một khu vực khép kín/quận nên phải dùng giới từ 'in'.",
+        "distractorBreakdown": {
+          "in": "Danh từ 'the central business district' là một khu vực khép kín/quận nên phải dùng giới từ 'in'.",
+          "on": "Không khớp với dấu hiệu \"located _______ the central business district\"."
+        }
+      }
+    },
+    {
       "type": "choice",
       "difficulty": 1,
       "prompt": "Hensen Financial Ltd. plans to open new branch offices _____ the southern part of the country.",
@@ -2247,6 +2373,97 @@
         }
       },
       "id": "ex_88"
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-12-prepositions-ml-01",
+      "title": "Nhóm + Khoảng thời gian",
+      "summary": "Đi với khoảng thời gian (Duration): over (trong suốt/hơn), within (trong vòng; cũng đi với khoảng cách), during (trong suốt), for (khoảng).",
+      "example": "The project was completed within two weeks.",
+      "exampleBreakdown": "Trong vòng hai tuần (diễn tả độ dài thời gian). · Dấu hiệu: receive all of our new tile samples _____ the next two weeks",
+      "tip": "Đi với khoảng thời gian (Duration): over (trong suốt/hơn), within (trong vòng; cũng đi với khoảng cách), during (trong suốt), for (khoảng).",
+      "exerciseIds": [
+        "unit-12-prepositions_w01_01",
+        "ex_33",
+        "ex_04",
+        "ex_46",
+        "ex_53"
+      ]
+    },
+    {
+      "id": "unit-12-prepositions-ml-02",
+      "title": "Nhóm + Mốc thời gian",
+      "summary": "Đi với mốc thời gian (Point of Time): as of = effective (bắt đầu từ), prior to (trước), ahead of (trước hạn), by the time , before , after , until .",
+      "example": "The new policy takes effect as of Monday.",
+      "exampleBreakdown": "Chính sách mới có hiệu lực bắt đầu từ thứ Hai (mốc thời gian cụ thể). · Dấu hiệu: must be paid _____ the last week of December",
+      "tip": "Đi với mốc thời gian (Point of Time): as of = effective (bắt đầu từ), prior to (trước), ahead of (trước hạn), by the time , before , after , until .",
+      "exerciseIds": [
+        "unit-12-prepositions_w02_01",
+        "ex_28",
+        "ex_08",
+        "ex_66",
+        "ex_82"
+      ]
+    },
+    {
+      "id": "unit-12-prepositions-ml-03",
+      "title": "OF THE / AMONG (≥ 3) · UP TO (Tối đa)",
+      "summary": "OF THE + Ns = AMONG + Ns (trong số — từ 3 đối tượng trở lên). UP TO + SỐ chỉ mức trần tối đa.",
+      "example": "Participants may select up to three workshops from the list.",
+      "exampleBreakdown": "Người tham dự có thể chọn tối đa 3 hội thảo trong danh sách. · Dấu hiệu: collaboration _____ all of its employees",
+      "tip": "OF THE + Ns = AMONG + Ns (trong số — từ 3 đối tượng trở lên). UP TO + SỐ chỉ mức trần tối đa.",
+      "exerciseIds": [
+        "unit-12-prepositions_w03_01",
+        "ex_27",
+        "ex_48",
+        "ex_16",
+        "ex_02"
+      ]
+    },
+    {
+      "id": "unit-12-prepositions-ml-04",
+      "title": "BETWEEN (2) · AT LEAST (Tối thiểu)",
+      "summary": "BETWEEN A AND B chỉ dùng giữa 2 đối tượng/mốc. AT LEAST + SỐ chỉ mức sàn tối thiểu (trái nghĩa up to ).",
+      "example": "Applicants must have at least five years of experience.",
+      "exampleBreakdown": "Ứng viên phải có tối thiểu 5 năm kinh nghiệm. · Dấu hiệu: _______ 25 minutes prior to boarding",
+      "tip": "Cụm từ chỉ mức tối thiểu trước con số/số lượng: \"at least + số lượng\" (ít nhất là...).",
+      "exerciseIds": [
+        "unit-12-prepositions_w04_01",
+        "ex_06",
+        "ex_13",
+        "ex_35",
+        "ex_43"
+      ]
+    },
+    {
+      "id": "unit-12-prepositions-ml-05",
+      "title": "THROUGHOUT (Xuyên suốt)",
+      "summary": "Chỉ sự phủ khắp toàn bộ không gian (khắp nơi trong tòa nhà/quốc gia) hoặc toàn bộ quãng thời gian (xuyên suốt cả năm/mùa).",
+      "example": "Free Wi-Fi is available throughout the convention center.",
+      "exampleBreakdown": "Wi-Fi miễn phí có ở khắp trung tâm hội nghị. · Dấu hiệu: outlined _______ the training handbook",
+      "tip": "Chỉ sự phủ khắp toàn bộ không gian (khắp nơi trong tòa nhà/quốc gia) hoặc toàn bộ quãng thời gian (xuyên suốt cả năm/mùa).",
+      "exerciseIds": [
+        "unit-12-prepositions_w05_01",
+        "ex_74",
+        "ex_09",
+        "ex_50",
+        "ex_47"
+      ]
+    },
+    {
+      "id": "unit-12-prepositions-ml-06",
+      "title": "THROUGH (Xuyên qua / Thông qua)",
+      "summary": "Đi xuyên qua một lối đi/khu vực hoặc thông qua một phương tiện, kênh, quy trình.",
+      "example": "Customers can submit orders through our mobile app.",
+      "exampleBreakdown": "Khách hàng có thể đặt hàng thông qua ứng dụng di động của chúng tôi. · Dấu hiệu: located _______ the central business district",
+      "tip": "be located in + khu vực/thành phố/quận/nước: tọa lạc tại một khu vực địa lý.",
+      "exerciseIds": [
+        "unit-12-prepositions_w06_01",
+        "ex_65",
+        "ex_41",
+        "ex_01"
+      ]
     }
   ]
 }

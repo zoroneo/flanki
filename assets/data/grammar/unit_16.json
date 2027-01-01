@@ -40,6 +40,111 @@
   ],
   "exercises": [
     {
+      "id": "unit-16-listening-part-2_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Bạn nghe câu hỏi: \"When is the shipment arriving?\" — Câu trả lời nào đúng trọng tâm?",
+      "options": [
+        "Next Monday morning.",
+        "By cargo ship."
+      ],
+      "correctAnswer": "Next Monday morning.",
+      "explanation": {
+        "translation": "Khi nào lô hàng tới? — Sáng thứ Hai tuần tới.",
+        "keySignal": "Từ để hỏi When luôn hỏi về mốc thời gian.",
+        "rule": "Nghe rõ từ để hỏi đầu câu (When → thời gian, How → cách thức).",
+        "whyCorrect": "Chọn \"Next Monday morning.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "distractorBreakdown": {
+          "Next Monday morning.": "Đúng trọng tâm ngữ cảnh nghe.",
+          "By cargo ship.": "Dễ gây nhầm nhưng sai bản chất: Từ để hỏi When luôn hỏi về mốc thời gian."
+        }
+      }
+    },
+    {
+      "id": "unit-16-listening-part-2_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Bạn nghe câu hỏi: \"Where should I leave the signed contract?\" — Đáp án nào hợp lý?",
+      "options": [
+        "Before five o'clock.",
+        "On the receptionist's desk."
+      ],
+      "correctAnswer": "On the receptionist's desk.",
+      "explanation": {
+        "translation": "Tôi nên để hợp đồng đã ký ở đâu? — Trên bàn lễ tân.",
+        "keySignal": "Where hỏi về nơi chốn / vị trí.",
+        "rule": "Loại ngay đáp án trả lời về thời gian hoặc có Yes/No với câu hỏi Wh-.",
+        "whyCorrect": "Chọn \"On the receptionist's desk.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "distractorBreakdown": {
+          "On the receptionist's desk.": "Đúng trọng tâm ngữ cảnh nghe.",
+          "Before five o'clock.": "Dễ gây nhầm nhưng sai bản chất: Where hỏi về nơi chốn / vị trí."
+        }
+      }
+    },
+    {
+      "id": "unit-16-listening-part-2_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Bạn nghe câu hỏi: \"Who organized the client workshop?\" — Câu trả lời nào phù hợp?",
+      "options": [
+        "Ms. Lin from Marketing.",
+        "In Conference Room B."
+      ],
+      "correctAnswer": "Ms. Lin from Marketing.",
+      "explanation": {
+        "translation": "Ai đã tổ chức hội thảo khách hàng? — Cô Lin bên phòng Marketing.",
+        "keySignal": "Who hỏi về người, bộ phận hoặc chức danh.",
+        "rule": "Ngoài tên riêng, TOEIC Part 2 hay trả lời bằng tên phòng ban hoặc chức vụ.",
+        "whyCorrect": "Chọn \"Ms. Lin from Marketing.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "distractorBreakdown": {
+          "Ms. Lin from Marketing.": "Đúng trọng tâm ngữ cảnh nghe.",
+          "In Conference Room B.": "Dễ gây nhầm nhưng sai bản chất: Who hỏi về người, bộ phận hoặc chức danh."
+        }
+      }
+    },
+    {
+      "id": "unit-16-listening-part-2_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Bạn nghe câu hỏi Yes/No: \"Did you receive the updated invoice?\" — Đáp án tự nhiên là?",
+      "options": [
+        "At the main entrance.",
+        "Yes, it arrived this morning."
+      ],
+      "correctAnswer": "Yes, it arrived this morning.",
+      "explanation": {
+        "translation": "Bạn đã nhận hóa đơn mới chưa? — Rồi, sáng nay tới nơi.",
+        "keySignal": "Câu hỏi Did you... là câu hỏi Yes/No xác nhận thông tin.",
+        "rule": "Tránh chọn câu lặp lại từ giống trong câu hỏi nhưng lạc nghĩa.",
+        "whyCorrect": "Chọn \"Yes, it arrived this morning.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "distractorBreakdown": {
+          "Yes, it arrived this morning.": "Đúng trọng tâm ngữ cảnh nghe.",
+          "At the main entrance.": "Dễ gây nhầm nhưng sai bản chất: Câu hỏi Did you... là câu hỏi Yes/No xác nhận thông tin."
+        }
+      }
+    },
+    {
+      "id": "unit-16-listening-part-2_w05_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Bạn nghe câu hỏi lựa chọn: \"Would you prefer tea or coffee?\" — Đáp án nào đúng?",
+      "options": [
+        "Coffee, please.",
+        "Yes, I would."
+      ],
+      "correctAnswer": "Coffee, please.",
+      "explanation": {
+        "translation": "Bạn thích trà hay cà phê? — Cho tôi cà phê.",
+        "keySignal": "Câu hỏi có \"or\" (lựa chọn) không trả lời Yes/No.",
+        "rule": "Hễ nghe \"A or B\", loại ngay đáp án mở đầu bằng Yes/No.",
+        "whyCorrect": "Chọn \"Coffee, please.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "distractorBreakdown": {
+          "Coffee, please.": "Đúng trọng tâm ngữ cảnh nghe.",
+          "Yes, I would.": "Dễ gây nhầm nhưng sai bản chất: Câu hỏi có \"or\" (lựa chọn) không trả lời Yes/No."
+        }
+      }
+    },
+    {
       "id": "ex_01",
       "type": "listening",
       "difficulty": 1,
@@ -710,6 +815,80 @@
           "C": "Bẫy sai thì: trả lời thời gian tương lai (next Tuesday) cho câu hỏi thì quá khứ (were ... authorized?)."
         }
       }
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-16-listening-part-2-ml-01",
+      "title": "Bẫy Lặp từ & Đồng âm",
+      "summary": "Lặp lại đúng từ khóa trong câu hỏi nhưng sai ngữ cảnh -> thường là bẫy",
+      "example": "Did you book the room? — I read that book.",
+      "exampleBreakdown": "Bẫy đồng âm book (đặt chỗ) vs book (sách) · Dấu hiệu: Would you care to ...? (Câu mời / đề nghị)",
+      "tip": "Nghe rõ từ để hỏi đầu câu (When → thời gian, How → cách thức).",
+      "exerciseIds": [
+        "unit-16-listening-part-2_w01_01",
+        "ex_18",
+        "ex_09",
+        "ex_08",
+        "ex_01"
+      ]
+    },
+    {
+      "id": "unit-16-listening-part-2-ml-02",
+      "title": "Listening Part 2 — Hỏi & Đáp – Cơ bản",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Listening Part 2 — Hỏi & Đáp.",
+      "example": "Tôi nên để hợp đồng đã ký ở đâu? — Trên bàn lễ tân.",
+      "exampleBreakdown": "Cửa hàng có một chi nhánh khác ở Brentwood phải không? (A) Nó ở trên kệ trên cùng. (B) Giảm giá hai mươi phần trăm. (C) Đúng vậy, có một cái ở khu phố cổ. · Dấu hiệu: Tag question (Câu hỏi đuôi): The store has ..., doesn't it?",
+      "tip": "Loại ngay đáp án trả lời về thời gian hoặc có Yes/No với câu hỏi Wh-.",
+      "exerciseIds": [
+        "unit-16-listening-part-2_w02_01",
+        "ex_17",
+        "ex_12",
+        "ex_26",
+        "ex_13"
+      ]
+    },
+    {
+      "id": "unit-16-listening-part-2-ml-03",
+      "title": "Listening Part 2 — Hỏi & Đáp – Nhận diện dấu hiệu",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Listening Part 2 — Hỏi & Đáp.",
+      "example": "Ai đã tổ chức hội thảo khách hàng? — Cô Lin bên phòng Marketing.",
+      "exampleBreakdown": "Phòng nghỉ của nhân viên ở đâu? (A) Ở tầng năm. (B) Hãy gọi cho tiệm sửa chữa đi. (C) Vâng, nó khá lớn. · Dấu hiệu: Where (câu hỏi về địa điểm, vị trí)",
+      "tip": "Ngoài tên riêng, TOEIC Part 2 hay trả lời bằng tên phòng ban hoặc chức vụ.",
+      "exerciseIds": [
+        "unit-16-listening-part-2_w03_01",
+        "ex_02",
+        "ex_03",
+        "ex_04"
+      ]
+    },
+    {
+      "id": "unit-16-listening-part-2-ml-04",
+      "title": "Listening Part 2 — Hỏi & Đáp – Bẫy thường gặp",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Listening Part 2 — Hỏi & Đáp.",
+      "example": "Bạn đã nhận hóa đơn mới chưa? — Rồi, sáng nay tới nơi.",
+      "exampleBreakdown": "Bạn có một bản sao của bản báo cáo phải không? (A) Vâng, nó ở trên bàn làm việc của tôi. (B) Tôi rất tiếc khi nghe điều đó. (C) Anh ấy là một phóng viên. · Dấu hiệu: You have..., don't you? (câu hỏi đuôi / Tag question dạng xác nhận thông tin)",
+      "tip": "Tránh chọn câu lặp lại từ giống trong câu hỏi nhưng lạc nghĩa.",
+      "exerciseIds": [
+        "unit-16-listening-part-2_w04_01",
+        "ex_05",
+        "ex_06",
+        "ex_07"
+      ]
+    },
+    {
+      "id": "unit-16-listening-part-2-ml-05",
+      "title": "Listening Part 2 — Hỏi & Đáp – Ứng dụng câu dài",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Listening Part 2 — Hỏi & Đáp.",
+      "example": "Bạn thích trà hay cà phê? — Cho tôi cà phê.",
+      "exampleBreakdown": "Bạn vẫn chưa mang máy tính đi sửa à? (A) Cô ấy thường xuyên dùng máy tính. (B) Một bản cập nhật phần mềm. (C) Tôi cần một cái máy thay thế. · Dấu hiệu: Haven't you...? (câu hỏi Yes/No phủ định + \"yet\")",
+      "tip": "Hễ nghe \"A or B\", loại ngay đáp án mở đầu bằng Yes/No.",
+      "exerciseIds": [
+        "unit-16-listening-part-2_w05_01",
+        "ex_10",
+        "ex_11",
+        "ex_14"
+      ]
     }
   ]
 }

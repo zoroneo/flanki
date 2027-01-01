@@ -108,6 +108,90 @@
   ],
   "exercises": [
     {
+      "id": "unit-14-conditionals-and-inversion_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Câu điều kiện thường (Dùng IF)):<br/>If he ______ free time, he will play tennis.",
+      "options": [
+        "has",
+        "have"
+      ],
+      "correctAnswer": "has",
+      "explanation": {
+        "translation": "Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt.",
+        "keySignal": "Áp dụng quy tắc: Câu điều kiện thường (Dùng IF)",
+        "rule": "Giữ nguyên liên từ IF (hoặc As long as, Providing that, Unless ) đứng trước S + V ở mệnh đề điều kiện.",
+        "whyCorrect": "Đáp án đúng là \"has\" theo mẫu câu: If he has free time, he will play tennis.",
+        "distractorBreakdown": {
+          "has": "Đúng cấu trúc \"Câu điều kiện thường (Dùng IF)\".",
+          "have": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-14-conditionals-and-inversion_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Đảo ngữ điều kiện (Bỏ IF)</b>: Với dấu hiệu <i>Cấu trúc đảo ngữ Should + the vendor _____ ở đầu câu và mệnh đề chính dùng will switch .</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "fails",
+        "fail"
+      ],
+      "correctAnswer": "fail",
+      "explanation": {
+        "translation": "Nếu nhà cung cấp không giao nguyên vật liệu đúng hạn vào thứ Tư, quản lý nhà máy sẽ chuyển sang nhà cung cấp dự phòng.",
+        "keySignal": "Cấu trúc đảo ngữ Should + the vendor _____ ở đầu câu và mệnh đề chính dùng will switch .",
+        "rule": "Đảo ngữ điều kiện loại 1: Should + S + V0 (nguyên mẫu không to) — tuyệt đối không chia động từ theo chủ ngữ số ít.",
+        "whyCorrect": "Trong đảo ngữ loại 1 bắt đầu bằng Should , động từ theo sau chủ ngữ the vendor bắt buộc giữ nguyên mẫu không to là fail .",
+        "distractorBreakdown": {
+          "fail": "Trong đảo ngữ loại 1 bắt đầu bằng Should , động từ theo sau chủ ngữ the vendor bắt buộc giữ nguyên mẫu không to là fail .",
+          "fails": "Không khớp với dấu hiệu \"Cấu trúc đảo ngữ Should + the vendor _____ ở đầu câu và mệnh đề chính dùng will switch .\"."
+        }
+      }
+    },
+    {
+      "id": "unit-14-conditionals-and-inversion_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Đảo ngữ Loại 1</b>: Với dấu hiệu <i>Mệnh đề phụ chia hiện tại đơn &quot;are hired&quot;, mệnh đề chính chia tương lai đơn &quot;will not need&quot;</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "If",
+        "Whether"
+      ],
+      "correctAnswer": "If",
+      "explanation": {
+        "translation": "Nếu hai nhà thiết kế nữa được tuyển dụng, nhân viên hiện tại sẽ không cần phải làm thêm giờ để hoàn thành dự án đúng hạn.",
+        "keySignal": "Mệnh đề phụ chia hiện tại đơn \"are hired\", mệnh đề chính chia tương lai đơn \"will not need\"",
+        "rule": "Câu điều kiện loại 1: If + S + V (hiện tại đơn), S + will/can/may + V-bare.",
+        "whyCorrect": "Đây là cấu trúc chuẩn của câu điều kiện loại 1 diễn tả kết quả có thể xảy ra ở hiện tại/tương lai nếu điều kiện được đáp ứng, nên cần liên từ điều kiện \"If\".",
+        "distractorBreakdown": {
+          "If": "Đây là cấu trúc chuẩn của câu điều kiện loại 1 diễn tả kết quả có thể xảy ra ở hiện tại/tương lai nếu điều kiện được đáp ứng, nên cần liên từ điều kiện \"If\".",
+          "Whether": "Không khớp với dấu hiệu \"Mệnh đề phụ chia hiện tại đơn \"are hired\", mệnh đề chính chia tương lai đơn \"will not need\"\"."
+        }
+      }
+    },
+    {
+      "id": "unit-14-conditionals-and-inversion_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Đảo ngữ Loại 2 (WERE) &amp; Loại 3</b>: Với dấu hiệu <i>If he had studied harder ..., he _____ easily won</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "could",
+        "would have"
+      ],
+      "correctAnswer": "would have",
+      "explanation": {
+        "translation": "Nếu anh ấy học chăm chỉ hơn ở trường đại học, anh ấy đã có thể dễ dàng giành được suất vào trường y.",
+        "keySignal": "If he had studied harder ..., he _____ easily won",
+        "rule": "Câu điều kiện loại 3 (giả định trái ngược quá khứ): If + S + had + V3/ed, S + would have + V3/ed.",
+        "whyCorrect": "Mệnh đề If chia quá khứ hoàn thành (\"had studied\") nên đây là câu điều kiện loại 3; mệnh đề chính đã có V3 là \"won\", do đó cần \"would have\".",
+        "distractorBreakdown": {
+          "would have": "Mệnh đề If chia quá khứ hoàn thành (\"had studied\") nên đây là câu điều kiện loại 3; mệnh đề chính đã có V3 là \"won\", do đó cần \"would have\".",
+          "could": "Không khớp với dấu hiệu \"If he had studied harder ..., he _____ easily won\"."
+        }
+      }
+    },
+    {
       "type": "choice",
       "difficulty": 1,
       "prompt": "If he had studied harder in university, he _____ easily won admission to medical school.",
@@ -586,6 +670,67 @@
         }
       },
       "id": "ex_20"
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-14-conditionals-and-inversion-ml-01",
+      "title": "Câu điều kiện thường (Dùng IF)",
+      "summary": "Giữ nguyên liên từ IF (hoặc As long as, Providing that, Unless ) đứng trước S + V ở mệnh đề điều kiện.",
+      "example": "If he has free time, he will play tennis.",
+      "exampleBreakdown": "Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt. · Dấu hiệu: Mệnh đề chính dùng will honor và phía sau chỗ trống là một mệnh đề hoàn chỉnh ( our company places... ).",
+      "tip": "Giữ nguyên liên từ IF (hoặc As long as, Providing that, Unless ) đứng trước S + V ở mệnh đề điều kiện.",
+      "exerciseIds": [
+        "unit-14-conditionals-and-inversion_w01_01",
+        "ex_09",
+        "ex_14",
+        "ex_15",
+        "ex_03"
+      ]
+    },
+    {
+      "id": "unit-14-conditionals-and-inversion-ml-02",
+      "title": "Đảo ngữ điều kiện (Bỏ IF)",
+      "summary": "Lược bỏ IF , đưa SHOULD (loại 1), WERE (loại 2) hoặc HAD (loại 3) lên đầu câu trước chủ ngữ S.",
+      "example": "Should he have free time, he will play tennis.",
+      "exampleBreakdown": "Nghĩa tương đương câu IF thường nhưng trang trọng hơn; không dùng lại IF. · Dấu hiệu: Cấu trúc đảo ngữ Should + the vendor _____ ở đầu câu và mệnh đề chính dùng will switch .",
+      "tip": "Đảo ngữ điều kiện loại 1: Should + S + V0 (nguyên mẫu không to) — tuyệt đối không chia động từ theo chủ ngữ số ít.",
+      "exerciseIds": [
+        "unit-14-conditionals-and-inversion_w02_01",
+        "ex_17",
+        "ex_20",
+        "ex_11",
+        "ex_18"
+      ]
+    },
+    {
+      "id": "unit-14-conditionals-and-inversion-ml-03",
+      "title": "Đảo ngữ Loại 1",
+      "summary": "SHOULD chỉ thay cho IF loại 1 (tương lai), nên vế chính dùng will / can / may + V_bare hoặc mệnh lệnh Please + V_bare (KHÔNG dùng would ).",
+      "example": "Should you need help, please contact our support desk.",
+      "exampleBreakdown": "Nếu bạn cần hỗ trợ, vui lòng liên hệ bộ phận hỗ trợ. · Dấu hiệu: Mệnh đề phụ chia hiện tại đơn \"are hired\", mệnh đề chính chia tương lai đơn \"will not need\"",
+      "tip": "Câu điều kiện loại 1: If + S + V (hiện tại đơn), S + will/can/may + V-bare.",
+      "exerciseIds": [
+        "unit-14-conditionals-and-inversion_w03_01",
+        "ex_06",
+        "ex_10",
+        "ex_16",
+        "ex_02"
+      ]
+    },
+    {
+      "id": "unit-14-conditionals-and-inversion-ml-04",
+      "title": "Đảo ngữ Loại 2 (WERE) & Loại 3",
+      "summary": "WERE thay cho IF loại 2 (với V thường bắt buộc có TO : Were + S + to V ; vế sau would + V0 ). HAD thay cho IF loại 3 (vế sau would have + V3/ed ).",
+      "example": "Were I to learn Russian, I would read it. / Had he trained, he would have won.",
+      "exampleBreakdown": "Phân biệt rõ thiếu to ở loại 2 và sai thì would have V3 ở loại 3. · Dấu hiệu: If he had studied harder ..., he _____ easily won",
+      "tip": "Câu điều kiện loại 3 (giả định trái ngược quá khứ): If + S + had + V3/ed, S + would have + V3/ed.",
+      "exerciseIds": [
+        "unit-14-conditionals-and-inversion_w04_01",
+        "ex_01",
+        "ex_12",
+        "ex_04"
+      ]
     }
   ]
 }

@@ -137,6 +137,132 @@
   ],
   "exercises": [
     {
+      "id": "unit-13-conjunctions-and-connectors_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Liên từ):<br/>______ it rained heavily, the outdoor event continued.",
+      "options": [
+        "Although",
+        "despite"
+      ],
+      "correctAnswer": "Although",
+      "explanation": {
+        "translation": "Dùng khi ngay sau chỗ trống có đủ Chủ ngữ + Động từ chia thì.",
+        "keySignal": "Áp dụng quy tắc: Liên từ",
+        "rule": "Nối trực tiếp 2 mệnh đề với nhau: Although / Though / Even though , Because / Since / As / Given that , In case + S + V .",
+        "whyCorrect": "Đáp án đúng là \"Although\" theo mẫu câu: Although it rained heavily, the outdoor event continued.",
+        "distractorBreakdown": {
+          "Although": "Đúng cấu trúc \"Liên từ\".",
+          "despite": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Giới từ):<br/>______ the heavy rain, the outdoor event continued.",
+      "options": [
+        "although",
+        "Despite"
+      ],
+      "correctAnswer": "Despite",
+      "explanation": {
+        "translation": "Dùng khi sau chỗ trống chỉ có Cụm danh từ hoặc V-ing.",
+        "keySignal": "Áp dụng quy tắc: Giới từ",
+        "rule": "Chỉ đi kèm cụm danh từ, đại từ hoặc V-ing (không viết despite of ): Despite / In spite of , Because of / Due to / Owing to / Given , In case of .",
+        "whyCorrect": "Đáp án đúng là \"Despite\" theo mẫu câu: Despite the heavy rain, the outdoor event continued.",
+        "distractorBreakdown": {
+          "Despite": "Đúng cấu trúc \"Giới từ\".",
+          "although": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Liên từ nối 2 mệnh đề</b>: Với dấu hiệu <i>is booked solid in December, _______ you will need to find a different site</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "so",
+        "until"
+      ],
+      "correctAnswer": "so",
+      "explanation": {
+        "translation": "Nhà hàng Cobb Buffet đã kín chỗ trong tháng 12, vì vậy bạn sẽ cần tìm một địa điểm khác cho bữa tiệc tất niên.",
+        "keySignal": "is booked solid in December, _______ you will need to find a different site",
+        "rule": "Mệnh đề nguyên nhân + , + so + Mệnh đề kết quả ('so' là liên từ kết hợp FANBOYS duy nhất trong các đáp án nối được hai mệnh đề độc lập sau dấu phẩy để chỉ kết quả).",
+        "whyCorrect": "Mệnh đề sau nêu kết quả của việc nhà hàng đã hết chỗ, đồng thời có dấu phẩy ngăn cách hai mệnh đề độc lập nên bắt buộc dùng liên từ kết hợp 'so' (loại bẫy trạng từ 'then').",
+        "distractorBreakdown": {
+          "so": "Mệnh đề sau nêu kết quả của việc nhà hàng đã hết chỗ, đồng thời có dấu phẩy ngăn cách hai mệnh đề độc lập nên bắt buộc dùng liên từ kết hợp 'so' (loại bẫy trạng từ 'then').",
+          "until": "Không khớp với dấu hiệu \"is booked solid in December, _______ you will need to find a different site\"."
+        }
+      }
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Trạng từ liên kết (. ..., / ; ...,)):<br/>Submit ______ form by Friday ; otherwise, it will be rejected.",
+      "options": [
+        "a",
+        "the"
+      ],
+      "correctAnswer": "the",
+      "explanation": {
+        "translation": "Nộp biểu mẫu trước thứ Sáu; nếu không, nó sẽ bị từ chối.",
+        "keySignal": "Áp dụng quy tắc: Trạng từ liên kết (. ..., / ; ...,)",
+        "rule": "However , Therefore , Moreover , Besides , Otherwise , Meanwhile , Subsequently không nối bằng dấu phẩy đơn; phải tách câu bằng . hoặc ; và có , phía sau.",
+        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: Submit the form by Friday ; otherwise, it will be rejected.",
+        "distractorBreakdown": {
+          "the": "Đúng cấu trúc \"Trạng từ liên kết (. ..., / ; ...,)\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors_w05_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (UNLESS / Đảo ngữ IF · IN ORDER TO (+ V0)):<br/>Should you need assistance, please contact ______ front desk.",
+      "options": [
+        "the",
+        "a"
+      ],
+      "correctAnswer": "the",
+      "explanation": {
+        "translation": "Nếu bạn cần hỗ trợ, vui lòng liên hệ quầy lễ tân (đảo ngữ loại 1).",
+        "keySignal": "Áp dụng quy tắc: UNLESS / Đảo ngữ IF · IN ORDER TO (+ V0)",
+        "rule": "UNLESS = IF ... NOT (không dùng phủ định sau unless ). Đảo ngữ SHOULD (loại 1), WERE (loại 2), HAD (loại 3). Mục đích + V0 dùng IN ORDER TO / SO AS TO .",
+        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: Should you need assistance, please contact the front desk.",
+        "distractorBreakdown": {
+          "the": "Đúng cấu trúc \"UNLESS / Đảo ngữ IF · IN ORDER TO (+ V0)\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors_w06_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Từ nối theo cặp</b>: Với dấu hiệu <i>Whether the tour members take ... ______ spend the day</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "both",
+        "or"
+      ],
+      "correctAnswer": "or",
+      "explanation": {
+        "translation": "Dù các thành viên đoàn du lịch đi du thuyền ngắm cảnh trên đường thủy hay dành cả ngày tham quan bảo tàng, họ đều sẽ được thư giãn và thoải mái.",
+        "keySignal": "Whether the tour members take ... ______ spend the day",
+        "rule": "Liên từ tương quan: Whether A or B (Dù A hay B).",
+        "whyCorrect": "Đầu câu có \"Whether\" nối hai lựa chọn song song (\"take...\" và \"spend...\"), nên vị trí còn lại bắt buộc là \"or\".",
+        "distractorBreakdown": {
+          "or": "Đầu câu có \"Whether\" nối hai lựa chọn song song (\"take...\" và \"spend...\"), nên vị trí còn lại bắt buộc là \"or\".",
+          "both": "Không khớp với dấu hiệu \"Whether the tour members take ... ______ spend the day\"."
+        }
+      }
+    },
+    {
       "type": "choice",
       "difficulty": 1,
       "prompt": "Whether the tour members take a sightseeing cruise on the waterway ______ spend the day visiting the museum, they will be relaxed and comfortable.",
@@ -1335,6 +1461,97 @@
         }
       },
       "id": "ex_50"
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-13-conjunctions-and-connectors-ml-01",
+      "title": "Liên từ",
+      "summary": "Nối trực tiếp 2 mệnh đề với nhau: Although / Though / Even though , Because / Since / As / Given that , In case + S + V .",
+      "example": "Although it rained heavily, the outdoor event continued.",
+      "exampleBreakdown": "Dùng khi ngay sau chỗ trống có đủ Chủ ngữ + Động từ chia thì. · Dấu hiệu: began on time ______ several participants were late",
+      "tip": "Nối trực tiếp 2 mệnh đề với nhau: Although / Though / Even though , Because / Since / As / Given that , In case + S + V .",
+      "exerciseIds": [
+        "unit-13-conjunctions-and-connectors_w01_01",
+        "ex_04",
+        "ex_20",
+        "ex_38",
+        "ex_07"
+      ]
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors-ml-02",
+      "title": "Giới từ",
+      "summary": "Chỉ đi kèm cụm danh từ, đại từ hoặc V-ing (không viết despite of ): Despite / In spite of , Because of / Due to / Owing to / Given , In case of .",
+      "example": "Despite the heavy rain, the outdoor event continued.",
+      "exampleBreakdown": "Dùng khi sau chỗ trống chỉ có Cụm danh từ hoặc V-ing. · Dấu hiệu: ______ they will be able to have easy access...",
+      "tip": "Chỉ đi kèm cụm danh từ, đại từ hoặc V-ing (không viết despite of ): Despite / In spite of , Because of / Due to / Owing to / Given , In case of .",
+      "exerciseIds": [
+        "unit-13-conjunctions-and-connectors_w02_01",
+        "ex_08",
+        "ex_21",
+        "ex_15",
+        "ex_46"
+      ]
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors-ml-03",
+      "title": "Liên từ nối 2 mệnh đề",
+      "summary": "Liên từ như Although , Because , While , So , Whereas nối 2 mệnh đề trong cùng một câu chỉ cần dấu phẩy.",
+      "example": "Sales increased in Asia, whereas costs dropped in Europe.",
+      "exampleBreakdown": "Hai mệnh đề nối với nhau trực tiếp; lưu ý whereas phải cùng 1 thì. · Dấu hiệu: is booked solid in December, _______ you will need to find a different site",
+      "tip": "Mệnh đề nguyên nhân + , + so + Mệnh đề kết quả ('so' là liên từ kết hợp FANBOYS duy nhất trong các đáp án nối được hai mệnh đề độc lập sau dấu phẩy để chỉ kết quả).",
+      "exerciseIds": [
+        "unit-13-conjunctions-and-connectors_w03_01",
+        "ex_29",
+        "ex_12",
+        "ex_14",
+        "ex_31"
+      ]
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors-ml-04",
+      "title": "Trạng từ liên kết (. ..., / ; ...,)",
+      "summary": "However , Therefore , Moreover , Besides , Otherwise , Meanwhile , Subsequently không nối bằng dấu phẩy đơn; phải tách câu bằng . hoặc ; và có , phía sau.",
+      "example": "Submit the form by Friday ; otherwise, it will be rejected.",
+      "exampleBreakdown": "Nộp biểu mẫu trước thứ Sáu; nếu không, nó sẽ bị từ chối. · Dấu hiệu: \"_______ busy they may be\" đứng sau dấu phẩy, theo sau là tính từ \"busy\" + S + \"may be\"",
+      "tip": "However , Therefore , Moreover , Besides , Otherwise , Meanwhile , Subsequently không nối bằng dấu phẩy đơn; phải tách câu bằng . hoặc ; và có , phía sau.",
+      "exerciseIds": [
+        "unit-13-conjunctions-and-connectors_w04_01",
+        "ex_30",
+        "ex_02",
+        "ex_03"
+      ]
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors-ml-05",
+      "title": "UNLESS / Đảo ngữ IF · IN ORDER TO (+ V0)",
+      "summary": "UNLESS = IF ... NOT (không dùng phủ định sau unless ). Đảo ngữ SHOULD (loại 1), WERE (loại 2), HAD (loại 3). Mục đích + V0 dùng IN ORDER TO / SO AS TO .",
+      "example": "Should you need assistance, please contact the front desk.",
+      "exampleBreakdown": "Nếu bạn cần hỗ trợ, vui lòng liên hệ quầy lễ tân (đảo ngữ loại 1). · Dấu hiệu: _______ reserve tickets ..., you must call",
+      "tip": "UNLESS = IF ... NOT (không dùng phủ định sau unless ). Đảo ngữ SHOULD (loại 1), WERE (loại 2), HAD (loại 3). Mục đích + V0 dùng IN ORDER TO / SO AS TO .",
+      "exerciseIds": [
+        "unit-13-conjunctions-and-connectors_w05_01",
+        "ex_05",
+        "ex_09",
+        "ex_22",
+        "ex_34"
+      ]
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors-ml-06",
+      "title": "Từ nối theo cặp",
+      "summary": "• NOT ONLY ... BUT ALSO ... / NOT ONLY ... BUT ... AS WELL : Không những ... mà còn . • EITHER ... OR ... : Hoặc ... hoặc (chọn 1 trong 2) | NEITHER ... NOR ... : Không ... cũng không (0 trong 2). • BOTH ... AND ... : Cả hai | WHETHER ... OR ... : Liệu rằng ... hay không .",
+      "example": "Dù các thành viên đoàn du lịch đi du thuyền ngắm cảnh trên đường thủy hay dành cả ngày tham quan bảo tàng, họ đều sẽ được thư giãn và thoải mái.",
+      "exampleBreakdown": "Dù các thành viên đoàn du lịch đi du thuyền ngắm cảnh trên đường thủy hay dành cả ngày tham quan bảo tàng, họ đều sẽ được thư giãn và thoải mái. · Dấu hiệu: Whether the tour members take ... ______ spend the day",
+      "tip": "Liên từ tương quan: Whether A or B (Dù A hay B).",
+      "exerciseIds": [
+        "unit-13-conjunctions-and-connectors_w06_01",
+        "ex_01",
+        "ex_18",
+        "ex_42",
+        "ex_16"
+      ]
     }
   ]
 }

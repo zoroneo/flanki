@@ -55,6 +55,90 @@
   ],
   "exercises": [
     {
+      "id": "unit-19-noun-clauses_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Mệnh đề danh ngữ với WHAT):<br/>Please confirm what ______ supplier shipped yesterday.",
+      "options": [
+        "the",
+        "a"
+      ],
+      "correctAnswer": "the",
+      "explanation": {
+        "translation": "Vui lòng xác nhận (thứ mà) nhà cung cấp đã giao hôm qua. Động từ shipped thiếu tân ngữ nên phải dùng what .",
+        "keySignal": "Áp dụng quy tắc: Mệnh đề danh ngữ với WHAT",
+        "rule": "What vừa làm liên từ vừa gánh chức năng danh từ ( = the thing that ). Phía trước không có danh từ tiền ngữ, và mệnh đề phía sau bắt buộc KHUYẾT một thành phần (thiếu Chủ ngữ hoặc Tân ngữ).",
+        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: Please confirm what the supplier shipped yesterday.",
+        "distractorBreakdown": {
+          "the": "Đúng cấu trúc \"Mệnh đề danh ngữ với WHAT\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-19-noun-clauses_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Mệnh đề danh ngữ với THAT):<br/>Please confirm that ______ supplier shipped the order yesterday.",
+      "options": [
+        "a",
+        "the"
+      ],
+      "correctAnswer": "the",
+      "explanation": {
+        "translation": "Vui lòng xác nhận (rằng) nhà cung cấp đã giao đơn hàng hôm qua. Mệnh đề sau đã đủ Chủ ngữ và Tân ngữ the order nên dùng that .",
+        "keySignal": "Áp dụng quy tắc: Mệnh đề danh ngữ với THAT",
+        "rule": "That chỉ là liên từ nối thuần túy ( rằng / việc mà ), không đóng vai trò S hay O bên trong mệnh đề. Phía sau that bắt buộc phải là một mệnh đề ĐẦY ĐỦ thành phần ( S + V + O/C ).",
+        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: Please confirm that the supplier shipped the order yesterday.",
+        "distractorBreakdown": {
+          "the": "Đúng cấu trúc \"Mệnh đề danh ngữ với THAT\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-19-noun-clauses_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Làm Chủ ngữ</b>: Với dấu hiệu <i>Chủ ngữ đứng đầu câu là cả mệnh đề danh ngữ Whether all regional retail branches adopt the…</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "has",
+        "have"
+      ],
+      "correctAnswer": "has",
+      "explanation": {
+        "translation": "Liệu tất cả các chi nhánh bán lẻ khu vực có áp dụng nền tảng kiểm kê nâng cấp hay không vẫn chưa được các giám đốc cấp cao quyết định.",
+        "keySignal": "Chủ ngữ đứng đầu câu là cả mệnh đề danh ngữ Whether all regional retail branches adopt the…",
+        "rule": "Mọi mệnh đề danh ngữ (bắt đầu bằng That , Whether , hoặc Wh-word ) khi làm Chủ ngữ đều được xem là danh từ số ít và bắt buộc đi với động từ chia số ít ( has yet to be determined ).",
+        "whyCorrect": "Chủ ngữ chính của câu là toàn bộ mệnh đề danh ngữ bắt đầu bằng Whether (mang tính đơn nhất), nên động từ chính phải chia ở ngôi thứ ba số ít: has (trong cấu trúc trang trọng has…",
+        "distractorBreakdown": {
+          "has": "Chủ ngữ chính của câu là toàn bộ mệnh đề danh ngữ bắt đầu bằng Whether (mang tính đơn nhất), nên động từ chính phải chia ở ngôi thứ ba số ít: has (trong cấu trúc trang trọng has…",
+          "have": "Không khớp với dấu hiệu \"Chủ ngữ đứng đầu câu là cả mệnh đề danh ngữ Whether all regional retail branches adopt the…\"."
+        }
+      }
+    },
+    {
+      "id": "unit-19-noun-clauses_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Làm Tân ngữ của Ngoại động từ</b>: Với dấu hiệu <i>Cụm or not đứng ngay liền kề sau chỗ trống, phía sau ngoại động từ confirm .</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "if",
+        "whether"
+      ],
+      "correctAnswer": "whether",
+      "explanation": {
+        "translation": "Đội ngũ pháp chế phải xác nhận xem thỏa thuận bảo mật thông tin sửa đổi có tuân thủ các quy định lao động địa phương hay không.",
+        "keySignal": "Cụm or not đứng ngay liền kề sau chỗ trống, phía sau ngoại động từ confirm .",
+        "rule": "Khi xuất hiện or not đứng ngay sát phía sau liên từ, bắt buộc phải chọn whether ( whether or not ); tuyệt đối loại if .",
+        "whyCorrect": "Sự xuất hiện trực tiếp của or not ngay sau chỗ trống là dấu hiệu nhận diện kinh điển của whether trong cụm cố định whether or not .",
+        "distractorBreakdown": {
+          "whether": "Sự xuất hiện trực tiếp của or not ngay sau chỗ trống là dấu hiệu nhận diện kinh điển của whether trong cụm cố định whether or not .",
+          "if": "Không khớp với dấu hiệu \"Cụm or not đứng ngay liền kề sau chỗ trống, phía sau ngoại động từ confirm .\"."
+        }
+      }
+    },
+    {
       "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
@@ -533,6 +617,67 @@
           "What": "<b>Sai cấu trúc:</b> Động từ <code>proceeds</code> là nội động từ, mệnh đề <code>the proposed merger proceeds as scheduled</code> đã hoàn chỉnh, không thiếu thành phần danh từ nào."
         }
       }
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-19-noun-clauses-ml-01",
+      "title": "Mệnh đề danh ngữ với WHAT",
+      "summary": "What vừa làm liên từ vừa gánh chức năng danh từ ( = the thing that ). Phía trước không có danh từ tiền ngữ, và mệnh đề phía sau bắt buộc KHUYẾT một thành phần (thiếu Chủ ngữ hoặc Tân ngữ).",
+      "example": "Please confirm what the supplier shipped yesterday.",
+      "exampleBreakdown": "Vui lòng xác nhận (thứ mà) nhà cung cấp đã giao hôm qua. Động từ shipped thiếu tân ngữ nên phải dùng what . · Dấu hiệu: Ngoại động từ verify không có danh từ đi sau; động từ requires trong mệnh đề sau bị khuyết tân ngữ (requires…",
+      "tip": "What vừa làm liên từ vừa gánh chức năng danh từ ( = the thing that ). Phía trước không có danh từ tiền ngữ, và mệnh đề phía sau bắt buộc KHUYẾT một thành phần (thiếu Chủ ngữ hoặc…",
+      "exerciseIds": [
+        "unit-19-noun-clauses_w01_01",
+        "ex_02",
+        "ex_19",
+        "ex_10",
+        "ex_01"
+      ]
+    },
+    {
+      "id": "unit-19-noun-clauses-ml-02",
+      "title": "Mệnh đề danh ngữ với THAT",
+      "summary": "That chỉ là liên từ nối thuần túy ( rằng / việc mà ), không đóng vai trò S hay O bên trong mệnh đề. Phía sau that bắt buộc phải là một mệnh đề ĐẦY ĐỦ thành phần ( S + V + O/C ).",
+      "example": "Please confirm that the supplier shipped the order yesterday.",
+      "exampleBreakdown": "Vui lòng xác nhận (rằng) nhà cung cấp đã giao đơn hàng hôm qua. Mệnh đề sau đã đủ Chủ ngữ và Tân ngữ the order nên dùng that . · Dấu hiệu: Động từ chính của câu là pleased đứng sau cả một mệnh đề hoàn chỉnh the software upgrade significantly…",
+      "tip": "That chỉ là liên từ nối thuần túy ( rằng / việc mà ), không đóng vai trò S hay O bên trong mệnh đề. Phía sau that bắt buộc phải là một mệnh đề ĐẦY ĐỦ thành phần ( S + V + O/C ).",
+      "exerciseIds": [
+        "unit-19-noun-clauses_w02_01",
+        "ex_06",
+        "ex_16",
+        "ex_03",
+        "ex_05"
+      ]
+    },
+    {
+      "id": "unit-19-noun-clauses-ml-03",
+      "title": "Làm Chủ ngữ",
+      "summary": "Đứng đầu câu trước động từ chính. Toàn bộ mệnh đề danh ngữ được tính là",
+      "example": "Liệu tất cả các chi nhánh bán lẻ khu vực có áp dụng nền tảng kiểm kê nâng cấp hay không vẫn chưa được các giám đốc cấp cao quyết định.",
+      "exampleBreakdown": "Liệu tất cả các chi nhánh bán lẻ khu vực có áp dụng nền tảng kiểm kê nâng cấp hay không vẫn chưa được các giám đốc cấp cao quyết định. · Dấu hiệu: Chủ ngữ đứng đầu câu là cả mệnh đề danh ngữ Whether all regional retail branches adopt the upgraded…",
+      "tip": "Mọi mệnh đề danh ngữ (bắt đầu bằng That , Whether , hoặc Wh-word ) khi làm Chủ ngữ đều được xem là danh từ số ít và bắt buộc đi với động từ chia số ít ( has yet to be determined ).",
+      "exerciseIds": [
+        "unit-19-noun-clauses_w03_01",
+        "ex_15",
+        "ex_20",
+        "ex_04",
+        "ex_11"
+      ]
+    },
+    {
+      "id": "unit-19-noun-clauses-ml-04",
+      "title": "Làm Tân ngữ của Ngoại động từ",
+      "summary": "Đứng ngay sau các động từ nhận thức, thông báo, yêu cầu như",
+      "example": "Đội ngũ pháp chế phải xác nhận xem thỏa thuận bảo mật thông tin sửa đổi có tuân thủ các quy định lao động địa phương hay không.",
+      "exampleBreakdown": "Đội ngũ pháp chế phải xác nhận xem thỏa thuận bảo mật thông tin sửa đổi có tuân thủ các quy định lao động địa phương hay không. · Dấu hiệu: Cụm or not đứng ngay liền kề sau chỗ trống, phía sau ngoại động từ confirm .",
+      "tip": "Khi xuất hiện or not đứng ngay sát phía sau liên từ, bắt buộc phải chọn whether ( whether or not ); tuyệt đối loại if .",
+      "exerciseIds": [
+        "unit-19-noun-clauses_w04_01",
+        "ex_07",
+        "ex_08",
+        "ex_09"
+      ]
     }
   ]
 }

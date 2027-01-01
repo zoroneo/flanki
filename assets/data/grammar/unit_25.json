@@ -55,6 +55,90 @@
   ],
   "exercises": [
     {
+      "id": "unit-25-participles-phrasal-collocations_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Hiện tại phân từ):<br/>The demanding client / ______ the invoice, Ms. Hoa spotted an error.",
+      "options": [
+        "Reviewing",
+        "to review"
+      ],
+      "correctAnswer": "Reviewing",
+      "explanation": {
+        "translation": "Khách hàng khó tính (tự gây áp lực) / Khi tự mình rà soát hóa đơn, cô Hoa phát hiện ra lỗi.",
+        "keySignal": "Áp dụng quy tắc: Hiện tại phân từ",
+        "rule": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) TỰ THỰC HIỆN hành động hoặc TẠO RA tính chất/cảm xúc cho đối tượng khác.",
+        "whyCorrect": "Đáp án đúng là \"Reviewing\" theo mẫu câu: The demanding client / Reviewing the invoice, Ms. Hoa spotted an error.",
+        "distractorBreakdown": {
+          "Reviewing": "Đúng cấu trúc \"Hiện tại phân từ\".",
+          "to review": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-25-participles-phrasal-collocations_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Quá khứ phân từ):<br/>The satisfied client / Reviewed by the auditor, the invoice ______ approved.",
+      "options": [
+        "were",
+        "was"
+      ],
+      "correctAnswer": "was",
+      "explanation": {
+        "translation": "Khách hàng hài lòng (cảm thấy thỏa mãn) / Sau khi được kiểm toán viên rà soát, hóa đơn đã được duyệt.",
+        "keySignal": "Áp dụng quy tắc: Quá khứ phân từ",
+        "rule": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) BỊ TÁC ĐỘNG hoặc TIẾP NHẬN trạng thái/cảm xúc từ bên ngoài.",
+        "whyCorrect": "Đáp án đúng là \"was\" theo mẫu câu: The satisfied client / Reviewed by the auditor, the invoice was approved.",
+        "distractorBreakdown": {
+          "was": "Đúng cấu trúc \"Quá khứ phân từ\".",
+          "were": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-25-participles-phrasal-collocations_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Phân từ, Cụm động từ &amp; Collocations TOEIC – Cơ bản</b>: Với dấu hiệu <i>Cụm danh từ Applications (các hồ sơ ứng tuyển) đứng đầu câu và câu đã có vị ngữ chính là will not…</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "submitted",
+        "submitting"
+      ],
+      "correctAnswer": "submitted",
+      "explanation": {
+        "translation": "Các hồ sơ ứng tuyển được nộp sau hạn chót ngày thứ Sáu sẽ không được hội đồng nhân sự xem xét.",
+        "keySignal": "Cụm danh từ Applications (các hồ sơ ứng tuyển) đứng đầu câu và câu đã có vị ngữ chính là will not…",
+        "rule": "Quy tắc rút gọn mệnh đề quan hệ dạng bị động: Thay vì viết đầy đủ Applications which are submitted... , ta lược bỏ đại từ quan hệ và động từ to-be, chỉ giữ lại quá khứ phân từ V3/V-ed ngay sau danh từ.",
+        "whyCorrect": "submitted rút gọn cho mệnh đề quan hệ bị động that are submitted , diễn đạt chính xác việc hồ sơ được ứng viên nộp sau hạn.",
+        "distractorBreakdown": {
+          "submitted": "submitted rút gọn cho mệnh đề quan hệ bị động that are submitted , diễn đạt chính xác việc hồ sơ được ứng viên nộp sau hạn.",
+          "submitting": "Không khớp với dấu hiệu \"Cụm danh từ Applications (các hồ sơ ứng tuyển) đứng đầu câu và câu đã có vị ngữ chính là will not…\"."
+        }
+      }
+    },
+    {
+      "id": "unit-25-participles-phrasal-collocations_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Phân từ, Cụm động từ &amp; Collocations TOEIC – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Tân ngữ theo sau là electricity consumption (mức tiêu thụ điện) và mục đích giảm chi phí vận hành.</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "cut down",
+        "cut down on"
+      ],
+      "correctAnswer": "cut down on",
+      "explanation": {
+        "translation": "Bằng cách lắp đặt hệ thống đèn cảm biến chuyển động tại tất cả nhà kho, công ty đã cắt giảm được 20% lượng điện tiêu thụ.",
+        "keySignal": "Tân ngữ theo sau là electricity consumption (mức tiêu thụ điện) và mục đích giảm chi phí vận hành.",
+        "rule": "Quy tắc cụm động từ 3 thành phần: cut down on + Danh từ mang nghĩa \"cắt giảm mức tiêu thụ / chi phí\". Cụm này không tách rời và bắt buộc đủ 3 thành phần.",
+        "whyCorrect": "cut down on diễn đạt chính xác hành động cắt giảm lượng tiêu thụ điện năng và giữ đủ 3 thành phần bắt buộc.",
+        "distractorBreakdown": {
+          "cut down on": "cut down on diễn đạt chính xác hành động cắt giảm lượng tiêu thụ điện năng và giữ đủ 3 thành phần bắt buộc.",
+          "cut down": "Không khớp với dấu hiệu \"Tân ngữ theo sau là electricity consumption (mức tiêu thụ điện) và mục đích giảm chi phí vận hành.\"."
+        }
+      }
+    },
+    {
       "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
@@ -533,6 +617,66 @@
           "complain": "Sai ngữ pháp và nghĩa: \"complain\" phải đi với \"about\", hơn nữa đại diện công ty giải quyết chứ không đi phàn nàn về nỗi lo của người dân."
         }
       }
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-25-participles-phrasal-collocations-ml-01",
+      "title": "Hiện tại phân từ",
+      "summary": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) TỰ THỰC HIỆN hành động hoặc TẠO RA tính chất/cảm xúc cho đối tượng khác.",
+      "example": "The demanding client / Reviewing the invoice, Ms. Hoa spotted an error.",
+      "exampleBreakdown": "Khách hàng khó tính (tự gây áp lực) / Khi tự mình rà soát hóa đơn, cô Hoa phát hiện ra lỗi. · Dấu hiệu: Mệnh đề phân từ đứng đầu câu ngăn cách bằng dấu phẩy, chủ ngữ mệnh đề chính là the financial analysts (chủ…",
+      "tip": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) TỰ THỰC HIỆN hành động hoặc TẠO RA tính chất/cảm xúc cho đối tượng khác.",
+      "exerciseIds": [
+        "unit-25-participles-phrasal-collocations_w01_01",
+        "ex_04",
+        "ex_06",
+        "ex_09",
+        "ex_13"
+      ]
+    },
+    {
+      "id": "unit-25-participles-phrasal-collocations-ml-02",
+      "title": "Quá khứ phân từ",
+      "summary": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) BỊ TÁC ĐỘNG hoặc TIẾP NHẬN trạng thái/cảm xúc từ bên ngoài.",
+      "example": "The satisfied client / Reviewed by the auditor, the invoice was approved.",
+      "exampleBreakdown": "Khách hàng hài lòng (cảm thấy thỏa mãn) / Sau khi được kiểm toán viên rà soát, hóa đơn đã được duyệt. · Dấu hiệu: Chủ ngữ chỉ người customers (khách hàng) kết hợp trạng từ mức độ completely đứng sau động từ to-be are .",
+      "tip": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) BỊ TÁC ĐỘNG hoặc TIẾP NHẬN trạng thái/cảm xúc từ bên ngoài.",
+      "exerciseIds": [
+        "unit-25-participles-phrasal-collocations_w02_01",
+        "ex_02",
+        "ex_05",
+        "ex_07",
+        "ex_01"
+      ]
+    },
+    {
+      "id": "unit-25-participles-phrasal-collocations-ml-03",
+      "title": "Phân từ, Cụm động từ & Collocations TOEIC – Cơ bản",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Phân từ, Cụm động từ & Collocations TOEIC.",
+      "example": "Các hồ sơ ứng tuyển được nộp sau hạn chót ngày thứ Sáu sẽ không được hội đồng nhân sự xem xét.",
+      "exampleBreakdown": "Các hồ sơ ứng tuyển được nộp sau hạn chót ngày thứ Sáu sẽ không được hội đồng nhân sự xem xét. · Dấu hiệu: Cụm danh từ Applications (các hồ sơ ứng tuyển) đứng đầu câu và câu đã có vị ngữ chính là will not be…",
+      "tip": "Quy tắc rút gọn mệnh đề quan hệ dạng bị động: Thay vì viết đầy đủ Applications which are submitted... , ta lược bỏ đại từ quan hệ và động từ to-be, chỉ giữ lại quá khứ phân từ…",
+      "exerciseIds": [
+        "unit-25-participles-phrasal-collocations_w03_01",
+        "ex_03",
+        "ex_08",
+        "ex_10"
+      ]
+    },
+    {
+      "id": "unit-25-participles-phrasal-collocations-ml-04",
+      "title": "Phân từ, Cụm động từ & Collocations TOEIC – Nhận diện dấu hiệu",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Phân từ, Cụm động từ & Collocations TOEIC.",
+      "example": "Bằng cách lắp đặt hệ thống đèn cảm biến chuyển động tại tất cả nhà kho, công ty đã cắt giảm được 20% lượng điện tiêu thụ.",
+      "exampleBreakdown": "Bằng cách lắp đặt hệ thống đèn cảm biến chuyển động tại tất cả nhà kho, công ty đã cắt giảm được 20% lượng điện tiêu thụ. · Dấu hiệu: Tân ngữ theo sau là electricity consumption (mức tiêu thụ điện) và mục đích giảm chi phí vận hành.",
+      "tip": "Quy tắc cụm động từ 3 thành phần: cut down on + Danh từ mang nghĩa \"cắt giảm mức tiêu thụ / chi phí\". Cụm này không tách rời và bắt buộc đủ 3 thành phần.",
+      "exerciseIds": [
+        "unit-25-participles-phrasal-collocations_w04_01",
+        "ex_11",
+        "ex_12",
+        "ex_14"
+      ]
     }
   ]
 }

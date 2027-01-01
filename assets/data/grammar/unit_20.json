@@ -55,6 +55,90 @@
   ],
   "exercises": [
     {
+      "id": "unit-20-questions-and-tags_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Câu hỏi trực tiếp):<br/>When will ______ procurement team finalize the vendor contract?",
+      "options": [
+        "the",
+        "a"
+      ],
+      "correctAnswer": "the",
+      "explanation": {
+        "translation": "Khi nào đội ngũ thu mua sẽ chốt hợp đồng với nhà cung cấp?",
+        "keySignal": "Áp dụng quy tắc: Câu hỏi trực tiếp",
+        "rule": "Đảo ngữ: Wh-word + Aux + S + V (bắt buộc mượn do/does/did với động từ thường, trừ khi từ để hỏi làm chủ ngữ).",
+        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: When will the procurement team finalize the vendor contract?",
+        "distractorBreakdown": {
+          "the": "Đúng cấu trúc \"Câu hỏi trực tiếp\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-20-questions-and-tags_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Câu hỏi gián tiếp):<br/>Could you let me know when ______ procurement team will finalize the vendor contract?",
+      "options": [
+        "a",
+        "the"
+      ],
+      "correctAnswer": "the",
+      "explanation": {
+        "translation": "Bạn có thể cho tôi biết khi nào đội ngũ thu mua sẽ chốt hợp đồng với nhà cung cấp không?",
+        "keySignal": "Áp dụng quy tắc: Câu hỏi gián tiếp",
+        "rule": "Trật tự xuôi như câu trần thuật: Intro + Wh-word / if / whether + S + V (tuyệt đối không đảo trợ động từ, không chêm do/does/did thừa).",
+        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: Could you let me know when the procurement team will finalize the vendor contract?",
+        "distractorBreakdown": {
+          "the": "Đúng cấu trúc \"Câu hỏi gián tiếp\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-20-questions-and-tags_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Đảo cực tính</b>: Với dấu hiệu <i>Chủ ngữ Ms. Park , động từ quá khứ đơn submitted ở thể khẳng định, dấu phẩy và chỗ trống cuối câu.</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "didn't she",
+        "did she"
+      ],
+      "correctAnswer": "didn't she",
+      "explanation": {
+        "translation": "Cô Park đã nộp các mẫu hoàn chi phí trước hạn chót thứ Sáu, phải không?",
+        "keySignal": "Chủ ngữ Ms. Park , động từ quá khứ đơn submitted ở thể khẳng định, dấu phẩy và chỗ trống cuối câu.",
+        "rule": "Quy tắc Câu hỏi đuôi cơ bản: Mệnh đề chính khẳng định ở thì Quá khứ đơn với động từ thường thì phần đuôi dùng didn't + đại từ nhân xưng .",
+        "whyCorrect": "Chủ ngữ 'Ms. Park' tương ứng với đại từ 'she' và động từ thường quá khứ 'submitted' cần trợ động từ phủ định didn't she .",
+        "distractorBreakdown": {
+          "didn't she": "Chủ ngữ 'Ms. Park' tương ứng với đại từ 'she' và động từ thường quá khứ 'submitted' cần trợ động từ phủ định didn't she .",
+          "did she": "Không khớp với dấu hiệu \"Chủ ngữ Ms. Park , động từ quá khứ đơn submitted ở thể khẳng định, dấu phẩy và chỗ trống cuối câu.\"."
+        }
+      }
+    },
+    {
+      "id": "unit-20-questions-and-tags_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Bán phủ định</b>: Với dấu hiệu <i>Cụm đề nghị Let&#x27;s đứng đầu câu.</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "will we",
+        "shall we"
+      ],
+      "correctAnswer": "shall we",
+      "explanation": {
+        "translation": "Chúng ta hãy dời cuộc gọi hướng dẫn khách hàng mới sang chiều thứ Năm nhé, được không?",
+        "keySignal": "Cụm đề nghị Let's đứng đầu câu.",
+        "rule": "Quy tắc Ngoại lệ Câu hỏi đuôi với 'Let's': Mệnh đề rủ rê bắt đầu bằng Let's + V0 luôn dùng phần đuôi cố định là shall we? .",
+        "whyCorrect": "Theo quy tắc bất biến cho câu đề nghị 'Let's...', phần đuôi chính xác duy nhất là shall we .",
+        "distractorBreakdown": {
+          "shall we": "Theo quy tắc bất biến cho câu đề nghị 'Let's...', phần đuôi chính xác duy nhất là shall we .",
+          "will we": "Không khớp với dấu hiệu \"Cụm đề nghị Let's đứng đầu câu.\"."
+        }
+      }
+    },
+    {
       "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
@@ -533,6 +617,67 @@
           "had we": "Sai cực tính: Mệnh đề chính khẳng định ('We'd better finalize') nên phần đuôi phải phủ định."
         }
       }
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-20-questions-and-tags-ml-01",
+      "title": "Câu hỏi trực tiếp",
+      "summary": "Đảo ngữ: Wh-word + Aux + S + V (bắt buộc mượn do/does/did với động từ thường, trừ khi từ để hỏi làm chủ ngữ).",
+      "example": "When will the procurement team finalize the vendor contract?",
+      "exampleBreakdown": "Khi nào đội ngũ thu mua sẽ chốt hợp đồng với nhà cung cấp? · Dấu hiệu: Cấu trúc bắt buộc has to attend và chủ ngữ Mr. Vance .",
+      "tip": "Đảo ngữ: Wh-word + Aux + S + V (bắt buộc mượn do/does/did với động từ thường, trừ khi từ để hỏi làm chủ ngữ).",
+      "exerciseIds": [
+        "unit-20-questions-and-tags_w01_01",
+        "ex_13",
+        "ex_03",
+        "ex_06",
+        "ex_11"
+      ]
+    },
+    {
+      "id": "unit-20-questions-and-tags-ml-02",
+      "title": "Câu hỏi gián tiếp",
+      "summary": "Trật tự xuôi như câu trần thuật: Intro + Wh-word / if / whether + S + V (tuyệt đối không đảo trợ động từ, không chêm do/does/did thừa).",
+      "example": "Could you let me know when the procurement team will finalize the vendor contract?",
+      "exampleBreakdown": "Bạn có thể cho tôi biết khi nào đội ngũ thu mua sẽ chốt hợp đồng với nhà cung cấp không? · Dấu hiệu: Cụm mở đầu lịch sự Could you tell me đứng trước chỗ trống và dấu hỏi ở cuối câu.",
+      "tip": "Trật tự xuôi như câu trần thuật: Intro + Wh-word / if / whether + S + V (tuyệt đối không đảo trợ động từ, không chêm do/does/did thừa).",
+      "exerciseIds": [
+        "unit-20-questions-and-tags_w02_01",
+        "ex_01",
+        "ex_10",
+        "ex_05",
+        "ex_20"
+      ]
+    },
+    {
+      "id": "unit-20-questions-and-tags-ml-03",
+      "title": "Đảo cực tính",
+      "summary": ": Mệnh đề chính khẳng định đi với đuôi phủ định; mệnh đề chính phủ định đi với đuôi khẳng định (ví dụ:",
+      "example": "Cô Park đã nộp các mẫu hoàn chi phí trước hạn chót thứ Sáu, phải không?",
+      "exampleBreakdown": "Cô Park đã nộp các mẫu hoàn chi phí trước hạn chót thứ Sáu, phải không? · Dấu hiệu: Chủ ngữ Ms. Park , động từ quá khứ đơn submitted ở thể khẳng định, dấu phẩy và chỗ trống cuối câu.",
+      "tip": "Quy tắc Câu hỏi đuôi cơ bản: Mệnh đề chính khẳng định ở thì Quá khứ đơn với động từ thường thì phần đuôi dùng didn't + đại từ nhân xưng .",
+      "exerciseIds": [
+        "unit-20-questions-and-tags_w03_01",
+        "ex_02",
+        "ex_16",
+        "ex_17",
+        "ex_19"
+      ]
+    },
+    {
+      "id": "unit-20-questions-and-tags-ml-04",
+      "title": "Bán phủ định",
+      "summary": ": Các từ mang nghĩa phủ định như",
+      "example": "Chúng ta hãy dời cuộc gọi hướng dẫn khách hàng mới sang chiều thứ Năm nhé, được không?",
+      "exampleBreakdown": "Chúng ta hãy dời cuộc gọi hướng dẫn khách hàng mới sang chiều thứ Năm nhé, được không? · Dấu hiệu: Cụm đề nghị Let's đứng đầu câu.",
+      "tip": "Quy tắc Ngoại lệ Câu hỏi đuôi với 'Let's': Mệnh đề rủ rê bắt đầu bằng Let's + V0 luôn dùng phần đuôi cố định là shall we? .",
+      "exerciseIds": [
+        "unit-20-questions-and-tags_w04_01",
+        "ex_04",
+        "ex_07",
+        "ex_08"
+      ]
     }
   ]
 }

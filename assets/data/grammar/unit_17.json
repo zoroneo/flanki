@@ -55,6 +55,90 @@
   ],
   "exercises": [
     {
+      "id": "unit-17-modal-verbs-and-perfect_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Modal + V-bare (Hiện tại / Tương lai)</b>: Với dấu hiệu <i>Động từ khuyết thiếu must đứng ngay trước chỗ trống và cụm tân ngữ their revised budget proposals…</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "submit",
+        "to submit"
+      ],
+      "correctAnswer": "submit",
+      "explanation": {
+        "translation": "Tất cả trưởng bộ phận phải nộp các đề xuất ngân sách đã chỉnh sửa cho ủy ban tài chính trước 5:00 chiều thứ Sáu.",
+        "keySignal": "Động từ khuyết thiếu must đứng ngay trước chỗ trống và cụm tân ngữ their revised budget proposals…",
+        "rule": "Quy tắc hình thái bất biến (Zero-Inflection): S + modal verb + V-bare + O .",
+        "whyCorrect": "Chỗ trống đứng ngay sau động từ khuyết thiếu must và phía sau có tân ngữ trực tiếp nên cần động từ nguyên mẫu không to ở thể chủ động: submit .",
+        "distractorBreakdown": {
+          "submit": "Chỗ trống đứng ngay sau động từ khuyết thiếu must và phía sau có tân ngữ trực tiếp nên cần động từ nguyên mẫu không to ở thể chủ động: submit .",
+          "to submit": "Không khớp với dấu hiệu \"Động từ khuyết thiếu must đứng ngay trước chỗ trống và cụm tân ngữ their revised budget proposals…\"."
+        }
+      }
+    },
+    {
+      "id": "unit-17-modal-verbs-and-perfect_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Modal + have + V3/ed (Quá khứ)):<br/>&#x27;______ intern must have forgotten to attach the invoice.&#x27;",
+      "options": [
+        "a",
+        "The"
+      ],
+      "correctAnswer": "The",
+      "explanation": {
+        "translation": "Suy đoán chắc chắn việc đã xảy ra rồi trong quá khứ dựa trên dấu vết hiện có.",
+        "keySignal": "Áp dụng quy tắc: Modal + have + V3/ed (Quá khứ)",
+        "rule": "Suy đoán logic dựa trên bằng chứng hoặc đánh giá, nuối tiếc hành động đã diễn ra (hoặc bị bỏ lỡ) trong quá khứ.",
+        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: 'The intern must have forgotten to attach the invoice.'",
+        "distractorBreakdown": {
+          "The": "Đúng cấu trúc \"Modal + have + V3/ed (Quá khứ)\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-17-modal-verbs-and-perfect_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Động từ khuyết thiếu &amp; Suy đoán quá khứ – Cơ bản</b>: Với dấu hiệu <i>Tình huống khẩn cấp The shipping deadline is in two hours và lời cảnh báo hậu quả to avoid port…</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "had better",
+        "would rather to"
+      ],
+      "correctAnswer": "had better",
+      "explanation": {
+        "translation": "Hạn chót giao hàng chỉ còn hai tiếng nữa, vì vậy đội ngũ kho bãi nên hoàn tất ngay giấy tờ hải quan để tránh bị chậm trễ tại cảng.",
+        "keySignal": "Tình huống khẩn cấp The shipping deadline is in two hours và lời cảnh báo hậu quả to avoid port…",
+        "rule": "Lời khuyên khẩn thiết kèm cảnh báo hậu quả: S + had better + V-bare (nên làm ngay kẻo gặp rắc rối).",
+        "whyCorrect": "Cụm bán khuyết thiếu had better đi với động từ nguyên mẫu không to ('finalize') để đưa ra khuyến nghị khẩn cấp nhằm tránh hậu quả xấu ('port delays').",
+        "distractorBreakdown": {
+          "had better": "Cụm bán khuyết thiếu had better đi với động từ nguyên mẫu không to ('finalize') để đưa ra khuyến nghị khẩn cấp nhằm tránh hậu quả xấu ('port delays').",
+          "would rather to": "Không khớp với dấu hiệu \"Tình huống khẩn cấp The shipping deadline is in two hours và lời cảnh báo hậu quả to avoid port…\"."
+        }
+      }
+    },
+    {
+      "id": "unit-17-modal-verbs-and-perfect_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Động từ khuyết thiếu &amp; Suy đoán quá khứ – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Liên từ nhượng bộ với sự cố cụ thể trong quá khứ Although the main power grid failed during the…</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "could",
+        "were able to"
+      ],
+      "correctAnswer": "were able to",
+      "explanation": {
+        "translation": "Mặc dù lưới điện chính bị sập trong buổi ra mắt sản phẩm, các kỹ thuật viên tại hiện trường vẫn xoay xở khôi phục được máy phát điện dự phòng trong vòng mười phút.",
+        "keySignal": "Liên từ nhượng bộ với sự cố cụ thể trong quá khứ Although the main power grid failed during the…",
+        "rule": "Nỗ lực thành công trong tình huống cụ thể ở quá khứ: Dùng was/were able to + V-bare (tương đương managed to + V ), không dùng could ở thể khẳng định.",
+        "whyCorrect": "Đây là một sự cố có thật trong quá khứ và nhóm kỹ thuật viên (số nhiều: 'technicians') đã nỗ lực khắc phục thành công trong một lần cụ thể, nên bắt buộc dùng were able to .",
+        "distractorBreakdown": {
+          "were able to": "Đây là một sự cố có thật trong quá khứ và nhóm kỹ thuật viên (số nhiều: 'technicians') đã nỗ lực khắc phục thành công trong một lần cụ thể, nên bắt buộc dùng were able to .",
+          "could": "Không khớp với dấu hiệu \"Liên từ nhượng bộ với sự cố cụ thể trong quá khứ Although the main power grid failed during the…\"."
+        }
+      }
+    },
+    {
       "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
@@ -533,6 +617,66 @@
           "had suspended": "<b>Sai</b> cấu trúc điều kiện: Trong câu điều kiện loại 3 ẩn với <code>Without + Noun</code>, mệnh đề chính bắt buộc dùng <code>would / could have + V3/ed</code>, không dùng quá khứ hoàn thành <code>had + V3/ed</code>."
         }
       }
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-17-modal-verbs-and-perfect-ml-01",
+      "title": "Modal + V-bare (Hiện tại / Tương lai)",
+      "summary": "Diễn tả nghĩa vụ, cấm đoán, khả năng hoặc dự đoán ở hiện tại/tương lai; động từ sau modal luôn nguyên mẫu.",
+      "example": "'All staff must submit expense receipts by Friday.'",
+      "exampleBreakdown": "Nghĩa vụ hoặc quy định áp dụng từ hiện tại trở đi, chưa khép lại. · Dấu hiệu: Động từ khuyết thiếu must đứng ngay trước chỗ trống và cụm tân ngữ their revised budget proposals ở phía sau…",
+      "tip": "Quy tắc hình thái bất biến (Zero-Inflection): S + modal verb + V-bare + O .",
+      "exerciseIds": [
+        "unit-17-modal-verbs-and-perfect_w01_01",
+        "ex_01",
+        "ex_06",
+        "ex_04",
+        "ex_13"
+      ]
+    },
+    {
+      "id": "unit-17-modal-verbs-and-perfect-ml-02",
+      "title": "Modal + have + V3/ed (Quá khứ)",
+      "summary": "Suy đoán logic dựa trên bằng chứng hoặc đánh giá, nuối tiếc hành động đã diễn ra (hoặc bị bỏ lỡ) trong quá khứ.",
+      "example": "'The intern must have forgotten to attach the invoice.'",
+      "exampleBreakdown": "Suy đoán chắc chắn việc đã xảy ra rồi trong quá khứ dựa trên dấu vết hiện có. · Dấu hiệu: Chứng cứ loại trừ Since the firewall logs show no external intrusion , chủ ngữ chịu tác động the…",
+      "tip": "Suy đoán logic dựa trên bằng chứng hoặc đánh giá, nuối tiếc hành động đã diễn ra (hoặc bị bỏ lỡ) trong quá khứ.",
+      "exerciseIds": [
+        "unit-17-modal-verbs-and-perfect_w02_01",
+        "ex_16",
+        "ex_08",
+        "ex_10",
+        "ex_14"
+      ]
+    },
+    {
+      "id": "unit-17-modal-verbs-and-perfect-ml-03",
+      "title": "Động từ khuyết thiếu & Suy đoán quá khứ – Cơ bản",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Động từ khuyết thiếu & Suy đoán quá khứ.",
+      "example": "Hạn chót giao hàng chỉ còn hai tiếng nữa, vì vậy đội ngũ kho bãi nên hoàn tất ngay giấy tờ hải quan để tránh bị chậm trễ tại cảng.",
+      "exampleBreakdown": "Hạn chót giao hàng chỉ còn hai tiếng nữa, vì vậy đội ngũ kho bãi nên hoàn tất ngay giấy tờ hải quan để tránh bị chậm trễ tại cảng. · Dấu hiệu: Tình huống khẩn cấp The shipping deadline is in two hours và lời cảnh báo hậu quả to avoid port delays…",
+      "tip": "Lời khuyên khẩn thiết kèm cảnh báo hậu quả: S + had better + V-bare (nên làm ngay kẻo gặp rắc rối).",
+      "exerciseIds": [
+        "unit-17-modal-verbs-and-perfect_w03_01",
+        "ex_05",
+        "ex_02",
+        "ex_03"
+      ]
+    },
+    {
+      "id": "unit-17-modal-verbs-and-perfect-ml-04",
+      "title": "Động từ khuyết thiếu & Suy đoán quá khứ – Nhận diện dấu hiệu",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Động từ khuyết thiếu & Suy đoán quá khứ.",
+      "example": "Mặc dù lưới điện chính bị sập trong buổi ra mắt sản phẩm, các kỹ thuật viên tại hiện trường vẫn xoay xở khôi phục được máy phát điện dự phòng trong vòng mười phút.",
+      "exampleBreakdown": "Mặc dù lưới điện chính bị sập trong buổi ra mắt sản phẩm, các kỹ thuật viên tại hiện trường vẫn xoay xở khôi phục được máy phát điện dự phòng trong vòng mười phút. · Dấu hiệu: Liên từ nhượng bộ với sự cố cụ thể trong quá khứ Although the main power grid failed during the product…",
+      "tip": "Nỗ lực thành công trong tình huống cụ thể ở quá khứ: Dùng was/were able to + V-bare (tương đương managed to + V ), không dùng could ở thể khẳng định.",
+      "exerciseIds": [
+        "unit-17-modal-verbs-and-perfect_w04_01",
+        "ex_07",
+        "ex_09",
+        "ex_11"
+      ]
     }
   ]
 }

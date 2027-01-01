@@ -55,6 +55,90 @@
   ],
   "exercises": [
     {
+      "id": "unit-23-subjunctive-mood_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Giả định Mệnh lệnh):<br/>______ external auditor insisted that the accounting team revise the quarterly balance sheet immediately.",
+      "options": [
+        "The",
+        "a"
+      ],
+      "correctAnswer": "The",
+      "explanation": {
+        "translation": "Kiểm toán viên bên ngoài khăng khăng yêu cầu nhóm kế toán chỉnh sửa bảng cân đối quý ngay lập tức (yêu cầu thực hiện hành động -> dùng nguyên mẫu revise).",
+        "keySignal": "Áp dụng quy tắc: Giả định Mệnh lệnh",
+        "rule": "Diễn đạt yêu cầu, đề nghị hoặc tính cấp thiết hướng tới hành động cần thực hiện. Động từ sau 'that' bất biến ở dạng nguyên mẫu không 'to' (V_bare) hoặc 'be + V3/ed', không phụ thuộc chủ ngữ số ít hay thì quá khứ ở mệnh…",
+        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: The external auditor insisted that the accounting team revise the quarterly balance sheet immediately.",
+        "distractorBreakdown": {
+          "The": "Đúng cấu trúc \"Giả định Mệnh lệnh\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-23-subjunctive-mood_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Trần thuật Sự thật):<br/>______ external auditor insisted that the accounting team had followed every statutory regulation last quarter.",
+      "options": [
+        "a",
+        "The"
+      ],
+      "correctAnswer": "The",
+      "explanation": {
+        "translation": "Kiểm toán viên bên ngoài khẳng định rằng nhóm kế toán đã tuân thủ mọi quy định pháp luật vào quý trước (khẳng định sự việc đã xảy ra -> chia quá khứ hoàn thành had followed).",
+        "keySignal": "Áp dụng quy tắc: Trần thuật Sự thật",
+        "rule": "Diễn đạt sự thật, nhận định hoặc kết luận khách quan (mang nghĩa 'khẳng định rằng / cho thấy rằng', không phải 'yêu cầu làm'). Động từ sau 'that' chia thì bình thường theo chủ ngữ và quy tắc hòa hợp thì.",
+        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: The external auditor insisted that the accounting team had followed every statutory regulation last quarter.",
+        "distractorBreakdown": {
+          "The": "Đúng cấu trúc \"Trần thuật Sự thật\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-23-subjunctive-mood_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Thể giả định – Cơ bản</b>: Với dấu hiệu <i>Động từ yêu cầu nghiêm ngặt insisted that và ý nghĩa cấm tiết lộ thông tin bảo mật.</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "not disclose",
+        "do not disclose"
+      ],
+      "correctAnswer": "not disclose",
+      "explanation": {
+        "translation": "Trong buổi phổ biến định hướng, cán bộ tuân thủ nhấn mạnh yêu cầu các chuyên viên phân tích mới tuyển không được tiết lộ các thuật toán khách hàng độc quyền cho nhân sự không có…",
+        "keySignal": "Động từ yêu cầu nghiêm ngặt insisted that và ý nghĩa cấm tiết lộ thông tin bảo mật.",
+        "rule": "Phủ định của thể giả định đặt trực tiếp not trước động từ nguyên mẫu: S1 + V_trigger + that + S2 + not + V_bare .",
+        "whyCorrect": "'not disclose' tuân thủ chính xác công thức phủ định giả định ( not + V_bare ) mà không mượn trợ động từ.",
+        "distractorBreakdown": {
+          "not disclose": "'not disclose' tuân thủ chính xác công thức phủ định giả định ( not + V_bare ) mà không mượn trợ động từ.",
+          "do not disclose": "Không khớp với dấu hiệu \"Động từ yêu cầu nghiêm ngặt insisted that và ý nghĩa cấm tiết lộ thông tin bảo mật.\"."
+        }
+      }
+    },
+    {
+      "id": "unit-23-subjunctive-mood_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Thể giả định – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Động từ yêu cầu mạnh demanded that (đòi hỏi rằng).</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "reimburses",
+        "reimburse"
+      ],
+      "correctAnswer": "reimburse",
+      "explanation": {
+        "translation": "Sau đợt giao container bị chậm trễ, trưởng phòng quan hệ khách hàng của chúng tôi đã yêu cầu nhà thầu logistics hoàn trả toàn bộ phụ phí vận chuyển hỏa tốc.",
+        "keySignal": "Động từ yêu cầu mạnh demanded that (đòi hỏi rằng).",
+        "rule": "Sau động từ demand that , động từ trong mệnh đề phụ luôn ở dạng nguyên mẫu không to ( V_bare ) dù demand chia ở quá khứ.",
+        "whyCorrect": "'reimburse' giữ nguyên mẫu không to đúng chuẩn công thức demand that + S + V_bare .",
+        "distractorBreakdown": {
+          "reimburse": "'reimburse' giữ nguyên mẫu không to đúng chuẩn công thức demand that + S + V_bare .",
+          "reimburses": "Không khớp với dấu hiệu \"Động từ yêu cầu mạnh demanded that (đòi hỏi rằng).\"."
+        }
+      }
+    },
+    {
       "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
@@ -533,6 +617,65 @@
           "not leave": "<b>Sai</b> thể bị động: Thiếu trợ động từ <code>be</code> và dùng sai phân từ bị động (<code>left</code>) cho chủ ngữ chỉ vật."
         }
       }
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-23-subjunctive-mood-ml-01",
+      "title": "Giả định Mệnh lệnh",
+      "summary": "Diễn đạt yêu cầu, đề nghị hoặc tính cấp thiết hướng tới hành động cần thực hiện. Động từ sau 'that' bất biến ở dạng nguyên mẫu không 'to' (V_bare) hoặc 'be + V3/ed', không phụ thuộc chủ ngữ số ít hay thì quá khứ ở mệnh đề chính.",
+      "example": "The external auditor insisted that the accounting team revise the quarterly balance sheet immediately.",
+      "exampleBreakdown": "Kiểm toán viên bên ngoài khăng khăng yêu cầu nhóm kế toán chỉnh sửa bảng cân đối quý ngay lập tức (yêu cầu thực hiện hành động -> dùng nguyên mẫu revise). · Dấu hiệu: Động từ đề xuất recommended that theo sau bởi chủ ngữ ngôi thứ ba số ít Ms. Park .",
+      "tip": "Diễn đạt yêu cầu, đề nghị hoặc tính cấp thiết hướng tới hành động cần thực hiện. Động từ sau 'that' bất biến ở dạng nguyên mẫu không 'to' (V_bare) hoặc 'be + V3/ed', không phụ…",
+      "exerciseIds": [
+        "unit-23-subjunctive-mood_w01_01",
+        "ex_03",
+        "ex_05",
+        "ex_06",
+        "ex_12"
+      ]
+    },
+    {
+      "id": "unit-23-subjunctive-mood-ml-02",
+      "title": "Trần thuật Sự thật",
+      "summary": "Diễn đạt sự thật, nhận định hoặc kết luận khách quan (mang nghĩa 'khẳng định rằng / cho thấy rằng', không phải 'yêu cầu làm'). Động từ sau 'that' chia thì bình thường theo chủ ngữ và quy tắc hòa hợp thì.",
+      "example": "The external auditor insisted that the accounting team had followed every statutory regulation last quarter.",
+      "exampleBreakdown": "Kiểm toán viên bên ngoài khẳng định rằng nhóm kế toán đã tuân thủ mọi quy định pháp luật vào quý trước (khẳng định sự việc đã xảy ra -> chia quá khứ hoàn thành had followed). · Dấu hiệu: Động từ insisted that đi kèm trạng ngữ quá khứ hoàn tất throughout the previous quarter (mang nghĩa 'khẳng…",
+      "tip": "Diễn đạt sự thật, nhận định hoặc kết luận khách quan (mang nghĩa 'khẳng định rằng / cho thấy rằng', không phải 'yêu cầu làm'). Động từ sau 'that' chia thì bình thường theo chủ…",
+      "exerciseIds": [
+        "unit-23-subjunctive-mood_w02_01",
+        "ex_15",
+        "ex_01",
+        "ex_02"
+      ]
+    },
+    {
+      "id": "unit-23-subjunctive-mood-ml-03",
+      "title": "Thể giả định – Cơ bản",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Thể giả định.",
+      "example": "Trong buổi phổ biến định hướng, cán bộ tuân thủ nhấn mạnh yêu cầu các chuyên viên phân tích mới tuyển không được tiết lộ các thuật toán khách hàng độc quyền cho nhân sự không có…",
+      "exampleBreakdown": "Trong buổi phổ biến định hướng, cán bộ tuân thủ nhấn mạnh yêu cầu các chuyên viên phân tích mới tuyển không được tiết lộ các thuật toán khách hàng độc quyền cho nhân sự không có… · Dấu hiệu: Động từ yêu cầu nghiêm ngặt insisted that và ý nghĩa cấm tiết lộ thông tin bảo mật.",
+      "tip": "Phủ định của thể giả định đặt trực tiếp not trước động từ nguyên mẫu: S1 + V_trigger + that + S2 + not + V_bare .",
+      "exerciseIds": [
+        "unit-23-subjunctive-mood_w03_01",
+        "ex_04",
+        "ex_07",
+        "ex_08"
+      ]
+    },
+    {
+      "id": "unit-23-subjunctive-mood-ml-04",
+      "title": "Thể giả định – Nhận diện dấu hiệu",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Thể giả định.",
+      "example": "Sau đợt giao container bị chậm trễ, trưởng phòng quan hệ khách hàng của chúng tôi đã yêu cầu nhà thầu logistics hoàn trả toàn bộ phụ phí vận chuyển hỏa tốc.",
+      "exampleBreakdown": "Sau đợt giao container bị chậm trễ, trưởng phòng quan hệ khách hàng của chúng tôi đã yêu cầu nhà thầu logistics hoàn trả toàn bộ phụ phí vận chuyển hỏa tốc. · Dấu hiệu: Động từ yêu cầu mạnh demanded that (đòi hỏi rằng).",
+      "tip": "Sau động từ demand that , động từ trong mệnh đề phụ luôn ở dạng nguyên mẫu không to ( V_bare ) dù demand chia ở quá khứ.",
+      "exerciseIds": [
+        "unit-23-subjunctive-mood_w04_01",
+        "ex_09",
+        "ex_10",
+        "ex_11"
+      ]
     }
   ]
 }

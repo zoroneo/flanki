@@ -61,6 +61,111 @@
   ],
   "exercises": [
     {
+      "id": "unit-10-word-form-verbs-adjectives_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Động từ thường (Action Verb) + ADV):<br/>He works very ______ . / Contracts have only been partially completed.",
+      "options": [
+        "carefully",
+        "careful"
+      ],
+      "correctAnswer": "carefully",
+      "explanation": {
+        "translation": "Anh ấy làm việc rất cẩn thận. / Các hợp đồng mới chỉ hoàn thành một phần.",
+        "keySignal": "Áp dụng quy tắc: Động từ thường (Action Verb) + ADV",
+        "rule": "Động từ thường diễn tả hành động cần Trạng từ (-ly) bổ nghĩa. Trong cụm bị động hoặc hoàn thành ( be / have been + Adv + V-ed/V3 ), từ kẹp giữa cũng phải là Trạng từ bổ nghĩa cho phân từ.",
+        "whyCorrect": "Đáp án đúng là \"carefully\" theo mẫu câu: He works very carefully . / Contracts have only been partially completed.",
+        "distractorBreakdown": {
+          "carefully": "Đúng cấu trúc \"Động từ thường (Action Verb) + ADV\".",
+          "careful": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-10-word-form-verbs-adjectives_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (12 Động từ trạng thái (V thái) + ADJ):<br/>She looks very careful . / The contract will become ______ immediately.",
+      "options": [
+        "effectively",
+        "effective"
+      ],
+      "correctAnswer": "effective",
+      "explanation": {
+        "translation": "Cô ấy trông rất cẩn thận. / Hợp đồng sẽ trở nên có hiệu lực ngay lập tức.",
+        "keySignal": "Áp dụng quy tắc: 12 Động từ trạng thái (V thái) + ADJ",
+        "rule": "12 V thái ( be, become, feel, seem, remain, keep, make, find, appear, look, go, prove ) nối chủ ngữ với Tính từ gốc (hoặc V thái + O + ADJ ), không dùng Trạng từ.",
+        "whyCorrect": "Đáp án đúng là \"effective\" theo mẫu câu: She looks very careful . / The contract will become effective immediately.",
+        "distractorBreakdown": {
+          "effective": "Đúng cấu trúc \"12 Động từ trạng thái (V thái) + ADJ\".",
+          "effectively": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-10-word-form-verbs-adjectives_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Dạng Động từ (Verb) với To-be &amp; Ngoại động từ</b>: Với dấu hiệu <i>Keeping your customers fully ______ depends on</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "satisfied",
+        "satisfies"
+      ],
+      "correctAnswer": "satisfied",
+      "explanation": {
+        "translation": "Việc giữ cho khách hàng của bạn hoàn toàn hài lòng phụ thuộc vào khả năng giải quyết khiếu nại một cách chuyên nghiệp.",
+        "keySignal": "Keeping your customers fully ______ depends on",
+        "rule": "Cấu trúc keep + O + Adj & Phân biệt tính từ -ed/-ing: tính từ đuôi -ed chỉ cảm xúc/trạng thái của người ('customers').",
+        "whyCorrect": "Áp dụng cấu trúc 'keep + O + (Adv) + Adj', với tân ngữ chỉ người 'your customers', dùng tính từ đuôi '-ed' để diễn tả cảm xúc của khách hàng -> 'satisfied'.",
+        "distractorBreakdown": {
+          "satisfied": "Áp dụng cấu trúc 'keep + O + (Adv) + Adj', với tân ngữ chỉ người 'your customers', dùng tính từ đuôi '-ed' để diễn tả cảm xúc của khách hàng -> 'satisfied'.",
+          "satisfies": "Không khớp với dấu hiệu \"Keeping your customers fully ______ depends on\"."
+        }
+      }
+    },
+    {
+      "id": "unit-10-word-form-verbs-adjectives_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Nguyên tắc ưu tiên chọn Tính từ</b>: Với dấu hiệu <i>found it ________ to use</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "conveniences",
+        "convenient"
+      ],
+      "correctAnswer": "convenient",
+      "explanation": {
+        "translation": "Phản hồi ban đầu từ những người mua sớm điện thoại di động Sunbell XC2 cho thấy họ thấy nó thuận tiện để sử dụng.",
+        "keySignal": "found it ________ to use",
+        "rule": "Cấu trúc với động từ 'find': find + O (it) + Adj (+ to V), dùng tính từ để đánh giá tính chất của tân ngữ.",
+        "whyCorrect": "Áp dụng cấu trúc 'find + tân ngữ (it) + tính từ', chọn tính từ 'convenient' (thuận tiện).",
+        "distractorBreakdown": {
+          "convenient": "Áp dụng cấu trúc 'find + tân ngữ (it) + tính từ', chọn tính từ 'convenient' (thuận tiện).",
+          "conveniences": "Không khớp với dấu hiệu \"found it ________ to use\"."
+        }
+      }
+    },
+    {
+      "id": "unit-10-word-form-verbs-adjectives_w05_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>3 Vị trí của Tính từ</b>: Với dấu hiệu <i>at an ______ price</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "affordable",
+        "affords"
+      ],
+      "correctAnswer": "affordable",
+      "explanation": {
+        "translation": "Bác sĩ Wu cung cấp cho bệnh nhân dịch vụ chăm sóc nha khoa xuất sắc với mức giá phải chăng.",
+        "keySignal": "at an ______ price",
+        "rule": "Vị trí giữa mạo từ (a/an/the) và danh từ cần một tính từ bổ nghĩa: Mạo từ + Adj + Noun.",
+        "whyCorrect": "Chỗ trống nằm giữa mạo từ 'an' và danh từ 'price', cần tính từ 'affordable' (phải chăng, hợp túi tiền).",
+        "distractorBreakdown": {
+          "affordable": "Chỗ trống nằm giữa mạo từ 'an' và danh từ 'price', cần tính từ 'affordable' (phải chăng, hợp túi tiền).",
+          "affords": "Không khớp với dấu hiệu \"at an ______ price\"."
+        }
+      }
+    },
+    {
       "type": "choice",
       "difficulty": 1,
       "prompt": "The school board will debate a ______ educational proposal to change the way that the region’s history is taught.",
@@ -1019,6 +1124,79 @@
         }
       },
       "id": "ex_40"
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-10-word-form-verbs-adjectives-ml-01",
+      "title": "Động từ thường (Action Verb) + ADV",
+      "summary": "Động từ thường diễn tả hành động cần Trạng từ (-ly) bổ nghĩa. Trong cụm bị động hoặc hoàn thành ( be / have been + Adv + V-ed/V3 ), từ kẹp giữa cũng phải là Trạng từ bổ nghĩa cho phân từ.",
+      "example": "He works very carefully . / Contracts have only been partially completed.",
+      "exampleBreakdown": "Anh ấy làm việc rất cẩn thận. / Các hợp đồng mới chỉ hoàn thành một phần. · Dấu hiệu: debate a ______ educational proposal",
+      "tip": "Động từ thường diễn tả hành động cần Trạng từ (-ly) bổ nghĩa. Trong cụm bị động hoặc hoàn thành ( be / have been + Adv + V-ed/V3 ), từ kẹp giữa cũng phải là Trạng từ bổ nghĩa cho…",
+      "exerciseIds": [
+        "unit-10-word-form-verbs-adjectives_w01_01",
+        "ex_01",
+        "ex_02",
+        "ex_04"
+      ]
+    },
+    {
+      "id": "unit-10-word-form-verbs-adjectives-ml-02",
+      "title": "12 Động từ trạng thái (V thái) + ADJ",
+      "summary": "12 V thái ( be, become, feel, seem, remain, keep, make, find, appear, look, go, prove ) nối chủ ngữ với Tính từ gốc (hoặc V thái + O + ADJ ), không dùng Trạng từ.",
+      "example": "She looks very careful . / The contract will become effective immediately.",
+      "exampleBreakdown": "Cô ấy trông rất cẩn thận. / Hợp đồng sẽ trở nên có hiệu lực ngay lập tức. · Dấu hiệu: Because experts ______ a strong allergy season",
+      "tip": "12 V thái ( be, become, feel, seem, remain, keep, make, find, appear, look, go, prove ) nối chủ ngữ với Tính từ gốc (hoặc V thái + O + ADJ ), không dùng Trạng từ.",
+      "exerciseIds": [
+        "unit-10-word-form-verbs-adjectives_w02_01",
+        "ex_05",
+        "ex_07",
+        "ex_08"
+      ]
+    },
+    {
+      "id": "unit-10-word-form-verbs-adjectives-ml-03",
+      "title": "Dạng Động từ (Verb) với To-be & Ngoại động từ",
+      "summary": "- Be + Adj gốc : Diễn tả trạng thái, cảm xúc, tính chất chủ ngữ ( was hesitant ). - Be + V-ing / V-ed : Dùng cho thì tiếp diễn chủ động ( is acknowledging that... ) hoặc câu bị động ( can be filmed ). - Verb + Noun : Ngoại động từ cần danh từ làm tân ngữ trực tiếp phía sau ( obtain certification…",
+      "example": "Việc giữ cho khách hàng của bạn hoàn toàn hài lòng phụ thuộc vào khả năng giải quyết khiếu nại một cách chuyên nghiệp.",
+      "exampleBreakdown": "Việc giữ cho khách hàng của bạn hoàn toàn hài lòng phụ thuộc vào khả năng giải quyết khiếu nại một cách chuyên nghiệp. · Dấu hiệu: Keeping your customers fully ______ depends on",
+      "tip": "Cấu trúc keep + O + Adj & Phân biệt tính từ -ed/-ing: tính từ đuôi -ed chỉ cảm xúc/trạng thái của người ('customers').",
+      "exerciseIds": [
+        "unit-10-word-form-verbs-adjectives_w03_01",
+        "ex_03",
+        "ex_17",
+        "ex_20",
+        "ex_31"
+      ]
+    },
+    {
+      "id": "unit-10-word-form-verbs-adjectives-ml-04",
+      "title": "Nguyên tắc ưu tiên chọn Tính từ",
+      "summary": "Khi cần 1 tính từ, luôn ưu tiên chọn tính từ gốc (Adj gốc) trước; nếu không có tính từ gốc mới xét đến tính từ đuôi -ing hoặc -ed .",
+      "example": "Phản hồi ban đầu từ những người mua sớm điện thoại di động Sunbell XC2 cho thấy họ thấy nó thuận tiện để sử dụng.",
+      "exampleBreakdown": "Phản hồi ban đầu từ những người mua sớm điện thoại di động Sunbell XC2 cho thấy họ thấy nó thuận tiện để sử dụng. · Dấu hiệu: found it ________ to use",
+      "tip": "Cấu trúc với động từ 'find': find + O (it) + Adj (+ to V), dùng tính từ để đánh giá tính chất của tân ngữ.",
+      "exerciseIds": [
+        "unit-10-word-form-verbs-adjectives_w04_01",
+        "ex_09",
+        "ex_10",
+        "ex_11"
+      ]
+    },
+    {
+      "id": "unit-10-word-form-verbs-adjectives-ml-05",
+      "title": "3 Vị trí của Tính từ",
+      "summary": "- Vị trí 1: (Mạo từ) + Adj + Noun tạo thành Cụm danh từ (lưu ý mạo từ a/an đi với Adj nguyên mẫu, không đi với so sánh nhất). - Vị trí 2: Adv + Adj ( extremely beautiful , taste distinguishably different ). - Vị trí 3: Sau 12 Động từ trạng thái (V thái) tự động dùng Tính từ theo quy tắc V thái +…",
+      "example": "Bác sĩ Wu cung cấp cho bệnh nhân dịch vụ chăm sóc nha khoa xuất sắc với mức giá phải chăng.",
+      "exampleBreakdown": "Bác sĩ Wu cung cấp cho bệnh nhân dịch vụ chăm sóc nha khoa xuất sắc với mức giá phải chăng. · Dấu hiệu: at an ______ price",
+      "tip": "Vị trí giữa mạo từ (a/an/the) và danh từ cần một tính từ bổ nghĩa: Mạo từ + Adj + Noun.",
+      "exerciseIds": [
+        "unit-10-word-form-verbs-adjectives_w05_01",
+        "ex_06",
+        "ex_12",
+        "ex_13"
+      ]
     }
   ]
 }

@@ -58,6 +58,90 @@
   ],
   "exercises": [
     {
+      "id": "unit-03-nouns-and-demonstratives_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Danh từ đếm được):<br/>a pen, ______ articles, these candidates",
+      "options": [
+        "many",
+        "much"
+      ],
+      "correctAnswer": "many",
+      "explanation": {
+        "translation": "Đếm được từng đơn vị; bắt buộc hòa hợp số ít hoặc số nhiều giữa từ hạn định, danh từ và động từ.",
+        "keySignal": "Áp dụng quy tắc: Danh từ đếm được",
+        "rule": "N ít có a/an, this/that, each/every đi kèm và không đứng trơ trọi một mình; N nhiều thêm -s/-es, đi với many, few, these/those + V nhiều.",
+        "whyCorrect": "Đáp án đúng là \"many\" theo mẫu câu: a pen, many articles, these candidates",
+        "distractorBreakdown": {
+          "many": "Đúng cấu trúc \"Danh từ đếm được\".",
+          "much": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-03-nouns-and-demonstratives_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Danh từ không đếm được):<br/>much money, little ______, this water",
+      "options": [
+        "inform",
+        "information"
+      ],
+      "correctAnswer": "information",
+      "explanation": {
+        "translation": "Không tách đếm từng đơn vị; luôn chia động từ số ít kể cả khi đi sau most, none, all hoặc half.",
+        "keySignal": "Áp dụng quy tắc: Danh từ không đếm được",
+        "rule": "KHÔNG dùng a/an phía trước và KHÔNG thêm -s/-es phía sau; đi với much, (a) little, less, an amount of, this/that + V ít.",
+        "whyCorrect": "Đáp án đúng là \"information\" theo mẫu câu: much money, little information, this water",
+        "distractorBreakdown": {
+          "information": "Đúng cấu trúc \"Danh từ không đếm được\".",
+          "inform": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-03-nouns-and-demonstratives_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Phân loại Danh từ</b>: Với dấu hiệu <i>hired local _______ to clean up</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "contractors",
+        "contract"
+      ],
+      "correctAnswer": "contractors",
+      "explanation": {
+        "translation": "Sở Công chính Rayville đã thuê các nhà thầu địa phương để dọn dẹp khu vực ven hồ.",
+        "keySignal": "hired local _______ to clean up",
+        "rule": "Danh từ đếm được số ít không đứng trơ trọi (thiếu a/an -> dùng số nhiều)",
+        "whyCorrect": "Sau cụm 'hired local' cần một danh từ chỉ người để làm tân ngữ cho động từ 'hire' (thuê). Vì phía trước không có mạo từ 'a' hoặc từ hạn định số ít, danh từ đếm được phải chia ở…",
+        "distractorBreakdown": {
+          "contractors": "Sau cụm 'hired local' cần một danh từ chỉ người để làm tân ngữ cho động từ 'hire' (thuê). Vì phía trước không có mạo từ 'a' hoặc từ hạn định số ít, danh từ đếm được phải chia ở…",
+          "contract": "Không khớp với dấu hiệu \"hired local _______ to clean up\"."
+        }
+      }
+    },
+    {
+      "id": "unit-03-nouns-and-demonstratives_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Lượng từ đi kèm Danh từ</b>: Với dấu hiệu <i>Danh từ đếm được số nhiều errors đứng ngay sau chỗ trống.</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "less",
+        "fewer"
+      ],
+      "correctAnswer": "fewer",
+      "explanation": {
+        "translation": "Nhờ hệ thống lập hóa đơn tự động, đội ngũ kế toán của chúng ta đã mắc ít lỗi hơn trong quý ba.",
+        "keySignal": "Danh từ đếm được số nhiều errors đứng ngay sau chỗ trống.",
+        "rule": "Fewer / Many + N đếm được số nhiều ; Less / Much / A little + N không đếm được .",
+        "whyCorrect": "errors là danh từ đếm được số nhiều nên phải dùng fewer (\"ít hơn\") thay vì less .",
+        "distractorBreakdown": {
+          "fewer": "errors là danh từ đếm được số nhiều nên phải dùng fewer (\"ít hơn\") thay vì less .",
+          "less": "Không khớp với dấu hiệu \"Danh từ đếm được số nhiều errors đứng ngay sau chỗ trống.\"."
+        }
+      }
+    },
+    {
       "type": "choice",
       "difficulty": 2,
       "prompt": "______ who are interested in attending the marketing conference should report to the marketing director.",
@@ -536,6 +620,66 @@
         }
       },
       "id": "ex_20"
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-03-nouns-and-demonstratives-ml-01",
+      "title": "Danh từ đếm được",
+      "summary": "N ít có a/an, this/that, each/every đi kèm và không đứng trơ trọi một mình; N nhiều thêm -s/-es, đi với many, few, these/those + V nhiều.",
+      "example": "a pen, many articles, these candidates",
+      "exampleBreakdown": "Đếm được từng đơn vị; bắt buộc hòa hợp số ít hoặc số nhiều giữa từ hạn định, danh từ và động từ. · Dấu hiệu: Danh từ đếm được số nhiều spreadsheets đứng sau cụm _____ attached .",
+      "tip": "N ít có a/an, this/that, each/every đi kèm và không đứng trơ trọi một mình; N nhiều thêm -s/-es, đi với many, few, these/those + V nhiều.",
+      "exerciseIds": [
+        "unit-03-nouns-and-demonstratives_w01_01",
+        "ex_09",
+        "ex_01",
+        "ex_07"
+      ]
+    },
+    {
+      "id": "unit-03-nouns-and-demonstratives-ml-02",
+      "title": "Danh từ không đếm được",
+      "summary": "KHÔNG dùng a/an phía trước và KHÔNG thêm -s/-es phía sau; đi với much, (a) little, less, an amount of, this/that + V ít.",
+      "example": "much money, little information, this water",
+      "exampleBreakdown": "Không tách đếm từng đơn vị; luôn chia động từ số ít kể cả khi đi sau most, none, all hoặc half. · Dấu hiệu: Cụm danh từ đếm được số ít hourly check (chú ý phát âm của hourly bắt đầu bằng âm nguyên âm /aʊ/ ).",
+      "tip": "KHÔNG dùng a/an phía trước và KHÔNG thêm -s/-es phía sau; đi với much, (a) little, less, an amount of, this/that + V ít.",
+      "exerciseIds": [
+        "unit-03-nouns-and-demonstratives_w02_01",
+        "ex_11",
+        "ex_13",
+        "ex_14"
+      ]
+    },
+    {
+      "id": "unit-03-nouns-and-demonstratives-ml-03",
+      "title": "Phân loại Danh từ",
+      "summary": "• Danh từ đếm được (Countable) : gồm N số ít (có a/an hoặc từ hạn định đứng trước, không thêm -s/-es , không đứng trơ trọi một mình) và N số nhiều (thêm đuôi -s/-es ). • Danh từ không đếm được (Uncountable) : KHÔNG dùng a/an phía trước, KHÔNG thêm -s/-es phía sau (ví dụ: rain, water, sun, money )…",
+      "example": "Sở Công chính Rayville đã thuê các nhà thầu địa phương để dọn dẹp khu vực ven hồ.",
+      "exampleBreakdown": "Sở Công chính Rayville đã thuê các nhà thầu địa phương để dọn dẹp khu vực ven hồ. · Dấu hiệu: hired local _______ to clean up",
+      "tip": "Danh từ đếm được số ít không đứng trơ trọi (thiếu a/an -> dùng số nhiều)",
+      "exerciseIds": [
+        "unit-03-nouns-and-demonstratives_w03_01",
+        "ex_04",
+        "ex_05",
+        "ex_06",
+        "ex_08"
+      ]
+    },
+    {
+      "id": "unit-03-nouns-and-demonstratives-ml-04",
+      "title": "Lượng từ đi kèm Danh từ",
+      "summary": "• Đi với N số ít : a, an, one, each, every, another, either, neither, single, this, that (+ V ít ). • Đi với N số nhiều : many, (a) few, fewer, several, both, other, a (large/great) number of, plenty of, these, those (+ V nhiều ). • Đi với N không đếm được : much, (a) little, less, an amount of, a…",
+      "example": "Nhờ hệ thống lập hóa đơn tự động, đội ngũ kế toán của chúng ta đã mắc ít lỗi hơn trong quý ba.",
+      "exampleBreakdown": "Nhờ hệ thống lập hóa đơn tự động, đội ngũ kế toán của chúng ta đã mắc ít lỗi hơn trong quý ba. · Dấu hiệu: Danh từ đếm được số nhiều errors đứng ngay sau chỗ trống.",
+      "tip": "Fewer / Many + N đếm được số nhiều ; Less / Much / A little + N không đếm được .",
+      "exerciseIds": [
+        "unit-03-nouns-and-demonstratives_w04_01",
+        "ex_10",
+        "ex_02",
+        "ex_12",
+        "ex_03"
+      ]
     }
   ]
 }

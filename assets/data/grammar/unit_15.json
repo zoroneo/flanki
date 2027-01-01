@@ -40,6 +40,69 @@
   ],
   "exercises": [
     {
+      "id": "unit-15-listening-part-1_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Tranh có một người phụ nữ đang mặc sẵn áo khoác (trạng thái tĩnh). Câu nào mô tả đúng?",
+      "options": [
+        "She is wearing a jacket.",
+        "She is putting on a jacket."
+      ],
+      "correctAnswer": "She is wearing a jacket.",
+      "explanation": {
+        "translation": "Cô ấy đang mặc một chiếc áo khoác.",
+        "keySignal": "wearing = trạng thái đang có trên người; putting on = đang xỏ vào.",
+        "rule": "Tranh tĩnh thường dùng wear/hold/stand (trạng thái) thay vì put on/pick up (hành động tức thời).",
+        "whyCorrect": "Chọn \"She is wearing a jacket.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "distractorBreakdown": {
+          "She is wearing a jacket.": "Đúng trọng tâm ngữ cảnh nghe.",
+          "She is putting on a jacket.": "Dễ gây nhầm nhưng sai bản chất: wearing = trạng thái đang có trên người; putting on = đang xỏ vào."
+        }
+      }
+    },
+    {
+      "id": "unit-15-listening-part-1_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Tranh chụp phòng họp trống không có người. Câu nào có thể đúng?",
+      "options": [
+        "Some chairs are being moved around a table.",
+        "Some chairs are arranged around a table."
+      ],
+      "correctAnswer": "Some chairs are arranged around a table.",
+      "explanation": {
+        "translation": "Một vài chiếc ghế được xếp quanh bàn.",
+        "keySignal": "are being + V3 chỉ dùng khi có người đang thực hiện hành động.",
+        "rule": "Tranh không có người thì loại ngay các câu bị động tiếp diễn (is/are being + V3).",
+        "whyCorrect": "Chọn \"Some chairs are arranged around a table.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "distractorBreakdown": {
+          "Some chairs are arranged around a table.": "Đúng trọng tâm ngữ cảnh nghe.",
+          "Some chairs are being moved around a table.": "Dễ gây nhầm nhưng sai bản chất: are being + V3 chỉ dùng khi có người đang thực hiện hành động."
+        }
+      }
+    },
+    {
+      "id": "unit-15-listening-part-1_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Tranh có người đàn ông đang nhìn vào màn hình máy tính. Câu nào sát nhất?",
+      "options": [
+        "A man is looking at a monitor.",
+        "A man is repairing a printer."
+      ],
+      "correctAnswer": "A man is looking at a monitor.",
+      "explanation": {
+        "translation": "Một người đàn ông đang nhìn vào màn hình.",
+        "keySignal": "Nhận diện đúng động từ hành động chính và đúng đồ vật trong tranh.",
+        "rule": "Cẩn thận bẫy nhắc đúng danh từ nhưng sai động từ.",
+        "whyCorrect": "Chọn \"A man is looking at a monitor.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "distractorBreakdown": {
+          "A man is looking at a monitor.": "Đúng trọng tâm ngữ cảnh nghe.",
+          "A man is repairing a printer.": "Dễ gây nhầm nhưng sai bản chất: Nhận diện đúng động từ hành động chính và đúng đồ vật trong tranh."
+        }
+      }
+    },
+    {
       "id": "ex_01",
       "type": "listening",
       "difficulty": 1,
@@ -362,6 +425,51 @@
           "C": "Người thu ngân đang đặt tay lên rau củ trên băng chuyền, không có hành động cho hàng hóa vào túi (putting... into a bag)."
         }
       }
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-15-listening-part-1-ml-01",
+      "title": "Đang xảy ra",
+      "summary": "Phải thấy người đang trực tiếp thực hiện hành động trong tranh",
+      "example": "She is wearing safety glasses.",
+      "exampleBreakdown": "Đang đeo hoặc mang trên người · Dấu hiệu: The women, walking toward a doorway (đi bộ về phía cửa ra vào)",
+      "tip": "Tranh tĩnh thường dùng wear/hold/stand (trạng thái) thay vì put on/pick up (hành động tức thời).",
+      "exerciseIds": [
+        "unit-15-listening-part-1_w01_01",
+        "ex_11",
+        "ex_09",
+        "ex_10",
+        "ex_01"
+      ]
+    },
+    {
+      "id": "unit-15-listening-part-1-ml-02",
+      "title": "Trạng thái",
+      "summary": "Mô tả kết quả/vị trí tĩnh của đồ vật khi không có người tác động",
+      "example": "Boxes are stacked on the shelf.",
+      "exampleBreakdown": "Các hộp được xếp sẵn trên kệ · Dấu hiệu: seated by, window",
+      "tip": "Tranh không có người thì loại ngay các câu bị động tiếp diễn (is/are being + V3).",
+      "exerciseIds": [
+        "unit-15-listening-part-1_w02_01",
+        "ex_08",
+        "ex_04",
+        "ex_07"
+      ]
+    },
+    {
+      "id": "unit-15-listening-part-1-ml-03",
+      "title": "Listening Part 1 — Mô tả tranh – Cơ bản",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Listening Part 1 — Mô tả tranh.",
+      "example": "Một người đàn ông đang nhìn vào màn hình.",
+      "exampleBreakdown": "(A) Có một ít bánh mì trên quầy. (B) Có một vài chiếc cốc xếp chồng lên nhau trên khay. (C) Anh ấy đang rửa một con dao trong bồn rửa. (D) Anh ấy đang khuấy một cái nồi trên bếp. · Dấu hiệu: bread on a counter, loaves of bread, cutting board",
+      "tip": "Cẩn thận bẫy nhắc đúng danh từ nhưng sai động từ.",
+      "exerciseIds": [
+        "unit-15-listening-part-1_w03_01",
+        "ex_02",
+        "ex_03",
+        "ex_05"
+      ]
     }
   ]
 }

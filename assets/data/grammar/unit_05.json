@@ -109,6 +109,132 @@
   ],
   "exercises": [
     {
+      "id": "unit-05-quantifiers-and-determiners_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Lượng từ cho N đếm được số nhiều):<br/>______ candidates, a few pens, fewer items, a large number of articles",
+      "options": [
+        "many",
+        "much"
+      ],
+      "correctAnswer": "many",
+      "explanation": {
+        "translation": "Nhiều ứng viên, một vài cây bút, ít món hơn, số lượng lớn bài viết.",
+        "keySignal": "Áp dụng quy tắc: Lượng từ cho N đếm được số nhiều",
+        "rule": "Đi với danh từ đếm được số nhiều ( N_NHIỀU , có đuôi -s/-es ) và chia động từ số nhiều ( V_NHIỀU ).",
+        "whyCorrect": "Đáp án đúng là \"many\" theo mẫu câu: many candidates, a few pens, fewer items, a large number of articles",
+        "distractorBreakdown": {
+          "many": "Đúng cấu trúc \"Lượng từ cho N đếm được số nhiều\".",
+          "much": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-05-quantifiers-and-determiners_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Lượng từ cho N không đếm được):<br/>much money, a little water, less ______, a great deal of rain",
+      "options": [
+        "inform",
+        "information"
+      ],
+      "correctAnswer": "information",
+      "explanation": {
+        "translation": "Nhiều tiền, một ít nước, ít thông tin hơn, lượng mưa lớn.",
+        "keySignal": "Áp dụng quy tắc: Lượng từ cho N không đếm được",
+        "rule": "Đi với danh từ không đếm được ( N_KĐĐ , không có a/an , không thêm -s/-es ) và chia động từ số ít ( V_ÍT ).",
+        "whyCorrect": "Đáp án đúng là \"information\" theo mẫu câu: much money, a little water, less information, a great deal of rain",
+        "distractorBreakdown": {
+          "information": "Đúng cấu trúc \"Lượng từ cho N không đếm được\".",
+          "inform": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-05-quantifiers-and-determiners_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Từ hạn định cho N đếm được số ít):<br/>Each candidate ______ a ticket for the seminar.",
+      "options": [
+        "has",
+        "have"
+      ],
+      "correctAnswer": "has",
+      "explanation": {
+        "translation": "Mỗi ứng viên đều có một vé tham dự hội thảo (Each + N ít + V ít).",
+        "keySignal": "Áp dụng quy tắc: Từ hạn định cho N đếm được số ít",
+        "rule": "Đi với danh từ đếm được số ít ( N_ÍT , không thêm -s/-es ) và bắt buộc chia động từ số ít ( V_ÍT ).",
+        "whyCorrect": "Đáp án đúng là \"has\" theo mẫu câu: Each candidate has a ticket for the seminar.",
+        "distractorBreakdown": {
+          "has": "Đúng cấu trúc \"Từ hạn định cho N đếm được số ít\".",
+          "have": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-05-quantifiers-and-determiners_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Nhóm dùng chung):<br/>Most of the information ______ accurate, while most candidates are ready.",
+      "options": [
+        "are",
+        "is"
+      ],
+      "correctAnswer": "is",
+      "explanation": {
+        "translation": "Hầu hết thông tin là chính xác (N_KĐĐ → V ít), còn đa số ứng viên đã sẵn sàng (N_NHIỀU → V nhiều).",
+        "keySignal": "Áp dụng quy tắc: Nhóm dùng chung",
+        "rule": "More, Most, None, All, Some, A lot of đi được với cả N_NHIỀU (chia V_NHIỀU ) và N_KĐĐ (chia V_ÍT ); riêng Any, Half dùng cho cả 3 loại.",
+        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: Most of the information is accurate, while most candidates are ready.",
+        "distractorBreakdown": {
+          "is": "Đúng cấu trúc \"Nhóm dùng chung\".",
+          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-05-quantifiers-and-determiners_w05_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (ANOTHER (+ N ít) vs OTHER (+ N nhiều)):<br/>Please pick ______ chair or move the other tables.",
+      "options": [
+        "another",
+        "other"
+      ],
+      "correctAnswer": "another",
+      "explanation": {
+        "translation": "Vui lòng chọn một chiếc ghế khác hoặc dời những chiếc bàn khác.",
+        "keySignal": "Áp dụng quy tắc: ANOTHER (+ N ít) vs OTHER (+ N nhiều)",
+        "rule": "ANOTHER đi với danh từ số ít (1 cái khác); OTHER đi với danh từ số nhiều (những cái khác).",
+        "whyCorrect": "Đáp án đúng là \"another\" theo mẫu câu: Please pick another chair or move the other tables.",
+        "distractorBreakdown": {
+          "another": "Đúng cấu trúc \"ANOTHER (+ N ít) vs OTHER (+ N nhiều)\".",
+          "other": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-05-quantifiers-and-determiners_w06_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Phân loại Danh từ</b>: Với dấu hiệu <i>_______ of the items ... is an original and comes</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "many",
+        "each"
+      ],
+      "correctAnswer": "each",
+      "explanation": {
+        "translation": "Phòng trưng bày Cottonwood đảm bảo rằng mỗi món đồ được bán ra đều là bản gốc và đi kèm giấy chứng nhận xác thực chính thức.",
+        "keySignal": "_______ of the items ... is an original and comes",
+        "rule": "'Each of the + danh từ số nhiều + V số ít' (mỗi món trong số đó đều...). Đây là cấu trúc hòa hợp chủ-vị rất hay gặp trong TOEIC.",
+        "whyCorrect": "Dù phía sau 'of' là danh từ số nhiều 'the items', hai động từ chính 'is' và 'comes' đều chia số ít, nên từ đứng đầu phải là 'each'.",
+        "distractorBreakdown": {
+          "each": "Dù phía sau 'of' là danh từ số nhiều 'the items', hai động từ chính 'is' và 'comes' đều chia số ít, nên từ đứng đầu phải là 'each'.",
+          "many": "Không khớp với dấu hiệu \"_______ of the items ... is an original and comes\"."
+        }
+      }
+    },
+    {
       "type": "choice",
       "difficulty": 1,
       "prompt": "There wasn't …............. snow last night.",
@@ -1283,6 +1409,95 @@
         }
       },
       "id": "ex_49"
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-05-quantifiers-and-determiners-ml-01",
+      "title": "Lượng từ cho N đếm được số nhiều",
+      "summary": "Đi với danh từ đếm được số nhiều ( N_NHIỀU , có đuôi -s/-es ) và chia động từ số nhiều ( V_NHIỀU ).",
+      "example": "many candidates, a few pens, fewer items, a large number of articles",
+      "exampleBreakdown": "Nhiều ứng viên, một vài cây bút, ít món hơn, số lượng lớn bài viết. · Dấu hiệu: _______ campsites make it",
+      "tip": "Đi với danh từ đếm được số nhiều ( N_NHIỀU , có đuôi -s/-es ) và chia động từ số nhiều ( V_NHIỀU ).",
+      "exerciseIds": [
+        "unit-05-quantifiers-and-determiners_w01_01",
+        "ex_30",
+        "ex_25",
+        "ex_44",
+        "ex_02"
+      ]
+    },
+    {
+      "id": "unit-05-quantifiers-and-determiners-ml-02",
+      "title": "Lượng từ cho N không đếm được",
+      "summary": "Đi với danh từ không đếm được ( N_KĐĐ , không có a/an , không thêm -s/-es ) và chia động từ số ít ( V_ÍT ).",
+      "example": "much money, a little water, less information, a great deal of rain",
+      "exampleBreakdown": "Nhiều tiền, một ít nước, ít thông tin hơn, lượng mưa lớn. · Dấu hiệu: mineral water ... _______ of which is consumed",
+      "tip": "Đi với danh từ không đếm được ( N_KĐĐ , không có a/an , không thêm -s/-es ) và chia động từ số ít ( V_ÍT ).",
+      "exerciseIds": [
+        "unit-05-quantifiers-and-determiners_w02_01",
+        "ex_35",
+        "ex_01",
+        "ex_10",
+        "ex_15"
+      ]
+    },
+    {
+      "id": "unit-05-quantifiers-and-determiners-ml-03",
+      "title": "Từ hạn định cho N đếm được số ít",
+      "summary": "Đi với danh từ đếm được số ít ( N_ÍT , không thêm -s/-es ) và bắt buộc chia động từ số ít ( V_ÍT ).",
+      "example": "Each candidate has a ticket for the seminar.",
+      "exampleBreakdown": "Mỗi ứng viên đều có một vé tham dự hội thảo (Each + N ít + V ít). · Dấu hiệu: ... the children are (có 'the', N đếm được số nhiều, V số nhiều 'are')",
+      "tip": "Đi với danh từ đếm được số ít ( N_ÍT , không thêm -s/-es ) và bắt buộc chia động từ số ít ( V_ÍT ).",
+      "exerciseIds": [
+        "unit-05-quantifiers-and-determiners_w03_01",
+        "ex_24",
+        "ex_48",
+        "ex_03"
+      ]
+    },
+    {
+      "id": "unit-05-quantifiers-and-determiners-ml-04",
+      "title": "Nhóm dùng chung",
+      "summary": "More, Most, None, All, Some, A lot of đi được với cả N_NHIỀU (chia V_NHIỀU ) và N_KĐĐ (chia V_ÍT ); riêng Any, Half dùng cho cả 3 loại.",
+      "example": "Most of the information is accurate, while most candidates are ready.",
+      "exampleBreakdown": "Hầu hết thông tin là chính xác (N_KĐĐ → V ít), còn đa số ứng viên đã sẵn sàng (N_NHIỀU → V nhiều). · Dấu hiệu: so ... + danh từ không đếm được 'salt' + too salty",
+      "tip": "More, Most, None, All, Some, A lot of đi được với cả N_NHIỀU (chia V_NHIỀU ) và N_KĐĐ (chia V_ÍT ); riêng Any, Half dùng cho cả 3 loại.",
+      "exerciseIds": [
+        "unit-05-quantifiers-and-determiners_w04_01",
+        "ex_04",
+        "ex_05",
+        "ex_06"
+      ]
+    },
+    {
+      "id": "unit-05-quantifiers-and-determiners-ml-05",
+      "title": "ANOTHER (+ N ít) vs OTHER (+ N nhiều)",
+      "summary": "ANOTHER đi với danh từ số ít (1 cái khác); OTHER đi với danh từ số nhiều (những cái khác).",
+      "example": "Please pick another chair or move the other tables.",
+      "exampleBreakdown": "Vui lòng chọn một chiếc ghế khác hoặc dời những chiếc bàn khác. · Dấu hiệu: feel sorry for her + danh từ đếm được số nhiều 'friends'",
+      "tip": "ANOTHER đi với danh từ số ít (1 cái khác); OTHER đi với danh từ số nhiều (những cái khác).",
+      "exerciseIds": [
+        "unit-05-quantifiers-and-determiners_w05_01",
+        "ex_07",
+        "ex_08",
+        "ex_09"
+      ]
+    },
+    {
+      "id": "unit-05-quantifiers-and-determiners-ml-06",
+      "title": "Phân loại Danh từ",
+      "summary": "• Danh từ đếm được số ít (N_ÍT) : có a/an đứng trước và KHÔNG thêm -s/-es (ví dụ: a pen , a ball , a dish , an article ). Không đứng trơ trọi một mình mà phải có từ hạn định đứng trước. • Danh từ đếm được số nhiều (N_NHIỀU) : thêm đuôi -s/-es (ví dụ: pens , balls , dishes , articles ). • Danh từ…",
+      "example": "Phòng trưng bày Cottonwood đảm bảo rằng mỗi món đồ được bán ra đều là bản gốc và đi kèm giấy chứng nhận xác thực chính thức.",
+      "exampleBreakdown": "Phòng trưng bày Cottonwood đảm bảo rằng mỗi món đồ được bán ra đều là bản gốc và đi kèm giấy chứng nhận xác thực chính thức. · Dấu hiệu: _______ of the items ... is an original and comes",
+      "tip": "'Each of the + danh từ số nhiều + V số ít' (mỗi món trong số đó đều...). Đây là cấu trúc hòa hợp chủ-vị rất hay gặp trong TOEIC.",
+      "exerciseIds": [
+        "unit-05-quantifiers-and-determiners_w06_01",
+        "ex_37",
+        "ex_33",
+        "ex_39",
+        "ex_46"
+      ]
     }
   ]
 }

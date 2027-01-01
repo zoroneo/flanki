@@ -55,6 +55,90 @@
   ],
   "exercises": [
     {
+      "id": "unit-21-parallel-structure_w01_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Ví dụ khởi động (Chuỗi Động từ Song hành):<br/>______ team will review drafts, revise budgets, and submit reports.",
+      "options": [
+        "The",
+        "a"
+      ],
+      "correctAnswer": "The",
+      "explanation": {
+        "translation": "Các hành động ngang hàng cùng chịu sự chi phối của 1 trợ động từ ( will ) hoặc to chung đầu chuỗi.",
+        "keySignal": "Áp dụng quy tắc: Chuỗi Động từ Song hành",
+        "rule": "Các động từ dùng chung 1 trợ động từ ( will / must / can / has ) hoặc dấu hiệu to đầu chuỗi phải giữ nguyên hình thái gốc ( V_bare hoặc V3/ed ), được phép tỉnh lược to ở vế sau nhưng tuyệt đối không đổi sang V-ing .",
+        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: The team will review drafts, revise budgets, and submit reports.",
+        "distractorBreakdown": {
+          "The": "Đúng cấu trúc \"Chuỗi Động từ Song hành\".",
+          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+        }
+      }
+    },
+    {
+      "id": "unit-21-parallel-structure_w02_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Chuỗi Danh động từ Song hành</b>: Với dấu hiệu <i>Chuỗi 3 V-ing chỉ cách thức sau giới từ by : by installing..., upgrading..., and ...</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "convert",
+        "converting"
+      ],
+      "correctAnswer": "converting",
+      "explanation": {
+        "translation": "GreenGrid Energy đã giảm khí thải nhà máy bằng cách lắp đặt tấm pin mặt trời, nâng cấp hệ thống HVAC và chuyển đổi đội xe giao hàng sang xe điện.",
+        "keySignal": "Chuỗi 3 V-ing chỉ cách thức sau giới từ by : by installing..., upgrading..., and ...",
+        "rule": "Khi liệt kê chuỗi hành động đứng sau giới từ chỉ phương thức by , mọi thành phần nối bằng and phải giữ dạng V-ing .",
+        "whyCorrect": "converting là danh động từ ( V-ing ), hoàn thiện chuỗi hành động song hành installing , upgrading , converting sau giới từ by .",
+        "distractorBreakdown": {
+          "converting": "converting là danh động từ ( V-ing ), hoàn thiện chuỗi hành động song hành installing , upgrading , converting sau giới từ by .",
+          "convert": "Không khớp với dấu hiệu \"Chuỗi 3 V-ing chỉ cách thức sau giới từ by : by installing..., upgrading..., and ...\"."
+        }
+      }
+    },
+    {
+      "id": "unit-21-parallel-structure_w03_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Cấu trúc song song – Cơ bản</b>: Với dấu hiệu <i>Chuỗi danh từ nối bằng and sau giới từ regarding : workplace safety, data privacy, and ...</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "confidentiality",
+        "confidential"
+      ],
+      "correctAnswer": "confidentiality",
+      "explanation": {
+        "translation": "Sổ tay nhân viên sửa đổi nêu rõ các chính sách về an toàn nơi làm việc, bảo mật dữ liệu và tính bảo mật thông tin.",
+        "keySignal": "Chuỗi danh từ nối bằng and sau giới từ regarding : workplace safety, data privacy, and ...",
+        "rule": "Liên từ đẳng lập and nối các thành phần cùng từ loại; hai vế trước là cụm danh từ nên chỗ trống bắt buộc là danh từ.",
+        "whyCorrect": "confidentiality là danh từ ('tính bảo mật'), hoàn toàn song song về từ loại với hai cụm danh từ workplace safety và data privacy .",
+        "distractorBreakdown": {
+          "confidentiality": "confidentiality là danh từ ('tính bảo mật'), hoàn toàn song song về từ loại với hai cụm danh từ workplace safety và data privacy .",
+          "confidential": "Không khớp với dấu hiệu \"Chuỗi danh từ nối bằng and sau giới từ regarding : workplace safety, data privacy, and ...\"."
+        }
+      }
+    },
+    {
+      "id": "unit-21-parallel-structure_w04_01",
+      "type": "choice",
+      "difficulty": "recognition",
+      "prompt": "Nhận diện nhanh chủ điểm <b>Cấu trúc song song – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Cụm focused on optimizing ... and ... user authentication .</i>, dạng từ/đáp án nào đúng?",
+      "options": [
+        "simplify",
+        "simplifying"
+      ],
+      "correctAnswer": "simplifying",
+      "explanation": {
+        "translation": "Trước khi ra mắt ứng dụng ngân hàng di động, bộ phận kỹ thuật đã tập trung vào việc tối ưu hóa tốc độ tải và đơn giản hóa quy trình xác thực người dùng.",
+        "keySignal": "Cụm focused on optimizing ... and ... user authentication .",
+        "rule": "Sau giới từ ( on ), các hành động nối với nhau bằng and bắt buộc cùng chia ở dạng danh động từ V-ing .",
+        "whyCorrect": "simplifying là danh động từ ( V-ing ) đi kèm tân ngữ user authentication , song hành chuẩn xác với optimizing load speed sau giới từ on .",
+        "distractorBreakdown": {
+          "simplifying": "simplifying là danh động từ ( V-ing ) đi kèm tân ngữ user authentication , song hành chuẩn xác với optimizing load speed sau giới từ on .",
+          "simplify": "Không khớp với dấu hiệu \"Cụm focused on optimizing ... and ... user authentication .\"."
+        }
+      }
+    },
+    {
       "id": "ex_01",
       "type": "choice",
       "difficulty": 1,
@@ -533,6 +617,66 @@
           "labels": "Sai từ loại/chia thì: động từ chia số ít hoặc danh từ số nhiều không khớp cấu trúc bị động <code>must be V3/ed</code>."
         }
       }
+    }
+  ],
+  "microLessons": [
+    {
+      "id": "unit-21-parallel-structure-ml-01",
+      "title": "Chuỗi Động từ Song hành",
+      "summary": "Các động từ dùng chung 1 trợ động từ ( will / must / can / has ) hoặc dấu hiệu to đầu chuỗi phải giữ nguyên hình thái gốc ( V_bare hoặc V3/ed ), được phép tỉnh lược to ở vế sau nhưng tuyệt đối không đổi sang V-ing .",
+      "example": "The team will review drafts, revise budgets, and submit reports.",
+      "exampleBreakdown": "Các hành động ngang hàng cùng chịu sự chi phối của 1 trợ động từ ( will ) hoặc to chung đầu chuỗi. · Dấu hiệu: Chuỗi 3 động từ dùng chung to : plans to audit..., eliminate..., and ...",
+      "tip": "Các động từ dùng chung 1 trợ động từ ( will / must / can / has ) hoặc dấu hiệu to đầu chuỗi phải giữ nguyên hình thái gốc ( V_bare hoặc V3/ed ), được phép tỉnh lược to ở vế sau…",
+      "exerciseIds": [
+        "unit-21-parallel-structure_w01_01",
+        "ex_07",
+        "ex_20",
+        "ex_03",
+        "ex_06"
+      ]
+    },
+    {
+      "id": "unit-21-parallel-structure-ml-02",
+      "title": "Chuỗi Danh động từ Song hành",
+      "summary": "Khi vế đầu đứng sau giới từ ( by , for , of , committed to , prefer...to ) hoặc động từ đi với V-ing , toàn bộ các vế sau and/or/to bắt buộc giữ nguyên đuôi -ing .",
+      "example": "We cut costs by automating billing and reducing waste.",
+      "exampleBreakdown": "Mọi hành động nối sau and/or đều giữ đuôi -ing vì cùng đóng vai trò tân ngữ của giới từ. · Dấu hiệu: Chuỗi 3 V-ing chỉ cách thức sau giới từ by : by installing..., upgrading..., and ...",
+      "tip": "Khi liệt kê chuỗi hành động đứng sau giới từ chỉ phương thức by , mọi thành phần nối bằng and phải giữ dạng V-ing .",
+      "exerciseIds": [
+        "unit-21-parallel-structure_w02_01",
+        "ex_12",
+        "ex_13",
+        "ex_17",
+        "ex_18"
+      ]
+    },
+    {
+      "id": "unit-21-parallel-structure-ml-03",
+      "title": "Cấu trúc song song – Cơ bản",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Cấu trúc song song.",
+      "example": "Sổ tay nhân viên sửa đổi nêu rõ các chính sách về an toàn nơi làm việc, bảo mật dữ liệu và tính bảo mật thông tin.",
+      "exampleBreakdown": "Sổ tay nhân viên sửa đổi nêu rõ các chính sách về an toàn nơi làm việc, bảo mật dữ liệu và tính bảo mật thông tin. · Dấu hiệu: Chuỗi danh từ nối bằng and sau giới từ regarding : workplace safety, data privacy, and ...",
+      "tip": "Liên từ đẳng lập and nối các thành phần cùng từ loại; hai vế trước là cụm danh từ nên chỗ trống bắt buộc là danh từ.",
+      "exerciseIds": [
+        "unit-21-parallel-structure_w03_01",
+        "ex_01",
+        "ex_02",
+        "ex_04"
+      ]
+    },
+    {
+      "id": "unit-21-parallel-structure-ml-04",
+      "title": "Cấu trúc song song – Nhận diện dấu hiệu",
+      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Cấu trúc song song.",
+      "example": "Trước khi ra mắt ứng dụng ngân hàng di động, bộ phận kỹ thuật đã tập trung vào việc tối ưu hóa tốc độ tải và đơn giản hóa quy trình xác thực người dùng.",
+      "exampleBreakdown": "Trước khi ra mắt ứng dụng ngân hàng di động, bộ phận kỹ thuật đã tập trung vào việc tối ưu hóa tốc độ tải và đơn giản hóa quy trình xác thực người dùng. · Dấu hiệu: Cụm focused on optimizing ... and ... user authentication .",
+      "tip": "Sau giới từ ( on ), các hành động nối với nhau bằng and bắt buộc cùng chia ở dạng danh động từ V-ing .",
+      "exerciseIds": [
+        "unit-21-parallel-structure_w04_01",
+        "ex_05",
+        "ex_08",
+        "ex_09"
+      ]
     }
   ]
 }
