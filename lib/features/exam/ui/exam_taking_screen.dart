@@ -8,6 +8,7 @@ import '../../../core/extensions/responsive_extensions.dart';
 import '../../../core/theme/app_tokens.dart';
 import '../models/exam_models.dart';
 import '../providers/exam_session_notifier.dart';
+import '../providers/wrong_notebook_notifier.dart';
 import 'widgets/exam_audio_player_bar.dart';
 import 'widgets/exam_question_cards.dart';
 import 'widgets/exam_question_palette.dart';
@@ -20,11 +21,13 @@ import 'widgets/exam_taking_toolbar.dart';
 class ExamTakingScreen extends HookConsumerWidget {
   final String examId;
   final List<ExamQuestionModel>? drillQuestions;
+  final ExamLaunchConfig? launchConfig;
 
   const ExamTakingScreen({
     super.key,
     required this.examId,
     this.drillQuestions,
+    this.launchConfig,
   });
 
   @override
@@ -38,11 +41,11 @@ class ExamTakingScreen extends HookConsumerWidget {
         if (drillQuestions != null) {
           notifier.initWrongNotebookDrill(drillQuestions!);
         } else {
-          notifier.initSession(examId);
+          notifier.initSession(examId, config: launchConfig);
         }
       });
       return null;
-    }, [examId, drillQuestions]);
+    }, [examId, drillQuestions, launchConfig]);
 
     final question = ref.watch(
       examSessionProvider.select((s) => s.currentQuestion),
@@ -51,9 +54,13 @@ class ExamTakingScreen extends HookConsumerWidget {
     // When exam finishes, navigate to result screen
     ref.listen<ExamSessionState>(examSessionProvider, (prev, next) {
       if (next.isFinished && next.submission != null) {
+        if (next.isDrillMode) {
+          ref.read(wrongNotebookProvider.notifier).loadNotebook();
+        }
+        final isPartial = next.selectedParts.isNotEmpty;
         context.pushReplacement(
           '/exams/$examId/result',
-          extra: next.isDrillMode
+          extra: (next.isDrillMode || isPartial)
               ? (submission: next.submission!, questions: next.questions)
               : null,
         );
@@ -117,6 +124,11 @@ class ExamTakingScreen extends HookConsumerWidget {
         (s) => s.flaggedQuestionIds.contains(question.id),
       ),
     );
+    final isPaused = ref.watch(examSessionProvider.select((s) => s.isPaused));
+    final isPartPractice = ref.watch(
+      examSessionProvider.select((s) => s.selectedParts.isNotEmpty),
+    );
+    final isDrillMode = drillQuestions != null;
     final sectionTitle = ref.watch(
       examSessionProvider.select((s) {
         final sec = s.sections.firstWhere(
@@ -156,7 +168,9 @@ class ExamTakingScreen extends HookConsumerWidget {
             ),
             child: ExamAudioPlayerBar(
               audioUrl: question.audioUrl!,
-              clipToRange: drillQuestions != null,
+              clipToRange: isDrillMode || isPartPractice,
+              isRealExamMode: !isDrillMode && !isPartPractice,
+              isExamPaused: isPaused,
             ),
           ),
         Expanded(
@@ -261,6 +275,8 @@ class ExamTakingScreen extends HookConsumerWidget {
       if (sectionTitle.trim().isNotEmpty) sectionTitle.trim(),
     ].join(' · ');
 
+    final isUntimed = ref.watch(examSessionProvider.select((s) => s.isUntimed));
+
     return CallbackShortcuts(
       bindings: shortcuts,
       child: Focus(
@@ -270,6 +286,9 @@ class ExamTakingScreen extends HookConsumerWidget {
             ExamTakingHeader(
               isDesktop: isDesktop,
               isDrill: drillQuestions != null,
+              isPaused: isPaused,
+              isUntimed: isUntimed,
+              onTogglePause: () => notifier.togglePause(),
               headerSubtitle: headerSubtitle,
               isFlagged: isFlagged,
               onToggleFlag: () => notifier.toggleFlag(question.id),
@@ -278,38 +297,68 @@ class ExamTakingScreen extends HookConsumerWidget {
           ],
           child: SafeArea(
             top: false,
-            child: isDesktop
-                ? Center(
-                    child: ConstrainedBox(
-                      constraints: const BoxConstraints(
-                        maxWidth: AppDimensions.wideCatalogMaxWidth,
-                      ),
-                      child: Padding(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: AppSpacing.xl,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                if (isPaused)
+                  Container(
+                    padding: AppEdgeInsets.h16v8,
+                    color: context.colors.ratingHardSoft,
+                    child: Row(
+                      children: [
+                        Expanded(
+                          child: Text(
+                            l10n.examPausedBanner,
+                            style: context.textStyles.xSmallSemiBold.copyWith(
+                              color: context.colors.ratingHardInk,
+                            ),
+                          ),
                         ),
-                        child: Row(
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: [
-                            Expanded(flex: 8, child: questionStage),
-                            AppGaps.h32,
-                            Expanded(
-                              flex: 4,
-                              child: Padding(
-                                padding: const EdgeInsets.symmetric(
-                                  vertical: AppSpacing.md,
-                                ),
-                                child: ExamDesktopPaletteSidebar(
-                                  notifier: notifier,
-                                ),
+                        AppGaps.h8,
+                        PrimaryButton(
+                          size: ButtonSize.xSmall,
+                          onPressed: () => notifier.togglePause(),
+                          child: Text(l10n.examResumeTooltip),
+                        ),
+                      ],
+                    ),
+                  ),
+                Expanded(
+                  child: isDesktop
+                      ? Center(
+                          child: ConstrainedBox(
+                            constraints: const BoxConstraints(
+                              maxWidth: AppDimensions.wideCatalogMaxWidth,
+                            ),
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: AppSpacing.xl,
+                              ),
+                              child: Row(
+                                crossAxisAlignment: CrossAxisAlignment.stretch,
+                                children: [
+                                  Expanded(flex: 8, child: questionStage),
+                                  AppGaps.h32,
+                                  Expanded(
+                                    flex: 4,
+                                    child: Padding(
+                                      padding: const EdgeInsets.symmetric(
+                                        vertical: AppSpacing.md,
+                                      ),
+                                      child: ExamDesktopPaletteSidebar(
+                                        notifier: notifier,
+                                      ),
+                                    ),
+                                  ),
+                                ],
                               ),
                             ),
-                          ],
-                        ),
-                      ),
-                    ),
-                  )
-                : questionStage,
+                          ),
+                        )
+                      : questionStage,
+                ),
+              ],
+            ),
           ),
         ),
       ),

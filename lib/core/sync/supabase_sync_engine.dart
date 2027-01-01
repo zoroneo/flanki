@@ -483,9 +483,30 @@ class SupabaseSyncEngine {
       }).toList();
 
       final pruneMissing = category == null && level == null;
+      final localPapers = await _dbService.getExamCatalog(
+        category: category,
+        level: level,
+      );
+      final localById = {for (final p in localPapers) p.id: p};
+      final staleDownloadedIds = <String>[
+        for (final remote in papers)
+          if ((localById[remote.id]?.isDownloaded ?? false) &&
+              remote.version > (localById[remote.id]?.version ?? 0))
+            remote.id,
+      ];
+
       if (papers.isNotEmpty) {
         await _dbService.saveExamCatalog(papers, pruneMissing: pruneMissing);
       }
+
+      for (final staleId in staleDownloadedIds) {
+        try {
+          await downloadExamPaperOffline(staleId);
+        } catch (_) {
+          // Best-effort refresh; keep existing offline exam intact.
+        }
+      }
+
       return await _dbService.getExamCatalog(category: category, level: level);
     } catch (_) {
       // Fall back to local cached catalog

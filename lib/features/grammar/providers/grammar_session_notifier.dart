@@ -49,6 +49,30 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
     );
   }
 
+  /// Start a focused micro-lesson session with Soft Mastery Gate inline retries.
+  void startMicroLessonSession(GrammarUnit unit, GrammarMicroLesson lesson) {
+    final lessonExercises = unit.exercisesForLesson(lesson);
+    state = GrammarSessionState(
+      unit: unit,
+      activeMicroLesson: lesson,
+      exercises: lessonExercises,
+      exerciseUnitIds: List.filled(lessonExercises.length, unit.unitId),
+      currentIndex: 0,
+      startTime: DateTime.now(),
+      questionStartTime: DateTime.now(),
+    );
+  }
+
+  /// Skip the active micro-lesson without forcing the remaining retry round.
+  void skipMicroLesson() {
+    if (state.isFinished) return;
+    state = state.copyWith(
+      isFinished: true,
+      wasSkipped: true,
+      retryQueue: const [],
+    );
+  }
+
   /// Start review session for Ghost questions
   void startGhostSession(
     List<GrammarExercise> ghostExercises, {
@@ -125,6 +149,13 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
       updatedGhostQueue.add(current);
     }
 
+    final updatedRetryQueue = List<GrammarExercise>.from(state.retryQueue);
+    if (state.activeMicroLesson != null &&
+        !isRight &&
+        !updatedRetryQueue.any((e) => e.id == current.id)) {
+      updatedRetryQueue.add(current);
+    }
+
     // Schedule review via FSRS (resolve exact source unitId even in cross-unit sessions)
     final unitId =
         state.unit?.unitId ??
@@ -137,13 +168,14 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
       current.id,
       isRight,
       answer,
-      isRemediation: state.isGhostChallenge && state.unit != null,
+      isRemediation: (state.isGhostChallenge && state.unit != null) || state.isRetryRound,
     );
 
     state = state.copyWith(
       userAnswers: updatedAnswers,
       results: updatedResults,
       ghostChallengeQueue: updatedGhostQueue,
+      retryQueue: updatedRetryQueue,
       isSubmitted: true,
       isCurrentCorrect: isRight,
     );
@@ -156,7 +188,23 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
     if (!state.isSubmitted) return;
 
     if (state.isLastQuestion) {
-      state = state.copyWith(isFinished: true);
+      if (state.activeMicroLesson != null && state.retryQueue.isNotEmpty) {
+        final retries = List<GrammarExercise>.from(state.retryQueue);
+        final unitId = state.unit?.unitId ?? GrammarConstants.globalReviewUnitId;
+        state = state.copyWith(
+          exercises: retries,
+          exerciseUnitIds: List.filled(retries.length, unitId),
+          retryQueue: const [],
+          currentIndex: 0,
+          selectedAnswer: null,
+          isSubmitted: false,
+          isCurrentCorrect: null,
+          isRetryRound: true,
+          questionStartTime: DateTime.now(),
+        );
+      } else {
+        state = state.copyWith(isFinished: true);
+      }
     } else {
       state = state.copyWith(
         currentIndex: state.currentIndex + 1,
@@ -196,7 +244,9 @@ class GrammarSessionNotifier extends _$GrammarSessionNotifier {
 
   /// Restart current session from beginning
   void restartSession() {
-    if (state.unit != null) {
+    if (state.activeMicroLesson != null && state.unit != null) {
+      startMicroLessonSession(state.unit!, state.activeMicroLesson!);
+    } else if (state.unit != null) {
       startUnitSession(state.unit!);
     } else if (state.exercises.isNotEmpty) {
       startGhostSession(state.exercises, unitIds: state.exerciseUnitIds);

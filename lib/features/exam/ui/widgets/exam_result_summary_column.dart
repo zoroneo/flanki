@@ -1,13 +1,16 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../router/app_router.dart';
+import '../../../grammar/data/grammar_service.dart';
 import '../../models/exam_models.dart';
 import 'exam_score_summary_card.dart';
+import 'exam_weak_grammar_card.dart';
 
-/// Score summary card paired with Wrong Notebook and Retake action buttons.
-class ExamResultSummaryColumn extends StatelessWidget {
+/// Score summary card paired with weak grammar recommendations and action buttons.
+class ExamResultSummaryColumn extends ConsumerWidget {
   final ExamSubmissionModel sub;
   final ExamPaperModel paper;
   final List<ExamSectionModel> sections;
@@ -30,10 +33,16 @@ class ExamResultSummaryColumn extends StatelessWidget {
   });
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final wrongNotebookLabel = isDesktop && wrongCount > 0
         ? '${l10n.wrongNotebook} ($wrongCount)'
         : l10n.wrongNotebook;
+    final units = ref.watch(grammarUnitsProvider).value ?? const [];
+    final recommendations = computeWeakGrammarRecommendations(
+      questions: questions,
+      submission: sub,
+      units: units,
+    );
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -46,6 +55,13 @@ class ExamResultSummaryColumn extends StatelessWidget {
           questions: questions,
           isDesktop: isDesktop,
         ),
+        if (recommendations.isNotEmpty) ...[
+          AppGaps.v12,
+          ExamWeakGrammarCard(
+            recommendations: recommendations,
+            l10n: l10n,
+          ),
+        ],
         AppGaps.v12,
         IntrinsicHeight(
           child: Row(

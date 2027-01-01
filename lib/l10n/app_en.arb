@@ -1915,5 +1915,65 @@
   "vocabLibraryLoadError": "Could not load vocabulary library.",
   "vocabLibraryRetry": "Retry",
   "statsForecastTitle": "7-Day Forecast",
-  "statsForecastToday": "Today"
+  "statsForecastToday": "Today",
+  "grammarNextRecommendedLabel": "Next recommended",
+  "grammarContinueLearningCta": "Continue",
+  "grammarMicroLessonsTitle": "Step-by-step lessons",
+  "grammarMicroLessonStepLabel": "Step {current}/{total}",
+  "@grammarMicroLessonStepLabel": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "grammarMicroLessonQuickCheckCta": "Quick check ({count})",
+  "@grammarMicroLessonQuickCheckCta": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "grammarMicroLessonDoneBadge": "Done",
+  "grammarMicroLessonSkipCta": "Skip step",
+  "grammarMicroLessonNextCta": "Next step",
+  "grammarMicroLessonRetryBanner": "Retry missed questions to complete this step",
+  "grammarMicroLessonTipLabel": "Quick tip",
+  "grammarMicroLessonBreakdownLabel": "Breakdown",
+  "examModeModalTitle": "Choose practice mode",
+  "examModeFullTest": "Full Test (200 questions)",
+  "examModeFullTestDesc": "Standard 120-minute timed exam with TOEIC 990 score",
+  "examModeByPart": "Practice by Part",
+  "examModeByPartDesc": "Pick one or more Parts (1–7) and custom time",
+  "examModeTimerLabel": "Time limit",
+  "examModeUntimed": "No limit",
+  "examModeStartCta": "Start now",
+  "examModeResumeTitle": "Unfinished attempt",
+  "examModeResumeDesc": "Question {current}/{total} · {time} left",
+  "@examModeResumeDesc": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" },
+      "time": { "type": "String" }
+    }
+  },
+  "examModeResumeCta": "Continue",
+  "examModeRestartCta": "Start fresh",
+  "examPauseTooltip": "Pause",
+  "examResumeTooltip": "Resume",
+  "examPausedBanner": "Exam paused — progress saved",
+  "examListeningScoreLabel": "Listening (LC)",
+  "examReadingScoreLabel": "Reading (RC)",
+  "examToeicTotalScore": "{score} / 990",
+  "@examToeicTotalScore": {
+    "placeholders": {
+      "score": { "type": "int" }
+    }
+  },
+  "examWeakGrammarTitle": "Weak Grammar to Review",
+  "examWeakGrammarWrongCount": "{count} missed",
+  "@examWeakGrammarWrongCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "examWeakGrammarPracticeCta": "Review"
 }

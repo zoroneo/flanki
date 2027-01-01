@@ -11,6 +11,7 @@ abstract class GrammarSessionState with _$GrammarSessionState {
 
   const factory GrammarSessionState({
     GrammarUnit? unit,
+    GrammarMicroLesson? activeMicroLesson,
     @Default([]) List<GrammarExercise> exercises,
     @Default([]) List<String> exerciseUnitIds,
     @Default(0) int currentIndex,
@@ -20,6 +21,9 @@ abstract class GrammarSessionState with _$GrammarSessionState {
     @Default(false) bool isSubmitted,
     bool? isCurrentCorrect,
     @Default([]) List<GrammarExercise> ghostChallengeQueue,
+    @Default([]) List<GrammarExercise> retryQueue,
+    @Default(false) bool isRetryRound,
+    @Default(false) bool wasSkipped,
     @Default(false) bool isGhostChallenge,
     @Default({}) Set<String> flaggedExerciseIds,
     @Default(false) bool isFinished,

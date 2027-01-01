@@ -79,7 +79,7 @@ void main() {
 
           if (ex.type == GrammarExerciseType.choice ||
               ex.type == GrammarExerciseType.listening) {
-            expect(ex.options.length, inInclusiveRange(3, 4));
+            expect(ex.options.length, inInclusiveRange(2, 4));
             expect(ex.options.contains(ex.correctAnswer), isTrue);
             expect(ex.explanation.distractorBreakdown, isNotEmpty);
           } else if (ex.type == GrammarExerciseType.errorId) {

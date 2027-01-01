@@ -2675,4 +2675,113 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get statsForecastToday => 'Hôm nay';
+
+  @override
+  String get grammarNextRecommendedLabel => 'Bài học tiếp theo';
+
+  @override
+  String get grammarContinueLearningCta => 'Học tiếp';
+
+  @override
+  String get grammarMicroLessonsTitle => 'Lộ trình từng chặng';
+
+  @override
+  String grammarMicroLessonStepLabel(int current, int total) {
+    return 'Chặng $current/$total';
+  }
+
+  @override
+  String grammarMicroLessonQuickCheckCta(int count) {
+    return 'Kiểm tra nhanh ($count câu)';
+  }
+
+  @override
+  String get grammarMicroLessonDoneBadge => 'Đã xong';
+
+  @override
+  String get grammarMicroLessonSkipCta => 'Bỏ qua chặng này';
+
+  @override
+  String get grammarMicroLessonNextCta => 'Chặng tiếp theo';
+
+  @override
+  String get grammarMicroLessonRetryBanner =>
+      'Làm lại câu vừa sai để hoàn thành chặng';
+
+  @override
+  String get grammarMicroLessonTipLabel => 'Mẹo nhớ nhanh';
+
+  @override
+  String get grammarMicroLessonBreakdownLabel => 'Giải thích từng phần';
+
+  @override
+  String get examModeModalTitle => 'Chọn chế độ làm bài';
+
+  @override
+  String get examModeFullTest => 'Thi thử Full Test (200 câu)';
+
+  @override
+  String get examModeFullTestDesc =>
+      '120 phút chuẩn đề thi thật, quy đổi điểm TOEIC 990';
+
+  @override
+  String get examModeByPart => 'Luyện theo từng Part';
+
+  @override
+  String get examModeByPartDesc =>
+      'Chọn 1 hoặc nhiều Part (1–7) và tùy chỉnh thời gian';
+
+  @override
+  String get examModeTimerLabel => 'Giới hạn thời gian';
+
+  @override
+  String get examModeUntimed => 'Không giới hạn';
+
+  @override
+  String get examModeStartCta => 'Bắt đầu làm bài';
+
+  @override
+  String get examModeResumeTitle => 'Bài làm đang dở';
+
+  @override
+  String examModeResumeDesc(int current, int total, String time) {
+    return 'Đang ở câu $current/$total · còn $time';
+  }
+
+  @override
+  String get examModeResumeCta => 'Tiếp tục';
+
+  @override
+  String get examModeRestartCta => 'Làm mới';
+
+  @override
+  String get examPauseTooltip => 'Tạm dừng';
+
+  @override
+  String get examResumeTooltip => 'Tiếp tục';
+
+  @override
+  String get examPausedBanner => 'Đã tạm dừng — bài làm đã được lưu';
+
+  @override
+  String get examListeningScoreLabel => 'Nghe (LC)';
+
+  @override
+  String get examReadingScoreLabel => 'Đọc (RC)';
+
+  @override
+  String examToeicTotalScore(int score) {
+    return '$score / 990';
+  }
+
+  @override
+  String get examWeakGrammarTitle => 'Điểm yếu ngữ pháp cần ôn';
+
+  @override
+  String examWeakGrammarWrongCount(int count) {
+    return '$count câu sai';
+  }
+
+  @override
+  String get examWeakGrammarPracticeCta => 'Ôn ngay';
 }

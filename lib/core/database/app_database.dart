@@ -166,6 +166,8 @@ class ExamQuestions extends Table {
   TextColumn get contextPassage => text().nullable()();
   TextColumn get audioUrl => text().nullable()();
   TextColumn get imageUrl => text().nullable()();
+  TextColumn get grammarUnitId => text().nullable()();
+  TextColumn get grammarLessonId => text().nullable()();
   TextColumn get optionsJson => text().withDefault(const Constant('[]'))();
   TextColumn get correctAnswer => text()();
   TextColumn get explanation => text().withDefault(const Constant(''))();
@@ -304,6 +306,18 @@ class AppDatabase extends _$AppDatabase {
       if (from < 8) {
         await _addColumnIfMissing(m, cards, cards.contentUpdatedAtHlc);
         await _addColumnIfMissing(m, cards, cards.schedulingUpdatedAtHlc);
+      }
+      if (from < 9) {
+        await _addColumnIfMissing(
+          m,
+          examQuestions,
+          examQuestions.grammarUnitId,
+        );
+        await _addColumnIfMissing(
+          m,
+          examQuestions,
+          examQuestions.grammarLessonId,
+        );
       }
     },
   );

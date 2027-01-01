@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:drift/native.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -6,6 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:flanki/core/database/app_database.dart';
 import 'package:flanki/core/database/database_service.dart';
 import 'package:flanki/core/sync/supabase_sync_engine.dart';
+import 'package:flanki/features/exam/data/exam_draft_service.dart';
 import 'package:flanki/features/exam/data/exam_repository.dart';
 import 'package:flanki/features/exam/models/exam_models.dart';
 import 'package:flanki/features/exam/providers/exam_session_notifier.dart';
@@ -21,9 +24,16 @@ void main() {
   late MockSupabaseCloudHub cloudHub;
   late SupabaseSyncEngine syncEngine;
   late ExamRepository repo;
+  late Directory tempDraftDir;
+  late ExamDraftService draftService;
   late ProviderContainer container;
 
   setUp(() async {
+    tempDraftDir = Directory.systemTemp.createTempSync(
+      'exam_session_draft_test_',
+    );
+    draftService = ExamDraftService(overrideDir: tempDraftDir);
+
     db = AppDatabase(NativeDatabase.memory());
     dbService = DatabaseService.forTest(db);
     dbService.configureNodeId('test_notifier_node');
@@ -106,13 +116,27 @@ void main() {
     );
 
     container = ProviderContainer(
-      overrides: [examRepositoryProvider.overrideWithValue(repo)],
+      overrides: [
+        examRepositoryProvider.overrideWithValue(repo),
+        examDraftServiceProvider.overrideWithValue(draftService),
+      ],
     );
+    container.listen(examSessionProvider, (_, _) {});
   });
 
   tearDown(() async {
     container.dispose();
     await dbService.close();
+    if (tempDraftDir.existsSync()) {
+      for (var i = 0; i < 5; i++) {
+        try {
+          tempDraftDir.deleteSync(recursive: true);
+          break;
+        } on PathAccessException {
+          await Future<void>.delayed(const Duration(milliseconds: 20));
+        }
+      }
+    }
   });
 
   group('ExamSessionNotifier Unit Tests', () {
@@ -263,6 +287,54 @@ void main() {
             equals(''),
           ); // Empty string, no hardcoded Vietnamese!
         }
+      },
+    );
+
+    test(
+      'togglePause saves draft, resumeDraft restores answers, and drill auto-masters right answers',
+      () async {
+        final notifier = container.read(examSessionProvider.notifier);
+        await notifier.initSession('jlpt_n3_mock_01');
+        notifier.selectAnswer('q_01', 'A');
+        notifier.togglePause();
+        expect(container.read(examSessionProvider).isPaused, isTrue);
+
+        // Wait for unawaited draft write to finish before resuming.
+        for (var i = 0; i < 20; i++) {
+          final saved = await draftService.loadDraft('jlpt_n3_mock_01');
+          if (saved != null && saved.selectedAnswers['q_01'] == 'A') break;
+          await Future<void>.delayed(const Duration(milliseconds: 10));
+        }
+
+        // Resume into fresh container / session call
+        await notifier.initSession(
+          'jlpt_n3_mock_01',
+          config: const ExamLaunchConfig(resumeDraft: true),
+        );
+        expect(
+          container.read(examSessionProvider).selectedAnswers['q_01'],
+          equals('A'),
+        );
+
+        // Submit with q_01 right and q_02/q_03 wrong -> creates 2 wrong notebook entries
+        await notifier.submitExam();
+        final wrongsBefore = await repo.getWrongQuestions(
+          examId: 'jlpt_n3_mock_01',
+        );
+        expect(wrongsBefore.length, equals(2));
+
+        // Drill q_02 and answer correctly ('B' -> check actual correct answer in DB)
+        final qs = await repo.getExamQuestions('jlpt_n3_mock_01');
+        final q2 = qs.firstWhere((q) => q.id == 'q_02');
+        notifier.initWrongNotebookDrill([q2]);
+        notifier.selectAnswer(q2.id, q2.correctAnswer);
+        await notifier.submitExam();
+
+        final wrongsAfter = await repo.getWrongQuestions(
+          examId: 'jlpt_n3_mock_01',
+        );
+        final wQ2 = wrongsAfter.firstWhere((w) => w.questionId == 'q_02');
+        expect(wQ2.status, equals(WrongQuestionStatus.mastered));
       },
     );
   });

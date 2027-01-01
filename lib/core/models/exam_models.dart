@@ -293,6 +293,8 @@ class ExamQuestionModel {
   final String? contextPassage;
   final String? audioUrl;
   final String? imageUrl;
+  final String? grammarUnitId;
+  final String? grammarLessonId;
   @JsonKey(name: 'options_json', readValue: _ExamJsonHelpers.readOptions)
   @ExamOptionsConverter()
   final List<ExamQuestionOption> options;
@@ -312,6 +314,8 @@ class ExamQuestionModel {
     this.contextPassage,
     this.audioUrl,
     this.imageUrl,
+    this.grammarUnitId,
+    this.grammarLessonId,
     required this.options,
     required this.correctAnswer,
     this.explanation = '',

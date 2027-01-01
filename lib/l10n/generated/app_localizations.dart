@@ -4759,6 +4759,198 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Today'**
   String get statsForecastToday;
+
+  /// No description provided for @grammarNextRecommendedLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Next recommended'**
+  String get grammarNextRecommendedLabel;
+
+  /// No description provided for @grammarContinueLearningCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get grammarContinueLearningCta;
+
+  /// No description provided for @grammarMicroLessonsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Step-by-step lessons'**
+  String get grammarMicroLessonsTitle;
+
+  /// No description provided for @grammarMicroLessonStepLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Step {current}/{total}'**
+  String grammarMicroLessonStepLabel(int current, int total);
+
+  /// No description provided for @grammarMicroLessonQuickCheckCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick check ({count})'**
+  String grammarMicroLessonQuickCheckCta(int count);
+
+  /// No description provided for @grammarMicroLessonDoneBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get grammarMicroLessonDoneBadge;
+
+  /// No description provided for @grammarMicroLessonSkipCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip step'**
+  String get grammarMicroLessonSkipCta;
+
+  /// No description provided for @grammarMicroLessonNextCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Next step'**
+  String get grammarMicroLessonNextCta;
+
+  /// No description provided for @grammarMicroLessonRetryBanner.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry missed questions to complete this step'**
+  String get grammarMicroLessonRetryBanner;
+
+  /// No description provided for @grammarMicroLessonTipLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick tip'**
+  String get grammarMicroLessonTipLabel;
+
+  /// No description provided for @grammarMicroLessonBreakdownLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Breakdown'**
+  String get grammarMicroLessonBreakdownLabel;
+
+  /// No description provided for @examModeModalTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose practice mode'**
+  String get examModeModalTitle;
+
+  /// No description provided for @examModeFullTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Full Test (200 questions)'**
+  String get examModeFullTest;
+
+  /// No description provided for @examModeFullTestDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Standard 120-minute timed exam with TOEIC 990 score'**
+  String get examModeFullTestDesc;
+
+  /// No description provided for @examModeByPart.
+  ///
+  /// In en, this message translates to:
+  /// **'Practice by Part'**
+  String get examModeByPart;
+
+  /// No description provided for @examModeByPartDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick one or more Parts (1–7) and custom time'**
+  String get examModeByPartDesc;
+
+  /// No description provided for @examModeTimerLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Time limit'**
+  String get examModeTimerLabel;
+
+  /// No description provided for @examModeUntimed.
+  ///
+  /// In en, this message translates to:
+  /// **'No limit'**
+  String get examModeUntimed;
+
+  /// No description provided for @examModeStartCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Start now'**
+  String get examModeStartCta;
+
+  /// No description provided for @examModeResumeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Unfinished attempt'**
+  String get examModeResumeTitle;
+
+  /// No description provided for @examModeResumeDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Question {current}/{total} · {time} left'**
+  String examModeResumeDesc(int current, int total, String time);
+
+  /// No description provided for @examModeResumeCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get examModeResumeCta;
+
+  /// No description provided for @examModeRestartCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Start fresh'**
+  String get examModeRestartCta;
+
+  /// No description provided for @examPauseTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause'**
+  String get examPauseTooltip;
+
+  /// No description provided for @examResumeTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume'**
+  String get examResumeTooltip;
+
+  /// No description provided for @examPausedBanner.
+  ///
+  /// In en, this message translates to:
+  /// **'Exam paused — progress saved'**
+  String get examPausedBanner;
+
+  /// No description provided for @examListeningScoreLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Listening (LC)'**
+  String get examListeningScoreLabel;
+
+  /// No description provided for @examReadingScoreLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading (RC)'**
+  String get examReadingScoreLabel;
+
+  /// No description provided for @examToeicTotalScore.
+  ///
+  /// In en, this message translates to:
+  /// **'{score} / 990'**
+  String examToeicTotalScore(int score);
+
+  /// No description provided for @examWeakGrammarTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Weak Grammar to Review'**
+  String get examWeakGrammarTitle;
+
+  /// No description provided for @examWeakGrammarWrongCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} missed'**
+  String examWeakGrammarWrongCount(int count);
+
+  /// No description provided for @examWeakGrammarPracticeCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Review'**
+  String get examWeakGrammarPracticeCta;
 }
 
 class _AppLocalizationsDelegate

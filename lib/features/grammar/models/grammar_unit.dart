@@ -76,6 +76,39 @@ class GrammarContrastData {
 }
 
 @JsonSerializable(explicitToJson: true)
+class GrammarMicroLesson {
+  @JsonKey(defaultValue: '')
+  final String id;
+  @JsonKey(defaultValue: '')
+  final String title;
+  @JsonKey(defaultValue: '')
+  final String summary;
+  @JsonKey(defaultValue: '')
+  final String example;
+  @JsonKey(defaultValue: '')
+  final String exampleBreakdown;
+  @JsonKey(defaultValue: '')
+  final String tip;
+  @JsonKey(defaultValue: [])
+  final List<String> exerciseIds;
+
+  const GrammarMicroLesson({
+    required this.id,
+    required this.title,
+    required this.summary,
+    this.example = '',
+    this.exampleBreakdown = '',
+    this.tip = '',
+    this.exerciseIds = const [],
+  });
+
+  factory GrammarMicroLesson.fromJson(Map<String, dynamic> json) =>
+      _$GrammarMicroLessonFromJson(json);
+
+  Map<String, dynamic> toJson() => _$GrammarMicroLessonToJson(this);
+}
+
+@JsonSerializable(explicitToJson: true)
 class GrammarUnit {
   @JsonKey(defaultValue: '')
   final String unitId;
@@ -98,6 +131,8 @@ class GrammarUnit {
   @JsonKey(defaultValue: [])
   final List<GrammarTrap> commonTraps;
   @JsonKey(defaultValue: [])
+  final List<GrammarMicroLesson> microLessons;
+  @JsonKey(defaultValue: [])
   final List<GrammarExercise> exercises;
 
   @JsonKey(readValue: GrammarUnit._readExtraGuides, includeToJson: false)
@@ -114,6 +149,7 @@ class GrammarUnit {
       'contrastMatrix',
       'formulas',
       'commonTraps',
+      'microLessons',
       'exercises',
     };
     final extraGuides = <String, String>{};
@@ -135,9 +171,18 @@ class GrammarUnit {
     this.contrastMatrix,
     required this.formulas,
     required this.commonTraps,
+    this.microLessons = const [],
     required this.exercises,
     this.extraGuides = const {},
   });
+
+  List<GrammarExercise> exercisesForLesson(GrammarMicroLesson lesson) {
+    final byId = {for (final ex in exercises) ex.id: ex};
+    return [
+      for (final id in lesson.exerciseIds)
+        if (byId[id] != null) byId[id]!,
+    ];
+  }
 
   bool get isReferenceOnly => kind == GrammarUnitKind.reference;
 

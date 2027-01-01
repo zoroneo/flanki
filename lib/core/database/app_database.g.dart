@@ -5225,6 +5225,28 @@ class $ExamQuestionsTable extends ExamQuestions
     type: DriftSqlType.string,
     requiredDuringInsert: false,
   );
+  static const VerificationMeta _grammarUnitIdMeta = const VerificationMeta(
+    'grammarUnitId',
+  );
+  @override
+  late final GeneratedColumn<String> grammarUnitId = GeneratedColumn<String>(
+    'grammar_unit_id',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+  );
+  static const VerificationMeta _grammarLessonIdMeta = const VerificationMeta(
+    'grammarLessonId',
+  );
+  @override
+  late final GeneratedColumn<String> grammarLessonId = GeneratedColumn<String>(
+    'grammar_lesson_id',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+  );
   static const VerificationMeta _optionsJsonMeta = const VerificationMeta(
     'optionsJson',
   );
@@ -5280,6 +5302,8 @@ class $ExamQuestionsTable extends ExamQuestions
     contextPassage,
     audioUrl,
     imageUrl,
+    grammarUnitId,
+    grammarLessonId,
     optionsJson,
     correctAnswer,
     explanation,
@@ -5359,6 +5383,24 @@ class $ExamQuestionsTable extends ExamQuestions
         imageUrl.isAcceptableOrUnknown(data['image_url']!, _imageUrlMeta),
       );
     }
+    if (data.containsKey('grammar_unit_id')) {
+      context.handle(
+        _grammarUnitIdMeta,
+        grammarUnitId.isAcceptableOrUnknown(
+          data['grammar_unit_id']!,
+          _grammarUnitIdMeta,
+        ),
+      );
+    }
+    if (data.containsKey('grammar_lesson_id')) {
+      context.handle(
+        _grammarLessonIdMeta,
+        grammarLessonId.isAcceptableOrUnknown(
+          data['grammar_lesson_id']!,
+          _grammarLessonIdMeta,
+        ),
+      );
+    }
     if (data.containsKey('options_json')) {
       context.handle(
         _optionsJsonMeta,
@@ -5435,6 +5477,14 @@ class $ExamQuestionsTable extends ExamQuestions
         DriftSqlType.string,
         data['${effectivePrefix}image_url'],
       ),
+      grammarUnitId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}grammar_unit_id'],
+      ),
+      grammarLessonId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}grammar_lesson_id'],
+      ),
       optionsJson: attachedDatabase.typeMapping.read(
         DriftSqlType.string,
         data['${effectivePrefix}options_json'],
@@ -5469,6 +5519,8 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
   final String? contextPassage;
   final String? audioUrl;
   final String? imageUrl;
+  final String? grammarUnitId;
+  final String? grammarLessonId;
   final String optionsJson;
   final String correctAnswer;
   final String explanation;
@@ -5482,6 +5534,8 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
     this.contextPassage,
     this.audioUrl,
     this.imageUrl,
+    this.grammarUnitId,
+    this.grammarLessonId,
     required this.optionsJson,
     required this.correctAnswer,
     required this.explanation,
@@ -5503,6 +5557,12 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
     }
     if (!nullToAbsent || imageUrl != null) {
       map['image_url'] = Variable<String>(imageUrl);
+    }
+    if (!nullToAbsent || grammarUnitId != null) {
+      map['grammar_unit_id'] = Variable<String>(grammarUnitId);
+    }
+    if (!nullToAbsent || grammarLessonId != null) {
+      map['grammar_lesson_id'] = Variable<String>(grammarLessonId);
     }
     map['options_json'] = Variable<String>(optionsJson);
     map['correct_answer'] = Variable<String>(correctAnswer);
@@ -5527,6 +5587,12 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
       imageUrl: imageUrl == null && nullToAbsent
           ? const Value.absent()
           : Value(imageUrl),
+      grammarUnitId: grammarUnitId == null && nullToAbsent
+          ? const Value.absent()
+          : Value(grammarUnitId),
+      grammarLessonId: grammarLessonId == null && nullToAbsent
+          ? const Value.absent()
+          : Value(grammarLessonId),
       optionsJson: Value(optionsJson),
       correctAnswer: Value(correctAnswer),
       explanation: Value(explanation),
@@ -5548,6 +5614,8 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
       contextPassage: serializer.fromJson<String?>(json['contextPassage']),
       audioUrl: serializer.fromJson<String?>(json['audioUrl']),
       imageUrl: serializer.fromJson<String?>(json['imageUrl']),
+      grammarUnitId: serializer.fromJson<String?>(json['grammarUnitId']),
+      grammarLessonId: serializer.fromJson<String?>(json['grammarLessonId']),
       optionsJson: serializer.fromJson<String>(json['optionsJson']),
       correctAnswer: serializer.fromJson<String>(json['correctAnswer']),
       explanation: serializer.fromJson<String>(json['explanation']),
@@ -5566,6 +5634,8 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
       'contextPassage': serializer.toJson<String?>(contextPassage),
       'audioUrl': serializer.toJson<String?>(audioUrl),
       'imageUrl': serializer.toJson<String?>(imageUrl),
+      'grammarUnitId': serializer.toJson<String?>(grammarUnitId),
+      'grammarLessonId': serializer.toJson<String?>(grammarLessonId),
       'optionsJson': serializer.toJson<String>(optionsJson),
       'correctAnswer': serializer.toJson<String>(correctAnswer),
       'explanation': serializer.toJson<String>(explanation),
@@ -5582,6 +5652,8 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
     Value<String?> contextPassage = const Value.absent(),
     Value<String?> audioUrl = const Value.absent(),
     Value<String?> imageUrl = const Value.absent(),
+    Value<String?> grammarUnitId = const Value.absent(),
+    Value<String?> grammarLessonId = const Value.absent(),
     String? optionsJson,
     String? correctAnswer,
     String? explanation,
@@ -5597,6 +5669,12 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
         : this.contextPassage,
     audioUrl: audioUrl.present ? audioUrl.value : this.audioUrl,
     imageUrl: imageUrl.present ? imageUrl.value : this.imageUrl,
+    grammarUnitId: grammarUnitId.present
+        ? grammarUnitId.value
+        : this.grammarUnitId,
+    grammarLessonId: grammarLessonId.present
+        ? grammarLessonId.value
+        : this.grammarLessonId,
     optionsJson: optionsJson ?? this.optionsJson,
     correctAnswer: correctAnswer ?? this.correctAnswer,
     explanation: explanation ?? this.explanation,
@@ -5618,6 +5696,12 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
           : this.contextPassage,
       audioUrl: data.audioUrl.present ? data.audioUrl.value : this.audioUrl,
       imageUrl: data.imageUrl.present ? data.imageUrl.value : this.imageUrl,
+      grammarUnitId: data.grammarUnitId.present
+          ? data.grammarUnitId.value
+          : this.grammarUnitId,
+      grammarLessonId: data.grammarLessonId.present
+          ? data.grammarLessonId.value
+          : this.grammarLessonId,
       optionsJson: data.optionsJson.present
           ? data.optionsJson.value
           : this.optionsJson,
@@ -5642,6 +5726,8 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
           ..write('contextPassage: $contextPassage, ')
           ..write('audioUrl: $audioUrl, ')
           ..write('imageUrl: $imageUrl, ')
+          ..write('grammarUnitId: $grammarUnitId, ')
+          ..write('grammarLessonId: $grammarLessonId, ')
           ..write('optionsJson: $optionsJson, ')
           ..write('correctAnswer: $correctAnswer, ')
           ..write('explanation: $explanation, ')
@@ -5660,6 +5746,8 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
     contextPassage,
     audioUrl,
     imageUrl,
+    grammarUnitId,
+    grammarLessonId,
     optionsJson,
     correctAnswer,
     explanation,
@@ -5677,6 +5765,8 @@ class ExamQuestion extends DataClass implements Insertable<ExamQuestion> {
           other.contextPassage == this.contextPassage &&
           other.audioUrl == this.audioUrl &&
           other.imageUrl == this.imageUrl &&
+          other.grammarUnitId == this.grammarUnitId &&
+          other.grammarLessonId == this.grammarLessonId &&
           other.optionsJson == this.optionsJson &&
           other.correctAnswer == this.correctAnswer &&
           other.explanation == this.explanation &&
@@ -5692,6 +5782,8 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
   final Value<String?> contextPassage;
   final Value<String?> audioUrl;
   final Value<String?> imageUrl;
+  final Value<String?> grammarUnitId;
+  final Value<String?> grammarLessonId;
   final Value<String> optionsJson;
   final Value<String> correctAnswer;
   final Value<String> explanation;
@@ -5706,6 +5798,8 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
     this.contextPassage = const Value.absent(),
     this.audioUrl = const Value.absent(),
     this.imageUrl = const Value.absent(),
+    this.grammarUnitId = const Value.absent(),
+    this.grammarLessonId = const Value.absent(),
     this.optionsJson = const Value.absent(),
     this.correctAnswer = const Value.absent(),
     this.explanation = const Value.absent(),
@@ -5721,6 +5815,8 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
     this.contextPassage = const Value.absent(),
     this.audioUrl = const Value.absent(),
     this.imageUrl = const Value.absent(),
+    this.grammarUnitId = const Value.absent(),
+    this.grammarLessonId = const Value.absent(),
     this.optionsJson = const Value.absent(),
     required String correctAnswer,
     this.explanation = const Value.absent(),
@@ -5740,6 +5836,8 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
     Expression<String>? contextPassage,
     Expression<String>? audioUrl,
     Expression<String>? imageUrl,
+    Expression<String>? grammarUnitId,
+    Expression<String>? grammarLessonId,
     Expression<String>? optionsJson,
     Expression<String>? correctAnswer,
     Expression<String>? explanation,
@@ -5755,6 +5853,8 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
       if (contextPassage != null) 'context_passage': contextPassage,
       if (audioUrl != null) 'audio_url': audioUrl,
       if (imageUrl != null) 'image_url': imageUrl,
+      if (grammarUnitId != null) 'grammar_unit_id': grammarUnitId,
+      if (grammarLessonId != null) 'grammar_lesson_id': grammarLessonId,
       if (optionsJson != null) 'options_json': optionsJson,
       if (correctAnswer != null) 'correct_answer': correctAnswer,
       if (explanation != null) 'explanation': explanation,
@@ -5772,6 +5872,8 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
     Value<String?>? contextPassage,
     Value<String?>? audioUrl,
     Value<String?>? imageUrl,
+    Value<String?>? grammarUnitId,
+    Value<String?>? grammarLessonId,
     Value<String>? optionsJson,
     Value<String>? correctAnswer,
     Value<String>? explanation,
@@ -5787,6 +5889,8 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
       contextPassage: contextPassage ?? this.contextPassage,
       audioUrl: audioUrl ?? this.audioUrl,
       imageUrl: imageUrl ?? this.imageUrl,
+      grammarUnitId: grammarUnitId ?? this.grammarUnitId,
+      grammarLessonId: grammarLessonId ?? this.grammarLessonId,
       optionsJson: optionsJson ?? this.optionsJson,
       correctAnswer: correctAnswer ?? this.correctAnswer,
       explanation: explanation ?? this.explanation,
@@ -5822,6 +5926,12 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
     if (imageUrl.present) {
       map['image_url'] = Variable<String>(imageUrl.value);
     }
+    if (grammarUnitId.present) {
+      map['grammar_unit_id'] = Variable<String>(grammarUnitId.value);
+    }
+    if (grammarLessonId.present) {
+      map['grammar_lesson_id'] = Variable<String>(grammarLessonId.value);
+    }
     if (optionsJson.present) {
       map['options_json'] = Variable<String>(optionsJson.value);
     }
@@ -5851,6 +5961,8 @@ class ExamQuestionsCompanion extends UpdateCompanion<ExamQuestion> {
           ..write('contextPassage: $contextPassage, ')
           ..write('audioUrl: $audioUrl, ')
           ..write('imageUrl: $imageUrl, ')
+          ..write('grammarUnitId: $grammarUnitId, ')
+          ..write('grammarLessonId: $grammarLessonId, ')
           ..write('optionsJson: $optionsJson, ')
           ..write('correctAnswer: $correctAnswer, ')
           ..write('explanation: $explanation, ')
@@ -11262,6 +11374,8 @@ typedef $$ExamQuestionsTableCreateCompanionBuilder =
       Value<String?> contextPassage,
       Value<String?> audioUrl,
       Value<String?> imageUrl,
+      Value<String?> grammarUnitId,
+      Value<String?> grammarLessonId,
       Value<String> optionsJson,
       required String correctAnswer,
       Value<String> explanation,
@@ -11278,6 +11392,8 @@ typedef $$ExamQuestionsTableUpdateCompanionBuilder =
       Value<String?> contextPassage,
       Value<String?> audioUrl,
       Value<String?> imageUrl,
+      Value<String?> grammarUnitId,
+      Value<String?> grammarLessonId,
       Value<String> optionsJson,
       Value<String> correctAnswer,
       Value<String> explanation,
@@ -11364,6 +11480,16 @@ class $$ExamQuestionsTableFilterComposer
 
   ColumnFilters<String> get imageUrl => $composableBuilder(
     column: $table.imageUrl,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get grammarUnitId => $composableBuilder(
+    column: $table.grammarUnitId,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get grammarLessonId => $composableBuilder(
+    column: $table.grammarLessonId,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -11473,6 +11599,16 @@ class $$ExamQuestionsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<String> get grammarUnitId => $composableBuilder(
+    column: $table.grammarUnitId,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get grammarLessonId => $composableBuilder(
+    column: $table.grammarLessonId,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<String> get optionsJson => $composableBuilder(
     column: $table.optionsJson,
     builder: (column) => ColumnOrderings(column),
@@ -11572,6 +11708,16 @@ class $$ExamQuestionsTableAnnotationComposer
 
   GeneratedColumn<String> get imageUrl =>
       $composableBuilder(column: $table.imageUrl, builder: (column) => column);
+
+  GeneratedColumn<String> get grammarUnitId => $composableBuilder(
+    column: $table.grammarUnitId,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<String> get grammarLessonId => $composableBuilder(
+    column: $table.grammarLessonId,
+    builder: (column) => column,
+  );
 
   GeneratedColumn<String> get optionsJson => $composableBuilder(
     column: $table.optionsJson,
@@ -11674,6 +11820,8 @@ class $$ExamQuestionsTableTableManager
                 Value<String?> contextPassage = const Value.absent(),
                 Value<String?> audioUrl = const Value.absent(),
                 Value<String?> imageUrl = const Value.absent(),
+                Value<String?> grammarUnitId = const Value.absent(),
+                Value<String?> grammarLessonId = const Value.absent(),
                 Value<String> optionsJson = const Value.absent(),
                 Value<String> correctAnswer = const Value.absent(),
                 Value<String> explanation = const Value.absent(),
@@ -11688,6 +11836,8 @@ class $$ExamQuestionsTableTableManager
                 contextPassage: contextPassage,
                 audioUrl: audioUrl,
                 imageUrl: imageUrl,
+                grammarUnitId: grammarUnitId,
+                grammarLessonId: grammarLessonId,
                 optionsJson: optionsJson,
                 correctAnswer: correctAnswer,
                 explanation: explanation,
@@ -11704,6 +11854,8 @@ class $$ExamQuestionsTableTableManager
                 Value<String?> contextPassage = const Value.absent(),
                 Value<String?> audioUrl = const Value.absent(),
                 Value<String?> imageUrl = const Value.absent(),
+                Value<String?> grammarUnitId = const Value.absent(),
+                Value<String?> grammarLessonId = const Value.absent(),
                 Value<String> optionsJson = const Value.absent(),
                 required String correctAnswer,
                 Value<String> explanation = const Value.absent(),
@@ -11718,6 +11870,8 @@ class $$ExamQuestionsTableTableManager
                 contextPassage: contextPassage,
                 audioUrl: audioUrl,
                 imageUrl: imageUrl,
+                grammarUnitId: grammarUnitId,
+                grammarLessonId: grammarLessonId,
                 optionsJson: optionsJson,
                 correctAnswer: correctAnswer,
                 explanation: explanation,

@@ -1,11 +1,15 @@
 import 'dart:math' as math;
 
 import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:responsive_builder/responsive_builder.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../core/theme/app_tokens.dart';
+import '../../../core/widgets/flanki_hairline_card.dart';
+import '../../../core/widgets/flanki_status_pill.dart';
+import '../../../router/app_router.dart';
 import '../data/grammar_repository.dart';
 import '../data/grammar_service.dart';
 import '../models/grammar_models.dart';
@@ -120,6 +124,10 @@ class GrammarCatalogScreen extends HookConsumerWidget {
           desktop: AppSpacing.pageDesktop,
         );
         final vSpacing = isMobile ? AppGaps.v16 : AppGaps.v20;
+        final nextUnit =
+            (searchQuery.value.isEmpty && selectedLevel.value == null)
+            ? repo.getNextRecommendedUnit(allUnits)
+            : null;
 
         return Scaffold(
           headers: [
@@ -195,6 +203,21 @@ class GrammarCatalogScreen extends HookConsumerWidget {
                                 ),
                               ),
                             vSpacing,
+                            if (nextUnit != null) ...[
+                              Padding(
+                                padding: EdgeInsets.symmetric(
+                                  horizontal: horizontalPadding,
+                                ),
+                                child: _buildNextRecommendedBanner(
+                                  context,
+                                  theme,
+                                  l10n,
+                                  nextUnit,
+                                  repo,
+                                ),
+                              ),
+                              AppGaps.v12,
+                            ],
                           ],
                         ),
                       ),
@@ -219,6 +242,71 @@ class GrammarCatalogScreen extends HookConsumerWidget {
           },
         );
       },
+    );
+  }
+
+  Widget _buildNextRecommendedBanner(
+    BuildContext context,
+    ThemeData theme,
+    AppLocalizations l10n,
+    GrammarUnit unit,
+    GrammarRepository repo,
+  ) {
+    final completedSteps = repo.countCompletedMicroLessons(unit);
+    final totalSteps = unit.microLessons.length;
+    final cleanTitle = unit.title
+        .replaceFirst(RegExp(r'^Unit\s+\d+\s*[:.-]\s*', caseSensitive: false), '')
+        .trim();
+    return FlankiHairlineCard(
+      padding: AppEdgeInsets.all16,
+      onTap: () => context.push(AppRoutes.grammarTheory(unit.unitId)),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                FlankiStatusPill(
+                  label: l10n.grammarNextRecommendedLabel,
+                  tone: FlankiPillTone.brandSoft,
+                  padding: AppEdgeInsets.h8v4,
+                  fontSize: AppTypography.sub,
+                ),
+                AppGaps.v6,
+                Text(
+                  cleanTitle.isNotEmpty ? cleanTitle : unit.title,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: context.textStyles.smallSemiBold,
+                ),
+                if (totalSteps > 0) ...[
+                  AppGaps.v2,
+                  Text(
+                    l10n.grammarMicroLessonStepLabel(
+                      (completedSteps + 1).clamp(1, totalSteps),
+                      totalSteps,
+                    ),
+                    style: context.textStyles.xSmallMuted,
+                  ),
+                ],
+              ],
+            ),
+          ),
+          AppGaps.h12,
+          PrimaryButton(
+            size: ButtonSize.small,
+            onPressed: () => context.push(AppRoutes.grammarTheory(unit.unitId)),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(l10n.grammarContinueLearningCta),
+                AppGaps.h4,
+                const Icon(LucideIcons.arrowRight, size: AppIconSize.sm),
+              ],
+            ),
+          ),
+        ],
+      ),
     );
   }
 

@@ -208,6 +208,41 @@ class GrammarRepository {
     );
   }
 
+  /// Whether every exercise in [lesson] has been completed without an active Ghost flag.
+  bool isMicroLessonCompleted(String unitId, GrammarMicroLesson lesson) {
+    if (lesson.exerciseIds.isEmpty) return false;
+    for (final exId in lesson.exerciseIds) {
+      final p = getProgress(unitId, exId);
+      if (p == null || !p.isCompleted || p.isGhost) return false;
+    }
+    return true;
+  }
+
+  /// Counts how many micro-lessons in [unit] are completed.
+  int countCompletedMicroLessons(GrammarUnit unit) =>
+      unit.microLessons.where((ml) => isMicroLessonCompleted(unit.unitId, ml)).length;
+
+  /// Picks the first incomplete non-reference unit sorted by level then unitId.
+  GrammarUnit? getNextRecommendedUnit(List<GrammarUnit> units) {
+    final candidates = units.where((u) => !u.isReferenceOnly).toList()
+      ..sort((a, b) {
+        final byLevel = a.level.index.compareTo(b.level.index);
+        if (byLevel != 0) return byLevel;
+        return a.unitId.compareTo(b.unitId);
+      });
+    if (candidates.isEmpty) return null;
+    for (final unit in candidates) {
+      final summary = getUnitSummary(
+        unit.unitId,
+        totalExercises: unit.totalExercises,
+      );
+      if (summary.completedCount < unit.totalExercises) {
+        return unit;
+      }
+    }
+    return candidates.first;
+  }
+
   /// Save or update an exercise progress entry (in-memory + SQLite)
   Future<void> saveProgress(GrammarProgressModel model) async {
     // 1. Update in-memory cache immediately

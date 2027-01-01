@@ -5,6 +5,7 @@ import '../../../../core/widgets/rich_card_content.dart';
 import '../../models/grammar_models.dart';
 
 import 'grammar_contrast_matrix.dart';
+import 'grammar_micro_lesson_list.dart';
 
 /// Structured, card-based presentation for grammar unit core concepts.
 /// Transforms long walls of text into distinct, scannable educational cards.
@@ -39,6 +40,10 @@ class GrammarConceptCardView extends StatelessWidget {
       return Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          if (unit.microLessons.isNotEmpty) ...[
+            GrammarMicroLessonList(unit: unit, isMobile: isMobile),
+            AppGaps.v16,
+          ],
           if (hasContrast) ...[
             GrammarContrastMatrix(
               unitId: unit.unitId,
@@ -82,6 +87,10 @@ class GrammarConceptCardView extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        if (unit.microLessons.isNotEmpty) ...[
+          GrammarMicroLessonList(unit: unit, isMobile: isMobile),
+          AppGaps.v16,
+        ],
         if (leadIntro.isNotEmpty) ...[
           Padding(
             padding: contentPad,

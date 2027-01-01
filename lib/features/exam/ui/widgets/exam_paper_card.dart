@@ -7,6 +7,7 @@ import '../../../../core/widgets/flanki_status_pill.dart';
 import '../../../../router/app_router.dart';
 import '../../models/exam_models.dart';
 import '../../providers/exam_catalog_notifier.dart';
+import 'exam_launch_modal.dart';
 
 /// Adaptive-height Stitch exam card displaying metadata, download state,
 /// latest attempt score, and a single primary CTA on the featured card.
@@ -28,9 +29,19 @@ class ExamPaperCard extends StatelessWidget {
     this.latestScore,
   });
 
+  Future<void> _openExam(BuildContext context) async {
+    if (paper.category == ExamCategory.toeic) {
+      final config = await ExamLaunchModal.show(context, paper: paper);
+      if (config == null || !context.mounted) return;
+      context.push(AppRoutes.examTaking(paper.id), extra: config);
+    } else {
+      context.push(AppRoutes.examTaking(paper.id));
+    }
+  }
+
   VoidCallback? _actionTapHandler(BuildContext context) {
     if (paper.isDownloaded) {
-      return () => context.push(AppRoutes.examTaking(paper.id));
+      return () => _openExam(context);
     }
     if (isDownloading) return null;
     return () => notifier.downloadExam(paper.id);
@@ -211,8 +222,7 @@ class ExamPaperCard extends StatelessWidget {
                     child: PrimaryButton(
                       size: ButtonSize.small,
                       alignment: Alignment.center,
-                      onPressed: () =>
-                          context.push(AppRoutes.examTaking(paper.id)),
+                      onPressed: () => _openExam(context),
                       child: Row(
                         mainAxisSize: MainAxisSize.min,
                         children: [
@@ -249,7 +259,7 @@ class ExamPaperCard extends StatelessWidget {
             SizedBox(
               width: double.infinity,
               child: PrimaryButton(
-                onPressed: () => context.push(AppRoutes.examTaking(paper.id)),
+                onPressed: () => _openExam(context),
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [

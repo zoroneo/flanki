@@ -20,11 +20,13 @@ import 'widgets/session_summary_dialog.dart';
 class GrammarPracticeScreen extends ConsumerStatefulWidget {
   final String unitId;
   final GrammarPracticeMode mode;
+  final String? lessonId;
 
   const GrammarPracticeScreen({
     super.key,
     required this.unitId,
     this.mode = GrammarPracticeMode.unit,
+    this.lessonId,
   });
 
   @override
@@ -89,9 +91,28 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
         }
       }
       if (mounted) setState(() => _ready = true);
+    } else if (widget.lessonId != null && widget.lessonId!.isNotEmpty) {
+      try {
+        final unit = await grammarService.getUnit(widget.unitId);
+        final lesson = unit?.microLessons.cast<GrammarMicroLesson?>().firstWhere(
+          (ml) => ml?.id == widget.lessonId,
+          orElse: () => null,
+        );
+        if (unit != null && lesson != null && mounted) {
+          notifier.startMicroLessonSession(unit, lesson);
+          _prefetchUnitMedia(unit.exercisesForLesson(lesson));
+          setState(() => _ready = true);
+        } else if (mounted) {
+          setState(() => _loadFailed = true);
+        }
+      } catch (_) {
+        if (mounted) setState(() => _loadFailed = true);
+      }
     } else {
       final session = ref.read(grammarSessionNotifierProvider);
-      if (session.unit?.unitId != widget.unitId || session.isFinished) {
+      if (session.unit?.unitId != widget.unitId ||
+          session.activeMicroLesson != null ||
+          session.isFinished) {
         try {
           final unit = await grammarService.getUnit(widget.unitId);
           if (unit != null && mounted) {
@@ -193,9 +214,21 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
             correctCount: s.correctCount,
             ghostCount: s.ghostChallengeQueue.length,
             isGhostChallenge: s.isGhostChallenge,
+            unit: s.unit,
+            activeMicroLesson: s.activeMicroLesson,
           ),
         ),
       );
+      GrammarMicroLesson? nextLesson;
+      if (summary.unit != null && summary.activeMicroLesson != null) {
+        final lessons = summary.unit!.microLessons;
+        final idx = lessons.indexWhere(
+          (ml) => ml.id == summary.activeMicroLesson!.id,
+        );
+        if (idx >= 0 && idx + 1 < lessons.length) {
+          nextLesson = lessons[idx + 1];
+        }
+      }
       return Scaffold(
         headers: [
           AppBar(
@@ -220,6 +253,13 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
           correctCount: summary.correctCount,
           ghostCount: summary.ghostCount,
           isGhostChallenge: summary.isGhostChallenge,
+          nextLessonTitle: nextLesson?.title,
+          onNextLesson: (nextLesson != null && summary.unit != null)
+              ? () => notifier.startMicroLessonSession(
+                  summary.unit!,
+                  nextLesson!,
+                )
+              : null,
           onStartGhostChallenge: () => notifier.startGhostChallenge(),
           onReturnCatalog: () => context.pop(),
           onRestart: () => notifier.restartSession(),
@@ -246,6 +286,12 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
     );
     final isGhostChallenge = ref.watch(
       grammarSessionNotifierProvider.select((s) => s.isGhostChallenge),
+    );
+    final isRetryRound = ref.watch(
+      grammarSessionNotifierProvider.select((s) => s.isRetryRound),
+    );
+    final activeMicroLesson = ref.watch(
+      grammarSessionNotifierProvider.select((s) => s.activeMicroLesson),
     );
     final unitTitle = ref.watch(
       grammarSessionNotifierProvider.select((s) => s.unit?.title),
@@ -318,30 +364,76 @@ class _GrammarPracticeScreenState extends ConsumerState<GrammarPracticeScreen> {
                   totalQuestions: questionIndices.$2,
                 ),
               ],
-              child: isMobile
-                  ? GrammarPracticeMobileLayout(
-                      progressFraction: progressFraction,
-                      currentExercise: currentExercise,
-                      isSubmitted: isSubmitted,
-                      isCurrentCorrect: isCurrentCorrect,
-                      isLastQuestion: isLastQuestion,
-                      currentIndex: questionIndices.$1,
-                      totalQuestions: questionIndices.$2,
-                      selectedAnswer: selectedAnswer,
-                      notifier: notifier,
-                      sheetController: _sheetController,
-                    )
-                  : GrammarPracticeDesktopLayout(
-                      progressFraction: progressFraction,
-                      currentExercise: currentExercise,
-                      isSubmitted: isSubmitted,
-                      isCurrentCorrect: isCurrentCorrect,
-                      isLastQuestion: isLastQuestion,
-                      currentIndex: questionIndices.$1,
-                      totalQuestions: questionIndices.$2,
-                      selectedAnswer: selectedAnswer,
-                      notifier: notifier,
+              child: Column(
+                children: [
+                  if (activeMicroLesson != null)
+                    Container(
+                      padding: EdgeInsets.symmetric(
+                        horizontal: isMobile ? AppSpacing.md : AppSpacing.xl,
+                        vertical: AppSpacing.xs,
+                      ),
+                      decoration: BoxDecoration(
+                        color: context.colors.surfaceSubtle,
+                        border: Border(
+                          bottom: BorderSide(
+                            color: context.colors.borderHairline,
+                            width: AppDimensions.hairline,
+                          ),
+                        ),
+                      ),
+                      child: Row(
+                        children: [
+                          Expanded(
+                            child: Text(
+                              isRetryRound
+                                  ? l10n.grammarMicroLessonRetryBanner
+                                  : activeMicroLesson.title,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: context.textStyles.xSmallSemiBold.copyWith(
+                                color: isRetryRound
+                                    ? context.colors.ratingAgainInk
+                                    : theme.colorScheme.mutedForeground,
+                              ),
+                            ),
+                          ),
+                          AppGaps.h8,
+                          GhostButton(
+                            size: ButtonSize.xSmall,
+                            onPressed: () => notifier.skipMicroLesson(),
+                            child: Text(l10n.grammarMicroLessonSkipCta),
+                          ),
+                        ],
+                      ),
                     ),
+                  Expanded(
+                    child: isMobile
+                        ? GrammarPracticeMobileLayout(
+                            progressFraction: progressFraction,
+                            currentExercise: currentExercise,
+                            isSubmitted: isSubmitted,
+                            isCurrentCorrect: isCurrentCorrect,
+                            isLastQuestion: isLastQuestion,
+                            currentIndex: questionIndices.$1,
+                            totalQuestions: questionIndices.$2,
+                            selectedAnswer: selectedAnswer,
+                            notifier: notifier,
+                            sheetController: _sheetController,
+                          )
+                        : GrammarPracticeDesktopLayout(
+                            progressFraction: progressFraction,
+                            currentExercise: currentExercise,
+                            isSubmitted: isSubmitted,
+                            isCurrentCorrect: isCurrentCorrect,
+                            isLastQuestion: isLastQuestion,
+                            currentIndex: questionIndices.$1,
+                            totalQuestions: questionIndices.$2,
+                            selectedAnswer: selectedAnswer,
+                            notifier: notifier,
+                          ),
+                  ),
+                ],
+              ),
             );
           },
         ),

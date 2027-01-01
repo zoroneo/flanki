@@ -853,7 +853,9 @@ void main() {
         );
         await tester.pumpAndSettle();
 
-        expect(find.text('Present Simple'), findsOneWidget);
+        // Appears in both the "Next recommended" banner and the unit grid card.
+        expect(find.text('Present Simple'), findsNWidgets(2));
+        expect(find.text('Bài học tiếp theo'), findsOneWidget);
         // On desktop, Wrap is used for level filters
         expect(find.byType(Wrap), findsOneWidget);
         // SliverGrid with 3 columns
@@ -950,7 +952,9 @@ void main() {
         expect(find.text('Không có lỗi sai cần ôn'), findsOneWidget);
         expect(find.text('Tất cả'), findsOneWidget);
         expect(find.text('Cơ bản'), findsOneWidget);
+        // On mobile the banner renders the full title while the card splits off the parenthetical.
         expect(find.text('Present Simple'), findsOneWidget);
+        expect(find.text('Bài học tiếp theo'), findsOneWidget);
         expect(find.text('Hiện tại đơn'), findsOneWidget);
         expect(find.text('0/15 · 0%'), findsOneWidget);
       },

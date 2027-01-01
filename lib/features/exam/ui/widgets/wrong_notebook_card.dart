@@ -1,3 +1,4 @@
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
 import '../../../../core/theme/app_tokens.dart';
@@ -5,10 +6,11 @@ import '../../../../core/widgets/flanki_hairline_card.dart';
 import '../../../../core/widgets/flanki_status_pill.dart';
 import '../../models/exam_models.dart';
 import '../../models/wrong_notebook_state.dart';
+import 'exam_audio_player_bar.dart';
 
 /// Card displaying a single mistake entry with question prompt, answer contrast,
 /// explanation quote, repeat count, and status transition actions.
-class WrongNotebookCard extends StatelessWidget {
+class WrongNotebookCard extends HookWidget {
   final WrongNotebookItem item;
   final ValueChanged<WrongQuestionStatus> onMarkStatus;
   final bool isDesktop;
@@ -27,6 +29,9 @@ class WrongNotebookCard extends StatelessWidget {
     final l10n = context.l10n;
     final wrong = item.wrong;
     final question = item.question;
+    final showAudio = useState(false);
+    final hasAudio =
+        question?.audioUrl != null && question!.audioUrl!.trim().isNotEmpty;
 
     final pillTone = switch (wrong.status) {
       WrongQuestionStatus.newQuestion => FlankiPillTone.due,
@@ -88,6 +93,42 @@ class WrongNotebookCard extends StatelessWidget {
                 ),
               ),
               AppGaps.h8,
+              if (hasAudio) ...[
+                GestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  onTap: () => showAudio.value = !showAudio.value,
+                  child: MouseRegion(
+                    cursor: SystemMouseCursors.click,
+                    child: Container(
+                      padding: AppEdgeInsets.h8v4,
+                      decoration: BoxDecoration(
+                        color: colors.surfaceSubtle,
+                        borderRadius: AppRadius.borderMd,
+                        border: Border.all(
+                          color: colors.borderHairline,
+                          width: AppDimensions.hairline,
+                        ),
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(
+                            LucideIcons.volume2,
+                            size: AppIconSize.xs,
+                            color: theme.colorScheme.foreground,
+                          ),
+                          AppGaps.h4,
+                          Text(
+                            l10n.examReplayAudio,
+                            style: context.textStyles.subSemiBold,
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+                AppGaps.h8,
+              ],
               Text(
                 l10n.wrongRepeatCount(item.repeatCount),
                 style: context.textStyles.xSmallSemiBold.copyWith(
@@ -99,6 +140,13 @@ class WrongNotebookCard extends StatelessWidget {
               ),
             ],
           ),
+          if (hasAudio && showAudio.value) ...[
+            AppGaps.v8,
+            ExamAudioPlayerBar(
+              audioUrl: question.audioUrl!,
+              clipToRange: true,
+            ),
+          ],
           if (question != null && question.questionText.trim().isNotEmpty) ...[
             AppGaps.v12,
             Text(

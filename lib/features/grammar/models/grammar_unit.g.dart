@@ -70,6 +70,32 @@ Map<String, dynamic> _$GrammarContrastDataToJson(
   'pairs': instance.pairs.map((e) => e.toJson()).toList(),
 };
 
+GrammarMicroLesson _$GrammarMicroLessonFromJson(Map<String, dynamic> json) =>
+    GrammarMicroLesson(
+      id: json['id'] as String? ?? '',
+      title: json['title'] as String? ?? '',
+      summary: json['summary'] as String? ?? '',
+      example: json['example'] as String? ?? '',
+      exampleBreakdown: json['exampleBreakdown'] as String? ?? '',
+      tip: json['tip'] as String? ?? '',
+      exerciseIds:
+          (json['exerciseIds'] as List<dynamic>?)
+              ?.map((e) => e as String)
+              .toList() ??
+          [],
+    );
+
+Map<String, dynamic> _$GrammarMicroLessonToJson(GrammarMicroLesson instance) =>
+    <String, dynamic>{
+      'id': instance.id,
+      'title': instance.title,
+      'summary': instance.summary,
+      'example': instance.example,
+      'exampleBreakdown': instance.exampleBreakdown,
+      'tip': instance.tip,
+      'exerciseIds': instance.exerciseIds,
+    };
+
 GrammarUnit _$GrammarUnitFromJson(Map<String, dynamic> json) => GrammarUnit(
   unitId: json['unitId'] as String? ?? '',
   title: json['title'] as String? ?? '',
@@ -106,6 +132,11 @@ GrammarUnit _$GrammarUnitFromJson(Map<String, dynamic> json) => GrammarUnit(
           ?.map((e) => GrammarTrap.fromJson(e as Map<String, dynamic>))
           .toList() ??
       [],
+  microLessons:
+      (json['microLessons'] as List<dynamic>?)
+          ?.map((e) => GrammarMicroLesson.fromJson(e as Map<String, dynamic>))
+          .toList() ??
+      [],
   exercises:
       (json['exercises'] as List<dynamic>?)
           ?.map((e) => GrammarExercise.fromJson(e as Map<String, dynamic>))
@@ -130,6 +161,7 @@ Map<String, dynamic> _$GrammarUnitToJson(GrammarUnit instance) =>
       'contrastMatrix': instance.contrastMatrix?.toJson(),
       'formulas': instance.formulas,
       'commonTraps': instance.commonTraps.map((e) => e.toJson()).toList(),
+      'microLessons': instance.microLessons.map((e) => e.toJson()).toList(),
       'exercises': instance.exercises.map((e) => e.toJson()).toList(),
     };
 

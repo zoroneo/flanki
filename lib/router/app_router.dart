@@ -8,6 +8,7 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 import '../core/logging/breadcrumb_tracker.dart';
 import '../core/logging/interaction_watcher.dart';
 import '../features/grammar/models/grammar_models.dart';
+import '../features/exam/models/exam_launch_config.dart';
 import '../features/exam/models/exam_models.dart';
 import '../features/exam/ui/exam_catalog_screen.dart';
 import '../features/exam/ui/exam_taking_screen.dart';
@@ -52,9 +53,20 @@ abstract final class AppRoutes {
 
   static String study(String deckId) => '/decks/$deckId/study';
   static String grammarTheory(String unitId) => '/grammar/$unitId/theory';
-  static String grammarPractice(String unitId, {String? mode}) => mode != null
-      ? '/grammar/$unitId/practice?mode=$mode'
-      : '/grammar/$unitId/practice';
+  static String grammarPractice(
+    String unitId, {
+    String? mode,
+    String? lessonId,
+  }) {
+    final query = <String, String>{
+      if (mode != null && mode.isNotEmpty) 'mode': mode,
+      if (lessonId != null && lessonId.isNotEmpty) 'lesson': lessonId,
+    };
+    final path = '/grammar/$unitId/practice';
+    return query.isEmpty
+        ? path
+        : Uri(path: path, queryParameters: query).toString();
+  }
   static String examTaking(String examId) => '/exams/$examId/taking';
   static String examResult(String examId) => '/exams/$examId/result';
 }
@@ -198,7 +210,12 @@ GoRouter appRouter(Ref ref) {
           final mode = GrammarPracticeMode.fromString(
             state.uri.queryParameters['mode'],
           );
-          return GrammarPracticeScreen(unitId: unitId, mode: mode);
+          final lessonId = state.uri.queryParameters['lesson'];
+          return GrammarPracticeScreen(
+            unitId: unitId,
+            mode: mode,
+            lessonId: lessonId,
+          );
         },
       ),
       GoRoute(
@@ -216,9 +233,13 @@ GoRouter appRouter(Ref ref) {
           final drillQuestions = state.extra is List<ExamQuestionModel>
               ? state.extra! as List<ExamQuestionModel>
               : null;
+          final launchConfig = state.extra is ExamLaunchConfig
+              ? state.extra! as ExamLaunchConfig
+              : null;
           return ExamTakingScreen(
             examId: examId,
             drillQuestions: drillQuestions,
+            launchConfig: launchConfig,
           );
         },
       ),

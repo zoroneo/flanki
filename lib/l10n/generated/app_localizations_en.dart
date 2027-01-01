@@ -2676,4 +2676,113 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get statsForecastToday => 'Today';
+
+  @override
+  String get grammarNextRecommendedLabel => 'Next recommended';
+
+  @override
+  String get grammarContinueLearningCta => 'Continue';
+
+  @override
+  String get grammarMicroLessonsTitle => 'Step-by-step lessons';
+
+  @override
+  String grammarMicroLessonStepLabel(int current, int total) {
+    return 'Step $current/$total';
+  }
+
+  @override
+  String grammarMicroLessonQuickCheckCta(int count) {
+    return 'Quick check ($count)';
+  }
+
+  @override
+  String get grammarMicroLessonDoneBadge => 'Done';
+
+  @override
+  String get grammarMicroLessonSkipCta => 'Skip step';
+
+  @override
+  String get grammarMicroLessonNextCta => 'Next step';
+
+  @override
+  String get grammarMicroLessonRetryBanner =>
+      'Retry missed questions to complete this step';
+
+  @override
+  String get grammarMicroLessonTipLabel => 'Quick tip';
+
+  @override
+  String get grammarMicroLessonBreakdownLabel => 'Breakdown';
+
+  @override
+  String get examModeModalTitle => 'Choose practice mode';
+
+  @override
+  String get examModeFullTest => 'Full Test (200 questions)';
+
+  @override
+  String get examModeFullTestDesc =>
+      'Standard 120-minute timed exam with TOEIC 990 score';
+
+  @override
+  String get examModeByPart => 'Practice by Part';
+
+  @override
+  String get examModeByPartDesc =>
+      'Pick one or more Parts (1–7) and custom time';
+
+  @override
+  String get examModeTimerLabel => 'Time limit';
+
+  @override
+  String get examModeUntimed => 'No limit';
+
+  @override
+  String get examModeStartCta => 'Start now';
+
+  @override
+  String get examModeResumeTitle => 'Unfinished attempt';
+
+  @override
+  String examModeResumeDesc(int current, int total, String time) {
+    return 'Question $current/$total · $time left';
+  }
+
+  @override
+  String get examModeResumeCta => 'Continue';
+
+  @override
+  String get examModeRestartCta => 'Start fresh';
+
+  @override
+  String get examPauseTooltip => 'Pause';
+
+  @override
+  String get examResumeTooltip => 'Resume';
+
+  @override
+  String get examPausedBanner => 'Exam paused — progress saved';
+
+  @override
+  String get examListeningScoreLabel => 'Listening (LC)';
+
+  @override
+  String get examReadingScoreLabel => 'Reading (RC)';
+
+  @override
+  String examToeicTotalScore(int score) {
+    return '$score / 990';
+  }
+
+  @override
+  String get examWeakGrammarTitle => 'Weak Grammar to Review';
+
+  @override
+  String examWeakGrammarWrongCount(int count) {
+    return '$count missed';
+  }
+
+  @override
+  String get examWeakGrammarPracticeCta => 'Review';
 }

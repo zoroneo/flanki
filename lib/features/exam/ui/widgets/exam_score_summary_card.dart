@@ -3,6 +3,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/flanki_hairline_card.dart';
 import '../../../../core/widgets/flanki_status_pill.dart';
+import '../../data/toeic_score_calculator.dart';
 import '../../models/exam_models.dart';
 
 /// Unified Stitch score ledger card with pass/fail status pill, tabular
@@ -38,6 +39,15 @@ class ExamScoreSummaryCard extends StatelessWidget {
         ? ((submission.totalCorrect / submission.totalQuestions) * 100).round()
         : 0;
     final sectionStats = _computeSectionStats();
+    final toeicBreakdown = paper.category == ExamCategory.toeic
+        ? ToeicScoreCalculator.computeToeicBreakdown(
+            questions,
+            submission.answers,
+          )
+        : null;
+    final headlineScore = toeicBreakdown != null
+        ? l10n.examToeicTotalScore(toeicBreakdown.totalScaled)
+        : '${submission.totalCorrect}/${submission.totalQuestions}';
 
     return FlankiHairlineCard(
       padding: isDesktop ? AppEdgeInsets.all20 : AppEdgeInsets.all16,
@@ -69,7 +79,7 @@ class ExamScoreSummaryCard extends StatelessWidget {
           ),
           AppGaps.v12,
           Text(
-            l10n.examScorePoints(submission.score),
+            headlineScore,
             style: context.textStyles.display.copyWith(
               fontFamily: AppTypography.fontFamilyMono,
               fontWeight: FontWeight.w700,
@@ -77,6 +87,31 @@ class ExamScoreSummaryCard extends StatelessWidget {
               fontFeatures: const [FontFeature.tabularFigures()],
             ),
           ),
+          if (toeicBreakdown != null) ...[
+            AppGaps.v8,
+            Wrap(
+              spacing: AppSpacing.xs,
+              runSpacing: AppSpacing.xs,
+              children: [
+                FlankiStatusPill(
+                  label:
+                      '${l10n.examListeningScoreLabel}: ${toeicBreakdown.listeningScaled}/495',
+                  tone: FlankiPillTone.info,
+                  borderRadius: AppRadius.borderFull,
+                  padding: AppEdgeInsets.h8v4,
+                  fontSize: AppTypography.sub,
+                ),
+                FlankiStatusPill(
+                  label:
+                      '${l10n.examReadingScoreLabel}: ${toeicBreakdown.readingScaled}/495',
+                  tone: FlankiPillTone.brandSoft,
+                  borderRadius: AppRadius.borderFull,
+                  padding: AppEdgeInsets.h8v4,
+                  fontSize: AppTypography.sub,
+                ),
+              ],
+            ),
+          ],
           AppGaps.v12,
           Container(
             padding: const EdgeInsets.only(top: AppSpacing.smPlus),

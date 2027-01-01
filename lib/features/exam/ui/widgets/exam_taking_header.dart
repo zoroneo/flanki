@@ -11,6 +11,9 @@ import 'exam_timer_badge.dart';
 class ExamTakingHeader extends StatelessWidget {
   final bool isDesktop;
   final bool isDrill;
+  final bool isPaused;
+  final bool isUntimed;
+  final VoidCallback? onTogglePause;
   final String headerSubtitle;
   final bool isFlagged;
   final VoidCallback onToggleFlag;
@@ -20,6 +23,9 @@ class ExamTakingHeader extends StatelessWidget {
     super.key,
     required this.isDesktop,
     required this.isDrill,
+    this.isPaused = false,
+    this.isUntimed = false,
+    this.onTogglePause,
     required this.headerSubtitle,
     required this.isFlagged,
     required this.onToggleFlag,
@@ -84,9 +90,28 @@ class ExamTakingHeader extends StatelessWidget {
                   ),
                 ),
                 AppGaps.h12,
-                isDrill
-                    ? FlankiStatusPill(label: l10n.wrongNotebook)
-                    : const ExamTimerBadge(),
+                if (isDrill)
+                  FlankiStatusPill(label: l10n.wrongNotebook)
+                else if (isUntimed)
+                  FlankiStatusPill(label: l10n.examModeUntimed)
+                else
+                  Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const ExamTimerBadge(),
+                      if (onTogglePause != null) ...[
+                        AppGaps.h6,
+                        IconButton.ghost(
+                          size: ButtonSize.small,
+                          icon: Icon(
+                            isPaused ? LucideIcons.play : LucideIcons.pause,
+                            size: AppIconSize.sm,
+                          ),
+                          onPressed: onTogglePause,
+                        ),
+                      ],
+                    ],
+                  ),
                 AppGaps.h12,
                 Expanded(
                   child: Row(

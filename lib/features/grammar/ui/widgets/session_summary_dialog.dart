@@ -12,6 +12,8 @@ class SessionSummaryDialog extends StatelessWidget {
   final int correctCount;
   final int ghostCount;
   final bool isGhostChallenge;
+  final String? nextLessonTitle;
+  final VoidCallback? onNextLesson;
   final VoidCallback onStartGhostChallenge;
   final VoidCallback onReturnCatalog;
   final VoidCallback onRestart;
@@ -22,6 +24,8 @@ class SessionSummaryDialog extends StatelessWidget {
     required this.correctCount,
     required this.ghostCount,
     required this.isGhostChallenge,
+    this.nextLessonTitle,
+    this.onNextLesson,
     required this.onStartGhostChallenge,
     required this.onReturnCatalog,
     required this.onRestart,
@@ -133,7 +137,30 @@ class SessionSummaryDialog extends StatelessWidget {
               AppGaps.v24,
 
               // Action Buttons
-              if (ghostCount > 0 && !isGhostChallenge) ...[
+              if (onNextLesson != null) ...[
+                PrimaryButton(
+                  onPressed: onNextLesson,
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Flexible(
+                        child: Text(
+                          l10n.grammarMicroLessonNextCta,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ),
+                      AppGaps.h6,
+                      const Icon(LucideIcons.arrowRight, size: AppIconSize.sm),
+                    ],
+                  ),
+                ),
+                AppGaps.v12,
+                OutlineButton(
+                  onPressed: onReturnCatalog,
+                  child: Text(l10n.grammarBackToCatalog),
+                ),
+              ] else if (ghostCount > 0 && !isGhostChallenge) ...[
                 PrimaryButton(
                   onPressed: onStartGhostChallenge,
                   child: Row(
