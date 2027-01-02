@@ -1,5 +1,3 @@
-import 'dart:io';
-
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
@@ -99,20 +97,17 @@ class NoteEditorScreen extends HookConsumerWidget {
       required bool isImage,
       required bool isFront,
     }) async {
-      final result = await FilePicker.pickFiles(
+      final files = await FilePicker.pickFiles(
         type: isImage ? FileType.image : FileType.custom,
         allowedExtensions: isImage
             ? null
             : const ['mp3', 'wav', 'm4a', 'aac', 'ogg', 'flac'],
-        withData: true,
       );
-      if (result == null || result.files.isEmpty) return;
+      if (files.isEmpty) return;
 
-      final picked = result.files.single;
-      final bytes =
-          picked.bytes ??
-          (picked.path != null ? await File(picked.path!).readAsBytes() : null);
-      if (bytes == null || bytes.isEmpty) return;
+      final picked = files.single;
+      final bytes = await picked.readAsBytes();
+      if (bytes.isEmpty) return;
 
       final ext = p.extension(picked.name).toLowerCase();
       final safeExt = ext.isNotEmpty ? ext : (isImage ? '.jpg' : '.mp3');

@@ -128,9 +128,9 @@ class CloudBackupActionButtons extends StatelessWidget {
   }
 
   Future<void> _handleImportLocal(BuildContext context) async {
-    final result = await FilePicker.pickFiles(type: FileType.any);
-    if (result != null && result.files.isNotEmpty) {
-      final path = result.files.first.path;
+    final files = await FilePicker.pickFiles(type: FileType.any);
+    if (files.isNotEmpty) {
+      final path = files.first.path;
       if (path != null) {
         final ok = await notifier.restoreLocalBackup(File(path));
         if (context.mounted) {

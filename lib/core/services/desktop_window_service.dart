@@ -35,6 +35,7 @@ class DesktopWindowService with WindowListener, TrayListener {
   bool minimizeToTrayOnClose = true;
   bool globalHotkeyEnabled = true;
   HotKey? _reviewHotKey;
+  LaunchAtLogin? _launchAtLogin;
   VoidCallback? _onOpenStudy;
   bool _isInitialized = false;
 
@@ -53,10 +54,12 @@ class DesktopWindowService with WindowListener, TrayListener {
 
     // 2. Launch at Startup
     try {
-      launchAtStartup.setup(
-        appName: AppConfig.displayAppName,
-        appPath: Platform.resolvedExecutable,
+      _launchAtLogin?.dispose();
+      _launchAtLogin = LaunchAtLogin.createWithIdAndDisplayName(
+        AppConfig.displayAppName,
+        AppConfig.displayAppName,
       );
+      _launchAtLogin?.setProgram(Platform.resolvedExecutable, const []);
     } catch (e) {
       debugPrint('[DesktopWindowService] launchAtStartup setup error: $e');
     }
@@ -208,7 +211,7 @@ class DesktopWindowService with WindowListener, TrayListener {
   Future<bool> isAutoStartEnabled() async {
     if (!isDesktop) return false;
     try {
-      return await launchAtStartup.isEnabled();
+      return _launchAtLogin?.isEnabled ?? false;
     } catch (_) {
       return false;
     }
@@ -218,9 +221,9 @@ class DesktopWindowService with WindowListener, TrayListener {
     if (!isDesktop) return;
     try {
       if (enabled) {
-        await launchAtStartup.enable();
+        _launchAtLogin?.enable();
       } else {
-        await launchAtStartup.disable();
+        _launchAtLogin?.disable();
       }
     } catch (_) {}
   }
@@ -230,6 +233,8 @@ class DesktopWindowService with WindowListener, TrayListener {
       if (isDesktop) {
         await hotKeyManager.unregisterAll();
       }
+      _launchAtLogin?.dispose();
+      _launchAtLogin = null;
       trayManager.removeListener(this);
       windowManager.removeListener(this);
       await trayManager.destroy();

@@ -3,7 +3,6 @@ import 'package:file_picker/file_picker.dart';
 import '../../../../core/logging/error_severity.dart';
 import '../../../../core/logging/error_logger.dart';
 
-import 'package:flutter/foundation.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:shadcn_flutter/shadcn_flutter.dart';
 
@@ -22,14 +21,11 @@ class DeckImportHelper {
     required AppLocalizations l10n,
   }) async {
     try {
-      final result = await FilePicker.pickFiles(
-        type: FileType.any,
-        withData: kIsWeb,
-      );
+      final files = await FilePicker.pickFiles(type: FileType.any);
 
-      if (result == null || result.files.isEmpty) return;
+      if (files.isEmpty) return;
 
-      final selectedFile = result.files.first;
+      final selectedFile = files.first;
       final ext =
           (selectedFile.extension ??
                   (selectedFile.name.contains('.')
@@ -93,13 +89,15 @@ class DeckImportHelper {
             selectedFile.path!,
             defaultDeckDescription: l10n.importedDeckDefaultDesc,
           );
-        } else if (selectedFile.bytes != null) {
+        } else {
+          final bytes = await selectedFile.readAsBytes();
+          if (bytes.isEmpty) {
+            throw const FormatException(AppConfig.errFileDataUnreadable);
+          }
           importResult = importer.importApkgBytes(
-            selectedFile.bytes!,
+            bytes,
             defaultDeckDescription: l10n.importedDeckDefaultDesc,
           );
-        } else {
-          throw const FormatException(AppConfig.errFileDataUnreadable);
         }
       } finally {
         loadingToast?.close();

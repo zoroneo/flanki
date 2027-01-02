@@ -217,7 +217,7 @@ class WrongNotebookCard extends HookWidget {
             width: double.infinity,
             child: Wrap(
               alignment: WrapAlignment.end,
-              spacing: AppSpacing.sm,
+              spacing: AppSpacing.xs,
               runSpacing: AppSpacing.xs,
               children: _buildActions(context, wrong.status),
             ),
@@ -369,7 +369,7 @@ class _CompactCardAction extends StatelessWidget {
           cursor: SystemMouseCursors.click,
           child: Container(
             constraints: const BoxConstraints(minHeight: 36),
-            padding: AppEdgeInsets.h12v6,
+            padding: AppEdgeInsets.h8v4,
             decoration: BoxDecoration(
               color: backgroundColor ?? AppColors.transparent,
               borderRadius: AppRadius.borderMd,
