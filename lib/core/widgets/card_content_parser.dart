@@ -58,9 +58,42 @@ class CardContentParser {
         .trim();
   }
 
+  static final RegExp _dictationBlankRegex = RegExp(r'_{4,}|\.{4,}');
+  static final RegExp _boldAnswerRegex = RegExp(
+    r'<(?:b|strong)[^>]*>(.*?)</(?:b|strong)>',
+    caseSensitive: false,
+    dotAll: true,
+  );
+
+  /// True when a card contains both an audio clip tag and a cloze blank
+  /// (e.g. `____` or `....`), allowing dictation typing without explicit tags.
+  static bool isImplicitDictationCard(String? content) {
+    if (content == null || content.isEmpty) return false;
+    return soundRegex.hasMatch(content) &&
+        _dictationBlankRegex.hasMatch(stripHtml(content));
+  }
+
+  /// Extracts the expected dictation answer from the back side of a card.
+  /// Prefers the first `<b>`/`<strong>` span; otherwise uses the first line.
+  static String extractDictationExpectedAnswer(String rawBack) {
+    final boldMatch = _boldAnswerRegex.firstMatch(rawBack);
+    if (boldMatch != null) {
+      final cleaned = stripHtml(boldMatch.group(1) ?? '');
+      if (cleaned.isNotEmpty) return cleaned;
+    }
+    final normalized = rawBack
+        .replaceAll(RegExp(r'<br\s*/?>', caseSensitive: false), '\n')
+        .replaceAll(RegExp(r'</p>', caseSensitive: false), '\n');
+    for (final line in normalized.split('\n')) {
+      final plain = stripHtml(line);
+      if (plain.isNotEmpty) return plain;
+    }
+    return '';
+  }
+
   static bool hasTypeInput(String? content) {
     if (content == null || content.isEmpty) return false;
-    return typeInputRegex.hasMatch(content);
+    return typeInputRegex.hasMatch(content) || isImplicitDictationCard(content);
   }
 
   static ParsedCardContent parse(String content) {
@@ -78,7 +111,8 @@ class CardContentParser {
       (m) => '${m.group(1)}${m.group(2)}${m.group(3)}',
     );
 
-    final containsType = typeInputRegex.hasMatch(cleanHtml);
+    final containsType =
+        typeInputRegex.hasMatch(cleanHtml) || isImplicitDictationCard(content);
     cleanHtml = cleanHtml.replaceAll(typeInputRegex, '').trim();
 
     cleanHtml = cleanHtml.replaceAllMapped(typeResultRegex, (m) {

@@ -8,6 +8,7 @@ import '../../../core/widgets/flanki_filter_chip.dart';
 import '../../../core/widgets/flanki_hairline_card.dart';
 import '../../../core/widgets/flanki_status_pill.dart';
 import '../../../router/app_router.dart';
+import '../../decks/ui/widgets/vocab_library_modal.dart';
 import '../models/exam_models.dart';
 import '../providers/exam_catalog_notifier.dart';
 import 'widgets/exam_catalog_header.dart';
@@ -53,6 +54,8 @@ class ExamCatalogScreen extends HookConsumerWidget {
                 searchQuery: searchQuery,
                 onRefresh: () => notifier.refreshFromCloud(),
                 onOpenAnalytics: () => context.go(AppRoutes.stats),
+                onOpenDictation: () =>
+                    VocabLibraryModal.show(context, initialBand: 'Dictation'),
               )
             else
               Container(
@@ -87,6 +90,27 @@ class ExamCatalogScreen extends HookConsumerWidget {
                     ],
                   ),
                   trailing: [
+                    Tooltip(
+                      tooltip: (context) => TooltipContainer(
+                        child: Text(l10n.examDictationShortcutTooltip),
+                      ),
+                      child: ConstrainedBox(
+                        constraints: const BoxConstraints(
+                          minWidth: AppDimensions.touchTargetMin,
+                          minHeight: AppDimensions.touchTargetMin,
+                        ),
+                        child: IconButton.ghost(
+                          icon: const Icon(
+                            LucideIcons.headphones,
+                            size: AppIconSize.md,
+                          ),
+                          onPressed: () => VocabLibraryModal.show(
+                            context,
+                            initialBand: 'Dictation',
+                          ),
+                        ),
+                      ),
+                    ),
                     Tooltip(
                       tooltip: (context) => TooltipContainer(
                         child: Text(l10n.examAnalyticsTooltip),

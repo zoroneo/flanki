@@ -15,15 +15,26 @@ import '../../providers/public_vocab_provider.dart';
 /// Adaptive modal/sheet browsing published public vocabulary decks by TOEIC band.
 class VocabLibraryModal extends HookConsumerWidget {
   final bool isDesktop;
+  final String initialBand;
 
-  const VocabLibraryModal({super.key, this.isDesktop = false});
+  const VocabLibraryModal({
+    super.key,
+    this.isDesktop = false,
+    this.initialBand = 'all',
+  });
 
-  static Future<void> show(BuildContext context) {
+  static Future<void> show(
+    BuildContext context, {
+    String initialBand = 'all',
+  }) {
     return AdaptiveModal.show<void>(
       context: context,
       useRootNavigator: true,
       desktopMaxWidth: 720,
-      builder: (_, isDesktop) => VocabLibraryModal(isDesktop: isDesktop),
+      builder: (_, isDesktop) => VocabLibraryModal(
+        isDesktop: isDesktop,
+        initialBand: initialBand,
+      ),
     );
   }
 
@@ -33,7 +44,7 @@ class VocabLibraryModal extends HookConsumerWidget {
     final l10n = context.l10n;
     final hPad = isDesktop ? AppSpacing.lg : AppSpacing.md;
 
-    final selectedBand = useState<String>('all');
+    final selectedBand = useState<String>(initialBand);
     final decksAsync = ref.watch(publicVocabDecksProvider);
     final localDecks = ref.watch(deckListProvider);
     final importingIds = ref.watch(importingPublicDeckIdsProvider);

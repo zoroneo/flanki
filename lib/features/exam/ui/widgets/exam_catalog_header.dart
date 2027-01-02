@@ -12,6 +12,7 @@ class ExamCatalogDesktopHeader extends StatelessWidget {
   final ValueNotifier<String> searchQuery;
   final VoidCallback onRefresh;
   final VoidCallback? onOpenAnalytics;
+  final VoidCallback? onOpenDictation;
 
   const ExamCatalogDesktopHeader({
     super.key,
@@ -19,6 +20,7 @@ class ExamCatalogDesktopHeader extends StatelessWidget {
     required this.searchQuery,
     required this.onRefresh,
     this.onOpenAnalytics,
+    this.onOpenDictation,
   });
 
   @override
@@ -64,6 +66,26 @@ class ExamCatalogDesktopHeader extends StatelessWidget {
               onChanged: (val) => searchQuery.value = val,
             ),
           ),
+          if (onOpenDictation != null) ...[
+            AppGaps.h8,
+            Tooltip(
+              tooltip: (context) => TooltipContainer(
+                child: Text(l10n.examDictationShortcutTooltip),
+              ),
+              child: SizedBox(
+                width: AppDimensions.buttonHeightStandard,
+                height: AppDimensions.buttonHeightStandard,
+                child: IconButton.outline(
+                  size: ButtonSize.small,
+                  icon: const Icon(
+                    LucideIcons.headphones,
+                    size: AppIconSize.md,
+                  ),
+                  onPressed: onOpenDictation,
+                ),
+              ),
+            ),
+          ],
           if (onOpenAnalytics != null) ...[
             AppGaps.h8,
             Tooltip(

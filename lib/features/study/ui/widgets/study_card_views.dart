@@ -10,6 +10,7 @@ import '../../../../core/widgets/flanki_hairline_card.dart';
 import '../../../../core/widgets/flanki_label_divider.dart';
 
 import 'package:flanki/core/widgets/rich_card_content.dart';
+import 'package:flanki/core/widgets/type_answer_box.dart';
 
 import 'draggable_quick_focus_tag.dart';
 import 'study_card_metadata.dart';
@@ -195,6 +196,15 @@ class CardBackView extends StatelessWidget {
         rawBack.contains('[[TYPE_RESULT:') ||
         (plainFront.isNotEmpty && plainBack.contains(plainFront));
 
+    final showImplicitDictationResult =
+        typedAnswer != null &&
+        typedAnswer!.trim().isNotEmpty &&
+        !rawBack.contains('[[TYPE_RESULT:') &&
+        CardContentParser.isImplicitDictationCard(rawFront);
+    final dictationExpected = showImplicitDictationResult
+        ? CardContentParser.extractDictationExpectedAnswer(rawBack)
+        : '';
+
     return FlankiHairlineCard(
       padding: AppEdgeInsets.zero,
       clipAntiAlias: true,
@@ -240,6 +250,14 @@ class CardBackView extends StatelessWidget {
                       AppGaps.v16,
                     ],
                     const Spacer(),
+                    if (showImplicitDictationResult &&
+                        dictationExpected.isNotEmpty) ...[
+                      TypeAnswerResultBox(
+                        typedAnswer: typedAnswer!,
+                        expectedAnswer: dictationExpected,
+                      ),
+                      AppGaps.v12,
+                    ],
                     RichCardContent(
                       content: rawBack,
                       autoPlayAudio: true,
