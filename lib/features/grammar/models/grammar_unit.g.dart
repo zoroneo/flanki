@@ -13,6 +13,7 @@ GrammarContrastAspectData _$GrammarContrastAspectDataFromJson(
   subtitle: json['subtitle'] as String? ?? '',
   nature: json['nature'] as String? ?? '',
   example: json['example'] as String? ?? '',
+  exampleAudioUrl: json['exampleAudioUrl'] as String?,
   meaning: json['meaning'] as String? ?? '',
 );
 
@@ -23,6 +24,7 @@ Map<String, dynamic> _$GrammarContrastAspectDataToJson(
   'subtitle': instance.subtitle,
   'nature': instance.nature,
   'example': instance.example,
+  'exampleAudioUrl': instance.exampleAudioUrl,
   'meaning': instance.meaning,
 };
 
@@ -76,6 +78,7 @@ GrammarMicroLesson _$GrammarMicroLessonFromJson(Map<String, dynamic> json) =>
       title: json['title'] as String? ?? '',
       summary: json['summary'] as String? ?? '',
       example: json['example'] as String? ?? '',
+      exampleAudioUrl: json['exampleAudioUrl'] as String?,
       exampleBreakdown: json['exampleBreakdown'] as String? ?? '',
       tip: json['tip'] as String? ?? '',
       exerciseIds:
@@ -91,6 +94,7 @@ Map<String, dynamic> _$GrammarMicroLessonToJson(GrammarMicroLesson instance) =>
       'title': instance.title,
       'summary': instance.summary,
       'example': instance.example,
+      'exampleAudioUrl': instance.exampleAudioUrl,
       'exampleBreakdown': instance.exampleBreakdown,
       'tip': instance.tip,
       'exerciseIds': instance.exerciseIds,

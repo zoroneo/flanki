@@ -4,12 +4,14 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/rich_card_content.dart';
 import '../../models/grammar_models.dart';
+import 'grammar_example_audio_button.dart';
 
 class ContrastAspect {
   final String title;
   final String subtitle;
   final String nature;
   final String example;
+  final String? exampleAudioUrl;
   final String meaning;
   final Color color;
   final IconData icon;
@@ -19,6 +21,7 @@ class ContrastAspect {
     required this.subtitle,
     required this.nature,
     required this.example,
+    this.exampleAudioUrl,
     required this.meaning,
     required this.color,
     required this.icon,
@@ -57,6 +60,7 @@ class GrammarContrastMatrix extends HookWidget {
                 subtitle: p.left.subtitle,
                 nature: p.left.nature,
                 example: p.left.example,
+                exampleAudioUrl: p.left.exampleAudioUrl,
                 meaning: p.left.meaning,
                 color: colors.success,
                 icon: LucideIcons.circleCheck,
@@ -66,6 +70,7 @@ class GrammarContrastMatrix extends HookWidget {
                 subtitle: p.right.subtitle,
                 nature: p.right.nature,
                 example: p.right.example,
+                exampleAudioUrl: p.right.exampleAudioUrl,
                 meaning: p.right.meaning,
                 color: colors.info,
                 icon: LucideIcons.arrowLeftRight,
@@ -292,13 +297,27 @@ class GrammarContrastMatrix extends HookWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              _buildRichOrPlainText(
-                aspect.example,
-                TextStyle(
-                  fontSize: AppTypography.navPlus,
-                  fontWeight: FontWeight.w600,
-                  color: theme.colorScheme.foreground,
-                ),
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Expanded(
+                    child: _buildRichOrPlainText(
+                      aspect.example,
+                      TextStyle(
+                        fontSize: AppTypography.navPlus,
+                        fontWeight: FontWeight.w600,
+                        color: theme.colorScheme.foreground,
+                      ),
+                    ),
+                  ),
+                  if (aspect.exampleAudioUrl != null &&
+                      aspect.exampleAudioUrl!.isNotEmpty) ...[
+                    AppGaps.h4,
+                    GrammarExampleAudioButton(
+                      audioUrl: aspect.exampleAudioUrl!,
+                    ),
+                  ],
+                ],
               ),
               if (aspect.meaning.isNotEmpty) ...[
                 AppGaps.v2,

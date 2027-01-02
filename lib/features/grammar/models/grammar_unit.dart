@@ -16,6 +16,7 @@ class GrammarContrastAspectData {
   final String nature;
   @JsonKey(defaultValue: '')
   final String example;
+  final String? exampleAudioUrl;
   @JsonKey(defaultValue: '')
   final String meaning;
 
@@ -24,6 +25,7 @@ class GrammarContrastAspectData {
     required this.subtitle,
     required this.nature,
     required this.example,
+    this.exampleAudioUrl,
     required this.meaning,
   });
 
@@ -85,6 +87,7 @@ class GrammarMicroLesson {
   final String summary;
   @JsonKey(defaultValue: '')
   final String example;
+  final String? exampleAudioUrl;
   @JsonKey(defaultValue: '')
   final String exampleBreakdown;
   @JsonKey(defaultValue: '')
@@ -97,6 +100,7 @@ class GrammarMicroLesson {
     required this.title,
     required this.summary,
     this.example = '',
+    this.exampleAudioUrl,
     this.exampleBreakdown = '',
     this.tip = '',
     this.exerciseIds = const [],

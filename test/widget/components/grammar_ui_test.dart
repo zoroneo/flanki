@@ -307,11 +307,14 @@ void main() {
 
         expect(find.text('Present Simple vs Continuous'), findsWidgets);
         expect(findRichText('Hiện tại đơn diễn tả chân lý'), findsOneWidget);
+        expect(find.byType(RichCardContent), findsWidgets);
+
+        await tester.tap(find.text('Công Thức Cú Pháp (Formulas)'));
+        await tester.pumpAndSettle();
         expect(
           findRichText('Công thức thì Hiện tại đơn (Present Simple)'),
           findsOneWidget,
         );
-        expect(find.byType(RichCardContent), findsWidgets);
       },
     );
 

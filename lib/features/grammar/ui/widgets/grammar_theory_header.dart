@@ -361,17 +361,13 @@ class GrammarTheoryMobileFooter extends StatelessWidget {
   }
 }
 
-/// Desktop sticky-TOC + theory reader layout for [GrammarTheoryScreen].
+/// Desktop sidebar-TOC + single active pane reader layout for [GrammarTheoryScreen].
 class GrammarTheoryDesktopLayout extends StatelessWidget {
   final GrammarRepository repo;
   final GrammarUnit unit;
   final int activeSection;
   final ScrollController scrollController;
-  final GlobalKey conceptKey;
-  final GlobalKey formulasKey;
-  final GlobalKey trapsKey;
-  final GlobalKey guidesKey;
-  final void Function(GlobalKey, int) onScrollTo;
+  final ValueChanged<int> onSelectSection;
 
   const GrammarTheoryDesktopLayout({
     super.key,
@@ -379,11 +375,7 @@ class GrammarTheoryDesktopLayout extends StatelessWidget {
     required this.unit,
     required this.activeSection,
     required this.scrollController,
-    required this.conceptKey,
-    required this.formulasKey,
-    required this.trapsKey,
-    required this.guidesKey,
-    required this.onScrollTo,
+    required this.onSelectSection,
   });
 
   @override
@@ -394,6 +386,19 @@ class GrammarTheoryDesktopLayout extends StatelessWidget {
       unit.unitId,
       totalExercises: unit.totalExercises,
     );
+
+    final activePane = switch (activeSection) {
+      1 when unit.formulas.isNotEmpty => GrammarTheoryFormulasCard(
+        formulas: unit.formulas,
+      ),
+      2 when unit.commonTraps.isNotEmpty => GrammarTheoryTrapsCard(
+        commonTraps: unit.commonTraps,
+      ),
+      3 when unit.extraGuides.isNotEmpty => GrammarTheoryGuidesCard(
+        extraGuides: unit.extraGuides,
+      ),
+      _ => GrammarConceptCardView(unit: unit, isMobile: false),
+    };
 
     return Center(
       child: ConstrainedBox(
@@ -414,71 +419,43 @@ class GrammarTheoryDesktopLayout extends StatelessWidget {
                   unit: unit,
                   activeSectionIndex: activeSection,
                   progressSummary: progressSummary,
-                  onScrollToConcept: () => onScrollTo(conceptKey, 0),
-                  onScrollToFormulas: () => onScrollTo(formulasKey, 1),
-                  onScrollToTraps: () => onScrollTo(trapsKey, 2),
-                  onScrollToGuides: () => onScrollTo(guidesKey, 3),
+                  onScrollToConcept: () => onSelectSection(0),
+                  onScrollToFormulas: () => onSelectSection(1),
+                  onScrollToTraps: () => onSelectSection(2),
+                  onScrollToGuides: () => onSelectSection(3),
                 ),
               ),
               AppGaps.h32,
               Expanded(
-                child: SingleChildScrollView(
-                  controller: scrollController,
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      Text(
-                        '${unit.level.getLocalizedName(l10n)} · ${unit.category.getLocalizedName(l10n)}',
-                        style: context.textStyles.xSmallMedium.copyWith(
-                          color: theme.colorScheme.mutedForeground,
-                        ),
-                      ),
-                      AppGaps.v6,
-                      Text(
-                        unit.title,
-                        style: theme.typography.h2.copyWith(
-                          fontWeight: FontWeight.w700,
-                          letterSpacing: -0.5,
-                          height: 1.2,
-                        ),
-                      ),
-                      AppGaps.v24,
-                      KeyedSubtree(
-                        key: conceptKey,
-                        child: GrammarConceptCardView(
-                          unit: unit,
-                          isMobile: false,
-                        ),
-                      ),
-                      AppGaps.v20,
-                      if (unit.formulas.isNotEmpty) ...[
-                        KeyedSubtree(
-                          key: formulasKey,
-                          child: GrammarTheoryFormulasCard(
-                            formulas: unit.formulas,
+                child: Align(
+                  alignment: Alignment.topLeft,
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 760.0),
+                    child: SingleChildScrollView(
+                      controller: scrollController,
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Text(
+                            '${unit.level.getLocalizedName(l10n)} · ${unit.category.getLocalizedName(l10n)}',
+                            style: context.textStyles.xSmallMedium.copyWith(
+                              color: theme.colorScheme.mutedForeground,
+                            ),
                           ),
-                        ),
-                        AppGaps.v20,
-                      ],
-                      if (unit.commonTraps.isNotEmpty) ...[
-                        KeyedSubtree(
-                          key: trapsKey,
-                          child: GrammarTheoryTrapsCard(
-                            commonTraps: unit.commonTraps,
+                          AppGaps.v6,
+                          Text(
+                            unit.title,
+                            style: theme.typography.h2.copyWith(
+                              fontWeight: FontWeight.w700,
+                              letterSpacing: -0.5,
+                              height: 1.2,
+                            ),
                           ),
-                        ),
-                        AppGaps.v20,
-                      ],
-                      if (unit.extraGuides.isNotEmpty) ...[
-                        KeyedSubtree(
-                          key: guidesKey,
-                          child: GrammarTheoryGuidesCard(
-                            extraGuides: unit.extraGuides,
-                          ),
-                        ),
-                        AppGaps.v20,
-                      ],
-                    ],
+                          AppGaps.v20,
+                          activePane,
+                        ],
+                      ),
+                    ),
                   ),
                 ),
               ),

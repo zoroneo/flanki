@@ -9,6 +9,7 @@ import '../../../../core/widgets/flanki_status_pill.dart';
 import '../../../../router/app_router.dart';
 import '../../data/grammar_repository.dart';
 import '../../models/grammar_models.dart';
+import 'grammar_example_audio_button.dart';
 
 /// Step-by-step beginner micro-lesson cards displayed above full unit theory.
 class GrammarMicroLessonList extends ConsumerWidget {
@@ -194,12 +195,26 @@ class _MicroLessonStepCard extends HookWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
-                      lesson.example.trim(),
-                      style: context.textStyles.xSmallSemiBold.copyWith(
-                        color: theme.colorScheme.foreground,
-                        height: 1.4,
-                      ),
+                    Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Expanded(
+                          child: Text(
+                            lesson.example.trim(),
+                            style: context.textStyles.xSmallSemiBold.copyWith(
+                              color: theme.colorScheme.foreground,
+                              height: 1.4,
+                            ),
+                          ),
+                        ),
+                        if (lesson.exampleAudioUrl != null &&
+                            lesson.exampleAudioUrl!.isNotEmpty) ...[
+                          AppGaps.h4,
+                          GrammarExampleAudioButton(
+                            audioUrl: lesson.exampleAudioUrl!,
+                          ),
+                        ],
+                      ],
                     ),
                     if (lesson.exampleBreakdown.trim().isNotEmpty) ...[
                       AppGaps.v4,

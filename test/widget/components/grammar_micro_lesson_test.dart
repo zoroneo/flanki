@@ -2,6 +2,7 @@ import 'package:cupertino_ui/cupertino_ui.dart'
     show GlobalCupertinoLocalizations;
 import 'package:flutter_localizations/flutter_localizations.dart'
     show GlobalWidgetsLocalizations;
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart' as m
@@ -12,6 +13,7 @@ import 'package:flanki/core/localization/shadcn_localizations_vi.dart';
 import 'package:flanki/core/theme/app_colors_extension.dart';
 import 'package:flanki/features/grammar/data/grammar_repository.dart';
 import 'package:flanki/features/grammar/models/grammar_models.dart';
+import 'package:flanki/features/grammar/ui/widgets/grammar_example_audio_button.dart';
 import 'package:flanki/features/grammar/ui/widgets/grammar_micro_lesson_list.dart';
 import 'package:flanki/l10n/generated/app_localizations.dart';
 
@@ -101,6 +103,80 @@ void main() {
     expect(find.text('Quá khứ đơn'), findsOneWidget);
     expect(find.text('She watched TV yesterday.'), findsOneWidget);
     expect(find.text('Kiểm tra nhanh (4 câu)'), findsOneWidget);
+    expect(find.byType(GrammarExampleAudioButton), findsNothing);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('GrammarMicroLessonList renders inline audio button when exampleAudioUrl is set', (tester) async {
+    const channels = ['xyz.luan/audioplayers.global', 'xyz.luan/audioplayers'];
+    for (final name in channels) {
+      TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+          .setMockMethodCallHandler(MethodChannel(name), (call) async {
+            if (call.method == 'create') return 1;
+            return null;
+          });
+    }
+
+    tester.view.physicalSize = const Size(320, 740);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.resetPhysicalSize);
+
+    final repo = _FakeGrammarRepository();
+    const unit = GrammarUnit(
+      unitId: 'unit-01-tenses',
+      title: 'Unit 01: Thì trong tiếng Anh',
+      category: GrammarCategory.tenses,
+      level: GrammarLevel.foundation,
+      coreConcept: 'Lý thuyết ngắn gọn.',
+      formulas: {},
+      commonTraps: [],
+      microLessons: [
+        GrammarMicroLesson(
+          id: 'unit-01-tenses-ml-01',
+          title: 'Quá khứ đơn',
+          summary: 'Dùng khi hành động đã kết thúc.',
+          example: 'She watched TV yesterday.',
+          exampleAudioUrl: 'toeic/grammar/examples/abc123def456.mp3',
+          exampleBreakdown: 'She + watched + yesterday.',
+          tip: 'Thấy yesterday thì chọn V2/ed.',
+          exerciseIds: ['q1', 'q2', 'q3'],
+        ),
+      ],
+      exercises: [],
+    );
+
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [grammarRepositoryProvider.overrideWithValue(repo)],
+        child: ShadcnApp(
+          theme: const ThemeData(colorScheme: ColorSchemes.lightZinc, radius: 0.5),
+          locale: const Locale('vi'),
+          supportedLocales: AppLocalizations.supportedLocales,
+          localizationsDelegates: const [
+            AppLocalizations.delegate,
+            ShadcnLocalizationsViDelegate(),
+            m.GlobalMaterialLocalizations.delegate,
+            GlobalWidgetsLocalizations.delegate,
+            GlobalCupertinoLocalizations.delegate,
+          ],
+          builder: (context, inner) => MediaQuery(
+            data: const MediaQueryData(size: Size(320, 740)),
+            child: m.Theme(
+              data: m.ThemeData(extensions: const [AppColorsExtension.light]),
+              child: inner ?? const SizedBox.shrink(),
+            ),
+          ),
+          home: const Scaffold(
+            child: SingleChildScrollView(
+              child: GrammarMicroLessonList(unit: unit, isMobile: true),
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.byType(GrammarExampleAudioButton), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }
