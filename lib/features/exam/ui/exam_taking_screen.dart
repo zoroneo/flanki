@@ -10,6 +10,7 @@ import '../models/exam_models.dart';
 import '../providers/exam_session_notifier.dart';
 import '../providers/wrong_notebook_notifier.dart';
 import 'widgets/exam_audio_player_bar.dart';
+import 'widgets/exam_passage_split_view.dart';
 import 'widgets/exam_question_cards.dart';
 import 'widgets/exam_question_palette.dart';
 import 'widgets/exam_questions_sheet.dart';
@@ -155,15 +156,62 @@ class ExamTakingScreen extends HookConsumerWidget {
       return null;
     }, [currentIndex]);
 
+    final hasPassage =
+        question.contextPassage != null &&
+        question.contextPassage!.trim().isNotEmpty;
+    final hPad = isDesktop ? AppSpacing.none : AppSpacing.pageMobile;
+    final questionItems = Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        ExamSectionHeader(
+          paperTitle: paperTitle,
+          sectionTitle: sectionTitle,
+          currentIndex: currentIndex,
+          totalQuestions: questionsLength,
+        ),
+        AppGaps.v12,
+        ExamQuestionPromptCard(
+          question: question,
+          isFlagged: isFlagged,
+          onToggleBookmark: () => notifier.toggleFlag(question.id),
+        ),
+        AppGaps.v16,
+        if (question.options.isEmpty)
+          Center(
+            child: Padding(
+              padding: const EdgeInsets.all(AppSpacing.xl),
+              child: Text(
+                l10n.examNoQuestions,
+                style: theme.typography.small.copyWith(
+                  color: theme.colorScheme.mutedForeground,
+                ),
+              ),
+            ),
+          )
+        else
+          ...question.options.map((opt) {
+            final isSelected = selectedAnswer == opt.id;
+            return Padding(
+              padding: const EdgeInsets.only(bottom: AppSpacing.smPlus),
+              child: ExamOptionCard(
+                opt: opt,
+                isSelected: isSelected,
+                onTap: () => notifier.selectAnswer(question.id, opt.id),
+              ),
+            );
+          }),
+      ],
+    );
+
     final questionStage = Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         if (question.audioUrl != null && question.audioUrl!.isNotEmpty)
           Padding(
             padding: EdgeInsets.fromLTRB(
-              isDesktop ? AppSpacing.none : AppSpacing.pageMobile,
+              hPad,
               AppSpacing.smPlus,
-              isDesktop ? AppSpacing.none : AppSpacing.pageMobile,
+              hPad,
               AppSpacing.xs,
             ),
             child: ExamAudioPlayerBar(
@@ -174,60 +222,29 @@ class ExamTakingScreen extends HookConsumerWidget {
             ),
           ),
         Expanded(
-          child: SingleChildScrollView(
-            controller: stageScrollController,
-            padding: EdgeInsets.symmetric(
-              horizontal: isDesktop ? AppSpacing.none : AppSpacing.pageMobile,
-              vertical: AppSpacing.smPlus,
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                ExamSectionHeader(
-                  paperTitle: paperTitle,
-                  sectionTitle: sectionTitle,
-                  currentIndex: currentIndex,
-                  totalQuestions: questionsLength,
+          child: hasPassage
+              ? ExamPassageSplitView(
+                  passage: question.contextPassage!,
+                  questionBody: questionItems,
+                  isDesktop: isDesktop,
+                  questionKey: currentIndex,
+                  passagePadding: EdgeInsets.symmetric(
+                    horizontal: hPad,
+                    vertical: AppSpacing.smPlus,
+                  ),
+                  questionPadding: EdgeInsets.symmetric(
+                    horizontal: hPad,
+                    vertical: AppSpacing.smPlus,
+                  ),
+                )
+              : SingleChildScrollView(
+                  controller: stageScrollController,
+                  padding: EdgeInsets.symmetric(
+                    horizontal: hPad,
+                    vertical: AppSpacing.smPlus,
+                  ),
+                  child: questionItems,
                 ),
-                AppGaps.v12,
-                if (question.contextPassage != null &&
-                    question.contextPassage!.isNotEmpty) ...[
-                  ExamPassageCard(passage: question.contextPassage!),
-                  AppGaps.v12,
-                ],
-                ExamQuestionPromptCard(
-                  question: question,
-                  isFlagged: isFlagged,
-                  onToggleBookmark: () => notifier.toggleFlag(question.id),
-                ),
-                AppGaps.v16,
-                if (question.options.isEmpty)
-                  Center(
-                    child: Padding(
-                      padding: const EdgeInsets.all(AppSpacing.xl),
-                      child: Text(
-                        l10n.examNoQuestions,
-                        style: theme.typography.small.copyWith(
-                          color: theme.colorScheme.mutedForeground,
-                        ),
-                      ),
-                    ),
-                  )
-                else
-                  ...question.options.map((opt) {
-                    final isSelected = selectedAnswer == opt.id;
-                    return Padding(
-                      padding: const EdgeInsets.only(bottom: AppSpacing.smPlus),
-                      child: ExamOptionCard(
-                        opt: opt,
-                        isSelected: isSelected,
-                        onTap: () => notifier.selectAnswer(question.id, opt.id),
-                      ),
-                    );
-                  }),
-              ],
-            ),
-          ),
         ),
         ExamTakingToolbar(
           isFirst: currentIndex == 0,
