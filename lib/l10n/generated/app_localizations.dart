@@ -5047,6 +5047,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Roadmap'**
   String get studyHubBannerCta;
+
+  /// No description provided for @grammarTabLessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Step-by-step'**
+  String get grammarTabLessons;
+
+  /// No description provided for @grammarTabCompareTraps.
+  ///
+  /// In en, this message translates to:
+  /// **'Compare & Traps'**
+  String get grammarTabCompareTraps;
+
+  /// No description provided for @grammarTabReference.
+  ///
+  /// In en, this message translates to:
+  /// **'Formulas & Guide'**
+  String get grammarTabReference;
 }
 
 class _AppLocalizationsDelegate

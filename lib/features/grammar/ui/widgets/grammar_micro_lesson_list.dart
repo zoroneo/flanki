@@ -183,46 +183,32 @@ class _MicroLessonStepCard extends HookWidget {
             if (lesson.example.trim().isNotEmpty) ...[
               AppGaps.v10,
               Container(
-                padding: AppEdgeInsets.h12v8,
+                padding: const EdgeInsets.only(left: AppSpacing.smPlus),
                 decoration: BoxDecoration(
-                  color: colors.surfaceSubtle,
-                  borderRadius: AppRadius.borderMd,
-                  border: Border.all(
-                    color: colors.borderHairline,
-                    width: AppDimensions.hairline,
+                  border: Border(
+                    left: BorderSide(
+                      color: colors.borderHairline,
+                      width: 2.0,
+                    ),
                   ),
                 ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
-                    Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Expanded(
-                          child: Text(
-                            lesson.example.trim(),
-                            style: context.textStyles.xSmallSemiBold.copyWith(
-                              color: theme.colorScheme.foreground,
-                              height: 1.4,
-                            ),
-                          ),
-                        ),
-                        if (lesson.exampleAudioUrl != null &&
-                            lesson.exampleAudioUrl!.isNotEmpty) ...[
-                          AppGaps.h4,
-                          GrammarExampleAudioButton(
-                            audioUrl: lesson.exampleAudioUrl!,
-                          ),
-                        ],
-                      ],
-                    ),
-                    if (lesson.exampleBreakdown.trim().isNotEmpty) ...[
-                      AppGaps.v4,
-                      Text(
-                        '${l10n.grammarMicroLessonBreakdownLabel}: ${lesson.exampleBreakdown.trim()}',
-                        style: context.textStyles.xSmallMuted.copyWith(
+                    Expanded(
+                      child: Text(
+                        lesson.example.trim(),
+                        style: context.textStyles.xSmallSemiBold.copyWith(
+                          color: theme.colorScheme.foreground,
                           height: 1.4,
                         ),
+                      ),
+                    ),
+                    if (lesson.exampleAudioUrl != null &&
+                        lesson.exampleAudioUrl!.isNotEmpty) ...[
+                      AppGaps.h4,
+                      GrammarExampleAudioButton(
+                        audioUrl: lesson.exampleAudioUrl!,
                       ),
                     ],
                   ],

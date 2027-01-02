@@ -2040,5 +2040,8 @@
       "wrongs": { "type": "int" }
     }
   },
-  "studyHubBannerCta": "Roadmap"
+  "studyHubBannerCta": "Roadmap",
+  "grammarTabLessons": "Step-by-step",
+  "grammarTabCompareTraps": "Compare & Traps",
+  "grammarTabReference": "Formulas & Guide"
 }

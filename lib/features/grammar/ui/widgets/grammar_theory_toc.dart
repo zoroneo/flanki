@@ -4,6 +4,7 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/flanki_progress_bar.dart';
 import '../../models/grammar_models.dart';
+import 'grammar_contrast_matrix.dart';
 
 class GrammarTheoryHeaderBanner extends StatelessWidget {
   final GrammarUnit unit;
@@ -114,6 +115,16 @@ class GrammarTheoryTocCard extends StatelessWidget {
         ? (summary.completedCount / total).clamp(0.0, 1.0)
         : 0.0;
 
+    final hasContrast = GrammarContrastMatrix.hasContrastData(
+      unit.unitId,
+      unit.contrastMatrix,
+    );
+    final hasCompareTraps = hasContrast || unit.commonTraps.isNotEmpty;
+    final hasReference =
+        unit.coreConcept.trim().isNotEmpty ||
+        unit.formulas.isNotEmpty ||
+        unit.extraGuides.isNotEmpty;
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -128,40 +139,30 @@ class GrammarTheoryTocCard extends StatelessWidget {
         ),
         AppGaps.v8,
         GrammarTocItem(
-          icon: LucideIcons.lightbulb,
+          icon: LucideIcons.listChecks,
           iconColor: theme.colorScheme.foreground,
-          title: l10n.grammarCoreConceptTitle,
+          title: l10n.grammarTabLessons,
           isActive: activeSectionIndex == 0,
           onTap: onScrollToConcept,
         ),
-        if (unit.formulas.isNotEmpty && onScrollToFormulas != null) ...[
+        if (hasCompareTraps && onScrollToFormulas != null) ...[
           AppGaps.v4,
           GrammarTocItem(
-            icon: LucideIcons.sigma,
+            icon: LucideIcons.arrowLeftRight,
             iconColor: theme.colorScheme.foreground,
-            title: l10n.grammarFormulasTitle,
+            title: l10n.grammarTabCompareTraps,
             isActive: activeSectionIndex == 1,
             onTap: onScrollToFormulas!,
           ),
         ],
-        if (unit.commonTraps.isNotEmpty && onScrollToTraps != null) ...[
+        if (hasReference && onScrollToTraps != null) ...[
           AppGaps.v4,
           GrammarTocItem(
-            icon: LucideIcons.triangleAlert,
+            icon: LucideIcons.sigma,
             iconColor: theme.colorScheme.foreground,
-            title: l10n.grammarCommonTrapsTitle,
+            title: l10n.grammarTabReference,
             isActive: activeSectionIndex == 2,
             onTap: onScrollToTraps!,
-          ),
-        ],
-        if (unit.extraGuides.isNotEmpty && onScrollToGuides != null) ...[
-          AppGaps.v4,
-          GrammarTocItem(
-            icon: LucideIcons.bookOpen,
-            iconColor: theme.colorScheme.foreground,
-            title: l10n.grammarExtraGuidesTitle,
-            isActive: activeSectionIndex == 3,
-            onTap: onScrollToGuides!,
           ),
         ],
         if (!unit.isReferenceOnly && summary != null) ...[

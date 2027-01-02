@@ -9,8 +9,7 @@ import '../../../../router/app_router.dart';
 import '../../data/grammar_repository.dart';
 import '../../models/grammar_models.dart';
 import 'grammar_cheatsheet_modal.dart';
-import 'grammar_concept_card_view.dart';
-import 'grammar_theory_sections.dart';
+import 'grammar_theory_panes.dart';
 import 'grammar_theory_toc.dart';
 
 /// Top bar (desktop workspace or mobile AppBar) for [GrammarTheoryScreen].
@@ -388,16 +387,9 @@ class GrammarTheoryDesktopLayout extends StatelessWidget {
     );
 
     final activePane = switch (activeSection) {
-      1 when unit.formulas.isNotEmpty => GrammarTheoryFormulasCard(
-        formulas: unit.formulas,
-      ),
-      2 when unit.commonTraps.isNotEmpty => GrammarTheoryTrapsCard(
-        commonTraps: unit.commonTraps,
-      ),
-      3 when unit.extraGuides.isNotEmpty => GrammarTheoryGuidesCard(
-        extraGuides: unit.extraGuides,
-      ),
-      _ => GrammarConceptCardView(unit: unit, isMobile: false),
+      1 => GrammarCompareTrapsPane(unit: unit, isMobile: false),
+      2 => GrammarReferencePane(unit: unit, isMobile: false),
+      _ => GrammarLessonsPane(unit: unit, isMobile: false),
     };
 
     return Center(

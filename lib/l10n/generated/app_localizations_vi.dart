@@ -2850,4 +2850,13 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get studyHubBannerCta => 'Lộ trình';
+
+  @override
+  String get grammarTabLessons => 'Học theo chặng';
+
+  @override
+  String get grammarTabCompareTraps => 'So sánh & Bẫy';
+
+  @override
+  String get grammarTabReference => 'Công thức & Tra cứu';
 }

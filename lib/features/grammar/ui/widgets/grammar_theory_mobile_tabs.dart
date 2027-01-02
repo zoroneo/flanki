@@ -4,10 +4,11 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/flanki_segmented_control.dart';
 import '../../models/grammar_models.dart';
-import 'grammar_theory_tab_views.dart';
+import 'grammar_contrast_matrix.dart';
+import 'grammar_theory_panes.dart';
 
 /// Interactive tab definitions for grammar theory screen on mobile.
-enum GrammarTheoryTabType { concept, formulas, traps, guides }
+enum GrammarTheoryTabType { lessons, compareTraps, reference }
 
 class GrammarTheoryMobileTabs extends HookWidget {
   final GrammarUnit unit;
@@ -21,10 +22,19 @@ class GrammarTheoryMobileTabs extends HookWidget {
 
     // Dynamically assemble available tabs based on unit data
     final availableTabs = useMemoized(() {
-      final tabs = <GrammarTheoryTabType>[GrammarTheoryTabType.concept];
-      if (unit.formulas.isNotEmpty) tabs.add(GrammarTheoryTabType.formulas);
-      if (unit.commonTraps.isNotEmpty) tabs.add(GrammarTheoryTabType.traps);
-      if (unit.extraGuides.isNotEmpty) tabs.add(GrammarTheoryTabType.guides);
+      final hasContrast = GrammarContrastMatrix.hasContrastData(
+        unit.unitId,
+        unit.contrastMatrix,
+      );
+      final tabs = <GrammarTheoryTabType>[GrammarTheoryTabType.lessons];
+      if (hasContrast || unit.commonTraps.isNotEmpty) {
+        tabs.add(GrammarTheoryTabType.compareTraps);
+      }
+      if (unit.coreConcept.trim().isNotEmpty ||
+          unit.formulas.isNotEmpty ||
+          unit.extraGuides.isNotEmpty) {
+        tabs.add(GrammarTheoryTabType.reference);
+      }
       return tabs;
     }, [unit]);
 
@@ -61,16 +71,28 @@ class GrammarTheoryMobileTabs extends HookWidget {
             onPageChanged: (index) => activeIndex.value = index,
             itemBuilder: (context, index) {
               final tabType = availableTabs[index];
-              return switch (tabType) {
-                GrammarTheoryTabType.concept => GrammarConceptTabView(
-                  unit: unit,
+              return SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(
+                  0,
+                  AppSpacing.sm,
+                  0,
+                  AppSpacing.lg,
                 ),
-                GrammarTheoryTabType.formulas => GrammarFormulasTabView(
-                  unit: unit,
-                ),
-                GrammarTheoryTabType.traps => GrammarTrapsTabView(unit: unit),
-                GrammarTheoryTabType.guides => GrammarGuidesTabView(unit: unit),
-              };
+                child: switch (tabType) {
+                  GrammarTheoryTabType.lessons => GrammarLessonsPane(
+                    unit: unit,
+                    isMobile: true,
+                  ),
+                  GrammarTheoryTabType.compareTraps => GrammarCompareTrapsPane(
+                    unit: unit,
+                    isMobile: true,
+                  ),
+                  GrammarTheoryTabType.reference => GrammarReferencePane(
+                    unit: unit,
+                    isMobile: true,
+                  ),
+                },
+              );
             },
           ),
         ),
@@ -138,10 +160,9 @@ class GrammarTheoryMobileTabs extends HookWidget {
         (
           value: i,
           label: switch (availableTabs[i]) {
-            GrammarTheoryTabType.concept => l10n.grammarTabConcept,
-            GrammarTheoryTabType.formulas => l10n.grammarTabFormulas,
-            GrammarTheoryTabType.traps => l10n.grammarTabTraps,
-            GrammarTheoryTabType.guides => l10n.grammarTabGuides,
+            GrammarTheoryTabType.lessons => l10n.grammarTabLessons,
+            GrammarTheoryTabType.compareTraps => l10n.grammarTabCompareTraps,
+            GrammarTheoryTabType.reference => l10n.grammarTabReference,
           },
         ),
     ];

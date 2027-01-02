@@ -309,7 +309,7 @@ void main() {
         expect(findRichText('Hiện tại đơn diễn tả chân lý'), findsOneWidget);
         expect(find.byType(RichCardContent), findsWidgets);
 
-        await tester.tap(find.text('Công Thức Cú Pháp (Formulas)'));
+        await tester.tap(find.text('Công thức & Tra cứu'));
         await tester.pumpAndSettle();
         expect(
           findRichText('Công thức thì Hiện tại đơn (Present Simple)'),
@@ -355,10 +355,10 @@ void main() {
         );
         await tester.pumpAndSettle();
 
-        // Desktop shows Table of Contents sidebar
+        // Desktop shows Table of Contents sidebar with unified 3 tabs
         expect(find.text('Mục Lục Chuyên Đề'), findsOneWidget);
-        expect(find.text('Tư Duy Bản Xứ Cốt Lõi'), findsWidgets);
-        expect(find.text('Công Thức Cú Pháp (Formulas)'), findsWidgets);
+        expect(find.text('Học theo chặng'), findsWidgets);
+        expect(find.text('Công thức & Tra cứu'), findsWidgets);
       },
     );
 
@@ -453,22 +453,22 @@ void main() {
         );
         await tester.pumpAndSettle();
 
-        // Initially on Core concept tab
+        // Initially on Step-by-step tab (falls back to coreConcept when microLessons empty)
         expect(findRichText('Nội dung cốt lõi của bài'), findsOneWidget);
 
-        // Tap on Formulas tab
-        final formulaTab = find.text('Công thức');
-        expect(formulaTab, findsOneWidget);
-        await tester.tap(formulaTab);
+        // Tap on Compare & Traps tab
+        final compareTab = find.text('So sánh & Bẫy');
+        expect(compareTab, findsOneWidget);
+        await tester.tap(compareTab);
         await tester.pumpAndSettle();
+        expect(findRichText('Bẫy thi thường gặp'), findsOneWidget);
 
+        // Tap on Formulas & Guide tab
+        final referenceTab = find.text('Công thức & Tra cứu');
+        expect(referenceTab, findsOneWidget);
+        await tester.tap(referenceTab);
+        await tester.pumpAndSettle();
         expect(findRichText('Công thức số 1: S + V'), findsOneWidget);
-
-        // Tap on Traps tab
-        final trapsTab = find.text('Bẫy thi');
-        expect(trapsTab, findsOneWidget);
-        await tester.tap(trapsTab);
-        await tester.pumpAndSettle();
       },
     );
 

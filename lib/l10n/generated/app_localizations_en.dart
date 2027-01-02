@@ -2851,4 +2851,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get studyHubBannerCta => 'Roadmap';
+
+  @override
+  String get grammarTabLessons => 'Step-by-step';
+
+  @override
+  String get grammarTabCompareTraps => 'Compare & Traps';
+
+  @override
+  String get grammarTabReference => 'Formulas & Guide';
 }

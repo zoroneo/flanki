@@ -857,5 +857,8 @@
   "studyHubVocabMetric": "{mature} thuộc vững · {due} đến hạn",
   "studyHubGrammarMetric": "{done}/{total} bài tập",
   "studyHubExamMetric": "Cao nhất {score}/{target} · {wrongs} câu sai",
-  "studyHubBannerCta": "Lộ trình"
+  "studyHubBannerCta": "Lộ trình",
+  "grammarTabLessons": "Học theo chặng",
+  "grammarTabCompareTraps": "So sánh & Bẫy",
+  "grammarTabReference": "Công thức & Tra cứu"
 }
