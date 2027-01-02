@@ -136,6 +136,26 @@ class AuditGrammarPedagogyTests(unittest.TestCase):
         self.assertEqual(res["duplicate_warmup_count"], 0)
         self.assertEqual(res["bare_letter_warmup_count"], 0)
 
+    def test_length_gates_flag_bloated_core_formulas_and_guides(self) -> None:
+        unit = {
+            "unitId": "u-bloat",
+            "title": "Bloated Unit",
+            "coreConcept": "A" * 400,
+            "contrastMatrix": {"left": {"title": "Quá khứ đơn"}, "right": {"title": "Hiện tại đơn"}},
+            "formulas": {"f1": "B" * 160, "f2": "S + V1"},
+            "commonTraps": [{"title": "t1"}, {"title": "t2"}],
+            "extraGuideSample": "C" * 700,
+            "microLessons": [],
+            "exercises": [],
+        }
+        res = audit_unit(unit)
+        self.assertGreater(res["core_concept_len"], 380)
+        self.assertEqual(res["long_formulas"], 1)
+        self.assertEqual(res["long_extra_guides"], 1)
+        self.assertTrue(any("coreConcept length=" in f for f in res["findings"]))
+        self.assertTrue(any("formulas exceeding" in f for f in res["findings"]))
+        self.assertTrue(any("extraGuides exceeding" in f for f in res["findings"]))
+
 
 if __name__ == "__main__":
     unittest.main()

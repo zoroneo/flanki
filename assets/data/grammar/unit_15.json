@@ -4,25 +4,27 @@
   "category": "capstone",
   "level": 1,
   "kind": "listening",
-  "coreConcept": "<b>Chiến lược làm TOEIC Listening Part 1 (Ms. Thanh):</b><br/><br/>1. <b>Phân tích tranh có người (People):</b><br/>- Quan sát nhanh <b>Hành động đang diễn ra</b> (tay, mắt, tư thế -> <code>is/are + V-ing</code>) và <b>Trang phục / Vị trí</b>.<br/><br/>2. <b>Phân tích tranh vật/cảnh (Objects/Scenes):</b><br/>- Không có người -> loại ngay câu có chủ ngữ <code>He/She/They</code> hoặc cấu trúc bị động tiếp diễn <code>is being + V3</code>!<br/>- Tập trung vị trí (<code>next to, stacked on, leaning against</code>) và trạng thái tĩnh (<code>is/are + V3/ed</code>).",
+  "coreConcept": "<b>Nguyên lý nghe Part 1:</b> Loại bẫy dựa trên chủ thể và trạng thái trong tranh.<br/>• <b>Tranh có người:</b> Nghe kỹ động từ hành động (<code>is holding, are looking</code>).<br/>• <b>Tranh vật / cảnh:</b> Cảnh giác bẫy <code>being + V3</code> nếu không có người tác động.<br/>• <b>Mẹo:</b> Nắm danh từ chỉ đồ vật xung quanh và giới từ vị trí.",
   "contrastMatrix": {
     "left": {
       "title": "Đang xảy ra (Active)",
       "subtitle": "is/are + V-ing",
       "nature": "Phải thấy người đang trực tiếp thực hiện hành động trong tranh",
       "example": "She is wearing safety glasses.",
-      "meaning": "Đang đeo hoặc mang trên người"
+      "meaning": "Đang đeo hoặc mang trên người",
+      "exampleAudioUrl": "toeic/grammar/examples/318c7b718452.mp3"
     },
     "right": {
       "title": "Trạng thái (State)",
       "subtitle": "is/are + V3/ed (No being)",
       "nature": "Mô tả kết quả/vị trí tĩnh của đồ vật khi không có người tác động",
       "example": "Boxes are stacked on the shelf.",
-      "meaning": "Các hộp được xếp sẵn trên kệ"
+      "meaning": "Các hộp được xếp sẵn trên kệ",
+      "exampleAudioUrl": "toeic/grammar/examples/de13feb147d0.mp3"
     }
   },
   "formulas": {
-    "part1ActionVsState": "<b>Hành động có người:</b> <code>S + is/are + V-ing</code><br/><b>Bị động đang tác động (có người):</b> <code>S + is/are + being + V3/ed</code><br/><b>Trạng thái tĩnh (không người):</b> <code>S + is/are + V3/ed</code>"
+    "part1ActionVsState": "Hành động có người: S + is/are + V-ing · Bị động đang tác động (có người): S + is/are + being + V3/ed"
   },
   "commonTraps": [
     {
@@ -441,7 +443,8 @@
         "ex_09",
         "ex_10",
         "ex_01"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/318c7b718452.mp3"
     },
     {
       "id": "unit-15-listening-part-1-ml-02",
@@ -455,11 +458,12 @@
         "ex_08",
         "ex_04",
         "ex_07"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/de13feb147d0.mp3"
     },
     {
       "id": "unit-15-listening-part-1-ml-03",
-      "title": "Listening Part 1 — Mô tả tranh – Cơ bản",
+      "title": "Giới từ vị trí & đồ vật quanh tranh",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Listening Part 1 — Mô tả tranh.",
       "example": "Một người đàn ông đang nhìn vào màn hình.",
       "exampleBreakdown": "(A) Có một ít bánh mì trên quầy. (B) Có một vài chiếc cốc xếp chồng lên nhau trên khay. (C) Anh ấy đang rửa một con dao trong bồn rửa. (D) Anh ấy đang khuấy một cái nồi trên bếp. · Dấu hiệu: bread on a counter, loaves of bread, cutting board",
@@ -469,7 +473,8 @@
         "ex_02",
         "ex_03",
         "ex_05"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/44bc501e8b6f.mp3"
     }
   ]
 }

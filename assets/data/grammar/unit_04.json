@@ -4,21 +4,23 @@
   "category": "pronouns",
   "level": 1,
   "kind": "lesson",
-  "coreConcept": "<b>1. Vị trí cơ bản trong câu</b><br/>• Cấu trúc: <code>[SUBJECT + VERB + OBJECT]</code> (Chủ ngữ + Động từ + Tân ngữ).<br/><br/><b>2. Phân biệt Tính từ sở hữu và Đại từ sở hữu</b><br/>• <b>Tính từ sở hữu</b> (<code>my, your, his, her, its, our, their</code>) bắt buộc <b>+ NOUN (Danh từ)</b> phía sau.<br/>• <b>Đại từ sở hữu</b> (<code>mine, yours, his, hers, its, ours, theirs</code>) bản chất đã thay thế cho (Tính từ sở hữu + Danh từ), nên đứng một mình và <b>KHÔNG + NOUN</b> phía sau.<br/>• Lưu ý biến đổi hình thức: <code>my</code> → <code>mine</code>; <code>his</code> và <code>its</code> giữ nguyên ở cả hai cột; các từ còn lại thêm đuôi <code>-s</code> (<code>yours, hers, ours, theirs</code>).<br/><br/><b>3. Những đại từ đóng 2 vai trò</b><br/>• <b>YOU</b>: vừa làm <b>Đại từ nhân xưng làm Chủ ngữ</b>, vừa làm <b>Đại từ nhân xưng làm Tân ngữ</b>.<br/>• <b>IT</b>: vừa làm <b>Đại từ nhân xưng làm Chủ ngữ</b>, vừa làm <b>Đại từ nhân xưng làm Tân ngữ</b>.<br/>• <b>HER</b>: vừa làm <b>Đại từ nhân xưng làm Tân ngữ</b>, vừa làm <b>Tính từ sở hữu + NOUN (Danh từ)</b>.<br/>• <b>HIS</b>: vừa làm <b>Tính từ sở hữu + NOUN (Danh từ)</b>, vừa làm <b>Đại từ sở hữu</b> (đứng một mình, không có Noun theo sau).<br/>• <b>ITS</b>: vừa làm <b>Tính từ sở hữu + NOUN (Danh từ)</b>, vừa làm <b>Đại từ sở hữu</b> (đứng một mình, không có Noun theo sau).<br/><br/><b>4. Cách sử dụng Tính từ sở hữu nhấn mạnh sở hữu riêng</b><br/>• <i>Ví dụ:</i> <code>Finally, I can have my own house</code> = <code>Finally, I can have a house of my own</code> (Cuối cùng, tôi đã có được căn nhà của riêng mình).<br/><br/><b>5. Đại từ phản thân (Reflexive Pronouns)</b><br/>• Dùng với giới từ <code>by</code> để diễn đạt nghĩa <b>tự ai đó làm gì</b> (một mình, không cần ai giúp).<br/>• <i>Ví dụ:</i> <code>Mr. John will conduct the training sessions by himself.</code> (Ông John sẽ tự mình tiến hành buổi đào tạo.)",
+  "coreConcept": "<b>Nguyên lý đại từ:</b> Xác định đúng vị trí cú pháp của chỗ trống trong câu.<br/>• <b>Đứng trước động từ:</b> Dùng đại từ chủ ngữ (<code>he, she, they</code>).<br/>• <b>Sau động từ / giới từ:</b> Dùng tân ngữ (<code>him, her, them</code>).<br/>• <b>Trước danh từ:</b> Tính từ sở hữu (<code>my, their</code>); đứng một mình → đại từ sở hữu.<br/>• <b>Nhấn mạnh / trùng chủ ngữ:</b> Đại từ phản thân (<code>-self/-selves</code>).",
   "contrastMatrix": {
     "left": {
       "example": "This is <code>my</code> desk. (<code>my</code> + danh từ <code>desk</code>)",
       "meaning": "Chỉ sự sở hữu, bắt buộc có danh từ theo sau.",
       "nature": "Đứng trước danh từ (<code>Tính từ sở hữu + Noun</code>)",
       "subtitle": "my, your, his, her, its, our, their",
-      "title": "Tính từ sở hữu (Possessive Adjectives)"
+      "title": "Tính từ sở hữu (Possessive Adjectives)",
+      "exampleAudioUrl": "toeic/grammar/examples/f1deed265d71.mp3"
     },
     "right": {
       "example": "This desk is <code>mine</code>. (đứng một mình, không có <code>desk</code> phía sau)",
       "meaning": "Thay thế cho (Tính từ sở hữu + Danh từ) để tránh lặp từ.",
       "nature": "Đứng một mình, KHÔNG có danh từ theo sau",
       "subtitle": "mine, yours, his, hers, its, ours, theirs",
-      "title": "Đại từ sở hữu (Possessive Pronouns)"
+      "title": "Đại từ sở hữu (Possessive Pronouns)",
+      "exampleAudioUrl": "toeic/grammar/examples/26151fef95be.mp3"
     }
   },
   "formulas": {
@@ -1849,7 +1851,8 @@
         "ex_09",
         "ex_01",
         "ex_02"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/f1deed265d71.mp3"
     },
     {
       "id": "unit-04-personal-reflexive-pronouns-ml-02",
@@ -1863,7 +1866,8 @@
         "ex_03",
         "ex_05",
         "ex_07"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/26151fef95be.mp3"
     },
     {
       "id": "unit-04-personal-reflexive-pronouns-ml-03",
@@ -1878,7 +1882,8 @@
         "ex_20",
         "ex_25",
         "ex_58"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/2e5f68a091c9.mp3"
     },
     {
       "id": "unit-04-personal-reflexive-pronouns-ml-04",
@@ -1893,7 +1898,8 @@
         "ex_64",
         "ex_53",
         "ex_13"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/49485b4d2c78.mp3"
     },
     {
       "id": "unit-04-personal-reflexive-pronouns-ml-05",
@@ -1908,7 +1914,8 @@
         "ex_11",
         "ex_06",
         "ex_24"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/fcfa3d6d0665.mp3"
     },
     {
       "id": "unit-04-personal-reflexive-pronouns-ml-06",
@@ -1922,7 +1929,8 @@
         "ex_51",
         "ex_10",
         "ex_12"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/7c0f867b51cb.mp3"
     }
   ]
 }

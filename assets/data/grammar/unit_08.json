@@ -4,29 +4,31 @@
   "category": "subject_verb_agreement",
   "level": 1,
   "kind": "lesson",
-  "coreConcept": "<b>1. Hòa hợp Chủ - Vị (Hòa hợp chủ ngữ – động từ) với cụm giới từ bổ nghĩa</b><br/>• Cấu trúc chuẩn: <code>Chủ ngữ (Noun) + (Cụm giới từ) + Động từ chính</code>. Phải xác định đúng danh từ làm chủ ngữ chính đứng đầu câu trước cụm giới từ để chia động từ số ít, số nhiều hay không đếm được (Ex: <i><u>Attendance</u> at the annual technology conference <u>is</u> mandatory</i>; <i>The <u>images</u> in the brochure <u>are</u>...</i>).<br/>• Ngược lại, khi chọn danh từ sau <i>the / all the</i>, phải nhìn động từ chia phía sau (<i>are</i> → danh từ số nhiều; <i>has been sent</i> → danh từ số ít / không đếm được như <i>correspondence</i>).<br/><br/><b>2. Nhận diện Động từ &amp; Phân biệt đuôi <code>-ed</code> / <code>-ing</code></b><br/>• <b>Đuôi động từ thường gặp:</b> <code>-fy / -ify</code> (<i>satisfy</i>), <code>-ate</code> (<i>communicate</i>), <code>-ize</code> (<i>memorize</i>).<br/>• <b>3 chức năng của đuôi <code>-ed</code>:</b> (1) Động từ quá khứ đơn (<code>V2</code>), (2) Quá khứ phân từ trong thì hoàn thành / bị động (<code>V3</code>), (3) Tính từ bị động + Danh từ (<code>Adj-ed + Noun</code>).<br/>• <b>2 chức năng của đuôi <code>-ing</code>:</b> (1) Động từ tiếp diễn (<code>V-ing</code>), (2) Tính từ chủ động + Danh từ (<code>Adj-ing + Noun</code>).<br/><br/><b>3. Chia dạng Động từ với <code>Be</code>, Ngoại động từ &amp; Giới từ</b><br/>• <b><code>Be + Adj gốc</code>:</b> Diễn tả trạng thái chủ ngữ (<i>was hesitant</i>).<br/>• <b><code>Be + V-ing</code> vs <code>Be + V-ed/V3</code>:</b> Dùng <code>V-ing</code> cho thì tiếp diễn chủ động (<i>is acknowledging that...</i>) và <code>V-ed/V3</code> cho câu bị động (<i>can be filmed</i>).<br/>• <b><code>Be / Have been + Adv + V-ed/V3</code>:</b> Trạng từ đứng giữa trợ động từ và phân từ để bổ nghĩa cho động từ (<i>have only been partially completed</i>, <i>are actively involved</i>).<br/>• <b><code>Verb + Noun</code> &amp; <code>Giới từ + V-ing + Tân ngữ</code>:</b> Ngoại động từ cần danh từ làm tân ngữ (<i>obtain certification</i>); sau giới từ nếu có tân ngữ đi kèm phải dùng <code>V-ing</code> (<i>in charge of improving the organization</i>).",
+  "coreConcept": "<b>Nguyên lý hòa hợp chủ - vị:</b> Tìm đúng chủ ngữ chính, bỏ qua cụm giới từ xen giữa.<br/>• <b>Chủ ngữ số ít:</b> Danh từ không đếm được, <code>V-ing</code>, <code>to V0</code>, <code>each/every</code>.<br/>• <b>Cấu trúc <code>of</code>:</b> <code>A number of</code> (+ số nhiều), <code>The number of</code> (+ số ít).<br/>• <b>Chủ ngữ kép:</b> <code>either...or / neither...nor</code> chia theo danh từ gần động từ nhất.",
   "contrastMatrix": {
     "left": {
       "example": "Barsan Photo <u>is acknowledging</u> that their latest printer will not be available.",
       "meaning": "Chủ ngữ tự thực hiện hành động, thường có tân ngữ hoặc mệnh đề <i>that</i> theo sau.",
       "nature": "Chủ ngữ thực hiện hành động (tiếp diễn) hoặc ngoại động từ tác động lên tân ngữ phía sau.",
       "subtitle": "Be + V-ing / Ngoại động từ + Tân ngữ",
-      "title": "Động từ dạng Chủ động (Active)"
+      "title": "Động từ dạng Chủ động (Active)",
+      "exampleAudioUrl": "toeic/grammar/examples/809a2679796e.mp3"
     },
     "right": {
       "example": "The video <u>can be filmed</u> next week. / Contracts have only <u>been partially completed</u>.",
       "meaning": "Chủ ngữ chịu tác động của hành động, không có tân ngữ trực tiếp phía sau.",
       "nature": "Chủ ngữ nhận tác động; trạng từ (nếu có) đứng kẹp giữa trợ động từ và <code>V-ed/V3</code>.",
       "subtitle": "Be + (Adv) + V-ed/V3",
-      "title": "Động từ dạng Bị động (Passive)"
+      "title": "Động từ dạng Bị động (Passive)",
+      "exampleAudioUrl": "toeic/grammar/examples/3c85e952a60a.mp3"
     }
   },
   "formulas": {
     "svaSubjectPrepositionPhrase": "<code>Chủ ngữ chính (Noun) + (Cụm giới từ) + Động từ chính</code><br/><i>Ví dụ:</i> <b>Attendance</b> at the conference <b>is</b> mandatory. / The <b>images</b> in the brochure <b>are</b>...",
-    "verbRecognitionSuffixes": "<b>Đuôi Verb:</b> <code>-fy / -ify</code>, <code>-ate</code>, <code>-ize</code><br/><b>Đuôi <code>-ed</code>:</b> V2 (quá khứ) | V3 (hoàn thành / bị động) | Adj-ed + Noun<br/><b>Đuôi <code>-ing</code>:</b> V-ing (tiếp diễn) | Adj-ing + Noun",
+    "verbRecognitionSuffixes": "Đuôi Verb: -fy / -ify, -ate, -ize · Đuôi -ed: V2 (quá khứ) · V3 (hoàn thành / bị động) · Adj-ed + Noun · Đuôi -ing: V-ing (tiếp diễn)",
     "bePlusVerbOrAdjForms": "<code>Be + V-ing</code> (Chủ động tiếp diễn: <i>is acknowledging that...</i>)<br/><code>Be + V-ed/V3</code> (Bị động: <i>can be filmed</i>)<br/><code>Be + Adj gốc</code> (Trạng thái: <i>was hesitant</i>)",
     "advBetweenAuxAndParticiple": "<code>Be / Have been + Adv + V-ed/V3</code><br/><i>Ví dụ:</i> ...have only been <b>partially</b> completed. / ...are <b>actively</b> involved.",
-    "transitiveVerbAndPrepVing": "<code>Ngoại động từ + Noun (tân ngữ)</code> (<i>obtain certification</i>, <i>record attendance</i>)<br/><code>Giới từ + V-ing + Tân ngữ (Cụm Noun)</code> (<i>in charge of improving the organization</i>)"
+    "transitiveVerbAndPrepVing": "Ngoại động từ + Noun (tân ngữ) (obtain certification, record attendance)"
   },
   "commonTraps": [
     {
@@ -647,7 +649,7 @@
   "microLessons": [
     {
       "id": "unit-08-subject-verb-agreement-ml-01",
-      "title": "Hòa hợp Chủ - Vị (Hòa hợp chủ ngữ – động từ) với cụm…",
+      "title": "Hòa hợp chủ - vị với cụm giới từ & \"of\"",
       "summary": "• Cấu trúc chuẩn: Chủ ngữ (Noun) + (Cụm giới từ) + Động từ chính . Phải xác định đúng danh từ làm chủ ngữ chính đứng đầu câu trước cụm giới từ để chia động từ số ít, số nhiều hay không đếm được (Ex: Attendance at the annual technology conference is mandatory ; The images in the brochure are ... )…",
       "example": "Số báo tuần này bao gồm một bài đánh giá về các phụ kiện chạy bộ mà phân tích chi tiết những điểm khác biệt về chức năng, giá cả và độ bền.",
       "exampleBreakdown": "Số báo tuần này bao gồm một bài đánh giá về các phụ kiện chạy bộ mà phân tích chi tiết những điểm khác biệt về chức năng, giá cả và độ bền. · Dấu hiệu: a review of jogging accessories that ______ in detail the differences",
@@ -658,7 +660,8 @@
         "ex_08",
         "ex_13",
         "ex_01"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/a2fba21bf4c3.mp3"
     },
     {
       "id": "unit-08-subject-verb-agreement-ml-02",
@@ -672,7 +675,8 @@
         "ex_02",
         "ex_03",
         "ex_04"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/809a2679796e.mp3"
     },
     {
       "id": "unit-08-subject-verb-agreement-ml-03",
@@ -686,11 +690,12 @@
         "ex_20",
         "ex_05",
         "ex_06"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/3c85e952a60a.mp3"
     },
     {
       "id": "unit-08-subject-verb-agreement-ml-04",
-      "title": "Hòa hợp chủ-vị & Chia động từ – Cơ bản",
+      "title": "Chủ ngữ số ít, V-ing và danh từ không đếm được",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Hòa hợp chủ-vị & Chia động từ.",
       "example": "Công ty may mặc mà sản phẩm đã tiến vào thị trường châu Âu năm ngoái hiện vẫn đang tìm hiểu khả năng thâm nhập thị trường châu Á.",
       "exampleBreakdown": "Công ty may mặc mà sản phẩm đã tiến vào thị trường châu Âu năm ngoái hiện vẫn đang tìm hiểu khả năng thâm nhập thị trường châu Á. · Dấu hiệu: Chủ ngữ chính số ít \"The clothing company\" (bị ngăn cách bởi mệnh đề quan hệ \"whose products... last year\")…",
@@ -700,7 +705,8 @@
         "ex_07",
         "ex_09",
         "ex_10"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/d0b6e765618e.mp3"
     }
   ]
 }

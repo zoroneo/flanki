@@ -4,28 +4,30 @@
   "category": "parallel_structure",
   "level": 2,
   "kind": "lesson",
-  "coreConcept": "Bản chất thực chiến của <b>Cấu trúc song song (Parallel Structure)</b> trong đề thi TOEIC là <b>Luật Cân Bằng Cú Pháp</b>: cứ thấy từ nối đẳng lập, cặp liên từ tương quan hoặc phép so sánh, nhìn ngay sang hai vế để ép chúng về <b>cùng từ loại, cùng dạng động từ và cùng nhóm nghĩa</b>.<br/><br/>1. <b>Song song với Liên từ đẳng lập (FANBOYS: <code>and</code>, <code>or</code>, <code>but</code>, <code>yet</code>)</b><br/>- Các thành phần đứng trước và sau liên từ phải ngang cấp tuyệt đối: Danh từ nối Danh từ, Tính từ nối Tính từ, Trạng từ nối Trạng từ, <code>V-ing</code> nối <code>V-ing</code>, <code>to-V</code> nối <code>(to-)V</code>.<br/>- <i>Mẹo TOEIC 3 giây:</i> Khoanh ngay từ nối <code>and/or/but</code>, nhìn 1–2 chữ đứng ngay trước và ngay sau chỗ trống để chốt dạng thức đồng bộ.<br/><br/>2. <b>Song song với Cặp liên từ tương quan (Correlative Conjunctions)</b><br/>- Các cặp kinh điển: <code>both A and B</code>, <code>either A or B</code>, <code>neither A nor B</code>, <code>not only A but also B</code>, <code>whether A or B</code>.<br/>- <i>Quy tắc đối xứng vị trí:</i> Đứng ngay sau vế 1 là dạng cấu trúc nào (<i>cụm danh từ, giới từ, động từ chia thì, hay to-V</i>) thì đứng ngay sau vế 2 bắt buộc phải lặp lại đúng dạng cấu trúc đó.<br/><br/>3. <b>Song song trong Cấu trúc So sánh & Đối chiếu</b><br/>- Các dấu hiệu: <code>more...than</code>, <code>as...as</code>, <code>rather than</code>, <code>prefer A to B</code>.<br/>- Hai hành động đối chiếu phải cùng dạng (<code>V-ing</code> so với <code>V-ing</code>; <code>to-V</code> so với <code>(to-)V</code>). Khi so sánh thuộc tính giữa 2 đối tượng, bắt buộc dùng <code>that of</code> (số ít/không đếm được) hoặc <code>those of</code> (số nhiều) để tránh so sánh khập khiễng.<br/><br/>4. <b>Song song Chuỗi động từ & Tỉnh lược chuẩn TOEIC</b><br/>- Khi 1 trợ động từ (<code>will</code>, <code>must</code>, <code>can</code>, <code>have/has</code>) hoặc giới từ (<code>by</code>, <code>for</code>, <code>committed to</code>) đứng chung đầu chuỗi, các vế sau tỉnh lược từ dẫn nhưng phải giữ nguyên hình thái chia tương ứng (<code>V_bare</code>, <code>V3/ed</code>, hoặc <code>V-ing</code>).<br/>- Nếu hai từ đi với hai giới từ khác nhau cùng dùng chung 1 tân ngữ, không được bỏ giới từ đứng trước (<code>comply with and adhere to + N</code>).",
+  "coreConcept": "<b>Nguyên lý cấu trúc song song:</b> Các thành phần nối bằng liên từ phải cùng từ loại và cùng dạng.<br/>• <b>Liên từ đơn:</b> <code>and, but, or</code> nối danh từ với danh từ, động từ với động từ.<br/>• <b>Liên từ cặp:</b> <code>both...and, either...or, neither...nor, not only...but also</code>.<br/>• <b>So sánh:</b> Hai vế so sánh phải đồng nhất cấu trúc.",
   "contrastMatrix": {
     "left": {
       "example": "The team will review drafts, revise budgets, and submit reports.",
       "meaning": "Các hành động ngang hàng cùng chịu sự chi phối của 1 trợ động từ (<code>will</code>) hoặc <code>to</code> chung đầu chuỗi.",
       "nature": "Các động từ dùng chung 1 trợ động từ (<code>will / must / can / has</code>) hoặc dấu hiệu <code>to</code> đầu chuỗi phải giữ nguyên hình thái gốc (<code>V_bare</code> hoặc <code>V3/ed</code>), được phép tỉnh lược <code>to</code> ở vế sau nhưng tuyệt đối không đổi sang <code>V-ing</code>.",
       "subtitle": "Cùng gốc chia (Bare-V / V3 / To-V)",
-      "title": "Chuỗi Động từ Song hành"
+      "title": "Chuỗi Động từ Song hành",
+      "exampleAudioUrl": "toeic/grammar/examples/351d2c269533.mp3"
     },
     "right": {
       "example": "We cut costs by automating billing and reducing waste.",
       "meaning": "Mọi hành động nối sau <code>and/or</code> đều giữ đuôi <code>-ing</code> vì cùng đóng vai trò tân ngữ của giới từ.",
       "nature": "Khi vế đầu đứng sau giới từ (<code>by</code>, <code>for</code>, <code>of</code>, <code>committed to</code>, <code>prefer...to</code>) hoặc động từ đi với <code>V-ing</code>, toàn bộ các vế sau <code>and/or/to</code> bắt buộc giữ nguyên đuôi <code>-ing</code>.",
       "subtitle": "V-ing sau Giới từ / Cụm cố định",
-      "title": "Chuỗi Danh động từ Song hành"
+      "title": "Chuỗi Danh động từ Song hành",
+      "exampleAudioUrl": "toeic/grammar/examples/47d013079c2e.mp3"
     }
   },
   "formulas": {
-    "fanboysParity": "<b>Nối các thành phần ngang cấp qua <code>and / or / but / yet</code>:</b><br/>- Danh từ / Tính từ / Trạng từ: <code>N, N, and N</code> | <code>Adj, Adj, and Adj</code> | <code>Adv, Adv, and Adv</code><br/>- Động từ nguyên mẫu chung <code>to</code>: <code>to V1, (to) V2, and (to) V3</code><br/>- Chuỗi chung trợ động từ: <code>S + Modal/Will + V_bare 1, V_bare 2, and V_bare 3</code> | <code>S + have/has + V3/ed 1 and V3/ed 2</code><br/>- Chuỗi sau giới từ: <code>Prep + V-ing 1, V-ing 2, and V-ing 3</code>",
-    "correlativeSymmetry": "<b>Đứng ngay sau vế 1 là dạng nào thì sau vế 2 bắt buộc là dạng đó:</b><br/>- <code>both [A] and [B]</code>: <i>both spoken Mandarin and written English</i><br/>- <code>either [A] or [B]</code>: <i>either to relocate the plant or to expand production</i><br/>- <code>neither [A] nor [B]</code>: <i>could neither access the data nor send e-mails</i><br/>- <code>not only [A] but also [B]</code>: <i>not only tracks inquiries but also generates forecasts</i>",
-    "comparativeParallelism": "<b>Hai vế đối chiếu phải cùng dạng và cùng bản chất đối tượng:</b><br/>- So sánh hai hành động: <code>V-ing 1 + is more Adj than + V-ing 2</code><br/>- Cấu trúc <code>prefer</code> (lưu ý <code>to</code> là giới từ): <code>prefer + V-ing 1 + to + V-ing 2</code><br/>- Tránh so sánh khập khiễng bằng đại từ thay thế:<br/>+ Danh từ số ít / không đếm được: <code>Noun(sg) of A ... than that of B</code><br/>+ Danh từ số nhiều: <code>Noun(pl) of A ... than those of B</code>",
-    "prepositionAndVoiceParity": "<b>Không bỏ rơi giới từ phụ thuộc & không đổi thể vô cớ trong cùng chuỗi:</b><br/>- Giới từ kép đi kèm từ khác nhau: <code>comply with and adhere to + N</code> | <code>interested in and committed to + V-ing</code><br/>- Nhất quán thể bị động dùng chung <code>be</code>: <code>must be sterilized, sealed, and labeled</code>"
+    "fanboysParity": "<code>A, B, and/but/or C</code> — cùng từ loại, cùng thì và cùng dạng (<code>V-ing / to V0 / danh từ / tính từ</code>)",
+    "correlativeSymmetry": "<code>both A and B</code> · <code>either A or B</code> · <code>neither A nor B</code> · <code>not only A but also B</code> (đối xứng 2 vế)",
+    "comparativeParallelism": "<code>more/less A than B</code> · <code>as A as B</code> · <code>the same A as B</code> — so sánh cùng cấp (dùng <code>that/those of</code>)",
+    "prepositionAndVoiceParity": "Giữ đồng nhất <code>giới từ + danh từ</code> và đồng nhất <code>chủ động / bị động</code> giữa các vế nối"
   },
   "commonTraps": [
     {
@@ -633,7 +635,8 @@
         "ex_20",
         "ex_03",
         "ex_06"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/351d2c269533.mp3"
     },
     {
       "id": "unit-21-parallel-structure-ml-02",
@@ -648,11 +651,12 @@
         "ex_13",
         "ex_17",
         "ex_18"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/47d013079c2e.mp3"
     },
     {
       "id": "unit-21-parallel-structure-ml-03",
-      "title": "Cấu trúc song song – Cơ bản",
+      "title": "Liên từ cặp đối xứng (both / either / neither)",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Cấu trúc song song.",
       "example": "Sổ tay nhân viên sửa đổi nêu rõ các chính sách về an toàn nơi làm việc, bảo mật dữ liệu và tính bảo mật thông tin.",
       "exampleBreakdown": "Sổ tay nhân viên sửa đổi nêu rõ các chính sách về an toàn nơi làm việc, bảo mật dữ liệu và tính bảo mật thông tin. · Dấu hiệu: Chuỗi danh từ nối bằng and sau giới từ regarding : workplace safety, data privacy, and ...",
@@ -662,11 +666,12 @@
         "ex_01",
         "ex_02",
         "ex_04"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/f0b3e028689f.mp3"
     },
     {
       "id": "unit-21-parallel-structure-ml-04",
-      "title": "Cấu trúc song song – Nhận diện dấu hiệu",
+      "title": "Cấu trúc song song trong câu so sánh",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Cấu trúc song song.",
       "example": "Trước khi ra mắt ứng dụng ngân hàng di động, bộ phận kỹ thuật đã tập trung vào việc tối ưu hóa tốc độ tải và đơn giản hóa quy trình xác thực người dùng.",
       "exampleBreakdown": "Trước khi ra mắt ứng dụng ngân hàng di động, bộ phận kỹ thuật đã tập trung vào việc tối ưu hóa tốc độ tải và đơn giản hóa quy trình xác thực người dùng. · Dấu hiệu: Cụm focused on optimizing ... and ... user authentication .",
@@ -676,7 +681,8 @@
         "ex_05",
         "ex_08",
         "ex_09"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/32191ffe2784.mp3"
     }
   ]
 }

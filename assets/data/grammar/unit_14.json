@@ -4,21 +4,23 @@
   "category": "conditionals",
   "level": 1,
   "kind": "lesson",
-  "coreConcept": "<b>1. Phân loại 3 thì của câu điều kiện (IF):</b><br/>• <b>IF Loại 1 (Tương lai):</b> Diễn tả sự việc có khả năng xảy ra ở tương lai.<br/>• <b>IF Loại 2 (Quá khứ):</b> Diễn tả sự việc <b>không có thật ở hiện tại</b>.<br/>• <b>IF Loại 3 (Quá khứ hoàn thành):</b> Diễn tả sự việc <b>không có thật ở quá khứ</b>.<br/><br/><b>2. Quy tắc đảo ngữ thay thế IF:</b><br/>• <code>SHOULD</code> chỉ được thay thế cho <code>IF</code> khi <code>IF</code> ở <b>loại 1</b>.<br/>• <code>WERE</code> chỉ được thay thế cho <code>IF</code> khi <code>IF</code> ở <b>loại 2</b>.<br/>• <code>HAD</code> chỉ được thay thế cho <code>IF</code> khi <code>IF</code> ở <b>loại 3</b>.<br/><br/><b>3. Các liên từ thay thế IF (đứng đầu câu + S + V):</b><br/>• <code>IF</code> (Nếu) = <code>AS LONG AS</code> = <code>ASSUMING</code> (Giả sử) = <code>PROVIDING THAT</code> = <code>SUPPOSING</code> + <code>S + V</code>.<br/>• <code>IF (NOT)</code> = <code>UNLESS + S + V</code> (mang nghĩa <i>nếu không</i>).",
+  "coreConcept": "<b>Nguyên lý câu điều kiện:</b> Ghép đúng cặp thì giữa mệnh đề <code>If</code> và mệnh đề chính.<br/>• <b>Loại 1 (có thật):</b> <code>If + Hiện tại đơn, will + V0</code>.<br/>• <b>Loại 2 (giả định hiện tại):</b> <code>If + Quá khứ đơn/were, would + V0</code>.<br/>• <b>Loại 3 (trái quá khứ):</b> <code>If + had V3, would have V3</code>.<br/>• <b>Đảo ngữ bỏ <code>If</code>:</b> Đưa <code>Should / Were / Had</code> lên đầu câu.",
   "contrastMatrix": {
     "left": {
       "title": "Câu điều kiện thường (Dùng IF)",
       "subtitle": "IF + S + V, S + Modal + V",
       "nature": "Giữ nguyên liên từ <code>IF</code> (hoặc <code>As long as, Providing that, Unless</code>) đứng trước <code>S + V</code> ở mệnh đề điều kiện.",
       "example": "<u>If</u> he has free time, he will play tennis.",
-      "meaning": "Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt."
+      "meaning": "Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt.",
+      "exampleAudioUrl": "toeic/grammar/examples/abd562deb4d8.mp3"
     },
     "right": {
       "title": "Đảo ngữ điều kiện (Bỏ IF)",
       "subtitle": "SHOULD / WERE / HAD + S + ...",
       "nature": "Lược bỏ <code>IF</code>, đưa <code>SHOULD</code> (loại 1), <code>WERE</code> (loại 2) hoặc <code>HAD</code> (loại 3) lên đầu câu trước chủ ngữ S.",
       "example": "<u>Should</u> he have free time, he will play tennis.",
-      "meaning": "Nghĩa tương đương câu IF thường nhưng trang trọng hơn; không dùng lại IF."
+      "meaning": "Nghĩa tương đương câu IF thường nhưng trang trọng hơn; không dùng lại IF.",
+      "exampleAudioUrl": "toeic/grammar/examples/ac81c1c84183.mp3"
     },
     "pairs": [
       {
@@ -28,14 +30,16 @@
           "subtitle": "IF + S + V, S + Modal + V",
           "nature": "Giữ nguyên liên từ <code>IF</code> (hoặc <code>As long as, Providing that, Unless</code>) đứng trước <code>S + V</code> ở mệnh đề điều kiện.",
           "example": "<u>If</u> he has free time, he will play tennis.",
-          "meaning": "Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt."
+          "meaning": "Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt.",
+          "exampleAudioUrl": "toeic/grammar/examples/abd562deb4d8.mp3"
         },
         "right": {
           "title": "Đảo ngữ điều kiện (Bỏ IF)",
           "subtitle": "SHOULD / WERE / HAD + S + ...",
           "nature": "Lược bỏ <code>IF</code>, đưa <code>SHOULD</code> (loại 1), <code>WERE</code> (loại 2) hoặc <code>HAD</code> (loại 3) lên đầu câu trước chủ ngữ S.",
           "example": "<u>Should</u> he have free time, he will play tennis.",
-          "meaning": "Nghĩa tương đương câu IF thường nhưng trang trọng hơn; không dùng lại IF."
+          "meaning": "Nghĩa tương đương câu IF thường nhưng trang trọng hơn; không dùng lại IF.",
+          "exampleAudioUrl": "toeic/grammar/examples/ac81c1c84183.mp3"
         }
       },
       {
@@ -45,14 +49,16 @@
           "subtitle": "SHOULD + S + V_bare, S + will/can/may + V_bare",
           "nature": "<code>SHOULD</code> chỉ thay cho <code>IF</code> loại 1 (tương lai), nên vế chính dùng <code>will / can / may + V_bare</code> hoặc mệnh lệnh <code>Please + V_bare</code> (KHÔNG dùng <code>would</code>).",
           "example": "<u>Should</u> you need help, please <u>contact</u> our support desk.",
-          "meaning": "Nếu bạn cần hỗ trợ, vui lòng liên hệ bộ phận hỗ trợ."
+          "meaning": "Nếu bạn cần hỗ trợ, vui lòng liên hệ bộ phận hỗ trợ.",
+          "exampleAudioUrl": "toeic/grammar/examples/84e439033958.mp3"
         },
         "right": {
           "title": "Đảo ngữ Loại 2 (WERE) & Loại 3 (HAD)",
           "subtitle": "WERE + S + to-V/Adj | HAD + S + V3/ed",
           "nature": "<code>WERE</code> thay cho <code>IF</code> loại 2 (với V thường bắt buộc có <code>TO</code>: <code>Were + S + to V</code>; vế sau <code>would + V0</code>). <code>HAD</code> thay cho <code>IF</code> loại 3 (vế sau <code>would have + V3/ed</code>).",
           "example": "<u>Were</u> I <u>to learn</u> Russian, I would read it. / <u>Had</u> he trained, he would have won.",
-          "meaning": "Phân biệt rõ thiếu <code>to</code> ở loại 2 và sai thì <code>would have V3</code> ở loại 3."
+          "meaning": "Phân biệt rõ thiếu <code>to</code> ở loại 2 và sai thì <code>would have V3</code> ở loại 3.",
+          "exampleAudioUrl": "toeic/grammar/examples/d8308d6653c9.mp3"
         }
       },
       {
@@ -62,22 +68,24 @@
           "subtitle": "AS LONG AS = ASSUMING = PROVIDING THAT = SUPPOSING",
           "nature": "Các cụm này đều mang nghĩa <i>nếu / miễn là / giả sử</i>, đứng đầu câu <code>+ S + V</code> thay thế trực tiếp cho <code>IF</code>.",
           "example": "<u>Providing that</u> the contract is signed today, delivery starts Monday.",
-          "meaning": "Miễn là hợp đồng được ký hôm nay, việc giao hàng sẽ bắt đầu vào thứ Hai."
+          "meaning": "Miễn là hợp đồng được ký hôm nay, việc giao hàng sẽ bắt đầu vào thứ Hai.",
+          "exampleAudioUrl": "toeic/grammar/examples/50ed4f4d1e07.mp3"
         },
         "right": {
           "title": "UNLESS (= IF ... NOT)",
           "subtitle": "UNLESS + S + V (thể khẳng định)",
           "nature": "<code>UNLESS</code> đã mang sẵn nghĩa phủ định (<i>nếu không / trừ phi</i>), nên tuyệt đối <b>KHÔNG dùng phủ định</b> ngay sau <code>UNLESS</code>.",
           "example": "<u>Unless</u> you <u>hurry</u> (KHÔNG dùng <s>don't hurry</s>), you will miss the train.",
-          "meaning": "Nếu bạn không nhanh lên, bạn sẽ lỡ chuyến tàu."
+          "meaning": "Nếu bạn không nhanh lên, bạn sẽ lỡ chuyến tàu.",
+          "exampleAudioUrl": "toeic/grammar/examples/efa5f55bdf9d.mp3"
         }
       }
     ]
   },
   "formulas": {
-    "ifType1": "<b>Thường:</b> <code>IF + S + PRESENT SIMPLE, S + WILL / CAN / MAY + V_BARE</code><br/><b>Đảo ngữ:</b> <code>SHOULD + S + V_BARE, PLEASE + V_BARE / S + WILL / CAN / MAY + V_BARE</code><br/><i>Ex:</i> <code>Should he have free time, he'll play tennis.</code> (Nếu anh ấy có thời gian rảnh, anh ấy sẽ chơi quần vợt.)",
-    "ifType2": "<b>Thường:</b> <code>IF + S + PAST SIMPLE, S + WOULD / COULD / MIGHT + V_BARE</code><br/><b>Đảo ngữ:</b> <code>WERE + S + (TO - VERB) / (ADJ), S + WOULD / COULD / MIGHT + V_BARE</code><br/><i>Ex:</i> <code>Were I to learn Russian, I would read a Russian book.</code> (Nếu tôi học tiếng Nga, tôi sẽ đọc một cuốn sách tiếng Nga.)",
-    "ifType3": "<b>Thường:</b> <code>IF + S + PAST PERFECT, S + WOULD / COULD / MIGHT + HAVE + V3/VED</code><br/><b>Đảo ngữ:</b> <code>HAD + S + V3/VED, S + WOULD / COULD / MIGHT + HAVE + V3/VED</code><br/><i>Ex:</i> <code>Had he trained hard, he would have won the match.</code> (Nếu anh ấy tập luyện chăm chỉ, anh ấy đã thắng trận đấu.)",
+    "ifType1": "Thường: IF + S + PRESENT SIMPLE, S + WILL / CAN / MAY + V_BARE",
+    "ifType2": "Thường: IF + S + PAST SIMPLE, S + WOULD / COULD / MIGHT + V_BARE",
+    "ifType3": "Thường: IF + S + PAST PERFECT, S + WOULD / COULD / MIGHT + HAVE + V3/VED",
     "ifEquivalents": "<code>IF</code> = <code>AS LONG AS</code> = <code>ASSUMING</code> = <code>PROVIDING THAT</code> = <code>SUPPOSING</code> + <code>S + V</code> <i>(đứng đầu câu)</i><br/><code>IF (NOT)</code> = <code>UNLESS + S + V</code> <i>(đứng đầu câu)</i>"
   },
   "commonTraps": [
@@ -686,7 +694,8 @@
         "ex_14",
         "ex_15",
         "ex_03"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/abd562deb4d8.mp3"
     },
     {
       "id": "unit-14-conditionals-and-inversion-ml-02",
@@ -701,7 +710,8 @@
         "ex_20",
         "ex_11",
         "ex_18"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/ac81c1c84183.mp3"
     },
     {
       "id": "unit-14-conditionals-and-inversion-ml-03",
@@ -716,7 +726,8 @@
         "ex_10",
         "ex_16",
         "ex_02"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/84e439033958.mp3"
     },
     {
       "id": "unit-14-conditionals-and-inversion-ml-04",
@@ -730,7 +741,8 @@
         "ex_01",
         "ex_12",
         "ex_04"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/d8308d6653c9.mp3"
     }
   ]
 }

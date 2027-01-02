@@ -25,6 +25,24 @@ from pathlib import Path
 from typing import Any
 
 DEFAULT_GRAMMAR_DIR = Path("assets/data/grammar")
+MAX_CORE_CONCEPT_CHARS = 380
+MAX_FORMULA_CHARS = 140
+MAX_EXTRA_GUIDE_CHARS = 650
+_BASE_UNIT_KEYS = frozenset(
+    {
+        "unitId",
+        "title",
+        "category",
+        "level",
+        "kind",
+        "coreConcept",
+        "contrastMatrix",
+        "formulas",
+        "commonTraps",
+        "microLessons",
+        "exercises",
+    }
+)
 
 ACRONYM_LIST: tuple[str, ...] = (
     "HTHTTD",
@@ -191,6 +209,35 @@ def audit_unit(unit: dict[str, Any]) -> dict[str, Any]:
             - dup_penalty,
         )
 
+    # Theory length gates (anti-wall-of-text)
+    core_concept_len = len(_strip_html(str(unit.get("coreConcept") or "")))
+    formulas_map = unit.get("formulas") if isinstance(unit.get("formulas"), dict) else {}
+    long_formulas = sum(
+        1 for v in formulas_map.values() if len(_strip_html(str(v))) > MAX_FORMULA_CHARS
+    )
+    long_extra_guides = sum(
+        1
+        for k, v in unit.items()
+        if k not in _BASE_UNIT_KEYS
+        and isinstance(v, str)
+        and len(_strip_html(v)) > MAX_EXTRA_GUIDE_CHARS
+    )
+    length_penalty = 0.0
+    if core_concept_len > MAX_CORE_CONCEPT_CHARS:
+        length_penalty += 2.0
+        findings.append(
+            f"coreConcept length={core_concept_len} (>{MAX_CORE_CONCEPT_CHARS})"
+        )
+    if long_formulas > 0:
+        length_penalty += min(3.0, long_formulas * 0.5)
+        findings.append(f"formulas exceeding {MAX_FORMULA_CHARS} chars: {long_formulas}")
+    if long_extra_guides > 0:
+        length_penalty += min(3.0, long_extra_guides * 1.0)
+        findings.append(
+            f"extraGuides exceeding {MAX_EXTRA_GUIDE_CHARS} chars: {long_extra_guides}"
+        )
+    cog_score = max(0.0, cog_score - length_penalty)
+
     # 2. Beginner Clarity (0-20)
     acronym_hits: list[str] = []
     for path, text in _collect_text_blobs_for_clarity(unit):
@@ -338,6 +385,9 @@ def audit_unit(unit: dict[str, Any]) -> dict[str, Any]:
         "raw_title_count": raw_title_count,
         "duplicate_warmup_count": dup_warmup_count,
         "bare_letter_warmup_count": bare_letter_warmup_count,
+        "core_concept_len": core_concept_len,
+        "long_formulas": long_formulas,
+        "long_extra_guides": long_extra_guides,
         "axes": axes,
         "total": total,
         "findings": findings,
@@ -368,6 +418,11 @@ def audit_directory(grammar_dir: Path = DEFAULT_GRAMMAR_DIR) -> dict[str, Any]:
         "total_raw_titles": sum(u["raw_title_count"] for u in units),
         "total_duplicate_warmups": sum(u["duplicate_warmup_count"] for u in units),
         "total_bare_letter_warmups": sum(u["bare_letter_warmup_count"] for u in units),
+        "total_bloated_core": sum(
+            1 for u in units if u["core_concept_len"] > MAX_CORE_CONCEPT_CHARS
+        ),
+        "total_long_formulas": sum(u["long_formulas"] for u in units),
+        "total_long_extra_guides": sum(u["long_extra_guides"] for u in units),
         "average_total": avg_total,
         "average_axes": avg_axes,
         "min_unit_score": min((u["total"] for u in units), default=0.0),
@@ -391,7 +446,9 @@ def main() -> int:
         f"Units: {report['unit_count']} | In 3-6 cap: {report['units_in_3_6_cap']}/{report['unit_count']} | "
         f"Exercises: {report['total_exercises']} | Acronym: {report['total_acronym_hits']} | "
         f"DupTitles: {report['total_duplicate_titles']} | RawTitles: {report['total_raw_titles']} | "
-        f"DupWarmups: {report['total_duplicate_warmups']} | BareLetter: {report['total_bare_letter_warmups']}"
+        f"DupWarmups: {report['total_duplicate_warmups']} | BareLetter: {report['total_bare_letter_warmups']} | "
+        f"BloatedCore: {report['total_bloated_core']} | LongFormulas: {report['total_long_formulas']} | "
+        f"LongGuides: {report['total_long_extra_guides']}"
     )
     print(
         f"Average: {report['average_total']:.2f}/100 (min {report['min_unit_score']:.2f}, max {report['max_unit_score']:.2f}) | "

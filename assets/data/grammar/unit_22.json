@@ -4,28 +4,30 @@
   "category": "causative_verbs",
   "level": 3,
   "kind": "lesson",
-  "coreConcept": "Để xử lý nhanh mọi câu Thể cầu khiến (<i>Causative Verbs</i>) trong TOEIC Part 5/6, chỉ cần đi đúng quy trình 2 bước: nhìn <b>động từ cầu khiến</b> và kiểm tra <b>tân ngữ là Người hay Vật</b>.<br/><br/>1. <b>Cầu khiến Chủ động (Tân ngữ là NGƯỜI / đơn vị trực tiếp thực hiện)</b>:<br/>- Nhóm đi với <code>V_bare</code> (nguyên mẫu không <i>to</i>): <b>have</b> (nhờ/thuê/giao việc theo thẩm quyền), <b>make</b> (bắt buộc), <b>let</b> (cho phép).<br/>- Nhóm bắt buộc có <code>to-V</code>: <b>get</b> (thuyết phục/xoay xở để ai làm gì).<br/>- Nhóm linh hoạt: <b>help</b> + Người + <code>V_bare</code> hoặc <code>to-V</code> (cả hai đều đúng trong TOEIC).<br/><br/>2. <b>Cầu khiến Bị động (Tân ngữ là VẬT / việc chịu tác động)</b>:<br/>- Công thức chung cho cả hai động từ: <code>S + have / get + Vật + V3/ed</code>. Chỉ cần thấy tân ngữ sau <i>have/get</i> là vật, hồ sơ, thiết bị, chọn ngay <b>V3/ed</b>.<br/>- Sắc thái phụ của <code>have + Vật + V3/ed</code>: ngoài nghĩa \"nhờ/thuê làm xong việc gì\", còn diễn tả <b>sự cố ngoài ý muốn</b> (ví dụ: bị giữ hàng, bị hỏng thiết bị).<br/><br/>3. <b>Quy tắc Bị động của Make và Let (Trọng tâm bẫy Part 5)</b>:<br/>- <code>make</code> ở câu chủ động đi với <code>V_bare</code>, nhưng sang bị động <code>be made</code> thì <b>bắt buộc trả lại <i>to</i></b>: <code>S + be made + to-V</code>.<br/>- <code>let</code> không dùng dạng bị động trực tiếp trong văn phong chuẩn TOEIC; thay bằng <code>S + be allowed / permitted + to-V</code>.",
+  "coreConcept": "<b>Nguyên lý thể cầu khiến:</b> Xác định tân ngữ tự làm (chủ động) hay bị tác động (bị động).<br/>• <b>Chủ động:</b> <code>have / make / let + người + V0</code>; <code>get + người + to V0</code>.<br/>• <b>Bị động:</b> <code>have / get + vật + V3/ed</code>.<br/>• <b>Bị động của <code>make</code>:</b> <code>be made to + V0</code>.",
   "contrastMatrix": {
     "left": {
       "example": "The director had the intern prepare the slides. / She got the vendor to sign the NDA.",
       "meaning": "Giám đốc giao thực tập sinh chuẩn bị slide. / Cô ấy thuyết phục nhà cung cấp ký NDA.",
       "nature": "Tân ngữ là NGƯỜI/ĐƠN VỊ trực tiếp làm: have/make/let + Người + V_bare; riêng get + Người + to-V.",
       "subtitle": "Tân ngữ = Người thực hiện",
-      "title": "Cầu khiến Chủ động"
+      "title": "Cầu khiến Chủ động",
+      "exampleAudioUrl": "toeic/grammar/examples/b5ae63a8fed7.mp3"
     },
     "right": {
       "example": "The director had the slides prepared. / She got the NDA signed before noon.",
       "meaning": "Giám đốc nhờ chuẩn bị xong bộ slide. / Cô ấy lo xong việc ký NDA trước trưa.",
       "nature": "Tân ngữ là VẬT/VIỆC chịu tác động (không cần nêu người làm): have/get + Vật + V3/ed.",
       "subtitle": "Tân ngữ = Vật được xử lý",
-      "title": "Cầu khiến Bị động"
+      "title": "Cầu khiến Bị động",
+      "exampleAudioUrl": "toeic/grammar/examples/2a2bbacb3a1f.mp3"
     }
   },
   "formulas": {
-    "activeBareInfinitive": "<b>Công thức:</b> <code>S + have / make / let + O (Người) + V_bare</code><br/>- <b>Have</b> (giao việc, thuê theo chuyên môn): <i>We had the IT specialist install the patch.</i><br/>- <b>Make</b> (bắt buộc, ép buộc): <i>The policy makes employees submit receipts.</i><br/>- <b>Let</b> (cho phép): <i>Management let staff work remotely on Fridays.</i>",
-    "activeToInfinitive": "<b>Công thức chuẩn với Get:</b> <code>S + get + O (Người) + to-V</code> (bắt buộc có <i>to</i>)<br/>- <i>The sales lead got the client to renew the contract.</i><br/><b>Mở rộng với Help:</b> <code>S + help + O + V_bare / to-V</code><br/>- <i>The dashboard helps analysts (to) track inventory faster.</i>",
-    "passiveCausative": "<b>Công thức:</b> <code>S + have / get + O (Vật) + V3/ed (+ by Agent)</code><br/>- <b>Nhờ/thuê làm xong:</b> <i>The branch will have the air conditioners serviced tomorrow.</i><br/>- <b>Gặp sự cố ngoài ý muốn (chỉ dùng Have):</b> <i>The firm had three containers held at customs.</i>",
-    "passiveMakeAndLet": "<b>1. Bị động của Make:</b> <code>S + be made + to-V</code> (bắt buộc trả lại <i>to</i>)<br/>- <i>All applicants were made to complete a background check.</i><br/><b>2. Bị động thay thế của Let:</b> <code>S + be allowed / permitted + to-V</code><br/>- <i>Visitors are not permitted to enter the server room unescorted.</i> (Không dùng <i>be let enter</i>)."
+    "activeBareInfinitive": "<code>have / make / let + người + V0</code> (nhờ / bắt / cho phép ai tự làm gì)",
+    "activeToInfinitive": "<code>get + người + to V0</code> · <code>help + người + (to) V0</code> (thuyết phục / giúp ai làm gì)",
+    "passiveCausative": "<code>have / get + vật + V3/ed</code> (thuê/nhờ dịch vụ làm xong việc gì lên vật)",
+    "passiveMakeAndLet": "<code>S + be made to + V0</code> (bị bắt làm gì) · <code>S + be allowed to + V0</code> (được phép; không dùng be let)"
   },
   "commonTraps": [
     {
@@ -633,7 +635,8 @@
         "ex_01",
         "ex_02",
         "ex_03"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/b5ae63a8fed7.mp3"
     },
     {
       "id": "unit-22-causative-verbs-ml-02",
@@ -648,11 +651,12 @@
         "ex_11",
         "ex_05",
         "ex_17"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/2a2bbacb3a1f.mp3"
     },
     {
       "id": "unit-22-causative-verbs-ml-03",
-      "title": "Thể cầu khiến – Cơ bản",
+      "title": "Phân biệt have / make / let / get chủ động",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Thể cầu khiến.",
       "example": "Trong thời gian cải tạo văn phòng, ban quản lý sẽ cho phép nhân viên làm việc từ xa vào mỗi thứ Tư và thứ Sáu.",
       "exampleBreakdown": "Trong thời gian cải tạo văn phòng, ban quản lý sẽ cho phép nhân viên làm việc từ xa vào mỗi thứ Tư và thứ Sáu. · Dấu hiệu: Động từ cầu khiến will let + tân ngữ chỉ người staff .",
@@ -662,11 +666,12 @@
         "ex_04",
         "ex_08",
         "ex_09"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/3f55c62773a7.mp3"
     },
     {
       "id": "unit-22-causative-verbs-ml-04",
-      "title": "Thể cầu khiến – Nhận diện dấu hiệu",
+      "title": "Thể bị động cầu khiến & be made to V0",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Thể cầu khiến.",
       "example": "Chi nhánh khu vực đã cho thay thế toàn bộ số máy tính để bàn lỗi thời ở tầng bốn trong dịp cuối tuần.",
       "exampleBreakdown": "Chi nhánh khu vực đã cho thay thế toàn bộ số máy tính để bàn lỗi thời ở tầng bốn trong dịp cuối tuần. · Dấu hiệu: Động từ had + cụm danh từ chỉ vật all of its outdated desktop computers on the fourth floor .",
@@ -676,7 +681,8 @@
         "ex_10",
         "ex_12",
         "ex_13"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/d3457d623513.mp3"
     }
   ]
 }

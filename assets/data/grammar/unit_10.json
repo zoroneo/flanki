@@ -4,32 +4,34 @@
   "category": "word_formation",
   "level": 1,
   "kind": "lesson",
-  "coreConcept": "<b>1. Dạng Động từ (Verb) với To-be &amp; Ngoại động từ:</b><br/>- <code>Be + Adj gốc</code>: Diễn tả trạng thái, cảm xúc, tính chất chủ ngữ (<i>was hesitant</i>).<br/>- <code>Be + V-ing / V-ed</code>: Dùng cho thì tiếp diễn chủ động (<i>is acknowledging that...</i>) hoặc câu bị động (<i>can be filmed</i>).<br/>- <code>Verb + Noun</code>: Ngoại động từ cần danh từ làm tân ngữ trực tiếp phía sau (<i>obtain certification</i>, <i>record attendance</i>).<br/>- <code>Adv + Verb</code>: Trạng từ đứng trước bổ nghĩa cho động từ/phân từ trong cụm bị động hoặc hoàn thành (<i>have only been partially completed</i>, <i>are actively involved</i>).<br/><br/><b>2. Nguyên tắc ưu tiên chọn Tính từ (Adjective):</b><br/>Khi cần 1 tính từ, luôn ưu tiên chọn <b>tính từ gốc (Adj gốc)</b> trước; nếu không có tính từ gốc mới xét đến tính từ đuôi <code>-ing</code> hoặc <code>-ed</code>.<br/><br/><b>3. 3 Vị trí của Tính từ:</b><br/>- <b>Vị trí 1:</b> <code>(Mạo từ) + Adj + Noun</code> tạo thành Cụm danh từ (lưu ý mạo từ <code>a/an</code> đi với Adj nguyên mẫu, không đi với so sánh nhất).<br/>- <b>Vị trí 2:</b> <code>Adv + Adj</code> (<i>extremely beautiful</i>, <i>taste distinguishably different</i>).<br/>- <b>Vị trí 3:</b> Sau <b>12 Động từ trạng thái (V thái)</b> tự động dùng Tính từ theo quy tắc <code>V thái + Adj</code> hoặc <code>make / find / keep + O + Adj</code>.<br/><br/><b>4. 12 Động từ trạng thái (V thái / Linking Verbs) + ADJ:</b><br/>Ghi nhớ theo 4 cụm 3 từ:<br/>- <b>Cụm 1 (BE - BE - FE):</b> <code>to be</code>, <code>become</code>, <code>feel</code><br/>- <b>Cụm 2 (SE - RE - KE):</b> <code>seem</code>, <code>remain</code>, <code>keep</code><br/>- <b>Cụm 3 (MA - FI - A):</b> <code>make</code>, <code>find</code>, <code>appear</code><br/>- <b>Cụm 4 (LO - GO - PRO):</b> <code>look</code>, <code>go</code>, <code>prove</code><br/><br/><b>5. Quy tắc 10 Trạng từ đặc biệt (<code>so, too, how, more, most, very, as, less, still, quite</code>):</b><br/>Áp dụng công thức <code>10 ADV + ADV / ADJ</code>: nhìn động từ phía trước để quyết định — nếu là <b>động từ thường (VERB)</b> thì chọn <b>ADV</b>; nếu là <b>động từ trạng thái (V thái)</b> thì chọn <b>ADJ</b>.",
+  "coreConcept": "<b>Nguyên lý Động từ & Tính từ:</b> Kiểm tra câu đã có động từ chính chưa.<br/>• <b>Thiếu động từ chính:</b> Chia động từ đúng thì, chủ động/bị động.<br/>• <b>Trước danh từ / sau <code>be</code> & động từ trạng thái:</b> Chọn tính từ.<br/>• <b>Phân từ làm tính từ:</b> <code>V-ing</code> (gây cảm giác), <code>V3/ed</code> (bị tác động).",
   "contrastMatrix": {
     "left": {
       "example": "He works very <b>carefully</b>. / Contracts have only been <b>partially</b> completed.",
       "meaning": "Anh ấy làm việc rất cẩn thận. / Các hợp đồng mới chỉ hoàn thành một phần.",
       "nature": "Động từ thường diễn tả hành động cần Trạng từ (-ly) bổ nghĩa. Trong cụm bị động hoặc hoàn thành (<code>be / have been + Adv + V-ed/V3</code>), từ kẹp giữa cũng phải là Trạng từ bổ nghĩa cho phân từ.",
       "subtitle": "Bổ nghĩa hành động / phân từ",
-      "title": "Động từ thường (Action Verb) + ADV"
+      "title": "Động từ thường (Action Verb) + ADV",
+      "exampleAudioUrl": "toeic/grammar/examples/9027ac6ecde9.mp3"
     },
     "right": {
       "example": "She looks very <b>careful</b>. / The contract will become <b>effective</b> immediately.",
       "meaning": "Cô ấy trông rất cẩn thận. / Hợp đồng sẽ trở nên có hiệu lực ngay lập tức.",
       "nature": "12 V thái (<code>be, become, feel, seem, remain, keep, make, find, appear, look, go, prove</code>) nối chủ ngữ với Tính từ gốc (hoặc <code>V thái + O + ADJ</code>), không dùng Trạng từ.",
       "subtitle": "Mô tả trạng thái / tính chất chủ ngữ",
-      "title": "12 Động từ trạng thái (V thái) + ADJ"
+      "title": "12 Động từ trạng thái (V thái) + ADJ",
+      "exampleAudioUrl": "toeic/grammar/examples/1c5583bd4eb4.mp3"
     }
   },
   "formulas": {
     "bePlusBaseAdj": "<code>Be + Adj gốc</code><br/><i>Ví dụ:</i> Although Mr. Cho was <b>hesitant</b> about transferring to the Houston office...",
-    "bePlusVingOrVed": "<code>Be + V-ing</code> (Chủ động tiếp diễn) / <code>Be + V-ed/V3</code> (Bị động)<br/><i>Ví dụ:</i> Barsan Photo is <b>acknowledging</b> that... / ...so it can be <b>filmed</b> any day next week.",
+    "bePlusVingOrVed": "Be + V-ing (Chủ động tiếp diễn) / Be + V-ed/V3 (Bị động)",
     "verbPlusNoun": "<code>Verb (ngoại động từ) + Noun (tân ngữ)</code><br/><i>Ví dụ:</i> ...staff obtain <b>certification</b>... / Concert venues routinely record <b>attendance</b>...",
     "advPlusVerb": "<code>Be / Have been + Adv + V-ed/V3</code> (<code>Adv + Verb</code>)<br/><i>Ví dụ:</i> ...contracts have only been <b>partially</b> completed. / ...are <b>actively</b> involved in...",
     "adjPriorityRule": "<code>Ưu tiên chọn Tính từ gốc (Adj gốc) -&gt; nếu không có mới xét Adj -ing / -ed</code>",
     "adjInNounPhrase": "<code>(a/an/the) + Adj + Noun = Cụm danh từ</code><br/><i>Ví dụ:</i> a <b>remarkable</b> decrease, a <b>firm</b> grasp, <b>substantial</b> savings, a <b>secure</b> server",
     "advPlusAdj": "<code>Adv + Adj</code> (hoặc <code>V thái + Adv + Adj</code>)<br/><i>Ví dụ:</i> <b>extremely</b> beautiful / taste <b>distinguishably</b> different",
-    "linkingVerbsPlusAdj": "<code>V thái (be, become, feel, seem, remain, keep, make, find, appear, look, go, prove) + Adj</code><br/><i>Ví dụ:</i> ...will become <b>effective</b> immediately. / ...clients' records are <b>confidential</b>.",
+    "linkingVerbsPlusAdj": "V thái (be, become, feel, seem, remain, keep, make, find, appear, look, go, prove) + Adj",
     "makeFindKeepObjectAdj": "<code>make / find / keep + O + Adj</code><br/><i>Ví dụ:</i> ...makes it <b>impossible</b> to hold... / I find this test <b>difficult</b>.",
     "tenAdverbsRule": "<code>VERB thường + 10 ADV + ADV</code> | <code>V thái + 10 ADV + ADJ</code><br/><i>10 ADV:</i> <code>so, too, how, more, most, very, as, less, still, quite</code>"
   },
@@ -1139,7 +1141,8 @@
         "ex_01",
         "ex_02",
         "ex_04"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/9027ac6ecde9.mp3"
     },
     {
       "id": "unit-10-word-form-verbs-adjectives-ml-02",
@@ -1153,7 +1156,8 @@
         "ex_05",
         "ex_07",
         "ex_08"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/1c5583bd4eb4.mp3"
     },
     {
       "id": "unit-10-word-form-verbs-adjectives-ml-03",
@@ -1168,7 +1172,8 @@
         "ex_17",
         "ex_20",
         "ex_31"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/301b629c27ed.mp3"
     },
     {
       "id": "unit-10-word-form-verbs-adjectives-ml-04",
@@ -1182,7 +1187,8 @@
         "ex_09",
         "ex_10",
         "ex_11"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/debb6cfa729b.mp3"
     },
     {
       "id": "unit-10-word-form-verbs-adjectives-ml-05",
@@ -1196,7 +1202,8 @@
         "ex_06",
         "ex_12",
         "ex_13"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/011fbf2d0189.mp3"
     }
   ]
 }

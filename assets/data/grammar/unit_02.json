@@ -4,21 +4,23 @@
   "category": "voice",
   "level": 1,
   "kind": "lesson",
-  "coreConcept": "<b>1. Bản chất & Công thức cốt lõi:</b><br/>Cấu trúc cốt lõi của thể bị động luôn là <code>BE + V3/Ved</code> (trong đó động từ <i>be</i> chia theo thì tương ứng của câu).<br/><br/><b>2. Phân loại 2 nhóm thì Bị động:</b><br/>- <b>Nhóm I — Bị động thì Đơn:</b> Dùng <code>BE + V3/Ved</code> (Hiện tại đơn, Quá khứ đơn, Tương lai đơn, Hiện tại hoàn thành, Quá khứ hoàn thành, Tương lai hoàn thành — các thì hoàn thành có thêm <b>BEEN</b> trước V3/Ved).<br/>- <b>Nhóm II — Bị động thì Tiếp diễn:</b> Chèn thêm <b>BEING</b> trước <code>V3/Ved</code> (<code>BE + BEING + V3/Ved</code>).<br/><br/><b>3. Cách nhận biết Chủ động vs. Bị động (mẹo TOEIC):</b><br/>- <b>V chủ động + Object</b> (phía sau <b>có</b> Tân ngữ). Ví dụ: <code>A man is purchasing an item.</code><br/>- <b>V bị động</b> (phía sau <b>không có</b> Tân ngữ). Ví dụ: <code>An item is being purchased.</code><br/><br/><b>4. Thành phần theo sau động từ bị động:</b><br/>- Theo sau bởi tác nhân (<code>by</code>): <code>BE + V3/Ved + by somebody/something</code>. Ví dụ: <code>A renovation project has been postponed by the CEO's decision.</code><br/>- Theo sau bởi <code>to V</code> hoặc cụm giới từ: <code>BE + V3/Ved + to V / giới từ + something</code>. Ví dụ: <code>I am allowed to telecommute as long as I can finish all remaining tasks on time.</code>",
+  "coreConcept": "<b>Nguyên lý bị động:</b> Nhìn tân ngữ sau chỗ trống để quyết định Chủ động hay Bị động.<br/>• <b>Công thức gốc:</b> <code>be + V3/ed</code> (giữ nguyên thì của câu gốc).<br/>• <b>Mẹo TOEIC:</b> Sau chỗ trống không có tân ngữ hoặc có <code>by</code> → ưu tiên Bị động.<br/>• <b>Ngoại lệ:</b> Nội động từ (<code>happen, arrive, occur</code>) không chia bị động.",
   "contrastMatrix": {
     "left": {
       "example": "A man is purchasing an item.",
       "meaning": "Một người đàn ông đang mua một món đồ (phía sau động từ có tân ngữ 'an item').",
       "nature": "Chủ ngữ thực hiện hành động; phía sau động từ CÓ Tân ngữ (Object).",
       "subtitle": "V chủ động + Object",
-      "title": "Thể Chủ động (Active Voice)"
+      "title": "Thể Chủ động (Active Voice)",
+      "exampleAudioUrl": "toeic/grammar/examples/a8ac5ce111bc.mp3"
     },
     "right": {
       "example": "An item is being purchased by a customer.",
       "meaning": "Một món đồ đang được mua bởi một khách hàng (phía sau không có tân ngữ trực tiếp).",
       "nature": "Chủ ngữ chịu tác động của hành động; phía sau động từ KHÔNG có Tân ngữ (thường theo sau bởi by / to V / giới từ).",
       "subtitle": "BE + (BEING) + V3/Ved",
-      "title": "Thể Bị động (Passive Voice)"
+      "title": "Thể Bị động (Passive Voice)",
+      "exampleAudioUrl": "toeic/grammar/examples/aacd9f1ae004.mp3"
     }
   },
   "formulas": {
@@ -1168,7 +1170,8 @@
         "ex_37",
         "ex_28",
         "ex_01"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/a8ac5ce111bc.mp3"
     },
     {
       "id": "unit-02-passive-voice-ml-02",
@@ -1183,7 +1186,8 @@
         "ex_34",
         "ex_36",
         "ex_02"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/aacd9f1ae004.mp3"
     },
     {
       "id": "unit-02-passive-voice-ml-03",
@@ -1197,7 +1201,8 @@
         "ex_14",
         "ex_04",
         "ex_22"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/af2f47e9e7f5.mp3"
     },
     {
       "id": "unit-02-passive-voice-ml-04",
@@ -1212,7 +1217,8 @@
         "ex_30",
         "ex_41",
         "ex_23"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/bfd11e6c064d.mp3"
     },
     {
       "id": "unit-02-passive-voice-ml-05",
@@ -1226,7 +1232,8 @@
         "ex_07",
         "ex_03",
         "ex_06"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/d0d664e04d01.mp3"
     }
   ]
 }

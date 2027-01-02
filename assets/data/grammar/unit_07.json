@@ -4,27 +4,29 @@
   "category": "verb_forms",
   "level": 1,
   "kind": "lesson",
-  "coreConcept": "<b>1. Nhóm 1: Động từ & cụm từ bắt buộc theo sau là <code>V-ing</code></b><br/>Gồm 41 động từ và cụm cố định thường gặp: <code>avoid, admit, advise, appreciate, complete, consider, delay, deny, discuss, enjoy, finish, keep, mention, mind, miss, postpone, practice, quit, recall, recommend, suggest, can't help, can't stand, It is no use/good, Would you mind, be used to, be/get accustomed to, be busy, be worth, look forward to, have difficulty/fun/trouble, have a difficult time</code>.<br/>Mở rộng: <code>go + V-ing</code>, <code>giới từ (in, on, at...) + V-ing</code>, <code>without + V-ing</code>.<br/><i>Ví dụ:</i> We should avoid <b>playing</b> with him.<br/><br/><b>2. Nhóm 2: Động từ theo sau là <code>To-V</code></b><br/>Gồm 34 động từ chỉ ý định, kế hoạch, mong muốn, cam kết: <code>afford, agree, appear, arrange, ask, decide, demand, deserve, expect, fail, hesitate, hope, learn, manage, mean, need, offer, plan, prepare, pretend, promise, refuse, seem, struggle, threaten, volunteer, wait, want, wish</code>.<br/><i>Ví dụ:</i> We agree <b>to start</b> early.<br/><br/><b>3. Nhóm 3: Động từ + Tân ngữ (<code>O</code>) + <code>To-V</code></b><br/>Gồm 26 động từ tác động lên người khác: <code>advise, allow, ask, beg, cause, challenge, convince, dare, encourage, expect, forbid, force, hire, instruct, invite, need, order, permit, persuade, remind, require, teach, tell, urge, want, warn</code>.<br/><i>Ví dụ:</i> She allowed me <b>to use</b> her car.<br/><br/><b>4. Nhóm đặc biệt: Động từ tri giác, V nguyên mẫu không to (<code>V bare</code>) & thể sai khiến</b><br/>- <b>Động từ tri giác</b> (<code>see, watch, look at, listen to, smell, notice, observe, hear, feel, taste</code>) + <code>O + V(bare)</code> (chứng kiến toàn bộ) hoặc <code>V-ing</code> (đang diễn ra).<br/>- <b>Cụm theo sau bởi <code>V(bare)</code>:</b> <code>nothing but</code>, <code>cannot but</code>, <code>would rather</code> (<i>We would rather work than play</i>), <code>had better</code> (<i>You had better work</i>).<br/>- <b>Sai khiến chủ động:</b> <code>let / make / have / help + SB + V(bare)</code> (riêng <code>help</code> dùng được cả <code>V(bare)</code> và <code>to-V</code>); khác với <code>get + SB + to-V</code>.<br/>- <b>Sai khiến bị động (tân ngữ chỉ vật):</b> <code>have / get + STH + V3/ed</code> (<i>I had my suitcase <b>carried</b> by my brother</i>).",
+  "coreConcept": "<b>Nguyên lý dạng động từ:</b> Học thuộc động từ chính phía trước quyết định theo sau là <code>V-ing</code> hay <code>to V0</code>.<br/>• <b>Sau giới từ / làm chủ ngữ:</b> Luôn dùng <code>V-ing</code>.<br/>• <b>Chỉ mục đích / sau tính từ:</b> Dùng <code>to V0</code>.<br/>• <b>Cẩn thận <code>to</code> là giới từ:</b> <code>look forward to, be committed to + V-ing</code>.",
   "contrastMatrix": {
     "left": {
       "example": "We should avoid <b>playing</b> with him. / I look forward to <b>hearing</b> from you.",
       "meaning": "Diễn tả hành động như một danh từ, dùng sau nhóm động từ chỉ sự yêu/ghét/tránh né, sau giới từ và các cụm có \"to\" là giới từ.",
       "nature": "Đóng vai trò như danh từ; đi sau 41 động từ/cụm cố định và mọi giới từ.",
       "subtitle": "Danh động từ (V-ing)",
-      "title": "Gerund (V-ing)"
+      "title": "Gerund (V-ing)",
+      "exampleAudioUrl": "toeic/grammar/examples/41d15164a4b4.mp3"
     },
     "right": {
       "example": "We agree <b>to start</b> early. / She allowed me <b>to use</b> her car.",
       "meaning": "Diễn tả mục đích, ý định, kế hoạch tương lai hoặc tác động yêu cầu tân ngữ thực hiện hành động.",
       "nature": "Chỉ ý định, kế hoạch, cam kết hoặc hành động có tân ngữ (O) tác động.",
       "subtitle": "Động từ nguyên mẫu có to (To-V)",
-      "title": "Infinitive (To-V / O + To-V)"
+      "title": "Infinitive (To-V / O + To-V)",
+      "exampleAudioUrl": "toeic/grammar/examples/87c9eda11755.mp3"
     }
   },
   "formulas": {
     "gerundPattern": "<code>V1 (avoid, enjoy, suggest, consider...) + V-ing</code><br/><code>Giới từ (in, on, at, for, without, look forward to, be used to...) + V-ing</code>",
     "infinitivePattern": "<code>V1 (agree, decide, plan, expect, refuse...) + to-V</code><br/><code>V1 (allow, advise, encourage, require, remind...) + O + to-V</code>",
-    "bareInfinitivePattern": "<b>Động từ tri giác</b> (<code>see, hear, watch, feel, notice...</code>) + <code>O + V(bare) / V-ing</code><br/><b>Cụm cố định:</b> <code>would rather / had better / cannot but / nothing but + V(bare)</code>",
+    "bareInfinitivePattern": "Động từ tri giác (see, hear, watch, feel, notice...) + O + V(bare) / V-ing",
     "causativePattern": "<b>Chủ động (chỉ người):</b> <code>let / make / have / help + SB + V(bare)</code> | <code>get + SB + to-V</code><br/><b>Bị động (chỉ vật):</b> <code>have / get + STH + V3/ed</code>"
   },
   "commonTraps": [
@@ -832,11 +834,11 @@
       "id": "ex_28"
     }
   ],
-  "gerundsInfinitivesGuide": "<b>Bảng Động Từ V-ing, To-Verb & O + To-Verb (Gerunds and Infinitives)</b><br/><table><thead><tr><th>STT</th><th>Nhóm 1: Động từ + V-ing</th><th>Nhóm 2: Động từ + To-V</th><th>Nhóm 3: Động từ + O + To-V</th></tr></thead><tbody><tr><td>1</td><td>avoid (tránh)</td><td>afford (đủ khả năng)</td><td>advise (khuyên)</td></tr><tr><td>2</td><td>admit (thừa nhận)</td><td>agree (đồng ý)</td><td>allow (cho phép)</td></tr><tr><td>3</td><td>advise (khuyên nhủ)</td><td>appear (xuất hiện)</td><td>ask (yêu cầu)</td></tr><tr><td>4</td><td>appreciate (đánh giá cao)</td><td>arrange (sắp xếp)</td><td>beg (van xin)</td></tr><tr><td>5</td><td>complete (hoàn thành)</td><td>ask (hỏi, yêu cầu)</td><td>cause (gây ra)</td></tr><tr><td>6</td><td>consider (xem xét)</td><td>beg (nài nỉ)</td><td>challenge (thách thức)</td></tr><tr><td>7</td><td>delay (trì hoãn)</td><td>care (chăm sóc)</td><td>convince (thuyết phục)</td></tr><tr><td>8</td><td>deny (từ chối, phủ nhận)</td><td>claim (đòi hỏi)</td><td>dare (dám, thách)</td></tr><tr><td>9</td><td>discuss (thảo luận)</td><td>consent (bằng lòng)</td><td>encourage (khuyến khích)</td></tr><tr><td>10</td><td>dislike (không thích)</td><td>decide (quyết định)</td><td>expect (mong đợi)</td></tr><tr><td>11</td><td>enjoy (thích)</td><td>demand (yêu cầu)</td><td>forbid (cấm)</td></tr><tr><td>12</td><td>finish (hoàn thành)</td><td>deserve (xứng đáng)</td><td>force (ép buộc)</td></tr><tr><td>13</td><td>keep (tiếp tục)</td><td>expect (mong đợi)</td><td>hire (thuê)</td></tr><tr><td>14</td><td>mention (đề cập)</td><td>fail (thất bại)</td><td>instruct (hướng dẫn)</td></tr><tr><td>15</td><td>mind (phiền, ngại)</td><td>hesitate (do dự)</td><td>invite (mời)</td></tr><tr><td>16</td><td>miss (nhớ, bỏ lỡ)</td><td>hope (hy vọng)</td><td>need (cần)</td></tr><tr><td>17</td><td>postpone (trì hoãn)</td><td>learn (học)</td><td>order (ra lệnh)</td></tr><tr><td>18</td><td>practice (luyện tập)</td><td>manage (xoay xở, sắp xếp)</td><td>permit (cho phép)</td></tr><tr><td>19</td><td>quit (nghỉ, thôi)</td><td>mean (có ý định)</td><td>persuade (thuyết phục)</td></tr><tr><td>20</td><td>recall (nhắc nhớ, nhớ)</td><td>need (cần)</td><td>remind (nhắc nhở)</td></tr><tr><td>21</td><td>recollect (nhớ ra)</td><td>offer (đề nghị)</td><td>require (đòi hỏi)</td></tr><tr><td>22</td><td>recommend (đề xuất, khuyên)</td><td>plan (lên kế hoạch)</td><td>teach (dạy)</td></tr><tr><td>23</td><td>resent (bực tức)</td><td>prepare (chuẩn bị)</td><td>tell (bảo, nói)</td></tr><tr><td>24</td><td>resist (kháng cự)</td><td>pretend (giả vờ)</td><td>urge (thúc giục)</td></tr><tr><td>25</td><td>risk (rủi ro)</td><td>promise (hứa)</td><td>want (muốn)</td></tr><tr><td>26</td><td>suggest (đề nghị)</td><td>refuse (từ chối)</td><td>warn (báo trước)</td></tr><tr><td>27</td><td>tolerate (tha thứ, chịu đựng)</td><td>seem (dường như)</td><td>—</td></tr><tr><td>28</td><td>understand (hiểu)</td><td>struggle (đấu tranh)</td><td>—</td></tr><tr><td>29</td><td>can't help (không thể nhịn/tránh được)</td><td>swear (thề)</td><td>—</td></tr><tr><td>30</td><td>can't stand (không thể chịu được)</td><td>threaten (đe dọa)</td><td>—</td></tr><tr><td>31</td><td>can't bear (không thể chịu được)</td><td>volunteer (tình nguyện)</td><td>—</td></tr><tr><td>32</td><td>It is no use (vô ích)</td><td>wait (đợi)</td><td>—</td></tr><tr><td>33</td><td>It is no good (vô ích)</td><td>want (muốn)</td><td>—</td></tr><tr><td>34</td><td>Would you mind...? (có làm phiền không?)</td><td>wish (mong)</td><td>—</td></tr><tr><td>35</td><td>be used to (quen với)</td><td>—</td><td>—</td></tr><tr><td>36</td><td>be / get accustomed to (dần quen với)</td><td>—</td><td>—</td></tr><tr><td>37</td><td>be busy (bận rộn)</td><td>—</td><td>—</td></tr><tr><td>38</td><td>be worth (xứng đáng)</td><td>—</td><td>—</td></tr><tr><td>39</td><td>look forward to (trông mong)</td><td>—</td><td>—</td></tr><tr><td>40</td><td>have difficulty / fun / trouble (gặp khó khăn / vui / rắc rối)</td><td>—</td><td>—</td></tr><tr><td>41</td><td>have a difficult time (có khoảng thời gian khó khăn)</td><td>—</td><td>—</td></tr><tr><td>42</td><td>go + V-ing (đi làm gì)</td><td>—</td><td>—</td></tr><tr><td>43</td><td>Preposition (in, on, at...) + V-ing</td><td>—</td><td>—</td></tr><tr><td>44</td><td>without + V-ing (mà không)</td><td>—</td><td>—</td></tr></tbody></table>",
+  "gerundsInfinitivesGuide": "<b>Bảng rút gọn V-ing vs to V0 hay gặp TOEIC:</b><br/>• <b>+ V-ing:</b> avoid, consider, delay, deny, enjoy, finish, keep, mention, mind, postpone, practice, recommend, risk, suggest.<br/>• <b>+ to V0:</b> afford, agree, arrange, decide, demand, expect, fail, intend, manage, offer, plan, promise, refuse, seem, wish.<br/>• <b>+ Tân ngữ + to V0:</b> advise, allow, ask, enable, encourage, invite, permit, remind, require, tell, warn.<br/>• <b>Cụm \"to\" là giới từ (+ V-ing):</b> look forward to, object to, be committed to, be dedicated to, be used to, contribute to.",
   "microLessons": [
     {
       "id": "unit-07-gerunds-and-infinitives-ml-01",
-      "title": "Danh động từ & Động từ nguyên mẫu – Cơ bản",
+      "title": "Danh động từ (V-ing) sau động từ & giới từ",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Danh động từ & Động từ nguyên mẫu.",
       "example": "Chiến lược mới do chính phủ triển khai nhằm mục đích thúc đẩy tăng trưởng kinh tế địa phương.",
       "exampleBreakdown": "Chiến lược mới do chính phủ triển khai nhằm mục đích thúc đẩy tăng trưởng kinh tế địa phương. · Dấu hiệu: is intended _________ local economic growth",
@@ -847,11 +849,12 @@
         "ex_12",
         "ex_20",
         "ex_22"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/fc54fb6892cc.mp3"
     },
     {
       "id": "unit-07-gerunds-and-infinitives-ml-02",
-      "title": "Danh động từ & Động từ nguyên mẫu – Nhận diện dấu hiệu",
+      "title": "Động từ nguyên mẫu (to V0) & cấu trúc mục đích",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Danh động từ & Động từ nguyên mẫu.",
       "example": "Không ai có thể tránh khỏi việc bị ảnh hưởng bởi quảng cáo.",
       "exampleBreakdown": "Không ai có thể tránh khỏi việc bị ảnh hưởng bởi quảng cáo. · Dấu hiệu: avoid + V-ing; cụm bị động \"by advertisements\"",
@@ -861,11 +864,12 @@
         "ex_01",
         "ex_02",
         "ex_03"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/7e63e3de4a76.mp3"
     },
     {
       "id": "unit-07-gerunds-and-infinitives-ml-03",
-      "title": "Danh động từ & Động từ nguyên mẫu – Bẫy thường gặp",
+      "title": "Động từ đi kèm tân ngữ + to V0",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Danh động từ & Động từ nguyên mẫu.",
       "example": "Trung tâm Truyền thông IE chịu trách nhiệm quảng bá các hoạt động của Câu lạc bộ Tiếp thị tới các thành viên và công chúng.",
       "exampleBreakdown": "Trung tâm Truyền thông IE chịu trách nhiệm quảng bá các hoạt động của Câu lạc bộ Tiếp thị tới các thành viên và công chúng. · Dấu hiệu: responsible for _____ the Marketing Club activities",
@@ -875,11 +879,12 @@
         "ex_04",
         "ex_05",
         "ex_07"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/c4c8aef5e3e9.mp3"
     },
     {
       "id": "unit-07-gerunds-and-infinitives-ml-04",
-      "title": "Danh động từ & Động từ nguyên mẫu – Ứng dụng câu dài",
+      "title": "Cụm \"to\" là giới từ bắt buộc + V-ing",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Danh động từ & Động từ nguyên mẫu.",
       "example": "Chiến dịch tiếp thị kỹ thuật số thành công đã giúp Fossler Electronics ổn định biên lợi nhuận của mình.",
       "exampleBreakdown": "Chiến dịch tiếp thị kỹ thuật số thành công đã giúp Fossler Electronics ổn định biên lợi nhuận của mình. · Dấu hiệu: helped Fossler Electronics ______ its profit margins",
@@ -889,11 +894,12 @@
         "ex_17",
         "ex_25",
         "ex_08"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/8cc7f2d960a4.mp3"
     },
     {
       "id": "unit-07-gerunds-and-infinitives-ml-05",
-      "title": "Danh động từ & Động từ nguyên mẫu – Tổng hợp nhanh",
+      "title": "Động từ đổi nghĩa giữa V-ing và to V0",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Danh động từ & Động từ nguyên mẫu.",
       "example": "Sau khi giới thiệu bản thân với khách hàng, Mary Evans bắt đầu bài thuyết trình về hệ thống quản lý thoát nước mới.",
       "exampleBreakdown": "Sau khi giới thiệu bản thân với khách hàng, Mary Evans bắt đầu bài thuyết trình về hệ thống quản lý thoát nước mới. · Dấu hiệu: \"After _______ herself to the clients, Mary Evans...\"",
@@ -903,7 +909,8 @@
         "ex_10",
         "ex_19",
         "ex_09"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/61768cd199a5.mp3"
     }
   ]
 }

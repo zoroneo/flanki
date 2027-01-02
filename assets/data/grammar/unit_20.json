@@ -4,28 +4,30 @@
   "category": "questions",
   "level": 2,
   "kind": "lesson",
-  "coreConcept": "Trong đề thi TOEIC (đặc biệt Part 2, Part 5 và Part 6), chuyên đề <b>Questions & Tag Questions</b> kiểm tra phản xạ nhận diện cấu trúc câu hỏi, trật tự từ trong mệnh đề danh ngữ và quy tắc đối ứng phần đuôi. Để xử lý nhanh trong 5–10 giây, cần nắm vững 4 nguyên tắc thực chiến sau:<br/><br/>1. <b>Câu hỏi trực tiếp (Direct Questions) vs. Câu hỏi gián tiếp (Indirect Questions)</b>:<br/>- <b>Câu hỏi trực tiếp</b>: Đảo trợ động từ lên trước chủ ngữ theo khung <code>(Wh-word) + Aux + S + V</code> (ví dụ: <i>Where did the auditor review the invoices?</i>).<br/>- <b>Câu hỏi gián tiếp</b>: Khi đứng sau cụm mở đầu lịch sự hoặc động từ tường thuật (<i>Could you tell me, Do you know, Please inform us, I wonder, Let me know</i>), phần sau trở thành mệnh đề tân ngữ nên phải giữ trật tự xuôi <code>Wh-word / if / whether + S + V</code>, tuyệt đối không đảo ngữ và không mượn <i>do/does/did</i> (ví dụ: <i>Please inform us when the shipment will arrive</i>).<br/><br/>2. <b>Câu hỏi Chủ ngữ (Subject Questions) vs. Câu hỏi Tân ngữ (Object Questions)</b>:<br/>- Khi <i>Who, What, Which</i> đóng vai trò <b>chủ ngữ</b> thực hiện hành động, câu không mượn trợ động từ <i>do/does/did</i> mà chia động từ trực tiếp ngay sau từ để hỏi, mặc định số ít nếu chưa rõ số lượng (ví dụ: <i>Who approved the travel reimbursement?</i>).<br/>- Khi từ để hỏi đóng vai trò <b>tân ngữ</b>, bắt buộc phải đảo trợ động từ trước chủ ngữ (ví dụ: <i>Whom did the committee appoint as chairperson?</i>).<br/><br/>3. <b>Nguyên tắc vàng của Câu hỏi đuôi (Tag Questions)</b>:<br/>- <b>Đảo cực tính</b>: Mệnh đề chính khẳng định đi với đuôi phủ định; mệnh đề chính phủ định đi với đuôi khẳng định (ví dụ: <i>The merger went smoothly, didn't it?</i>).<br/>- <b>Bán phủ định</b>: Các từ mang nghĩa phủ định như <i>hardly, seldom, rarely, barely, scarcely, never, little, few, nobody, nothing, neither</i> khiến cả mệnh đề mang nghĩa phủ định, nên phần đuôi phải ở dạng <b>khẳng định</b> (ví dụ: <i>Little progress was made, was it?</i>).<br/>- <b>Đại từ ở phần đuôi</b>: Luôn dùng đại từ nhân xưng (<i>he, she, it, they, we, you, I</i>) hoặc <i>there</i>, tuyệt đối không lặp lại danh từ riêng hay <i>this/that/these/those</i> (<i>This/That</i> đổi thành <code>it</code>; <i>These/Those</i> đổi thành <code>they</code>).<br/><br/>4. <b>Các ngoại lệ kinh điển của Câu hỏi đuôi trong TOEIC</b>:<br/>- <i>Let's + V0</i> dùng đuôi <code>shall we?</code>; ngược lại câu rủ <i>Let us</i> (xin phép) hoặc câu mệnh lệnh thức (<i>V0 / Don't + V0</i>) dùng đuôi <code>will you?</code>.<br/>- <i>I am</i> dùng đuôi <code>aren't I?</code> (nhưng <i>I am not</i> dùng <code>am I?</code>).<br/>- Chủ ngữ bất định chỉ người (<i>everyone, someone, anyone, nobody...</i>) dùng đại từ <code>they</code> và chia trợ động từ số nhiều ở đuôi; chủ ngữ bất định chỉ vật (<i>everything, something, nothing...</i>) dùng đại từ <code>it</code>.<br/>- Động từ bán khuyết thiếu <i>have to</i> mượn <code>do/does/did</code>; cấu trúc <i>used to</i> mượn <code>did</code>; cấu trúc <i>had better</i> mượn <code>had</code>; cấu trúc <i>would rather</i> mượn <code>would</code>.",
+  "coreConcept": "<b>Nguyên lý câu hỏi & câu hỏi đuôi:</b> Phân biệt câu hỏi trực tiếp và mệnh đề lồng ghép.<br/>• <b>Câu hỏi gián tiếp:</b> Không đảo ngữ ở mệnh đề sau (<code>where he lives</code>).<br/>• <b>Câu hỏi đuôi:</b> Đảo cực tính (khẳng định ↔ phủ định) theo trợ động từ chính.<br/>• <b>Bẫy:</b> Từ bán phủ định (<code>seldom, rarely, hardly</code>) → đuôi khẳng định.",
   "contrastMatrix": {
     "left": {
       "example": "When will the procurement team finalize the vendor contract?",
       "meaning": "Khi nào đội ngũ thu mua sẽ chốt hợp đồng với nhà cung cấp?",
       "nature": "Đảo ngữ: <code>Wh-word + Aux + S + V</code> (bắt buộc mượn <i>do/does/did</i> với động từ thường, trừ khi từ để hỏi làm chủ ngữ).",
       "subtitle": "Đảo trợ động từ lên trước chủ ngữ",
-      "title": "Câu hỏi trực tiếp (Direct Question)"
+      "title": "Câu hỏi trực tiếp (Direct Question)",
+      "exampleAudioUrl": "toeic/grammar/examples/56b3b905a145.mp3"
     },
     "right": {
       "example": "Could you let me know when the procurement team will finalize the vendor contract?",
       "meaning": "Bạn có thể cho tôi biết khi nào đội ngũ thu mua sẽ chốt hợp đồng với nhà cung cấp không?",
       "nature": "Trật tự xuôi như câu trần thuật: <code>Intro + Wh-word / if / whether + S + V</code> (tuyệt đối không đảo trợ động từ, không chêm <i>do/does/did</i> thừa).",
       "subtitle": "Giữ nguyên trật tự xuôi S + V",
-      "title": "Câu hỏi gián tiếp (Indirect Question)"
+      "title": "Câu hỏi gián tiếp (Indirect Question)",
+      "exampleAudioUrl": "toeic/grammar/examples/06bfd8a59e7a.mp3"
     }
   },
   "formulas": {
-    "directVsIndirectOrder": "<b>1. Câu hỏi trực tiếp (Direct Question):</b><br/><code>(Wh-word) + Aux (do/does/did/will/can/be/have) + S + V?</code><br/><i>Ví dụ:</i> When <b>did</b> the board <b>approve</b> the budget?<br/><br/><b>2. Câu hỏi gián tiếp (Indirect / Embedded Question):</b><br/><code>Cụm dẫn + Wh-word / if / whether + S + V (Trật tự xuôi, không đảo ngữ)</code><br/><i>Ví dụ:</i> Could you confirm when <b>the board approved</b> the budget?",
-    "subjectVsObjectQuestions": "<b>1. Câu hỏi Chủ ngữ (không mượn trợ động từ):</b><br/><code>Who / What / Which (+ N) + V (chia trực tiếp, mặc định số ít) + O?</code><br/><i>Ví dụ:</i> Who <b>submitted</b> the quarterly report?<br/><br/><b>2. Câu hỏi Tân ngữ (bắt buộc mượn trợ động từ):</b><br/><code>Who(m) / What / Which (+ N) + Aux + S + V0?</code><br/><i>Ví dụ:</i> Whom <b>did</b> the CEO <b>appoint</b> as regional director?",
-    "standardTagQuestion": "<b>1. Nguyên tắc đối lập cực tính:</b><br/>- Vế chính <b>Khẳng định (+)</b>, <code>Aux + n't + Pronoun?</code><br/>- Vế chính <b>Phủ định (-)</b>, <code>Aux + Pronoun?</code><br/><br/><b>2. Nhóm từ bán phủ định (tính là Phủ định -> Đuôi Khẳng định):</b><br/><code>hardly, seldom, rarely, barely, scarcely, never, little, few, nobody, nothing, neither</code><br/><i>Ví dụ:</i> The vendor <b>rarely</b> misses a deadline, <b>does it</b>?",
-    "specialTagExceptions": "- <b>Let's + V0</b> -> <code>shall we?</code><br/>- <b>Mệnh lệnh (V0 / Don't V0)</b> -> <code>will you?</code><br/>- <b>I am ...</b> -> <code>aren't I?</code> (nhưng <b>I'm not ...</b> -> <code>am I?</code>)<br/>- <b>There + be ...</b> -> giữ nguyên <code>there</code> (<i>There is..., isn't there?</i>)<br/>- <b>Everyone / Someone / Nobody</b> -> dùng <code>they</code> + trợ động từ số nhiều<br/>- <b>Everything / Something / Nothing / This / That</b> -> dùng <code>it</code><br/>- <b>have to</b> -> mượn <code>do / does / did</code>; <b>used to</b> -> mượn <code>did</code>; <b>'d better</b> -> dùng <code>hadn't</code>"
+    "directVsIndirectOrder": "Trực tiếp: <code>Wh- + trợ động từ + S + V?</code> · Gián tiếp: <code>Could you tell me + Wh- + S + V?</code>",
+    "subjectVsObjectQuestions": "Hỏi chủ ngữ: <code>Who/What + V (số ít) + O?</code> · Hỏi tân ngữ: <code>Who/What + do/does/did + S + V0?</code>",
+    "standardTagQuestion": "<code>Khẳng định, phủ định + đại từ?</code> · <code>Phủ định, khẳng định + đại từ?</code> (cùng thì & trợ động từ)",
+    "specialTagExceptions": "<code>I am…, aren't I?</code> · <code>Let's…, shall we?</code> · <code>Mệnh lệnh…, will you?</code> · <code>hardly/seldom → đuôi khẳng định</code>"
   },
   "commonTraps": [
     {
@@ -633,7 +635,8 @@
         "ex_03",
         "ex_06",
         "ex_11"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/56b3b905a145.mp3"
     },
     {
       "id": "unit-20-questions-and-tags-ml-02",
@@ -648,7 +651,8 @@
         "ex_10",
         "ex_05",
         "ex_20"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/06bfd8a59e7a.mp3"
     },
     {
       "id": "unit-20-questions-and-tags-ml-03",
@@ -663,7 +667,8 @@
         "ex_16",
         "ex_17",
         "ex_19"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/34c660dcb954.mp3"
     },
     {
       "id": "unit-20-questions-and-tags-ml-04",
@@ -677,7 +682,8 @@
         "ex_04",
         "ex_07",
         "ex_08"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/46d8dfbfd30f.mp3"
     }
   ]
 }

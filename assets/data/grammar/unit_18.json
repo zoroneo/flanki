@@ -4,28 +4,30 @@
   "category": "articles",
   "level": 2,
   "kind": "lesson",
-  "coreConcept": "Mạo từ trong TOEIC Part 5 và Part 6 kiểm tra trực tiếp khả năng nhận diện <b>loại danh từ</b>, <b>âm đọc đầu từ</b> và <b>mức độ xác định của ngữ cảnh</b>:<br/><br/>1. <b>Khóa danh từ đếm được số ít:</b> Danh từ đếm được số ít (<i>contract, invoice, candidate, meeting</i>) không bao giờ được phép đứng trần một mình. Phía trước bắt buộc phải có từ hạn định (<code>a</code>, <code>an</code>, <code>the</code>, <code>this</code>, <code>my</code>, <code>each</code>...).<br/><br/>2. <b>Chọn <code>A</code> hay <code>An</code> dựa vào ÂM ĐỌC, không nhìn mặt chữ:</b> Dùng <code>a</code> trước âm phụ âm và <code>an</code> trước âm nguyên âm của từ đứng <i>ngay sát sau chỗ trống</i>.<br/>- Chú ý bẫy viết tắt &amp; chữ cái đánh lừa: <code>an hour</code> (h câm), <code>an MBA</code> (/em-/), <code>an HR policy</code> (/eɪtʃ-/), nhưng <code>a university</code> (/juː-/), <code>a European branch</code> (/jʊə-/), <code>a one-year lease</code> (/wʌn-/).<br/><br/>3. <b>Dùng <code>The</code> khi đối tượng ĐÃ XÁC ĐỊNH:</b> Dùng được cho cả danh từ số ít, số nhiều và không đếm được khi rơi vào 1 trong 4 tình huống: (a) đã nhắc trước đó; (b) ngầm hiểu duy nhất trong công ty (<i>the CEO, the lobby, the printer</i>); (c) có cụm giới từ hoặc mệnh đề quan hệ định danh phía sau (<code>the report <i>on Q3 sales</i></code>); (d) đi với so sánh nhất, số thứ tự, <code>only</code>, <code>same</code>.<br/><br/>4. <b>Không mạo từ (<code>Zero Article</code>):</b> Dùng khi nói <b>khái quát chung</b> với danh từ số nhiều hoặc danh từ không đếm được (<i>Employees need training; Information is confidential</i>), trước tên riêng công ty/thành phố/quốc gia số ít, ngôn ngữ, bữa ăn nói chung, phương tiện sau <code>by</code> (<code>by train</code>, <code>by email</code>) và các cụm cố định (<code>out of stock</code>, <code>on schedule</code>, <code>in detail</code>).",
+  "coreConcept": "<b>Nguyên lý mạo từ:</b> Xác định danh từ đã xác định hay chưa và dựa vào âm đầu.<br/>• <b><code>a / an</code>:</b> Danh từ đếm được số ít, nhắc lần đầu (chọn theo âm nguyên âm/phụ âm).<br/>• <b><code>the</code>:</b> Đã nhắc trước, duy nhất hoặc có cụm xác định theo sau.<br/>• <b>Không mạo từ:</b> Danh từ số nhiều/không đếm được nói chung.",
   "contrastMatrix": {
     "left": {
       "example": "Please attach a receipt to your monthly expense report.",
       "meaning": "Vui lòng đính kèm một hóa đơn vào báo cáo chi phí hàng tháng (bất kỳ hóa đơn hợp lệ nào, không chỉ đích danh một tờ cụ thể).",
       "nature": "Chỉ đi với danh từ đếm được số ít; dùng khi nhắc lần đầu, chỉ một đơn vị bất kỳ hoặc nghề nghiệp/chức danh chung, người nghe chưa xác định được cá thể nào cụ thể.",
       "subtitle": "Chưa xác định / Lần đầu nhắc tới / Một đơn vị bất kỳ",
-      "title": "A / An (Mạo từ bất định)"
+      "title": "A / An (Mạo từ bất định)",
+      "exampleAudioUrl": "toeic/grammar/examples/e5c6272d7783.mp3"
     },
     "right": {
       "example": "Please attach the receipt from yesterday's client dinner.",
       "meaning": "Vui lòng đính kèm tờ hóa đơn của bữa tối tiếp khách hôm qua (đối tượng cụ thể đã được xác định rõ qua cụm giới từ phía sau).",
       "nature": "Đi được với mọi loại danh từ (số ít, số nhiều, không đếm được); dùng khi đối tượng đã được xác định qua ngữ cảnh, nhắc lại lần hai, cụm bổ nghĩa phía sau hoặc mang tính duy nhất.",
       "subtitle": "Đã xác định / Cả hai bên đều biết / Duy nhất",
-      "title": "The (Mạo từ xác định)"
+      "title": "The (Mạo từ xác định)",
+      "exampleAudioUrl": "toeic/grammar/examples/64676f552c6e.mp3"
     }
   },
   "formulas": {
-    "aVsAnSoundRule": "<code>a</code> + âm phụ âm (kể cả chữ U, E đọc là /juː/ hoặc O đọc là /w/): <code>a university</code>, <code>a uniform</code>, <code>a European client</code>, <code>a one-year contract</code>.<br/><code>an</code> + âm nguyên âm (kể cả H câm và viết tắt đọc thành nguyên âm): <code>an hour</code>, <code>an honest mistake</code>, <code>an MBA</code> (/em/), <code>an HR policy</code> (/eɪtʃ/), <code>an RFP</code> (/ɑːr/).<br/><b>Mẹo 3 giây:</b> Luôn xét âm của từ đứng <i>ngay sát sau chỗ trống</i> (<code>a <u>u</u>rgent</code> sai &rarr; <code>an <u>u</u>rgent report</code>, nhưng <code>a <u>h</u>ighly urgent report</code>).",
-    "theIdentificationTriggers": "1. <b>Cụm định danh phía sau:</b> <code>the + N + of / in / on / for / that...</code> (<code>the terms of the contract</code>, <code>the feedback provided by auditors</code>).<br/>2. <b>So sánh nhất &amp; Thứ tự duy nhất:</b> <code>the + most/best/-est</code>, <code>the + first / next / last / only / same</code>.<br/>3. <b>Duy nhất trong ngữ cảnh công sở:</b> <code>the CEO</code>, <code>the board of directors</code>, <code>the reception desk</code>, <code>the headquarters</code>.<br/>4. <b>Địa danh đặc biệt:</b> <code>the United States</code>, <code>the United Kingdom</code>, <code>the Philippines</code>, <code>the Netherlands</code>.",
-    "zeroArticlePatterns": "1. <b>Nói khái quát chung:</b> <code>N số nhiều</code> hoặc <code>N không đếm được</code> không có định danh (<i>Employees need training; Equipment must be calibrated</i>).<br/>2. <b>Phương thức sau <code>by</code>:</b> <code>by email / phone / courier / train / air</code> (không chèn <code>a/the</code>).<br/>3. <b>Ngôn ngữ &amp; Cụm cố định công sở:</b> <code>in Japanese</code>, <code>out of stock</code>, <code>in stock</code>, <code>on schedule</code>, <code>out of order</code>, <code>in detail</code>, <code>at work</code>.<br/>4. <b>Tên riêng số ít:</b> <code>Microsoft</code>, <code>Tokyo</code>, <code>Vietnam</code>, <code>Ms. Thanh</code>.",
-    "singularCountableLock": "<b>Nguyên tắc thép:</b> Danh từ đếm được số ít (<i>proposal, receipt, candidate, firm</i>) <b>KHÔNG BAO GIỜ</b> đứng trần một mình, kể cả khi có tính từ đứng trước (<code>a local contractor</code>, không viết <code>local contractor</code>).<br/><b>Phân biệt <code>The number of</code> vs <code>A number of</code>:</b><br/>- <code>The number of + N số nhiều + V số ít</code> (tổng số lượng).<br/>- <code>A number of + N số nhiều + V số nhiều</code> (nhiều)."
+    "aVsAnSoundRule": "<code>a + phụ âm</code> (a university, a year) · <code>an + nguyên âm</code> (an hour, an MBA, an order)",
+    "theIdentificationTriggers": "<code>the + N</code> khi đã nhắc trước, duy nhất, so sánh nhất, số thứ tự hoặc có cụm <code>of / mệnh đề quan hệ</code> theo sau",
+    "zeroArticlePatterns": "Không dùng mạo từ trước <code>danh từ số nhiều / không đếm được</code> nói chung, bữa ăn, môn thể thao, ngôn ngữ",
+    "singularCountableLock": "<code>Danh từ đếm được số ít</code> bắt buộc có <code>a/an, the, my/your/their, this/that</code> đứng trước"
   },
   "commonTraps": [
     {
@@ -633,7 +635,8 @@
         "ex_15",
         "ex_19",
         "ex_02"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/e5c6272d7783.mp3"
     },
     {
       "id": "unit-18-articles-ml-02",
@@ -648,11 +651,12 @@
         "ex_08",
         "ex_03",
         "ex_05"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/64676f552c6e.mp3"
     },
     {
       "id": "unit-18-articles-ml-03",
-      "title": "Mạo từ – Cơ bản",
+      "title": "Quy tắc không dùng mạo từ (Zero Article)",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Mạo từ.",
       "example": "Do công trình thi công cao tốc dày đặc gần cảng, chuyến hàng vận tải đã đến muộn hơn một giờ so với lịch trình.",
       "exampleBreakdown": "Do công trình thi công cao tốc dày đặc gần cảng, chuyến hàng vận tải đã đến muộn hơn một giờ so với lịch trình. · Dấu hiệu: Danh từ chỉ đơn vị thời gian hour đứng ngay trước later than scheduled .",
@@ -662,11 +666,12 @@
         "ex_04",
         "ex_06",
         "ex_07"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/eff7e8d38a25.mp3"
     },
     {
       "id": "unit-18-articles-ml-04",
-      "title": "Mạo từ – Nhận diện dấu hiệu",
+      "title": "Khóa mạo từ cho danh từ đếm được số ít",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Mạo từ.",
       "example": "Mọi thay đổi về lịch trình phải được xác nhận bằng văn bản qua email ít nhất 48 giờ trước giờ khởi hành.",
       "exampleBreakdown": "Mọi thay đổi về lịch trình phải được xác nhận bằng văn bản qua email ít nhất 48 giờ trước giờ khởi hành. · Dấu hiệu: Giới từ chỉ phương thức liên lạc by đứng ngay trước chỗ trống.",
@@ -676,7 +681,8 @@
         "ex_09",
         "ex_10",
         "ex_11"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/250a0ecf5139.mp3"
     }
   ]
 }

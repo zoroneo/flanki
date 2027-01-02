@@ -4,21 +4,23 @@
   "category": "capstone",
   "level": 1,
   "kind": "listening",
-  "coreConcept": "<b>Chiến lược làm TOEIC Listening Part 2 (Ms. Thanh):</b><br/><br/>1. <b>Nghe bắt Từ để hỏi (WH-Questions):</b><br/>- Tập trung 2–3 từ đầu tiên (<code>Who, Where, When, Why, How, What</code>). Câu hỏi WH- tuyệt đối không trả lời bằng <code>Yes / No</code>.<br/><br/>2. <b>Câu hỏi Yes/No & Đuôi & Lựa chọn (Choice):</b><br/>- Câu hỏi lựa chọn <code>A or B?</code> thường không trả lời Yes/No mà chọn một vế hoặc đáp án trung lập (<code>Either is fine</code>).<br/><br/>3. <b>Câu trả lời gián tiếp (Indirect Answers):</b><br/>- Đáp án đúng thường né trả lời thẳng mà báo người phụ trách (<code>Ask John</code> / <code>I haven't checked yet</code>).",
+  "coreConcept": "<b>Nguyên lý nghe Part 2:</b> Bắt buộc nghe 1–2 từ đầu tiên của câu hỏi.<br/>• <b>Câu hỏi thông tin:</b> <code>Who / When / Where / Why / How</code> → loại ngay đáp án <code>Yes/No</code>.<br/>• <b>Bẫy phổ biến:</b> Lặp từ hoặc đồng âm gần giống thường là đáp án sai.<br/>• <b>Đáp án đúng:</b> Thường trả lời gián tiếp hoặc đổi cách diễn đạt.",
   "contrastMatrix": {
     "left": {
       "title": "WH-Question",
       "subtitle": "Who / Where / When / Why",
       "nature": "Hỏi thông tin cụ thể; loại trừ câu trả lời Yes/No",
       "example": "Where is the seminar? — In Room 302.",
-      "meaning": "Trả lời trực tiếp địa điểm hoặc người biết"
+      "meaning": "Trả lời trực tiếp địa điểm hoặc người biết",
+      "exampleAudioUrl": "toeic/grammar/examples/5455b7613b6e.mp3"
     },
     "right": {
       "title": "Bẫy Lặp từ & Đồng âm",
       "subtitle": "Word Repetition Trap",
       "nature": "Lặp lại đúng từ khóa trong câu hỏi nhưng sai ngữ cảnh -> thường là bẫy",
       "example": "Did you book the room? — I read that book.",
-      "meaning": "Bẫy đồng âm book (đặt chỗ) vs book (sách)"
+      "meaning": "Bẫy đồng âm book (đặt chỗ) vs book (sách)",
+      "exampleAudioUrl": "toeic/grammar/examples/6bb89234dc4d.mp3"
     }
   },
   "formulas": {
@@ -831,11 +833,12 @@
         "ex_09",
         "ex_08",
         "ex_01"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/6bb89234dc4d.mp3"
     },
     {
       "id": "unit-16-listening-part-2-ml-02",
-      "title": "Listening Part 2 — Hỏi & Đáp – Cơ bản",
+      "title": "Câu hỏi thông tin (Who / When / Where)",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Listening Part 2 — Hỏi & Đáp.",
       "example": "Tôi nên để hợp đồng đã ký ở đâu? — Trên bàn lễ tân.",
       "exampleBreakdown": "Cửa hàng có một chi nhánh khác ở Brentwood phải không? (A) Nó ở trên kệ trên cùng. (B) Giảm giá hai mươi phần trăm. (C) Đúng vậy, có một cái ở khu phố cổ. · Dấu hiệu: Tag question (Câu hỏi đuôi): The store has ..., doesn't it?",
@@ -846,11 +849,12 @@
         "ex_12",
         "ex_26",
         "ex_13"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/cd483541eab6.mp3"
     },
     {
       "id": "unit-16-listening-part-2-ml-03",
-      "title": "Listening Part 2 — Hỏi & Đáp – Nhận diện dấu hiệu",
+      "title": "Câu hỏi Why / How & cách trả lời gián tiếp",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Listening Part 2 — Hỏi & Đáp.",
       "example": "Ai đã tổ chức hội thảo khách hàng? — Cô Lin bên phòng Marketing.",
       "exampleBreakdown": "Phòng nghỉ của nhân viên ở đâu? (A) Ở tầng năm. (B) Hãy gọi cho tiệm sửa chữa đi. (C) Vâng, nó khá lớn. · Dấu hiệu: Where (câu hỏi về địa điểm, vị trí)",
@@ -860,11 +864,12 @@
         "ex_02",
         "ex_03",
         "ex_04"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/1bbb2961980a.mp3"
     },
     {
       "id": "unit-16-listening-part-2-ml-04",
-      "title": "Listening Part 2 — Hỏi & Đáp – Bẫy thường gặp",
+      "title": "Câu hỏi Yes/No & câu hỏi lựa chọn (Or)",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Listening Part 2 — Hỏi & Đáp.",
       "example": "Bạn đã nhận hóa đơn mới chưa? — Rồi, sáng nay tới nơi.",
       "exampleBreakdown": "Bạn có một bản sao của bản báo cáo phải không? (A) Vâng, nó ở trên bàn làm việc của tôi. (B) Tôi rất tiếc khi nghe điều đó. (C) Anh ấy là một phóng viên. · Dấu hiệu: You have..., don't you? (câu hỏi đuôi / Tag question dạng xác nhận thông tin)",
@@ -874,11 +879,12 @@
         "ex_05",
         "ex_06",
         "ex_07"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/c2cece83d9ad.mp3"
     },
     {
       "id": "unit-16-listening-part-2-ml-05",
-      "title": "Listening Part 2 — Hỏi & Đáp – Ứng dụng câu dài",
+      "title": "Câu trần thuật, đề nghị & câu hỏi đuôi",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Listening Part 2 — Hỏi & Đáp.",
       "example": "Bạn thích trà hay cà phê? — Cho tôi cà phê.",
       "exampleBreakdown": "Bạn vẫn chưa mang máy tính đi sửa à? (A) Cô ấy thường xuyên dùng máy tính. (B) Một bản cập nhật phần mềm. (C) Tôi cần một cái máy thay thế. · Dấu hiệu: Haven't you...? (câu hỏi Yes/No phủ định + \"yet\")",
@@ -888,7 +894,8 @@
         "ex_10",
         "ex_11",
         "ex_14"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/98b2c4d899c5.mp3"
     }
   ]
 }

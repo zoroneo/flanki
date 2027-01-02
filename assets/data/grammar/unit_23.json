@@ -4,28 +4,30 @@
   "category": "subjunctive",
   "level": 3,
   "kind": "lesson",
-  "coreConcept": "Thể giả định (<b>Subjunctive Mood</b>) trong TOEIC Part 5/6 không dùng để kể chuyện thông thường mà để <b>ra lệnh, đề xuất, nhấn mạnh tính cấp thiết</b> hoặc <b>giả định trái thực tế</b>. Để xử lý gọn trong 5 giây, nắm chắc 4 trụ cột thực chiến:<br/><br/>1. <b>Giả định thức mệnh lệnh (Mandative Subjunctive &mdash; Trọng tâm 80% đề TOEIC):</b><br/>- Khi mệnh đề chính có động từ, tính từ hoặc danh từ mang nghĩa <i>yêu cầu, khuyên bảo, đề xuất, bắt buộc, cấp thiết</i> đi kèm <code>that</code>, động từ ở mệnh đề phụ <b>LUÔN ở dạng nguyên mẫu không 'to' (V_bare)</b> (ngầm hiểu đã lược bỏ <code>should</code>).<br/>- Bất chấp chủ ngữ sau <code>that</code> là số ít (<i>he, the manager, the report</i>) và bất chấp động từ chính ở thì quá khứ (<i>recommended, insisted</i>), động từ giả định <b>KHÔNG thêm -s/-es, KHÔNG chia quá khứ, KHÔNG dùng to-V</b>.<br/>- Dạng phủ định dùng trực tiếp <code>not + V_bare</code> (cấm mượn <i>do/does/did</i>); dạng bị động dùng <code>be + V3/ed</code> (cấm dùng <i>is/are/was/were</i>).<br/><br/>2. <b>Bộ từ khóa kích hoạt (Triggers) hay gặp nhất trong công sở:</b><br/>- <b>Động từ:</b> <code>advise, ask, command, demand, insist, order, propose, recommend, request, require, stipulate, suggest, urge</code>.<br/>- <b>Tính từ (sau It is/was...):</b> <code>advisable, critical, crucial, essential, imperative, important, mandatory, necessary, urgent, vital</code>.<br/>- <b>Danh từ:</b> <code>demand, insistence, proposal, recommendation, request, requirement, suggestion</code>.<br/><br/>3. <b>Giả định trái thực tế (Wish / If only / Would rather / As if / It's time):</b><br/>- Trái với <b>hiện tại</b>: lùi về Quá khứ đơn <code>V2/ed</code>; riêng động từ <i>to be</i> ưu tiên dùng <code>were</code> cho mọi ngôi.<br/>- Trái với <b>quá khứ</b>: lùi về Quá khứ hoàn thành <code>had + V3/ed</code>.<br/>- Mong thay đổi ở <b>tương lai</b> (<i>wish / if only</i>): dùng <code>would / could + V_bare</code>.<br/>- <code>It is (high/about) time + S + V2/ed</code>: đã đến lúc ai đó phải làm gì ngay (dù chia quá khứ nhưng mang nghĩa hiện tại/tương lai).<br/><br/>4. <b>Mẹo phân biệt nhanh tránh bẫy nghĩa kép:</b><br/>- Động từ <code>insist</code> và <code>suggest</code> có 2 nghĩa. Nếu mang nghĩa <i>khẳng định sự việc có thật / ngụ ý rằng</i> (không phải yêu cầu làm gì), chia thì bình thường theo ngữ cảnh thay vì ép về <code>V_bare</code>.",
+  "coreConcept": "<b>Nguyên lý thể giả định:</b> Dùng trong mệnh đề diễn tả yêu cầu, đề xuất hoặc ước muốn trái thực tế.<br/>• <b>Giả định mệnh lệnh:</b> Sau <code>suggest, require, essential + that + S + V0</code> (luôn nguyên mẫu).<br/>• <b>Ước / giá như:</b> Lùi 1 thì so với thực tế (hiện tại → quá khứ đơn / <code>were</code>).<br/>• <b>Cấu trúc hay gặp:</b> <code>It is time + S + V2/ed</code>, <code>would rather + S + V2/ed</code>.",
   "contrastMatrix": {
     "left": {
       "example": "The external auditor insisted that the accounting team revise the quarterly balance sheet immediately.",
       "meaning": "Kiểm toán viên bên ngoài khăng khăng yêu cầu nhóm kế toán chỉnh sửa bảng cân đối quý ngay lập tức (yêu cầu thực hiện hành động -> dùng nguyên mẫu revise).",
       "nature": "Diễn đạt yêu cầu, đề nghị hoặc tính cấp thiết hướng tới hành động cần thực hiện. Động từ sau 'that' bất biến ở dạng nguyên mẫu không 'to' (V_bare) hoặc 'be + V3/ed', không phụ thuộc chủ ngữ số ít hay thì quá khứ ở mệnh đề chính.",
       "subtitle": "V / Adj / N (yêu cầu) + that + S + (not) + V_bare",
-      "title": "Giả định Mệnh lệnh (Mandative Subjunctive)"
+      "title": "Giả định Mệnh lệnh (Mandative Subjunctive)",
+      "exampleAudioUrl": "toeic/grammar/examples/2d485875f3dd.mp3"
     },
     "right": {
       "example": "The external auditor insisted that the accounting team had followed every statutory regulation last quarter.",
       "meaning": "Kiểm toán viên bên ngoài khẳng định rằng nhóm kế toán đã tuân thủ mọi quy định pháp luật vào quý trước (khẳng định sự việc đã xảy ra -> chia quá khứ hoàn thành had followed).",
       "nature": "Diễn đạt sự thật, nhận định hoặc kết luận khách quan (mang nghĩa 'khẳng định rằng / cho thấy rằng', không phải 'yêu cầu làm'). Động từ sau 'that' chia thì bình thường theo chủ ngữ và quy tắc hòa hợp thì.",
       "subtitle": "insist / suggest / confirm + that + S + V (chia thì)",
-      "title": "Trần thuật Sự thật (Indicative Fact)"
+      "title": "Trần thuật Sự thật (Indicative Fact)",
+      "exampleAudioUrl": "toeic/grammar/examples/5a62b44d0e2e.mp3"
     }
   },
   "formulas": {
-    "mandativeSubjunctive": "<b>Chủ động:</b> <code>S1 + V_trigger + that + S2 + (not) + V_bare</code><br/><b>Bị động:</b> <code>S1 + V_trigger + that + S2 + (not) + be + V3/ed</code><br/><b>Cấu trúc It:</b> <code>It + is/was + Adj_trigger + that + S + (not) + V_bare / be + V3/ed</code><br/><b>Cấu trúc Danh từ:</b> <code>The + N_trigger + is/was + that + S + (not) + V_bare / be + V3/ed</code><br/><i>(Lưu ý: Mệnh đề sau <code>that</code> tuyệt đối không chia <code>-s/-es</code>, không lùi thì và không mượn <code>do/does/did</code>.)</i>",
-    "wishAndIfOnly": "<b>Trái hiện tại:</b> <code>S + wish(es) / If only + S + V2/ed (to be -> were)</code><br/><b>Trái quá khứ:</b> <code>S + wish(es) / If only + S + had + V3/ed</code><br/><b>Mong thay đổi tương lai:</b> <code>S + wish(es) / If only + S + would / could + V_bare</code>",
-    "wouldRatherAndTime": "<b>Would rather (mong muốn hiện tại/tương lai):</b> <code>S1 + would rather + (that) + S2 + V2/ed (were)</code><br/><b>Would rather (tiếc nuối quá khứ):</b> <code>S1 + would rather + (that) + S2 + had + V3/ed</code><br/><b>It is time (quá khứ giả định):</b> <code>It is (high / about) time + S + V2/ed</code><br/><i>(= Đã đến lúc ai đó phải làm gì ngay; tương đương <code>It is time (for sb) to V_bare</code>.)</i>",
-    "asIfAndAsThough": "<b>Trái thực tế hiện tại:</b> <code>S1 + V1 + as if / as though + S2 + V2/ed (to be -> were)</code><br/><b>Trái thực tế quá khứ:</b> <code>S1 + V1 + as if / as though + S2 + had + V3/ed</code><br/><i>(Nếu điều được nói có khả năng xảy ra thật, động từ sau <code>as if / as though</code> chia thì bình thường.)</i>"
+    "mandativeSubjunctive": "<code>suggest / require / insist / essential + that + S + (should) V0</code> (luôn nguyên mẫu, mọi chủ ngữ)",
+    "wishAndIfOnly": "Ước hiện tại: <code>wish + S + V2/were</code> · Ước quá khứ: <code>wish + S + had V3</code> · Ước tương lai: <code>would V0</code>",
+    "wouldRatherAndTime": "<code>It is (high) time + S + V2/ed</code> · <code>would rather + S + V2/ed</code> (hiện tại) hoặc <code>had V3</code> (quá khứ)",
+    "asIfAndAsThough": "<code>as if / as though + S + V2/were</code> (giả định hiện tại) · <code>+ had V3</code> (giả định quá khứ)"
   },
   "commonTraps": [
     {
@@ -633,7 +635,8 @@
         "ex_05",
         "ex_06",
         "ex_12"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/2d485875f3dd.mp3"
     },
     {
       "id": "unit-23-subjunctive-mood-ml-02",
@@ -647,11 +650,12 @@
         "ex_15",
         "ex_01",
         "ex_02"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/5a62b44d0e2e.mp3"
     },
     {
       "id": "unit-23-subjunctive-mood-ml-03",
-      "title": "Thể giả định – Cơ bản",
+      "title": "Câu ước (Wish) & It is time / Would rather",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Thể giả định.",
       "example": "Trong buổi phổ biến định hướng, cán bộ tuân thủ nhấn mạnh yêu cầu các chuyên viên phân tích mới tuyển không được tiết lộ các thuật toán khách hàng độc quyền cho nhân sự không có…",
       "exampleBreakdown": "Trong buổi phổ biến định hướng, cán bộ tuân thủ nhấn mạnh yêu cầu các chuyên viên phân tích mới tuyển không được tiết lộ các thuật toán khách hàng độc quyền cho nhân sự không có… · Dấu hiệu: Động từ yêu cầu nghiêm ngặt insisted that và ý nghĩa cấm tiết lộ thông tin bảo mật.",
@@ -661,11 +665,12 @@
         "ex_04",
         "ex_07",
         "ex_08"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/af1a13332170.mp3"
     },
     {
       "id": "unit-23-subjunctive-mood-ml-04",
-      "title": "Thể giả định – Nhận diện dấu hiệu",
+      "title": "Cấu trúc giả định As if / As though",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Thể giả định.",
       "example": "Sau đợt giao container bị chậm trễ, trưởng phòng quan hệ khách hàng của chúng tôi đã yêu cầu nhà thầu logistics hoàn trả toàn bộ phụ phí vận chuyển hỏa tốc.",
       "exampleBreakdown": "Sau đợt giao container bị chậm trễ, trưởng phòng quan hệ khách hàng của chúng tôi đã yêu cầu nhà thầu logistics hoàn trả toàn bộ phụ phí vận chuyển hỏa tốc. · Dấu hiệu: Động từ yêu cầu mạnh demanded that (đòi hỏi rằng).",
@@ -675,7 +680,8 @@
         "ex_09",
         "ex_10",
         "ex_11"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/8ad7e3a55433.mp3"
     }
   ]
 }

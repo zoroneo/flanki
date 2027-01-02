@@ -4,21 +4,23 @@
   "category": "adjectives_adverbs",
   "level": 1,
   "kind": "lesson",
-  "coreConcept": "<b>1. Nhận diện Trạng từ (Adverb) &amp; Quy tắc gốc</b><br/>• Hầu hết trạng từ có đuôi <code>-ly</code> (ex: <i>carefully</i> – cẩn thận).<br/>• Quy tắc suy luận tính từ gốc: <code>Adv - ly = Adj</code> (ex: <i>beautifully - ly = beautiful</i>).<br/><br/><b>2. 10 Trạng từ đặc biệt (ADV + ADV / ADJ)</b><br/>• Danh sách 10 trạng từ cần thuộc: <code>so</code>, <code>too</code>, <code>how</code>, <code>more</code>, <code>most</code>, <code>very</code>, <code>as</code>, <code>less</code>, <code>still</code>, <code>quite</code>.<br/>• Quy tắc chọn từ theo sau phụ thuộc vào động từ gốc phía trước:<br/>- <code>VERB thường + 10 ADV + ADV</code> (ex: <i>works very carefully</i>)<br/>- <code>V thái + 10 ADV + ADJ</code> (ex: <i>looks very careful</i>)<br/><br/><b>3. Phân biệt Trạng từ với 12 Động từ trạng thái (V thái)</b><br/>• 12 V thái gồm 4 cụm: <code>be, become, feel</code> | <code>seem, remain, keep</code> | <code>make, find, appear</code> | <code>look, go, prove</code>.<br/>• Mặc định sau <code>V thái</code> và cấu trúc <code>make / find / keep + O</code> dùng <b>ADJ</b> (không dùng trạng từ <code>-ly</code>).<br/>• Nếu sau V thái <b>đã có sẵn ADJ</b>, chỗ trống đứng trước ADJ đó phải điền <b>ADV</b>: <code>V thái + ADV + ADJ</code> (ex: <i>taste distinguishably different</i>).<br/><br/><b>4. Tính từ so sánh hơn &amp; so sánh nhất (Comparisons)</b><br/>• Đuôi nhận biết tính từ so sánh: <code>-er</code> (so sánh hơn) và <code>-est</code> (so sánh nhất).<br/>• <b>So sánh hơn:</b> <code>Adj (ngắn) + -er + (than)</code> (ex: <i>bigger</i>) | <code>more + Adj (dài) + (than)</code> (ex: <i>more beautiful</i>).<br/>• <b>So sánh nhất:</b> <code>(The) + Adj (ngắn) + -est</code> (ex: <i>biggest</i>) | <code>(The) + most + Adj (dài)</code> (ex: <i>the most beautiful</i>).<br/>• Lưu ý mạo từ: <code>a / an</code> đi với <b>Adj nguyên mẫu + Noun</b> (ex: <i>a firm grasp</i>), không đi với so sánh nhất (<code>-est</code>).",
+  "coreConcept": "<b>Nguyên lý Trạng từ & So sánh:</b> Trạng từ bổ nghĩa cho động từ, tính từ hoặc cả câu.<br/>• <b>Đuôi phổ biến:</b> Đa số trạng từ kết thúc bằng <code>-ly</code> (lưu ý ngoại lệ <code>friendly, costly</code> là tính từ).<br/>• <b>So sánh hơn:</b> Có <code>than</code> → <code>-er / more</code>.<br/>• <b>So sánh nhất:</b> Có <code>the</code> + phạm vi → <code>-est / most</code>.",
   "contrastMatrix": {
     "left": {
       "title": "Trạng từ (Adverb)",
       "subtitle": "Bổ nghĩa Động từ thường & Tính từ",
       "nature": "Thường có đuôi <code>-ly</code> (quy tắc <code>Adv - ly = Adj</code>). Dùng cho <b>Động từ thường</b> hoặc kẹp giữa <code>V thái + ADV + ADJ</code>.",
       "example": "He works <u>carefully</u>. / Chocolates taste <u>distinguishably</u> different.",
-      "meaning": "Dùng ADV sau V thường (works), hoặc khi sau V thái đã có sẵn ADJ (different)."
+      "meaning": "Dùng ADV sau V thường (works), hoặc khi sau V thái đã có sẵn ADJ (different).",
+      "exampleAudioUrl": "toeic/grammar/examples/00e7c7a4801b.mp3"
     },
     "right": {
       "title": "Tính từ (Adjective) sau 12 V thái",
       "subtitle": "be, become, feel, seem, remain, keep, make, find, appear, look, go, prove",
       "nature": "Mặc định sau <b>12 V thái</b> hoặc cấu trúc <code>make / find / keep + O</code> bắt buộc dùng <b>ADJ</b>, không dùng trạng từ <code>-ly</code>.",
       "example": "The severe weather makes it <u>impossible</u> to hold the event.",
-      "meaning": "Cấu trúc <code>make + O + ADJ</code> → chọn <code>impossible</code>."
+      "meaning": "Cấu trúc <code>make + O + ADJ</code> → chọn <code>impossible</code>.",
+      "exampleAudioUrl": "toeic/grammar/examples/6d8e52d4a727.mp3"
     },
     "pairs": [
       {
@@ -28,14 +30,16 @@
           "subtitle": "Bổ nghĩa Động từ thường & Tính từ",
           "nature": "Thường có đuôi <code>-ly</code> (quy tắc <code>Adv - ly = Adj</code>). Dùng cho <b>Động từ thường</b> hoặc kẹp giữa <code>V thái + ADV + ADJ</code>.",
           "example": "He works <u>carefully</u>. / Chocolates taste <u>distinguishably</u> different.",
-          "meaning": "Dùng ADV sau V thường (works), hoặc khi sau V thái đã có sẵn ADJ (different)."
+          "meaning": "Dùng ADV sau V thường (works), hoặc khi sau V thái đã có sẵn ADJ (different).",
+          "exampleAudioUrl": "toeic/grammar/examples/00e7c7a4801b.mp3"
         },
         "right": {
           "title": "Tính từ (Adjective) sau 12 V thái",
           "subtitle": "be, become, feel, seem, remain, keep, make, find, appear, look, go, prove",
           "nature": "Mặc định sau <b>12 V thái</b> hoặc cấu trúc <code>make / find / keep + O</code> bắt buộc dùng <b>ADJ</b>, không dùng trạng từ <code>-ly</code>.",
           "example": "The severe weather makes it <u>impossible</u> to hold the event.",
-          "meaning": "Cấu trúc <code>make + O + ADJ</code> → chọn <code>impossible</code>."
+          "meaning": "Cấu trúc <code>make + O + ADJ</code> → chọn <code>impossible</code>.",
+          "exampleAudioUrl": "toeic/grammar/examples/6d8e52d4a727.mp3"
         }
       },
       {
@@ -45,14 +49,16 @@
           "subtitle": "so, too, how, more, most, very, as, less, still, quite",
           "nature": "10 trạng từ mức độ chỉ làm từ đệm ở giữa — phải xét động từ gốc phía trước: nếu là <b>Động từ thường</b> thì điền <b>ADV</b>.",
           "example": "He works very <u>carefully</u> on every financial report.",
-          "meaning": "Động từ gốc là <code>works</code> (động từ thường) → chọn trạng từ <code>carefully</code>."
+          "meaning": "Động từ gốc là <code>works</code> (động từ thường) → chọn trạng từ <code>carefully</code>.",
+          "exampleAudioUrl": "toeic/grammar/examples/245fad9b2ebd.mp3"
         },
         "right": {
           "title": "V thái + 10 ADV + ADJ",
           "subtitle": "Xét động từ gốc trước 10 trạng từ",
           "nature": "Nếu động từ gốc phía trước là <b>V thái</b> (<code>look, seem, become, feel...</code>), phía sau 10 trạng từ mức độ bắt buộc chọn <b>ADJ</b>.",
           "example": "She looks very <u>careful</u> during the final inspection.",
-          "meaning": "Động từ gốc là <code>looks</code> (V thái) → chọn tính từ <code>careful</code>."
+          "meaning": "Động từ gốc là <code>looks</code> (V thái) → chọn tính từ <code>careful</code>.",
+          "exampleAudioUrl": "toeic/grammar/examples/cad04583cb5c.mp3"
         }
       },
       {
@@ -62,14 +68,16 @@
           "subtitle": "Adj (ngắn)-er + (than) | more + Adj (dài) + (than)",
           "nature": "So sánh 2 đối tượng/mốc với nhau; tính từ ngắn thêm đuôi <code>-er</code> (<i>bigger</i>), tính từ dài dùng <code>more + Adj</code>.",
           "example": "This model is <u>more efficient</u> than the previous version.",
-          "meaning": "Mẫu này hiệu quả hơn phiên bản trước đó."
+          "meaning": "Mẫu này hiệu quả hơn phiên bản trước đó.",
+          "exampleAudioUrl": "toeic/grammar/examples/0097dfe8a8e2.mp3"
         },
         "right": {
           "title": "So sánh nhất (Superlative)",
           "subtitle": "(The) + Adj-est | (The) + most + Adj",
           "nature": "Tính từ ngắn thêm <code>-est</code> (<i>the biggest</i>), dài dùng <code>most + Adj</code>. Lưu ý: sau <code>a / an</code> dùng <b>ADJ nguyên mẫu</b>, KHÔNG dùng <code>-est</code>.",
           "example": "Weiss has <u>a firm</u> grasp (KHÔNG dùng <s>a firmest</s>).",
-          "meaning": "So sánh nhất đi với <code>the</code>; sau <code>a/an</code> phải dùng tính từ gốc."
+          "meaning": "So sánh nhất đi với <code>the</code>; sau <code>a/an</code> phải dùng tính từ gốc.",
+          "exampleAudioUrl": "toeic/grammar/examples/e0ebad8192fe.mp3"
         }
       }
     ]
@@ -1915,7 +1923,7 @@
       "id": "ex_70"
     }
   ],
-  "adjAdvDualListGuide": "<b>Những từ vừa làm Tính từ (Adjective) & Trạng từ (Adverb) trong TOEIC</b><br/><table><thead><tr><th>Tính từ (Adjective)</th><th>Trạng từ (Adverb)</th><th>Dịch nghĩa</th></tr></thead><tbody><tr><td>alone</td><td>alone</td><td>cô đơn/một mình</td></tr><tr><td>back</td><td>back</td><td>phía sau</td></tr><tr><td>best (good)</td><td>best (well)</td><td>tốt nhất</td></tr><tr><td>better (good)</td><td>better (well)</td><td>tốt hơn</td></tr><tr><td>cheap</td><td>cheap</td><td>rẻ</td></tr><tr><td>clean</td><td>clean</td><td>sạch sẽ</td></tr><tr><td>clear</td><td>clear</td><td>rõ ràng</td></tr><tr><td>close</td><td>close</td><td>chặt chẽ</td></tr><tr><td>cold</td><td>cold</td><td>lạnh</td></tr><tr><td>daily</td><td>daily</td><td>hàng ngày</td></tr><tr><td>dead</td><td>dead</td><td>hoàn toàn</td></tr><tr><td>deep</td><td>deep</td><td>sâu</td></tr><tr><td>dirty</td><td>dirty</td><td>dơ/dơ bẩn</td></tr><tr><td>early</td><td>early</td><td>sớm</td></tr><tr><td>fair</td><td>fair</td><td>công bằng</td></tr><tr><td>far</td><td>far</td><td>xa</td></tr><tr><td>fast</td><td>fast</td><td>nhanh chóng</td></tr></tbody></table><br/><br/><b>Những từ cùng đóng vai trò làm Tính từ - Trạng từ trong TOEIC</b><br/><table><thead><tr><th>Tính từ (Adj)</th><th>Trạng từ (Adv)</th><th>Nghĩa tiếng Việt</th></tr></thead><tbody><tr><td>fine</td><td>fine</td><td>tốt/hay</td></tr><tr><td>firm</td><td>firm</td><td>vững/vững chắc</td></tr><tr><td>free</td><td>free</td><td>miễn phí</td></tr><tr><td>half</td><td>half</td><td>một nửa</td></tr><tr><td>hard</td><td>hard</td><td>khó khăn/vất vả</td></tr><tr><td>high</td><td>high</td><td>cao</td></tr><tr><td>hourly</td><td>hourly</td><td>hàng giờ</td></tr><tr><td>ill</td><td>ill</td><td>ốm/bệnh</td></tr><tr><td>inside</td><td>inside</td><td>bên trong</td></tr><tr><td>just</td><td>just</td><td>công bằng (adj) – vừa mới (adv)</td></tr><tr><td>last</td><td>last</td><td>cuối cùng</td></tr><tr><td>late</td><td>late</td><td>trễ</td></tr><tr><td>left</td><td>left</td><td>về bên trái</td></tr><tr><td>like</td><td>like</td><td>giống nhau/như nhau</td></tr><tr><td>likely</td><td>likely</td><td>có thể/có khả năng</td></tr><tr><td>little</td><td>little</td><td>ít/một chút</td></tr><tr><td>live</td><td>live</td><td>sống động</td></tr><tr><td>long</td><td>long</td><td>dài/lâu</td></tr><tr><td>loud</td><td>loud</td><td>to/ầm ĩ</td></tr><tr><td>low</td><td>low</td><td>thấp</td></tr><tr><td>monthly</td><td>monthly</td><td>hàng tháng</td></tr><tr><td>near</td><td>near</td><td>gần</td></tr><tr><td>nearby</td><td>nearby</td><td>gần đó/không xa</td></tr><tr><td>only</td><td>only</td><td>duy nhất</td></tr><tr><td>outside</td><td>outside</td><td>bên ngoài</td></tr><tr><td>overseas</td><td>overseas</td><td>nước ngoài</td></tr><tr><td>quarterly</td><td>quarterly</td><td>hàng quý</td></tr><tr><td>past</td><td>past</td><td>quá khứ (adj) – ngang qua (adv)</td></tr><tr><td>pretty</td><td>pretty</td><td>xinh đẹp (adj) – tương đối (adv)</td></tr><tr><td>right</td><td>right</td><td>đúng đắn</td></tr><tr><td>sharp</td><td>sharp</td><td>sắc nhọn (adj) – đúng giờ (adv)</td></tr><tr><td>short</td><td>short</td><td>thiếu sót (adj) – bất chợt (adv)</td></tr><tr><td>straight</td><td>straight</td><td>thẳng</td></tr><tr><td>sure</td><td>sure</td><td>chắc chắn</td></tr><tr><td>thin</td><td>thin</td><td>mảnh/mỏng</td></tr><tr><td>thick</td><td>thick</td><td>dày</td></tr><tr><td>tight</td><td>tight</td><td>chật/chặt</td></tr><tr><td>together</td><td>together</td><td>nề nếp (adj) – cùng nhau (adv)</td></tr><tr><td>weekly</td><td>weekly</td><td>hàng tuần</td></tr><tr><td>wide</td><td>wide</td><td>rộng</td></tr><tr><td>wrong</td><td>wrong</td><td>sai/sai trái</td></tr><tr><td>yearly</td><td>yearly</td><td>hàng năm</td></tr></tbody></table>",
+  "adjAdvDualListGuide": "<b>Cặp tính từ / trạng từ dễ nhầm trong TOEIC:</b><br/>• <b>Tính từ có đuôi -ly:</b> friendly, costly, timely, likely, daily, weekly, monthly, yearly, elderly, orderly.<br/>• <b>Trạng từ không đổi dạng:</b> fast, hard, late, early, high, near, straight.<br/>• <b>Đổi nghĩa khi thêm -ly:</b> hard (chăm chỉ) vs hardly (hầu như không); late (trễ) vs lately (gần đây); near (gần) vs nearly (suýt/gần như); high (cao) vs highly (rất/đánh giá cao).",
   "microLessons": [
     {
       "id": "unit-11-word-form-adverbs-comparisons-ml-01",
@@ -1930,7 +1938,8 @@
         "ex_34",
         "ex_05",
         "ex_09"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/00e7c7a4801b.mp3"
     },
     {
       "id": "unit-11-word-form-adverbs-comparisons-ml-02",
@@ -1945,7 +1954,8 @@
         "ex_38",
         "ex_20",
         "ex_47"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/6d8e52d4a727.mp3"
     },
     {
       "id": "unit-11-word-form-adverbs-comparisons-ml-03",
@@ -1960,7 +1970,8 @@
         "ex_14",
         "ex_18",
         "ex_03"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/245fad9b2ebd.mp3"
     },
     {
       "id": "unit-11-word-form-adverbs-comparisons-ml-04",
@@ -1974,7 +1985,8 @@
         "ex_28",
         "ex_10",
         "ex_64"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/cad04583cb5c.mp3"
     },
     {
       "id": "unit-11-word-form-adverbs-comparisons-ml-05",
@@ -1989,7 +2001,8 @@
         "ex_68",
         "ex_48",
         "ex_31"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/0097dfe8a8e2.mp3"
     },
     {
       "id": "unit-11-word-form-adverbs-comparisons-ml-06",
@@ -2004,7 +2017,8 @@
         "ex_37",
         "ex_16",
         "ex_42"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/e0ebad8192fe.mp3"
     }
   ]
 }

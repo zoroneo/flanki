@@ -4,28 +4,30 @@
   "category": "collocations",
   "level": 3,
   "kind": "lesson",
-  "coreConcept": "Để ăn trọn điểm nhóm câu hỏi <b>Phân từ, Cụm động từ & Collocations</b> trong TOEIC Part 5/6 (mức mục tiêu 750–900+), bạn không học vẹt rời rạc mà phải nắm chắc 3 nguyên tắc thực chiến sau:<br/><br/>1. <b>Phân từ làm tính từ & Rút gọn mệnh đề (V-ing vs. V3/V-ed):</b><br/>- Khi đứng trước hoặc ngay sau danh từ để bổ nghĩa, xét xem danh từ đó <b>tự làm</b> (chọn <code>V-ing</code>) hay <b>bị tác động</b> (chọn <code>V3/V-ed</code>). Ví dụ: <i>attached file</i> (tệp được đính kèm), <i>upcoming event</i> (sự kiện sắp tới), <i>updated schedule</i> (lịch trình được cập nhật).<br/>- Khi đầu câu là cụm phân từ ngăn cách bởi dấu phẩy, <b>chủ ngữ đứng ngay sau dấu phẩy</b> là mốc quyết định: chủ ngữ tự thực hiện thì chọn <code>V-ing</code>, chủ ngữ chịu tác động thì chọn <code>V3/V-ed</code>.<br/>- Lưu ý nhóm nội động từ không có dạng bị động (<i>remaining, existing, lasting, rising</i>) luôn dùng <code>V-ing</code> khi bổ nghĩa danh từ.<br/><br/>2. <b>Cụm động từ (Phrasal Verbs) — Chốt nghĩa & Vị trí tân ngữ:</b><br/>- <b>Nhóm tách rời</b> (<i>turn down, call off, put off, fill out, carry out, point out</i>): Danh từ đứng giữa hay sau đều được, nhưng đại từ (<code>it, them</code>) <b>bắt buộc kẹp giữa</b> (<code>turn it down</code>, cấm <i>turn down it</i>).<br/>- <b>Nhóm không tách rời & Cụm 3 thành phần</b> (<i>look into, account for, deal with, cut down on, keep up with, come up with</i>): Tân ngữ luôn đứng sau giới từ cuối cùng, tuyệt đối không chèn vào giữa.<br/><br/>3. <b>Collocations & Bẫy giới từ \"to\" + V-ing:</b><br/>- Đề TOEIC rất thích gài cụm cố định kết thúc bằng giới từ <code>to</code> (<i>look forward to, be committed to, be dedicated to, object to, prior to</i>). Thấy <code>to</code> ở đây phải chọn <code>V-ing</code> hoặc <code>Danh từ</code>, không chọn <i>V-bare</i>.<br/>- Học theo cặp Động từ + Danh từ chuẩn công sở thay vì dịch từng chữ: <code>meet a deadline</code>, <code>reach an agreement</code>, <code>conduct a survey</code>, <code>comply with regulations</code>, <code>address a concern</code>.",
+  "coreConcept": "<b>Nguyên lý phân từ & cụm cố định:</b> Kết hợp ngữ pháp nhanh và nghĩa thực chiến TOEIC.<br/>• <b>Phân từ bổ nghĩa:</b> <code>V-ing</code> mang nghĩa chủ động; <code>V3/ed</code> mang nghĩa bị động.<br/>• <b>Cụm động từ:</b> Lưu ý tân ngữ đại từ luôn đặt giữa động từ và tiểu từ.<br/>• <b>Cụm hay ra:</b> <code>be committed to, prior to, meet a deadline, place an order</code>.",
   "contrastMatrix": {
     "left": {
       "example": "The <b>demanding</b> client / <b>Reviewing</b> the invoice, Ms. Hoa spotted an error.",
       "meaning": "Khách hàng khó tính (tự gây áp lực) / Khi tự mình rà soát hóa đơn, cô Hoa phát hiện ra lỗi.",
       "nature": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) TỰ THỰC HIỆN hành động hoặc TẠO RA tính chất/cảm xúc cho đối tượng khác.",
       "subtitle": "Present Participle — Mang nghĩa CHỦ ĐỘNG / GÂY TÁC ĐỘNG",
-      "title": "Hiện tại phân từ (V-ing)"
+      "title": "Hiện tại phân từ (V-ing)",
+      "exampleAudioUrl": "toeic/grammar/examples/96af9f12c8b7.mp3"
     },
     "right": {
       "example": "The <b>satisfied</b> client / <b>Reviewed</b> by the auditor, the invoice was approved.",
       "meaning": "Khách hàng hài lòng (cảm thấy thỏa mãn) / Sau khi được kiểm toán viên rà soát, hóa đơn đã được duyệt.",
       "nature": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) BỊ TÁC ĐỘNG hoặc TIẾP NHẬN trạng thái/cảm xúc từ bên ngoài.",
       "subtitle": "Past Participle — Mang nghĩa BỊ ĐỘNG / CHỊU TÁC ĐỘNG",
-      "title": "Quá khứ phân từ (V3/V-ed)"
+      "title": "Quá khứ phân từ (V3/V-ed)",
+      "exampleAudioUrl": "toeic/grammar/examples/63870ef3b397.mp3"
     }
   },
   "formulas": {
-    "participleModifiersAndReduction": "1. <b>Đứng cạnh danh từ:</b><br/>- Danh từ <b>tự làm / gây tính chất</b> &rarr; dùng <code>V-ing</code> (<i>upcoming conference, demanding client, remaining balance</i>).<br/>- Danh từ <b>bị tác động / nhận cảm xúc</b> &rarr; dùng <code>V3/V-ed</code> (<i>attached file, enclosed form, satisfied customer</i>).<br/>2. <b>Rút gọn đầu câu trước dấu phẩy:</b><br/>- Xét <b>Chủ ngữ đứng ngay sau dấu phẩy</b>:<br/>- Chủ ngữ tự làm &rarr; <code>V-ing ..., S + V</code> (<i>Reviewing the contract, Mr. Lee found an error.</i>)<br/>- Chủ ngữ chịu tác động &rarr; <code>V3/V-ed ..., S + V</code> (<i>Signed by both parties, the contract took effect.</i>)",
-    "phrasalVerbPlacement": "1. <b>Cụm tách rời (Separable):</b> <i>turn down, call off, put off, fill out, carry out, hand in</i><br/>- Với Danh từ: <code>V + O + Particle</code> hoặc <code>V + Particle + O</code> đều đúng.<br/>- Với Đại từ (<code>it, them</code>): <b>BẮT BUỘC kẹp giữa</b> &rarr; <code>V + it/them + Particle</code> (<i>call it off, fill it out</i>).<br/>2. <b>Cụm không tách rời (Inseparable):</b> <i>look into, deal with, account for, run into</i><br/>- Tân ngữ (cả danh từ lẫn đại từ) <b>luôn đứng sau</b> giới từ &rarr; <code>V + Prep + O</code> (<i>look into it</i>).",
-    "toPrepositionCollocations": "1. <b>Cụm 3 thành phần không tách rời:</b><br/><code>cut down on</code> (cắt giảm), <code>keep up with</code> (theo kịp), <code>come up with</code> (nghĩ ra), <code>put up with</code> (chịu đựng), <code>run out of</code> (cạn kiệt).<br/>2. <b>Nhóm kết thúc bằng giới từ \"to\" (KHÔNG dùng V-bare):</b><br/><code>look forward to</code> / <code>be committed to</code> / <code>be dedicated to</code> / <code>object to</code> / <code>prior to</code> + <b>V-ing hoặc Danh từ</b>.<br/><i>Ví dụ:</i> <code>is committed to providing</code> (ĐÚNG) | <i>is committed to provide</i> (SAI).",
-    "coreToeicVerbCollocations": "1. <b>Động từ + Danh từ cố định:</b><br/><code>meet a deadline / requirements</code> (kịp hạn / đáp ứng yêu cầu) | <code>reach an agreement / a compromise</code> (đạt thỏa thuận) | <code>make a decision / reservation</code> (quyết định / đặt chỗ) | <code>conduct a survey / inspection</code> (tiến hành khảo sát / thanh tra) | <code>address a concern / issue</code> (giải quyết lo ngại).<br/>2. <b>Bộ tứ \"Tuân thủ\" theo đúng giới từ:</b><br/><code>comply with</code> = <code>adhere to</code> = <code>conform to</code> = <code>abide by</code> (+ rules / regulations)."
+    "participleModifiersAndReduction": "<code>V-ing</code> (chủ động, đang diễn ra / gây cảm giác) · <code>V3/ed</code> (bị động, đã hoàn tất / bị tác động)",
+    "phrasalVerbPlacement": "<code>V + đại từ tân ngữ + tiểu từ</code> (call it off) · <code>V + tiểu từ + cụm danh từ dài</code> (turn down the offer)",
+    "toPrepositionCollocations": "<code>look forward to / be committed to / object to / prior to + V-ing / N</code> (<code>to</code> là giới từ)",
+    "coreToeicVerbCollocations": "<code>meet a deadline</code> · <code>place an order</code> · <code>reach an agreement</code> · <code>take effect</code> · <code>make a decision</code>"
   },
   "commonTraps": [
     {
@@ -633,7 +635,8 @@
         "ex_06",
         "ex_09",
         "ex_13"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/96af9f12c8b7.mp3"
     },
     {
       "id": "unit-25-participles-phrasal-collocations-ml-02",
@@ -648,11 +651,12 @@
         "ex_05",
         "ex_07",
         "ex_01"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/63870ef3b397.mp3"
     },
     {
       "id": "unit-25-participles-phrasal-collocations-ml-03",
-      "title": "Phân từ, Cụm động từ & Collocations TOEIC – Cơ bản",
+      "title": "Cụm động từ & vị trí tân ngữ đại từ",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Phân từ, Cụm động từ & Collocations TOEIC.",
       "example": "Các hồ sơ ứng tuyển được nộp sau hạn chót ngày thứ Sáu sẽ không được hội đồng nhân sự xem xét.",
       "exampleBreakdown": "Các hồ sơ ứng tuyển được nộp sau hạn chót ngày thứ Sáu sẽ không được hội đồng nhân sự xem xét. · Dấu hiệu: Cụm danh từ Applications (các hồ sơ ứng tuyển) đứng đầu câu và câu đã có vị ngữ chính là will not be…",
@@ -662,11 +666,12 @@
         "ex_03",
         "ex_08",
         "ex_10"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/37182b951c0e.mp3"
     },
     {
       "id": "unit-25-participles-phrasal-collocations-ml-04",
-      "title": "Phân từ, Cụm động từ & Collocations TOEIC – Nhận diện dấu hiệu",
+      "title": "Cụm cố định (Collocations) trọng tâm TOEIC",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Phân từ, Cụm động từ & Collocations TOEIC.",
       "example": "Bằng cách lắp đặt hệ thống đèn cảm biến chuyển động tại tất cả nhà kho, công ty đã cắt giảm được 20% lượng điện tiêu thụ.",
       "exampleBreakdown": "Bằng cách lắp đặt hệ thống đèn cảm biến chuyển động tại tất cả nhà kho, công ty đã cắt giảm được 20% lượng điện tiêu thụ. · Dấu hiệu: Tân ngữ theo sau là electricity consumption (mức tiêu thụ điện) và mục đích giảm chi phí vận hành.",
@@ -676,7 +681,8 @@
         "ex_11",
         "ex_12",
         "ex_14"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/7e343a8abff8.mp3"
     }
   ]
 }

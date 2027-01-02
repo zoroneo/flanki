@@ -4,28 +4,30 @@
   "category": "modals",
   "level": 2,
   "kind": "lesson",
-  "coreConcept": "Tư duy thực chiến TOEIC về <b>Động từ khuyết thiếu (Modal Verbs)</b> xoay quanh 2 trục chính: <b>cấu trúc hình thái bất biến</b> và <b>mốc thời gian của thái độ người nói</b> (hiện tại/tương lai hay suy đoán ngược về quá khứ):<br/><br/>1. <b>Quy tắc hình thái bất biến (Zero-Inflection Rule)</b>:<br/>- Mọi modal verb (<code>can, could, may, might, must, should, will, would</code>) <b>không chia theo ngôi</b>, không thêm <code>-s/-es</code> và luôn kéo theo <b>V-bare</b> (chủ động: <code>modal + V-bare</code>; bị động: <code>modal + be + V3/ed</code>). Tuyệt đối loại ngay các đáp án có <code>to V</code>, <code>V-ing</code> hoặc <code>V-ed</code> đứng liền sau modal.<br/><br/>2. <b>Nghĩa vụ, Cấm đoán & Không cần thiết</b>:<br/>- <code>must</code> (nghĩa vụ nội tại/nội quy bắt buộc) vs. <code>have to</code> (nghĩa vụ do hoàn cảnh, quy định khách quan).<br/>- Cặp đối lập sống còn trong Part 5: <code>mustn't</code> = <b>cấm tiệt, không được phép làm</b> vs. <code>don't have to / needn't</code> = <b>không bắt buộc, làm hay không tùy ý</b>.<br/><br/>3. <b>Khả năng quá khứ (General Ability vs. Specific Success)</b>:<br/>- <code>could + V-bare</code> chỉ năng lực chung trong quá khứ (<i>She could speak three languages</i>).<br/>- Khi nói về <b>một sự cố/thử thách cụ thể trong quá khứ và đã xoay xở thành công</b>, bắt buộc dùng <code>was/were able to + V</code> hoặc <code>managed to + V</code> (không dùng <code>could</code> ở thể khẳng định).<br/><br/>4. <b>Suy đoán & Đánh giá quá khứ (Modal Perfect: <code>Modal + have + V3/ed</code>)</b>:<br/>- <code>must have + V3/ed</code>: Suy đoán khẳng định chắc chắn (~95%) dựa trên bằng chứng rõ ràng.<br/>- <code>can't / couldn't have + V3/ed</code>: Chắc chắn đã không thể xảy ra (phủ định của <code>must have</code>; <b>cấm dùng</b> <code>mustn't have</code>).<br/>- <code>may / might / could have + V3/ed</code>: Có lẽ đã xảy ra (suy đoán dè dặt ~30–50%).<br/>- <code>should have + V3/ed</code> vs. <code>shouldn't have + V3/ed</code>: Đáng lẽ nên làm (nhưng đã không làm) vs. Đáng lẽ không nên làm (nhưng đã trót làm).<br/>- <code>needn't have + V3/ed</code> (đã làm thừa, lãng phí) vs. <code>didn't need to + V</code> (biết không cần nên đã không làm).<br/>- Dạng bị động quá khứ bắt buộc chèn <code>been</code>: <code>Modal + have been + V3/ed</code>.",
+  "coreConcept": "<b>Nguyên lý động từ khuyết thiếu:</b> Xác định mốc thời gian để chọn dạng hiện tại hay quá khứ.<br/>• <b>Hiện tại / Tương lai:</b> <code>modal + V0</code> (chủ động) hoặc <code>modal + be + V3</code> (bị động).<br/>• <b>Suy đoán / đánh giá quá khứ:</b> <code>modal + have + V3/ed</code>.<br/>• <b>Lưu ý:</b> Động từ khuyết thiếu không thêm <code>s/es</code> hay <code>to</code>.",
   "contrastMatrix": {
     "left": {
       "example": "'All staff must submit expense receipts by Friday.'",
       "meaning": "Nghĩa vụ hoặc quy định áp dụng từ hiện tại trở đi, chưa khép lại.",
       "nature": "Diễn tả nghĩa vụ, cấm đoán, khả năng hoặc dự đoán ở hiện tại/tương lai; động từ sau modal luôn nguyên mẫu.",
       "subtitle": "Present / Future Obligation & Ability",
-      "title": "Modal + V-bare (Hiện tại / Tương lai)"
+      "title": "Modal + V-bare (Hiện tại / Tương lai)",
+      "exampleAudioUrl": "toeic/grammar/examples/6a6cd684aa09.mp3"
     },
     "right": {
       "example": "'The intern must have forgotten to attach the invoice.'",
       "meaning": "Suy đoán chắc chắn việc đã xảy ra rồi trong quá khứ dựa trên dấu vết hiện có.",
       "nature": "Suy đoán logic dựa trên bằng chứng hoặc đánh giá, nuối tiếc hành động đã diễn ra (hoặc bị bỏ lỡ) trong quá khứ.",
       "subtitle": "Past Speculation & Counterfactual",
-      "title": "Modal + have + V3/ed (Quá khứ)"
+      "title": "Modal + have + V3/ed (Quá khứ)",
+      "exampleAudioUrl": "toeic/grammar/examples/6b75df460927.mp3"
     }
   },
   "formulas": {
-    "modalBaseForms": "<b>1. Nguyên tắc bất biến:</b> Không thêm <code>-s/-es</code>, không <code>to V</code>, không <code>V-ing</code> sau Modal Verb.<br/>• <b>Chủ động:</b> <code>S + modal + V-bare</code> (<i>Staff must wear ID badges.</i>)<br/>• <b>Phủ định:</b> <code>S + modal + not + V-bare</code> (<i>You must not share passwords.</i>)<br/>• <b>Bị động:</b> <code>S + modal + be + V3/ed</code> (<i>Invoices must be verified before payment.</i>)",
-    "obligationAndAbility": "<b>1. Nghĩa vụ & Khuyến nghị:</b><br/>• <code>must</code> (nội quy/bắt buộc chủ quan) vs. <code>have to</code> (bắt buộc do hoàn cảnh khách quan).<br/>• <code>should / ought to + V-bare</code> (lời khuyên nên làm) vs. <code>had better + V-bare</code> (nên làm ngay kẻo gặp hậu quả).<br/><b>2. Cấm đoán vs. Không cần thiết:</b><br/>• <code>mustn't</code> = Cấm tiệt tuyệt đối.<br/>• <code>don't have to / needn't</code> = Không bắt buộc, làm hay không tùy ý.<br/><b>3. Khả năng quá khứ & Thói quen cũ:</b><br/>• <code>could</code> (năng lực chung) vs. <code>was/were able to</code> (xoay xở thành công trong một sự cố cụ thể).<br/>• <code>used to + V-bare</code> (thói quen cũ) vs. <code>be used to + V-ing/N</code> (quen với việc gì).",
-    "modalPerfectDeduction": "<b>1. Công thức suy đoán ngược về quá khứ:</b><br/>• <b>Chủ động:</b> <code>S + modal + have + V3/ed</code><br/>• <b>Bị động:</b> <code>S + modal + have been + V3/ed</code><br/><b>2. Thang độ chắc chắn:</b><br/>• <code>must have + V3/ed</code>: Chắc chắn đã làm (~95%, có bằng chứng rõ ràng).<br/>• <code>can't / couldn't have + V3/ed</code>: Chắc chắn đã không thể làm (<b>CẤM</b> dùng <code>mustn't have</code>).<br/>• <code>may / might / could have + V3/ed</code>: Có lẽ đã làm (phỏng đoán ~30–50%, chưa đủ chứng cứ).",
-    "modalPerfectEvaluation": "<b>1. Phê bình & Nuối tiếc (Trái thực tế quá khứ):</b><br/>• <code>should have + V3/ed</code>: Đáng lẽ nên làm (nhưng thực tế đã <b>không</b> làm).<br/>• <code>shouldn't have + V3/ed</code>: Đáng lẽ không nên làm (nhưng thực tế đã <b>lỡ</b> làm).<br/>• <code>could have + V3/ed</code>: Đáng lẽ đã có thể làm (nhưng đã bỏ lỡ cơ hội).<br/>• <code>would have + V3/ed</code>: Đã sẽ làm nếu có điều kiện (gặp trong câu điều kiện loại 3 / <code>Without...</code>).<br/><b>2. Bẫy không cần thiết trong quá khứ:</b><br/>• <code>needn't have + V3/ed</code>: Đã lỡ làm xong rồi mới biết thừa (lãng phí).<br/>• <code>didn't need to + V-bare</code>: Biết không cần từ trước nên thực tế đã <b>không</b> làm."
+    "modalBaseForms": "<code>S + modal + V0</code> (chủ động) · <code>S + modal + be + V3/ed</code> (bị động) — không thêm s/es/to",
+    "obligationAndAbility": "<code>must / have to + V0</code> (bắt buộc) · <code>should / ought to + V0</code> (lời khuyên) · <code>can / could + V0</code> (khả năng)",
+    "modalPerfectDeduction": "<code>must have + V3/ed</code> (chắc chắn đã) · <code>might / could have + V3/ed</code> (có thể đã) · <code>can't have + V3/ed</code> (không thể đã)",
+    "modalPerfectEvaluation": "<code>should have + V3/ed</code> (đáng lẽ nên) · <code>shouldn't have + V3/ed</code> (lẽ ra không nên) · <code>needn't have + V3/ed</code> (không cần)"
   },
   "commonTraps": [
     {
@@ -633,7 +635,8 @@
         "ex_06",
         "ex_04",
         "ex_13"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/6a6cd684aa09.mp3"
     },
     {
       "id": "unit-17-modal-verbs-and-perfect-ml-02",
@@ -648,11 +651,12 @@
         "ex_08",
         "ex_10",
         "ex_14"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/6b75df460927.mp3"
     },
     {
       "id": "unit-17-modal-verbs-and-perfect-ml-03",
-      "title": "Động từ khuyết thiếu & Suy đoán quá khứ – Cơ bản",
+      "title": "Nghĩa vụ, lời khuyên & khả năng (must / should / can)",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Động từ khuyết thiếu & Suy đoán quá khứ.",
       "example": "Hạn chót giao hàng chỉ còn hai tiếng nữa, vì vậy đội ngũ kho bãi nên hoàn tất ngay giấy tờ hải quan để tránh bị chậm trễ tại cảng.",
       "exampleBreakdown": "Hạn chót giao hàng chỉ còn hai tiếng nữa, vì vậy đội ngũ kho bãi nên hoàn tất ngay giấy tờ hải quan để tránh bị chậm trễ tại cảng. · Dấu hiệu: Tình huống khẩn cấp The shipping deadline is in two hours và lời cảnh báo hậu quả to avoid port delays…",
@@ -662,11 +666,12 @@
         "ex_05",
         "ex_02",
         "ex_03"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/4f8249678b0d.mp3"
     },
     {
       "id": "unit-17-modal-verbs-and-perfect-ml-04",
-      "title": "Động từ khuyết thiếu & Suy đoán quá khứ – Nhận diện dấu hiệu",
+      "title": "Suy đoán & đánh giá quá khứ (have + V3/ed)",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Động từ khuyết thiếu & Suy đoán quá khứ.",
       "example": "Mặc dù lưới điện chính bị sập trong buổi ra mắt sản phẩm, các kỹ thuật viên tại hiện trường vẫn xoay xở khôi phục được máy phát điện dự phòng trong vòng mười phút.",
       "exampleBreakdown": "Mặc dù lưới điện chính bị sập trong buổi ra mắt sản phẩm, các kỹ thuật viên tại hiện trường vẫn xoay xở khôi phục được máy phát điện dự phòng trong vòng mười phút. · Dấu hiệu: Liên từ nhượng bộ với sự cố cụ thể trong quá khứ Although the main power grid failed during the product…",
@@ -676,7 +681,8 @@
         "ex_07",
         "ex_09",
         "ex_11"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/e9bbf4a4fb21.mp3"
     }
   ]
 }

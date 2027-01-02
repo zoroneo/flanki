@@ -4,28 +4,30 @@
   "category": "inversion",
   "level": 3,
   "kind": "lesson",
-  "coreConcept": "Trong đề TOEIC Part 5/6 mức điểm cao, <b>Đảo ngữ phủ định</b> và <b>Câu chẻ</b> đều dùng để <b>nhấn mạnh trọng tâm thông điệp</b> trong văn bản thương mại trang trọng, nhưng vận hành theo hai cơ chế trật tự từ trái ngược nhau.<br/><br/>1. <b>Đảo ngữ phủ định (Negative Inversion)</b>:<br/>Khi trạng từ hoặc cụm từ mang nghĩa phủ định/giới hạn đứng đầu câu (<i>Never, Seldom, Rarely, Little, Not only, Under no circumstances, On no account</i>), mệnh đề chính phải đảo theo công thức nghi vấn: <code>Từ phủ định + Trợ động từ (do/does/did/have/has/had/be/Modal) + S + V</code>. Ví dụ: <i>Seldom <code>have we seen</code> such rapid cost reduction.</i><br/><br/>2. <b>Đảo ngữ trễ ở vế chính (Not until &amp; Only + Cụm/Mệnh đề)</b>:<br/>Với các cụm mở đầu hai vế như <code>Not until</code>, <code>Only after</code>, <code>Only when</code>, <code>Only if</code>, <code>Only by + V-ing</code>, phần điều kiện/thời gian đi kèm ngay sau chúng <b>giữ nguyên trật tự thuận</b>; việc đảo ngữ <code>Aux + S + V</code> chỉ thực hiện ở <b>mệnh đề chính phía sau</b>. Ví dụ: <i>Only after the audit closed <code>did the board release</code> the report.</i><br/><br/>3. <b>Cặp đảo ngữ tức thời (No sooner ... than / Hardly ... when)</b>:<br/>Diễn tả sự việc B xảy ra ngay lập tức sau sự việc A trong quá khứ: vế đầu dùng Quá khứ hoàn thành đảo ngữ (<code>had + S + V3/ed</code>), vế sau chia Quá khứ đơn. Ghi nhớ cặp cố định: <code>No sooner ... than</code> và <code>Hardly / Scarcely / Barely ... when</code>.<br/><br/>4. <b>Câu chẻ nhấn mạnh (Cleft Sentences)</b>:<br/>Câu chẻ dùng để gọi tên trực diện đối tượng hoặc yếu tố cần làm nổi bật mà <b>không đảo ngữ</b>:<br/>• <b>It-cleft:</b> <code>It is/was + [Trọng tâm: Người/Vật/Thời gian/Địa điểm] + that (hoặc who cho người) + S + V</code>. Luôn ưu tiên dùng <code>that</code> cho cụm trạng ngữ thời gian/nơi chốn, không thay bằng <code>when/where</code>.<br/>• <b>Wh-cleft &amp; All-cleft:</b> <code>What + S + V + is/was + Trọng tâm</code> và <code>All (that) + S + V + is/was + Trọng tâm</code>. Cả mệnh đề <code>What/All</code> làm chủ ngữ luôn đi với động từ nối số ít (<code>is / was</code>).",
+  "coreConcept": "<b>Nguyên lý đảo ngữ & câu chẻ:</b> Nhấn mạnh bằng cách đưa từ phủ định hoặc thành phần trọng tâm lên đầu.<br/>• <b>Trạng từ phủ định đầu câu:</b> <code>Never, Rarely, Seldom, Not only + trợ động từ + S + V</code>.<br/>• <b>Nhóm <code>Only / Not until</code>:</b> Đảo ngữ ở mệnh đề chính phía sau.<br/>• <b>Câu chẻ:</b> <code>It is/was + [trọng tâm] + that/who + phần còn lại</code>.",
   "contrastMatrix": {
     "left": {
       "example": "<code>Never have we missed</code> a quarterly shipment deadline.",
       "meaning": "Nhấn mạnh sắc thái phủ định, hiếm gặp hoặc giới hạn điều kiện; bắt buộc đưa trợ động từ lên trước chủ ngữ (<code>Aux + S + V</code>) tại mệnh đề chính.",
       "nature": "Đảo <code>Aux + S + V</code> để nhấn mạnh phủ định hoặc điều kiện duy nhất",
       "subtitle": "Đảo trợ động từ lên trước chủ ngữ",
-      "title": "Đảo ngữ Phủ định (Negative Inversion)"
+      "title": "Đảo ngữ Phủ định (Negative Inversion)",
+      "exampleAudioUrl": "toeic/grammar/examples/0a4b67fbb022.mp3"
     },
     "right": {
       "example": "<code>It was the logistics team that</code> resolved the customs delay.",
       "meaning": "Tách riêng một đối tượng (chủ ngữ, tân ngữ, thời gian, nơi chốn) để đặt vào tiêu điểm sau <code>It is/was</code>; mệnh đề sau <code>that</code> giữ nguyên trật tự thuận <code>S + V</code>, không đảo ngữ.",
       "nature": "Chẻ câu thành 2 vế với <code>that</code> để làm nổi bật trọng tâm, giữ nguyên <code>S + V</code>",
       "subtitle": "Không đảo ngữ, luôn nối bằng <code>that</code>",
-      "title": "Câu chẻ Nhấn mạnh (It-Cleft / Wh-Cleft)"
+      "title": "Câu chẻ Nhấn mạnh (It-Cleft / Wh-Cleft)",
+      "exampleAudioUrl": "toeic/grammar/examples/a13badcc6733.mp3"
     }
   },
   "formulas": {
-    "negativeAdverbsInversion": "<b>Công thức:</b> <code>Từ phủ định + Aux (do/does/did/have/has/had/Modal/be) + S + V</code><br/>• <b>Nhóm trạng từ:</b> <i>Never, Seldom, Rarely, Little, Not once, Nowhere, Under no circumstances, On no account</i>.<br/>• <i>Ví dụ:</i> <code>Under no circumstances must staff disclose</code> client credentials.<br/>• <i>Lưu ý:</i> Khi mượn <code>do / does / did</code>, động từ chính bắt buộc trả về <code>V-bare</code>.",
-    "correlativeNegativeInversion": "<b>1. Vừa mới ... thì:</b><br/>• <code>No sooner + had + S + V3/ed + than + S + V2/ed</code><br/>• <code>Hardly / Scarcely / Barely + had + S + V3/ed + when + S + V2/ed</code><br/><b>2. Không những ... mà còn:</b><br/>• <code>Not only + Aux + S + V, but + S + also + V</code><br/>• <i>Ví dụ:</i> <code>Not only did revenue rise</code>, but operating costs also fell.",
-    "onlyAndNotUntilInversion": "<b>Nguyên tắc:</b> Vế điều kiện/thời gian giữ nguyên <code>S + V</code>; <b>chỉ đảo ngữ ở mệnh đề chính</b>.<br/>• <code>Not until + Cụm/Mệnh đề + Aux + S + V</code><br/>• <code>Only after / Only when / Only if + Mệnh đề + Aux + S + V</code><br/>• <code>Only by + V-ing / N + Aux + S + V</code><br/>• <i>Ví dụ:</i> Only by cutting overhead <code>can we stay</code> profitable.",
-    "cleftSentences": "<b>1. It-Cleft (Nhấn mạnh trực tiếp — KHÔNG đảo ngữ):</b><br/>• <code>It is/was + Trọng tâm + that (hoặc who cho người) + S + V</code><br/>• Luôn dùng <code>that</code> cho cụm thời gian/nơi chốn, không dùng <code>when/where</code>.<br/><b>2. Wh-Cleft &amp; All-Cleft:</b><br/>• <code>What + S + V + is/was (số ít) + Trọng tâm</code><br/>• <code>All (that) + S + V + is/was (số ít) + Trọng tâm</code>"
+    "negativeAdverbsInversion": "<code>Never / Rarely / Seldom / Little / Hardly + trợ động từ + S + V</code>",
+    "correlativeNegativeInversion": "<code>Not only + trợ động từ + S + V, but also…</code> · <code>No sooner had + S + V3 than + S + V2</code>",
+    "onlyAndNotUntilInversion": "<code>Only after/when/by + cụm + trợ động từ + S + V</code> · <code>Not until + mốc/S+V + trợ động từ + S + V</code>",
+    "cleftSentences": "<code>It is/was + [trọng tâm] + that/who + phần còn lại</code> · <code>What + S + V + is/was + [trọng tâm]</code>"
   },
   "commonTraps": [
     {
@@ -633,7 +635,8 @@
         "ex_10",
         "ex_14",
         "ex_16"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/0a4b67fbb022.mp3"
     },
     {
       "id": "unit-24-inversion-and-cleft-ml-02",
@@ -647,11 +650,12 @@
         "ex_18",
         "ex_05",
         "ex_20"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/a13badcc6733.mp3"
     },
     {
       "id": "unit-24-inversion-and-cleft-ml-03",
-      "title": "Đảo ngữ phủ định & Câu chẻ – Cơ bản",
+      "title": "Đảo ngữ với Only / Not until ở đầu câu",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Đảo ngữ phủ định & Câu chẻ.",
       "example": "Ban lãnh đạo hầu như không ngờ tới việc nhà cung cấp phá sản lại làm đình trệ dây chuyền lắp ráp suốt ba tuần liên tiếp.",
       "exampleBreakdown": "Ban lãnh đạo hầu như không ngờ tới việc nhà cung cấp phá sản lại làm đình trệ dây chuyền lắp ráp suốt ba tuần liên tiếp. · Dấu hiệu: Trạng từ mang nghĩa phủ định Little (hầu như không) đứng đầu câu trước mệnh đề that ... would stall .",
@@ -661,11 +665,12 @@
         "ex_09",
         "ex_12",
         "ex_13"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/5261e3bebe44.mp3"
     },
     {
       "id": "unit-24-inversion-and-cleft-ml-04",
-      "title": "Đảo ngữ phủ định & Câu chẻ – Nhận diện dấu hiệu",
+      "title": "Câu chẻ nhấn mạnh (It is… that / What…)",
       "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Đảo ngữ phủ định & Câu chẻ.",
       "example": "Nhân viên tuyệt đối không bao giờ được lưu trữ hồ sơ khách hàng độc quyền trên các thiết bị cá nhân chưa mã hóa.",
       "exampleBreakdown": "Nhân viên tuyệt đối không bao giờ được lưu trữ hồ sơ khách hàng độc quyền trên các thiết bị cá nhân chưa mã hóa. · Dấu hiệu: Trạng từ phủ định Never đứng ở đầu câu mệnh lệnh/quy định công sở.",
@@ -675,7 +680,8 @@
         "ex_02",
         "ex_03",
         "ex_04"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/739c42ca01b2.mp3"
     }
   ]
 }

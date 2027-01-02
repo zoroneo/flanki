@@ -4,28 +4,30 @@
   "category": "noun_clauses",
   "level": 2,
   "kind": "lesson",
-  "coreConcept": "Mệnh đề danh ngữ (<b>Noun Clause</b>) là một mệnh đề hoàn chỉnh <code>Liên từ + S + V</code> đóng vai trò ngữ pháp tương đương <b>một Danh từ</b> trong câu. Trong TOEIC Part 5/6, nắm vững 4 nguyên tắc thực chiến sau giúp chốt đáp án trong 5 giây:<br/><br/>1. <b>4 vị trí vàng của Mệnh đề danh ngữ trong câu TOEIC</b>:<br/>- <b>Làm Chủ ngữ (Subject):</b> Đứng đầu câu trước động từ chính. Toàn bộ mệnh đề danh ngữ được tính là <b>Chủ ngữ số ít</b>, nên động từ chính luôn chia ở dạng <b>số ít</b> (<code>That the merger succeeded was widely praised</code>).<br/>- <b>Làm Tân ngữ của Ngoại động từ (Object of Verb):</b> Đứng ngay sau các động từ nhận thức, thông báo, yêu cầu như <code>announce, confirm, ensure, explain, know, ask, wonder, decide</code>.<br/>- <b>Làm Tân ngữ của Giới từ (Object of Preposition):</b> Đứng sau giới từ như <code>on, about, regarding, to</code> (chú ý: sau giới từ thông thường không dùng trực tiếp <code>that</code> hay <code>if</code>, mà dùng <code>whether</code> hoặc <code>Wh-words</code>).<br/>- <b>Làm Bổ ngữ (Complement):</b> Đứng sau động từ <code>be</code> hoặc sau tính từ chỉ thái độ (<code>It is essential that...</code>, <code>The problem is what...</code>).<br/><br/>2. <b>3 nhóm liên từ dẫn dắt Mệnh đề danh ngữ</b>:<br/>- <b>Nhóm khẳng định sự việc (<code>that</code>):</b> Mang nghĩa <i>rằng / việc mà</i>. Có thể lược bỏ <code>that</code> khi làm tân ngữ sau động từ, nhưng <b>tuyệt đối không</b> lược bỏ khi đứng đầu câu làm Chủ ngữ.<br/>- <b>Nhóm nghi vấn Có/Không (<code>whether</code> / <code>if</code>):</b> Mang nghĩa <i>liệu rằng... hay không</i>. Mẹo loại nhanh: Đầu câu, sau giới từ, đi sát <code>or not</code>, hoặc trước <code>to-V</code> chỉ dùng <b><code>whether</code></b>, loại <code>if</code>.<br/>- <b>Nhóm từ hỏi & từ ghép (<code>Wh-words</code> & <code>-ever</code>):</b> Bao gồm <code>what, who, whom, whose, which, when, where, why, how</code> và <code>whoever, whomever, whatever, whichever</code>.<br/><br/>3. <b>Nguyên tắc Trật tự từ trần thuật (No Inversion)</b>:<br/>- Khác với câu hỏi trực tiếp, mệnh đề danh ngữ mở đầu bằng <code>Wh-word</code> hay <code>whether/if</code> <b>KHÔNG ĐẢO NGỮ</b>. Luôn giữ đúng trật tự <code>Liên từ + S + V</code> (ví dụ: <code>ask when the report will be ready</code>, không viết <i>ask when will the report be ready</i>).<br/><br/>4. <b>Phân biệt cốt lõi <code>what</code> vs. <code>that</code> và <code>which</code></b>:<br/>- <b>Kiểm tra khuyết/đủ:</b> Nếu mệnh đề phía sau đã <b>đủ S + V (+ O)</b>, chọn <code>that</code>. Nếu mệnh đề phía sau bị <b>khuyết S hoặc O</b> và phía trước không có danh từ tiền ngữ, chọn <code>what</code> (<i>cái mà</i>).<br/>- <b>Phân biệt với Mệnh đề quan hệ:</b> Mệnh đề quan hệ (<code>which / who / that</code>) bắt buộc đứng sau một <b>Danh từ tiền ngữ</b> để bổ nghĩa cho danh từ đó; còn <code>what</code> tự thân đã chứa nghĩa <i>the thing that</i> nên không bao giờ đi sau danh từ tiền ngữ.",
+  "coreConcept": "<b>Nguyên lý mệnh đề danh ngữ:</b> Cả mệnh đề đóng vai trò như 1 danh từ (chủ ngữ hoặc tân ngữ).<br/>• <b><code>that</code> vs <code>what</code>:</b> Sau <code>that</code> là mệnh đề đủ; sau <code>what</code> thiếu chủ ngữ hoặc tân ngữ.<br/>• <b>Nghi vấn:</b> <code>whether / if</code> nghĩa là \"liệu rằng\".<br/>• <b>Trật tự từ:</b> Luôn giữ dạng khẳng định <code>S + V</code>, không đảo trợ động từ.",
   "contrastMatrix": {
     "left": {
       "example": "Please confirm what the supplier shipped yesterday.",
       "meaning": "Vui lòng xác nhận (thứ mà) nhà cung cấp đã giao hôm qua. Động từ <code>shipped</code> thiếu tân ngữ nên phải dùng <code>what</code>.",
       "nature": "<code>What</code> vừa làm liên từ vừa gánh chức năng danh từ (<code>= the thing that</code>). Phía trước không có danh từ tiền ngữ, và mệnh đề phía sau bắt buộc <b>KHUYẾT</b> một thành phần (thiếu Chủ ngữ hoặc Tân ngữ).",
       "subtitle": "<code>What + (S) + V</code> (mệnh đề KHUYẾT S hoặc O)",
-      "title": "Mệnh đề danh ngữ với WHAT"
+      "title": "Mệnh đề danh ngữ với WHAT",
+      "exampleAudioUrl": "toeic/grammar/examples/2c2acf3a98f6.mp3"
     },
     "right": {
       "example": "Please confirm that the supplier shipped the order yesterday.",
       "meaning": "Vui lòng xác nhận (rằng) nhà cung cấp đã giao đơn hàng hôm qua. Mệnh đề sau đã đủ Chủ ngữ và Tân ngữ <code>the order</code> nên dùng <code>that</code>.",
       "nature": "<code>That</code> chỉ là liên từ nối thuần túy (<i>rằng / việc mà</i>), không đóng vai trò S hay O bên trong mệnh đề. Phía sau <code>that</code> bắt buộc phải là một mệnh đề <b>ĐẦY ĐỦ</b> thành phần (<code>S + V + O/C</code>).",
       "subtitle": "<code>That + S + V + (O)</code> (mệnh đề ĐỦ thành phần)",
-      "title": "Mệnh đề danh ngữ với THAT"
+      "title": "Mệnh đề danh ngữ với THAT",
+      "exampleAudioUrl": "toeic/grammar/examples/e4dce3968319.mp3"
     }
   },
   "formulas": {
-    "nounClausePositions": "<b>1. Chủ ngữ (S):</b> <code>[That / Whether / Wh-word + S + V] + V (chia số ít)</code><br/>Ví dụ: <i>Whether the contract is renewed remains unclear.</i><br/><b>2. Tân ngữ động từ (O):</b> <code>S + V (announce/confirm/know/ask) + [Liên từ + S + V]</code><br/>Ví dụ: <i>Management confirmed that production will double.</i><br/><b>3. Tân ngữ giới từ (O of Prep):</b> <code>Giới từ (on/about/regarding) + [whether / Wh-word + S + V]</code><br/>Lưu ý: Không dùng trực tiếp <code>that</code> hay <code>if</code> sau giới từ thông thường.<br/><b>4. Bổ ngữ (C):</b> <code>S + be (+ Adj) + [that / Wh-word + S + V]</code><br/>Ví dụ: <i>The main concern is how we can reduce shipping costs.</i>",
-    "whatVsThatRule": "<b>Bước 1:</b> Tách phần mệnh đề phía sau chỗ trống và kiểm tra đủ/khuyết thành phần.<br/><b>Bước 2:</b><br/>- Nếu mệnh đề <b>ĐẦY ĐỦ</b> (<code>S + V + O/C</code>) → Chọn <b><code>that</code></b> (<i>rằng / việc mà</i>).<br/>- Nếu mệnh đề <b>KHUYẾT</b> (thiếu Chủ ngữ hoặc Tân ngữ) và phía trước không có danh từ tiền ngữ → Chọn <b><code>what</code></b> (<i>cái mà</i>).",
-    "whetherVsIfRule": "Khi diễn đạt nghĩa <i>liệu rằng... hay không</i>, ưu tiên <b><code>whether</code></b> và loại ngay <code>if</code> nếu gặp 1 trong 4 vị trí sau:<br/>1. <b>Đầu câu làm Chủ ngữ:</b> <code>Whether + S + V + V_số_ít</code><br/>2. <b>Sau Giới từ:</b> <code>depend on / ask about + whether...</code><br/>3. <b>Đứng sát cụm <code>or not</code>:</b> <code>whether or not + S + V</code><br/>4. <b>Trước động từ nguyên mẫu có <code>to</code>:</b> <code>whether + to-V</code>",
-    "wordOrderAndAgreement": "<b>1. Không đảo ngữ trong câu hỏi gián tiếp:</b><br/><code>S + V + Wh-word / whether / if + S + V</code> (Tuyệt đối không đảo <code>do/does/did/is/are/will</code> lên trước S).<br/><b>2. Chia động từ số ít cho Chủ ngữ Mệnh đề danh ngữ:</b><br/><code>[Mệnh đề danh ngữ làm S] + V_số_ít (is / was / has / V-s/es)</code>.<br/><b>3. Bẫy <code>whoever</code> vs. <code>whomever</code> sau giới từ:</b><br/>Luôn xét vai trò bên trong mệnh đề danh ngữ: làm Chủ ngữ của động từ sau → <b><code>whoever</code></b>; làm Tân ngữ của động từ sau → <b><code>whomever</code></b>."
+    "nounClausePositions": "Làm chủ ngữ: <code>[That/What + S + V] + V ít</code> · Làm tân ngữ: <code>S + V + [that/what/whether + S + V]</code>",
+    "whatVsThatRule": "<code>that + mệnh đề đủ</code> (S + V + O) · <code>what + mệnh đề thiếu</code> (thiếu S hoặc O)",
+    "whetherVsIfRule": "<code>whether + S + V (or not)</code> dùng mọi vị trí (chủ ngữ, sau giới từ, trước to V0) · <code>if</code> chỉ sau động từ",
+    "wordOrderAndAgreement": "Trật tự trần thuật <code>từ nối + S + V</code> (không đảo trợ động từ) · Mệnh đề làm chủ ngữ chia động từ số ít"
   },
   "commonTraps": [
     {
@@ -633,7 +635,8 @@
         "ex_19",
         "ex_10",
         "ex_01"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/2c2acf3a98f6.mp3"
     },
     {
       "id": "unit-19-noun-clauses-ml-02",
@@ -648,7 +651,8 @@
         "ex_16",
         "ex_03",
         "ex_05"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/e4dce3968319.mp3"
     },
     {
       "id": "unit-19-noun-clauses-ml-03",
@@ -663,7 +667,8 @@
         "ex_20",
         "ex_04",
         "ex_11"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/ce4e11171854.mp3"
     },
     {
       "id": "unit-19-noun-clauses-ml-04",
@@ -677,7 +682,8 @@
         "ex_07",
         "ex_08",
         "ex_09"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/c610e0f019ad.mp3"
     }
   ]
 }

@@ -4,28 +4,30 @@
   "category": "pronouns",
   "level": 1,
   "kind": "lesson",
-  "coreConcept": "<b>1. Phân loại Danh từ (Nouns)</b><br/>• <b>Danh từ đếm được (Countable)</b>: gồm <b>N số ít</b> (có <code>a/an</code> hoặc từ hạn định đứng trước, không thêm <code>-s/-es</code>, không đứng trơ trọi một mình) và <b>N số nhiều</b> (thêm đuôi <code>-s/-es</code>).<br/>• <b>Danh từ không đếm được (Uncountable)</b>: <b>KHÔNG</b> dùng <code>a/an</code> phía trước, <b>KHÔNG</b> thêm <code>-s/-es</code> phía sau (ví dụ: <code>rain, water, sun, money</code>) và luôn chia <b>V số ít</b>.<br/><br/><b>2. Lượng từ đi kèm Danh từ (Quantifiers)</b><br/>• <b>Đi với N số ít</b>: <code>a, an, one, each, every, another, either, neither, single, this, that</code> (+ <b>V ít</b>).<br/>• <b>Đi với N số nhiều</b>: <code>many, (a) few, fewer, several, both, other, a (large/great) number of, plenty of, these, those</code> (+ <b>V nhiều</b>).<br/>• <b>Đi với N không đếm được</b>: <code>much, (a) little, less, an amount of, a great deal of, this, that</code> (+ <b>V ít</b>).<br/>• <b>Nhóm dùng chung</b>: <code>some, any, a lot of, lots of, all, most, more, none, half, enough</code> đi được với cả <b>N nhiều</b> (chia <b>V nhiều</b>) và <b>N không đếm được</b> (chia <b>V ít</b>); riêng <code>any, half</code> dùng được cho cả <b>N ít</b>.<br/><br/><b>3. Đại từ chỉ định (Demonstrative Pronouns)</b><br/>• Dùng đại diện cho người/vật theo khoảng cách: <code>THIS / THAT</code> + <b>N số ít / V số ít</b>; <code>THESE / THOSE</code> + <b>N số nhiều / V số nhiều</b>.<br/><br/><b>4. Cấu trúc mở rộng với THOSE &amp; Đại từ bất định</b><br/>• <code>THOSE WHO + V số nhiều</code> (những người mà) và <code>THOSE WHICH + V số nhiều</code> (những cái/gì mà).<br/>• <code>ANYONE WHO + V số ít</code> (bất kì ai); <code>WHOEVER + V số ít</code> (bất kì ai); <code>WHATEVER / WHICHEVER + (Noun) + S + V</code>.<br/>• <i>Lưu ý từ nối mở rộng:</i> <code>WHENEVER + S + V</code> (<b>KHÔNG</b> dùng <code>will</code>), <code>WHEREVER + S + V</code>, <code>HOWEVER, S + V</code>.",
+  "coreConcept": "<b>Nguyên lý danh từ:</b> Phân biệt đếm được hay không đếm được trước khi chọn mạo từ và lượng từ.<br/>• <b>Đếm được số ít:</b> Bắt buộc đi kèm từ hạn định (<code>a/an, the, my, this</code>).<br/>• <b>Không đếm được:</b> Không thêm <code>s/es</code>, luôn chia động từ số ít.<br/>• <b>Chỉ định:</b> <code>this/that</code> (+ số ít), <code>these/those</code> (+ số nhiều).",
   "contrastMatrix": {
     "left": {
       "example": "a pen, many articles, these candidates",
       "meaning": "Đếm được từng đơn vị; bắt buộc hòa hợp số ít hoặc số nhiều giữa từ hạn định, danh từ và động từ.",
       "nature": "N ít có a/an, this/that, each/every đi kèm và không đứng trơ trọi một mình; N nhiều thêm -s/-es, đi với many, few, these/those + V nhiều.",
       "subtitle": "Số ít (N ít) & Số nhiều (N nhiều)",
-      "title": "Danh từ đếm được (Countable Noun)"
+      "title": "Danh từ đếm được (Countable Noun)",
+      "exampleAudioUrl": "toeic/grammar/examples/835ccbd18daf.mp3"
     },
     "right": {
       "example": "much money, little information, this water",
       "meaning": "Không tách đếm từng đơn vị; luôn chia động từ số ít kể cả khi đi sau most, none, all hoặc half.",
       "nature": "KHÔNG dùng a/an phía trước và KHÔNG thêm -s/-es phía sau; đi với much, (a) little, less, an amount of, this/that + V ít.",
       "subtitle": "Luôn ở dạng số ít (N kđđ)",
-      "title": "Danh từ không đếm được (Uncountable Noun)"
+      "title": "Danh từ không đếm được (Uncountable Noun)",
+      "exampleAudioUrl": "toeic/grammar/examples/10045950b4d6.mp3"
     }
   },
   "formulas": {
     "singularNounDeterminers": "<code>a / an / one / each / every / another / either / neither / single / this / that + N_ÍT (+ V_ÍT)</code>",
     "pluralNounDeterminers": "<code>many / (a) few / fewer / several / both / other / a (large/great) number of / plenty of / these / those + N_NHIỀU (+ V_NHIỀU)</code>",
     "uncountableNounDeterminers": "<code>much / (a) little / less / an amount of / a great deal of / this / that + N_KĐĐ (+ V_ÍT)</code>",
-    "sharedQuantifiersAgreement": "<code>some / any / a lot of / lots of / all / most / more / none / half / enough + N_KĐĐ + V_ÍT</code><br/><code>some / any / a lot of / lots of / all / most / more / none / half / enough + N_NHIỀU + V_NHIỀU</code>",
+    "sharedQuantifiersAgreement": "some / any / a lot of / lots of / all / most / more / none / half / enough + N_KĐĐ + V_ÍT",
     "demonstrativePronouns": "<code>THIS / THAT + N_ÍT / V_ÍT</code><br/><code>THESE / THOSE + N_NHIỀU / V_NHIỀU</code>",
     "thoseWhoWhich": "<code>THOSE WHO + V_NHIỀU</code> (Những người mà)<br/><code>THOSE WHICH + V_NHIỀU</code> (Những cái/gì mà)",
     "indefiniteEverPronouns": "<code>ANYONE WHO + V_ÍT</code> | <code>WHOEVER + V_ÍT</code><br/><code>WHATEVER / WHICHEVER + (Noun) + S + V</code><br/><code>WHENEVER + S + V (không dùng WILL)</code>"
@@ -635,7 +637,8 @@
         "ex_09",
         "ex_01",
         "ex_07"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/835ccbd18daf.mp3"
     },
     {
       "id": "unit-03-nouns-and-demonstratives-ml-02",
@@ -649,7 +652,8 @@
         "ex_11",
         "ex_13",
         "ex_14"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/10045950b4d6.mp3"
     },
     {
       "id": "unit-03-nouns-and-demonstratives-ml-03",
@@ -664,7 +668,8 @@
         "ex_05",
         "ex_06",
         "ex_08"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/964d3b6b858c.mp3"
     },
     {
       "id": "unit-03-nouns-and-demonstratives-ml-04",
@@ -679,7 +684,8 @@
         "ex_02",
         "ex_12",
         "ex_03"
-      ]
+      ],
+      "exampleAudioUrl": "toeic/grammar/examples/917c74e5ec1f.mp3"
     }
   ]
 }
