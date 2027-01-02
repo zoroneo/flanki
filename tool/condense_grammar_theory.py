@@ -5,8 +5,7 @@ Idempotently updates all 25 `assets/data/grammar/unit_*.json` files:
   - `formulas`:    each value <= 140 plain-text chars (preserves all keys)
   - `extraGuides`: each value <= 650 plain-text chars (preserves all keys)
 
-Never mutates `exercises`, `microLessons`, `commonTraps`, `contrastMatrix`,
-or unit metadata.
+Never mutates `exercises`, `microLessons`, `commonTraps`, or unit metadata.
 
 Usage:
   python -m tool.condense_grammar_theory
@@ -29,7 +28,6 @@ BASE_KEYS = frozenset(
         "level",
         "kind",
         "coreConcept",
-        "contrastMatrix",
         "formulas",
         "commonTraps",
         "microLessons",

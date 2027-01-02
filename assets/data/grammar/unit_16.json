@@ -5,24 +5,6 @@
   "level": 1,
   "kind": "listening",
   "coreConcept": "<b>Nguyên lý nghe Part 2:</b> Bắt buộc nghe 1–2 từ đầu tiên của câu hỏi.<br/>• <b>Câu hỏi thông tin:</b> <code>Who / When / Where / Why / How</code> → loại ngay đáp án <code>Yes/No</code>.<br/>• <b>Bẫy phổ biến:</b> Lặp từ hoặc đồng âm gần giống thường là đáp án sai.<br/>• <b>Đáp án đúng:</b> Thường trả lời gián tiếp hoặc đổi cách diễn đạt.",
-  "contrastMatrix": {
-    "left": {
-      "title": "WH-Question",
-      "subtitle": "Who / Where / When / Why",
-      "nature": "Hỏi thông tin cụ thể; loại trừ câu trả lời Yes/No",
-      "example": "Where is the seminar? — In Room 302.",
-      "meaning": "Trả lời trực tiếp địa điểm hoặc người biết",
-      "exampleAudioUrl": "toeic/grammar/examples/5455b7613b6e.mp3"
-    },
-    "right": {
-      "title": "Bẫy Lặp từ & Đồng âm",
-      "subtitle": "Word Repetition Trap",
-      "nature": "Lặp lại đúng từ khóa trong câu hỏi nhưng sai ngữ cảnh -> thường là bẫy",
-      "example": "Did you book the room? — I read that book.",
-      "meaning": "Bẫy đồng âm book (đặt chỗ) vs book (sách)",
-      "exampleAudioUrl": "toeic/grammar/examples/6bb89234dc4d.mp3"
-    }
-  },
   "formulas": {
     "part2QuestionTypes": "<b>WH-:</b> Không dùng Yes/No<br/><b>Choice (A or B):</b> Chọn A, chọn B, hoặc <i>Either/Neither</i><br/><b>Indirect:</b> <i>I'm not sure / Let me check / Ask the manager</i>"
   },

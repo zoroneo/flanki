@@ -5,24 +5,6 @@
   "level": 3,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý thể giả định:</b> Dùng trong mệnh đề diễn tả yêu cầu, đề xuất hoặc ước muốn trái thực tế.<br/>• <b>Giả định mệnh lệnh:</b> Sau <code>suggest, require, essential + that + S + V0</code> (luôn nguyên mẫu).<br/>• <b>Ước / giá như:</b> Lùi 1 thì so với thực tế (hiện tại → quá khứ đơn / <code>were</code>).<br/>• <b>Cấu trúc hay gặp:</b> <code>It is time + S + V2/ed</code>, <code>would rather + S + V2/ed</code>.",
-  "contrastMatrix": {
-    "left": {
-      "example": "The external auditor insisted that the accounting team revise the quarterly balance sheet immediately.",
-      "meaning": "Kiểm toán viên bên ngoài khăng khăng yêu cầu nhóm kế toán chỉnh sửa bảng cân đối quý ngay lập tức (yêu cầu thực hiện hành động -> dùng nguyên mẫu revise).",
-      "nature": "Diễn đạt yêu cầu, đề nghị hoặc tính cấp thiết hướng tới hành động cần thực hiện. Động từ sau 'that' bất biến ở dạng nguyên mẫu không 'to' (V_bare) hoặc 'be + V3/ed', không phụ thuộc chủ ngữ số ít hay thì quá khứ ở mệnh đề chính.",
-      "subtitle": "V / Adj / N (yêu cầu) + that + S + (not) + V_bare",
-      "title": "Giả định Mệnh lệnh (Mandative Subjunctive)",
-      "exampleAudioUrl": "toeic/grammar/examples/2d485875f3dd.mp3"
-    },
-    "right": {
-      "example": "The external auditor insisted that the accounting team had followed every statutory regulation last quarter.",
-      "meaning": "Kiểm toán viên bên ngoài khẳng định rằng nhóm kế toán đã tuân thủ mọi quy định pháp luật vào quý trước (khẳng định sự việc đã xảy ra -> chia quá khứ hoàn thành had followed).",
-      "nature": "Diễn đạt sự thật, nhận định hoặc kết luận khách quan (mang nghĩa 'khẳng định rằng / cho thấy rằng', không phải 'yêu cầu làm'). Động từ sau 'that' chia thì bình thường theo chủ ngữ và quy tắc hòa hợp thì.",
-      "subtitle": "insist / suggest / confirm + that + S + V (chia thì)",
-      "title": "Trần thuật Sự thật (Indicative Fact)",
-      "exampleAudioUrl": "toeic/grammar/examples/5a62b44d0e2e.mp3"
-    }
-  },
   "formulas": {
     "mandativeSubjunctive": "<code>suggest / require / insist / essential + that + S + (should) V0</code> (luôn nguyên mẫu, mọi chủ ngữ)",
     "wishAndIfOnly": "Ước hiện tại: <code>wish + S + V2/were</code> · Ước quá khứ: <code>wish + S + had V3</code> · Ước tương lai: <code>would V0</code>",

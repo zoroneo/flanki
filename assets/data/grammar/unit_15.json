@@ -5,24 +5,6 @@
   "level": 1,
   "kind": "listening",
   "coreConcept": "<b>Nguyên lý nghe Part 1:</b> Loại bẫy dựa trên chủ thể và trạng thái trong tranh.<br/>• <b>Tranh có người:</b> Nghe kỹ động từ hành động (<code>is holding, are looking</code>).<br/>• <b>Tranh vật / cảnh:</b> Cảnh giác bẫy <code>being + V3</code> nếu không có người tác động.<br/>• <b>Mẹo:</b> Nắm danh từ chỉ đồ vật xung quanh và giới từ vị trí.",
-  "contrastMatrix": {
-    "left": {
-      "title": "Đang xảy ra (Active)",
-      "subtitle": "is/are + V-ing",
-      "nature": "Phải thấy người đang trực tiếp thực hiện hành động trong tranh",
-      "example": "She is wearing safety glasses.",
-      "meaning": "Đang đeo hoặc mang trên người",
-      "exampleAudioUrl": "toeic/grammar/examples/318c7b718452.mp3"
-    },
-    "right": {
-      "title": "Trạng thái (State)",
-      "subtitle": "is/are + V3/ed (No being)",
-      "nature": "Mô tả kết quả/vị trí tĩnh của đồ vật khi không có người tác động",
-      "example": "Boxes are stacked on the shelf.",
-      "meaning": "Các hộp được xếp sẵn trên kệ",
-      "exampleAudioUrl": "toeic/grammar/examples/de13feb147d0.mp3"
-    }
-  },
   "formulas": {
     "part1ActionVsState": "Hành động có người: S + is/are + V-ing · Bị động đang tác động (có người): S + is/are + being + V3/ed"
   },

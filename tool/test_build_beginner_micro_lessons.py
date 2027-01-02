@@ -39,10 +39,6 @@ class BuildBeginnerMicroLessonsTests(unittest.TestCase):
                 "<b>2. Nhóm thì Quá khứ</b><br/>Phân biệt QKĐ và HTHT.<br/>"
                 "<b>3. Nhóm thì Tương lai</b><br/>Dùng cho hành động sắp xảy ra."
             ),
-            "contrastMatrix": {
-                "left": {"title": "Quá khứ đơn", "nature": "Mốc rõ", "example": "She watched TV yesterday.", "meaning": "Cô ấy đã xem TV hôm qua."},
-                "right": {"title": "Hiện tại hoàn thành", "nature": "Kéo dài", "example": "We have expanded our market.", "meaning": "Chúng tôi đã mở rộng thị trường."},
-            },
             "formulas": {"qk_don": "S + V2/ed", "ht_ht": "S + have/has + V3"},
             "commonTraps": [
                 {"title": "Bẫy QKĐ", "description": "Không dùng HTHT với yesterday."},

@@ -5,24 +5,6 @@
   "level": 1,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý Động từ & Tính từ:</b> Kiểm tra câu đã có động từ chính chưa.<br/>• <b>Thiếu động từ chính:</b> Chia động từ đúng thì, chủ động/bị động.<br/>• <b>Trước danh từ / sau <code>be</code> & động từ trạng thái:</b> Chọn tính từ.<br/>• <b>Phân từ làm tính từ:</b> <code>V-ing</code> (gây cảm giác), <code>V3/ed</code> (bị tác động).",
-  "contrastMatrix": {
-    "left": {
-      "example": "He works very <b>carefully</b>. / Contracts have only been <b>partially</b> completed.",
-      "meaning": "Anh ấy làm việc rất cẩn thận. / Các hợp đồng mới chỉ hoàn thành một phần.",
-      "nature": "Động từ thường diễn tả hành động cần Trạng từ (-ly) bổ nghĩa. Trong cụm bị động hoặc hoàn thành (<code>be / have been + Adv + V-ed/V3</code>), từ kẹp giữa cũng phải là Trạng từ bổ nghĩa cho phân từ.",
-      "subtitle": "Bổ nghĩa hành động / phân từ",
-      "title": "Động từ thường (Action Verb) + ADV",
-      "exampleAudioUrl": "toeic/grammar/examples/9027ac6ecde9.mp3"
-    },
-    "right": {
-      "example": "She looks very <b>careful</b>. / The contract will become <b>effective</b> immediately.",
-      "meaning": "Cô ấy trông rất cẩn thận. / Hợp đồng sẽ trở nên có hiệu lực ngay lập tức.",
-      "nature": "12 V thái (<code>be, become, feel, seem, remain, keep, make, find, appear, look, go, prove</code>) nối chủ ngữ với Tính từ gốc (hoặc <code>V thái + O + ADJ</code>), không dùng Trạng từ.",
-      "subtitle": "Mô tả trạng thái / tính chất chủ ngữ",
-      "title": "12 Động từ trạng thái (V thái) + ADJ",
-      "exampleAudioUrl": "toeic/grammar/examples/1c5583bd4eb4.mp3"
-    }
-  },
   "formulas": {
     "bePlusBaseAdj": "<code>Be + Adj gốc</code><br/><i>Ví dụ:</i> Although Mr. Cho was <b>hesitant</b> about transferring to the Houston office...",
     "bePlusVingOrVed": "Be + V-ing (Chủ động tiếp diễn) / Be + V-ed/V3 (Bị động)",

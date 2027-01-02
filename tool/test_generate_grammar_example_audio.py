@@ -24,26 +24,18 @@ class GenerateGrammarExampleAudioTests(unittest.TestCase):
 
     def test_attach_audio_urls_is_idempotent(self) -> None:
         unit = {
-            "microLessons": [{"id": "ml1", "example": "<b>She went home.</b>"}],
-            "contrastMatrix": {
-                "left": {"example": "She went home."},
-                "right": {"example": "He goes home."},
-                "pairs": [
-                    {
-                        "label": "a vs b",
-                        "left": {"example": "She went home."},
-                        "right": {"example": "He goes home."},
-                    }
-                ],
-            },
+            "microLessons": [
+                {"id": "ml1", "example": "<b>She went home.</b>"},
+                {"id": "ml2", "example": "He goes home."},
+            ],
         }
         first = attach_audio_urls_to_unit(unit)
         second = attach_audio_urls_to_unit(unit)
-        self.assertEqual(first, 5)
+        self.assertEqual(first, 2)
         self.assertEqual(second, 0)
         self.assertEqual(
             unit["microLessons"][0]["exampleAudioUrl"],
-            unit["contrastMatrix"]["left"]["exampleAudioUrl"],
+            storage_key_for_example("She went home."),
         )
 
 

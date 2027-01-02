@@ -4,7 +4,6 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/flanki_segmented_control.dart';
 import '../../models/grammar_models.dart';
-import 'grammar_contrast_matrix.dart';
 import 'grammar_theory_panes.dart';
 
 /// Interactive tab definitions for grammar theory screen on mobile.
@@ -22,12 +21,8 @@ class GrammarTheoryMobileTabs extends HookWidget {
 
     // Dynamically assemble available tabs based on unit data
     final availableTabs = useMemoized(() {
-      final hasContrast = GrammarContrastMatrix.hasContrastData(
-        unit.unitId,
-        unit.contrastMatrix,
-      );
       final tabs = <GrammarTheoryTabType>[GrammarTheoryTabType.lessons];
-      if (hasContrast || unit.commonTraps.isNotEmpty) {
+      if (unit.commonTraps.isNotEmpty) {
         tabs.add(GrammarTheoryTabType.compareTraps);
       }
       if (unit.coreConcept.trim().isNotEmpty ||

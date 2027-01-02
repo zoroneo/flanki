@@ -5057,7 +5057,7 @@ abstract class AppLocalizations {
   /// No description provided for @grammarTabCompareTraps.
   ///
   /// In en, this message translates to:
-  /// **'Compare & Traps'**
+  /// **'Exam Traps'**
   String get grammarTabCompareTraps;
 
   /// No description provided for @grammarTabReference.

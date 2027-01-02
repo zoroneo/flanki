@@ -5,24 +5,6 @@
   "level": 1,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý đại từ:</b> Xác định đúng vị trí cú pháp của chỗ trống trong câu.<br/>• <b>Đứng trước động từ:</b> Dùng đại từ chủ ngữ (<code>he, she, they</code>).<br/>• <b>Sau động từ / giới từ:</b> Dùng tân ngữ (<code>him, her, them</code>).<br/>• <b>Trước danh từ:</b> Tính từ sở hữu (<code>my, their</code>); đứng một mình → đại từ sở hữu.<br/>• <b>Nhấn mạnh / trùng chủ ngữ:</b> Đại từ phản thân (<code>-self/-selves</code>).",
-  "contrastMatrix": {
-    "left": {
-      "example": "This is <code>my</code> desk. (<code>my</code> + danh từ <code>desk</code>)",
-      "meaning": "Chỉ sự sở hữu, bắt buộc có danh từ theo sau.",
-      "nature": "Đứng trước danh từ (<code>Tính từ sở hữu + Noun</code>)",
-      "subtitle": "my, your, his, her, its, our, their",
-      "title": "Tính từ sở hữu (Possessive Adjectives)",
-      "exampleAudioUrl": "toeic/grammar/examples/f1deed265d71.mp3"
-    },
-    "right": {
-      "example": "This desk is <code>mine</code>. (đứng một mình, không có <code>desk</code> phía sau)",
-      "meaning": "Thay thế cho (Tính từ sở hữu + Danh từ) để tránh lặp từ.",
-      "nature": "Đứng một mình, KHÔNG có danh từ theo sau",
-      "subtitle": "mine, yours, his, hers, its, ours, theirs",
-      "title": "Đại từ sở hữu (Possessive Pronouns)",
-      "exampleAudioUrl": "toeic/grammar/examples/26151fef95be.mp3"
-    }
-  },
   "formulas": {
     "possessiveAdjVsPronoun": "<code>Tính từ sở hữu + Noun</code><br/><code>Đại từ sở hữu = Tính từ sở hữu + Noun (KHÔNG + Noun phía sau)</code>",
     "possessiveOwn": "<code>Tính từ sở hữu + own + danh từ</code> (của riêng)<br/><code>= a/an/the + danh từ + of + tính từ sở hữu + own</code>",

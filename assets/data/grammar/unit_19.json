@@ -5,24 +5,6 @@
   "level": 2,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý mệnh đề danh ngữ:</b> Cả mệnh đề đóng vai trò như 1 danh từ (chủ ngữ hoặc tân ngữ).<br/>• <b><code>that</code> vs <code>what</code>:</b> Sau <code>that</code> là mệnh đề đủ; sau <code>what</code> thiếu chủ ngữ hoặc tân ngữ.<br/>• <b>Nghi vấn:</b> <code>whether / if</code> nghĩa là \"liệu rằng\".<br/>• <b>Trật tự từ:</b> Luôn giữ dạng khẳng định <code>S + V</code>, không đảo trợ động từ.",
-  "contrastMatrix": {
-    "left": {
-      "example": "Please confirm what the supplier shipped yesterday.",
-      "meaning": "Vui lòng xác nhận (thứ mà) nhà cung cấp đã giao hôm qua. Động từ <code>shipped</code> thiếu tân ngữ nên phải dùng <code>what</code>.",
-      "nature": "<code>What</code> vừa làm liên từ vừa gánh chức năng danh từ (<code>= the thing that</code>). Phía trước không có danh từ tiền ngữ, và mệnh đề phía sau bắt buộc <b>KHUYẾT</b> một thành phần (thiếu Chủ ngữ hoặc Tân ngữ).",
-      "subtitle": "<code>What + (S) + V</code> (mệnh đề KHUYẾT S hoặc O)",
-      "title": "Mệnh đề danh ngữ với WHAT",
-      "exampleAudioUrl": "toeic/grammar/examples/2c2acf3a98f6.mp3"
-    },
-    "right": {
-      "example": "Please confirm that the supplier shipped the order yesterday.",
-      "meaning": "Vui lòng xác nhận (rằng) nhà cung cấp đã giao đơn hàng hôm qua. Mệnh đề sau đã đủ Chủ ngữ và Tân ngữ <code>the order</code> nên dùng <code>that</code>.",
-      "nature": "<code>That</code> chỉ là liên từ nối thuần túy (<i>rằng / việc mà</i>), không đóng vai trò S hay O bên trong mệnh đề. Phía sau <code>that</code> bắt buộc phải là một mệnh đề <b>ĐẦY ĐỦ</b> thành phần (<code>S + V + O/C</code>).",
-      "subtitle": "<code>That + S + V + (O)</code> (mệnh đề ĐỦ thành phần)",
-      "title": "Mệnh đề danh ngữ với THAT",
-      "exampleAudioUrl": "toeic/grammar/examples/e4dce3968319.mp3"
-    }
-  },
   "formulas": {
     "nounClausePositions": "Làm chủ ngữ: <code>[That/What + S + V] + V ít</code> · Làm tân ngữ: <code>S + V + [that/what/whether + S + V]</code>",
     "whatVsThatRule": "<code>that + mệnh đề đủ</code> (S + V + O) · <code>what + mệnh đề thiếu</code> (thiếu S hoặc O)",

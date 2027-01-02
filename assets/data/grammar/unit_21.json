@@ -5,24 +5,6 @@
   "level": 2,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý cấu trúc song song:</b> Các thành phần nối bằng liên từ phải cùng từ loại và cùng dạng.<br/>• <b>Liên từ đơn:</b> <code>and, but, or</code> nối danh từ với danh từ, động từ với động từ.<br/>• <b>Liên từ cặp:</b> <code>both...and, either...or, neither...nor, not only...but also</code>.<br/>• <b>So sánh:</b> Hai vế so sánh phải đồng nhất cấu trúc.",
-  "contrastMatrix": {
-    "left": {
-      "example": "The team will review drafts, revise budgets, and submit reports.",
-      "meaning": "Các hành động ngang hàng cùng chịu sự chi phối của 1 trợ động từ (<code>will</code>) hoặc <code>to</code> chung đầu chuỗi.",
-      "nature": "Các động từ dùng chung 1 trợ động từ (<code>will / must / can / has</code>) hoặc dấu hiệu <code>to</code> đầu chuỗi phải giữ nguyên hình thái gốc (<code>V_bare</code> hoặc <code>V3/ed</code>), được phép tỉnh lược <code>to</code> ở vế sau nhưng tuyệt đối không đổi sang <code>V-ing</code>.",
-      "subtitle": "Cùng gốc chia (Bare-V / V3 / To-V)",
-      "title": "Chuỗi Động từ Song hành",
-      "exampleAudioUrl": "toeic/grammar/examples/351d2c269533.mp3"
-    },
-    "right": {
-      "example": "We cut costs by automating billing and reducing waste.",
-      "meaning": "Mọi hành động nối sau <code>and/or</code> đều giữ đuôi <code>-ing</code> vì cùng đóng vai trò tân ngữ của giới từ.",
-      "nature": "Khi vế đầu đứng sau giới từ (<code>by</code>, <code>for</code>, <code>of</code>, <code>committed to</code>, <code>prefer...to</code>) hoặc động từ đi với <code>V-ing</code>, toàn bộ các vế sau <code>and/or/to</code> bắt buộc giữ nguyên đuôi <code>-ing</code>.",
-      "subtitle": "V-ing sau Giới từ / Cụm cố định",
-      "title": "Chuỗi Danh động từ Song hành",
-      "exampleAudioUrl": "toeic/grammar/examples/47d013079c2e.mp3"
-    }
-  },
   "formulas": {
     "fanboysParity": "<code>A, B, and/but/or C</code> — cùng từ loại, cùng thì và cùng dạng (<code>V-ing / to V0 / danh từ / tính từ</code>)",
     "correlativeSymmetry": "<code>both A and B</code> · <code>either A or B</code> · <code>neither A nor B</code> · <code>not only A but also B</code> (đối xứng 2 vế)",

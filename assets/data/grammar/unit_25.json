@@ -5,24 +5,6 @@
   "level": 3,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý phân từ & cụm cố định:</b> Kết hợp ngữ pháp nhanh và nghĩa thực chiến TOEIC.<br/>• <b>Phân từ bổ nghĩa:</b> <code>V-ing</code> mang nghĩa chủ động; <code>V3/ed</code> mang nghĩa bị động.<br/>• <b>Cụm động từ:</b> Lưu ý tân ngữ đại từ luôn đặt giữa động từ và tiểu từ.<br/>• <b>Cụm hay ra:</b> <code>be committed to, prior to, meet a deadline, place an order</code>.",
-  "contrastMatrix": {
-    "left": {
-      "example": "The <b>demanding</b> client / <b>Reviewing</b> the invoice, Ms. Hoa spotted an error.",
-      "meaning": "Khách hàng khó tính (tự gây áp lực) / Khi tự mình rà soát hóa đơn, cô Hoa phát hiện ra lỗi.",
-      "nature": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) TỰ THỰC HIỆN hành động hoặc TẠO RA tính chất/cảm xúc cho đối tượng khác.",
-      "subtitle": "Present Participle — Mang nghĩa CHỦ ĐỘNG / GÂY TÁC ĐỘNG",
-      "title": "Hiện tại phân từ (V-ing)",
-      "exampleAudioUrl": "toeic/grammar/examples/96af9f12c8b7.mp3"
-    },
-    "right": {
-      "example": "The <b>satisfied</b> client / <b>Reviewed</b> by the auditor, the invoice was approved.",
-      "meaning": "Khách hàng hài lòng (cảm thấy thỏa mãn) / Sau khi được kiểm toán viên rà soát, hóa đơn đã được duyệt.",
-      "nature": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) BỊ TÁC ĐỘNG hoặc TIẾP NHẬN trạng thái/cảm xúc từ bên ngoài.",
-      "subtitle": "Past Participle — Mang nghĩa BỊ ĐỘNG / CHỊU TÁC ĐỘNG",
-      "title": "Quá khứ phân từ (V3/V-ed)",
-      "exampleAudioUrl": "toeic/grammar/examples/63870ef3b397.mp3"
-    }
-  },
   "formulas": {
     "participleModifiersAndReduction": "<code>V-ing</code> (chủ động, đang diễn ra / gây cảm giác) · <code>V3/ed</code> (bị động, đã hoàn tất / bị tác động)",
     "phrasalVerbPlacement": "<code>V + đại từ tân ngữ + tiểu từ</code> (call it off) · <code>V + tiểu từ + cụm danh từ dài</code> (turn down the offer)",

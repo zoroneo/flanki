@@ -301,26 +301,6 @@ def _extract_clean_subtopics(unit: dict[str, Any], target_count: int) -> list[di
         body = _strip_html(m.group(2))
         _add(head, body)
 
-    # 2. Clean Vietnamese sides from contrastMatrix (pairs or single left/right)
-    cm = unit.get("contrastMatrix") or {}
-    if isinstance(cm, dict):
-        pairs = cm.get("pairs") or []
-        if not pairs and cm.get("left") and cm.get("right"):
-            pairs = [{"left": cm["left"], "right": cm["right"]}]
-        for pair in pairs:
-            if not isinstance(pair, dict):
-                continue
-            for side in ("left", "right"):
-                s = pair.get(side)
-                if not isinstance(s, dict):
-                    continue
-                _add(
-                    str(s.get("title") or ""),
-                    str(s.get("nature") or ""),
-                    str(s.get("example") or ""),
-                    str(s.get("meaning") or ""),
-                )
-
     # 3. Clean bullet sub-points from coreConcept if we still need more
     if len(candidates) < target_count:
         for m in re.finditer(r"-\s*<b>([^<:]{3,48}):?</b>\s*([^<\n]{10,200})", core, re.I):
@@ -549,8 +529,6 @@ def transform_unit(unit: dict[str, Any]) -> dict[str, Any]:
 
     # Expand acronyms across explanatory fields
     updated["coreConcept"] = expand_acronyms(str(updated.get("coreConcept") or ""))
-    if updated.get("contrastMatrix") is not None:
-        updated["contrastMatrix"] = _expand_structure(updated["contrastMatrix"])
     if updated.get("formulas") is not None:
         updated["formulas"] = _expand_structure(updated["formulas"])
     if updated.get("commonTraps") is not None:

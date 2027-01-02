@@ -6,77 +6,6 @@ import 'grammar_trap.dart';
 
 part 'grammar_unit.g.dart';
 
-@JsonSerializable()
-class GrammarContrastAspectData {
-  @JsonKey(defaultValue: '')
-  final String title;
-  @JsonKey(defaultValue: '')
-  final String subtitle;
-  @JsonKey(defaultValue: '')
-  final String nature;
-  @JsonKey(defaultValue: '')
-  final String example;
-  final String? exampleAudioUrl;
-  @JsonKey(defaultValue: '')
-  final String meaning;
-
-  const GrammarContrastAspectData({
-    required this.title,
-    required this.subtitle,
-    required this.nature,
-    required this.example,
-    this.exampleAudioUrl,
-    required this.meaning,
-  });
-
-  factory GrammarContrastAspectData.fromJson(Map<String, dynamic> json) =>
-      _$GrammarContrastAspectDataFromJson(json);
-
-  Map<String, dynamic> toJson() => _$GrammarContrastAspectDataToJson(this);
-}
-
-@JsonSerializable(explicitToJson: true)
-class GrammarContrastPair {
-  @JsonKey(defaultValue: '')
-  final String label;
-  final GrammarContrastAspectData left;
-  final GrammarContrastAspectData right;
-
-  const GrammarContrastPair({
-    this.label = '',
-    required this.left,
-    required this.right,
-  });
-
-  factory GrammarContrastPair.fromJson(Map<String, dynamic> json) =>
-      _$GrammarContrastPairFromJson(json);
-
-  Map<String, dynamic> toJson() => _$GrammarContrastPairToJson(this);
-}
-
-@JsonSerializable(explicitToJson: true)
-class GrammarContrastData {
-  final GrammarContrastAspectData left;
-  final GrammarContrastAspectData right;
-  @JsonKey(defaultValue: [])
-  final List<GrammarContrastPair> pairs;
-
-  const GrammarContrastData({
-    required this.left,
-    required this.right,
-    this.pairs = const [],
-  });
-
-  List<GrammarContrastPair> get resolvedPairs => pairs.isNotEmpty
-      ? pairs
-      : [GrammarContrastPair(label: '', left: left, right: right)];
-
-  factory GrammarContrastData.fromJson(Map<String, dynamic> json) =>
-      _$GrammarContrastDataFromJson(json);
-
-  Map<String, dynamic> toJson() => _$GrammarContrastDataToJson(this);
-}
-
 @JsonSerializable(explicitToJson: true)
 class GrammarMicroLesson {
   @JsonKey(defaultValue: '')
@@ -129,7 +58,6 @@ class GrammarUnit {
   final GrammarUnitKind kind;
   @JsonKey(defaultValue: '')
   final String coreConcept;
-  final GrammarContrastData? contrastMatrix;
   @JsonKey(defaultValue: {})
   final Map<String, String> formulas;
   @JsonKey(defaultValue: [])
@@ -150,7 +78,6 @@ class GrammarUnit {
       'level',
       'kind',
       'coreConcept',
-      'contrastMatrix',
       'formulas',
       'commonTraps',
       'microLessons',
@@ -172,7 +99,6 @@ class GrammarUnit {
     required this.level,
     this.kind = GrammarUnitKind.lesson,
     required this.coreConcept,
-    this.contrastMatrix,
     required this.formulas,
     required this.commonTraps,
     this.microLessons = const [],

@@ -51,28 +51,11 @@ def collect_unique_examples(grammar_dir: Path = DEFAULT_GRAMMAR_DIR) -> dict[str
                 txt = strip_example_html(str(ml["example"]))
                 if txt:
                     found[storage_key_for_example(txt)] = txt
-        cm = unit.get("contrastMatrix") or {}
-        if isinstance(cm, dict):
-            for side in ("left", "right"):
-                s = cm.get(side)
-                if isinstance(s, dict) and s.get("example"):
-                    txt = strip_example_html(str(s["example"]))
-                    if txt:
-                        found[storage_key_for_example(txt)] = txt
-            for pair in cm.get("pairs") or []:
-                if not isinstance(pair, dict):
-                    continue
-                for side in ("left", "right"):
-                    s = pair.get(side)
-                    if isinstance(s, dict) and s.get("example"):
-                        txt = strip_example_html(str(s["example"]))
-                        if txt:
-                            found[storage_key_for_example(txt)] = txt
     return found
 
 
 def attach_audio_urls_to_unit(unit: dict[str, Any]) -> int:
-    """Attach `exampleAudioUrl` to microLessons and contrastMatrix aspects.
+    """Attach `exampleAudioUrl` to microLessons.
 
     Returns the number of fields newly added or updated.
     """
@@ -85,29 +68,6 @@ def attach_audio_urls_to_unit(unit: dict[str, Any]) -> int:
                 if ml.get("exampleAudioUrl") != key:
                     ml["exampleAudioUrl"] = key
                     changed += 1
-    cm = unit.get("contrastMatrix") or {}
-    if isinstance(cm, dict):
-        for side in ("left", "right"):
-            s = cm.get(side)
-            if isinstance(s, dict) and s.get("example"):
-                txt = strip_example_html(str(s["example"]))
-                if txt:
-                    key = storage_key_for_example(txt)
-                    if s.get("exampleAudioUrl") != key:
-                        s["exampleAudioUrl"] = key
-                        changed += 1
-        for pair in cm.get("pairs") or []:
-            if not isinstance(pair, dict):
-                continue
-            for side in ("left", "right"):
-                s = pair.get(side)
-                if isinstance(s, dict) and s.get("example"):
-                    txt = strip_example_html(str(s["example"]))
-                    if txt:
-                        key = storage_key_for_example(txt)
-                        if s.get("exampleAudioUrl") != key:
-                            s["exampleAudioUrl"] = key
-                            changed += 1
     return changed
 
 

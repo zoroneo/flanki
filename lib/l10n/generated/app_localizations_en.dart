@@ -2856,7 +2856,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get grammarTabLessons => 'Step-by-step';
 
   @override
-  String get grammarTabCompareTraps => 'Compare & Traps';
+  String get grammarTabCompareTraps => 'Exam Traps';
 
   @override
   String get grammarTabReference => 'Formulas & Guide';

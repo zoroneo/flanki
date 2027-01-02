@@ -5,24 +5,6 @@
   "level": 1,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý từ loại (Danh từ):</b> Chọn danh từ theo dấu hiệu đứng trước và sau chỗ trống.<br/>• <b>Sau mạo từ, sở hữu, tính từ, giới từ:</b> Ưu tiên danh từ thuần.<br/>• <b>Khi sau chỗ trống có tân ngữ:</b> Cân nhắc danh động từ (<code>V-ing</code>).<br/>• <b>Đuôi phổ biến:</b> <code>-tion, -ment, -ness, -ity, -ance, -ence</code>.",
-  "contrastMatrix": {
-    "left": {
-      "example": "in charge of the <b>improvement</b> of records",
-      "meaning": "Đứng một mình sau giới từ hoặc nối với danh từ khác qua giới từ (<i>of</i>) hay cấu trúc <code>Noun + Noun</code>",
-      "nature": "Không nhận thêm cụm danh từ làm tân ngữ trực tiếp phía sau",
-      "subtitle": "Đứng làm chủ ngữ, tân ngữ hoặc sau mạo từ / sở hữu cách / ĐTSL / giới từ",
-      "title": "Danh từ thuần (Noun)",
-      "exampleAudioUrl": "toeic/grammar/examples/2044961f94fe.mp3"
-    },
-    "right": {
-      "example": "in charge of <b>improving</b> the organization of records",
-      "meaning": "Diễn tả hành động tác động trực tiếp lên cụm danh từ đứng ngay sau nó",
-      "nature": "Giữ chức năng ngoại động từ, bắt buộc có tân ngữ đi kèm phía sau",
-      "subtitle": "Dùng sau giới từ khi phía sau còn cụm danh từ làm tân ngữ",
-      "title": "Danh động từ (V-ing)",
-      "exampleAudioUrl": "toeic/grammar/examples/2f2a6574e180.mp3"
-    }
-  },
   "formulas": {
     "nounSuffixesPerson": "<code>-er</code> (<i>owner</i>), <code>-or</code> (<i>doctor</i>), <code>-ist</code> (<i>artist</i>), <code>-ee</code> (<i>employee</i>), <code>-ant</code> (<i>assistant</i>)",
     "nounSuffixesThing": "ment (department), -sion (division), -ance (performance), -ness (business), -ty (beauty), -ship (friendship), -sis (analysis)…",

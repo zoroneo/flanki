@@ -355,8 +355,6 @@ void main() {
 
         final unit = GrammarUnit.fromJson(json);
         expect(unit.kind, equals(GrammarUnitKind.listening));
-        expect(unit.contrastMatrix, isNotNull);
-        expect(unit.contrastMatrix!.left.title, equals('Đang diễn ra'));
         expect(unit.listeningExercises.length, equals(1));
         expect(
           unit.listeningExercises.first.audioUrl,

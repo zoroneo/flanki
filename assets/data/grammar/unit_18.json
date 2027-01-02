@@ -5,24 +5,6 @@
   "level": 2,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý mạo từ:</b> Xác định danh từ đã xác định hay chưa và dựa vào âm đầu.<br/>• <b><code>a / an</code>:</b> Danh từ đếm được số ít, nhắc lần đầu (chọn theo âm nguyên âm/phụ âm).<br/>• <b><code>the</code>:</b> Đã nhắc trước, duy nhất hoặc có cụm xác định theo sau.<br/>• <b>Không mạo từ:</b> Danh từ số nhiều/không đếm được nói chung.",
-  "contrastMatrix": {
-    "left": {
-      "example": "Please attach a receipt to your monthly expense report.",
-      "meaning": "Vui lòng đính kèm một hóa đơn vào báo cáo chi phí hàng tháng (bất kỳ hóa đơn hợp lệ nào, không chỉ đích danh một tờ cụ thể).",
-      "nature": "Chỉ đi với danh từ đếm được số ít; dùng khi nhắc lần đầu, chỉ một đơn vị bất kỳ hoặc nghề nghiệp/chức danh chung, người nghe chưa xác định được cá thể nào cụ thể.",
-      "subtitle": "Chưa xác định / Lần đầu nhắc tới / Một đơn vị bất kỳ",
-      "title": "A / An (Mạo từ bất định)",
-      "exampleAudioUrl": "toeic/grammar/examples/e5c6272d7783.mp3"
-    },
-    "right": {
-      "example": "Please attach the receipt from yesterday's client dinner.",
-      "meaning": "Vui lòng đính kèm tờ hóa đơn của bữa tối tiếp khách hôm qua (đối tượng cụ thể đã được xác định rõ qua cụm giới từ phía sau).",
-      "nature": "Đi được với mọi loại danh từ (số ít, số nhiều, không đếm được); dùng khi đối tượng đã được xác định qua ngữ cảnh, nhắc lại lần hai, cụm bổ nghĩa phía sau hoặc mang tính duy nhất.",
-      "subtitle": "Đã xác định / Cả hai bên đều biết / Duy nhất",
-      "title": "The (Mạo từ xác định)",
-      "exampleAudioUrl": "toeic/grammar/examples/64676f552c6e.mp3"
-    }
-  },
   "formulas": {
     "aVsAnSoundRule": "<code>a + phụ âm</code> (a university, a year) · <code>an + nguyên âm</code> (an hour, an MBA, an order)",
     "theIdentificationTriggers": "<code>the + N</code> khi đã nhắc trước, duy nhất, so sánh nhất, số thứ tự hoặc có cụm <code>of / mệnh đề quan hệ</code> theo sau",

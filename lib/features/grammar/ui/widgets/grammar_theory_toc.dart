@@ -4,7 +4,6 @@ import 'package:shadcn_flutter/shadcn_flutter.dart';
 import '../../../../core/theme/app_tokens.dart';
 import '../../../../core/widgets/flanki_progress_bar.dart';
 import '../../models/grammar_models.dart';
-import 'grammar_contrast_matrix.dart';
 
 class GrammarTheoryHeaderBanner extends StatelessWidget {
   final GrammarUnit unit;
@@ -115,11 +114,7 @@ class GrammarTheoryTocCard extends StatelessWidget {
         ? (summary.completedCount / total).clamp(0.0, 1.0)
         : 0.0;
 
-    final hasContrast = GrammarContrastMatrix.hasContrastData(
-      unit.unitId,
-      unit.contrastMatrix,
-    );
-    final hasCompareTraps = hasContrast || unit.commonTraps.isNotEmpty;
+    final hasCompareTraps = unit.commonTraps.isNotEmpty;
     final hasReference =
         unit.coreConcept.trim().isNotEmpty ||
         unit.formulas.isNotEmpty ||
@@ -148,7 +143,7 @@ class GrammarTheoryTocCard extends StatelessWidget {
         if (hasCompareTraps && onScrollToFormulas != null) ...[
           AppGaps.v4,
           GrammarTocItem(
-            icon: LucideIcons.arrowLeftRight,
+            icon: LucideIcons.triangleAlert,
             iconColor: theme.colorScheme.foreground,
             title: l10n.grammarTabCompareTraps,
             isActive: activeSectionIndex == 1,

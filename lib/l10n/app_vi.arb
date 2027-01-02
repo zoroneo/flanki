@@ -859,7 +859,7 @@
   "studyHubExamMetric": "Cao nhất {score}/{target} · {wrongs} câu sai",
   "studyHubBannerCta": "Lộ trình",
   "grammarTabLessons": "Học theo chặng",
-  "grammarTabCompareTraps": "So sánh & Bẫy",
+  "grammarTabCompareTraps": "Bẫy thi",
   "grammarTabReference": "Công thức & Tra cứu",
   "studyHubActionPracticeWeakPart": "Luyện Part {part} (yếu · {accuracy}%)",
   "examAnalyticsTitle": "Phân tích đề thi TOEIC",

@@ -5,24 +5,6 @@
   "level": 1,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý dạng động từ:</b> Học thuộc động từ chính phía trước quyết định theo sau là <code>V-ing</code> hay <code>to V0</code>.<br/>• <b>Sau giới từ / làm chủ ngữ:</b> Luôn dùng <code>V-ing</code>.<br/>• <b>Chỉ mục đích / sau tính từ:</b> Dùng <code>to V0</code>.<br/>• <b>Cẩn thận <code>to</code> là giới từ:</b> <code>look forward to, be committed to + V-ing</code>.",
-  "contrastMatrix": {
-    "left": {
-      "example": "We should avoid <b>playing</b> with him. / I look forward to <b>hearing</b> from you.",
-      "meaning": "Diễn tả hành động như một danh từ, dùng sau nhóm động từ chỉ sự yêu/ghét/tránh né, sau giới từ và các cụm có \"to\" là giới từ.",
-      "nature": "Đóng vai trò như danh từ; đi sau 41 động từ/cụm cố định và mọi giới từ.",
-      "subtitle": "Danh động từ (V-ing)",
-      "title": "Gerund (V-ing)",
-      "exampleAudioUrl": "toeic/grammar/examples/41d15164a4b4.mp3"
-    },
-    "right": {
-      "example": "We agree <b>to start</b> early. / She allowed me <b>to use</b> her car.",
-      "meaning": "Diễn tả mục đích, ý định, kế hoạch tương lai hoặc tác động yêu cầu tân ngữ thực hiện hành động.",
-      "nature": "Chỉ ý định, kế hoạch, cam kết hoặc hành động có tân ngữ (O) tác động.",
-      "subtitle": "Động từ nguyên mẫu có to (To-V)",
-      "title": "Infinitive (To-V / O + To-V)",
-      "exampleAudioUrl": "toeic/grammar/examples/87c9eda11755.mp3"
-    }
-  },
   "formulas": {
     "gerundPattern": "<code>V1 (avoid, enjoy, suggest, consider...) + V-ing</code><br/><code>Giới từ (in, on, at, for, without, look forward to, be used to...) + V-ing</code>",
     "infinitivePattern": "<code>V1 (agree, decide, plan, expect, refuse...) + to-V</code><br/><code>V1 (allow, advise, encourage, require, remind...) + O + to-V</code>",

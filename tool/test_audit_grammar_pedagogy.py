@@ -49,7 +49,6 @@ class AuditGrammarPedagogyTests(unittest.TestCase):
             "unitId": "u-bad",
             "title": "Bad Unit",
             "coreConcept": "Dùng quá khứ đơn.",
-            "contrastMatrix": {"left": {"title": "Quá khứ đơn"}, "right": {"title": "Hiện tại đơn"}},
             "formulas": {"f1": "S + V2", "f2": "S + V1"},
             "commonTraps": [{"title": "t1"}, {"title": "t2"}],
             "microLessons": [
@@ -120,10 +119,6 @@ class AuditGrammarPedagogyTests(unittest.TestCase):
             "unitId": "u-good",
             "title": "Good Unit",
             "coreConcept": "Dùng Quá khứ đơn và Hiện tại hoàn thành.",
-            "contrastMatrix": {
-                "left": {"title": "Quá khứ đơn"},
-                "right": {"title": "Hiện tại hoàn thành"},
-            },
             "formulas": {"f1": "S + V2", "f2": "S + have + V3"},
             "commonTraps": [{"title": "t1"}, {"title": "t2"}],
             "microLessons": lessons,
@@ -141,7 +136,6 @@ class AuditGrammarPedagogyTests(unittest.TestCase):
             "unitId": "u-bloat",
             "title": "Bloated Unit",
             "coreConcept": "A" * 400,
-            "contrastMatrix": {"left": {"title": "Quá khứ đơn"}, "right": {"title": "Hiện tại đơn"}},
             "formulas": {"f1": "B" * 160, "f2": "S + V1"},
             "commonTraps": [{"title": "t1"}, {"title": "t2"}],
             "extraGuideSample": "C" * 700,

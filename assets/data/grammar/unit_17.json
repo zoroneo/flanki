@@ -5,24 +5,6 @@
   "level": 2,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý động từ khuyết thiếu:</b> Xác định mốc thời gian để chọn dạng hiện tại hay quá khứ.<br/>• <b>Hiện tại / Tương lai:</b> <code>modal + V0</code> (chủ động) hoặc <code>modal + be + V3</code> (bị động).<br/>• <b>Suy đoán / đánh giá quá khứ:</b> <code>modal + have + V3/ed</code>.<br/>• <b>Lưu ý:</b> Động từ khuyết thiếu không thêm <code>s/es</code> hay <code>to</code>.",
-  "contrastMatrix": {
-    "left": {
-      "example": "'All staff must submit expense receipts by Friday.'",
-      "meaning": "Nghĩa vụ hoặc quy định áp dụng từ hiện tại trở đi, chưa khép lại.",
-      "nature": "Diễn tả nghĩa vụ, cấm đoán, khả năng hoặc dự đoán ở hiện tại/tương lai; động từ sau modal luôn nguyên mẫu.",
-      "subtitle": "Present / Future Obligation & Ability",
-      "title": "Modal + V-bare (Hiện tại / Tương lai)",
-      "exampleAudioUrl": "toeic/grammar/examples/6a6cd684aa09.mp3"
-    },
-    "right": {
-      "example": "'The intern must have forgotten to attach the invoice.'",
-      "meaning": "Suy đoán chắc chắn việc đã xảy ra rồi trong quá khứ dựa trên dấu vết hiện có.",
-      "nature": "Suy đoán logic dựa trên bằng chứng hoặc đánh giá, nuối tiếc hành động đã diễn ra (hoặc bị bỏ lỡ) trong quá khứ.",
-      "subtitle": "Past Speculation & Counterfactual",
-      "title": "Modal + have + V3/ed (Quá khứ)",
-      "exampleAudioUrl": "toeic/grammar/examples/6b75df460927.mp3"
-    }
-  },
   "formulas": {
     "modalBaseForms": "<code>S + modal + V0</code> (chủ động) · <code>S + modal + be + V3/ed</code> (bị động) — không thêm s/es/to",
     "obligationAndAbility": "<code>must / have to + V0</code> (bắt buộc) · <code>should / ought to + V0</code> (lời khuyên) · <code>can / could + V0</code> (khả năng)",

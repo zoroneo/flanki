@@ -5,24 +5,6 @@
   "level": 2,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý câu hỏi & câu hỏi đuôi:</b> Phân biệt câu hỏi trực tiếp và mệnh đề lồng ghép.<br/>• <b>Câu hỏi gián tiếp:</b> Không đảo ngữ ở mệnh đề sau (<code>where he lives</code>).<br/>• <b>Câu hỏi đuôi:</b> Đảo cực tính (khẳng định ↔ phủ định) theo trợ động từ chính.<br/>• <b>Bẫy:</b> Từ bán phủ định (<code>seldom, rarely, hardly</code>) → đuôi khẳng định.",
-  "contrastMatrix": {
-    "left": {
-      "example": "When will the procurement team finalize the vendor contract?",
-      "meaning": "Khi nào đội ngũ thu mua sẽ chốt hợp đồng với nhà cung cấp?",
-      "nature": "Đảo ngữ: <code>Wh-word + Aux + S + V</code> (bắt buộc mượn <i>do/does/did</i> với động từ thường, trừ khi từ để hỏi làm chủ ngữ).",
-      "subtitle": "Đảo trợ động từ lên trước chủ ngữ",
-      "title": "Câu hỏi trực tiếp (Direct Question)",
-      "exampleAudioUrl": "toeic/grammar/examples/56b3b905a145.mp3"
-    },
-    "right": {
-      "example": "Could you let me know when the procurement team will finalize the vendor contract?",
-      "meaning": "Bạn có thể cho tôi biết khi nào đội ngũ thu mua sẽ chốt hợp đồng với nhà cung cấp không?",
-      "nature": "Trật tự xuôi như câu trần thuật: <code>Intro + Wh-word / if / whether + S + V</code> (tuyệt đối không đảo trợ động từ, không chêm <i>do/does/did</i> thừa).",
-      "subtitle": "Giữ nguyên trật tự xuôi S + V",
-      "title": "Câu hỏi gián tiếp (Indirect Question)",
-      "exampleAudioUrl": "toeic/grammar/examples/06bfd8a59e7a.mp3"
-    }
-  },
   "formulas": {
     "directVsIndirectOrder": "Trực tiếp: <code>Wh- + trợ động từ + S + V?</code> · Gián tiếp: <code>Could you tell me + Wh- + S + V?</code>",
     "subjectVsObjectQuestions": "Hỏi chủ ngữ: <code>Who/What + V (số ít) + O?</code> · Hỏi tân ngữ: <code>Who/What + do/does/did + S + V0?</code>",

@@ -5,24 +5,6 @@
   "level": 3,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý thể cầu khiến:</b> Xác định tân ngữ tự làm (chủ động) hay bị tác động (bị động).<br/>• <b>Chủ động:</b> <code>have / make / let + người + V0</code>; <code>get + người + to V0</code>.<br/>• <b>Bị động:</b> <code>have / get + vật + V3/ed</code>.<br/>• <b>Bị động của <code>make</code>:</b> <code>be made to + V0</code>.",
-  "contrastMatrix": {
-    "left": {
-      "example": "The director had the intern prepare the slides. / She got the vendor to sign the NDA.",
-      "meaning": "Giám đốc giao thực tập sinh chuẩn bị slide. / Cô ấy thuyết phục nhà cung cấp ký NDA.",
-      "nature": "Tân ngữ là NGƯỜI/ĐƠN VỊ trực tiếp làm: have/make/let + Người + V_bare; riêng get + Người + to-V.",
-      "subtitle": "Tân ngữ = Người thực hiện",
-      "title": "Cầu khiến Chủ động",
-      "exampleAudioUrl": "toeic/grammar/examples/b5ae63a8fed7.mp3"
-    },
-    "right": {
-      "example": "The director had the slides prepared. / She got the NDA signed before noon.",
-      "meaning": "Giám đốc nhờ chuẩn bị xong bộ slide. / Cô ấy lo xong việc ký NDA trước trưa.",
-      "nature": "Tân ngữ là VẬT/VIỆC chịu tác động (không cần nêu người làm): have/get + Vật + V3/ed.",
-      "subtitle": "Tân ngữ = Vật được xử lý",
-      "title": "Cầu khiến Bị động",
-      "exampleAudioUrl": "toeic/grammar/examples/2a2bbacb3a1f.mp3"
-    }
-  },
   "formulas": {
     "activeBareInfinitive": "<code>have / make / let + người + V0</code> (nhờ / bắt / cho phép ai tự làm gì)",
     "activeToInfinitive": "<code>get + người + to V0</code> · <code>help + người + (to) V0</code> (thuyết phục / giúp ai làm gì)",

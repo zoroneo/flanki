@@ -5,24 +5,6 @@
   "level": 1,
   "kind": "lesson",
   "coreConcept": "<b>Nguyên lý hòa hợp chủ - vị:</b> Tìm đúng chủ ngữ chính, bỏ qua cụm giới từ xen giữa.<br/>• <b>Chủ ngữ số ít:</b> Danh từ không đếm được, <code>V-ing</code>, <code>to V0</code>, <code>each/every</code>.<br/>• <b>Cấu trúc <code>of</code>:</b> <code>A number of</code> (+ số nhiều), <code>The number of</code> (+ số ít).<br/>• <b>Chủ ngữ kép:</b> <code>either...or / neither...nor</code> chia theo danh từ gần động từ nhất.",
-  "contrastMatrix": {
-    "left": {
-      "example": "Barsan Photo <u>is acknowledging</u> that their latest printer will not be available.",
-      "meaning": "Chủ ngữ tự thực hiện hành động, thường có tân ngữ hoặc mệnh đề <i>that</i> theo sau.",
-      "nature": "Chủ ngữ thực hiện hành động (tiếp diễn) hoặc ngoại động từ tác động lên tân ngữ phía sau.",
-      "subtitle": "Be + V-ing / Ngoại động từ + Tân ngữ",
-      "title": "Động từ dạng Chủ động (Active)",
-      "exampleAudioUrl": "toeic/grammar/examples/809a2679796e.mp3"
-    },
-    "right": {
-      "example": "The video <u>can be filmed</u> next week. / Contracts have only <u>been partially completed</u>.",
-      "meaning": "Chủ ngữ chịu tác động của hành động, không có tân ngữ trực tiếp phía sau.",
-      "nature": "Chủ ngữ nhận tác động; trạng từ (nếu có) đứng kẹp giữa trợ động từ và <code>V-ed/V3</code>.",
-      "subtitle": "Be + (Adv) + V-ed/V3",
-      "title": "Động từ dạng Bị động (Passive)",
-      "exampleAudioUrl": "toeic/grammar/examples/3c85e952a60a.mp3"
-    }
-  },
   "formulas": {
     "svaSubjectPrepositionPhrase": "<code>Chủ ngữ chính (Noun) + (Cụm giới từ) + Động từ chính</code><br/><i>Ví dụ:</i> <b>Attendance</b> at the conference <b>is</b> mandatory. / The <b>images</b> in the brochure <b>are</b>...",
     "verbRecognitionSuffixes": "Đuôi Verb: -fy / -ify, -ate, -ize · Đuôi -ed: V2 (quá khứ) · V3 (hoàn thành / bị động) · Adj-ed + Noun · Đuôi -ing: V-ing (tiếp diễn)",

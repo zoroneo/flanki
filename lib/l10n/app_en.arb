@@ -2042,7 +2042,7 @@
   },
   "studyHubBannerCta": "Roadmap",
   "grammarTabLessons": "Step-by-step",
-  "grammarTabCompareTraps": "Compare & Traps",
+  "grammarTabCompareTraps": "Exam Traps",
   "grammarTabReference": "Formulas & Guide",
   "studyHubActionPracticeWeakPart": "Drill Part {part} ({accuracy}%)",
   "@studyHubActionPracticeWeakPart": {

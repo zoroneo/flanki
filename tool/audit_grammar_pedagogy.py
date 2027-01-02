@@ -8,7 +8,7 @@ Rubric (20 pts per axis, 100 pts total):
   3. Scaffolding: every lesson starts with 1-2 easy 2-option warmups before 3-4 option TOEIC items,
      0 duplicate warmup prompts matching original exercises, 0 bare-letter options without media.
   4. Active Recall & Feedback: 5-field structured explanation on every exercise.
-  5. TOEIC Transfer: contrastMatrix, commonTraps >= 2, formulas >= 2, realistic exercises.
+  5. TOEIC Transfer: commonTraps >= 2, formulas >= 2, realistic exercises.
 
 Usage:
   python -m tool.audit_grammar_pedagogy
@@ -36,7 +36,6 @@ _BASE_UNIT_KEYS = frozenset(
         "level",
         "kind",
         "coreConcept",
-        "contrastMatrix",
         "formulas",
         "commonTraps",
         "microLessons",
@@ -125,25 +124,6 @@ def is_raw_english_title(title: str) -> bool:
 def _collect_text_blobs_for_clarity(unit: dict[str, Any]) -> list[tuple[str, str]]:
     blobs: list[tuple[str, str]] = []
     blobs.append(("coreConcept", str(unit.get("coreConcept") or "")))
-    cm = unit.get("contrastMatrix") or {}
-    if isinstance(cm, dict):
-        for side in ("left", "right"):
-            s = cm.get(side)
-            if isinstance(s, dict):
-                for k in ("title", "subtitle", "nature", "meaning"):
-                    if s.get(k):
-                        blobs.append((f"contrastMatrix.{side}.{k}", str(s[k])))
-        for idx, pair in enumerate(cm.get("pairs") or []):
-            if not isinstance(pair, dict):
-                continue
-            if pair.get("label"):
-                blobs.append((f"contrastMatrix.pairs[{idx}].label", str(pair["label"])))
-            for side in ("left", "right"):
-                s = pair.get(side)
-                if isinstance(s, dict):
-                    for k in ("title", "subtitle", "nature", "meaning"):
-                        if s.get(k):
-                            blobs.append((f"contrastMatrix.pairs[{idx}].{side}.{k}", str(s[k])))
     for idx, ml in enumerate(unit.get("microLessons") or []):
         if isinstance(ml, dict):
             for k in ("title", "summary", "example", "exampleBreakdown", "tip"):
@@ -347,21 +327,16 @@ def audit_unit(unit: dict[str, Any]) -> dict[str, Any]:
             )
 
     # 5. TOEIC Transfer (0-20)
-    cm = unit.get("contrastMatrix")
-    has_contrast = isinstance(cm, dict) and bool(cm.get("pairs") or (cm.get("left") and cm.get("right")))
     traps_count = len(unit.get("commonTraps") or [])
     formulas = unit.get("formulas") or {}
     formulas_count = len(formulas) if isinstance(formulas, (dict, list)) else 0
     toeic_items = sum(1 for e in exercises if len(e.get("options") or []) >= 3)
 
     transfer_score = (
-        (6.0 if has_contrast else 0.0)
-        + (5.0 if traps_count >= 2 else (2.5 if traps_count == 1 else 0.0))
-        + (5.0 if formulas_count >= 2 else (2.5 if formulas_count == 1 else 0.0))
+        (8.0 if traps_count >= 2 else (4.0 if traps_count == 1 else 0.0))
+        + (8.0 if formulas_count >= 2 else (4.0 if formulas_count == 1 else 0.0))
         + (4.0 if toeic_items >= 10 else (2.0 if toeic_items > 0 else 0.0))
     )
-    if not has_contrast:
-        findings.append("missing contrastMatrix")
     if traps_count < 2:
         findings.append(f"commonTraps count={traps_count} (<2)")
     if formulas_count < 2:

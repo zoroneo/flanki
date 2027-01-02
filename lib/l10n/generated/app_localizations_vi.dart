@@ -2855,7 +2855,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get grammarTabLessons => 'Học theo chặng';
 
   @override
-  String get grammarTabCompareTraps => 'So sánh & Bẫy';
+  String get grammarTabCompareTraps => 'Bẫy thi';
 
   @override
   String get grammarTabReference => 'Công thức & Tra cứu';
