@@ -6,12 +6,14 @@ import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import '../../../core/models/deck.dart';
 import '../../../router/app_router.dart';
 import '../../decks/providers/deck_notifier.dart';
+import '../../exam/models/exam_launch_config.dart';
 import '../../exam/models/exam_models.dart';
 import '../../exam/providers/exam_catalog_notifier.dart';
 import '../../grammar/data/grammar_repository.dart';
 import '../../grammar/data/grammar_service.dart';
 import '../../grammar/models/grammar_models.dart';
 import '../models/toeic_study_hub_state.dart';
+import 'exam_analytics_provider.dart';
 import 'stats_notifier.dart';
 
 export '../models/toeic_study_hub_state.dart';
@@ -71,6 +73,9 @@ ToeicStudyHubSummary computeToeicStudyHubSummary({
   required String? nextLessonId,
   required int bestToeicScore,
   required int unmasteredWrongs,
+  int? weakestPartNumber,
+  int? weakestPartAccuracyPercent,
+  String? weakestPartExamId,
 }) {
   var dueCards = 0;
   DeckModel? topDueDeck;
@@ -131,6 +136,14 @@ ToeicStudyHubSummary computeToeicStudyHubSummary({
           ? AppRoutes.grammarPractice(nextUnitId, lessonId: nextLessonId)
           : AppRoutes.grammarTheory(nextUnitId),
       subtitle: nextUnitTitle,
+    );
+  } else if (weakestPartNumber != null && weakestPartExamId != null) {
+    nextAction = StudyHubNextAction(
+      kind: StudyHubActionKind.practiceWeakPart,
+      route: AppRoutes.examTaking(weakestPartExamId),
+      extra: ExamLaunchConfig(selectedParts: [weakestPartNumber]),
+      count: weakestPartAccuracyPercent ?? 0,
+      partNumber: weakestPartNumber,
     );
   } else {
     nextAction = const StudyHubNextAction(
@@ -205,12 +218,20 @@ final toeicStudyHubProvider = Provider<ToeicStudyHubSummary>((ref) {
   }
 
   final examState = ref.watch(examCatalogProvider);
+  final analytics = ref.watch(examAnalyticsProvider).value;
   var bestToeicScore = 0;
+  ExamPaperModel? firstDownloadedToeic;
+  ExamPaperModel? firstToeic;
   for (final paper in examState.papers) {
     if (paper.category != ExamCategory.toeic) continue;
+    firstToeic ??= paper;
+    if (paper.isDownloaded) firstDownloadedToeic ??= paper;
     final score = examState.latestScores[paper.id] ?? 0;
     if (score > bestToeicScore) bestToeicScore = score;
   }
+
+  final weakestPart = analytics?.weakestPart;
+  final targetPaper = firstDownloadedToeic ?? firstToeic;
 
   return computeToeicStudyHubSummary(
     band: band,
@@ -225,5 +246,8 @@ final toeicStudyHubProvider = Provider<ToeicStudyHubSummary>((ref) {
     nextLessonId: nextLessonId,
     bestToeicScore: bestToeicScore,
     unmasteredWrongs: examState.unresolvedWrongCount,
+    weakestPartNumber: weakestPart?.partNumber,
+    weakestPartAccuracyPercent: weakestPart?.accuracyPercent,
+    weakestPartExamId: targetPaper?.id,
   );
 });

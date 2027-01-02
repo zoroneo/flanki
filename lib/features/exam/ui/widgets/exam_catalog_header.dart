@@ -11,12 +11,14 @@ class ExamCatalogDesktopHeader extends StatelessWidget {
   final int paperCount;
   final ValueNotifier<String> searchQuery;
   final VoidCallback onRefresh;
+  final VoidCallback? onOpenAnalytics;
 
   const ExamCatalogDesktopHeader({
     super.key,
     required this.paperCount,
     required this.searchQuery,
     required this.onRefresh,
+    this.onOpenAnalytics,
   });
 
   @override
@@ -62,6 +64,25 @@ class ExamCatalogDesktopHeader extends StatelessWidget {
               onChanged: (val) => searchQuery.value = val,
             ),
           ),
+          if (onOpenAnalytics != null) ...[
+            AppGaps.h8,
+            Tooltip(
+              tooltip: (context) =>
+                  TooltipContainer(child: Text(l10n.examAnalyticsTooltip)),
+              child: SizedBox(
+                width: AppDimensions.buttonHeightStandard,
+                height: AppDimensions.buttonHeightStandard,
+                child: IconButton.outline(
+                  size: ButtonSize.small,
+                  icon: const Icon(
+                    LucideIcons.trendingUp,
+                    size: AppIconSize.md,
+                  ),
+                  onPressed: onOpenAnalytics,
+                ),
+              ),
+            ),
+          ],
           AppGaps.h8,
           Tooltip(
             tooltip: (context) =>

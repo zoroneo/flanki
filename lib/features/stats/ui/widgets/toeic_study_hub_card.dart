@@ -26,6 +26,10 @@ String formatStudyHubActionLabel(
     StudyHubActionKind.studyNextGrammar => l10n.studyHubActionNextGrammar(
       action.subtitle ?? '',
     ),
+    StudyHubActionKind.practiceWeakPart => l10n.studyHubActionPracticeWeakPart(
+      action.partNumber ?? 1,
+      action.count,
+    ),
     StudyHubActionKind.takeMockExam => l10n.studyHubActionTakeExam,
   };
 }
@@ -66,7 +70,7 @@ class ToeicStudyHubCardView extends StatelessWidget {
     if (action.isTabRoute) {
       context.go(action.route);
     } else {
-      context.push(action.route);
+      context.push(action.route, extra: action.extra);
     }
   }
 

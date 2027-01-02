@@ -17,17 +17,20 @@ import '../../models/exam_models.dart';
 class ExamLaunchModal extends HookWidget {
   final ExamPaperModel paper;
   final ExamDraft? existingDraft;
+  final List<int>? initialSelectedParts;
 
   const ExamLaunchModal({
     super.key,
     required this.paper,
     this.existingDraft,
+    this.initialSelectedParts,
   });
 
   static Future<ExamLaunchConfig?> show(
     BuildContext context, {
     required ExamPaperModel paper,
     ExamDraftService? draftService,
+    List<int>? initialSelectedParts,
   }) async {
     final draft = await (draftService ?? ExamDraftService.instance).loadDraft(
       paper.id,
@@ -38,7 +41,11 @@ class ExamLaunchModal extends HookWidget {
       barrierDismissible: true,
       builder: (dialogCtx) => AdaptiveModal.wrapMaterialTheme(
         dialogCtx,
-        ExamLaunchModal(paper: paper, existingDraft: draft),
+        ExamLaunchModal(
+          paper: paper,
+          existingDraft: draft,
+          initialSelectedParts: initialSelectedParts,
+        ),
       ),
     );
   }
@@ -53,8 +60,12 @@ class ExamLaunchModal extends HookWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final l10n = context.l10n;
-    final modeIndex = useState(0); // 0 = Full Test, 1 = By Part
-    final selectedParts = useState<Set<int>>({5});
+    final hasInitialParts =
+        initialSelectedParts != null && initialSelectedParts!.isNotEmpty;
+    final modeIndex = useState(hasInitialParts ? 1 : 0); // 0 = Full, 1 = Part
+    final selectedParts = useState<Set<int>>(
+      hasInitialParts ? initialSelectedParts!.toSet() : {5},
+    );
     final timerChoice = useState<int?>(-1); // -1 = default, 0 = untimed, >0 = mins
 
     final draft = existingDraft;

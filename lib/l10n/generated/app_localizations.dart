@@ -5065,6 +5065,126 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Formulas & Guide'**
   String get grammarTabReference;
+
+  /// No description provided for @studyHubActionPracticeWeakPart.
+  ///
+  /// In en, this message translates to:
+  /// **'Drill Part {part} ({accuracy}%)'**
+  String studyHubActionPracticeWeakPart(int part, int accuracy);
+
+  /// No description provided for @examAnalyticsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'TOEIC Exam Analytics'**
+  String get examAnalyticsTitle;
+
+  /// No description provided for @examAnalyticsTabTrend.
+  ///
+  /// In en, this message translates to:
+  /// **'990 Trend'**
+  String get examAnalyticsTabTrend;
+
+  /// No description provided for @examAnalyticsTabParts.
+  ///
+  /// In en, this message translates to:
+  /// **'Part 1–7'**
+  String get examAnalyticsTabParts;
+
+  /// No description provided for @examAnalyticsPaceChip.
+  ///
+  /// In en, this message translates to:
+  /// **'{seconds}s / q'**
+  String examAnalyticsPaceChip(int seconds);
+
+  /// No description provided for @examAnalyticsPaceBenchmark.
+  ///
+  /// In en, this message translates to:
+  /// **'ETS {seconds}s'**
+  String examAnalyticsPaceBenchmark(int seconds);
+
+  /// No description provided for @examAnalyticsEmptyTrendTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No Full Test yet'**
+  String get examAnalyticsEmptyTrendTitle;
+
+  /// No description provided for @examAnalyticsEmptyTrendBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete a 200-question TOEIC Full Test to track your LC/RC score curve.'**
+  String get examAnalyticsEmptyTrendBody;
+
+  /// No description provided for @examAnalyticsTakeFullTestCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Go to Exams'**
+  String get examAnalyticsTakeFullTestCta;
+
+  /// No description provided for @examAnalyticsLatestScore.
+  ///
+  /// In en, this message translates to:
+  /// **'Latest score'**
+  String get examAnalyticsLatestScore;
+
+  /// No description provided for @examAnalyticsListeningShort.
+  ///
+  /// In en, this message translates to:
+  /// **'LC'**
+  String get examAnalyticsListeningShort;
+
+  /// No description provided for @examAnalyticsReadingShort.
+  ///
+  /// In en, this message translates to:
+  /// **'RC'**
+  String get examAnalyticsReadingShort;
+
+  /// No description provided for @examAnalyticsTotalShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Total'**
+  String get examAnalyticsTotalShort;
+
+  /// No description provided for @examAnalyticsTargetLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Target {score}+'**
+  String examAnalyticsTargetLine(int score);
+
+  /// No description provided for @examAnalyticsFullTestCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} Full Tests'**
+  String examAnalyticsFullTestCount(int count);
+
+  /// No description provided for @examAnalyticsPartNoData.
+  ///
+  /// In en, this message translates to:
+  /// **'No data'**
+  String get examAnalyticsPartNoData;
+
+  /// No description provided for @examAnalyticsPartAttempted.
+  ///
+  /// In en, this message translates to:
+  /// **'{correct}/{total} correct'**
+  String examAnalyticsPartAttempted(int correct, int total);
+
+  /// No description provided for @examAnalyticsPartPace.
+  ///
+  /// In en, this message translates to:
+  /// **'{seconds}s/q'**
+  String examAnalyticsPartPace(int seconds);
+
+  /// No description provided for @examAnalyticsWeakestHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap any Part to launch targeted practice'**
+  String get examAnalyticsWeakestHint;
+
+  /// No description provided for @examAnalyticsTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Exam Analytics'**
+  String get examAnalyticsTooltip;
 }
 
 class _AppLocalizationsDelegate

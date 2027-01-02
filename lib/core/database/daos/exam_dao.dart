@@ -362,6 +362,29 @@ class ExamDao {
         .toList();
   }
 
+  Future<List<ExamSubmissionModel>> getAllExamSubmissions() async {
+    final rows =
+        await (_db.select(_db.examSubmissions)
+              ..where((tbl) => tbl.isDeleted.equals(false))
+              ..orderBy([(tbl) => OrderingTerm.asc(tbl.submittedAt)]))
+            .get();
+    return rows
+        .map(
+          (r) => ExamSubmissionModel.fromJson({
+            'id': r.id,
+            'exam_id': r.examId,
+            'score': r.score,
+            'total_correct': r.totalCorrect,
+            'total_questions': r.totalQuestions,
+            'duration_seconds': r.durationSeconds,
+            'answers_json': r.answersJson,
+            'submitted_at': r.submittedAt.toIso8601String(),
+            'updated_at_hlc': r.updatedAtHlc,
+          }),
+        )
+        .toList();
+  }
+
   Future<Map<String, int>> getLatestExamScores() async {
     final rows =
         await (_db.select(_db.examSubmissions)

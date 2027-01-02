@@ -52,6 +52,7 @@ class ExamCatalogScreen extends HookConsumerWidget {
                 paperCount: catalogState.papers.length,
                 searchQuery: searchQuery,
                 onRefresh: () => notifier.refreshFromCloud(),
+                onOpenAnalytics: () => context.go(AppRoutes.stats),
               )
             else
               Container(
@@ -86,6 +87,24 @@ class ExamCatalogScreen extends HookConsumerWidget {
                     ],
                   ),
                   trailing: [
+                    Tooltip(
+                      tooltip: (context) => TooltipContainer(
+                        child: Text(l10n.examAnalyticsTooltip),
+                      ),
+                      child: ConstrainedBox(
+                        constraints: const BoxConstraints(
+                          minWidth: AppDimensions.touchTargetMin,
+                          minHeight: AppDimensions.touchTargetMin,
+                        ),
+                        child: IconButton.ghost(
+                          icon: const Icon(
+                            LucideIcons.trendingUp,
+                            size: AppIconSize.md,
+                          ),
+                          onPressed: () => context.go(AppRoutes.stats),
+                        ),
+                      ),
+                    ),
                     Tooltip(
                       tooltip: (context) =>
                           TooltipContainer(child: Text(l10n.refreshTooltip)),

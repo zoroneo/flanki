@@ -478,6 +478,9 @@ class DatabaseService implements DatabaseContext {
   Future<List<ExamSubmissionModel>> getExamSubmissions(String examId) =>
       _examDao.getExamSubmissions(examId);
 
+  Future<List<ExamSubmissionModel>> getAllExamSubmissions() =>
+      _examDao.getAllExamSubmissions();
+
   Future<Map<String, int>> getLatestExamScores() =>
       _examDao.getLatestExamScores();
 

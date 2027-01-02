@@ -2043,5 +2043,62 @@
   "studyHubBannerCta": "Roadmap",
   "grammarTabLessons": "Step-by-step",
   "grammarTabCompareTraps": "Compare & Traps",
-  "grammarTabReference": "Formulas & Guide"
+  "grammarTabReference": "Formulas & Guide",
+  "studyHubActionPracticeWeakPart": "Drill Part {part} ({accuracy}%)",
+  "@studyHubActionPracticeWeakPart": {
+    "placeholders": {
+      "part": { "type": "int" },
+      "accuracy": { "type": "int" }
+    }
+  },
+  "examAnalyticsTitle": "TOEIC Exam Analytics",
+  "examAnalyticsTabTrend": "990 Trend",
+  "examAnalyticsTabParts": "Part 1–7",
+  "examAnalyticsPaceChip": "{seconds}s / q",
+  "@examAnalyticsPaceChip": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "examAnalyticsPaceBenchmark": "ETS {seconds}s",
+  "@examAnalyticsPaceBenchmark": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "examAnalyticsEmptyTrendTitle": "No Full Test yet",
+  "examAnalyticsEmptyTrendBody": "Complete a 200-question TOEIC Full Test to track your LC/RC score curve.",
+  "examAnalyticsTakeFullTestCta": "Go to Exams",
+  "examAnalyticsLatestScore": "Latest score",
+  "examAnalyticsListeningShort": "LC",
+  "examAnalyticsReadingShort": "RC",
+  "examAnalyticsTotalShort": "Total",
+  "examAnalyticsTargetLine": "Target {score}+",
+  "@examAnalyticsTargetLine": {
+    "placeholders": {
+      "score": { "type": "int" }
+    }
+  },
+  "examAnalyticsFullTestCount": "{count} Full Tests",
+  "@examAnalyticsFullTestCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "examAnalyticsPartNoData": "No data",
+  "examAnalyticsPartAttempted": "{correct}/{total} correct",
+  "@examAnalyticsPartAttempted": {
+    "placeholders": {
+      "correct": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "examAnalyticsPartPace": "{seconds}s/q",
+  "@examAnalyticsPartPace": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "examAnalyticsWeakestHint": "Tap any Part to launch targeted practice",
+  "examAnalyticsTooltip": "Exam Analytics"
 }

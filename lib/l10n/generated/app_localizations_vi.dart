@@ -2859,4 +2859,80 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get grammarTabReference => 'Công thức & Tra cứu';
+
+  @override
+  String studyHubActionPracticeWeakPart(int part, int accuracy) {
+    return 'Luyện Part $part (yếu · $accuracy%)';
+  }
+
+  @override
+  String get examAnalyticsTitle => 'Phân tích đề thi TOEIC';
+
+  @override
+  String get examAnalyticsTabTrend => 'Xu hướng 990';
+
+  @override
+  String get examAnalyticsTabParts => 'Part 1–7';
+
+  @override
+  String examAnalyticsPaceChip(int seconds) {
+    return '${seconds}s / câu';
+  }
+
+  @override
+  String examAnalyticsPaceBenchmark(int seconds) {
+    return 'ETS ${seconds}s';
+  }
+
+  @override
+  String get examAnalyticsEmptyTrendTitle => 'Chưa có Full Test nào';
+
+  @override
+  String get examAnalyticsEmptyTrendBody =>
+      'Hoàn thành 1 đề Full Test 200 câu để xem biểu đồ điểm LC/RC.';
+
+  @override
+  String get examAnalyticsTakeFullTestCta => 'Vào luyện đề';
+
+  @override
+  String get examAnalyticsLatestScore => 'Điểm gần nhất';
+
+  @override
+  String get examAnalyticsListeningShort => 'LC';
+
+  @override
+  String get examAnalyticsReadingShort => 'RC';
+
+  @override
+  String get examAnalyticsTotalShort => 'Tổng';
+
+  @override
+  String examAnalyticsTargetLine(int score) {
+    return 'Mục tiêu $score+';
+  }
+
+  @override
+  String examAnalyticsFullTestCount(int count) {
+    return '$count Full Test';
+  }
+
+  @override
+  String get examAnalyticsPartNoData => 'Chưa có dữ liệu';
+
+  @override
+  String examAnalyticsPartAttempted(int correct, int total) {
+    return '$correct/$total câu đúng';
+  }
+
+  @override
+  String examAnalyticsPartPace(int seconds) {
+    return '${seconds}s/câu';
+  }
+
+  @override
+  String get examAnalyticsWeakestHint =>
+      'Chạm vào bất kỳ Part nào để luyện riêng Part đó';
+
+  @override
+  String get examAnalyticsTooltip => 'Phân tích đề thi';
 }

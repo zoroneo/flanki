@@ -9,6 +9,7 @@ import '../../../core/widgets/flanki_status_pill.dart';
 import '../../../router/app_router.dart';
 import '../../settings/providers/settings_notifier.dart';
 import '../providers/stats_notifier.dart';
+import 'widgets/exam_analytics_card.dart';
 import 'widgets/stats_forecast_card.dart';
 import 'widgets/stats_heatmap_grid.dart';
 import 'widgets/stats_maturity_card.dart';
@@ -165,6 +166,8 @@ class StatsScreen extends HookConsumerWidget {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     ToeicStudyHubCard(isDesktop: isDesktop),
+                    sectionGap,
+                    ExamAnalyticsCard(isDesktop: isDesktop),
                     sectionGap,
                     Consumer(
                       builder: (context, ref, _) {

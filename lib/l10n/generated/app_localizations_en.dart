@@ -2860,4 +2860,80 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get grammarTabReference => 'Formulas & Guide';
+
+  @override
+  String studyHubActionPracticeWeakPart(int part, int accuracy) {
+    return 'Drill Part $part ($accuracy%)';
+  }
+
+  @override
+  String get examAnalyticsTitle => 'TOEIC Exam Analytics';
+
+  @override
+  String get examAnalyticsTabTrend => '990 Trend';
+
+  @override
+  String get examAnalyticsTabParts => 'Part 1–7';
+
+  @override
+  String examAnalyticsPaceChip(int seconds) {
+    return '${seconds}s / q';
+  }
+
+  @override
+  String examAnalyticsPaceBenchmark(int seconds) {
+    return 'ETS ${seconds}s';
+  }
+
+  @override
+  String get examAnalyticsEmptyTrendTitle => 'No Full Test yet';
+
+  @override
+  String get examAnalyticsEmptyTrendBody =>
+      'Complete a 200-question TOEIC Full Test to track your LC/RC score curve.';
+
+  @override
+  String get examAnalyticsTakeFullTestCta => 'Go to Exams';
+
+  @override
+  String get examAnalyticsLatestScore => 'Latest score';
+
+  @override
+  String get examAnalyticsListeningShort => 'LC';
+
+  @override
+  String get examAnalyticsReadingShort => 'RC';
+
+  @override
+  String get examAnalyticsTotalShort => 'Total';
+
+  @override
+  String examAnalyticsTargetLine(int score) {
+    return 'Target $score+';
+  }
+
+  @override
+  String examAnalyticsFullTestCount(int count) {
+    return '$count Full Tests';
+  }
+
+  @override
+  String get examAnalyticsPartNoData => 'No data';
+
+  @override
+  String examAnalyticsPartAttempted(int correct, int total) {
+    return '$correct/$total correct';
+  }
+
+  @override
+  String examAnalyticsPartPace(int seconds) {
+    return '${seconds}s/q';
+  }
+
+  @override
+  String get examAnalyticsWeakestHint =>
+      'Tap any Part to launch targeted practice';
+
+  @override
+  String get examAnalyticsTooltip => 'Exam Analytics';
 }

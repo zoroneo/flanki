@@ -7,6 +7,7 @@ import 'package:flanki/core/localization/shadcn_localizations_vi.dart';
 import 'package:flanki/core/widgets/flanki_animated_emoji.dart';
 import 'package:flanki/core/widgets/flanki_filter_chip.dart';
 import 'package:flanki/features/settings/providers/settings_notifier.dart';
+import 'package:flanki/features/stats/providers/exam_analytics_provider.dart';
 import 'package:flanki/features/stats/providers/stats_notifier.dart';
 import 'package:flanki/features/stats/providers/toeic_study_hub_provider.dart';
 import 'package:flanki/features/stats/ui/stats_screen.dart';
@@ -107,6 +108,9 @@ Widget _buildStatsHarness({
           bestToeicScore: 0,
           unmasteredWrongs: 0,
         ),
+      ),
+      examAnalyticsProvider.overrideWith(
+        (ref) async => const ExamAnalyticsSummary.empty(),
       ),
     ],
     child: ShadcnApp(

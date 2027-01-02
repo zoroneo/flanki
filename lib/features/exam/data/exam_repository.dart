@@ -68,6 +68,10 @@ class ExamRepository {
     return dbService.getExamSubmissions(examId);
   }
 
+  Future<List<ExamSubmissionModel>> getAllSubmissions() async {
+    return dbService.getAllExamSubmissions();
+  }
+
   Future<Map<String, int>> getLatestExamScores() async {
     return dbService.getLatestExamScores();
   }

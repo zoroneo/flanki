@@ -34,6 +34,7 @@ enum StudyHubActionKind {
   clearGrammarGhosts,
   clearWrongNotebook,
   studyNextGrammar,
+  practiceWeakPart,
   takeMockExam,
 }
 
@@ -43,6 +44,8 @@ class StudyHubNextAction {
   final bool isTabRoute;
   final int count;
   final String? subtitle;
+  final Object? extra;
+  final int? partNumber;
 
   const StudyHubNextAction({
     required this.kind,
@@ -50,6 +53,8 @@ class StudyHubNextAction {
     this.isTabRoute = false,
     this.count = 0,
     this.subtitle,
+    this.extra,
+    this.partNumber,
   });
 }
 
