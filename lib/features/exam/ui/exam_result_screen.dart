@@ -14,6 +14,7 @@ import '../models/exam_models.dart';
 import 'widgets/exam_question_result_card.dart';
 import 'widgets/exam_result_filter_bar.dart';
 import 'widgets/exam_result_summary_column.dart';
+import 'widgets/save_wrong_to_flashcard_dialog.dart';
 
 class ExamResultScreen extends HookConsumerWidget {
   final String examId;
@@ -413,6 +414,10 @@ class ExamResultScreen extends HookConsumerWidget {
           userAnswer: sub.answers[q.id],
           l10n: l10n,
           sectionTitle: sectionTitles[q.sectionId],
+          onSaveToFlashcard: () => SaveWrongToFlashcardDialog.show(
+            context,
+            question: q,
+          ),
         );
       },
     );

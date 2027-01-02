@@ -5185,6 +5185,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Exam Analytics'**
   String get examAnalyticsTooltip;
+
+  /// No description provided for @examSaveToFlashcard.
+  ///
+  /// In en, this message translates to:
+  /// **'Save card'**
+  String get examSaveToFlashcard;
+
+  /// No description provided for @examSaveFlashcardTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Save as Flashcard'**
+  String get examSaveFlashcardTitle;
+
+  /// No description provided for @examSaveFlashcardDeckLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Target deck'**
+  String get examSaveFlashcardDeckLabel;
+
+  /// No description provided for @examSaveFlashcardDefaultDeck.
+  ///
+  /// In en, this message translates to:
+  /// **'TOEIC Exam Mistakes'**
+  String get examSaveFlashcardDefaultDeck;
+
+  /// No description provided for @examSaveFlashcardFrontLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Front'**
+  String get examSaveFlashcardFrontLabel;
+
+  /// No description provided for @examSaveFlashcardBackLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get examSaveFlashcardBackLabel;
+
+  /// No description provided for @examSaveFlashcardSavedToast.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved card to {deck}'**
+  String examSaveFlashcardSavedToast(String deck);
+
+  /// No description provided for @examDictationShortcutTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Dictation'**
+  String get examDictationShortcutTooltip;
+
+  /// No description provided for @studyDictationHintBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Dictation'**
+  String get studyDictationHintBadge;
 }
 
 class _AppLocalizationsDelegate

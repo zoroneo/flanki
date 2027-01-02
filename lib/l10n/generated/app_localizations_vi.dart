@@ -2935,4 +2935,33 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get examAnalyticsTooltip => 'Phân tích đề thi';
+
+  @override
+  String get examSaveToFlashcard => 'Lưu thẻ';
+
+  @override
+  String get examSaveFlashcardTitle => 'Lưu thành Flashcard';
+
+  @override
+  String get examSaveFlashcardDeckLabel => 'Bộ thẻ đích';
+
+  @override
+  String get examSaveFlashcardDefaultDeck => 'Lỗi sai đề thi TOEIC';
+
+  @override
+  String get examSaveFlashcardFrontLabel => 'Mặt trước';
+
+  @override
+  String get examSaveFlashcardBackLabel => 'Mặt sau';
+
+  @override
+  String examSaveFlashcardSavedToast(String deck) {
+    return 'Đã lưu thẻ vào $deck';
+  }
+
+  @override
+  String get examDictationShortcutTooltip => 'Nghe chép chính tả';
+
+  @override
+  String get studyDictationHintBadge => 'Nghe chép';
 }

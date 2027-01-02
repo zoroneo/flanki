@@ -880,5 +880,14 @@
   "examAnalyticsPartAttempted": "{correct}/{total} câu đúng",
   "examAnalyticsPartPace": "{seconds}s/câu",
   "examAnalyticsWeakestHint": "Chạm vào bất kỳ Part nào để luyện riêng Part đó",
-  "examAnalyticsTooltip": "Phân tích đề thi"
+  "examAnalyticsTooltip": "Phân tích đề thi",
+  "examSaveToFlashcard": "Lưu thẻ",
+  "examSaveFlashcardTitle": "Lưu thành Flashcard",
+  "examSaveFlashcardDeckLabel": "Bộ thẻ đích",
+  "examSaveFlashcardDefaultDeck": "Lỗi sai đề thi TOEIC",
+  "examSaveFlashcardFrontLabel": "Mặt trước",
+  "examSaveFlashcardBackLabel": "Mặt sau",
+  "examSaveFlashcardSavedToast": "Đã lưu thẻ vào {deck}",
+  "examDictationShortcutTooltip": "Nghe chép chính tả",
+  "studyDictationHintBadge": "Nghe chép"
 }

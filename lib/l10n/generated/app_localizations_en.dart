@@ -2936,4 +2936,33 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get examAnalyticsTooltip => 'Exam Analytics';
+
+  @override
+  String get examSaveToFlashcard => 'Save card';
+
+  @override
+  String get examSaveFlashcardTitle => 'Save as Flashcard';
+
+  @override
+  String get examSaveFlashcardDeckLabel => 'Target deck';
+
+  @override
+  String get examSaveFlashcardDefaultDeck => 'TOEIC Exam Mistakes';
+
+  @override
+  String get examSaveFlashcardFrontLabel => 'Front';
+
+  @override
+  String get examSaveFlashcardBackLabel => 'Back';
+
+  @override
+  String examSaveFlashcardSavedToast(String deck) {
+    return 'Saved card to $deck';
+  }
+
+  @override
+  String get examDictationShortcutTooltip => 'Dictation';
+
+  @override
+  String get studyDictationHintBadge => 'Dictation';
 }

@@ -13,12 +13,14 @@ import 'exam_audio_player_bar.dart';
 class WrongNotebookCard extends HookWidget {
   final WrongNotebookItem item;
   final ValueChanged<WrongQuestionStatus> onMarkStatus;
+  final VoidCallback? onSaveToFlashcard;
   final bool isDesktop;
 
   const WrongNotebookCard({
     super.key,
     required this.item,
     required this.onMarkStatus,
+    this.onSaveToFlashcard,
     this.isDesktop = false,
   });
 
@@ -230,9 +232,19 @@ class WrongNotebookCard extends HookWidget {
     final colors = context.colors;
     final theme = Theme.of(context);
 
+    final saveAction = onSaveToFlashcard != null
+        ? _CompactCardAction(
+            label: l10n.examSaveToFlashcard,
+            icon: LucideIcons.bookmarkPlus,
+            foregroundColor: theme.colorScheme.mutedForeground,
+            onTap: onSaveToFlashcard!,
+          )
+        : null;
+
     switch (status) {
       case WrongQuestionStatus.newQuestion:
         return [
+          ?saveAction,
           _CompactCardAction(
             label: l10n.wrongMoveToReviewingAction,
             foregroundColor: theme.colorScheme.mutedForeground,
@@ -248,6 +260,7 @@ class WrongNotebookCard extends HookWidget {
         ];
       case WrongQuestionStatus.reviewing:
         return [
+          ?saveAction,
           _CompactCardAction(
             label: l10n.masteredMistakeButton,
             icon: LucideIcons.check,
@@ -258,6 +271,7 @@ class WrongNotebookCard extends HookWidget {
         ];
       case WrongQuestionStatus.mastered:
         return [
+          ?saveAction,
           _CompactCardAction(
             label: l10n.reviewMistakeButton,
             foregroundColor: theme.colorScheme.mutedForeground,

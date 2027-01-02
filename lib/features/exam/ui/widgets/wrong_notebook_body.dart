@@ -8,6 +8,7 @@ import '../../../../core/widgets/flanki_filter_chip.dart';
 import '../../../../core/widgets/flanki_hairline_card.dart';
 import '../../models/exam_models.dart';
 import '../../providers/wrong_notebook_notifier.dart';
+import 'save_wrong_to_flashcard_dialog.dart';
 import 'wrong_notebook_card.dart';
 import 'wrong_notebook_sidebar.dart';
 
@@ -146,6 +147,13 @@ class WrongNotebookMobileBody extends StatelessWidget {
                           item: item,
                           onMarkStatus: (status) =>
                               notifier.markStatus(item.wrong.id, status),
+                          onSaveToFlashcard: item.question != null
+                              ? () => SaveWrongToFlashcardDialog.show(
+                                  context,
+                                  question: item.question!,
+                                  examTitle: item.examTitle,
+                                )
+                              : null,
                         );
                       },
                     ),
@@ -240,6 +248,13 @@ class WrongNotebookDesktopBody extends HookWidget {
                                     item.wrong.id,
                                     status,
                                   ),
+                                  onSaveToFlashcard: item.question != null
+                                      ? () => SaveWrongToFlashcardDialog.show(
+                                          context,
+                                          question: item.question!,
+                                          examTitle: item.examTitle,
+                                        )
+                                      : null,
                                 );
                               },
                             ),

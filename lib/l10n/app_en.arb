@@ -2100,5 +2100,19 @@
     }
   },
   "examAnalyticsWeakestHint": "Tap any Part to launch targeted practice",
-  "examAnalyticsTooltip": "Exam Analytics"
+  "examAnalyticsTooltip": "Exam Analytics",
+  "examSaveToFlashcard": "Save card",
+  "examSaveFlashcardTitle": "Save as Flashcard",
+  "examSaveFlashcardDeckLabel": "Target deck",
+  "examSaveFlashcardDefaultDeck": "TOEIC Exam Mistakes",
+  "examSaveFlashcardFrontLabel": "Front",
+  "examSaveFlashcardBackLabel": "Back",
+  "examSaveFlashcardSavedToast": "Saved card to {deck}",
+  "@examSaveFlashcardSavedToast": {
+    "placeholders": {
+      "deck": { "type": "String" }
+    }
+  },
+  "examDictationShortcutTooltip": "Dictation",
+  "studyDictationHintBadge": "Dictation"
 }

@@ -14,6 +14,7 @@ class ExamQuestionResultCard extends HookWidget {
   final String? userAnswer;
   final AppLocalizations l10n;
   final String? sectionTitle;
+  final VoidCallback? onSaveToFlashcard;
 
   const ExamQuestionResultCard({
     super.key,
@@ -21,6 +22,7 @@ class ExamQuestionResultCard extends HookWidget {
     required this.userAnswer,
     required this.l10n,
     this.sectionTitle,
+    this.onSaveToFlashcard,
   });
 
   @override
@@ -225,6 +227,24 @@ class ExamQuestionResultCard extends HookWidget {
                     fontWeight: FontWeight.w400,
                     height: AppTypography.lineHeightBody,
                     color: theme.colorScheme.mutedForeground,
+                  ),
+                ),
+              ),
+            ],
+            if (!isCorrect && onSaveToFlashcard != null) ...[
+              AppGaps.v10,
+              Align(
+                alignment: Alignment.centerRight,
+                child: OutlineButton(
+                  size: ButtonSize.small,
+                  onPressed: onSaveToFlashcard,
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const Icon(LucideIcons.bookmarkPlus, size: AppIconSize.xs),
+                      AppGaps.h6,
+                      Text(l10n.examSaveToFlashcard),
+                    ],
                   ),
                 ),
               ),
