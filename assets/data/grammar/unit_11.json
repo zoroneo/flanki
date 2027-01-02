@@ -43,20 +43,20 @@
       "id": "unit-11-word-form-adverbs-comparisons_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Trạng từ):<br/>He works ______ . / Chocolates taste distinguishably different.",
+      "prompt": "Khởi động: Every member of the audit team reviewed the financial statements ______ before submission.",
       "options": [
         "carefully",
         "careful"
       ],
       "correctAnswer": "carefully",
       "explanation": {
-        "translation": "Dùng ADV sau V thường (works), hoặc khi sau V thái đã có sẵn ADJ (different).",
-        "keySignal": "Áp dụng quy tắc: Trạng từ",
-        "rule": "Thường có đuôi -ly (quy tắc Adv - ly = Adj ). Dùng cho Động từ thường hoặc kẹp giữa V thái + ADV + ADJ .",
-        "whyCorrect": "Đáp án đúng là \"carefully\" theo mẫu câu: He works carefully . / Chocolates taste distinguishably different.",
+        "translation": "Mọi thành viên trong nhóm kiểm toán đã rà soát báo cáo tài chính một cách cẩn thận trước khi nộp.",
+        "keySignal": "reviewed the financial statements ______",
+        "rule": "Trạng từ (thường có đuôi -ly) dùng để bổ nghĩa cho động từ thường.",
+        "whyCorrect": "Cần trạng từ 'carefully' để bổ nghĩa cho động từ thường 'reviewed'.",
         "distractorBreakdown": {
-          "carefully": "Đúng cấu trúc \"Trạng từ\".",
-          "careful": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "carefully": "Đúng: trạng từ bổ nghĩa cho cách thức thực hiện động từ 'reviewed'.",
+          "careful": "Sai: tính từ không trực tiếp bổ nghĩa cho động từ thường 'reviewed'."
         }
       }
     },
@@ -64,20 +64,20 @@
       "id": "unit-11-word-form-adverbs-comparisons_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Tính từ (Adjective) sau 12 V thái):<br/>______ severe weather makes it impossible to hold the event.",
+      "prompt": "Khởi động: After the system upgrade, the customer portal remained ______ even during peak hours.",
       "options": [
-        "a",
-        "The"
+        "stable",
+        "stably"
       ],
-      "correctAnswer": "The",
+      "correctAnswer": "stable",
       "explanation": {
-        "translation": "Cấu trúc make + O + ADJ → chọn impossible .",
-        "keySignal": "Áp dụng quy tắc: Tính từ (Adjective) sau 12 V thái",
-        "rule": "Mặc định sau 12 V thái hoặc cấu trúc make / find / keep + O bắt buộc dùng ADJ , không dùng trạng từ -ly .",
-        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: The severe weather makes it impossible to hold the event.",
+        "translation": "Sau khi nâng cấp hệ thống, cổng thông tin khách hàng vẫn ổn định ngay cả trong giờ cao điểm.",
+        "keySignal": "remained ______",
+        "rule": "Sau động từ liên kết (remain, seem, look, become, feel...) bắt buộc dùng tính từ, không dùng trạng từ -ly.",
+        "whyCorrect": "'remained' là động từ liên kết nên theo sau phải là tính từ 'stable'.",
         "distractorBreakdown": {
-          "The": "Đúng cấu trúc \"Tính từ (Adjective) sau 12 V thái\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "stable": "Đúng: tính từ làm bổ ngữ cho chủ ngữ sau động từ liên kết 'remained'.",
+          "stably": "Sai: trạng từ không đi sau động từ liên kết để mô tả trạng thái chủ ngữ."
         }
       }
     },
@@ -85,20 +85,20 @@
       "id": "unit-11-word-form-adverbs-comparisons_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (VERB thường + 10 ADV + ADV):<br/>He works very ______ on every financial report.",
+      "prompt": "Khởi động: The engineering team tested every prototype very ______ before starting mass production.",
       "options": [
-        "carefully",
-        "careful"
+        "thoroughly",
+        "thorough"
       ],
-      "correctAnswer": "carefully",
+      "correctAnswer": "thoroughly",
       "explanation": {
-        "translation": "Động từ gốc là works (động từ thường) → chọn trạng từ carefully .",
-        "keySignal": "Áp dụng quy tắc: VERB thường + 10 ADV + ADV",
-        "rule": "10 trạng từ mức độ chỉ làm từ đệm ở giữa — phải xét động từ gốc phía trước: nếu là Động từ thường thì điền ADV .",
-        "whyCorrect": "Đáp án đúng là \"carefully\" theo mẫu câu: He works very carefully on every financial report.",
+        "translation": "Đội ngũ kỹ thuật đã kiểm thử rất kỹ lưỡng mọi nguyên mẫu trước khi bắt đầu sản xuất hàng loạt.",
+        "keySignal": "tested every prototype very ______",
+        "rule": "Khi có trạng từ chỉ mức độ (very, quite, extremely...) đứng giữa, phải xét động từ gốc phía trước: nếu là động từ thường thì chọn trạng từ.",
+        "whyCorrect": "Động từ chính 'tested' là động từ thường nên sau 'very' phải chọn trạng từ 'thoroughly'.",
         "distractorBreakdown": {
-          "carefully": "Đúng cấu trúc \"VERB thường + 10 ADV + ADV\".",
-          "careful": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "thoroughly": "Đúng: trạng từ bổ nghĩa cho động từ thường 'tested' (với 'very' làm từ đệm mức độ).",
+          "thorough": "Sai: tính từ không dùng khi động từ chính phía trước là động từ thường."
         }
       }
     },
@@ -106,20 +106,20 @@
       "id": "unit-11-word-form-adverbs-comparisons_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (V thái + 10 ADV + ADJ):<br/>She looks very careful ______ the final inspection.",
+      "prompt": "Khởi động: The new office design looks remarkably ______ compared to the old layout.",
       "options": [
-        "while",
-        "during"
+        "modern",
+        "modernly"
       ],
-      "correctAnswer": "during",
+      "correctAnswer": "modern",
       "explanation": {
-        "translation": "Động từ gốc là looks (V thái) → chọn tính từ careful .",
-        "keySignal": "Áp dụng quy tắc: V thái + 10 ADV + ADJ",
-        "rule": "Nếu động từ gốc phía trước là V thái ( look, seem, become, feel... ), phía sau 10 trạng từ mức độ bắt buộc chọn ADJ .",
-        "whyCorrect": "Đáp án đúng là \"during\" theo mẫu câu: She looks very careful during the final inspection.",
+        "translation": "Thiết kế văn phòng mới trông hiện đại một cách đáng chú ý so với bố cục cũ.",
+        "keySignal": "looks remarkably ______",
+        "rule": "Cấu trúc động từ liên kết (look, seem, become, feel, be...) + trạng từ mức độ + tính từ.",
+        "whyCorrect": "'looks' là động từ liên kết nên sau trạng từ mức độ 'remarkably' bắt buộc dùng tính từ 'modern'.",
         "distractorBreakdown": {
-          "during": "Đúng cấu trúc \"V thái + 10 ADV + ADJ\".",
-          "while": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "modern": "Đúng: tính từ đi sau cấu trúc V thái (looks) + Adv (remarkably).",
+          "modernly": "Sai: trạng từ không làm bổ ngữ tính chất sau động từ liên kết 'looks'."
         }
       }
     },
@@ -127,20 +127,20 @@
       "id": "unit-11-word-form-adverbs-comparisons_w05_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (So sánh hơn):<br/>This model ______ more efficient than the previous version.",
+      "prompt": "Khởi động: This updated model runs much ______ than the version we released last year.",
       "options": [
-        "is",
-        "are"
+        "faster",
+        "fastest"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "faster",
       "explanation": {
-        "translation": "Mẫu này hiệu quả hơn phiên bản trước đó.",
-        "keySignal": "Áp dụng quy tắc: So sánh hơn",
-        "rule": "So sánh 2 đối tượng/mốc với nhau; tính từ ngắn thêm đuôi -er ( bigger ), tính từ dài dùng more + Adj .",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: This model is more efficient than the previous version.",
+        "translation": "Mẫu sản phẩm cập nhật này chạy nhanh hơn nhiều so với phiên bản chúng tôi ra mắt năm ngoái.",
+        "keySignal": "much ______ than",
+        "rule": "So sánh hơn dùng để đối chiếu 2 đối tượng/mốc với nhau, thường có dấu hiệu 'than'.",
+        "whyCorrect": "Câu có 'than' và so sánh 2 phiên bản nên dùng dạng so sánh hơn 'faster'.",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"So sánh hơn\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "faster": "Đúng: dạng so sánh hơn đi với 'much ... than'.",
+          "fastest": "Sai: so sánh nhất dùng cho từ 3 đối tượng trở lên và không đi với 'than'."
         }
       }
     },
@@ -148,20 +148,20 @@
       "id": "unit-11-word-form-adverbs-comparisons_w06_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (So sánh nhất):<br/>Weiss ______ a firm grasp (KHÔNG dùng a firmest ).",
+      "prompt": "Khởi động: Of all three proposals, Option B offers the ______ timeline for delivery.",
       "options": [
-        "have",
-        "has"
+        "shortest",
+        "shorter"
       ],
-      "correctAnswer": "has",
+      "correctAnswer": "shortest",
       "explanation": {
-        "translation": "So sánh nhất đi với the ; sau a/an phải dùng tính từ gốc.",
-        "keySignal": "Áp dụng quy tắc: So sánh nhất",
-        "rule": "Tính từ ngắn thêm -est ( the biggest ), dài dùng most + Adj . Lưu ý: sau a / an dùng ADJ nguyên mẫu , KHÔNG dùng -est .",
-        "whyCorrect": "Đáp án đúng là \"has\" theo mẫu câu: Weiss has a firm grasp (KHÔNG dùng a firmest ).",
+        "translation": "Trong cả ba đề xuất, Phương án B đưa ra tiến độ giao hàng ngắn nhất.",
+        "keySignal": "Of all three proposals ... the ______ timeline",
+        "rule": "So sánh nhất dùng cho từ 3 đối tượng trở lên với cấu trúc 'the + tính từ ngắn-est' hoặc 'the most + tính từ dài'.",
+        "whyCorrect": "Cụm 'Of all three proposals' và mạo từ 'the' báo hiệu so sánh nhất 'shortest'.",
         "distractorBreakdown": {
-          "has": "Đúng cấu trúc \"So sánh nhất\".",
-          "have": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "shortest": "Đúng: so sánh nhất cho nhóm từ 3 lựa chọn trở lên.",
+          "shorter": "Sai: so sánh hơn chỉ dùng để so sánh 2 đối tượng với nhau."
         }
       }
     },
@@ -1844,6 +1844,56 @@
         }
       },
       "id": "ex_70"
+    },
+    {
+      "id": "unit-11-word-form-adverbs-comparisons_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Despite several changes in leadership, the company's overall strategy has remained ______ over the past decade.",
+      "options": [
+        "consistent",
+        "consistently",
+        "consistency",
+        "consist"
+      ],
+      "correctAnswer": "consistent",
+      "explanation": {
+        "translation": "Mặc dù có vài thay đổi về lãnh đạo, chiến lược tổng thể của công ty vẫn duy trì nhất quán trong suốt thập kỷ qua.",
+        "keySignal": "has remained ______",
+        "rule": "Sau động từ liên kết (linking verb) như remain, become, seem, feel, look dùng tính từ để mô tả tính chất của chủ ngữ.",
+        "whyCorrect": "Chỗ trống đứng ngay sau động từ liên kết 'remained' nên cần tính từ 'consistent' để bổ nghĩa cho chủ ngữ 'the company's overall strategy'.",
+        "distractorBreakdown": {
+          "consistent": "Tính từ (nhất quán), đúng sau động từ liên kết 'remain'.",
+          "consistently": "Trạng từ (-ly), không dùng làm bổ ngữ sau động từ liên kết 'remain' ở đây.",
+          "consistency": "Danh từ (sự nhất quán), không phù hợp ngữ cảnh mô tả đặc tính của chiến lược sau 'remain'.",
+          "consist": "Động từ nguyên mẫu (bao gồm), sai cấu trúc sau trợ động từ 'has remained'."
+        }
+      }
+    },
+    {
+      "id": "unit-11-word-form-adverbs-comparisons_extra_02",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "The new labeling machine will keep the packaging process ______ even during high-volume orders.",
+      "options": [
+        "efficient",
+        "efficiently",
+        "efficiency",
+        "efficiencies"
+      ],
+      "correctAnswer": "efficient",
+      "explanation": {
+        "translation": "Máy dán nhãn mới sẽ giúp quy trình đóng gói luôn hiệu quả ngay cả trong các đơn hàng số lượng lớn.",
+        "keySignal": "keep the packaging process ______",
+        "rule": "Cấu trúc make / find / keep + tân ngữ + tính từ dùng để mô tả trạng thái của tân ngữ.",
+        "whyCorrect": "Sau cụm 'keep the packaging process' bắt buộc dùng tính từ 'efficient' làm bổ ngữ tân ngữ.",
+        "distractorBreakdown": {
+          "efficient": "Tính từ (hiệu quả), đúng cấu trúc keep + O + Adj.",
+          "efficiently": "Trạng từ (-ly), không đúng trong cấu trúc keep + O + Adj.",
+          "efficiency": "Danh từ không đếm được, không dùng để miêu tả trạng thái của tân ngữ sau 'keep'.",
+          "efficiencies": "Danh từ số nhiều, sai ngữ pháp sau 'keep the packaging process'."
+        }
+      }
     }
   ],
   "adjAdvDualListGuide": "<b>Cặp tính từ / trạng từ dễ nhầm trong TOEIC:</b><br/>• <b>Tính từ có đuôi -ly:</b> friendly, costly, timely, likely, daily, weekly, monthly, yearly, elderly, orderly.<br/>• <b>Trạng từ không đổi dạng:</b> fast, hard, late, early, high, near, straight.<br/>• <b>Đổi nghĩa khi thêm -ly:</b> hard (chăm chỉ) vs hardly (hầu như không); late (trễ) vs lately (gần đây); near (gần) vs nearly (suýt/gần như); high (cao) vs highly (rất/đánh giá cao).",
@@ -1860,7 +1910,8 @@
         "ex_26",
         "ex_34",
         "ex_05",
-        "ex_09"
+        "ex_09",
+        "ex_01"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/00e7c7a4801b.mp3"
     },
@@ -1873,10 +1924,9 @@
       "tip": "Mặc định sau 12 V thái hoặc cấu trúc make / find / keep + O bắt buộc dùng ADJ , không dùng trạng từ -ly .",
       "exerciseIds": [
         "unit-11-word-form-adverbs-comparisons_w02_01",
-        "ex_21",
-        "ex_38",
-        "ex_20",
-        "ex_47"
+        "ex_42",
+        "unit-11-word-form-adverbs-comparisons_extra_01",
+        "unit-11-word-form-adverbs-comparisons_extra_02"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/6d8e52d4a727.mp3"
     },
@@ -1889,10 +1939,11 @@
       "tip": "10 trạng từ mức độ chỉ làm từ đệm ở giữa — phải xét động từ gốc phía trước: nếu là Động từ thường thì điền ADV .",
       "exerciseIds": [
         "unit-11-word-form-adverbs-comparisons_w03_01",
-        "ex_04",
-        "ex_14",
         "ex_18",
-        "ex_03"
+        "ex_55",
+        "ex_15",
+        "ex_38",
+        "ex_19"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/245fad9b2ebd.mp3"
     },
@@ -1905,9 +1956,10 @@
       "tip": "Nếu động từ gốc phía trước là V thái ( look, seem, become, feel... ), phía sau 10 trạng từ mức độ bắt buộc chọn ADJ .",
       "exerciseIds": [
         "unit-11-word-form-adverbs-comparisons_w04_01",
+        "ex_21",
         "ex_28",
-        "ex_10",
-        "ex_64"
+        "ex_53",
+        "ex_25"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/cad04583cb5c.mp3"
     },
@@ -1923,7 +1975,8 @@
         "ex_08",
         "ex_68",
         "ex_48",
-        "ex_31"
+        "ex_31",
+        "ex_56"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/0097dfe8a8e2.mp3"
     },
@@ -1939,7 +1992,8 @@
         "ex_12",
         "ex_37",
         "ex_16",
-        "ex_42"
+        "ex_35",
+        "ex_41"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/e0ebad8192fe.mp3"
     }

@@ -45,20 +45,20 @@
       "id": "unit-06-relative-clauses_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Đại từ làm Chủ ngữ):<br/>I&#x27;m looking for a girl who ______ talking to my cousin.",
+      "prompt": "Khởi động: The engineer ______ designed the new bridge will give a speech tomorrow.",
       "options": [
-        "is",
-        "are"
+        "who",
+        "whom"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "who",
       "explanation": {
-        "translation": "Cô gái đang nói chuyện với anh họ tôi (sau chỗ trống là động từ 'is talking').",
-        "keySignal": "Áp dụng quy tắc: Đại từ làm Chủ ngữ",
-        "rule": "Ngay sau chỗ trống là Động từ (V) . Chỉ người dùng WHO / THAT ; chỉ vật dùng WHICH / THAT .",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: I'm looking for a girl who is talking to my cousin.",
+        "translation": "Người kỹ sư thiết kế cây cầu mới sẽ có bài phát biểu vào ngày mai.",
+        "keySignal": "The engineer ______ designed (danh từ chỉ người + động từ chính của mệnh đề quan hệ)",
+        "rule": "Đại từ quan hệ làm chủ ngữ thay thế cho danh từ chỉ người đứng ngay trước động từ dùng \"who\" (hoặc \"that\").",
+        "whyCorrect": "Sau chỗ trống là động từ \"designed\" nên cần đại từ quan hệ chỉ người làm chủ ngữ: \"who\".",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"Đại từ làm Chủ ngữ\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "who": "Đúng vì \"who\" thay thế cho \"The engineer\" và làm chủ ngữ cho động từ \"designed\".",
+          "whom": "Sai vì \"whom\" chỉ làm tân ngữ, phải đứng trước mệnh đề có chủ ngữ + động từ (S + V)."
         }
       }
     },
@@ -66,20 +66,20 @@
       "id": "unit-06-relative-clauses_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Đại từ làm Tân ngữ):<br/>... ______ candidates, most of whom are selected for the interview.",
+      "prompt": "Khởi động: The candidate to ______ we sent the offer letter accepted the job yesterday.",
       "options": [
-        "a",
-        "the"
+        "whom",
+        "who"
       ],
-      "correctAnswer": "the",
+      "correctAnswer": "whom",
       "explanation": {
-        "translation": "Sau giới từ (most of) chỉ người bắt buộc dùng whom , không dùng who/that.",
-        "keySignal": "Áp dụng quy tắc: Đại từ làm Tân ngữ",
-        "rule": "Ngay sau chỗ trống là Chủ ngữ + Động từ (S + V) . Chỉ người dùng WHOM / THAT ; sau giới từ chỉ dùng WHOM / WHICH .",
-        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: ... the candidates, most of whom are selected for the interview.",
+        "translation": "Ứng viên mà chúng tôi đã gửi thư mời nhận việc đã đồng ý nhận việc vào hôm qua.",
+        "keySignal": "The candidate to ______ we sent (giới từ \"to\" đứng ngay trước chỗ trống + S + V)",
+        "rule": "Khi có giới từ đứng ngay trước đại từ quan hệ chỉ người và phía sau là S + V, bắt buộc dùng \"whom\".",
+        "whyCorrect": "Sau giới từ \"to\" cần đại từ quan hệ tân ngữ chỉ người là \"whom\".",
         "distractorBreakdown": {
-          "the": "Đúng cấu trúc \"Đại từ làm Tân ngữ\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "whom": "Đúng vì cấu trúc chuẩn là giới từ + \"whom\" + mệnh đề S + V.",
+          "who": "Sai vì không dùng \"who\" trực tiếp sau giới từ."
         }
       }
     },
@@ -87,20 +87,20 @@
       "id": "unit-06-relative-clauses_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Quy tắc CẤM & ƯU TIÊN dùng THAT):<br/>She ______ the best engineer that joined our team.",
+      "prompt": "Khởi động: She is the first designer ______ won the international award twice.",
       "options": [
-        "is",
-        "are"
+        "that",
+        "which"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "that",
       "explanation": {
-        "translation": "Sau cấu trúc so sánh nhất (the best engineer) ưu tiên dùng that .",
-        "keySignal": "Áp dụng quy tắc: Quy tắc CẤM & ƯU TIÊN dùng THAT",
-        "rule": "2 CẤM: (1) Sau dấu phẩy ( , ); (2) Sau giới từ. 2 ƯU TIÊN: (1) N chỉ cả người & vật; (2) The + STT / so sánh nhất + N + THAT .",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: She is the best engineer that joined our team.",
+        "translation": "Cô ấy là nhà thiết kế đầu tiên giành được giải thưởng quốc tế hai lần.",
+        "keySignal": "the first designer ______ won (số thứ tự \"the first\" + danh từ chỉ người)",
+        "rule": "Ưu tiên dùng \"that\" sau danh từ có số thứ tự (the first, the last, the only) hoặc so sánh nhất.",
+        "whyCorrect": "Tiền tố \"the first designer\" là người đi với số thứ tự nên chọn \"that\".",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"Quy tắc CẤM & ƯU TIÊN dùng THAT\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "that": "Đúng vì \"that\" dùng được cho cả người và được ưu tiên sau số thứ tự \"the first\".",
+          "which": "Sai vì \"which\" chỉ thay thế cho vật, không dùng cho danh từ chỉ người \"designer\"."
         }
       }
     },
@@ -108,20 +108,20 @@
       "id": "unit-06-relative-clauses_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Sở hữu WHOSE (nghĩa: của)):<br/>I really like the house whose structure ______ antique.",
+      "prompt": "Khởi động: We hired a consultant ______ advice helped cut our shipping costs.",
       "options": [
-        "are",
-        "is"
+        "whose",
+        "who"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "whose",
       "explanation": {
-        "translation": "Tôi rất thích ngôi nhà mà cấu trúc của nó cổ kính.",
-        "keySignal": "Áp dụng quy tắc: Sở hữu WHOSE (nghĩa: của)",
-        "rule": "Dùng cho cả người và vật , đứng kẹp giữa 2 danh từ. KHÔNG thêm of trước whose và không dùng of which chen giữa 2 N.",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: I really like the house whose structure is antique.",
+        "translation": "Chúng tôi đã thuê một chuyên gia tư vấn mà lời khuyên của người đó giúp cắt giảm chi phí vận chuyển.",
+        "keySignal": "a consultant ______ advice helped (danh từ 1 + chỗ trống + danh từ 2 + động từ)",
+        "rule": "Dùng đại từ quan hệ sở hữu \"whose\" đứng giữa hai danh từ (N1 + whose + N2) để diễn đạt nghĩa \"N2 của N1\".",
+        "whyCorrect": "Chỗ trống đứng giữa \"consultant\" và \"advice\" để chỉ sở hữu nên chọn \"whose\".",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"Sở hữu WHOSE (nghĩa: của)\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "whose": "Đúng vì \"whose advice\" nghĩa là lời khuyên của người tư vấn đó.",
+          "who": "Sai vì \"who\" không thể đứng trực tiếp trước danh từ \"advice\" để chỉ quan hệ sở hữu."
         }
       }
     },
@@ -129,20 +129,20 @@
       "id": "unit-06-relative-clauses_w05_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Đại từ quan hệ):<br/>The city in which I live ______ very busy.",
+      "prompt": "Khởi động: The packages ______ at the front desk will be delivered before noon.",
       "options": [
-        "is",
-        "are"
+        "left",
+        "leaving"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "left",
       "explanation": {
-        "translation": "Có giới từ in đi kèm nên dùng đại từ quan hệ which .",
-        "keySignal": "Áp dụng quy tắc: Đại từ quan hệ",
-        "rule": "Dùng khi mệnh đề phía sau thiếu S hoặc thiếu O (hoặc đi kèm giới từ: in which, on which ).",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: The city in which I live is very busy.",
+        "translation": "Các kiện hàng được để lại ở quầy lễ tân sẽ được giao trước buổi trưa.",
+        "keySignal": "The packages ______ at the front desk will be delivered (câu đã có động từ chính \"will be delivered\")",
+        "rule": "Rút gọn mệnh đề quan hệ dạng bị động dùng quá khứ phân từ (V3/ed); dạng chủ động dùng V-ing.",
+        "whyCorrect": "\"The packages\" (các kiện hàng) chịu tác động bị để lại nên rút gọn thành \"left\" (từ \"which were left\").",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"Đại từ quan hệ\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "left": "Đúng vì đây là dạng bị động rút gọn của \"which were left at the front desk\".",
+          "leaving": "Sai vì \"leaving\" mang nghĩa chủ động (tự rời đi), không hợp với chủ ngữ là kiện hàng."
         }
       }
     },
@@ -150,20 +150,20 @@
       "id": "unit-06-relative-clauses_w06_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Phân loại từ nối trong Mệnh đề quan hệ</b>: Với dấu hiệu <i>at the Eaton Shopping Mall, _______ you may purchase dinner (nơi chốn + mệnh đề S-V-O đầy đủ)</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Do you remember the year ______ our branch opened in Da Nang?",
       "options": [
-        "who",
+        "when",
         "where"
       ],
-      "correctAnswer": "where",
+      "correctAnswer": "when",
       "explanation": {
-        "translation": "Chuyến tham quan có điểm dừng ngắn tại Trung tâm mua sắm Eaton, nơi bạn có thể mua bữa tối hoặc đồ ăn nhẹ.",
-        "keySignal": "at the Eaton Shopping Mall, _______ you may purchase dinner (nơi chốn + mệnh đề S-V-O đầy đủ)",
-        "rule": "where + mệnh đề đầy đủ (S + V + O) dùng để bổ nghĩa cho danh từ chỉ nơi chốn đứng trước (= at which).",
-        "whyCorrect": "Danh từ đứng trước là địa điểm (Eaton Shopping Mall) và mệnh đề sau đã đủ thành phần S-V-O (you may purchase dinner or a snack), nên cần trạng từ quan hệ chỉ nơi chốn where.",
+        "translation": "Bạn có nhớ năm mà chi nhánh của chúng tôi khai trương ở Đà Nẵng không?",
+        "keySignal": "the year ______ our branch opened (danh từ chỉ thời gian + mệnh đề đầy đủ)",
+        "rule": "Dùng trạng từ quan hệ \"when\" sau danh từ chỉ thời gian khi phía sau là mệnh đề đầy đủ S + V.",
+        "whyCorrect": "\"the year\" chỉ mốc thời gian và sau chỗ trống đã đủ S + V nên chọn \"when\".",
         "distractorBreakdown": {
-          "where": "Danh từ đứng trước là địa điểm (Eaton Shopping Mall) và mệnh đề sau đã đủ thành phần S-V-O (you may purchase dinner or a snack), nên cần trạng từ quan hệ chỉ nơi chốn where.",
-          "who": "Không khớp với dấu hiệu \"at the Eaton Shopping Mall, _______ you may purchase dinner (nơi chốn + mệnh đề S-V-O đầy đủ)\"."
+          "when": "Đúng vì \"when\" bổ nghĩa cho danh từ chỉ thời gian \"the year\".",
+          "where": "Sai vì \"where\" chỉ dùng cho danh từ chỉ nơi chốn."
         }
       }
     },
@@ -2018,10 +2018,10 @@
       "tip": "Ngay sau chỗ trống là Chủ ngữ + Động từ (S + V) . Chỉ người dùng WHOM / THAT ; sau giới từ chỉ dùng WHOM / WHICH .",
       "exerciseIds": [
         "unit-06-relative-clauses_w02_01",
-        "ex_14",
         "ex_44",
-        "ex_71",
-        "ex_15"
+        "ex_19",
+        "ex_45",
+        "ex_51"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/12b4311ebfa8.mp3"
     },
@@ -2036,7 +2036,9 @@
         "unit-06-relative-clauses_w03_01",
         "ex_02",
         "ex_04",
-        "ex_06"
+        "ex_39",
+        "ex_41",
+        "ex_47"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/2697e5f5481d.mp3"
     },
@@ -2058,33 +2060,35 @@
     },
     {
       "id": "unit-06-relative-clauses-ml-05",
-      "title": "Đại từ quan hệ",
-      "summary": "Dùng khi mệnh đề phía sau thiếu S hoặc thiếu O (hoặc đi kèm giới từ: in which, on which ).",
+      "title": "Rút gọn mệnh đề quan hệ (V-ing / V-ed)",
+      "summary": "Khi câu đã có động từ chính chia thì, rút gọn mệnh đề quan hệ bằng V-ing (chủ động) hoặc V3/ed (bị động). Sau số thứ tự (the first/last/only) dùng to V.",
       "example": "The city in which I live is very busy.",
       "exampleBreakdown": "Có giới từ in đi kèm nên dùng đại từ quan hệ which . · Dấu hiệu: the day _______ the terrible tsunami happened",
       "tip": "Dùng khi mệnh đề phía sau thiếu S hoặc thiếu O (hoặc đi kèm giới từ: in which, on which ).",
       "exerciseIds": [
         "unit-06-relative-clauses_w05_01",
-        "ex_42",
-        "ex_31",
-        "ex_40",
-        "ex_69"
+        "ex_14",
+        "ex_15",
+        "ex_68",
+        "ex_72",
+        "ex_70"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/fa200a772cf8.mp3"
     },
     {
       "id": "unit-06-relative-clauses-ml-06",
-      "title": "Phân loại từ nối trong Mệnh đề quan hệ",
-      "summary": "- Relative Pronoun (Đại từ quan hệ): Who , Whom , Which , That , Whose . - Relative Adverb (Trạng từ quan hệ): Where , When , Why . - Conjunction (Từ nối): How , What .",
+      "title": "Trạng từ quan hệ & Từ nối (Where / When / Why / What)",
+      "summary": "Trạng từ quan hệ where/when/why đi kèm mệnh đề đầy đủ (S + V); từ nối what (= điều mà) và how (= cách thức) mở đầu mệnh đề danh ngữ.",
       "example": "Chuyến tham quan có điểm dừng ngắn tại Trung tâm mua sắm Eaton, nơi bạn có thể mua bữa tối hoặc đồ ăn nhẹ.",
       "exampleBreakdown": "Chuyến tham quan có điểm dừng ngắn tại Trung tâm mua sắm Eaton, nơi bạn có thể mua bữa tối hoặc đồ ăn nhẹ. · Dấu hiệu: at the Eaton Shopping Mall, _______ you may purchase dinner (nơi chốn + mệnh đề S-V-O đầy đủ)",
       "tip": "where + mệnh đề đầy đủ (S + V + O) dùng để bổ nghĩa cho danh từ chỉ nơi chốn đứng trước (= at which).",
       "exerciseIds": [
         "unit-06-relative-clauses_w06_01",
         "ex_32",
-        "ex_34",
+        "ex_42",
         "ex_38",
-        "ex_62"
+        "ex_50",
+        "ex_59"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/acdb63c4194a.mp3"
     }

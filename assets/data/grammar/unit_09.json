@@ -44,20 +44,20 @@
       "id": "unit-09-word-form-nouns_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Danh từ thuần):<br/>in charge of ______ improvement of records",
+      "prompt": "Khởi động: Guests must show valid ______ of purchase at the customer service desk.",
       "options": [
-        "the",
-        "a"
+        "proof",
+        "prove"
       ],
-      "correctAnswer": "the",
+      "correctAnswer": "proof",
       "explanation": {
-        "translation": "Đứng một mình sau giới từ hoặc nối với danh từ khác qua giới từ ( of ) hay cấu trúc Noun + Noun",
-        "keySignal": "Áp dụng quy tắc: Danh từ thuần",
-        "rule": "Không nhận thêm cụm danh từ làm tân ngữ trực tiếp phía sau",
-        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: in charge of the improvement of records",
+        "translation": "Khách hàng phải xuất trình bằng chứng mua hàng hợp lệ tại quầy dịch vụ khách hàng.",
+        "keySignal": "valid ______ of purchase (sau tính từ \"valid\" và trước giới từ \"of\")",
+        "rule": "Vị trí giữa tính từ và giới từ \"of\" cần một danh từ thuần.",
+        "whyCorrect": "\"proof\" là danh từ mang nghĩa bằng chứng, khớp với \"valid ... of purchase\".",
         "distractorBreakdown": {
-          "the": "Đúng cấu trúc \"Danh từ thuần\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "proof": "Đúng vì \"proof\" là danh từ đứng sau tính từ \"valid\".",
+          "prove": "Sai vì \"prove\" là động từ, không thể đứng sau tính từ \"valid\"."
         }
       }
     },
@@ -65,20 +65,20 @@
       "id": "unit-09-word-form-nouns_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Danh động từ):<br/>in charge of improving ______ organization of records",
+      "prompt": "Khởi động: Regular system ______ prevents unexpected server outages.",
       "options": [
-        "a",
-        "the"
+        "testing",
+        "tested"
       ],
-      "correctAnswer": "the",
+      "correctAnswer": "testing",
       "explanation": {
-        "translation": "Diễn tả hành động tác động trực tiếp lên cụm danh từ đứng ngay sau nó",
-        "keySignal": "Áp dụng quy tắc: Danh động từ",
-        "rule": "Giữ chức năng ngoại động từ, bắt buộc có tân ngữ đi kèm phía sau",
-        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: in charge of improving the organization of records",
+        "translation": "Việc kiểm thử hệ thống định kỳ giúp ngăn ngừa sự cố sập máy chủ bất ngờ.",
+        "keySignal": "Regular system ______ prevents (tạo cụm danh từ ghép làm chủ ngữ cho \"prevents\")",
+        "rule": "Danh từ đuôi -ing dùng để chỉ hoạt động hoặc quá trình, kết hợp với danh từ phía trước tạo cụm danh từ (N + V-ing).",
+        "whyCorrect": "\"system testing\" là cụm danh từ ghép chỉ hoạt động kiểm thử hệ thống.",
         "distractorBreakdown": {
-          "the": "Đúng cấu trúc \"Danh động từ\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "testing": "Đúng vì \"testing\" là danh từ/danh động từ chỉ hoạt động làm chủ ngữ.",
+          "tested": "Sai vì \"tested\" là quá khứ phân từ/động từ quá khứ, không làm danh từ chính ở đây."
         }
       }
     },
@@ -86,20 +86,20 @@
       "id": "unit-09-word-form-nouns_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Các đuôi nhận biết Danh từ</b>: Với dấu hiệu <i>conducting a thorough ______ of current requests</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The company appointed a new ______ to lead the design team.",
       "options": [
-        "evaluation",
-        "evaluate"
+        "director",
+        "direction"
       ],
-      "correctAnswer": "evaluation",
+      "correctAnswer": "director",
       "explanation": {
-        "translation": "Konixer Printers đang tiến hành một cuộc đánh giá kỹ lưỡng các yêu cầu nâng cấp thiết bị hiện tại.",
-        "keySignal": "conducting a thorough ______ of current requests",
-        "rule": "Cụm danh từ sau mạo từ 'a' và tính từ 'thorough': a + Adj + Noun; phân biệt danh từ chỉ sự việc (-tion) và danh từ chỉ người (-or) theo ngữ cảnh.",
-        "whyCorrect": "Sau 'a thorough' cần danh từ số ít chỉ hành động/quá trình đi với 'conducting', nên chọn 'evaluation' (sự đánh giá).",
+        "translation": "Công ty đã bổ nhiệm một giám đốc mới để dẫn dắt đội ngũ thiết kế.",
+        "keySignal": "appointed a new ______ to lead (ngữ cảnh chỉ người có thể \"lead the design team\")",
+        "rule": "Phân biệt đuôi danh từ chỉ người (-er/-or/-ant/-ist) với danh từ chỉ sự việc/khái niệm (-tion/-ment/-ness) dựa vào nghĩa.",
+        "whyCorrect": "\"to lead the design team\" cần người lãnh đạo nên chọn danh từ chỉ người \"director\".",
         "distractorBreakdown": {
-          "evaluation": "Sau 'a thorough' cần danh từ số ít chỉ hành động/quá trình đi với 'conducting', nên chọn 'evaluation' (sự đánh giá).",
-          "evaluate": "Không khớp với dấu hiệu \"conducting a thorough ______ of current requests\"."
+          "director": "Đúng vì đuôi \"-or\" chỉ người giữ chức vụ (giám đốc).",
+          "direction": "Sai vì \"direction\" (đuôi -tion) chỉ phương hướng/sự chỉ đạo, không phải người được bổ nhiệm."
         }
       }
     },
@@ -107,20 +107,20 @@
       "id": "unit-09-word-form-nouns_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>3 dấu hiệu vị trí điển hình trước Danh từ</b>: Với dấu hiệu <i>was sent to _______</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The manager reviewed our ______ for the upcoming trade show.",
       "options": [
-        "recruiter",
-        "recruits"
+        "proposal",
+        "propose"
       ],
-      "correctAnswer": "recruits",
+      "correctAnswer": "proposal",
       "explanation": {
-        "translation": "Một thông báo qua email về chuỗi các buổi đào tạo sắp tới đã được gửi đến các nhân viên mới tuyển.",
-        "keySignal": "was sent to _______",
-        "rule": "Sau giới từ 'to' cần danh từ; danh từ đếm được nếu không có mạo từ (a/an/the) hoặc từ hạn định thì bắt buộc phải dùng dạng số nhiều.",
-        "whyCorrect": "'recruits' là danh từ đếm được số nhiều (những người mới được tuyển dụng), đứng được độc lập sau giới từ 'to' mà không cần mạo từ và khớp nghĩa nhận thông báo đào tạo.",
+        "translation": "Quản lý đã xem xét bản đề xuất của chúng tôi cho hội chợ thương mại sắp tới.",
+        "keySignal": "our ______ for (đứng ngay sau tính từ sở hữu \"our\")",
+        "rule": "Sau tính từ sở hữu (my, our, his, her, their), mạo từ hoặc từ chỉ số lượng bắt buộc là danh từ.",
+        "whyCorrect": "Sau \"our\" phải dùng danh từ \"proposal\".",
         "distractorBreakdown": {
-          "recruits": "'recruits' là danh từ đếm được số nhiều (những người mới được tuyển dụng), đứng được độc lập sau giới từ 'to' mà không cần mạo từ và khớp nghĩa nhận thông báo đào tạo.",
-          "recruiter": "Không khớp với dấu hiệu \"was sent to _______\"."
+          "proposal": "Đúng vì \"proposal\" là danh từ đứng sau tính từ sở hữu \"our\".",
+          "propose": "Sai vì \"propose\" là động từ, không đứng sau tính từ sở hữu \"our\"."
         }
       }
     },
@@ -128,20 +128,20 @@
       "id": "unit-09-word-form-nouns_w05_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Các vị trí khác của Danh từ trong câu TOEIC</b>: Với dấu hiệu <i>practice our sales ______ in advance</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Final ______ from the finance department is required today.",
       "options": [
-        "presentation",
-        "presentable"
+        "approval",
+        "approve"
       ],
-      "correctAnswer": "presentation",
+      "correctAnswer": "approval",
       "explanation": {
-        "translation": "Vui lòng đặt Phòng họp 3 để chúng tôi có thể luyện tập bài thuyết trình bán hàng trước chuyến thăm của khách hàng.",
-        "keySignal": "practice our sales ______ in advance",
-        "rule": "Cụm danh từ & Phân biệt danh từ chỉ vật/người: Tính từ sở hữu + N1 + N2 (N2 là danh từ chính hợp nghĩa tân ngữ).",
-        "whyCorrect": "Sau tính từ sở hữu 'our' và danh từ bổ nghĩa 'sales', cần danh từ chỉ vật làm tân ngữ cho động từ 'practice' -> 'sales presentation' (bài thuyết trình bán hàng).",
+        "translation": "Sự phê duyệt cuối cùng từ phòng tài chính là bắt buộc trong hôm nay.",
+        "keySignal": "Final ______ from the finance department is required (cụm danh từ làm chủ ngữ đứng trước \"is required\")",
+        "rule": "Chủ ngữ của câu cần một danh từ; khi đứng sau tính từ \"Final\" phải dùng danh từ.",
+        "whyCorrect": "\"approval\" là danh từ làm chủ ngữ chính cho động từ \"is required\".",
         "distractorBreakdown": {
-          "presentation": "Sau tính từ sở hữu 'our' và danh từ bổ nghĩa 'sales', cần danh từ chỉ vật làm tân ngữ cho động từ 'practice' -> 'sales presentation' (bài thuyết trình bán hàng).",
-          "presentable": "Không khớp với dấu hiệu \"practice our sales ______ in advance\"."
+          "approval": "Đúng vì \"approval\" là danh từ (đuôi -al) hợp với tính từ \"Final\".",
+          "approve": "Sai vì \"approve\" là động từ, không thể đứng sau tính từ \"Final\" làm chủ ngữ."
         }
       }
     },
@@ -1095,22 +1095,26 @@
         "unit-09-word-form-nouns_w01_01",
         "ex_31",
         "ex_12",
-        "ex_34"
+        "ex_34",
+        "ex_14",
+        "ex_22"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/2044961f94fe.mp3"
     },
     {
       "id": "unit-09-word-form-nouns-ml-02",
-      "title": "Danh động từ",
-      "summary": "Giữ chức năng ngoại động từ, bắt buộc có tân ngữ đi kèm phía sau",
+      "title": "Danh động từ & Danh từ đuôi -ing",
+      "summary": "Danh từ đuôi -ing chỉ hoạt động hoặc sự kiện (monitoring, opening, hearing), thường đứng sau mạo từ \"the\" + of hoặc tạo thành danh từ ghép.",
       "example": "in charge of improving the organization of records",
       "exampleBreakdown": "Diễn tả hành động tác động trực tiếp lên cụm danh từ đứng ngay sau nó · Dấu hiệu: steps down as CFO ... choosing his ______",
       "tip": "Giữ chức năng ngoại động từ, bắt buộc có tân ngữ đi kèm phía sau",
       "exerciseIds": [
         "unit-09-word-form-nouns_w02_01",
-        "ex_03",
         "ex_04",
-        "ex_08"
+        "ex_11",
+        "ex_25",
+        "ex_32",
+        "ex_36"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/2f2a6574e180.mp3"
     },
@@ -1125,7 +1129,9 @@
         "unit-09-word-form-nouns_w03_01",
         "ex_09",
         "ex_10",
-        "ex_11"
+        "ex_03",
+        "ex_08",
+        "ex_19"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/bb6d9baacbd5.mp3"
     },
@@ -1138,10 +1144,11 @@
       "tip": "Sau giới từ 'to' cần danh từ; danh từ đếm được nếu không có mạo từ (a/an/the) hoặc từ hạn định thì bắt buộc phải dùng dạng số nhiều.",
       "exerciseIds": [
         "unit-09-word-form-nouns_w04_01",
-        "ex_38",
-        "ex_18",
         "ex_02",
-        "ex_33"
+        "ex_33",
+        "ex_17",
+        "ex_27",
+        "ex_35"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/6675ac4586f2.mp3"
     },
@@ -1157,7 +1164,8 @@
         "ex_01",
         "ex_06",
         "ex_05",
-        "ex_07"
+        "ex_07",
+        "ex_15"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/59e2d4980c17.mp3"
     }

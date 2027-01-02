@@ -55,20 +55,20 @@
       "id": "unit-01-tenses_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Quá khứ đơn):<br/>She ______ TV yesterday.",
+      "prompt": "Khởi động: The marketing director ______ the updated budget report yesterday.",
       "options": [
-        "watched",
-        "has watched"
+        "approved",
+        "has approved"
       ],
-      "correctAnswer": "watched",
+      "correctAnswer": "approved",
       "explanation": {
-        "translation": "Cô ấy đã xem TV hôm qua (hành động đã kết thúc, có mốc thời gian xác định rõ).",
-        "keySignal": "Áp dụng quy tắc: Quá khứ đơn",
-        "rule": "Hành động đã xảy ra và chấm dứt hoàn toàn tại thời điểm xác định rõ trong quá khứ (yesterday, ago, last..., in + năm quá khứ).",
-        "whyCorrect": "Đáp án đúng là \"watched\" theo mẫu câu: She watched TV yesterday.",
+        "translation": "Giám đốc tiếp thị đã phê duyệt báo cáo ngân sách cập nhật vào ngày hôm qua.",
+        "keySignal": "yesterday (mốc thời gian xác định rõ trong quá khứ)",
+        "rule": "Thì quá khứ đơn (V2/Ved) dùng cho hành động đã xảy ra và chấm dứt hoàn toàn tại thời điểm xác định trong quá khứ (yesterday, ago, last..., in + năm quá khứ).",
+        "whyCorrect": "Câu có từ chỉ thời gian xác định trong quá khứ \"yesterday\", nên động từ phải chia ở thì quá khứ đơn \"approved\".",
         "distractorBreakdown": {
-          "watched": "Đúng cấu trúc \"Quá khứ đơn\".",
-          "has watched": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "approved": "Đúng: thì quá khứ đơn phù hợp với mốc thời gian xác định \"yesterday\".",
+          "has approved": "Sai: thì hiện tại hoàn thành không đi kèm mốc thời gian quá khứ xác định rõ như \"yesterday\"."
         }
       }
     },
@@ -76,20 +76,20 @@
       "id": "unit-01-tenses_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Hiện tại hoàn thành):<br/>We ______ our market over the last five years.",
+      "prompt": "Khởi động: Our team ______ three new offices in Southeast Asia over the past two years.",
       "options": [
-        "expanded",
-        "have expanded"
+        "has opened",
+        "opened"
       ],
-      "correctAnswer": "have expanded",
+      "correctAnswer": "has opened",
       "explanation": {
-        "translation": "Chúng tôi đã mở rộng thị trường trong 5 năm qua (tính từ quá khứ đến hiện tại).",
-        "keySignal": "Áp dụng quy tắc: Hiện tại hoàn thành",
-        "rule": "Hành động xảy ra trong quá khứ (không rõ mốc thời điểm), kéo dài đến hiện tại hoặc để lại kết quả ở hiện tại (since, for, so far, recently/lately, over the last/past + thời gian).",
-        "whyCorrect": "Đáp án đúng là \"have expanded\" theo mẫu câu: We have expanded our market over the last five years.",
+        "translation": "Đội ngũ của chúng tôi đã mở ba văn phòng mới tại Đông Nam Á trong suốt hai năm qua.",
+        "keySignal": "over the past two years (khoảng thời gian kéo dài đến hiện tại)",
+        "rule": "Thì hiện tại hoàn thành (have/has + V3/Ved) đi với các dấu hiệu since, for, so far, recently, over the past/last + khoảng thời gian.",
+        "whyCorrect": "Cụm \"over the past two years\" diễn tả khoảng thời gian kéo dài từ quá khứ đến hiện tại, nên dùng thì hiện tại hoàn thành \"has opened\".",
         "distractorBreakdown": {
-          "have expanded": "Đúng cấu trúc \"Hiện tại hoàn thành\".",
-          "expanded": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "has opened": "Đúng: thì hiện tại hoàn thành diễn tả kết quả kéo dài đến hiện tại với \"over the past two years\".",
+          "opened": "Sai: thì quá khứ đơn chỉ dùng cho hành động đã chấm dứt hoàn toàn tại một mốc quá khứ xác định."
         }
       }
     },
@@ -97,20 +97,20 @@
       "id": "unit-01-tenses_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Hiện tại đơn):<br/>I&#x27;ll call her as soon as she ______ in HCM.",
+      "prompt": "Khởi động: I will send you the invoice as soon as the shipment ______ at the port.",
       "options": [
-        "lands",
-        "will land"
+        "arrives",
+        "will arrive"
       ],
-      "correctAnswer": "lands",
+      "correctAnswer": "arrives",
       "explanation": {
-        "translation": "Tôi sẽ gọi cho cô ấy ngay khi cô ấy hạ cánh ở TP.HCM (mệnh đề chứa \"khi\" dùng Hiện tại đơn).",
-        "keySignal": "Áp dụng quy tắc: Hiện tại đơn",
-        "rule": "Diễn tả sự thật hiển nhiên, thói quen (always, usually, often, seldom, never) và hành động tương lai trong mệnh đề thời gian (sau when, while, as soon as, before, after, until KHÔNG dùng will).",
-        "whyCorrect": "Đáp án đúng là \"lands\" theo mẫu câu: I'll call her as soon as she lands in HCM.",
+        "translation": "Tôi sẽ gửi cho bạn hóa đơn ngay khi lô hàng cập cảng.",
+        "keySignal": "as soon as (liên từ mở đầu mệnh đề chỉ thời gian)",
+        "rule": "Trong mệnh đề trạng ngữ chỉ thời gian (sau when, while, as soon as, before, after, until), dùng thì hiện tại đơn thay cho tương lai đơn để chỉ sự việc sắp xảy ra.",
+        "whyCorrect": "Sau liên từ \"as soon as\" không dùng \"will\", nên chia động từ ở thì hiện tại đơn số ít \"arrives\" theo chủ ngữ \"the shipment\".",
         "distractorBreakdown": {
-          "lands": "Đúng cấu trúc \"Hiện tại đơn\".",
-          "will land": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "arrives": "Đúng: thì hiện tại đơn dùng trong mệnh đề thời gian sau \"as soon as\".",
+          "will arrive": "Sai: không dùng \"will\" trong mệnh đề trạng ngữ chỉ thời gian."
         }
       }
     },
@@ -118,20 +118,20 @@
       "id": "unit-01-tenses_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Hiện tại tiếp diễn):<br/>The company ______ gradually expanding into Asian markets at present.",
+      "prompt": "Khởi động: The engineering team ______ a new software update at the moment.",
       "options": [
-        "are",
-        "is"
+        "is testing",
+        "tests"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "is testing",
       "explanation": {
-        "translation": "Công ty hiện đang dần mở rộng sang các thị trường châu Á (trạng thái đang tiến triển).",
-        "keySignal": "Áp dụng quy tắc: Hiện tại tiếp diễn",
-        "rule": "Diễn tả sự việc đang diễn ra ở hiện tại (now, right now, at the moment, at present, gradually) hoặc kế hoạch đã sắp xếp trước trong tương lai.",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: The company is gradually expanding into Asian markets at present.",
+        "translation": "Đội ngũ kỹ thuật hiện đang kiểm thử bản cập nhật phần mềm mới.",
+        "keySignal": "at the moment (ngay lúc này)",
+        "rule": "Thì hiện tại tiếp diễn (am/is/are + V-ing) diễn tả hành động đang diễn ra tại thời điểm nói (now, right now, at the moment, at present).",
+        "whyCorrect": "Cụm \"at the moment\" cho biết sự việc đang diễn ra ngay lúc này, nên dùng thì hiện tại tiếp diễn \"is testing\" với chủ ngữ số ít \"The engineering team\".",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"Hiện tại tiếp diễn\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "is testing": "Đúng: thì hiện tại tiếp diễn phù hợp với dấu hiệu \"at the moment\".",
+          "tests": "Sai: thì hiện tại đơn diễn tả thói quen lặp lại, không nhấn mạnh hành động đang diễn ra ngay lúc này."
         }
       }
     },
@@ -139,20 +139,20 @@
       "id": "unit-01-tenses_w05_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Quá khứ đơn (Hành động xen vào)):<br/>I ______ a bath when the phone rang last night.",
+      "prompt": "Khởi động: The manager was reviewing the contract when the fire alarm suddenly ______.",
       "options": [
-        "was taking",
-        "took"
+        "rang",
+        "was ringing"
       ],
-      "correctAnswer": "was taking",
+      "correctAnswer": "rang",
       "explanation": {
-        "translation": "Tôi đang tắm thì chuông điện thoại reo tối qua (hành động reo cắt ngang).",
-        "keySignal": "Áp dụng quy tắc: Quá khứ đơn (Hành động xen vào)",
-        "rule": "Diễn tả hành động ngắn xảy ra đột ngột, cắt ngang một sự việc khác đang diễn ra trong quá khứ (đi sau liên từ When).",
-        "whyCorrect": "Đáp án đúng là \"was taking\" theo mẫu câu: I was taking a bath when the phone rang last night.",
+        "translation": "Người quản lý đang xem xét hợp đồng thì chuông báo cháy bất ngờ reo lên.",
+        "keySignal": "was reviewing ... when ... suddenly (hành động ngắn xen vào)",
+        "rule": "Khi một hành động dài đang diễn ra trong quá khứ (quá khứ tiếp diễn) thì một hành động ngắn đột ngột xen vào (sau when), động từ xen vào chia ở thì quá khứ đơn.",
+        "whyCorrect": "Chuông báo cháy bất ngờ reo lên là hành động ngắn cắt ngang việc đang xem hợp đồng, nên chia thì quá khứ đơn \"rang\".",
         "distractorBreakdown": {
-          "was taking": "Đúng cấu trúc \"Quá khứ đơn (Hành động xen vào)\".",
-          "took": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "rang": "Đúng: thì quá khứ đơn diễn tả hành động ngắn xen vào sau \"when\".",
+          "was ringing": "Sai: thì quá khứ tiếp diễn chỉ dùng cho hành động nền kéo dài hoặc hai hành động song song."
         }
       }
     },
@@ -160,20 +160,20 @@
       "id": "unit-01-tenses_w06_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Quá khứ tiếp diễn (Đang diễn ra / Song song)):<br/>While I ______ playing the piano, Tom was watching TV.",
+      "prompt": "Khởi động: While the technician ______ the server, the power went out.",
       "options": [
-        "were",
-        "was"
+        "was checking",
+        "checked"
       ],
-      "correctAnswer": "was",
+      "correctAnswer": "was checking",
       "explanation": {
-        "translation": "Trong khi tôi đang chơi piano, Tom đang xem TV (2 hành động diễn ra song song).",
-        "keySignal": "Áp dụng quy tắc: Quá khứ tiếp diễn (Đang diễn ra / Song song)",
-        "rule": "Đang xảy ra tại thời điểm cụ thể (at + giờ quá khứ), 2 sự việc song song (While), hoặc làm nền cho hành động khác xen vào.",
-        "whyCorrect": "Đáp án đúng là \"was\" theo mẫu câu: While I was playing the piano, Tom was watching TV.",
+        "translation": "Trong khi kỹ thuật viên đang kiểm tra máy chủ thì bị mất điện.",
+        "keySignal": "While ... the power went out (hành động nền đang diễn ra trong quá khứ)",
+        "rule": "Thì quá khứ tiếp diễn (was/were + V-ing) diễn tả hành động đang diễn ra trong quá khứ làm nền cho hành động khác xen vào (thường đi sau while).",
+        "whyCorrect": "Sau \"While\" là hành động đang diễn ra liên tục khi sự việc mất điện (\"went out\") xảy ra, nên dùng thì quá khứ tiếp diễn \"was checking\".",
         "distractorBreakdown": {
-          "was": "Đúng cấu trúc \"Quá khứ tiếp diễn (Đang diễn ra / Song song)\".",
-          "were": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "was checking": "Đúng: thì quá khứ tiếp diễn diễn tả hành động đang diễn ra làm nền cho hành động xen vào.",
+          "checked": "Sai: thì quá khứ đơn không thể hiện được tính đang diễn ra liên tục sau \"while\"."
         }
       }
     },
@@ -1880,6 +1880,78 @@
         }
       },
       "id": "ex_71"
+    },
+    {
+      "id": "unit-01-tenses_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Ms. Patel always ______ the weekly inventory spreadsheet before submitting it to headquarters.",
+      "options": [
+        "reviews",
+        "reviewed",
+        "is reviewing",
+        "has reviewed"
+      ],
+      "correctAnswer": "reviews",
+      "explanation": {
+        "translation": "Cô Patel luôn rà soát bảng kê tồn kho hằng tuần trước khi gửi về trụ sở chính.",
+        "keySignal": "always (trạng từ tần suất chỉ thói quen ở hiện tại)",
+        "rule": "Thì hiện tại đơn diễn tả thói quen, lịch trình lặp lại đều đặn (đi với always, usually, often, every week...). Chủ ngữ ngôi thứ ba số ít thêm -s/-es.",
+        "whyCorrect": "Trạng từ tần suất \"always\" và chủ ngữ số ít \"Ms. Patel\" cho biết đây là thói quen lặp lại, nên chọn \"reviews\".",
+        "distractorBreakdown": {
+          "reviewed": "Thì quá khứ đơn, không phù hợp với thói quen hiện tại có \"always\" và \"weekly\".",
+          "is reviewing": "Thì hiện tại tiếp diễn diễn tả hành động đang xảy ra ngay lúc nói, không dùng cho thói quen thường xuyên với \"always\".",
+          "has reviewed": "Thì hiện tại hoàn thành nhấn mạnh kết quả tính đến hiện tại, không hợp với ngữ cảnh thói quen hằng tuần."
+        }
+      }
+    },
+    {
+      "id": "unit-01-tenses_extra_02",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "The sales representatives were preparing for the trade show when the keynote speaker ______ early.",
+      "options": [
+        "arrived",
+        "was arriving",
+        "arrives",
+        "has arrived"
+      ],
+      "correctAnswer": "arrived",
+      "explanation": {
+        "translation": "Các đại diện bán hàng đang chuẩn bị cho hội chợ thương mại thì diễn giả chính đến sớm.",
+        "keySignal": "were preparing ... when (hành động ngắn xen vào trong quá khứ)",
+        "rule": "Cấu trúc phối hợp thì: S + was/were + V-ing + when + S + V2/Ved (hành động ngắn xen vào hành động đang diễn ra trong quá khứ).",
+        "whyCorrect": "Việc diễn giả chính đến sớm là hành động ngắn xen vào khi mọi người đang chuẩn bị, nên động từ chia ở thì quá khứ đơn \"arrived\".",
+        "distractorBreakdown": {
+          "was arriving": "Thì quá khứ tiếp diễn không dùng cho hành động ngắn, đột ngột xen vào sau \"when\".",
+          "arrives": "Thì hiện tại đơn lệch thì so với mệnh đề quá khứ \"were preparing\".",
+          "has arrived": "Thì hiện tại hoàn thành không phối hợp với quá khứ tiếp diễn \"were preparing\"."
+        }
+      }
+    },
+    {
+      "id": "unit-01-tenses_extra_03",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Our accountants were exporting the quarterly data when the database server unexpectedly ______.",
+      "options": [
+        "crashed",
+        "was crashing",
+        "crashes",
+        "will crash"
+      ],
+      "correctAnswer": "crashed",
+      "explanation": {
+        "translation": "Các kế toán viên của chúng tôi đang xuất dữ liệu quý thì máy chủ cơ sở dữ liệu bất ngờ gặp sự cố.",
+        "keySignal": "were exporting ... when ... unexpectedly (hành động đột ngột xen vào)",
+        "rule": "Sau liên từ \"when\" diễn tả hành động bất ngờ cắt ngang một quá trình đang diễn ra trong quá khứ, bắt buộc dùng thì quá khứ đơn (V2/Ved).",
+        "whyCorrect": "Sự cố máy chủ xảy ra đột ngột cắt ngang việc xuất dữ liệu đang diễn ra, nên chia thì quá khứ đơn \"crashed\".",
+        "distractorBreakdown": {
+          "was crashing": "Thì quá khứ tiếp diễn không phù hợp cho sự cố xảy ra đột ngột (\"unexpectedly\").",
+          "crashes": "Thì hiện tại đơn sai mạch thời gian quá khứ của \"were exporting\".",
+          "will crash": "Thì tương lai đơn không phù hợp với mệnh đề quá khứ \"were exporting\"."
+        }
+      }
     }
   ],
   "irregularVerbsGuide": "<b>Nhóm động từ bất quy tắc hay gặp nhất TOEIC:</b><br/>• <b>Giữ nguyên 3 cột:</b> cost-cost-cost, cut-cut-cut, put-put-put, set-set-set, shut-shut-shut.<br/>• <b>Cột 2 = Cột 3:</b> build-built, buy-bought, hold-held, keep-kept, leave-left, lose-lost, make-made, meet-met, pay-paid, send-sent, spend-spent, teach-taught, win-won.<br/>• <b>Khác 3 cột:</b> begin-began-begun, break-broke-broken, choose-chose-chosen, do-did-done, drive-drove-driven, give-gave-given, go-went-gone, know-knew-known, rise-rose-risen, see-saw-seen, speak-spoke-spoken, take-took-taken, write-wrote-written.",
@@ -1893,10 +1965,10 @@
       "tip": "Hành động đã xảy ra và chấm dứt hoàn toàn tại thời điểm xác định rõ trong quá khứ (yesterday, ago, last..., in + năm quá khứ).",
       "exerciseIds": [
         "unit-01-tenses_w01_01",
-        "ex_35",
+        "ex_07",
+        "ex_10",
         "ex_17",
-        "ex_20",
-        "ex_21"
+        "ex_35"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/431a991f2a16.mp3"
     },
@@ -1909,10 +1981,10 @@
       "tip": "Hành động xảy ra trong quá khứ (không rõ mốc thời điểm), kéo dài đến hiện tại hoặc để lại kết quả ở hiện tại (since, for, so far, recently/lately, over the last/past + thời gian).",
       "exerciseIds": [
         "unit-01-tenses_w02_01",
-        "ex_14",
         "ex_12",
         "ex_37",
-        "ex_39"
+        "ex_55",
+        "ex_67"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/14ec6c8e36d8.mp3"
     },
@@ -1926,9 +1998,9 @@
       "exerciseIds": [
         "unit-01-tenses_w03_01",
         "ex_19",
-        "ex_23",
-        "ex_09",
-        "ex_22"
+        "ex_22",
+        "ex_28",
+        "unit-01-tenses_extra_01"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/0619c409fede.mp3"
     },
@@ -1942,8 +2014,8 @@
       "exerciseIds": [
         "unit-01-tenses_w04_01",
         "ex_51",
-        "ex_06",
-        "ex_01"
+        "ex_64",
+        "ex_13"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/98a53c0b0627.mp3"
     },
@@ -1956,10 +2028,9 @@
       "tip": "Diễn tả hành động ngắn xảy ra đột ngột, cắt ngang một sự việc khác đang diễn ra trong quá khứ (đi sau liên từ When).",
       "exerciseIds": [
         "unit-01-tenses_w05_01",
-        "ex_34",
-        "ex_18",
-        "ex_36",
-        "ex_38"
+        "ex_38",
+        "unit-01-tenses_extra_02",
+        "unit-01-tenses_extra_03"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/26619bfa4cee.mp3"
     },
@@ -1972,10 +2043,10 @@
       "tip": "Đang xảy ra tại thời điểm cụ thể (at + giờ quá khứ), 2 sự việc song song (While), hoặc làm nền cho hành động khác xen vào.",
       "exerciseIds": [
         "unit-01-tenses_w06_01",
-        "ex_24",
         "ex_27",
-        "ex_47",
-        "ex_64"
+        "ex_24",
+        "ex_30",
+        "ex_47"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/56cf8322f1bb.mp3"
     }

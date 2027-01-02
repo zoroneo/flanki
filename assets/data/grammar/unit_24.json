@@ -42,20 +42,20 @@
       "id": "unit-24-inversion-and-cleft_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Đảo ngữ Phủ định):<br/>Never have we missed ______ quarterly shipment deadline.",
+      "prompt": "Khởi động: Rarely ______ such strong demand for our seasonal logistics services.",
       "options": [
-        "a",
-        "an"
+        "have we seen",
+        "we have seen"
       ],
-      "correctAnswer": "a",
+      "correctAnswer": "have we seen",
       "explanation": {
-        "translation": "Nhấn mạnh sắc thái phủ định, hiếm gặp hoặc giới hạn điều kiện; bắt buộc đưa trợ động từ lên trước chủ ngữ ( Aux + S + V ) tại mệnh đề chính.",
-        "keySignal": "Áp dụng quy tắc: Đảo ngữ Phủ định",
-        "rule": "Đảo Aux + S + V để nhấn mạnh phủ định hoặc điều kiện duy nhất",
-        "whyCorrect": "Đáp án đúng là \"a\" theo mẫu câu: Never have we missed a quarterly shipment deadline.",
+        "translation": "Hiếm khi chúng tôi chứng kiến nhu cầu mạnh mẽ đến vậy đối với dịch vụ hậu cần theo mùa.",
+        "keySignal": "Trạng từ mang nghĩa phủ định Rarely đứng ở đầu câu.",
+        "rule": "Khi trạng từ phủ định (Never, Seldom, Rarely, Little, Not once...) đứng đầu câu, phải đảo trợ động từ lên trước chủ ngữ: Trạng từ phủ định + Aux + S + V.",
+        "whyCorrect": "have we seen đảo trợ động từ have lên trước chủ ngữ we, đúng quy tắc đảo ngữ phủ định.",
         "distractorBreakdown": {
-          "a": "Đúng cấu trúc \"Đảo ngữ Phủ định\".",
-          "an": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "have we seen": "Đúng: have we seen đảo trợ động từ have lên trước chủ ngữ we, đúng quy tắc đảo ngữ phủ định.",
+          "we have seen": "Sai trật tự từ: we have seen là trật tự trần thuật bình thường, thiếu đảo ngữ sau Rarely đầu câu."
         }
       }
     },
@@ -63,20 +63,20 @@
       "id": "unit-24-inversion-and-cleft_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Câu chẻ Nhấn mạnh):<br/>It ______ the logistics team that resolved the customs delay.",
+      "prompt": "Khởi động: What our regional clients value most ______ reliable on-time delivery.",
       "options": [
-        "were",
-        "was"
+        "remains",
+        "remain"
       ],
-      "correctAnswer": "was",
+      "correctAnswer": "remains",
       "explanation": {
-        "translation": "Tách riêng một đối tượng (chủ ngữ, tân ngữ, thời gian, nơi chốn) để đặt vào tiêu điểm sau It is/was ; mệnh đề sau that giữ nguyên trật tự thuận S + V , không đảo ngữ.",
-        "keySignal": "Áp dụng quy tắc: Câu chẻ Nhấn mạnh",
-        "rule": "Chẻ câu thành 2 vế với that để làm nổi bật trọng tâm, giữ nguyên S + V",
-        "whyCorrect": "Đáp án đúng là \"was\" theo mẫu câu: It was the logistics team that resolved the customs delay.",
+        "translation": "Điều khách hàng khu vực của chúng tôi coi trọng nhất vẫn là giao hàng đúng hẹn đáng tin cậy.",
+        "keySignal": "Mệnh đề câu chẻ Wh-cleft mở đầu bằng What ... value most làm chủ ngữ.",
+        "rule": "Trong câu chẻ Wh-cleft và All-cleft ([What / All that + S + V] + V_số ít + trọng tâm), mệnh đề danh ngữ làm chủ ngữ luôn đi với động từ chia số ít.",
+        "whyCorrect": "remains chia số ít khớp với mệnh đề chủ ngữ What our regional clients value most và trọng tâm số ít reliable on-time delivery.",
         "distractorBreakdown": {
-          "was": "Đúng cấu trúc \"Câu chẻ Nhấn mạnh\".",
-          "were": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "remains": "Đúng: remains chia số ít khớp với mệnh đề chủ ngữ What our regional clients value most và trọng tâm số ít reliable on-time delivery.",
+          "remain": "Sai hòa hợp chủ ngữ - động từ: remain (số nhiều) không khớp với chủ ngữ là một mệnh đề danh ngữ What."
         }
       }
     },
@@ -84,20 +84,20 @@
       "id": "unit-24-inversion-and-cleft_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Đảo ngữ phủ định &amp; Câu chẻ – Cơ bản</b>: Với dấu hiệu <i>Trạng từ mang nghĩa phủ định Little (hầu như không) đứng đầu câu trước mệnh đề that ... would…</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Only after checking every ID badge ______ guests to enter the research floor.",
       "options": [
-        "did management anticipate",
-        "management anticipated"
+        "do we allow",
+        "we allow"
       ],
-      "correctAnswer": "did management anticipate",
+      "correctAnswer": "do we allow",
       "explanation": {
-        "translation": "Ban lãnh đạo hầu như không ngờ tới việc nhà cung cấp phá sản lại làm đình trệ dây chuyền lắp ráp suốt ba tuần liên tiếp.",
-        "keySignal": "Trạng từ mang nghĩa phủ định Little (hầu như không) đứng đầu câu trước mệnh đề that ... would…",
-        "rule": "Đảo ngữ phủ định với Little : Little + did + S + V-bare (know / realize / anticipate / expect) + that ... .",
-        "whyCorrect": "did management anticipate đảo chuẩn trợ động từ did trước chủ ngữ management , giữ nguyên mẫu anticipate và phù hợp với would stall .",
+        "translation": "Chỉ sau khi kiểm tra mọi thẻ căn cước, chúng tôi mới cho phép khách vào tầng nghiên cứu.",
+        "keySignal": "Cụm giới hạn Only after + V-ing đứng đầu câu yêu cầu đảo ngữ ở mệnh đề chính.",
+        "rule": "Với Only after / Only when / Only by / Not until ở đầu câu, phải đảo trợ động từ lên trước chủ ngữ ở mệnh đề chính.",
+        "whyCorrect": "do we allow đảo trợ động từ do lên trước chủ ngữ we, đúng quy tắc đảo ngữ với Only after.",
         "distractorBreakdown": {
-          "did management anticipate": "did management anticipate đảo chuẩn trợ động từ did trước chủ ngữ management , giữ nguyên mẫu anticipate và phù hợp với would stall .",
-          "management anticipated": "Không khớp với dấu hiệu \"Trạng từ mang nghĩa phủ định Little (hầu như không) đứng đầu câu trước mệnh đề that ... would…\"."
+          "do we allow": "Đúng: do we allow đảo trợ động từ do lên trước chủ ngữ we, đúng quy tắc đảo ngữ với Only after.",
+          "we allow": "Sai trật tự từ: we allow chưa đảo trợ động từ lên trước chủ ngữ sau cụm Only after đầu câu."
         }
       }
     },
@@ -105,20 +105,20 @@
       "id": "unit-24-inversion-and-cleft_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Đảo ngữ phủ định &amp; Câu chẻ – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Trạng từ phủ định Never đứng ở đầu câu mệnh lệnh/quy định công sở.</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: ______ the logistics manager who resolved the customs delay last night.",
       "options": [
-        "staff should store",
-        "should staff store"
+        "It was",
+        "There was"
       ],
-      "correctAnswer": "should staff store",
+      "correctAnswer": "It was",
       "explanation": {
-        "translation": "Nhân viên tuyệt đối không bao giờ được lưu trữ hồ sơ khách hàng độc quyền trên các thiết bị cá nhân chưa mã hóa.",
-        "keySignal": "Trạng từ phủ định Never đứng ở đầu câu mệnh lệnh/quy định công sở.",
-        "rule": "Đảo ngữ với động từ khuyết thiếu: Never + Modal (should/must/may) + S + V-bare .",
-        "whyCorrect": "should staff store tuân thủ chuẩn công thức đảo ngữ Never + should + S (staff) + V-bare (store) .",
+        "translation": "Chính quản lý hậu cần là người đã giải quyết sự chậm trễ hải quan tối qua.",
+        "keySignal": "Cấu trúc câu chẻ nhấn mạnh chủ ngữ kết thúc bằng mệnh đề quan hệ who resolved...",
+        "rule": "Câu chẻ nhấn mạnh luôn mở đầu bằng It is / It was + thành phần cần nhấn mạnh + that / who + phần còn lại.",
+        "whyCorrect": "It was tạo thành cấu trúc câu chẻ hoàn chỉnh để nhấn mạnh the logistics manager.",
         "distractorBreakdown": {
-          "should staff store": "should staff store tuân thủ chuẩn công thức đảo ngữ Never + should + S (staff) + V-bare (store) .",
-          "staff should store": "Không khớp với dấu hiệu \"Trạng từ phủ định Never đứng ở đầu câu mệnh lệnh/quy định công sở.\"."
+          "It was": "Đúng: It was tạo thành cấu trúc câu chẻ hoàn chỉnh để nhấn mạnh the logistics manager.",
+          "There was": "Sai cấu trúc: There was chỉ dùng diễn tả sự tồn tại, không tạo cấu trúc câu chẻ nhấn mạnh chủ ngữ."
         }
       }
     },
@@ -614,8 +614,9 @@
       "exerciseIds": [
         "unit-24-inversion-and-cleft_w01_01",
         "ex_01",
-        "ex_10",
-        "ex_14",
+        "ex_02",
+        "ex_08",
+        "ex_09",
         "ex_16"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/0a4b67fbb022.mp3"
@@ -623,14 +624,14 @@
     {
       "id": "unit-24-inversion-and-cleft-ml-02",
       "title": "Câu chẻ Nhấn mạnh",
-      "summary": "Chẻ câu thành 2 vế với that để làm nổi bật trọng tâm, giữ nguyên S + V",
+      "summary": "Câu chẻ Wh-cleft và All-cleft ([What / All that + S + V] + is/was + trọng tâm) giúp nhấn mạnh đối tượng hoặc hành động; động từ nối chính luôn chia số ít.",
       "example": "It was the logistics team that resolved the customs delay.",
       "exampleBreakdown": "Tách riêng một đối tượng (chủ ngữ, tân ngữ, thời gian, nơi chốn) để đặt vào tiêu điểm sau It is/was ; mệnh đề sau that giữ nguyên trật tự thuận S + V , không đảo ngữ. · Dấu hiệu: Cấu trúc câu chẻ Wh-cleft khuyết chủ ngữ trước động từ delayed và nối với động từ chính was .",
       "tip": "Chẻ câu thành 2 vế với that để làm nổi bật trọng tâm, giữ nguyên S + V",
       "exerciseIds": [
         "unit-24-inversion-and-cleft_w02_01",
-        "ex_18",
         "ex_05",
+        "ex_18",
         "ex_20"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/a13badcc6733.mp3"
@@ -638,30 +639,31 @@
     {
       "id": "unit-24-inversion-and-cleft-ml-03",
       "title": "Đảo ngữ với Only / Not until ở đầu câu",
-      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Đảo ngữ phủ định & Câu chẻ.",
+      "summary": "Khi Only by / Only after / Only when / Not until đứng đầu câu, tuyệt đối không đảo ở vế phụ mà đảo trợ động từ lên trước chủ ngữ ở mệnh đề chính.",
       "example": "Ban lãnh đạo hầu như không ngờ tới việc nhà cung cấp phá sản lại làm đình trệ dây chuyền lắp ráp suốt ba tuần liên tiếp.",
       "exampleBreakdown": "Ban lãnh đạo hầu như không ngờ tới việc nhà cung cấp phá sản lại làm đình trệ dây chuyền lắp ráp suốt ba tuần liên tiếp. · Dấu hiệu: Trạng từ mang nghĩa phủ định Little (hầu như không) đứng đầu câu trước mệnh đề that ... would stall .",
       "tip": "Đảo ngữ phủ định với Little : Little + did + S + V-bare (know / realize / anticipate / expect) + that ... .",
       "exerciseIds": [
         "unit-24-inversion-and-cleft_w03_01",
-        "ex_09",
+        "ex_11",
         "ex_12",
-        "ex_13"
+        "ex_15",
+        "ex_19"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/5261e3bebe44.mp3"
     },
     {
       "id": "unit-24-inversion-and-cleft-ml-04",
       "title": "Câu chẻ nhấn mạnh (It is… that / What…)",
-      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Đảo ngữ phủ định & Câu chẻ.",
+      "summary": "Câu chẻ nhấn mạnh It is/was + [Người/Thời gian/Nơi chốn] + that + phần còn lại; dùng that thay vì when/where/which.",
       "example": "Nhân viên tuyệt đối không bao giờ được lưu trữ hồ sơ khách hàng độc quyền trên các thiết bị cá nhân chưa mã hóa.",
       "exampleBreakdown": "Nhân viên tuyệt đối không bao giờ được lưu trữ hồ sơ khách hàng độc quyền trên các thiết bị cá nhân chưa mã hóa. · Dấu hiệu: Trạng từ phủ định Never đứng ở đầu câu mệnh lệnh/quy định công sở.",
       "tip": "Đảo ngữ với động từ khuyết thiếu: Never + Modal (should/must/may) + S + V-bare .",
       "exerciseIds": [
         "unit-24-inversion-and-cleft_w04_01",
-        "ex_02",
         "ex_03",
-        "ex_04"
+        "ex_10",
+        "ex_14"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/739c42ca01b2.mp3"
     }

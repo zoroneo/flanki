@@ -42,20 +42,20 @@
       "id": "unit-07-gerunds-and-infinitives_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Danh động từ &amp; Động từ nguyên mẫu – Cơ bản</b>: Với dấu hiệu <i>is intended _________ local economic growth</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: She avoided ______ about the budget cuts during the meeting.",
       "options": [
-        "to facilitate",
-        "facilitate"
+        "talking",
+        "to talk"
       ],
-      "correctAnswer": "to facilitate",
+      "correctAnswer": "talking",
       "explanation": {
-        "translation": "Chiến lược mới do chính phủ triển khai nhằm mục đích thúc đẩy tăng trưởng kinh tế địa phương.",
-        "keySignal": "is intended _________ local economic growth",
-        "rule": "be intended to + V: được thiết kế/nhằm mục đích để làm gì (có tân ngữ phía sau -> dùng to V chủ động).",
-        "whyCorrect": "Cấu trúc \"be intended to V\" (nhằm mục đích làm gì) và phía sau có tân ngữ \"local economic growth\", nên chọn dạng chủ động \"to facilitate\" (tránh bẫy bị động \"to be facilitated\").",
+        "translation": "Cô ấy tránh nói về việc cắt giảm ngân sách trong cuộc họp.",
+        "keySignal": "avoided ______ about (động từ \"avoid\" luôn đi kèm danh động từ V-ing)",
+        "rule": "Một số động từ (avoid, consider, enjoy, suggest, mind) bắt buộc theo sau là danh động từ V-ing.",
+        "whyCorrect": "Sau \"avoid\" phải dùng danh động từ \"talking\".",
         "distractorBreakdown": {
-          "to facilitate": "Cấu trúc \"be intended to V\" (nhằm mục đích làm gì) và phía sau có tân ngữ \"local economic growth\", nên chọn dạng chủ động \"to facilitate\" (tránh bẫy bị động \"to be facilitated\").",
-          "facilitate": "Không khớp với dấu hiệu \"is intended _________ local economic growth\"."
+          "talking": "Đúng vì cấu trúc cố định là \"avoid + V-ing\".",
+          "to talk": "Sai vì \"avoid\" không đi với động từ nguyên mẫu có \"to\"."
         }
       }
     },
@@ -63,20 +63,20 @@
       "id": "unit-07-gerunds-and-infinitives_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Danh động từ &amp; Động từ nguyên mẫu – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>avoid + V-ing; cụm bị động &quot;by advertisements&quot;</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The team met early ______ the slides before the client arrived.",
       "options": [
-        "to be influenced",
-        "being influenced"
+        "to review",
+        "reviewing"
       ],
-      "correctAnswer": "being influenced",
+      "correctAnswer": "to review",
       "explanation": {
-        "translation": "Không ai có thể tránh khỏi việc bị ảnh hưởng bởi quảng cáo.",
-        "keySignal": "avoid + V-ing; cụm bị động \"by advertisements\"",
-        "rule": "Động từ \"avoid\" đi với danh động từ (avoid + V-ing); dạng bị động của danh động từ là \"being + V3/ed\".",
-        "whyCorrect": "Sau \"avoid\" bắt buộc dùng V-ing (loại ngay to-V), kết hợp dấu hiệu bị động \"by advertisements\" nên chọn danh động từ bị động \"being influenced\".",
+        "translation": "Nhóm đã họp sớm để xem lại các trang trình chiếu trước khi khách hàng đến.",
+        "keySignal": "met early ______ the slides (mệnh đề đã hoàn chỉnh + ý chỉ mục đích \"để làm gì\")",
+        "rule": "Dùng động từ nguyên mẫu có \"to\" (to V0) để diễn tả mục đích của hành động đứng trước.",
+        "whyCorrect": "Cụm \"to review\" giải thích mục đích của việc họp sớm.",
         "distractorBreakdown": {
-          "being influenced": "Sau \"avoid\" bắt buộc dùng V-ing (loại ngay to-V), kết hợp dấu hiệu bị động \"by advertisements\" nên chọn danh động từ bị động \"being influenced\".",
-          "to be influenced": "Không khớp với dấu hiệu \"avoid + V-ing; cụm bị động \"by advertisements\"\"."
+          "to review": "Đúng vì \"to V0\" chỉ mục đích (\"để xem lại\").",
+          "reviewing": "Sai vì \"reviewing\" không diễn tả mục đích sau động từ \"met\"."
         }
       }
     },
@@ -84,20 +84,20 @@
       "id": "unit-07-gerunds-and-infinitives_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Danh động từ &amp; Động từ nguyên mẫu – Bẫy thường gặp</b>: Với dấu hiệu <i>responsible for _____ the Marketing Club activities</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The manager reminded us ______ the safety badges at all times.",
       "options": [
-        "promoting",
-        "promotes"
+        "to wear",
+        "wearing"
       ],
-      "correctAnswer": "promoting",
+      "correctAnswer": "to wear",
       "explanation": {
-        "translation": "Trung tâm Truyền thông IE chịu trách nhiệm quảng bá các hoạt động của Câu lạc bộ Tiếp thị tới các thành viên và công chúng.",
-        "keySignal": "responsible for _____ the Marketing Club activities",
-        "rule": "Giới từ (for) + V-ing (danh động từ).",
-        "whyCorrect": "Sau giới từ \"for\" trong cụm \"be responsible for\" phải dùng danh động từ (V-ing), và phía sau có tân ngữ nên chọn dạng chủ động \"promoting\".",
+        "translation": "Quản lý nhắc chúng tôi luôn phải đeo thẻ an toàn.",
+        "keySignal": "reminded us ______ the safety badges (cấu trúc động từ + tân ngữ + to V0)",
+        "rule": "Các động từ như remind, ask, require, allow, invite đi theo mẫu: động từ + tân ngữ + to V0.",
+        "whyCorrect": "Sau \"remind + tân ngữ (us)\" bắt buộc dùng \"to wear\".",
         "distractorBreakdown": {
-          "promoting": "Sau giới từ \"for\" trong cụm \"be responsible for\" phải dùng danh động từ (V-ing), và phía sau có tân ngữ nên chọn dạng chủ động \"promoting\".",
-          "promotes": "Không khớp với dấu hiệu \"responsible for _____ the Marketing Club activities\"."
+          "to wear": "Đúng vì cấu trúc chuẩn là \"remind someone to do something\".",
+          "wearing": "Sai vì không dùng V-ing sau \"remind + tân ngữ\"."
         }
       }
     },
@@ -105,20 +105,20 @@
       "id": "unit-07-gerunds-and-infinitives_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Danh động từ &amp; Động từ nguyên mẫu – Ứng dụng câu dài</b>: Với dấu hiệu <i>helped Fossler Electronics ______ its profit margins</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Our team is dedicated to ______ reliable service to every client.",
       "options": [
-        "stabilized",
-        "stabilize"
+        "providing",
+        "provide"
       ],
-      "correctAnswer": "stabilize",
+      "correctAnswer": "providing",
       "explanation": {
-        "translation": "Chiến dịch tiếp thị kỹ thuật số thành công đã giúp Fossler Electronics ổn định biên lợi nhuận của mình.",
-        "keySignal": "helped Fossler Electronics ______ its profit margins",
-        "rule": "Cấu trúc động từ 'help': help + O + (to) V_bare (giúp ai/cái gì làm gì).",
-        "whyCorrect": "Áp dụng cấu trúc 'help + tân ngữ (Fossler Electronics) + động từ nguyên mẫu không to', chọn 'stabilize'.",
+        "translation": "Đội ngũ của chúng tôi tận tâm cung cấp dịch vụ đáng tin cậy cho mọi khách hàng.",
+        "keySignal": "is dedicated to ______ reliable service (\"to\" là giới từ cố định)",
+        "rule": "Trong các cụm cố định như be dedicated to, look forward to, be used to, \"to\" là giới từ nên bắt buộc cộng V-ing.",
+        "whyCorrect": "Sau cụm \"be dedicated to\" phải dùng danh động từ \"providing\".",
         "distractorBreakdown": {
-          "stabilize": "Áp dụng cấu trúc 'help + tân ngữ (Fossler Electronics) + động từ nguyên mẫu không to', chọn 'stabilize'.",
-          "stabilized": "Không khớp với dấu hiệu \"helped Fossler Electronics ______ its profit margins\"."
+          "providing": "Đúng vì \"to\" ở đây là giới từ, theo sau bởi V-ing.",
+          "provide": "Sai vì \"provide\" là động từ nguyên mẫu, không đứng sau giới từ \"to\"."
         }
       }
     },
@@ -126,20 +126,20 @@
       "id": "unit-07-gerunds-and-infinitives_w05_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Danh động từ &amp; Động từ nguyên mẫu – Tổng hợp nhanh</b>: Với dấu hiệu <i>&quot;After _______ herself to the clients, Mary Evans...&quot;</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Before ______ the contract, please read every clause carefully.",
       "options": [
-        "introducing",
-        "introduced"
+        "signing",
+        "signed"
       ],
-      "correctAnswer": "introducing",
+      "correctAnswer": "signing",
       "explanation": {
-        "translation": "Sau khi giới thiệu bản thân với khách hàng, Mary Evans bắt đầu bài thuyết trình về hệ thống quản lý thoát nước mới.",
-        "keySignal": "\"After _______ herself to the clients, Mary Evans...\"",
-        "rule": "Sau \"After\" không có chủ ngữ, dùng V-ing (giới từ + danh động từ hoặc rút gọn mệnh đề trạng ngữ cùng chủ ngữ ở thể chủ động).",
-        "whyCorrect": "\"introducing\" là dạng V-ing phù hợp sau \"After\" và ở thể chủ động vì có tân ngữ \"herself\".",
+        "translation": "Trước khi ký hợp đồng, vui lòng đọc kỹ từng điều khoản.",
+        "keySignal": "Before ______ the contract (liên từ/giới từ thời gian + có tân ngữ \"the contract\" phía sau)",
+        "rule": "Sau \"Before\" hoặc \"After\" không có chủ ngữ, nếu mang nghĩa chủ động (có tân ngữ) thì dùng V-ing.",
+        "whyCorrect": "\"sign\" tác động trực tiếp lên tân ngữ \"the contract\" nên dùng \"signing\".",
         "distractorBreakdown": {
-          "introducing": "\"introducing\" là dạng V-ing phù hợp sau \"After\" và ở thể chủ động vì có tân ngữ \"herself\".",
-          "introduced": "Không khớp với dấu hiệu \"\"After _______ herself to the clients, Mary Evans...\"\"."
+          "signing": "Đúng vì \"Before + V-ing\" dùng cho hành động chủ động.",
+          "signed": "Sai vì \"signed\" là phân từ bị động, không hợp khi có tân ngữ trực tiếp \"the contract\"."
         }
       }
     },
@@ -814,6 +814,56 @@
         }
       },
       "id": "ex_28"
+    },
+    {
+      "id": "unit-07-gerunds-and-infinitives_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "We look forward to ______ your feedback on the revised design proposal by Friday.",
+      "options": [
+        "receive",
+        "receiving",
+        "received",
+        "receives"
+      ],
+      "correctAnswer": "receiving",
+      "explanation": {
+        "translation": "Chúng tôi mong nhận được phản hồi của bạn về bản đề xuất thiết kế đã chỉnh sửa trước thứ Sáu.",
+        "keySignal": "look forward to ______ your feedback (cụm cố định có \"to\" là giới từ)",
+        "rule": "Trong cụm \"look forward to + V-ing/N\", từ \"to\" là giới từ nên động từ theo sau bắt buộc chia dạng V-ing.",
+        "whyCorrect": "Sau \"look forward to\" cần danh động từ \"receiving\".",
+        "distractorBreakdown": {
+          "receive": "Sai vì \"to\" trong \"look forward to\" là giới từ, không đi với động từ nguyên mẫu.",
+          "receiving": "Đúng vì cấu trúc cố định là \"look forward to + V-ing\".",
+          "received": "Sai vì quá khứ phân từ không phù hợp sau giới từ \"to\" trong cụm này.",
+          "receives": "Sai vì động từ chia thì không đứng sau giới từ."
+        }
+      }
+    },
+    {
+      "id": "unit-07-gerunds-and-infinitives_extra_02",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Northside Logistics is committed to ______ delivery times across all regional routes.",
+      "options": [
+        "reducing",
+        "reduce",
+        "reduced",
+        "reduction"
+      ],
+      "correctAnswer": "reducing",
+      "explanation": {
+        "translation": "Northside Logistics cam kết rút ngắn thời gian giao hàng trên tất cả các tuyến khu vực.",
+        "keySignal": "is committed to ______ delivery times (\"to\" là giới từ + có tân ngữ \"delivery times\")",
+        "rule": "Cấu trúc \"be committed to + V-ing\" mang nghĩa cam kết làm gì; vì phía sau có tân ngữ trực tiếp \"delivery times\" nên phải dùng danh động từ V-ing thay vì danh từ thuần.",
+        "whyCorrect": "\"reducing\" vừa thỏa mãn sau giới từ \"to\" vừa nhận được tân ngữ \"delivery times\".",
+        "distractorBreakdown": {
+          "reducing": "Đúng vì \"be committed to + V-ing\" và nhận tân ngữ \"delivery times\".",
+          "reduce": "Sai vì \"to\" ở đây là giới từ nên không dùng động từ nguyên mẫu.",
+          "reduced": "Sai vì không dùng quá khứ phân từ chủ động sau \"committed to\".",
+          "reduction": "Sai vì danh từ thuần \"reduction\" cần giới từ \"in/of\" trước \"delivery times\"."
+        }
+      }
     }
   ],
   "gerundsInfinitivesGuide": "<b>Bảng rút gọn V-ing vs to V0 hay gặp TOEIC:</b><br/>• <b>+ V-ing:</b> avoid, consider, delay, deny, enjoy, finish, keep, mention, mind, postpone, practice, recommend, risk, suggest.<br/>• <b>+ to V0:</b> afford, agree, arrange, decide, demand, expect, fail, intend, manage, offer, plan, promise, refuse, seem, wish.<br/>• <b>+ Tân ngữ + to V0:</b> advise, allow, ask, enable, encourage, invite, permit, remind, require, tell, warn.<br/>• <b>Cụm \"to\" là giới từ (+ V-ing):</b> look forward to, object to, be committed to, be dedicated to, be used to, contribute to.",
@@ -827,10 +877,11 @@
       "tip": "be intended to + V: được thiết kế/nhằm mục đích để làm gì (có tân ngữ phía sau -> dùng to V chủ động).",
       "exerciseIds": [
         "unit-07-gerunds-and-infinitives_w01_01",
-        "ex_06",
+        "ex_14",
         "ex_12",
-        "ex_20",
-        "ex_22"
+        "ex_04",
+        "ex_07",
+        "ex_16"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/fc54fb6892cc.mp3"
     },
@@ -843,9 +894,11 @@
       "tip": "Động từ \"avoid\" đi với danh động từ (avoid + V-ing); dạng bị động của danh động từ là \"being + V3/ed\".",
       "exerciseIds": [
         "unit-07-gerunds-and-infinitives_w02_01",
-        "ex_01",
-        "ex_02",
-        "ex_03"
+        "ex_11",
+        "ex_13",
+        "ex_18",
+        "ex_21",
+        "ex_22"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/7e63e3de4a76.mp3"
     },
@@ -858,9 +911,11 @@
       "tip": "Giới từ (for) + V-ing (danh động từ).",
       "exerciseIds": [
         "unit-07-gerunds-and-infinitives_w03_01",
-        "ex_04",
         "ex_05",
-        "ex_07"
+        "ex_09",
+        "ex_20",
+        "ex_25",
+        "ex_23"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/c4c8aef5e3e9.mp3"
     },
@@ -873,16 +928,16 @@
       "tip": "Cấu trúc động từ 'help': help + O + (to) V_bare (giúp ai/cái gì làm gì).",
       "exerciseIds": [
         "unit-07-gerunds-and-infinitives_w04_01",
-        "ex_17",
-        "ex_25",
-        "ex_08"
+        "ex_02",
+        "unit-07-gerunds-and-infinitives_extra_01",
+        "unit-07-gerunds-and-infinitives_extra_02"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/8cc7f2d960a4.mp3"
     },
     {
       "id": "unit-07-gerunds-and-infinitives-ml-05",
-      "title": "Động từ đổi nghĩa giữa V-ing và to V0",
-      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Danh động từ & Động từ nguyên mẫu.",
+      "title": "V-ing rút gọn sau liên từ thời gian & làm chủ ngữ",
+      "summary": "Dùng V-ing sau After/Before khi rút gọn mệnh đề chủ động cùng chủ ngữ, dùng V-ing làm chủ ngữ của câu, và dùng being + V3/ed cho danh động từ bị động.",
       "example": "Sau khi giới thiệu bản thân với khách hàng, Mary Evans bắt đầu bài thuyết trình về hệ thống quản lý thoát nước mới.",
       "exampleBreakdown": "Sau khi giới thiệu bản thân với khách hàng, Mary Evans bắt đầu bài thuyết trình về hệ thống quản lý thoát nước mới. · Dấu hiệu: \"After _______ herself to the clients, Mary Evans...\"",
       "tip": "Sau \"After\" không có chủ ngữ, dùng V-ing (giới từ + danh động từ hoặc rút gọn mệnh đề trạng ngữ cùng chủ ngữ ở thể chủ động).",
@@ -890,7 +945,9 @@
         "unit-07-gerunds-and-infinitives_w05_01",
         "ex_10",
         "ex_19",
-        "ex_09"
+        "ex_26",
+        "ex_28",
+        "ex_01"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/61768cd199a5.mp3"
     }

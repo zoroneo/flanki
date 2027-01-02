@@ -42,20 +42,20 @@
       "id": "unit-20-questions-and-tags_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Câu hỏi trực tiếp):<br/>When will ______ procurement team finalize the vendor contract?",
+      "prompt": "Khởi động: When ______ finalize the vendor contract?",
       "options": [
-        "the",
-        "a"
+        "will the team",
+        "the team will"
       ],
-      "correctAnswer": "the",
+      "correctAnswer": "will the team",
       "explanation": {
-        "translation": "Khi nào đội ngũ thu mua sẽ chốt hợp đồng với nhà cung cấp?",
-        "keySignal": "Áp dụng quy tắc: Câu hỏi trực tiếp",
-        "rule": "Đảo ngữ: Wh-word + Aux + S + V (bắt buộc mượn do/does/did với động từ thường, trừ khi từ để hỏi làm chủ ngữ).",
-        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: When will the procurement team finalize the vendor contract?",
+        "translation": "Khi nào nhóm sẽ hoàn tất hợp đồng nhà cung cấp?",
+        "keySignal": "Câu hỏi trực tiếp mở đầu bằng từ để hỏi 'When' ở đầu câu và kết thúc bằng dấu hỏi.",
+        "rule": "Câu hỏi trực tiếp luôn đảo trợ động từ lên trước chủ ngữ: Wh-word + Aux + S + V?",
+        "whyCorrect": "Chọn 'will the team' vì câu hỏi trực tiếp bắt buộc đảo trợ động từ 'will' lên trước chủ ngữ 'the team'.",
         "distractorBreakdown": {
-          "the": "Đúng cấu trúc \"Câu hỏi trực tiếp\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "will the team": "Đúng — đúng trật tự đảo ngữ của câu hỏi trực tiếp (Aux + S).",
+          "the team will": "Sai — đây là trật tự câu trần thuật / câu hỏi gián tiếp, không dùng cho câu hỏi trực tiếp."
         }
       }
     },
@@ -63,20 +63,20 @@
       "id": "unit-20-questions-and-tags_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Câu hỏi gián tiếp):<br/>Could you let me know when ______ procurement team will finalize the vendor contract?",
+      "prompt": "Khởi động: Could you let me know when ______ finalize the vendor contract?",
       "options": [
-        "a",
-        "the"
+        "the team will",
+        "will the team"
       ],
-      "correctAnswer": "the",
+      "correctAnswer": "the team will",
       "explanation": {
-        "translation": "Bạn có thể cho tôi biết khi nào đội ngũ thu mua sẽ chốt hợp đồng với nhà cung cấp không?",
-        "keySignal": "Áp dụng quy tắc: Câu hỏi gián tiếp",
-        "rule": "Trật tự xuôi như câu trần thuật: Intro + Wh-word / if / whether + S + V (tuyệt đối không đảo trợ động từ, không chêm do/does/did thừa).",
-        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: Could you let me know when the procurement team will finalize the vendor contract?",
+        "translation": "Bạn có thể cho tôi biết khi nào nhóm sẽ hoàn tất hợp đồng nhà cung cấp không?",
+        "keySignal": "Cụm mở đầu lịch sự 'Could you let me know' biến vế sau 'when...' thành câu hỏi gián tiếp.",
+        "rule": "Câu hỏi gián tiếp giữ trật tự xuôi như câu trần thuật: Intro + Wh-word + S + V (không đảo trợ động từ).",
+        "whyCorrect": "Chọn 'the team will' vì phần câu hỏi đã được đảo ở cụm 'Could you', nên mệnh đề sau 'when' phải giữ trật tự xuôi.",
         "distractorBreakdown": {
-          "the": "Đúng cấu trúc \"Câu hỏi gián tiếp\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "the team will": "Đúng — giữ trật tự xuôi S + V trong mệnh đề câu hỏi gián tiếp.",
+          "will the team": "Sai — lỗi đảo ngữ kép trong câu hỏi gián tiếp."
         }
       }
     },
@@ -84,20 +84,20 @@
       "id": "unit-20-questions-and-tags_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Đảo cực tính</b>: Với dấu hiệu <i>Chủ ngữ Ms. Park , động từ quá khứ đơn submitted ở thể khẳng định, dấu phẩy và chỗ trống cuối câu.</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Ms. Park submitted the budget report yesterday, ______?",
       "options": [
         "didn't she",
         "did she"
       ],
       "correctAnswer": "didn't she",
       "explanation": {
-        "translation": "Cô Park đã nộp các mẫu hoàn chi phí trước hạn chót thứ Sáu, phải không?",
-        "keySignal": "Chủ ngữ Ms. Park , động từ quá khứ đơn submitted ở thể khẳng định, dấu phẩy và chỗ trống cuối câu.",
-        "rule": "Quy tắc Câu hỏi đuôi cơ bản: Mệnh đề chính khẳng định ở thì Quá khứ đơn với động từ thường thì phần đuôi dùng didn't + đại từ nhân xưng .",
-        "whyCorrect": "Chủ ngữ 'Ms. Park' tương ứng với đại từ 'she' và động từ thường quá khứ 'submitted' cần trợ động từ phủ định didn't she .",
+        "translation": "Cô Park đã nộp báo cáo ngân sách hôm qua, phải không?",
+        "keySignal": "Vế chính ở thể khẳng định thì quá khứ đơn ('submitted').",
+        "rule": "Quy tắc đảo cực tính: Mệnh đề chính khẳng định đi với phần đuôi phủ định; mệnh đề chính phủ định đi với phần đuôi khẳng định.",
+        "whyCorrect": "Chọn \"didn't she\" vì vế chính khẳng định nên phần câu hỏi đuôi phải đảo sang phủ định.",
         "distractorBreakdown": {
-          "didn't she": "Chủ ngữ 'Ms. Park' tương ứng với đại từ 'she' và động từ thường quá khứ 'submitted' cần trợ động từ phủ định didn't she .",
-          "did she": "Không khớp với dấu hiệu \"Chủ ngữ Ms. Park , động từ quá khứ đơn submitted ở thể khẳng định, dấu phẩy và chỗ trống cuối câu.\"."
+          "didn't she": "Đúng — đảo cực tính từ khẳng định sang phủ định, dùng đúng trợ động từ 'didn't'.",
+          "did she": "Sai — không đảo cực tính (cả hai vế đều khẳng định)."
         }
       }
     },
@@ -105,20 +105,20 @@
       "id": "unit-20-questions-and-tags_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Bán phủ định</b>: Với dấu hiệu <i>Cụm đề nghị Let&#x27;s đứng đầu câu.</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The new system rarely crashes during peak hours, ______?",
       "options": [
-        "will we",
-        "shall we"
+        "does it",
+        "doesn't it"
       ],
-      "correctAnswer": "shall we",
+      "correctAnswer": "does it",
       "explanation": {
-        "translation": "Chúng ta hãy dời cuộc gọi hướng dẫn khách hàng mới sang chiều thứ Năm nhé, được không?",
-        "keySignal": "Cụm đề nghị Let's đứng đầu câu.",
-        "rule": "Quy tắc Ngoại lệ Câu hỏi đuôi với 'Let's': Mệnh đề rủ rê bắt đầu bằng Let's + V0 luôn dùng phần đuôi cố định là shall we? .",
-        "whyCorrect": "Theo quy tắc bất biến cho câu đề nghị 'Let's...', phần đuôi chính xác duy nhất là shall we .",
+        "translation": "Hệ thống mới hiếm khi bị sập vào giờ cao điểm, phải không?",
+        "keySignal": "Trạng từ bán phủ định 'rarely' mang nghĩa phủ định dù không có từ 'not'.",
+        "rule": "Các từ bán phủ định (seldom, rarely, hardly, barely, never, little, few) khiến mệnh đề chính mang nghĩa phủ định, nên phần đuôi phải ở thể khẳng định.",
+        "whyCorrect": "Chọn 'does it' vì 'rarely' đã mang nghĩa phủ định nên câu hỏi đuôi phải là thể khẳng định.",
         "distractorBreakdown": {
-          "shall we": "Theo quy tắc bất biến cho câu đề nghị 'Let's...', phần đuôi chính xác duy nhất là shall we .",
-          "will we": "Không khớp với dấu hiệu \"Cụm đề nghị Let's đứng đầu câu.\"."
+          "does it": "Đúng — đuôi khẳng định đi với trạng từ bán phủ định 'rarely'.",
+          "doesn't it": "Sai — mắc bẫy nhìn bề mặt câu tưởng khẳng định mà chọn đuôi phủ định."
         }
       }
     },
@@ -601,6 +601,56 @@
           "had we": "Sai cực tính: Mệnh đề chính khẳng định ('We'd better finalize') nên phần đuôi phải phủ định."
         }
       }
+    },
+    {
+      "id": "unit-20-questions-and-tags_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Why <u>_______</u> the marketing team postpone the product launch scheduled for next Monday?",
+      "options": [
+        "did",
+        "was",
+        "have",
+        "does it"
+      ],
+      "correctAnswer": "did",
+      "explanation": {
+        "translation": "Tại sao bộ phận tiếp thị lại hoãn lễ ra mắt sản phẩm dự kiến vào thứ Hai tới?",
+        "keySignal": "Câu hỏi trực tiếp mở đầu bằng 'Why', chủ ngữ số ít 'the marketing team' và động từ nguyên mẫu 'postpone' phía sau.",
+        "rule": "Với động từ thường ở thì quá khứ đơn trong câu hỏi trực tiếp, bắt buộc mượn trợ động từ 'did' đặt trước chủ ngữ: Why + did + S + V-bare?",
+        "whyCorrect": "Chọn 'did' vì khớp đúng cấu trúc câu hỏi trực tiếp với động từ nguyên mẫu 'postpone'.",
+        "distractorBreakdown": {
+          "did": "Đúng — trợ động từ quá khứ 'did' đi với động từ nguyên mẫu 'postpone'.",
+          "was": "Sai — 'was' không đi trực tiếp với động từ nguyên mẫu 'postpone'.",
+          "have": "Sai — chủ ngữ 'the marketing team' ở đây là số ít và sau đó không phải V3/ed ('postponed').",
+          "does it": "Sai — lặp chủ ngữ 'it' trước 'the marketing team'."
+        }
+      }
+    },
+    {
+      "id": "unit-20-questions-and-tags_extra_02",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Where <u>_______</u> pick up the conference badges before the opening keynote?",
+      "options": [
+        "can attendees",
+        "attendees can",
+        "attendees do",
+        "do can attendees"
+      ],
+      "correctAnswer": "can attendees",
+      "explanation": {
+        "translation": "Người tham dự có thể nhận thẻ hội nghị ở đâu trước bài phát biểu khai mạc?",
+        "keySignal": "Câu hỏi trực tiếp mở đầu bằng từ để hỏi 'Where' và động từ nguyên mẫu 'pick up'.",
+        "rule": "Câu hỏi trực tiếp với động từ khuyết thiếu phải đảo 'Modal' lên trước chủ ngữ: Wh-word + Modal + S + V-bare?",
+        "whyCorrect": "Chọn 'can attendees' vì tuân thủ đúng trật tự đảo ngữ của câu hỏi trực tiếp.",
+        "distractorBreakdown": {
+          "can attendees": "Đúng — đảo động từ khuyết thiếu 'can' lên trước chủ ngữ 'attendees'.",
+          "attendees can": "Sai — không đảo trợ động từ/modal trong câu hỏi trực tiếp.",
+          "attendees do": "Sai — sai trật tự câu hỏi trực tiếp.",
+          "do can attendees": "Sai — tuyệt đối không dùng đồng thời 'do' và 'can'."
+        }
+      }
     }
   ],
   "microLessons": [
@@ -613,10 +663,9 @@
       "tip": "Đảo ngữ: Wh-word + Aux + S + V (bắt buộc mượn do/does/did với động từ thường, trừ khi từ để hỏi làm chủ ngữ).",
       "exerciseIds": [
         "unit-20-questions-and-tags_w01_01",
-        "ex_13",
         "ex_03",
-        "ex_06",
-        "ex_11"
+        "unit-20-questions-and-tags_extra_01",
+        "unit-20-questions-and-tags_extra_02"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/56b3b905a145.mp3"
     },
@@ -630,9 +679,8 @@
       "exerciseIds": [
         "unit-20-questions-and-tags_w02_01",
         "ex_01",
-        "ex_10",
         "ex_05",
-        "ex_20"
+        "ex_10"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/06bfd8a59e7a.mp3"
     },
@@ -646,9 +694,10 @@
       "exerciseIds": [
         "unit-20-questions-and-tags_w03_01",
         "ex_02",
-        "ex_16",
-        "ex_17",
-        "ex_19"
+        "ex_09",
+        "ex_11",
+        "ex_13",
+        "ex_17"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/34c660dcb954.mp3"
     },
@@ -661,9 +710,11 @@
       "tip": "Quy tắc Ngoại lệ Câu hỏi đuôi với 'Let's': Mệnh đề rủ rê bắt đầu bằng Let's + V0 luôn dùng phần đuôi cố định là shall we? .",
       "exerciseIds": [
         "unit-20-questions-and-tags_w04_01",
-        "ex_04",
-        "ex_07",
-        "ex_08"
+        "ex_06",
+        "ex_12",
+        "ex_14",
+        "ex_15",
+        "ex_19"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/46d8dfbfd30f.mp3"
     }

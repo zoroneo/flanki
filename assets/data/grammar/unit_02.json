@@ -53,20 +53,20 @@
       "id": "unit-02-passive-voice_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Thể Chủ động):<br/>A man ______ purchasing an item.",
+      "prompt": "Khởi động: The sales team ______ three major contracts before the end of the quarter.",
       "options": [
-        "is",
-        "are"
+        "secured",
+        "was secured"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "secured",
       "explanation": {
-        "translation": "Một người đàn ông đang mua một món đồ (phía sau động từ có tân ngữ 'an item').",
-        "keySignal": "Áp dụng quy tắc: Thể Chủ động",
-        "rule": "Chủ ngữ thực hiện hành động; phía sau động từ CÓ Tân ngữ (Object).",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: A man is purchasing an item.",
+        "translation": "Đội ngũ bán hàng đã ký kết được ba hợp đồng lớn trước khi kết thúc quý.",
+        "keySignal": "phía sau chỗ trống có tân ngữ trực tiếp \"three major contracts\"",
+        "rule": "Khi chủ ngữ thực hiện hành động và phía sau động từ có tân ngữ trực tiếp (Object), bắt buộc dùng thể chủ động.",
+        "whyCorrect": "Vì \"three major contracts\" là tân ngữ trực tiếp ngay sau chỗ trống, câu cần động từ chủ động \"secured\".",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"Thể Chủ động\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "secured": "Đúng: thể chủ động đi với tân ngữ trực tiếp \"three major contracts\".",
+          "was secured": "Sai: thể bị động không đi kèm tân ngữ trực tiếp ngay sau động từ."
         }
       }
     },
@@ -74,20 +74,20 @@
       "id": "unit-02-passive-voice_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Thể Bị động):<br/>An item ______ being purchased by a customer.",
+      "prompt": "Khởi động: All quarterly reports ______ by the finance director before publication.",
       "options": [
-        "are",
-        "is"
+        "are reviewed",
+        "review"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "are reviewed",
       "explanation": {
-        "translation": "Một món đồ đang được mua bởi một khách hàng (phía sau không có tân ngữ trực tiếp).",
-        "keySignal": "Áp dụng quy tắc: Thể Bị động",
-        "rule": "Chủ ngữ chịu tác động của hành động; phía sau động từ KHÔNG có Tân ngữ (thường theo sau bởi by / to V / giới từ).",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: An item is being purchased by a customer.",
+        "translation": "Tất cả báo cáo quý đều được giám đốc tài chính xem xét trước khi công bố.",
+        "keySignal": "chủ ngữ vật \"All quarterly reports\" + cụm \"by the finance director\"",
+        "rule": "Khi chủ ngữ chịu tác động của hành động và phía sau không có tân ngữ (thường có by / to V / giới từ), dùng thể bị động (be + V3/Ved).",
+        "whyCorrect": "Chủ ngữ chỉ vật \"All quarterly reports\" chịu tác động xem xét và có \"by the finance director\" phía sau, nên dùng bị động \"are reviewed\".",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"Thể Bị động\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "are reviewed": "Đúng: thể bị động phù hợp với chủ ngữ chỉ vật và cụm tác nhân \"by the finance director\".",
+          "review": "Sai: thể chủ động sai nghĩa vì báo cáo không thể tự thực hiện hành động xem xét."
         }
       }
     },
@@ -95,20 +95,20 @@
       "id": "unit-02-passive-voice_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Bản chất &amp; Công thức cốt lõi</b>: Với dấu hiệu <i>vegetables ______ organically</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: All fragile packages must be ______ carefully during international shipping.",
       "options": [
-        "that are grown",
-        "that grows"
+        "handled",
+        "handling"
       ],
-      "correctAnswer": "that are grown",
+      "correctAnswer": "handled",
       "explanation": {
-        "translation": "Trước tình trạng ngộ độc thực phẩm gia tăng, nhiều người tiêu dùng đã chuyển sang dùng các loại rau được trồng theo phương pháp hữu cơ.",
-        "keySignal": "vegetables ______ organically",
-        "rule": "Danh từ chỉ vật/sản phẩm (vegetables) làm tiền ngữ cho mệnh đề quan hệ + trạng từ chỉ cách thức (organically) -> dùng thể bị động (be + V3/ed) và chia động từ số nhiều theo danh từ chính.",
-        "whyCorrect": "Tiền ngữ \"vegetables\" là danh từ số nhiều chỉ đối tượng được con người canh tác (\"trồng theo phương pháp hữu cơ\"), nên động từ trong mệnh đề quan hệ phải ở dạng bị động số nhiều…",
+        "translation": "Tất cả các kiện hàng dễ vỡ phải được xử lý cẩn thận trong quá trình vận chuyển quốc tế.",
+        "keySignal": "must be ______ carefully (sau be trong câu bị động)",
+        "rule": "Công thức cốt lõi của thể bị động luôn là BE + V3/Ved (quá khứ phân từ), tuyệt đối không dùng V-ing sau be khi mang nghĩa bị động.",
+        "whyCorrect": "Kiện hàng chịu tác động xử lý sau \"must be\", nên bắt buộc dùng quá khứ phân từ \"handled\".",
         "distractorBreakdown": {
-          "that are grown": "Tiền ngữ \"vegetables\" là danh từ số nhiều chỉ đối tượng được con người canh tác (\"trồng theo phương pháp hữu cơ\"), nên động từ trong mệnh đề quan hệ phải ở dạng bị động số nhiều…",
-          "that grows": "Không khớp với dấu hiệu \"vegetables ______ organically\"."
+          "handled": "Đúng: quá khứ phân từ \"handled\" tạo thành cấu trúc bị động \"must be + V3/Ved\".",
+          "handling": "Sai: \"handling\" là dạng chủ động (V-ing), không hợp nghĩa với chủ ngữ chỉ vật \"fragile packages\"."
         }
       }
     },
@@ -116,20 +116,20 @@
       "id": "unit-02-passive-voice_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Phân loại 2 nhóm thì Bị động</b>: Với dấu hiệu <i>Carbon dioxide ____ as one of the main contributors</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The main lobby is currently ______ renovated for the upcoming trade show.",
       "options": [
-        "had identified",
-        "has been identified"
+        "being",
+        "been"
       ],
-      "correctAnswer": "has been identified",
+      "correctAnswer": "being",
       "explanation": {
-        "translation": "Khí carbon dioxide đã được xác định là một trong những tác nhân chính gây ra hiệu ứng nhà kính.",
-        "keySignal": "Carbon dioxide ____ as one of the main contributors",
-        "rule": "Cấu trúc bị động: be identified as + N (được xác định là...). Dùng hiện tại hoàn thành bị động (has been + V3/ed) cho kết quả nghiên cứu đến hiện tại.",
-        "whyCorrect": "Chủ ngữ \"Carbon dioxide\" là danh từ không đếm được (số ít) và chịu tác động của động từ \"identify\" (được xác định là), câu không có mốc quá khứ nào để lùi về quá khứ hoàn thành…",
+        "translation": "Sảnh chính hiện đang được cải tạo cho hội chợ thương mại sắp tới.",
+        "keySignal": "is currently ______ renovated (bị động thì hiện tại tiếp diễn)",
+        "rule": "Bị động thì tiếp diễn có công thức BE + BEING + V3/Ved, còn bị động thì hoàn thành có công thức HAVE/HAS/HAD + BEEN + V3/Ved.",
+        "whyCorrect": "Câu có \"is\" và trạng từ \"currently\" chỉ hành động đang diễn ra, nên phải chèn \"being\" trước \"renovated\".",
         "distractorBreakdown": {
-          "has been identified": "Chủ ngữ \"Carbon dioxide\" là danh từ không đếm được (số ít) và chịu tác động của động từ \"identify\" (được xác định là), câu không có mốc quá khứ nào để lùi về quá khứ hoàn thành…",
-          "had identified": "Không khớp với dấu hiệu \"Carbon dioxide ____ as one of the main contributors\"."
+          "being": "Đúng: \"is + being + V3/Ved\" là cấu trúc bị động của thì hiện tại tiếp diễn.",
+          "been": "Sai: \"been\" chỉ đi sau trợ động từ hoàn thành (have/has/had), không đi trực tiếp sau \"is\"."
         }
       }
     },
@@ -137,20 +137,20 @@
       "id": "unit-02-passive-voice_w05_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Cách nhận biết Chủ động vs. Bị động (mẹo TOEIC)</b>: Với dấu hiệu <i>The payments ... should ____ within 10 days</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Written approval should ______ before the construction project begins.",
       "options": [
-        "be received",
-        "receive"
+        "be obtained",
+        "obtain"
       ],
-      "correctAnswer": "be received",
+      "correctAnswer": "be obtained",
       "explanation": {
-        "translation": "Các khoản thanh toán cho nhà mới cần được nhận trong vòng 10 ngày kể từ ngày ký hợp đồng.",
-        "keySignal": "The payments ... should ____ within 10 days",
-        "rule": "Bị động với động từ khuyết thiếu (Modal Verbs): Modal + be + V3/ed.",
-        "whyCorrect": "Chủ ngữ \"The payments\" là vật (được nhận) và phía trước có động từ khuyết thiếu \"should\" nên sau đó phải điền \"be + V3/ed\" là \"be received\".",
+        "translation": "Sự chấp thuận bằng văn bản cần được xin trước khi dự án xây dựng bắt đầu.",
+        "keySignal": "chủ ngữ vật \"Written approval\" + không có tân ngữ sau chỗ trống",
+        "rule": "Mẹo phân biệt nhanh: có tân ngữ sau chỗ trống → chủ động; không có tân ngữ sau chỗ trống (chỉ có liên từ/giới từ) → bị động (sau modal verb dùng be + V3/Ved).",
+        "whyCorrect": "Sau chỗ trống là liên từ \"before\" (không có tân ngữ), và chủ ngữ chỉ vật \"Written approval\" chịu tác động, nên chọn \"be obtained\".",
         "distractorBreakdown": {
-          "be received": "Chủ ngữ \"The payments\" là vật (được nhận) và phía trước có động từ khuyết thiếu \"should\" nên sau đó phải điền \"be + V3/ed\" là \"be received\".",
-          "receive": "Không khớp với dấu hiệu \"The payments ... should ____ within 10 days\"."
+          "be obtained": "Đúng: bị động với động từ khuyết thiếu (should + be + V3/Ved) vì phía sau không có tân ngữ.",
+          "obtain": "Sai: thể chủ động \"obtain\" đòi hỏi phải có tân ngữ trực tiếp phía sau."
         }
       }
     },
@@ -1137,6 +1137,54 @@
         }
       },
       "id": "ex_41"
+    },
+    {
+      "id": "unit-02-passive-voice_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Our logistics coordinator ______ the revised delivery schedule to every regional warehouse yesterday.",
+      "options": [
+        "sent",
+        "was sent",
+        "is sent",
+        "to send"
+      ],
+      "correctAnswer": "sent",
+      "explanation": {
+        "translation": "Điều phối viên hậu cần của chúng tôi đã gửi lịch giao hàng sửa đổi tới tất cả các kho khu vực vào ngày hôm qua.",
+        "keySignal": "tân ngữ trực tiếp \"the revised delivery schedule\" + mốc thời gian \"yesterday\"",
+        "rule": "Khi chủ ngữ chỉ người thực hiện hành động và phía sau có tân ngữ trực tiếp, bắt buộc dùng thể chủ động; có \"yesterday\" nên chia quá khứ đơn.",
+        "whyCorrect": "Sau chỗ trống có tân ngữ trực tiếp \"the revised delivery schedule\" và chủ ngữ \"Our logistics coordinator\" là người thực hiện, nên chọn động từ chủ động quá khứ đơn \"sent\".",
+        "distractorBreakdown": {
+          "was sent": "Thể bị động sai vì phía sau có tân ngữ trực tiếp \"the revised delivery schedule\".",
+          "is sent": "Sai cả thể bị động lẫn thì (câu có \"yesterday\").",
+          "to send": "Động từ nguyên mẫu có \"to\" không thể làm động từ chính của câu."
+        }
+      }
+    },
+    {
+      "id": "unit-02-passive-voice_extra_02",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "During the annual conference, the keynote speaker ______ a detailed forecast for the renewable energy sector.",
+      "options": [
+        "presented",
+        "was presented",
+        "is presenting",
+        "has been presented"
+      ],
+      "correctAnswer": "presented",
+      "explanation": {
+        "translation": "Trong hội nghị thường niên, diễn giả chính đã trình bày bản dự báo chi tiết cho lĩnh vực năng lượng tái tạo.",
+        "keySignal": "tân ngữ trực tiếp \"a detailed forecast\" sau chỗ trống",
+        "rule": "Chủ ngữ \"the keynote speaker\" thực hiện hành động trình bày lên tân ngữ \"a detailed forecast\", nên bắt buộc dùng động từ chủ động chia thì quá khứ đơn.",
+        "whyCorrect": "Vì sau chỗ trống có tân ngữ trực tiếp \"a detailed forecast\", câu phải dùng thể chủ động \"presented\".",
+        "distractorBreakdown": {
+          "was presented": "Thể bị động sai khi đã có tân ngữ trực tiếp \"a detailed forecast\".",
+          "is presenting": "Thì hiện tại tiếp diễn không phù hợp để tường thuật sự kiện hội nghị trong quá khứ.",
+          "has been presented": "Thể bị động sai vì phía sau có tân ngữ trực tiếp."
+        }
+      }
     }
   ],
   "microLessons": [
@@ -1150,8 +1198,8 @@
       "exerciseIds": [
         "unit-02-passive-voice_w01_01",
         "ex_37",
-        "ex_28",
-        "ex_01"
+        "unit-02-passive-voice_extra_01",
+        "unit-02-passive-voice_extra_02"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/a8ac5ce111bc.mp3"
     },
@@ -1164,10 +1212,10 @@
       "tip": "Chủ ngữ chịu tác động của hành động; phía sau động từ KHÔNG có Tân ngữ (thường theo sau bởi by / to V / giới từ).",
       "exerciseIds": [
         "unit-02-passive-voice_w02_01",
+        "ex_03",
         "ex_16",
-        "ex_34",
-        "ex_36",
-        "ex_02"
+        "ex_35",
+        "ex_39"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/aacd9f1ae004.mp3"
     },
@@ -1180,9 +1228,10 @@
       "tip": "Danh từ chỉ vật/sản phẩm (vegetables) làm tiền ngữ cho mệnh đề quan hệ + trạng từ chỉ cách thức (organically) -> dùng thể bị động (be + V3/ed) và chia động từ số nhiều theo danh…",
       "exerciseIds": [
         "unit-02-passive-voice_w03_01",
-        "ex_14",
-        "ex_04",
-        "ex_22"
+        "ex_20",
+        "ex_23",
+        "ex_29",
+        "ex_08"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/af2f47e9e7f5.mp3"
     },
@@ -1196,9 +1245,9 @@
       "exerciseIds": [
         "unit-02-passive-voice_w04_01",
         "ex_05",
-        "ex_30",
+        "ex_11",
         "ex_41",
-        "ex_23"
+        "ex_15"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/bfd11e6c064d.mp3"
     },
@@ -1212,8 +1261,9 @@
       "exerciseIds": [
         "unit-02-passive-voice_w05_01",
         "ex_07",
-        "ex_03",
-        "ex_06"
+        "ex_12",
+        "ex_18",
+        "ex_36"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/d0d664e04d01.mp3"
     }

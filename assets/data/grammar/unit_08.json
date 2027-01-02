@@ -43,20 +43,20 @@
       "id": "unit-08-subject-verb-agreement_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Hòa hợp Chủ - Vị (Hòa hợp chủ ngữ – động từ) với cụm…</b>: Với dấu hiệu <i>a review of jogging accessories that ______ in detail the differences</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The shipment of replacement parts ______ tomorrow morning.",
       "options": [
-        "analyzes",
-        "have analyzed"
+        "arrives",
+        "arrive"
       ],
-      "correctAnswer": "analyzes",
+      "correctAnswer": "arrives",
       "explanation": {
-        "translation": "Số báo tuần này bao gồm một bài đánh giá về các phụ kiện chạy bộ mà phân tích chi tiết những điểm khác biệt về chức năng, giá cả và độ bền.",
-        "keySignal": "a review of jogging accessories that ______ in detail the differences",
-        "rule": "Hòa hợp chủ-vị trong mệnh đề quan hệ (N1 + of + N2 + that + V): xác định đúng danh từ mà 'that' thay thế dựa vào nghĩa để chia động từ theo N1 hay N2.",
-        "whyCorrect": "Bẫy tiền ngữ trong mệnh đề quan hệ: đối tượng 'phân tích chi tiết sự khác biệt' là 'a review' (bài đánh giá - số ít), không phải 'jogging accessories'. Do có tân ngữ 'the…",
+        "translation": "Lô hàng linh kiện thay thế sẽ đến vào sáng mai.",
+        "keySignal": "The shipment (chủ ngữ chính số ít) đứng trước cụm giới từ \"of replacement parts\"",
+        "rule": "Khi chủ ngữ bị ngăn cách bởi cụm giới từ \"of + N\", chia động từ theo danh từ chính đứng trước \"of\".",
+        "whyCorrect": "Chủ ngữ chính là \"The shipment\" (số ít), không phải \"parts\", nên chia động từ \"arrives\".",
         "distractorBreakdown": {
-          "analyzes": "Bẫy tiền ngữ trong mệnh đề quan hệ: đối tượng 'phân tích chi tiết sự khác biệt' là 'a review' (bài đánh giá - số ít), không phải 'jogging accessories'. Do có tân ngữ 'the…",
-          "have analyzed": "Không khớp với dấu hiệu \"a review of jogging accessories that ______ in detail the differences\"."
+          "arrives": "Đúng vì \"arrives\" hòa hợp với chủ ngữ số ít \"The shipment\".",
+          "arrive": "Sai vì \"arrive\" chia số nhiều theo bẫy \"replacement parts\"."
         }
       }
     },
@@ -64,20 +64,20 @@
       "id": "unit-08-subject-verb-agreement_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Động từ dạng Chủ động):<br/>Barsan Photo ______ acknowledging that their latest printer will not be available.",
+      "prompt": "Khởi động: Our sales team ______ a new target for the next quarter every Monday.",
       "options": [
-        "are",
-        "is"
+        "sets",
+        "is set"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "sets",
       "explanation": {
-        "translation": "Chủ ngữ tự thực hiện hành động, thường có tân ngữ hoặc mệnh đề that theo sau.",
-        "keySignal": "Áp dụng quy tắc: Động từ dạng Chủ động",
-        "rule": "Chủ ngữ thực hiện hành động (tiếp diễn) hoặc ngoại động từ tác động lên tân ngữ phía sau.",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: Barsan Photo is acknowledging that their latest printer will not be available.",
+        "translation": "Đội ngũ kinh doanh của chúng tôi đặt ra mục tiêu mới cho quý tới vào mỗi thứ Hai.",
+        "keySignal": "Our sales team ______ a new target (chủ ngữ thực hiện hành động + có tân ngữ trực tiếp)",
+        "rule": "Khi chủ ngữ thực hiện hành động và phía sau có tân ngữ trực tiếp (a new target), dùng thể chủ động.",
+        "whyCorrect": "\"sales team\" tự đặt mục tiêu nên dùng động từ chủ động \"sets\".",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"Động từ dạng Chủ động\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "sets": "Đúng vì động từ chủ động \"sets\" đi với tân ngữ \"a new target\".",
+          "is set": "Sai vì \"is set\" là thể bị động, không dùng khi câu có tân ngữ trực tiếp theo sau."
         }
       }
     },
@@ -85,20 +85,20 @@
       "id": "unit-08-subject-verb-agreement_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Động từ dạng Bị động):<br/>______ video can be filmed next week. / Contracts have only been partially completed .",
+      "prompt": "Khởi động: The board requested that the final report ______ before Friday.",
       "options": [
-        "The",
-        "a"
+        "be submitted",
+        "is submitted"
       ],
-      "correctAnswer": "The",
+      "correctAnswer": "be submitted",
       "explanation": {
-        "translation": "Chủ ngữ chịu tác động của hành động, không có tân ngữ trực tiếp phía sau.",
-        "keySignal": "Áp dụng quy tắc: Động từ dạng Bị động",
-        "rule": "Chủ ngữ nhận tác động; trạng từ (nếu có) đứng kẹp giữa trợ động từ và V-ed/V3 .",
-        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: The video can be filmed next week. / Contracts have only been partially completed .",
+        "translation": "Hội đồng yêu cầu báo cáo cuối cùng phải được nộp trước thứ Sáu.",
+        "keySignal": "requested that the final report ______ (thức giả định bị động sau \"requested that\")",
+        "rule": "Sau các động từ yêu cầu/đề xuất (request, suggest, recommend) + that + S + (should) + V nguyên mẫu; dạng bị động là \"be + V3/ed\".",
+        "whyCorrect": "Báo cáo là vật chịu tác động và đứng trong mệnh đề giả định nên chọn \"be submitted\".",
         "distractorBreakdown": {
-          "The": "Đúng cấu trúc \"Động từ dạng Bị động\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "be submitted": "Đúng vì thức giả định bị động dùng \"be + V3/ed\" bất kể chủ ngữ số ít hay thì chính.",
+          "is submitted": "Sai vì \"is submitted\" là thì hiện tại đơn thông thường, không đúng thức giả định."
         }
       }
     },
@@ -106,20 +106,20 @@
       "id": "unit-08-subject-verb-agreement_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Hòa hợp chủ-vị &amp; Chia động từ – Cơ bản</b>: Với dấu hiệu <i>Chủ ngữ chính số ít &quot;The clothing company&quot; (bị ngăn cách bởi mệnh đề quan hệ &quot;whose products…</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Please ______ your password after signing in for the first time.",
       "options": [
-        "explore",
-        "has been exploring"
+        "update",
+        "updating"
       ],
-      "correctAnswer": "has been exploring",
+      "correctAnswer": "update",
       "explanation": {
-        "translation": "Công ty may mặc mà sản phẩm đã tiến vào thị trường châu Âu năm ngoái hiện vẫn đang tìm hiểu khả năng thâm nhập thị trường châu Á.",
-        "keySignal": "Chủ ngữ chính số ít \"The clothing company\" (bị ngăn cách bởi mệnh đề quan hệ \"whose products…",
-        "rule": "Xác định đúng chủ ngữ chính trước mệnh đề quan hệ (The clothing company - số ít) để chia động từ chính số ít; câu có tân ngữ phía sau nên phải chọn thể chủ động.",
-        "whyCorrect": "\"has been exploring\" chia số ít (\"has\") khớp với chủ ngữ chính \"The clothing company\" và ở thể chủ động khớp với tân ngữ \"the possibility\".",
+        "translation": "Vui lòng cập nhật mật khẩu của bạn sau lần đăng nhập đầu tiên.",
+        "keySignal": "Please ______ your password (câu mệnh lệnh lịch sự bắt đầu bằng Please)",
+        "rule": "Câu mệnh lệnh hướng dẫn/đề nghị dùng trực tiếp động từ nguyên mẫu không \"to\".",
+        "whyCorrect": "Sau \"Please\" trong câu mệnh lệnh luôn dùng \"update\".",
         "distractorBreakdown": {
-          "has been exploring": "\"has been exploring\" chia số ít (\"has\") khớp với chủ ngữ chính \"The clothing company\" và ở thể chủ động khớp với tân ngữ \"the possibility\".",
-          "explore": "Không khớp với dấu hiệu \"Chủ ngữ chính số ít \"The clothing company\" (bị ngăn cách bởi mệnh đề quan hệ \"whose products…\"."
+          "update": "Đúng vì \"update\" là động từ nguyên mẫu dùng cho câu mệnh lệnh.",
+          "updating": "Sai vì \"updating\" là dạng V-ing, không thể làm động từ chính của câu mệnh lệnh."
         }
       }
     },
@@ -638,10 +638,10 @@
       "tip": "Hòa hợp chủ-vị trong mệnh đề quan hệ (N1 + of + N2 + that + V): xác định đúng danh từ mà 'that' thay thế dựa vào nghĩa để chia động từ theo N1 hay N2.",
       "exerciseIds": [
         "unit-08-subject-verb-agreement_w01_01",
+        "ex_01",
         "ex_17",
-        "ex_08",
         "ex_13",
-        "ex_01"
+        "ex_07"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/a2fba21bf4c3.mp3"
     },
@@ -654,39 +654,44 @@
       "tip": "Chủ ngữ thực hiện hành động (tiếp diễn) hoặc ngoại động từ tác động lên tân ngữ phía sau.",
       "exerciseIds": [
         "unit-08-subject-verb-agreement_w02_01",
-        "ex_02",
-        "ex_03",
-        "ex_04"
+        "ex_04",
+        "ex_11",
+        "ex_12",
+        "ex_18",
+        "ex_19"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/809a2679796e.mp3"
     },
     {
       "id": "unit-08-subject-verb-agreement-ml-03",
-      "title": "Động từ dạng Bị động",
-      "summary": "Chủ ngữ nhận tác động; trạng từ (nếu có) đứng kẹp giữa trợ động từ và V-ed/V3 .",
+      "title": "Động từ dạng Bị động & Thức giả định",
+      "summary": "Chủ ngữ nhận tác động dùng bị động (be + V3/ed). Sau các động từ yêu cầu/đề xuất (request, suggest, recommend) + that + S + V nguyên mẫu (bị động: be + V3/ed).",
       "example": "The video can be filmed next week. / Contracts have only been partially completed .",
       "exampleBreakdown": "Chủ ngữ chịu tác động của hành động, không có tân ngữ trực tiếp phía sau. · Dấu hiệu: suggested that the acquisition ... _______ due to",
       "tip": "Chủ ngữ nhận tác động; trạng từ (nếu có) đứng kẹp giữa trợ động từ và V-ed/V3 .",
       "exerciseIds": [
         "unit-08-subject-verb-agreement_w03_01",
+        "ex_02",
         "ex_20",
-        "ex_05",
-        "ex_06"
+        "ex_09",
+        "ex_08"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/3c85e952a60a.mp3"
     },
     {
       "id": "unit-08-subject-verb-agreement-ml-04",
-      "title": "Chủ ngữ số ít, V-ing và danh từ không đếm được",
-      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Hòa hợp chủ-vị & Chia động từ.",
+      "title": "Động từ chia thì (Chủ ngữ số ít) & Câu mệnh lệnh",
+      "summary": "Chủ ngữ ngôi thứ ba số ít đi với động từ chia số ít (V-s/es hoặc will + V). Câu mệnh lệnh (hướng dẫn, yêu cầu) bắt đầu trực tiếp bằng V nguyên mẫu không \"to\".",
       "example": "Công ty may mặc mà sản phẩm đã tiến vào thị trường châu Âu năm ngoái hiện vẫn đang tìm hiểu khả năng thâm nhập thị trường châu Á.",
       "exampleBreakdown": "Công ty may mặc mà sản phẩm đã tiến vào thị trường châu Âu năm ngoái hiện vẫn đang tìm hiểu khả năng thâm nhập thị trường châu Á. · Dấu hiệu: Chủ ngữ chính số ít \"The clothing company\" (bị ngăn cách bởi mệnh đề quan hệ \"whose products... last year\")…",
       "tip": "Xác định đúng chủ ngữ chính trước mệnh đề quan hệ (The clothing company - số ít) để chia động từ chính số ít; câu có tân ngữ phía sau nên phải chọn thể chủ động.",
       "exerciseIds": [
         "unit-08-subject-verb-agreement_w04_01",
-        "ex_07",
-        "ex_09",
-        "ex_10"
+        "ex_14",
+        "ex_15",
+        "ex_16",
+        "ex_10",
+        "ex_21"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/d0b6e765618e.mp3"
     }

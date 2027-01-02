@@ -150,6 +150,81 @@ class AuditGrammarPedagogyTests(unittest.TestCase):
         self.assertTrue(any("formulas exceeding" in f for f in res["findings"]))
         self.assertTrue(any("extraGuides exceeding" in f for f in res["findings"]))
 
+    def test_warmup_quality_gates_flag_entities_templates_and_leaks(self) -> None:
+        unit = {
+            "unitId": "u-warmup-bad",
+            "title": "Warmup Bad",
+            "coreConcept": "Giải thích ngắn.",
+            "formulas": {"f1": "S + V1", "f2": "S + V2"},
+            "commonTraps": [{"title": "t1"}, {"title": "t2"}],
+            "microLessons": [
+                {
+                    "id": "ml1",
+                    "title": "Mạo từ & Lượng từ",
+                    "summary": "Tóm tắt ngắn gọn cho chặng một.",
+                    "example": "She bought an apple.",
+                    "exampleBreakdown": "She + bought + an apple.",
+                    "tip": "Mẹo nhớ.",
+                    "exerciseIds": ["w1", "q1", "q2"],
+                },
+                {
+                    "id": "ml2",
+                    "title": "Danh từ số nhiều",
+                    "summary": "Tóm tắt ngắn gọn cho chặng hai.",
+                    "example": "Two books are here.",
+                    "exampleBreakdown": "Two + books.",
+                    "tip": "Mẹo nhớ.",
+                    "exerciseIds": ["w2", "q3", "q4"],
+                },
+                {
+                    "id": "ml3",
+                    "title": "Động từ nguyên mẫu",
+                    "summary": "Tóm tắt ngắn gọn cho chặng ba.",
+                    "example": "He wants to leave.",
+                    "exampleBreakdown": "wants + to leave.",
+                    "tip": "Mẹo nhớ.",
+                    "exerciseIds": ["w3", "q5", "q6"],
+                },
+            ],
+            "exercises": [
+                {
+                    "id": "w1",
+                    "options": ["submitted", "submit"],
+                    "prompt": "Nhận diện nhanh chủ điểm <b>A</b>: I&#x27;ll use submitted tomorrow.",
+                    "correctAnswer": "submitted",
+                    "explanation": self._complete_explanation(),
+                },
+                {
+                    "id": "w2",
+                    "options": ["books", "book"],
+                    "prompt": "Khởi động: Two ______ are here.",
+                    "correctAnswer": "books",
+                    "explanation": self._complete_explanation(),
+                },
+                {
+                    "id": "w3",
+                    "options": ["leave", "leaving"],
+                    "prompt": "Khởi động: He wants to ______ early.",
+                    "correctAnswer": "leave",
+                    "explanation": self._complete_explanation(),
+                },
+                *[
+                    {
+                        "id": f"q{i}",
+                        "options": ["A", "B", "C", "D"],
+                        "prompt": f"TOEIC sentence {i}.",
+                        "correctAnswer": "A",
+                        "explanation": self._complete_explanation(),
+                    }
+                    for i in range(1, 7)
+                ],
+            ],
+        }
+        res = audit_unit(unit)
+        self.assertEqual(res["html_entity_prompt_count"], 1)
+        self.assertEqual(res["conceptual_template_warmup_count"], 1)
+        self.assertEqual(res["warmup_answer_leak_count"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

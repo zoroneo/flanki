@@ -43,20 +43,20 @@
       "id": "unit-05-quantifiers-and-determiners_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Lượng từ cho N đếm được số nhiều):<br/>______ candidates, a few pens, fewer items, a large number of articles",
+      "prompt": "Khởi động: The company interviewed ______ qualified applicants before making a final offer.",
       "options": [
-        "many",
+        "several",
         "much"
       ],
-      "correctAnswer": "many",
+      "correctAnswer": "several",
       "explanation": {
-        "translation": "Nhiều ứng viên, một vài cây bút, ít món hơn, số lượng lớn bài viết.",
-        "keySignal": "Áp dụng quy tắc: Lượng từ cho N đếm được số nhiều",
-        "rule": "Đi với danh từ đếm được số nhiều ( N_NHIỀU , có đuôi -s/-es ) và chia động từ số nhiều ( V_NHIỀU ).",
-        "whyCorrect": "Đáp án đúng là \"many\" theo mẫu câu: many candidates, a few pens, fewer items, a large number of articles",
+        "translation": "Công ty đã phỏng vấn một vài ứng viên đủ năng lực trước khi đưa ra lời mời chính thức.",
+        "keySignal": "danh từ đếm được số nhiều \"qualified applicants\"",
+        "rule": "Các lượng từ như many, (a) few, fewer, several, a large number of đi với danh từ đếm được số nhiều (có đuôi -s/-es).",
+        "whyCorrect": "\"Applicants\" là danh từ đếm được số nhiều, nên phải chọn \"several\".",
         "distractorBreakdown": {
-          "many": "Đúng cấu trúc \"Lượng từ cho N đếm được số nhiều\".",
-          "much": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "several": "Đúng: \"several\" đi với danh từ đếm được số nhiều \"applicants\".",
+          "much": "Sai: \"much\" chỉ đi với danh từ không đếm được."
         }
       }
     },
@@ -64,20 +64,20 @@
       "id": "unit-05-quantifiers-and-determiners_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Lượng từ cho N không đếm được):<br/>much money, a little water, less ______, a great deal of rain",
+      "prompt": "Khởi động: We still have ______ work to finish before tomorrow's deadline.",
       "options": [
-        "inform",
-        "information"
+        "a large amount of",
+        "a large number of"
       ],
-      "correctAnswer": "information",
+      "correctAnswer": "a large amount of",
       "explanation": {
-        "translation": "Nhiều tiền, một ít nước, ít thông tin hơn, lượng mưa lớn.",
-        "keySignal": "Áp dụng quy tắc: Lượng từ cho N không đếm được",
-        "rule": "Đi với danh từ không đếm được ( N_KĐĐ , không có a/an , không thêm -s/-es ) và chia động từ số ít ( V_ÍT ).",
-        "whyCorrect": "Đáp án đúng là \"information\" theo mẫu câu: much money, a little water, less information, a great deal of rain",
+        "translation": "Chúng tôi vẫn còn một lượng lớn công việc cần hoàn thành trước hạn chót ngày mai.",
+        "keySignal": "danh từ không đếm được \"work\"",
+        "rule": "Dùng much, (a) little, less, an/a large amount of, a great deal of với danh từ không đếm được.",
+        "whyCorrect": "\"Work\" (công việc nói chung) là danh từ không đếm được, nên đi với \"a large amount of\".",
         "distractorBreakdown": {
-          "information": "Đúng cấu trúc \"Lượng từ cho N không đếm được\".",
-          "inform": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "a large amount of": "Đúng: \"a large amount of\" đi với danh từ không đếm được \"work\".",
+          "a large number of": "Sai: \"a large number of\" chỉ đi với danh từ đếm được số nhiều."
         }
       }
     },
@@ -85,20 +85,20 @@
       "id": "unit-05-quantifiers-and-determiners_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Từ hạn định cho N đếm được số ít):<br/>Each candidate ______ a ticket for the seminar.",
+      "prompt": "Khởi động: ______ employee must wear an identification badge inside the laboratory.",
       "options": [
-        "has",
-        "have"
+        "Every",
+        "Several"
       ],
-      "correctAnswer": "has",
+      "correctAnswer": "Every",
       "explanation": {
-        "translation": "Mỗi ứng viên đều có một vé tham dự hội thảo (Each + N ít + V ít).",
-        "keySignal": "Áp dụng quy tắc: Từ hạn định cho N đếm được số ít",
-        "rule": "Đi với danh từ đếm được số ít ( N_ÍT , không thêm -s/-es ) và bắt buộc chia động từ số ít ( V_ÍT ).",
-        "whyCorrect": "Đáp án đúng là \"has\" theo mẫu câu: Each candidate has a ticket for the seminar.",
+        "translation": "Mọi nhân viên đều phải đeo thẻ định danh khi ở trong phòng thí nghiệm.",
+        "keySignal": "danh từ đếm được số ít \"employee\"",
+        "rule": "Các từ hạn định each, every, either, neither, another, single đi với danh từ đếm được số ít và động từ số ít.",
+        "whyCorrect": "\"Employee\" là danh từ đếm được số ít, nên phải dùng \"Every\".",
         "distractorBreakdown": {
-          "has": "Đúng cấu trúc \"Từ hạn định cho N đếm được số ít\".",
-          "have": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "Every": "Đúng: \"Every\" đi với danh từ đếm được số ít \"employee\".",
+          "Several": "Sai: \"Several\" đòi hỏi danh từ đếm được số nhiều (\"employees\")."
         }
       }
     },
@@ -106,20 +106,20 @@
       "id": "unit-05-quantifiers-and-determiners_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Nhóm dùng chung):<br/>Most of the information ______ accurate, while most candidates are ready.",
+      "prompt": "Khởi động: ______ of the budget was allocated to marketing and digital advertising.",
       "options": [
-        "are",
-        "is"
+        "Half",
+        "Many"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "Half",
       "explanation": {
-        "translation": "Hầu hết thông tin là chính xác (N_KĐĐ → V ít), còn đa số ứng viên đã sẵn sàng (N_NHIỀU → V nhiều).",
-        "keySignal": "Áp dụng quy tắc: Nhóm dùng chung",
-        "rule": "More, Most, None, All, Some, A lot of đi được với cả N_NHIỀU (chia V_NHIỀU ) và N_KĐĐ (chia V_ÍT ); riêng Any, Half dùng cho cả 3 loại.",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: Most of the information is accurate, while most candidates are ready.",
+        "translation": "Một nửa ngân sách đã được phân bổ cho tiếp thị và quảng cáo kỹ thuật số.",
+        "keySignal": "the budget (danh từ không đếm được) + was allocated (động từ số ít)",
+        "rule": "Nhóm dùng chung (more, most, none, all, some, a lot of, any, half) đi được với cả danh từ số nhiều và danh từ không đếm được.",
+        "whyCorrect": "\"Budget\" là danh từ không đếm được và động từ chia số ít \"was\", nên chọn \"Half\".",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"Nhóm dùng chung\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "Half": "Đúng: \"Half of\" dùng được với danh từ không đếm được \"the budget\".",
+          "Many": "Sai: \"Many\" chỉ dùng với danh từ đếm được số nhiều."
         }
       }
     },
@@ -127,20 +127,20 @@
       "id": "unit-05-quantifiers-and-determiners_w05_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (ANOTHER (+ N ít) vs OTHER (+ N nhiều)):<br/>Please pick ______ chair or move the other tables.",
+      "prompt": "Khởi động: This printer is out of toner, so please use ______ machine on the third floor.",
       "options": [
         "another",
         "other"
       ],
       "correctAnswer": "another",
       "explanation": {
-        "translation": "Vui lòng chọn một chiếc ghế khác hoặc dời những chiếc bàn khác.",
-        "keySignal": "Áp dụng quy tắc: ANOTHER (+ N ít) vs OTHER (+ N nhiều)",
-        "rule": "ANOTHER đi với danh từ số ít (1 cái khác); OTHER đi với danh từ số nhiều (những cái khác).",
-        "whyCorrect": "Đáp án đúng là \"another\" theo mẫu câu: Please pick another chair or move the other tables.",
+        "translation": "Máy in này đã hết mực, vì vậy vui lòng sử dụng một máy khác ở tầng ba.",
+        "keySignal": "danh từ đếm được số ít \"machine\" ngay sau chỗ trống",
+        "rule": "ANOTHER đi với danh từ đếm được số ít (một cái khác); OTHER (không có từ hạn định phía trước) đi với danh từ số nhiều hoặc không đếm được.",
+        "whyCorrect": "\"Machine\" là danh từ đếm được số ít không có từ hạn định khác đứng trước, nên dùng \"another\".",
         "distractorBreakdown": {
-          "another": "Đúng cấu trúc \"ANOTHER (+ N ít) vs OTHER (+ N nhiều)\".",
-          "other": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "another": "Đúng: \"another\" đi với danh từ đếm được số ít \"machine\".",
+          "other": "Sai: \"other\" đứng một mình đi với danh từ số nhiều (\"other machines\")."
         }
       }
     },
@@ -148,20 +148,20 @@
       "id": "unit-05-quantifiers-and-determiners_w06_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Phân loại Danh từ</b>: Với dấu hiệu <i>_______ of the items ... is an original and comes</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: We interviewed two candidates, and ______ is qualified to lead the project.",
       "options": [
-        "many",
-        "each"
+        "either",
+        "both"
       ],
-      "correctAnswer": "each",
+      "correctAnswer": "either",
       "explanation": {
-        "translation": "Phòng trưng bày Cottonwood đảm bảo rằng mỗi món đồ được bán ra đều là bản gốc và đi kèm giấy chứng nhận xác thực chính thức.",
-        "keySignal": "_______ of the items ... is an original and comes",
-        "rule": "'Each of the + danh từ số nhiều + V số ít' (mỗi món trong số đó đều...). Đây là cấu trúc hòa hợp chủ-vị rất hay gặp trong TOEIC.",
-        "whyCorrect": "Dù phía sau 'of' là danh từ số nhiều 'the items', hai động từ chính 'is' và 'comes' đều chia số ít, nên từ đứng đầu phải là 'each'.",
+        "translation": "Chúng tôi đã phỏng vấn hai ứng viên, và bất kỳ ai trong hai người cũng đủ năng lực dẫn dắt dự án.",
+        "keySignal": "two candidates ... ______ is qualified (động từ số ít \"is\")",
+        "rule": "Với hai đối tượng: \"either\" mang nghĩa một trong hai người/vật và chia động từ số ít; \"both\" mang nghĩa cả hai và bắt buộc chia động từ số nhiều.",
+        "whyCorrect": "Động từ ngay sau chỗ trống là \"is\" (số ít), nên phải dùng \"either\".",
         "distractorBreakdown": {
-          "each": "Dù phía sau 'of' là danh từ số nhiều 'the items', hai động từ chính 'is' và 'comes' đều chia số ít, nên từ đứng đầu phải là 'each'.",
-          "many": "Không khớp với dấu hiệu \"_______ of the items ... is an original and comes\"."
+          "either": "Đúng: \"either\" đi với hai đối tượng và chia động từ số ít \"is\".",
+          "both": "Sai: \"both\" bắt buộc đi với động từ số nhiều (\"are\")."
         }
       }
     },
@@ -1340,6 +1340,54 @@
         }
       },
       "id": "ex_49"
+    },
+    {
+      "id": "unit-05-quantifiers-and-determiners_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "The legal team must consult with ______ departments before updating the employee handbook.",
+      "options": [
+        "other",
+        "another",
+        "others",
+        "the others"
+      ],
+      "correctAnswer": "other",
+      "explanation": {
+        "translation": "Bộ phận pháp chế phải tham khảo ý kiến các phòng ban khác trước khi cập nhật sổ tay nhân viên.",
+        "keySignal": "danh từ đếm được số nhiều \"departments\" ngay sau chỗ trống",
+        "rule": "\"other\" + danh từ đếm được số nhiều (những cái/người khác); \"another\" + danh từ đếm được số ít; \"others/the others\" là đại từ đứng một mình, không đi trước danh từ.",
+        "whyCorrect": "Phía sau chỗ trống là danh từ số nhiều \"departments\", nên phải chọn \"other\".",
+        "distractorBreakdown": {
+          "another": "Chỉ đi với danh từ đếm được số ít, không đi với \"departments\".",
+          "others": "Là đại từ đứng độc lập, không đứng trước danh từ \"departments\".",
+          "the others": "Là đại từ đứng độc lập, không đứng trước danh từ \"departments\"."
+        }
+      }
+    },
+    {
+      "id": "unit-05-quantifiers-and-determiners_extra_02",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Our company operates two distribution centers: one is located in Hanoi, and ______ is in Da Nang.",
+      "options": [
+        "the other",
+        "another",
+        "other",
+        "others"
+      ],
+      "correctAnswer": "the other",
+      "explanation": {
+        "translation": "Công ty chúng tôi vận hành hai trung tâm phân phối: một trung tâm nằm ở Hà Nội và trung tâm còn lại ở Đà Nẵng.",
+        "keySignal": "two distribution centers: one is ..., and ______ is ...",
+        "rule": "Khi có đúng 2 đối tượng xác định: \"one\" là cái thứ nhất, \"the other\" là cái còn lại duy nhất (số ít xác định).",
+        "whyCorrect": "Tổng số có hai trung tâm phân phối, đã nhắc một cái (\"one\"), nên cái còn lại duy nhất phải là \"the other\".",
+        "distractorBreakdown": {
+          "another": "Dùng cho một cái khác bất kỳ trong nhóm từ 3 trở lên, không dùng cho cái còn lại duy nhất trong 2 cái.",
+          "other": "Không đứng một mình làm chủ ngữ số ít thay cho \"distribution center\".",
+          "others": "Mang nghĩa số nhiều, không hợp với động từ số ít \"is\"."
+        }
+      }
     }
   ],
   "microLessons": [
@@ -1352,10 +1400,10 @@
       "tip": "Đi với danh từ đếm được số nhiều ( N_NHIỀU , có đuôi -s/-es ) và chia động từ số nhiều ( V_NHIỀU ).",
       "exerciseIds": [
         "unit-05-quantifiers-and-determiners_w01_01",
+        "ex_07",
         "ex_30",
-        "ex_25",
         "ex_44",
-        "ex_02"
+        "ex_47"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/ef2f3e86b693.mp3"
     },
@@ -1368,10 +1416,10 @@
       "tip": "Đi với danh từ không đếm được ( N_KĐĐ , không có a/an , không thêm -s/-es ) và chia động từ số ít ( V_ÍT ).",
       "exerciseIds": [
         "unit-05-quantifiers-and-determiners_w02_01",
-        "ex_35",
         "ex_01",
-        "ex_10",
-        "ex_15"
+        "ex_03",
+        "ex_18",
+        "ex_21"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/da9474e64ec2.mp3"
     },
@@ -1384,9 +1432,10 @@
       "tip": "Đi với danh từ đếm được số ít ( N_ÍT , không thêm -s/-es ) và bắt buộc chia động từ số ít ( V_ÍT ).",
       "exerciseIds": [
         "unit-05-quantifiers-and-determiners_w03_01",
-        "ex_24",
+        "ex_32",
+        "ex_37",
         "ex_48",
-        "ex_03"
+        "ex_49"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/d8b3bf625546.mp3"
     },
@@ -1399,9 +1448,10 @@
       "tip": "More, Most, None, All, Some, A lot of đi được với cả N_NHIỀU (chia V_NHIỀU ) và N_KĐĐ (chia V_ÍT ); riêng Any, Half dùng cho cả 3 loại.",
       "exerciseIds": [
         "unit-05-quantifiers-and-determiners_w04_01",
-        "ex_04",
-        "ex_05",
-        "ex_06"
+        "ex_02",
+        "ex_16",
+        "ex_24",
+        "ex_36"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/bef135cca739.mp3"
     },
@@ -1414,25 +1464,25 @@
       "tip": "ANOTHER đi với danh từ số ít (1 cái khác); OTHER đi với danh từ số nhiều (những cái khác).",
       "exerciseIds": [
         "unit-05-quantifiers-and-determiners_w05_01",
-        "ex_07",
-        "ex_08",
-        "ex_09"
+        "ex_29",
+        "unit-05-quantifiers-and-determiners_extra_01",
+        "unit-05-quantifiers-and-determiners_extra_02"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/5b6d1d6db3e3.mp3"
     },
     {
       "id": "unit-05-quantifiers-and-determiners-ml-06",
-      "title": "Phân loại Danh từ",
-      "summary": "• Danh từ đếm được số ít (N_ÍT) : có a/an đứng trước và KHÔNG thêm -s/-es (ví dụ: a pen , a ball , a dish , an article ). Không đứng trơ trọi một mình mà phải có từ hạn định đứng trước. • Danh từ đếm được số nhiều (N_NHIỀU) : thêm đuôi -s/-es (ví dụ: pens , balls , dishes , articles ). • Danh từ…",
+      "title": "Đại từ bất định & Cấu trúc đặc biệt (One / Both / As many)",
+      "summary": "Dùng đại từ bất định (everyone, one), từ chỉ cặp đôi (both + V nhiều, either + V ít) và cấu trúc so sánh lượng (as many + N số nhiều + as possible).",
       "example": "Phòng trưng bày Cottonwood đảm bảo rằng mỗi món đồ được bán ra đều là bản gốc và đi kèm giấy chứng nhận xác thực chính thức.",
       "exampleBreakdown": "Phòng trưng bày Cottonwood đảm bảo rằng mỗi món đồ được bán ra đều là bản gốc và đi kèm giấy chứng nhận xác thực chính thức. · Dấu hiệu: _______ of the items ... is an original and comes",
       "tip": "'Each of the + danh từ số nhiều + V số ít' (mỗi món trong số đó đều...). Đây là cấu trúc hòa hợp chủ-vị rất hay gặp trong TOEIC.",
       "exerciseIds": [
         "unit-05-quantifiers-and-determiners_w06_01",
-        "ex_37",
-        "ex_33",
+        "ex_38",
         "ex_39",
-        "ex_46"
+        "ex_45",
+        "ex_27"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/78a32dad610e.mp3"
     }

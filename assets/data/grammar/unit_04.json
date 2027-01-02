@@ -41,20 +41,20 @@
       "id": "unit-04-personal-reflexive-pronouns_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Tính từ sở hữu):<br/>This ______ my desk. ( my + danh từ desk )",
+      "prompt": "Khởi động: The regional manager shared ______ sales forecast during the weekly meeting.",
       "options": [
-        "is",
-        "are"
+        "his",
+        "him"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "his",
       "explanation": {
-        "translation": "Chỉ sự sở hữu, bắt buộc có danh từ theo sau.",
-        "keySignal": "Áp dụng quy tắc: Tính từ sở hữu",
-        "rule": "Đứng trước danh từ ( Tính từ sở hữu + Noun )",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: This is my desk. ( my + danh từ desk )",
+        "translation": "Quản lý khu vực đã chia sẻ dự báo doanh số của mình trong cuộc họp hằng tuần.",
+        "keySignal": "đứng ngay trước cụm danh từ \"sales forecast\"",
+        "rule": "Tính từ sở hữu (my, your, his, her, its, our, their) bắt buộc đứng trước danh từ hoặc cụm danh từ.",
+        "whyCorrect": "Phía sau chỗ trống là cụm danh từ \"sales forecast\", nên cần tính từ sở hữu \"his\".",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"Tính từ sở hữu\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "his": "Đúng: \"his\" là tính từ sở hữu đứng trước cụm danh từ \"sales forecast\".",
+          "him": "Sai: \"him\" là đại từ tân ngữ, không đứng trước danh từ để chỉ sự sở hữu."
         }
       }
     },
@@ -62,20 +62,20 @@
       "id": "unit-04-personal-reflexive-pronouns_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Đại từ sở hữu):<br/>This desk ______ mine . (đứng một mình, không có desk phía sau)",
+      "prompt": "Khởi động: Our laptop broke during the trip, so we borrowed ______ for the presentation.",
       "options": [
-        "are",
-        "is"
+        "theirs",
+        "their"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "theirs",
       "explanation": {
-        "translation": "Thay thế cho (Tính từ sở hữu + Danh từ) để tránh lặp từ.",
-        "keySignal": "Áp dụng quy tắc: Đại từ sở hữu",
-        "rule": "Đứng một mình, KHÔNG có danh từ theo sau",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: This desk is mine . (đứng một mình, không có desk phía sau)",
+        "translation": "Máy tính xách tay của chúng tôi bị hỏng trong chuyến đi, nên chúng tôi đã mượn của họ để thuyết trình.",
+        "keySignal": "sau động từ \"borrowed\", không có danh từ theo sau",
+        "rule": "Đại từ sở hữu (mine, yours, his, hers, its, ours, theirs) thay thế cho (Tính từ sở hữu + Danh từ), nên đứng độc lập và không có danh từ phía sau.",
+        "whyCorrect": "Sau chỗ trống là giới từ \"for\" (không có danh từ), nên cần đại từ sở hữu \"theirs\" để thay cho \"their laptop\".",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"Đại từ sở hữu\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "theirs": "Đúng: \"theirs\" là đại từ sở hữu đứng một mình thay thế cho \"their laptop\".",
+          "their": "Sai: \"their\" là tính từ sở hữu nên bắt buộc phải có danh từ theo sau."
         }
       }
     },
@@ -83,20 +83,20 @@
       "id": "unit-04-personal-reflexive-pronouns_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Vị trí cơ bản trong câu</b>: Với dấu hiệu <i>while the play _______ ran for only three hours</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The director asked ______ to prepare the slides before Monday's conference.",
       "options": [
-        "itself",
-        "themselves"
+        "him",
+        "he"
       ],
-      "correctAnswer": "itself",
+      "correctAnswer": "him",
       "explanation": {
-        "translation": "Buổi tổng duyệt của vở kịch kéo dài bốn tiếng trong khi bản thân vở kịch chỉ diễn ra trong ba tiếng.",
-        "keySignal": "while the play _______ ran for only three hours",
-        "rule": "Danh từ số ít chỉ vật (the play) + Đại từ phản thân nhấn mạnh (itself) đứng ngay sau chủ ngữ để nhấn mạnh \"chính bản thân vở kịch đó\".",
-        "whyCorrect": "Vị trí ngay sau chủ ngữ \"the play\" (danh từ số ít chỉ vật) và trước động từ \"ran\" cần một đại từ phản thân để nhấn mạnh đối lập với buổi tổng duyệt (\"rehearsal\"), nên dùng…",
+        "translation": "Giám đốc đã yêu cầu anh ấy chuẩn bị các trang trình chiếu trước hội nghị ngày thứ Hai.",
+        "keySignal": "đứng ngay sau ngoại động từ \"asked\"",
+        "rule": "Trong cấu trúc cơ bản [Chủ ngữ + Động từ + Tân ngữ], vị trí sau ngoại động từ cần đại từ tân ngữ (me, you, him, her, it, us, them), không dùng đại từ chủ ngữ.",
+        "whyCorrect": "Chỗ trống đứng ở vị trí tân ngữ sau động từ \"asked\", nên phải chọn \"him\".",
         "distractorBreakdown": {
-          "itself": "Vị trí ngay sau chủ ngữ \"the play\" (danh từ số ít chỉ vật) và trước động từ \"ran\" cần một đại từ phản thân để nhấn mạnh đối lập với buổi tổng duyệt (\"rehearsal\"), nên dùng…",
-          "themselves": "Không khớp với dấu hiệu \"while the play _______ ran for only three hours\"."
+          "him": "Đúng: \"him\" là đại từ tân ngữ đặt sau ngoại động từ \"asked\".",
+          "he": "Sai: \"he\" là đại từ chủ ngữ, chỉ đứng trước động từ chia thì."
         }
       }
     },
@@ -104,20 +104,20 @@
       "id": "unit-04-personal-reflexive-pronouns_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Phân biệt Tính từ sở hữu và Đại từ sở hữu</b>: Với dấu hiệu <i>Vế đầu &quot;met their quota&quot; + vế sau &quot;we still have not met _______&quot;</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: My boarding pass is ready, but Ms. Tanaka is still printing ______.",
       "options": [
-        "our",
-        "ours"
+        "hers",
+        "her"
       ],
-      "correctAnswer": "ours",
+      "correctAnswer": "hers",
       "explanation": {
-        "translation": "Đội bán hàng do Martha Yonders dẫn đầu đã hoàn thành chỉ tiêu của họ, nhưng chúng tôi vẫn chưa đạt được chỉ tiêu của mình.",
-        "keySignal": "Vế đầu \"met their quota\" + vế sau \"we still have not met _______\"",
-        "rule": "Đại từ sở hữu = Tính từ sở hữu + Danh từ (đã xuất hiện trước đó) nhằm tránh lặp từ.",
-        "whyCorrect": "Chỗ trống thay thế cho cụm \"our quota\" (chỉ tiêu của chúng tôi), nên dùng đại từ sở hữu \"ours\".",
+        "translation": "Thẻ lên máy bay của tôi đã sẵn sàng, nhưng cô Tanaka vẫn đang in thẻ của cô ấy.",
+        "keySignal": "cuối câu, thay thế cho \"her boarding pass\"",
+        "rule": "Tính từ sở hữu + Danh từ; Đại từ sở hữu đứng một mình vì đã bao hàm danh từ trước đó (để tránh lặp từ).",
+        "whyCorrect": "Sau chỗ trống không có danh từ nào (dấu chấm câu), nên chọn đại từ sở hữu \"hers\" thay cho \"her boarding pass\".",
         "distractorBreakdown": {
-          "ours": "Chỗ trống thay thế cho cụm \"our quota\" (chỉ tiêu của chúng tôi), nên dùng đại từ sở hữu \"ours\".",
-          "our": "Không khớp với dấu hiệu \"Vế đầu \"met their quota\" + vế sau \"we still have not met _______\"\"."
+          "hers": "Đúng: \"hers\" là đại từ sở hữu đứng độc lập, thay cho \"her boarding pass\".",
+          "her": "Sai: \"her\" là tính từ sở hữu hoặc tân ngữ, không thay thế cho \"her boarding pass\" trong câu này."
         }
       }
     },
@@ -125,20 +125,20 @@
       "id": "unit-04-personal-reflexive-pronouns_w05_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Những đại từ đóng 2 vai trò</b>: Với dấu hiệu <i>after _______ group recorded</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The printer jammed again, so the technician had to restart ______.",
       "options": [
-        "her",
-        "hers"
+        "it",
+        "its"
       ],
-      "correctAnswer": "her",
+      "correctAnswer": "it",
       "explanation": {
-        "translation": "Bà Budrow đã được thăng chức sau khi nhóm của bà ghi nhận mức tăng trưởng doanh thu cao nhất trong năm.",
-        "keySignal": "after _______ group recorded",
-        "rule": "Liên từ (after) + Tính từ sở hữu + Danh từ (group) làm chủ ngữ mệnh đề phụ -> chọn \"her\" theo \"Ms. Budrow\".",
-        "whyCorrect": "Trước danh từ \"group\" (đóng vai trò chủ ngữ cho động từ \"recorded\") cần một tính từ sở hữu chỉ nhóm của bà Budrow, nên chọn \"her\".",
+        "translation": "Máy in lại bị kẹt giấy, nên kỹ thuật viên phải khởi động lại nó.",
+        "keySignal": "sau ngoại động từ \"restart\", thay cho \"The printer\"",
+        "rule": "Một số đại từ có 2 vai trò (như \"it\" và \"you\" vừa làm chủ ngữ vừa làm tân ngữ; \"her\" vừa làm tân ngữ vừa làm tính từ sở hữu); phân biệt với \"its\" chỉ làm tính từ sở hữu (+ danh từ).",
+        "whyCorrect": "Chỗ trống làm tân ngữ sau động từ \"restart\" và không có danh từ theo sau, nên chọn \"it\".",
         "distractorBreakdown": {
-          "her": "Trước danh từ \"group\" (đóng vai trò chủ ngữ cho động từ \"recorded\") cần một tính từ sở hữu chỉ nhóm của bà Budrow, nên chọn \"her\".",
-          "hers": "Không khớp với dấu hiệu \"after _______ group recorded\"."
+          "it": "Đúng: \"it\" đóng vai trò đại từ tân ngữ thay cho \"The printer\".",
+          "its": "Sai: \"its\" là tính từ sở hữu, bắt buộc phải có danh từ theo sau."
         }
       }
     },
@@ -146,20 +146,20 @@
       "id": "unit-04-personal-reflexive-pronouns_w06_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Cách sử dụng Tính từ sở hữu nhấn mạnh sở hữu riêng</b>: Với dấu hiệu <i>Ms. Riley ... purchase _______ home</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: After working at the agency for five years, Mr. Park started ______ consulting firm.",
       "options": [
-        "she",
-        "her own"
+        "his own",
+        "him"
       ],
-      "correctAnswer": "her own",
+      "correctAnswer": "his own",
       "explanation": {
-        "translation": "Sau nhiều năm tiết kiệm, cô Riley cuối cùng đã có thể mua ngôi nhà của riêng mình ở một vùng ngoại ô đông đúc.",
-        "keySignal": "Ms. Riley ... purchase _______ home",
-        "rule": "Trước danh từ ('home') cần Tính từ sở hữu (hoặc 'tính từ sở hữu + own' để nhấn mạnh sự sở hữu riêng).",
-        "whyCorrect": "'Home' là danh từ đằng sau chỗ trống nên cần dạng sở hữu bổ nghĩa; 'her own' nhấn mạnh 'của riêng cô ấy'.",
+        "translation": "Sau năm năm làm việc tại công ty đó, ông Park đã thành lập công ty tư vấn của riêng mình.",
+        "keySignal": "trước cụm danh từ \"consulting firm\" (nhấn mạnh sở hữu riêng)",
+        "rule": "Cấu trúc \"tính từ sở hữu + own + danh từ\" dùng để nhấn mạnh quyền sở hữu riêng của chủ thể (tương đương \"danh từ + of + tính từ sở hữu + own\").",
+        "whyCorrect": "Trước cụm danh từ \"consulting firm\", dùng \"his own\" để nhấn mạnh công ty tư vấn của riêng ông Park.",
         "distractorBreakdown": {
-          "her own": "'Home' là danh từ đằng sau chỗ trống nên cần dạng sở hữu bổ nghĩa; 'her own' nhấn mạnh 'của riêng cô ấy'.",
-          "she": "Không khớp với dấu hiệu \"Ms. Riley ... purchase _______ home\"."
+          "his own": "Đúng: \"his own\" vừa làm tính từ sở hữu trước \"consulting firm\" vừa nhấn mạnh sở hữu riêng.",
+          "him": "Sai: \"him\" là đại từ tân ngữ, không đứng trước danh từ để chỉ sở hữu."
         }
       }
     },
@@ -1818,6 +1818,54 @@
         }
       },
       "id": "ex_69"
+    },
+    {
+      "id": "unit-04-personal-reflexive-pronouns_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Because Ms. Chen forgot her access badge at home, security issued a temporary pass while checking ______.",
+      "options": [
+        "hers",
+        "her",
+        "she",
+        "herself"
+      ],
+      "correctAnswer": "hers",
+      "explanation": {
+        "translation": "Vì cô Chen quên thẻ ra vào ở nhà, bộ phận an ninh đã cấp thẻ tạm trong lúc kiểm tra thẻ của cô ấy.",
+        "keySignal": "cuối câu sau \"checking\", thay cho \"her access badge\"",
+        "rule": "Đại từ sở hữu (mine, yours, his, hers, its, ours, theirs) thay cho (tính từ sở hữu + danh từ) đã nhắc ở trước để tránh lặp từ.",
+        "whyCorrect": "Sau động từ \"checking\" không có danh từ và nghĩa là kiểm tra \"thẻ của cô ấy\", nên chọn đại từ sở hữu \"hers\".",
+        "distractorBreakdown": {
+          "her": "Nếu chọn \"her\" thì câu chỉ mang nghĩa \"kiểm tra cô ấy\" thay vì kiểm tra thẻ ra vào (\"her access badge\").",
+          "she": "Đại từ chủ ngữ không đứng sau ngoại động từ \"checking\".",
+          "herself": "Đại từ phản thân không dùng khi chủ ngữ là \"security\" và đối tượng khác chủ ngữ."
+        }
+      }
+    },
+    {
+      "id": "unit-04-personal-reflexive-pronouns_extra_02",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Our proposal focuses on digital marketing, whereas ______ emphasizes retail expansion.",
+      "options": [
+        "yours",
+        "your",
+        "you",
+        "yourself"
+      ],
+      "correctAnswer": "yours",
+      "explanation": {
+        "translation": "Đề xuất của chúng tôi tập trung vào tiếp thị số, trong khi đề xuất của bạn nhấn mạnh việc mở rộng bán lẻ.",
+        "keySignal": "sau liên từ \"whereas\" và trước động từ \"emphasizes\", đối chiếu với \"Our proposal\"",
+        "rule": "Đại từ sở hữu có thể đứng làm chủ ngữ độc lập thay thế cho (tính từ sở hữu + danh từ) nhằm tránh lặp lại cụm danh từ đã xuất hiện ở vế trước.",
+        "whyCorrect": "Chỗ trống đứng làm chủ ngữ cho \"emphasizes\" và thay cho \"your proposal\", nên phải chọn đại từ sở hữu \"yours\".",
+        "distractorBreakdown": {
+          "your": "Tính từ sở hữu bắt buộc có danh từ theo sau, không thể đứng một mình làm chủ ngữ.",
+          "you": "Sai nghĩa đối chiếu \"Our proposal\" với \"your proposal\" và không hợp với động từ số ít \"emphasizes\".",
+          "yourself": "Đại từ phản thân không đứng làm chủ ngữ của mệnh đề."
+        }
+      }
     }
   ],
   "microLessons": [
@@ -1830,9 +1878,10 @@
       "tip": "Đứng trước danh từ ( Tính từ sở hữu + Noun )",
       "exerciseIds": [
         "unit-04-personal-reflexive-pronouns_w01_01",
-        "ex_09",
-        "ex_01",
-        "ex_02"
+        "ex_02",
+        "ex_07",
+        "ex_13",
+        "ex_16"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/f1deed265d71.mp3"
     },
@@ -1845,9 +1894,9 @@
       "tip": "Đứng một mình, KHÔNG có danh từ theo sau",
       "exerciseIds": [
         "unit-04-personal-reflexive-pronouns_w02_01",
-        "ex_03",
-        "ex_05",
-        "ex_07"
+        "ex_27",
+        "ex_35",
+        "unit-04-personal-reflexive-pronouns_extra_01"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/26151fef95be.mp3"
     },
@@ -1860,10 +1909,10 @@
       "tip": "Danh từ số ít chỉ vật (the play) + Đại từ phản thân nhấn mạnh (itself) đứng ngay sau chủ ngữ để nhấn mạnh \"chính bản thân vở kịch đó\".",
       "exerciseIds": [
         "unit-04-personal-reflexive-pronouns_w03_01",
-        "ex_04",
+        "ex_24",
+        "ex_52",
         "ex_20",
-        "ex_25",
-        "ex_58"
+        "ex_56"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/2e5f68a091c9.mp3"
     },
@@ -1876,10 +1925,10 @@
       "tip": "Đại từ sở hữu = Tính từ sở hữu + Danh từ (đã xuất hiện trước đó) nhằm tránh lặp từ.",
       "exerciseIds": [
         "unit-04-personal-reflexive-pronouns_w04_01",
-        "ex_35",
-        "ex_64",
+        "ex_09",
+        "ex_30",
         "ex_53",
-        "ex_13"
+        "unit-04-personal-reflexive-pronouns_extra_02"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/49485b4d2c78.mp3"
     },
@@ -1893,9 +1942,9 @@
       "exerciseIds": [
         "unit-04-personal-reflexive-pronouns_w05_01",
         "ex_08",
-        "ex_11",
-        "ex_06",
-        "ex_24"
+        "ex_22",
+        "ex_01",
+        "ex_48"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/fcfa3d6d0665.mp3"
     },
@@ -1908,9 +1957,9 @@
       "tip": "Trước danh từ ('home') cần Tính từ sở hữu (hoặc 'tính từ sở hữu + own' để nhấn mạnh sự sở hữu riêng).",
       "exerciseIds": [
         "unit-04-personal-reflexive-pronouns_w06_01",
-        "ex_51",
-        "ex_10",
-        "ex_12"
+        "ex_36",
+        "ex_46",
+        "ex_51"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/7c0f867b51cb.mp3"
     }

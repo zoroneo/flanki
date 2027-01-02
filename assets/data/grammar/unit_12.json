@@ -54,20 +54,20 @@
       "id": "unit-12-prepositions_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Nhóm + Khoảng thời gian):<br/>The project ______ completed within two weeks.",
+      "prompt": "Khởi động: All defective items must be returned ______ thirty days of purchase for a refund.",
       "options": [
-        "was",
-        "were"
+        "within",
+        "until"
       ],
-      "correctAnswer": "was",
+      "correctAnswer": "within",
       "explanation": {
-        "translation": "Trong vòng hai tuần (diễn tả độ dài thời gian).",
-        "keySignal": "Áp dụng quy tắc: Nhóm + Khoảng thời gian",
-        "rule": "Đi với khoảng thời gian (Duration): over (trong suốt/hơn), within (trong vòng; cũng đi với khoảng cách), during (trong suốt), for (khoảng).",
-        "whyCorrect": "Đáp án đúng là \"was\" theo mẫu câu: The project was completed within two weeks.",
+        "translation": "Mọi sản phẩm lỗi phải được hoàn trả trong vòng ba mươi ngày kể từ ngày mua để được hoàn tiền.",
+        "keySignal": "______ thirty days of purchase",
+        "rule": "Giới từ đi với khoảng thời gian gồm over, within, during, for. 'within' chỉ giới hạn trong vòng một quãng thời gian.",
+        "whyCorrect": "'thirty days' là khoảng thời gian nên dùng 'within' (trong vòng 30 ngày).",
         "distractorBreakdown": {
-          "was": "Đúng cấu trúc \"Nhóm + Khoảng thời gian\".",
-          "were": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "within": "Đúng: 'within + khoảng thời gian' nghĩa là trong vòng.",
+          "until": "Sai: 'until' đi với mốc thời gian cụ thể, không đi với 'thirty days of purchase'."
         }
       }
     },
@@ -75,20 +75,20 @@
       "id": "unit-12-prepositions_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Nhóm + Mốc thời gian):<br/>______ new policy takes effect as of Monday.",
+      "prompt": "Khởi động: ______ signing the final lease, please review all maintenance clauses carefully.",
       "options": [
-        "a",
-        "The"
+        "Prior to",
+        "During"
       ],
-      "correctAnswer": "The",
+      "correctAnswer": "Prior to",
       "explanation": {
-        "translation": "Chính sách mới có hiệu lực bắt đầu từ thứ Hai (mốc thời gian cụ thể).",
-        "keySignal": "Áp dụng quy tắc: Nhóm + Mốc thời gian",
-        "rule": "Đi với mốc thời gian (Point of Time): as of = effective (bắt đầu từ), prior to (trước), ahead of (trước hạn), by the time , before , after , until .",
-        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: The new policy takes effect as of Monday.",
+        "translation": "Trước khi ký hợp đồng thuê chính thức, vui lòng xem kỹ tất cả điều khoản bảo trì.",
+        "keySignal": "______ signing the final lease",
+        "rule": "Giới từ đi với mốc thời gian/sự việc gồm as of, prior to, ahead of, by, before, after, until.",
+        "whyCorrect": "'Prior to + V-ing' diễn tả hành động diễn ra trước một mốc thời điểm/sự kiện.",
         "distractorBreakdown": {
-          "The": "Đúng cấu trúc \"Nhóm + Mốc thời gian\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "Prior to": "Đúng: nghĩa là 'trước', chỉ mốc thời gian trước khi ký hợp đồng.",
+          "During": "Sai: 'during' đi với cụm danh từ chỉ khoảng thời gian/sự kiện, không đi trước V-ing."
         }
       }
     },
@@ -96,20 +96,20 @@
       "id": "unit-12-prepositions_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (OF THE / AMONG (≥ 3) · UP TO (Tối đa)):<br/>Participants may select up to three workshops from ______ list.",
+      "prompt": "Khởi động: Guests may reserve ______ four complimentary tickets per company badge.",
       "options": [
-        "the",
-        "a"
+        "up to",
+        "between"
       ],
-      "correctAnswer": "the",
+      "correctAnswer": "up to",
       "explanation": {
-        "translation": "Người tham dự có thể chọn tối đa 3 hội thảo trong danh sách.",
-        "keySignal": "Áp dụng quy tắc: OF THE / AMONG (≥ 3) · UP TO (Tối đa)",
-        "rule": "OF THE + Ns = AMONG + Ns (trong số — từ 3 đối tượng trở lên). UP TO + SỐ chỉ mức trần tối đa.",
-        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: Participants may select up to three workshops from the list.",
+        "translation": "Khách mời có thể đặt tối đa bốn vé miễn phí cho mỗi thẻ công ty.",
+        "keySignal": "______ four complimentary tickets",
+        "rule": "UP TO + con số dùng để chỉ mức trần tối đa.",
+        "whyCorrect": "Chỗ trống đứng trước số lượng 'four complimentary tickets' nêu mức trần nên chọn 'up to'.",
         "distractorBreakdown": {
-          "the": "Đúng cấu trúc \"OF THE / AMONG (≥ 3) · UP TO (Tối đa)\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "up to": "Đúng: 'up to + số lượng' chỉ mức tối đa (tối đa 4 vé).",
+          "between": "Sai: 'between' cần hai đối tượng/mốc nối bằng 'and'."
         }
       }
     },
@@ -117,20 +117,20 @@
       "id": "unit-12-prepositions_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>BETWEEN (2) · AT LEAST (Tối thiểu)</b>: Với dấu hiệu <i>_______ 25 minutes prior to boarding</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: All workshop participants must arrive ______ fifteen minutes before the keynote begins.",
       "options": [
-        "at much",
-        "at least"
+        "at least",
+        "up to"
       ],
       "correctAnswer": "at least",
       "explanation": {
-        "translation": "Hành khách phải có mặt tại cửa ra máy bay ít nhất 25 phút trước khi lên chuyến bay của mình.",
-        "keySignal": "_______ 25 minutes prior to boarding",
-        "rule": "Cụm từ chỉ mức tối thiểu trước con số/số lượng: \"at least + số lượng\" (ít nhất là...).",
-        "whyCorrect": "\"at least\" (ít nhất) đứng trước \"25 minutes\" để quy định khoảng thời gian tối thiểu hành khách phải có mặt trước giờ lên máy bay.",
+        "translation": "Tất cả người tham dự hội thảo phải đến trước ít nhất mười lăm phút trước khi bài phát biểu chính bắt đầu.",
+        "keySignal": "______ fifteen minutes before",
+        "rule": "AT LEAST + con số dùng để chỉ mức sàn tối thiểu.",
+        "whyCorrect": "Yêu cầu đến sớm tối thiểu 15 phút dùng 'at least'.",
         "distractorBreakdown": {
-          "at least": "\"at least\" (ít nhất) đứng trước \"25 minutes\" để quy định khoảng thời gian tối thiểu hành khách phải có mặt trước giờ lên máy bay.",
-          "at much": "Không khớp với dấu hiệu \"_______ 25 minutes prior to boarding\"."
+          "at least": "Đúng: chỉ mức tối thiểu (ít nhất là 15 phút).",
+          "up to": "Sai: 'up to' chỉ mức tối đa, trái nghĩa với ngữ cảnh yêu cầu đến sớm."
         }
       }
     },
@@ -138,20 +138,20 @@
       "id": "unit-12-prepositions_w05_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (THROUGHOUT (Xuyên suốt)):<br/>Free Wi-Fi ______ available throughout the convention center.",
+      "prompt": "Khởi động: Free wireless Internet is available ______ the entire conference center.",
       "options": [
-        "is",
-        "are"
+        "throughout",
+        "between"
       ],
-      "correctAnswer": "is",
+      "correctAnswer": "throughout",
       "explanation": {
-        "translation": "Wi-Fi miễn phí có ở khắp trung tâm hội nghị.",
-        "keySignal": "Áp dụng quy tắc: THROUGHOUT (Xuyên suốt)",
-        "rule": "Chỉ sự phủ khắp toàn bộ không gian (khắp nơi trong tòa nhà/quốc gia) hoặc toàn bộ quãng thời gian (xuyên suốt cả năm/mùa).",
-        "whyCorrect": "Đáp án đúng là \"is\" theo mẫu câu: Free Wi-Fi is available throughout the convention center.",
+        "translation": "Mạng Internet không dây miễn phí có sẵn ở khắp toàn bộ trung tâm hội nghị.",
+        "keySignal": "______ the entire conference center",
+        "rule": "THROUGHOUT dùng để chỉ sự phủ khắp toàn bộ không gian hoặc xuyên suốt toàn bộ khoảng thời gian.",
+        "whyCorrect": "Phủ sóng toàn bộ không gian 'the entire conference center' nên chọn 'throughout'.",
         "distractorBreakdown": {
-          "is": "Đúng cấu trúc \"THROUGHOUT (Xuyên suốt)\".",
-          "are": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "throughout": "Đúng: diễn tả phạm vi phủ khắp toàn bộ tòa nhà/khu vực.",
+          "between": "Sai: 'between' chỉ dùng giữa 2 đối tượng/địa điểm."
         }
       }
     },
@@ -159,20 +159,20 @@
       "id": "unit-12-prepositions_w06_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>THROUGH (Xuyên qua / Thông qua)</b>: Với dấu hiệu <i>located _______ the central business district</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Applicants can submit their supporting documents ______ the company's online portal.",
       "options": [
-        "on",
-        "in"
+        "through",
+        "among"
       ],
-      "correctAnswer": "in",
+      "correctAnswer": "through",
       "explanation": {
-        "translation": "Chi nhánh Portview của chúng tôi nằm tại khu thương mại trung tâm, giữa đại lộ Burnside và phố Everette.",
-        "keySignal": "located _______ the central business district",
-        "rule": "be located in + khu vực/thành phố/quận/nước: tọa lạc tại một khu vực địa lý.",
-        "whyCorrect": "Danh từ 'the central business district' là một khu vực khép kín/quận nên phải dùng giới từ 'in'.",
+        "translation": "Ứng viên có thể nộp các giấy tờ bổ sung thông qua cổng thông tin trực tuyến của công ty.",
+        "keySignal": "submit their supporting documents ______ the company's online portal",
+        "rule": "THROUGH dùng để diễn tả việc đi xuyên qua một không gian hoặc thông qua một phương tiện, kênh, quy trình.",
+        "whyCorrect": "'the company's online portal' là kênh nộp hồ sơ nên dùng 'through'.",
         "distractorBreakdown": {
-          "in": "Danh từ 'the central business district' là một khu vực khép kín/quận nên phải dùng giới từ 'in'.",
-          "on": "Không khớp với dấu hiệu \"located _______ the central business district\"."
+          "through": "Đúng: mang nghĩa 'thông qua' một kênh/công cụ.",
+          "among": "Sai: 'among' nghĩa là 'trong số' (dùng với danh từ số nhiều từ 3 đối tượng trở lên)."
         }
       }
     },
@@ -2287,6 +2287,56 @@
         }
       },
       "id": "ex_88"
+    },
+    {
+      "id": "unit-12-prepositions_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Customers may submit warranty claims ______ the manufacturer's website or by calling the support hotline.",
+      "options": [
+        "through",
+        "among",
+        "during",
+        "between"
+      ],
+      "correctAnswer": "through",
+      "explanation": {
+        "translation": "Khách hàng có thể gửi yêu cầu bảo hành thông qua trang web của nhà sản xuất hoặc gọi đường dây nóng hỗ trợ.",
+        "keySignal": "submit warranty claims ______ the manufacturer's website",
+        "rule": "Giới từ 'through' mang nghĩa 'thông qua' một phương tiện, kênh liên lạc hoặc quy trình.",
+        "whyCorrect": "Trang web là kênh gửi yêu cầu bảo hành nên dùng giới từ 'through'.",
+        "distractorBreakdown": {
+          "through": "Đúng: thông qua một kênh/nền tảng trực tuyến.",
+          "among": "Sai: 'among' nghĩa là 'trong số' từ 3 đối tượng trở lên.",
+          "during": "Sai: 'during' đi với khoảng thời gian hoặc sự kiện.",
+          "between": "Sai: 'between' phải nối 2 đối tượng với 'and'."
+        }
+      }
+    },
+    {
+      "id": "unit-12-prepositions_extra_02",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "The shuttle bus drives directly ______ the main tunnel to reach the airport terminal in ten minutes.",
+      "options": [
+        "through",
+        "until",
+        "prior to",
+        "among"
+      ],
+      "correctAnswer": "through",
+      "explanation": {
+        "translation": "Xe buýt đưa đón chạy thẳng xuyên qua đường hầm chính để đến nhà ga sân bay trong mười phút.",
+        "keySignal": "drives directly ______ the main tunnel",
+        "rule": "Giới từ 'through' diễn tả chuyển động đi xuyên qua một không gian kín hoặc lối đi (tunnel, door, gate...).",
+        "whyCorrect": "Xe chạy đi xuyên từ đầu này sang đầu kia đường hầm nên dùng 'through'.",
+        "distractorBreakdown": {
+          "through": "Đúng: diễn tả chuyển động xuyên qua một lối đi/không gian.",
+          "until": "Sai: 'until' chỉ mốc thời gian 'cho đến khi'.",
+          "prior to": "Sai: 'prior to' nghĩa là 'trước' một mốc thời gian.",
+          "among": "Sai: 'among' dùng trước danh từ số nhiều từ 3 đối tượng trở lên."
+        }
+      }
     }
   ],
   "microLessons": [
@@ -2302,7 +2352,8 @@
         "ex_33",
         "ex_04",
         "ex_46",
-        "ex_53"
+        "ex_54",
+        "ex_44"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/846080875d1a.mp3"
     },
@@ -2318,7 +2369,8 @@
         "ex_28",
         "ex_08",
         "ex_66",
-        "ex_82"
+        "ex_82",
+        "ex_71"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/7b23711ec6c0.mp3"
     },
@@ -2334,7 +2386,8 @@
         "ex_27",
         "ex_48",
         "ex_16",
-        "ex_02"
+        "ex_43",
+        "ex_67"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/bbc9f858cc29.mp3"
     },
@@ -2348,9 +2401,7 @@
       "exerciseIds": [
         "unit-12-prepositions_w04_01",
         "ex_06",
-        "ex_13",
-        "ex_35",
-        "ex_43"
+        "ex_72"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/e0d975c5c3d3.mp3"
     },
@@ -2366,7 +2417,8 @@
         "ex_74",
         "ex_09",
         "ex_50",
-        "ex_47"
+        "ex_47",
+        "ex_80"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/e1f718b198f6.mp3"
     },
@@ -2379,9 +2431,8 @@
       "tip": "be located in + khu vực/thành phố/quận/nước: tọa lạc tại một khu vực địa lý.",
       "exerciseIds": [
         "unit-12-prepositions_w06_01",
-        "ex_65",
-        "ex_41",
-        "ex_01"
+        "unit-12-prepositions_extra_01",
+        "unit-12-prepositions_extra_02"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/ee4b8e3a275c.mp3"
     }

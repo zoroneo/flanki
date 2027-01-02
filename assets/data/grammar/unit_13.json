@@ -54,20 +54,20 @@
       "id": "unit-13-conjunctions-and-connectors_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Liên từ):<br/>______ it rained heavily, the outdoor event continued.",
+      "prompt": "Khởi động: ______ the train arrived twenty minutes late, everyone reached the meeting on time.",
       "options": [
         "Although",
-        "despite"
+        "Despite"
       ],
       "correctAnswer": "Although",
       "explanation": {
-        "translation": "Dùng khi ngay sau chỗ trống có đủ Chủ ngữ + Động từ chia thì.",
-        "keySignal": "Áp dụng quy tắc: Liên từ",
-        "rule": "Nối trực tiếp 2 mệnh đề với nhau: Although / Though / Even though , Because / Since / As / Given that , In case + S + V .",
-        "whyCorrect": "Đáp án đúng là \"Although\" theo mẫu câu: Although it rained heavily, the outdoor event continued.",
+        "translation": "Mặc dù chuyến tàu đến muộn hai mươi phút, mọi người vẫn có mặt ở cuộc họp đúng giờ.",
+        "keySignal": "______ the train arrived twenty minutes late",
+        "rule": "Liên từ (Although, Though, Even though, Because, Since...) nối trực tiếp mệnh đề có chủ ngữ và động từ chia thì.",
+        "whyCorrect": "'the train arrived twenty minutes late' là mệnh đề hoàn chỉnh (S + V) nên dùng liên từ 'Although'.",
         "distractorBreakdown": {
-          "Although": "Đúng cấu trúc \"Liên từ\".",
-          "despite": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "Although": "Đúng: liên từ nhượng bộ đứng trước mệnh đề đầy đủ (S + V).",
+          "Despite": "Sai: giới từ chỉ đi kèm cụm danh từ hoặc V-ing, không đi với mệnh đề."
         }
       }
     },
@@ -75,20 +75,20 @@
       "id": "unit-13-conjunctions-and-connectors_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Giới từ):<br/>______ the heavy rain, the outdoor event continued.",
+      "prompt": "Khởi động: ______ the heavy morning fog, all international flights departed on schedule.",
       "options": [
-        "although",
-        "Despite"
+        "Despite",
+        "Although"
       ],
       "correctAnswer": "Despite",
       "explanation": {
-        "translation": "Dùng khi sau chỗ trống chỉ có Cụm danh từ hoặc V-ing.",
-        "keySignal": "Áp dụng quy tắc: Giới từ",
-        "rule": "Chỉ đi kèm cụm danh từ, đại từ hoặc V-ing (không viết despite of ): Despite / In spite of , Because of / Due to / Owing to / Given , In case of .",
-        "whyCorrect": "Đáp án đúng là \"Despite\" theo mẫu câu: Despite the heavy rain, the outdoor event continued.",
+        "translation": "Mặc dù có sương mù dày đặc vào buổi sáng, tất cả các chuyến bay quốc tế vẫn khởi hành đúng lịch.",
+        "keySignal": "______ the heavy morning fog",
+        "rule": "Giới từ (Despite, In spite of, Because of, Due to...) chỉ đi kèm cụm danh từ, đại từ hoặc V-ing.",
+        "whyCorrect": "'the heavy morning fog' là cụm danh từ nên phải dùng giới từ 'Despite'.",
         "distractorBreakdown": {
-          "Despite": "Đúng cấu trúc \"Giới từ\".",
-          "although": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "Despite": "Đúng: giới từ nhượng bộ đi trước cụm danh từ.",
+          "Although": "Sai: liên từ cần một mệnh đề có chủ ngữ và động từ chia thì theo sau."
         }
       }
     },
@@ -96,20 +96,20 @@
       "id": "unit-13-conjunctions-and-connectors_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Liên từ nối 2 mệnh đề</b>: Với dấu hiệu <i>is booked solid in December, _______ you will need to find a different site</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The main auditorium is fully booked, ______ we moved the seminar to Room 204.",
       "options": [
         "so",
-        "until"
+        "therefore"
       ],
       "correctAnswer": "so",
       "explanation": {
-        "translation": "Nhà hàng Cobb Buffet đã kín chỗ trong tháng 12, vì vậy bạn sẽ cần tìm một địa điểm khác cho bữa tiệc tất niên.",
-        "keySignal": "is booked solid in December, _______ you will need to find a different site",
-        "rule": "Mệnh đề nguyên nhân + , + so + Mệnh đề kết quả ('so' là liên từ kết hợp FANBOYS duy nhất trong các đáp án nối được hai mệnh đề độc lập sau dấu phẩy để chỉ kết quả).",
-        "whyCorrect": "Mệnh đề sau nêu kết quả của việc nhà hàng đã hết chỗ, đồng thời có dấu phẩy ngăn cách hai mệnh đề độc lập nên bắt buộc dùng liên từ kết hợp 'so' (loại bẫy trạng từ 'then').",
+        "translation": "Hội trường chính đã được đặt kín, vì vậy chúng tôi chuyển hội thảo sang phòng 204.",
+        "keySignal": "is fully booked, ______ we moved",
+        "rule": "Liên từ nối hai mệnh đề (so, but, and, although, because, whereas...) nối trực tiếp hai mệnh đề trong cùng một câu.",
+        "whyCorrect": "Sau dấu phẩy đơn cần liên từ kết hợp 'so' để nối hai mệnh đề độc lập chỉ kết quả.",
         "distractorBreakdown": {
-          "so": "Mệnh đề sau nêu kết quả của việc nhà hàng đã hết chỗ, đồng thời có dấu phẩy ngăn cách hai mệnh đề độc lập nên bắt buộc dùng liên từ kết hợp 'so' (loại bẫy trạng từ 'then').",
-          "until": "Không khớp với dấu hiệu \"is booked solid in December, _______ you will need to find a different site\"."
+          "so": "Đúng: liên từ nối hai mệnh đề chỉ kết quả sau dấu phẩy.",
+          "therefore": "Sai: trạng từ liên kết không thể nối hai mệnh đề chỉ bằng dấu phẩy đơn (cần '.' hoặc ';')."
         }
       }
     },
@@ -117,20 +117,20 @@
       "id": "unit-13-conjunctions-and-connectors_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Trạng từ liên kết (. ..., / ; ...,)):<br/>Submit ______ form by Friday ; otherwise, it will be rejected.",
+      "prompt": "Khởi động: All receipts must be submitted by Friday; ______, the reimbursement will be delayed.",
       "options": [
-        "a",
-        "the"
+        "otherwise",
+        "unless"
       ],
-      "correctAnswer": "the",
+      "correctAnswer": "otherwise",
       "explanation": {
-        "translation": "Nộp biểu mẫu trước thứ Sáu; nếu không, nó sẽ bị từ chối.",
-        "keySignal": "Áp dụng quy tắc: Trạng từ liên kết (. ..., / ; ...,)",
-        "rule": "However , Therefore , Moreover , Besides , Otherwise , Meanwhile , Subsequently không nối bằng dấu phẩy đơn; phải tách câu bằng . hoặc ; và có , phía sau.",
-        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: Submit the form by Friday ; otherwise, it will be rejected.",
+        "translation": "Tất cả hóa đơn phải được nộp trước thứ Sáu; nếu không, việc hoàn tiền sẽ bị trì hoãn.",
+        "keySignal": "; ______, the reimbursement will be delayed",
+        "rule": "Trạng từ liên kết (However, Therefore, Moreover, Otherwise...) phải đứng sau dấu chấm (.) hoặc chấm phẩy (;) và có dấu phẩy (,) phía sau.",
+        "whyCorrect": "Cấu trúc '; ______, S + V' đòi hỏi trạng từ liên kết 'otherwise'.",
         "distractorBreakdown": {
-          "the": "Đúng cấu trúc \"Trạng từ liên kết (. ..., / ; ...,)\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "otherwise": "Đúng: trạng từ liên kết đứng giữa dấu ';' và dấu ',' mang nghĩa 'nếu không thì'.",
+          "unless": "Sai: 'unless' là liên từ phụ thuộc, không đi kèm cấu trúc '; unless,'."
         }
       }
     },
@@ -138,20 +138,20 @@
       "id": "unit-13-conjunctions-and-connectors_w05_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (UNLESS / Đảo ngữ IF · IN ORDER TO (+ V0)):<br/>Should you need assistance, please contact ______ front desk.",
+      "prompt": "Khởi động: ______ you submit a written cancellation notice, the membership will renew automatically.",
       "options": [
-        "the",
-        "a"
+        "Unless",
+        "In order to"
       ],
-      "correctAnswer": "the",
+      "correctAnswer": "Unless",
       "explanation": {
-        "translation": "Nếu bạn cần hỗ trợ, vui lòng liên hệ quầy lễ tân (đảo ngữ loại 1).",
-        "keySignal": "Áp dụng quy tắc: UNLESS / Đảo ngữ IF · IN ORDER TO (+ V0)",
-        "rule": "UNLESS = IF ... NOT (không dùng phủ định sau unless ). Đảo ngữ SHOULD (loại 1), WERE (loại 2), HAD (loại 3). Mục đích + V0 dùng IN ORDER TO / SO AS TO .",
-        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: Should you need assistance, please contact the front desk.",
+        "translation": "Trừ khi bạn gửi thông báo hủy bằng văn bản, tư cách thành viên sẽ tự động gia hạn.",
+        "keySignal": "______ you submit a written cancellation notice",
+        "rule": "UNLESS (= If ... not) đứng trước mệnh đề điều kiện (S + V) và không dùng phủ định ngay sau nó.",
+        "whyCorrect": "Phía sau là mệnh đề đầy đủ 'you submit...' chỉ điều kiện loại trừ nên chọn 'Unless'.",
         "distractorBreakdown": {
-          "the": "Đúng cấu trúc \"UNLESS / Đảo ngữ IF · IN ORDER TO (+ V0)\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "Unless": "Đúng: liên từ điều kiện 'trừ khi / nếu không' đi với mệnh đề S + V.",
+          "In order to": "Sai: 'in order to' chỉ đi kèm động từ nguyên mẫu (V0), không đi kèm mệnh đề."
         }
       }
     },
@@ -159,20 +159,20 @@
       "id": "unit-13-conjunctions-and-connectors_w06_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Từ nối theo cặp</b>: Với dấu hiệu <i>Whether the tour members take ... ______ spend the day</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The package includes ______ free shipping and a two-year warranty on all parts.",
       "options": [
         "both",
-        "or"
+        "either"
       ],
-      "correctAnswer": "or",
+      "correctAnswer": "both",
       "explanation": {
-        "translation": "Dù các thành viên đoàn du lịch đi du thuyền ngắm cảnh trên đường thủy hay dành cả ngày tham quan bảo tàng, họ đều sẽ được thư giãn và thoải mái.",
-        "keySignal": "Whether the tour members take ... ______ spend the day",
-        "rule": "Liên từ tương quan: Whether A or B (Dù A hay B).",
-        "whyCorrect": "Đầu câu có \"Whether\" nối hai lựa chọn song song (\"take...\" và \"spend...\"), nên vị trí còn lại bắt buộc là \"or\".",
+        "translation": "Gói sản phẩm bao gồm cả giao hàng miễn phí và bảo hành hai năm cho tất cả linh kiện.",
+        "keySignal": "______ free shipping and a two-year warranty",
+        "rule": "Cặp từ nối tương quan: both ... and, either ... or, neither ... nor, not only ... but also, whether ... or.",
+        "whyCorrect": "Phía sau có liên từ 'and' nên từ nối đi kèm phải là 'both'.",
         "distractorBreakdown": {
-          "or": "Đầu câu có \"Whether\" nối hai lựa chọn song song (\"take...\" và \"spend...\"), nên vị trí còn lại bắt buộc là \"or\".",
-          "both": "Không khớp với dấu hiệu \"Whether the tour members take ... ______ spend the day\"."
+          "both": "Đúng: cặp từ nối cố định 'both A and B'.",
+          "either": "Sai: 'either' phải đi cặp với 'or', không đi với 'and'."
         }
       }
     },
@@ -1375,6 +1375,106 @@
         }
       },
       "id": "ex_50"
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "______ the sharp increase in raw material prices, the factory kept its retail prices unchanged.",
+      "options": [
+        "Despite",
+        "Although",
+        "Because",
+        "Even though"
+      ],
+      "correctAnswer": "Despite",
+      "explanation": {
+        "translation": "Mặc dù giá nguyên vật liệu tăng mạnh, nhà máy vẫn giữ nguyên giá bán lẻ.",
+        "keySignal": "______ the sharp increase in raw material prices",
+        "rule": "Giới từ chỉ sự nhượng bộ (Despite / In spite of) đi kèm cụm danh từ hoặc V-ing; liên từ (Although / Even though) phải đi với mệnh đề (S + V).",
+        "whyCorrect": "Phía sau chỗ trống là cụm danh từ 'the sharp increase in raw material prices' (không có động từ chia thì) và hai vế tương phản nên chọn 'Despite'.",
+        "distractorBreakdown": {
+          "Despite": "Đúng: giới từ nhượng bộ đi trước cụm danh từ.",
+          "Although": "Sai: liên từ phải đi kèm mệnh đề có chủ ngữ và động từ chia thì.",
+          "Because": "Sai: vừa sai từ loại (cần giới từ), vừa sai nghĩa nguyên nhân thay vì tương phản.",
+          "Even though": "Sai: liên từ nhượng bộ cần mệnh đề đầy đủ (S + V)."
+        }
+      }
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors_extra_02",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "The outdoor concert was postponed until Saturday ______ a severe thunderstorm warning.",
+      "options": [
+        "due to",
+        "because",
+        "although",
+        "whereas"
+      ],
+      "correctAnswer": "due to",
+      "explanation": {
+        "translation": "Buổi hòa nhạc ngoài trời đã được hoãn đến thứ Bảy do cảnh báo giông bão nghiêm trọng.",
+        "keySignal": "______ a severe thunderstorm warning",
+        "rule": "Giới từ chỉ nguyên nhân (Because of / Due to / Owing to) đi kèm cụm danh từ; liên từ (Because / Since / As) phải đi với mệnh đề (S + V).",
+        "whyCorrect": "'a severe thunderstorm warning' là cụm danh từ chỉ nguyên nhân nên chọn giới từ 'due to'.",
+        "distractorBreakdown": {
+          "due to": "Đúng: cụm giới từ chỉ nguyên nhân đi trước cụm danh từ.",
+          "because": "Sai: liên từ chỉ đi với mệnh đề (S + V).",
+          "although": "Sai: liên từ chỉ sự nhượng bộ và cần mệnh đề (S + V).",
+          "whereas": "Sai: liên từ đối chiếu hai mệnh đề."
+        }
+      }
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors_extra_03",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "The new software significantly reduced data entry errors; ______, it shortened monthly reporting time by half.",
+      "options": [
+        "moreover",
+        "because",
+        "although",
+        "unless"
+      ],
+      "correctAnswer": "moreover",
+      "explanation": {
+        "translation": "Phần mềm mới đã giảm đáng kể lỗi nhập liệu; hơn nữa, nó còn rút ngắn một nửa thời gian báo cáo hằng tháng.",
+        "keySignal": "; ______, it shortened",
+        "rule": "Trạng từ liên kết (However, Therefore, Moreover, Besides, Otherwise...) đứng sau dấu chấm (.) hoặc chấm phẩy (;) và có dấu phẩy (,) theo sau.",
+        "whyCorrect": "Giữa dấu chấm phẩy và dấu phẩy cần một trạng từ liên kết bổ sung thông tin tích cực là 'moreover'.",
+        "distractorBreakdown": {
+          "moreover": "Đúng: trạng từ liên kết đứng giữa ';' và ',' mang nghĩa 'hơn nữa'.",
+          "because": "Sai: liên từ phụ thuộc không đứng giữa ';' và ','.",
+          "although": "Sai: liên từ nhượng bộ không dùng với cấu trúc '; ______,'.",
+          "unless": "Sai: liên từ điều kiện không dùng trong cấu trúc '; ______,'."
+        }
+      }
+    },
+    {
+      "id": "unit-13-conjunctions-and-connectors_extra_04",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Sales in the European division exceeded forecasts by 12 percent. ______, revenue in Asia remained flat.",
+      "options": [
+        "However",
+        "Whereas",
+        "Despite",
+        "Although"
+      ],
+      "correctAnswer": "However",
+      "explanation": {
+        "translation": "Doanh số tại bộ phận châu Âu vượt dự báo 12%. Tuy nhiên, doanh thu tại châu Á vẫn đi ngang.",
+        "keySignal": ". ______, revenue in Asia remained flat.",
+        "rule": "Khi tách hai câu bằng dấu chấm (.) và có dấu phẩy (,) ngay sau từ nối, phải dùng trạng từ liên kết như However, Therefore, Meanwhile.",
+        "whyCorrect": "Từ nối đứng đầu câu thứ hai trước dấu phẩy để nêu ý tương phản nên chọn 'However'.",
+        "distractorBreakdown": {
+          "However": "Đúng: trạng từ liên kết tương phản theo mẫu '. However, S + V'.",
+          "Whereas": "Sai: liên từ phụ thuộc nối hai mệnh đề trong cùng một câu, không tách sau dấu chấm.",
+          "Despite": "Sai: giới từ nhượng bộ phải đi liền cụm danh từ, không theo sau bởi dấu phẩy.",
+          "Although": "Sai: liên từ không theo sau bởi dấu phẩy và phải mở đầu mệnh đề phụ gắn với mệnh đề chính."
+        }
+      }
     }
   ],
   "microLessons": [
@@ -1388,9 +1488,10 @@
       "exerciseIds": [
         "unit-13-conjunctions-and-connectors_w01_01",
         "ex_04",
-        "ex_20",
         "ex_38",
-        "ex_07"
+        "ex_07",
+        "ex_10",
+        "ex_46"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/d35003e55b5d.mp3"
     },
@@ -1403,10 +1504,8 @@
       "tip": "Chỉ đi kèm cụm danh từ, đại từ hoặc V-ing (không viết despite of ): Despite / In spite of , Because of / Due to / Owing to / Given , In case of .",
       "exerciseIds": [
         "unit-13-conjunctions-and-connectors_w02_01",
-        "ex_08",
-        "ex_21",
-        "ex_15",
-        "ex_46"
+        "unit-13-conjunctions-and-connectors_extra_01",
+        "unit-13-conjunctions-and-connectors_extra_02"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/de6c2e733ab9.mp3"
     },
@@ -1421,7 +1520,8 @@
         "unit-13-conjunctions-and-connectors_w03_01",
         "ex_29",
         "ex_12",
-        "ex_14",
+        "ex_25",
+        "ex_28",
         "ex_31"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/df49a513c5fa.mp3"
@@ -1435,9 +1535,8 @@
       "tip": "However , Therefore , Moreover , Besides , Otherwise , Meanwhile , Subsequently không nối bằng dấu phẩy đơn; phải tách câu bằng . hoặc ; và có , phía sau.",
       "exerciseIds": [
         "unit-13-conjunctions-and-connectors_w04_01",
-        "ex_30",
-        "ex_02",
-        "ex_03"
+        "unit-13-conjunctions-and-connectors_extra_03",
+        "unit-13-conjunctions-and-connectors_extra_04"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/cfdd388572bf.mp3"
     },
@@ -1453,7 +1552,8 @@
         "ex_05",
         "ex_09",
         "ex_22",
-        "ex_34"
+        "ex_34",
+        "ex_15"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/76be9a58cf04.mp3"
     },
@@ -1469,7 +1569,8 @@
         "ex_01",
         "ex_18",
         "ex_42",
-        "ex_16"
+        "ex_16",
+        "ex_43"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/9b9a809cedf1.mp3"
     }

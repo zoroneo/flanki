@@ -42,20 +42,20 @@
       "id": "unit-23-subjunctive-mood_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Giả định Mệnh lệnh):<br/>______ external auditor insisted that the accounting team revise the quarterly balance sheet immediately.",
+      "prompt": "Khởi động: The board recommended that every regional office ______ its safety protocol this month.",
       "options": [
-        "The",
-        "a"
+        "revise",
+        "revises"
       ],
-      "correctAnswer": "The",
+      "correctAnswer": "revise",
       "explanation": {
-        "translation": "Kiểm toán viên bên ngoài khăng khăng yêu cầu nhóm kế toán chỉnh sửa bảng cân đối quý ngay lập tức (yêu cầu thực hiện hành động -> dùng nguyên mẫu revise).",
-        "keySignal": "Áp dụng quy tắc: Giả định Mệnh lệnh",
-        "rule": "Diễn đạt yêu cầu, đề nghị hoặc tính cấp thiết hướng tới hành động cần thực hiện. Động từ sau 'that' bất biến ở dạng nguyên mẫu không 'to' (V_bare) hoặc 'be + V3/ed', không phụ thuộc chủ ngữ số ít hay thì quá khứ ở mệnh…",
-        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: The external auditor insisted that the accounting team revise the quarterly balance sheet immediately.",
+        "translation": "Hội đồng quản trị đã đề xuất rằng mỗi văn phòng khu vực phải sửa đổi quy trình an toàn trong tháng này.",
+        "keySignal": "Động từ giả định mệnh lệnh recommended that đứng trước chủ ngữ số ít every regional office.",
+        "rule": "Sau các động từ yêu cầu/đề xuất như recommend, require, demand, insist, động từ trong mệnh đề that luôn giữ nguyên mẫu không to (V_bare).",
+        "whyCorrect": "revise là động từ nguyên mẫu không to, bất biến dù chủ ngữ số ít hay động từ chính ở quá khứ.",
         "distractorBreakdown": {
-          "The": "Đúng cấu trúc \"Giả định Mệnh lệnh\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "revise": "Đúng: revise là động từ nguyên mẫu không to, bất biến dù chủ ngữ số ít hay động từ chính ở quá khứ.",
+          "revises": "Sai thể giả định: revises đã chia theo chủ ngữ số ít, vi phạm quy tắc giả định mệnh lệnh sau recommend that."
         }
       }
     },
@@ -63,20 +63,20 @@
       "id": "unit-23-subjunctive-mood_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Trần thuật Sự thật):<br/>______ external auditor insisted that the accounting team had followed every statutory regulation last quarter.",
+      "prompt": "Khởi động: The audit report showed that the warehouse ______ all shipments accurately last year.",
       "options": [
-        "a",
-        "The"
+        "recorded",
+        "record"
       ],
-      "correctAnswer": "The",
+      "correctAnswer": "recorded",
       "explanation": {
-        "translation": "Kiểm toán viên bên ngoài khẳng định rằng nhóm kế toán đã tuân thủ mọi quy định pháp luật vào quý trước (khẳng định sự việc đã xảy ra -> chia quá khứ hoàn thành had followed).",
-        "keySignal": "Áp dụng quy tắc: Trần thuật Sự thật",
-        "rule": "Diễn đạt sự thật, nhận định hoặc kết luận khách quan (mang nghĩa 'khẳng định rằng / cho thấy rằng', không phải 'yêu cầu làm'). Động từ sau 'that' chia thì bình thường theo chủ ngữ và quy tắc hòa hợp thì.",
-        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: The external auditor insisted that the accounting team had followed every statutory regulation last quarter.",
+        "translation": "Báo cáo kiểm toán cho thấy rằng nhà kho đã ghi nhận đầy đủ mọi lô hàng chính xác vào năm ngoái.",
+        "keySignal": "Động từ trần thuật showed that kèm trạng ngữ quá khứ last year (nêu sự thật, không phải yêu cầu).",
+        "rule": "Khi mệnh đề that diễn đạt sự thật hoặc kết luận khách quan (show, confirm, insist = khẳng định rằng), động từ chia thì bình thường theo thời gian thực.",
+        "whyCorrect": "recorded chia thì quá khứ đơn phù hợp với mốc thời gian last year trong câu trần thuật sự thật.",
         "distractorBreakdown": {
-          "The": "Đúng cấu trúc \"Trần thuật Sự thật\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "recorded": "Đúng: recorded chia thì quá khứ đơn phù hợp với mốc thời gian last year trong câu trần thuật sự thật.",
+          "record": "Sai ngữ cảnh: record nguyên mẫu chỉ dùng trong thể giả định mệnh lệnh (yêu cầu làm), không dùng cho câu trần thuật sự thật đã qua."
         }
       }
     },
@@ -84,20 +84,20 @@
       "id": "unit-23-subjunctive-mood_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Thể giả định – Cơ bản</b>: Với dấu hiệu <i>Động từ yêu cầu nghiêm ngặt insisted that và ý nghĩa cấm tiết lộ thông tin bảo mật.</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The finance director wishes the company ______ more staff during peak tax season.",
       "options": [
-        "not disclose",
-        "do not disclose"
+        "hired",
+        "hires"
       ],
-      "correctAnswer": "not disclose",
+      "correctAnswer": "hired",
       "explanation": {
-        "translation": "Trong buổi phổ biến định hướng, cán bộ tuân thủ nhấn mạnh yêu cầu các chuyên viên phân tích mới tuyển không được tiết lộ các thuật toán khách hàng độc quyền cho nhân sự không có…",
-        "keySignal": "Động từ yêu cầu nghiêm ngặt insisted that và ý nghĩa cấm tiết lộ thông tin bảo mật.",
-        "rule": "Phủ định của thể giả định đặt trực tiếp not trước động từ nguyên mẫu: S1 + V_trigger + that + S2 + not + V_bare .",
-        "whyCorrect": "'not disclose' tuân thủ chính xác công thức phủ định giả định ( not + V_bare ) mà không mượn trợ động từ.",
+        "translation": "Giám đốc tài chính ước rằng công ty có thuê thêm nhân sự trong mùa cao điểm thuế.",
+        "keySignal": "Động từ wish diễn tả mong muốn trái với thực tế hiện tại.",
+        "rule": "Câu ước (wish / if only) trái với thực tế hiện tại và cấu trúc It is high time + S đều lùi động từ về dạng quá khứ (V2/ed hoặc were).",
+        "whyCorrect": "hired là quá khứ giả định đúng cấu trúc S + wish + S + V2/ed cho điều ước hiện tại.",
         "distractorBreakdown": {
-          "not disclose": "'not disclose' tuân thủ chính xác công thức phủ định giả định ( not + V_bare ) mà không mượn trợ động từ.",
-          "do not disclose": "Không khớp với dấu hiệu \"Động từ yêu cầu nghiêm ngặt insisted that và ý nghĩa cấm tiết lộ thông tin bảo mật.\"."
+          "hired": "Đúng: hired là quá khứ giả định đúng cấu trúc S + wish + S + V2/ed cho điều ước hiện tại.",
+          "hires": "Sai thì giả định: hires (hiện tại đơn) không diễn tả được mong muốn trái với thực tế hiện tại sau wish."
         }
       }
     },
@@ -105,20 +105,20 @@
       "id": "unit-23-subjunctive-mood_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Thể giả định – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Động từ yêu cầu mạnh demanded that (đòi hỏi rằng).</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The new intern talks about the merger as if he ______ all the confidential details.",
       "options": [
-        "reimburses",
-        "reimburse"
+        "knew",
+        "knows"
       ],
-      "correctAnswer": "reimburse",
+      "correctAnswer": "knew",
       "explanation": {
-        "translation": "Sau đợt giao container bị chậm trễ, trưởng phòng quan hệ khách hàng của chúng tôi đã yêu cầu nhà thầu logistics hoàn trả toàn bộ phụ phí vận chuyển hỏa tốc.",
-        "keySignal": "Động từ yêu cầu mạnh demanded that (đòi hỏi rằng).",
-        "rule": "Sau động từ demand that , động từ trong mệnh đề phụ luôn ở dạng nguyên mẫu không to ( V_bare ) dù demand chia ở quá khứ.",
-        "whyCorrect": "'reimburse' giữ nguyên mẫu không to đúng chuẩn công thức demand that + S + V_bare .",
+        "translation": "Thực tập sinh mới nói về thương vụ sáp nhập như thể anh ấy biết mọi chi tiết bảo mật.",
+        "keySignal": "Liên từ giả định as if diễn tả tình huống không có thật ở hiện tại (thực tế thực tập sinh mới không nắm chi tiết bảo mật).",
+        "rule": "Sau as if / as though diễn đạt giả định trái với thực tế hiện tại, động từ lùi về quá khứ giả định (V2/ed hoặc were).",
+        "whyCorrect": "knew là quá khứ giả định đúng quy tắc sau as if khi sự việc không có thật ở hiện tại.",
         "distractorBreakdown": {
-          "reimburse": "'reimburse' giữ nguyên mẫu không to đúng chuẩn công thức demand that + S + V_bare .",
-          "reimburses": "Không khớp với dấu hiệu \"Động từ yêu cầu mạnh demanded that (đòi hỏi rằng).\"."
+          "knew": "Đúng: knew là quá khứ giả định đúng quy tắc sau as if khi sự việc không có thật ở hiện tại.",
+          "knows": "Sai thể giả định: knows là hiện tại đơn thực tế, không phù hợp sau as if khi giả định trái với hiện tại."
         }
       }
     },
@@ -601,6 +601,56 @@
           "not leave": "<b>Sai</b> thể bị động: Thiếu trợ động từ <code>be</code> và dùng sai phân từ bị động (<code>left</code>) cho chủ ngữ chỉ vật."
         }
       }
+    },
+    {
+      "id": "unit-23-subjunctive-mood_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Recent customer surveys strongly suggest that our faster delivery times _______ repeat orders significantly over the past six months.",
+      "options": [
+        "have boosted",
+        "boost",
+        "boosting",
+        "to boost"
+      ],
+      "correctAnswer": "have boosted",
+      "explanation": {
+        "translation": "Các khảo sát khách hàng gần đây cho thấy mạnh mẽ rằng thời gian giao hàng nhanh hơn của chúng tôi đã thúc đẩy đáng kể đơn đặt hàng lặp lại trong sáu tháng qua.",
+        "keySignal": "Chủ ngữ vô tri <b>Recent customer surveys</b> đi với <b>suggest that</b> + mốc hoàn tất <b>over the past six months</b> (mang nghĩa 'cho thấy rằng', không phải 'đề xuất phải làm').",
+        "rule": "Khi <code>suggest</code> mang nghĩa trần thuật sự thật/chỉ báo dữ liệu (chủ ngữ thường là khảo sát, báo cáo, số liệu), động từ sau <code>that</code> chia thì bình thường thay vì dùng giả định nguyên mẫu.",
+        "whyCorrect": "<b>have boosted</b> chia thì hiện tại hoàn thành khớp hoàn toàn với trạng ngữ thời gian <code>over the past six months</code> trong câu trần thuật sự thật.",
+        "distractorBreakdown": {
+          "have boosted": "Đúng: động từ chia thì bình thường khớp với dấu hiệu over the past six months.",
+          "boost": "Sai: bẫy giả định mệnh lệnh; chủ ngữ là khảo sát (surveys) nên suggest mang nghĩa 'cho thấy rằng' chứ không phải 'đề nghị làm'.",
+          "boosting": "Sai cấu trúc: mệnh đề sau that cần một động từ chia thì làm vị ngữ.",
+          "to boost": "Sai cấu trúc: không dùng to-V làm vị ngữ cho chủ ngữ our faster delivery times."
+        }
+      }
+    },
+    {
+      "id": "unit-23-subjunctive-mood_extra_02",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Ms. Cho reviewed the unfamiliar software interface as if she _______ it for years before joining our engineering team.",
+      "options": [
+        "had used",
+        "uses",
+        "will use",
+        "use"
+      ],
+      "correctAnswer": "had used",
+      "explanation": {
+        "translation": "Cô Cho xem qua giao diện phần mềm xa lạ như thể cô ấy đã sử dụng nó nhiều năm trước khi gia nhập đội kỹ thuật của chúng tôi.",
+        "keySignal": "Cấu trúc giả định <b>as if</b> đi kèm hành động trái với thực tế trước một mốc quá khứ (<b>reviewed ... for years before joining</b>).",
+        "rule": "Sau <code>as if / as though</code> diễn đạt tình huống giả định đã xảy ra (không có thật) trước một hành động quá khứ khác, động từ bắt buộc lùi về quá khứ hoàn thành (<code>had + V3/ed</code>).",
+        "whyCorrect": "<b>had used</b> đúng quy tắc lùi thì quá khứ hoàn thành cho giả định trái với sự thật quá khứ sau <code>as if</code>.",
+        "distractorBreakdown": {
+          "had used": "Đúng: quá khứ hoàn thành phù hợp với giả định trái thực tế trước mốc quá khứ reviewed.",
+          "uses": "Sai thì: hiện tại đơn không dùng cho giả định trái thực tế trong quá khứ.",
+          "will use": "Sai thì: tương lai đơn mâu thuẫn hoàn toàn với mốc before joining và nghĩa giả định.",
+          "use": "Sai dạng: nguyên mẫu không chia theo chủ ngữ she và sai quy tắc as if."
+        }
+      }
     }
   ],
   "microLessons": [
@@ -613,10 +663,11 @@
       "tip": "Diễn đạt yêu cầu, đề nghị hoặc tính cấp thiết hướng tới hành động cần thực hiện. Động từ sau 'that' bất biến ở dạng nguyên mẫu không 'to' (V_bare) hoặc 'be + V3/ed', không phụ…",
       "exerciseIds": [
         "unit-23-subjunctive-mood_w01_01",
+        "ex_01",
+        "ex_02",
         "ex_03",
-        "ex_05",
-        "ex_06",
-        "ex_12"
+        "ex_04",
+        "ex_05"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/2d485875f3dd.mp3"
     },
@@ -630,38 +681,38 @@
       "exerciseIds": [
         "unit-23-subjunctive-mood_w02_01",
         "ex_15",
-        "ex_01",
-        "ex_02"
+        "unit-23-subjunctive-mood_extra_01"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/5a62b44d0e2e.mp3"
     },
     {
       "id": "unit-23-subjunctive-mood-ml-03",
       "title": "Câu ước (Wish) & It is time / Would rather",
-      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Thể giả định.",
+      "summary": "Câu ước wish / if only, It is high time và would rather (hai chủ ngữ khác nhau) đều lùi động từ về quá khứ giả định (V2/ed hoặc were) cho hiện tại và had + V3/ed cho quá khứ.",
       "example": "Trong buổi phổ biến định hướng, cán bộ tuân thủ nhấn mạnh yêu cầu các chuyên viên phân tích mới tuyển không được tiết lộ các thuật toán khách hàng độc quyền cho nhân sự không có…",
       "exampleBreakdown": "Trong buổi phổ biến định hướng, cán bộ tuân thủ nhấn mạnh yêu cầu các chuyên viên phân tích mới tuyển không được tiết lộ các thuật toán khách hàng độc quyền cho nhân sự không có… · Dấu hiệu: Động từ yêu cầu nghiêm ngặt insisted that và ý nghĩa cấm tiết lộ thông tin bảo mật.",
       "tip": "Phủ định của thể giả định đặt trực tiếp not trước động từ nguyên mẫu: S1 + V_trigger + that + S2 + not + V_bare .",
       "exerciseIds": [
         "unit-23-subjunctive-mood_w03_01",
-        "ex_04",
-        "ex_07",
-        "ex_08"
+        "ex_11",
+        "ex_12",
+        "ex_13",
+        "ex_14",
+        "ex_19"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/af1a13332170.mp3"
     },
     {
       "id": "unit-23-subjunctive-mood-ml-04",
       "title": "Cấu trúc giả định As if / As though",
-      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Thể giả định.",
+      "summary": "Sau as if / as though diễn tả tình huống giả định không có thật, động từ lùi về quá khứ giả định (were cho mọi ngôi) ở hiện tại hoặc had + V3/ed cho quá khứ.",
       "example": "Sau đợt giao container bị chậm trễ, trưởng phòng quan hệ khách hàng của chúng tôi đã yêu cầu nhà thầu logistics hoàn trả toàn bộ phụ phí vận chuyển hỏa tốc.",
       "exampleBreakdown": "Sau đợt giao container bị chậm trễ, trưởng phòng quan hệ khách hàng của chúng tôi đã yêu cầu nhà thầu logistics hoàn trả toàn bộ phụ phí vận chuyển hỏa tốc. · Dấu hiệu: Động từ yêu cầu mạnh demanded that (đòi hỏi rằng).",
       "tip": "Sau động từ demand that , động từ trong mệnh đề phụ luôn ở dạng nguyên mẫu không to ( V_bare ) dù demand chia ở quá khứ.",
       "exerciseIds": [
         "unit-23-subjunctive-mood_w04_01",
-        "ex_09",
-        "ex_10",
-        "ex_11"
+        "ex_17",
+        "unit-23-subjunctive-mood_extra_02"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/8ad7e3a55433.mp3"
     }

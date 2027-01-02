@@ -45,20 +45,20 @@
       "id": "unit-03-nouns-and-demonstratives_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Danh từ đếm được):<br/>a pen, ______ articles, these candidates",
+      "prompt": "Khởi động: The HR department hired two new ______ to manage payroll processing.",
       "options": [
-        "many",
-        "much"
+        "assistants",
+        "assistant"
       ],
-      "correctAnswer": "many",
+      "correctAnswer": "assistants",
       "explanation": {
-        "translation": "Đếm được từng đơn vị; bắt buộc hòa hợp số ít hoặc số nhiều giữa từ hạn định, danh từ và động từ.",
-        "keySignal": "Áp dụng quy tắc: Danh từ đếm được",
-        "rule": "N ít có a/an, this/that, each/every đi kèm và không đứng trơ trọi một mình; N nhiều thêm -s/-es, đi với many, few, these/those + V nhiều.",
-        "whyCorrect": "Đáp án đúng là \"many\" theo mẫu câu: a pen, many articles, these candidates",
+        "translation": "Bộ phận nhân sự đã tuyển hai trợ lý mới để phụ trách xử lý bảng lương.",
+        "keySignal": "two new ______ (sau số từ số nhiều \"two\")",
+        "rule": "Danh từ đếm được số ít không đứng trơ trọi một mình và phải có a/an/the hoặc từ hạn định số ít; sau số đếm lớn hơn 1 (two, three...) bắt buộc dùng danh từ số nhiều có đuôi -s/-es.",
+        "whyCorrect": "Trước chỗ trống có số từ \"two\", nên danh từ đếm được phải ở dạng số nhiều \"assistants\".",
         "distractorBreakdown": {
-          "many": "Đúng cấu trúc \"Danh từ đếm được\".",
-          "much": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "assistants": "Đúng: danh từ đếm được số nhiều phù hợp với số từ \"two\".",
+          "assistant": "Sai: danh từ đếm được số ít không thể đi sau \"two\"."
         }
       }
     },
@@ -66,20 +66,20 @@
       "id": "unit-03-nouns-and-demonstratives_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Danh từ không đếm được):<br/>much money, little ______, this water",
+      "prompt": "Khởi động: We received useful ______ from our clients regarding the new mobile app.",
       "options": [
-        "inform",
-        "information"
+        "advice",
+        "advices"
       ],
-      "correctAnswer": "information",
+      "correctAnswer": "advice",
       "explanation": {
-        "translation": "Không tách đếm từng đơn vị; luôn chia động từ số ít kể cả khi đi sau most, none, all hoặc half.",
-        "keySignal": "Áp dụng quy tắc: Danh từ không đếm được",
-        "rule": "KHÔNG dùng a/an phía trước và KHÔNG thêm -s/-es phía sau; đi với much, (a) little, less, an amount of, this/that + V ít.",
-        "whyCorrect": "Đáp án đúng là \"information\" theo mẫu câu: much money, little information, this water",
+        "translation": "Chúng tôi đã nhận được những lời khuyên hữu ích từ khách hàng về ứng dụng di động mới.",
+        "keySignal": "đứng sau tính từ \"useful\", không có mạo từ a/an",
+        "rule": "Danh từ không đếm được KHÔNG dùng a/an phía trước và KHÔNG thêm đuôi -s/-es phía sau.",
+        "whyCorrect": "\"Advice\" là danh từ không đếm được nên tuyệt đối không thêm \"-s\" thành \"advices\".",
         "distractorBreakdown": {
-          "information": "Đúng cấu trúc \"Danh từ không đếm được\".",
-          "inform": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "advice": "Đúng: \"advice\" là danh từ không đếm được chuẩn xác.",
+          "advices": "Sai: danh từ không đếm được không bao giờ thêm đuôi \"-s\"."
         }
       }
     },
@@ -87,20 +87,20 @@
       "id": "unit-03-nouns-and-demonstratives_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Phân loại Danh từ</b>: Với dấu hiệu <i>hired local _______ to clean up</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The warranty terms in this contract are stricter than ______ in last year's agreement.",
       "options": [
-        "contractors",
-        "contract"
+        "those",
+        "that"
       ],
-      "correctAnswer": "contractors",
+      "correctAnswer": "those",
       "explanation": {
-        "translation": "Sở Công chính Rayville đã thuê các nhà thầu địa phương để dọn dẹp khu vực ven hồ.",
-        "keySignal": "hired local _______ to clean up",
-        "rule": "Danh từ đếm được số ít không đứng trơ trọi (thiếu a/an -> dùng số nhiều)",
-        "whyCorrect": "Sau cụm 'hired local' cần một danh từ chỉ người để làm tân ngữ cho động từ 'hire' (thuê). Vì phía trước không có mạo từ 'a' hoặc từ hạn định số ít, danh từ đếm được phải chia ở…",
+        "translation": "Các điều khoản bảo hành trong hợp đồng này nghiêm ngặt hơn những điều khoản trong thỏa thuận năm ngoái.",
+        "keySignal": "thay thế cho danh từ số nhiều \"The warranty terms\"",
+        "rule": "Trong cấu trúc so sánh: dùng \"that\" để thay cho danh từ số ít/không đếm được, và dùng \"those\" để thay cho danh từ đếm được số nhiều.",
+        "whyCorrect": "Chủ ngữ được đối chiếu là danh từ số nhiều \"The warranty terms\", nên đại từ chỉ định thay thế phải là \"those\".",
         "distractorBreakdown": {
-          "contractors": "Sau cụm 'hired local' cần một danh từ chỉ người để làm tân ngữ cho động từ 'hire' (thuê). Vì phía trước không có mạo từ 'a' hoặc từ hạn định số ít, danh từ đếm được phải chia ở…",
-          "contract": "Không khớp với dấu hiệu \"hired local _______ to clean up\"."
+          "those": "Đúng: \"those\" thay thế cho danh từ số nhiều \"The warranty terms\".",
+          "that": "Sai: \"that\" chỉ thay thế cho danh từ số ít hoặc không đếm được."
         }
       }
     },
@@ -108,20 +108,20 @@
       "id": "unit-03-nouns-and-demonstratives_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Lượng từ đi kèm Danh từ</b>: Với dấu hiệu <i>Danh từ đếm được số nhiều errors đứng ngay sau chỗ trống.</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Our branch has received ______ complaints about delivery delays this month.",
       "options": [
-        "less",
-        "fewer"
+        "many",
+        "much"
       ],
-      "correctAnswer": "fewer",
+      "correctAnswer": "many",
       "explanation": {
-        "translation": "Nhờ hệ thống lập hóa đơn tự động, đội ngũ kế toán của chúng ta đã mắc ít lỗi hơn trong quý ba.",
-        "keySignal": "Danh từ đếm được số nhiều errors đứng ngay sau chỗ trống.",
-        "rule": "Fewer / Many + N đếm được số nhiều ; Less / Much / A little + N không đếm được .",
-        "whyCorrect": "errors là danh từ đếm được số nhiều nên phải dùng fewer (\"ít hơn\") thay vì less .",
+        "translation": "Chi nhánh của chúng tôi đã nhận được nhiều phàn nàn về việc giao hàng chậm trong tháng này.",
+        "keySignal": "danh từ đếm được số nhiều \"complaints\" ngay sau chỗ trống",
+        "rule": "Dùng \"many / (a) few / fewer / several\" với danh từ đếm được số nhiều; dùng \"much / (a) little / less\" với danh từ không đếm được.",
+        "whyCorrect": "\"Complaints\" là danh từ đếm được số nhiều (có đuôi -s), nên đi với lượng từ \"many\".",
         "distractorBreakdown": {
-          "fewer": "errors là danh từ đếm được số nhiều nên phải dùng fewer (\"ít hơn\") thay vì less .",
-          "less": "Không khớp với dấu hiệu \"Danh từ đếm được số nhiều errors đứng ngay sau chỗ trống.\"."
+          "many": "Đúng: \"many\" đi với danh từ đếm được số nhiều \"complaints\".",
+          "much": "Sai: \"much\" chỉ đi với danh từ không đếm được."
         }
       }
     },
@@ -604,6 +604,30 @@
         }
       },
       "id": "ex_20"
+    },
+    {
+      "id": "unit-03-nouns-and-demonstratives_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Because there is very ______ funding left for research, the lab must postpone buying new instruments.",
+      "options": [
+        "little",
+        "few",
+        "many",
+        "several"
+      ],
+      "correctAnswer": "little",
+      "explanation": {
+        "translation": "Vì còn rất ít kinh phí cho nghiên cứu nên phòng thí nghiệm phải hoãn việc mua thiết bị mới.",
+        "keySignal": "is very ______ funding (động từ số ít \"is\" + danh từ không đếm được \"funding\")",
+        "rule": "Lượng từ \"little\" đi với danh từ không đếm được (chia động từ số ít) mang nghĩa \"rất ít, hầu như không đủ\"; ngược lại \"few/many/several\" chỉ đi với danh từ đếm được số nhiều.",
+        "whyCorrect": "\"Funding\" là danh từ không đếm được và động từ chia số ít \"is\", nên chọn \"little\".",
+        "distractorBreakdown": {
+          "few": "Chỉ đi với danh từ đếm được số nhiều, không đi với \"funding\".",
+          "many": "Chỉ đi với danh từ đếm được số nhiều, không đi với \"funding\".",
+          "several": "Chỉ đi với danh từ đếm được số nhiều, không đi với \"funding\"."
+        }
+      }
     }
   ],
   "microLessons": [
@@ -616,9 +640,10 @@
       "tip": "N ít có a/an, this/that, each/every đi kèm và không đứng trơ trọi một mình; N nhiều thêm -s/-es, đi với many, few, these/those + V nhiều.",
       "exerciseIds": [
         "unit-03-nouns-and-demonstratives_w01_01",
+        "ex_04",
+        "ex_08",
         "ex_09",
-        "ex_01",
-        "ex_07"
+        "ex_11"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/835ccbd18daf.mp3"
     },
@@ -631,25 +656,25 @@
       "tip": "KHÔNG dùng a/an phía trước và KHÔNG thêm -s/-es phía sau; đi với much, (a) little, less, an amount of, this/that + V ít.",
       "exerciseIds": [
         "unit-03-nouns-and-demonstratives_w02_01",
-        "ex_11",
-        "ex_13",
-        "ex_14"
+        "ex_05",
+        "ex_06",
+        "ex_07"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/10045950b4d6.mp3"
     },
     {
       "id": "unit-03-nouns-and-demonstratives-ml-03",
-      "title": "Phân loại Danh từ",
-      "summary": "• Danh từ đếm được (Countable) : gồm N số ít (có a/an hoặc từ hạn định đứng trước, không thêm -s/-es , không đứng trơ trọi một mình) và N số nhiều (thêm đuôi -s/-es ). • Danh từ không đếm được (Uncountable) : KHÔNG dùng a/an phía trước, KHÔNG thêm -s/-es phía sau (ví dụ: rain, water, sun, money )…",
+      "title": "Đại từ chỉ định (That / Those)",
+      "summary": "Dùng that (thay cho N số ít / không đếm được) và those (thay cho N số nhiều, đặc biệt trong cấu trúc those who + V số nhiều chỉ người và those which/that chỉ vật).",
       "example": "Sở Công chính Rayville đã thuê các nhà thầu địa phương để dọn dẹp khu vực ven hồ.",
       "exampleBreakdown": "Sở Công chính Rayville đã thuê các nhà thầu địa phương để dọn dẹp khu vực ven hồ. · Dấu hiệu: hired local _______ to clean up",
       "tip": "Danh từ đếm được số ít không đứng trơ trọi (thiếu a/an -> dùng số nhiều)",
       "exerciseIds": [
         "unit-03-nouns-and-demonstratives_w03_01",
-        "ex_04",
-        "ex_05",
-        "ex_06",
-        "ex_08"
+        "ex_01",
+        "ex_12",
+        "ex_14",
+        "ex_15"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/964d3b6b858c.mp3"
     },
@@ -662,10 +687,9 @@
       "tip": "Fewer / Many + N đếm được số nhiều ; Less / Much / A little + N không đếm được .",
       "exerciseIds": [
         "unit-03-nouns-and-demonstratives_w04_01",
-        "ex_10",
         "ex_02",
-        "ex_12",
-        "ex_03"
+        "ex_10",
+        "unit-03-nouns-and-demonstratives_extra_01"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/917c74e5ec1f.mp3"
     }

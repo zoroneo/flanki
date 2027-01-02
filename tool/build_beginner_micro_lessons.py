@@ -492,7 +492,7 @@ def _build_standalone_warmup(
         "type": "choice",
         "difficulty": "recognition",
         "prompt": (
-            f"Nhận diện nhanh chủ điểm <b>{html.escape(title)}</b>: "
+            f"Khởi động (<b>{html.escape(title)}</b>): "
             f"Với dấu hiệu <i>{html.escape(signal)}</i>, dạng từ/đáp án nào đúng?"
         ),
         "options": opts,

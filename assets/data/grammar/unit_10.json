@@ -48,20 +48,20 @@
       "id": "unit-10-word-form-verbs-adjectives_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Động từ thường (Action Verb) + ADV):<br/>He works very ______ . / Contracts have only been partially completed.",
+      "prompt": "Khởi động: The technician inspected the wiring ______ before turning on the power.",
       "options": [
-        "carefully",
-        "careful"
+        "thoroughly",
+        "thorough"
       ],
-      "correctAnswer": "carefully",
+      "correctAnswer": "thoroughly",
       "explanation": {
-        "translation": "Anh ấy làm việc rất cẩn thận. / Các hợp đồng mới chỉ hoàn thành một phần.",
-        "keySignal": "Áp dụng quy tắc: Động từ thường (Action Verb) + ADV",
-        "rule": "Động từ thường diễn tả hành động cần Trạng từ (-ly) bổ nghĩa. Trong cụm bị động hoặc hoàn thành ( be / have been + Adv + V-ed/V3 ), từ kẹp giữa cũng phải là Trạng từ bổ nghĩa cho phân từ.",
-        "whyCorrect": "Đáp án đúng là \"carefully\" theo mẫu câu: He works very carefully . / Contracts have only been partially completed.",
+        "translation": "Kỹ thuật viên đã kiểm tra kỹ lưỡng hệ thống dây điện trước khi bật nguồn.",
+        "keySignal": "inspected the wiring ______ (bổ nghĩa cho động từ thường \"inspected\")",
+        "rule": "Động từ thường (action verb) cần trạng từ (-ly) bổ nghĩa cho cách thức thực hiện hành động.",
+        "whyCorrect": "\"thoroughly\" là trạng từ bổ nghĩa cho động từ \"inspected\".",
         "distractorBreakdown": {
-          "carefully": "Đúng cấu trúc \"Động từ thường (Action Verb) + ADV\".",
-          "careful": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "thoroughly": "Đúng vì trạng từ đuôi -ly bổ nghĩa cho động từ thường.",
+          "thorough": "Sai vì \"thorough\" là tính từ, không dùng để bổ nghĩa cho động từ thường \"inspected\"."
         }
       }
     },
@@ -69,20 +69,20 @@
       "id": "unit-10-word-form-verbs-adjectives_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (12 Động từ trạng thái (V thái) + ADJ):<br/>She looks very careful . / The contract will become ______ immediately.",
+      "prompt": "Khởi động: The new policy will keep the approval process ______ for every team.",
       "options": [
-        "effectively",
-        "effective"
+        "simple",
+        "simply"
       ],
-      "correctAnswer": "effective",
+      "correctAnswer": "simple",
       "explanation": {
-        "translation": "Cô ấy trông rất cẩn thận. / Hợp đồng sẽ trở nên có hiệu lực ngay lập tức.",
-        "keySignal": "Áp dụng quy tắc: 12 Động từ trạng thái (V thái) + ADJ",
-        "rule": "12 V thái ( be, become, feel, seem, remain, keep, make, find, appear, look, go, prove ) nối chủ ngữ với Tính từ gốc (hoặc V thái + O + ADJ ), không dùng Trạng từ.",
-        "whyCorrect": "Đáp án đúng là \"effective\" theo mẫu câu: She looks very careful . / The contract will become effective immediately.",
+        "translation": "Chính sách mới sẽ giữ cho quy trình phê duyệt đơn giản đối với mọi nhóm.",
+        "keySignal": "keep the approval process ______ (cấu trúc động từ trạng thái keep + tân ngữ + tính từ)",
+        "rule": "Sau các động từ trạng thái (be, become, seem, remain, keep, make, find, appear) dùng tính từ gốc, không dùng trạng từ.",
+        "whyCorrect": "\"simple\" là tính từ mô tả trạng thái của \"the approval process\" sau \"keep\".",
         "distractorBreakdown": {
-          "effective": "Đúng cấu trúc \"12 Động từ trạng thái (V thái) + ADJ\".",
-          "effectively": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "simple": "Đúng vì cấu trúc chuẩn là \"keep + tân ngữ + tính từ\".",
+          "simply": "Sai vì \"simply\" là trạng từ, không dùng làm bổ ngữ sau \"keep + tân ngữ\"."
         }
       }
     },
@@ -90,20 +90,20 @@
       "id": "unit-10-word-form-verbs-adjectives_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Dạng Động từ (Verb) với To-be &amp; Ngoại động từ</b>: Với dấu hiệu <i>Keeping your customers fully ______ depends on</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The updated software is ______ with both Windows and macOS.",
       "options": [
-        "satisfied",
-        "satisfies"
+        "compatible",
+        "compatibly"
       ],
-      "correctAnswer": "satisfied",
+      "correctAnswer": "compatible",
       "explanation": {
-        "translation": "Việc giữ cho khách hàng của bạn hoàn toàn hài lòng phụ thuộc vào khả năng giải quyết khiếu nại một cách chuyên nghiệp.",
-        "keySignal": "Keeping your customers fully ______ depends on",
-        "rule": "Cấu trúc keep + O + Adj & Phân biệt tính từ -ed/-ing: tính từ đuôi -ed chỉ cảm xúc/trạng thái của người ('customers').",
-        "whyCorrect": "Áp dụng cấu trúc 'keep + O + (Adv) + Adj', với tân ngữ chỉ người 'your customers', dùng tính từ đuôi '-ed' để diễn tả cảm xúc của khách hàng -> 'satisfied'.",
+        "translation": "Phần mềm cập nhật tương thích với cả Windows và macOS.",
+        "keySignal": "is ______ with (động từ to be + tính từ chỉ tính chất)",
+        "rule": "Sau động từ to be dùng tính từ để mô tả trạng thái hoặc tính chất của chủ ngữ.",
+        "whyCorrect": "\"compatible\" là tính từ đứng sau \"is\" và đi với giới từ \"with\".",
         "distractorBreakdown": {
-          "satisfied": "Áp dụng cấu trúc 'keep + O + (Adv) + Adj', với tân ngữ chỉ người 'your customers', dùng tính từ đuôi '-ed' để diễn tả cảm xúc của khách hàng -> 'satisfied'.",
-          "satisfies": "Không khớp với dấu hiệu \"Keeping your customers fully ______ depends on\"."
+          "compatible": "Đúng vì \"compatible\" là tính từ phù hợp sau động từ to be.",
+          "compatibly": "Sai vì \"compatibly\" là trạng từ, không dùng làm bổ ngữ trực tiếp sau to be."
         }
       }
     },
@@ -111,20 +111,20 @@
       "id": "unit-10-word-form-verbs-adjectives_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Nguyên tắc ưu tiên chọn Tính từ</b>: Với dấu hiệu <i>found it ________ to use</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The attendees felt ______ after listening to the keynote speech.",
       "options": [
-        "conveniences",
-        "convenient"
+        "inspired",
+        "inspiring"
       ],
-      "correctAnswer": "convenient",
+      "correctAnswer": "inspired",
       "explanation": {
-        "translation": "Phản hồi ban đầu từ những người mua sớm điện thoại di động Sunbell XC2 cho thấy họ thấy nó thuận tiện để sử dụng.",
-        "keySignal": "found it ________ to use",
-        "rule": "Cấu trúc với động từ 'find': find + O (it) + Adj (+ to V), dùng tính từ để đánh giá tính chất của tân ngữ.",
-        "whyCorrect": "Áp dụng cấu trúc 'find + tân ngữ (it) + tính từ', chọn tính từ 'convenient' (thuận tiện).",
+        "translation": "Những người tham dự cảm thấy được truyền cảm hứng sau khi nghe bài phát biểu chính.",
+        "keySignal": "The attendees felt ______ (chỉ cảm xúc của người tham dự)",
+        "rule": "Tính từ đuôi -ed mô tả cảm xúc hoặc trạng thái của người chịu tác động; tính từ đuôi -ing mô tả tính chất của sự vật/người gây ra cảm xúc.",
+        "whyCorrect": "\"attendees\" (người tham dự) là người cảm nhận nên chọn tính từ đuôi \"-ed\": \"inspired\".",
         "distractorBreakdown": {
-          "convenient": "Áp dụng cấu trúc 'find + tân ngữ (it) + tính từ', chọn tính từ 'convenient' (thuận tiện).",
-          "conveniences": "Không khớp với dấu hiệu \"found it ________ to use\"."
+          "inspired": "Đúng vì \"inspired\" mô tả cảm xúc được truyền cảm hứng của người nghe.",
+          "inspiring": "Sai vì \"inspiring\" dùng để mô tả tính chất truyền cảm hứng của sự vật (ví dụ: \"an inspiring speech\")."
         }
       }
     },
@@ -132,20 +132,20 @@
       "id": "unit-10-word-form-verbs-adjectives_w05_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>3 Vị trí của Tính từ</b>: Với dấu hiệu <i>at an ______ price</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The hotel offers ______ rooms near the city center.",
       "options": [
-        "affordable",
-        "affords"
+        "spacious",
+        "space"
       ],
-      "correctAnswer": "affordable",
+      "correctAnswer": "spacious",
       "explanation": {
-        "translation": "Bác sĩ Wu cung cấp cho bệnh nhân dịch vụ chăm sóc nha khoa xuất sắc với mức giá phải chăng.",
-        "keySignal": "at an ______ price",
-        "rule": "Vị trí giữa mạo từ (a/an/the) và danh từ cần một tính từ bổ nghĩa: Mạo từ + Adj + Noun.",
-        "whyCorrect": "Chỗ trống nằm giữa mạo từ 'an' và danh từ 'price', cần tính từ 'affordable' (phải chăng, hợp túi tiền).",
+        "translation": "Khách sạn cung cấp các phòng rộng rãi gần trung tâm thành phố.",
+        "keySignal": "offers ______ rooms (đứng ngay trước danh từ \"rooms\")",
+        "rule": "Vị trí ngay trước danh từ cần một tính từ bổ nghĩa cho danh từ đó (Adj + N).",
+        "whyCorrect": "\"spacious\" là tính từ mô tả đặc điểm của danh từ \"rooms\".",
         "distractorBreakdown": {
-          "affordable": "Chỗ trống nằm giữa mạo từ 'an' và danh từ 'price', cần tính từ 'affordable' (phải chăng, hợp túi tiền).",
-          "affords": "Không khớp với dấu hiệu \"at an ______ price\"."
+          "spacious": "Đúng vì \"spacious\" là tính từ đứng trước danh từ \"rooms\".",
+          "space": "Sai vì \"space\" là danh từ, không diễn đạt nghĩa \"rộng rãi\" như tính từ bổ nghĩa."
         }
       }
     },
@@ -1108,6 +1108,56 @@
         }
       },
       "id": "ex_40"
+    },
+    {
+      "id": "unit-10-word-form-verbs-adjectives_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "Please review the revised shipping schedule ______ before confirming any customer orders.",
+      "options": [
+        "care",
+        "careful",
+        "carefully",
+        "caring"
+      ],
+      "correctAnswer": "carefully",
+      "explanation": {
+        "translation": "Vui lòng xem xét kỹ lịch trình giao hàng đã chỉnh sửa trước khi xác nhận bất kỳ đơn hàng nào của khách.",
+        "keySignal": "review the revised shipping schedule ______ (bổ nghĩa cho động từ thường \"review\")",
+        "rule": "Sau cụm động từ + tân ngữ hoàn chỉnh, dùng trạng từ (-ly) để bổ nghĩa cho cách thức thực hiện động từ thường.",
+        "whyCorrect": "\"carefully\" là trạng từ bổ nghĩa cho động từ \"review\".",
+        "distractorBreakdown": {
+          "care": "Sai vì \"care\" là danh từ/động từ, không bổ nghĩa cho động từ \"review\".",
+          "careful": "Sai vì \"careful\" là tính từ, không bổ nghĩa cho động từ thường.",
+          "carefully": "Đúng vì trạng từ đuôi -ly bổ nghĩa cho hành động \"review\".",
+          "caring": "Sai vì \"caring\" là tính từ mang nghĩa chu đáo/ân cần, sai từ loại và nghĩa."
+        }
+      }
+    },
+    {
+      "id": "unit-10-word-form-verbs-adjectives_extra_02",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "All updated safety procedures have been ______ communicated to warehouse staff.",
+      "options": [
+        "clear",
+        "clearly",
+        "clarity",
+        "clearness"
+      ],
+      "correctAnswer": "clearly",
+      "explanation": {
+        "translation": "Tất cả các quy trình an toàn cập nhật đã được truyền đạt rõ ràng đến nhân viên kho.",
+        "keySignal": "have been ______ communicated (vị trí kẹp giữa trợ động từ \"have been\" và phân từ \"communicated\")",
+        "rule": "Trong cụm bị động hoàn thành (have been + Adv + V3/ed), từ kẹp giữa phải là trạng từ (-ly) để bổ nghĩa cho phân từ phía sau.",
+        "whyCorrect": "\"clearly\" là trạng từ đứng giữa \"have been\" và \"communicated\".",
+        "distractorBreakdown": {
+          "clear": "Sai vì tính từ không đứng kẹp giữa \"have been\" và quá khứ phân từ để bổ nghĩa động từ.",
+          "clearly": "Đúng vì trạng từ \"clearly\" bổ nghĩa cho quá khứ phân từ \"communicated\".",
+          "clarity": "Sai vì đây là danh từ, sai vị trí ngữ pháp.",
+          "clearness": "Sai vì đây là danh từ, sai vị trí ngữ pháp."
+        }
+      }
     }
   ],
   "microLessons": [
@@ -1120,9 +1170,8 @@
       "tip": "Động từ thường diễn tả hành động cần Trạng từ (-ly) bổ nghĩa. Trong cụm bị động hoặc hoàn thành ( be / have been + Adv + V-ed/V3 ), từ kẹp giữa cũng phải là Trạng từ bổ nghĩa cho…",
       "exerciseIds": [
         "unit-10-word-form-verbs-adjectives_w01_01",
-        "ex_01",
-        "ex_02",
-        "ex_04"
+        "unit-10-word-form-verbs-adjectives_extra_01",
+        "unit-10-word-form-verbs-adjectives_extra_02"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/9027ac6ecde9.mp3"
     },
@@ -1135,9 +1184,11 @@
       "tip": "12 V thái ( be, become, feel, seem, remain, keep, make, find, appear, look, go, prove ) nối chủ ngữ với Tính từ gốc (hoặc V thái + O + ADJ ), không dùng Trạng từ.",
       "exerciseIds": [
         "unit-10-word-form-verbs-adjectives_w02_01",
-        "ex_05",
-        "ex_07",
-        "ex_08"
+        "ex_02",
+        "ex_04",
+        "ex_19",
+        "ex_37",
+        "ex_39"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/1c5583bd4eb4.mp3"
     },
@@ -1150,10 +1201,11 @@
       "tip": "Cấu trúc keep + O + Adj & Phân biệt tính từ -ed/-ing: tính từ đuôi -ed chỉ cảm xúc/trạng thái của người ('customers').",
       "exerciseIds": [
         "unit-10-word-form-verbs-adjectives_w03_01",
-        "ex_03",
-        "ex_17",
+        "ex_05",
         "ex_20",
-        "ex_31"
+        "ex_31",
+        "ex_40",
+        "ex_14"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/301b629c27ed.mp3"
     },
@@ -1166,9 +1218,11 @@
       "tip": "Cấu trúc với động từ 'find': find + O (it) + Adj (+ to V), dùng tính từ để đánh giá tính chất của tân ngữ.",
       "exerciseIds": [
         "unit-10-word-form-verbs-adjectives_w04_01",
+        "ex_03",
+        "ex_35",
         "ex_09",
-        "ex_10",
-        "ex_11"
+        "ex_38",
+        "ex_36"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/debb6cfa729b.mp3"
     },
@@ -1181,7 +1235,9 @@
       "tip": "Vị trí giữa mạo từ (a/an/the) và danh từ cần một tính từ bổ nghĩa: Mạo từ + Adj + Noun.",
       "exerciseIds": [
         "unit-10-word-form-verbs-adjectives_w05_01",
+        "ex_01",
         "ex_06",
+        "ex_10",
         "ex_12",
         "ex_13"
       ],

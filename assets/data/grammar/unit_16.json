@@ -27,20 +27,20 @@
       "id": "unit-16-listening-part-2_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Bạn nghe câu hỏi: \"When is the shipment arriving?\" — Câu trả lời nào đúng trọng tâm?",
+      "prompt": "Bạn nghe câu hỏi: \"Did you book the flight to Tokyo?\" — Câu trả lời nào tránh được bẫy lặp từ?",
       "options": [
-        "Next Monday morning.",
-        "By cargo ship."
+        "Yes, I confirmed it this morning.",
+        "That book is on the top shelf."
       ],
-      "correctAnswer": "Next Monday morning.",
+      "correctAnswer": "Yes, I confirmed it this morning.",
       "explanation": {
-        "translation": "Khi nào lô hàng tới? — Sáng thứ Hai tuần tới.",
-        "keySignal": "Từ để hỏi When luôn hỏi về mốc thời gian.",
-        "rule": "Nghe rõ từ để hỏi đầu câu (When → thời gian, How → cách thức).",
-        "whyCorrect": "Chọn \"Next Monday morning.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "translation": "Bạn đã đặt vé bay đi Tokyo chưa? — Rồi, tôi đã xác nhận vào sáng nay.",
+        "keySignal": "Động từ 'book' (đặt vé) trong câu hỏi dễ bị nhầm với danh từ 'book' (quyển sách) ở đáp án bẫy.",
+        "rule": "Trong TOEIC Part 2, phương án lặp lại đúng từ khóa nhưng đổi nghĩa/ngữ cảnh thường là bẫy; đáp án đúng thường dùng từ đồng nghĩa (book → confirmed).",
+        "whyCorrect": "Chọn \"Yes, I confirmed it this morning.\" vì trả lời đúng ý đặt vé mà không rơi vào bẫy lặp từ 'book'.",
         "distractorBreakdown": {
-          "Next Monday morning.": "Đúng trọng tâm ngữ cảnh nghe.",
-          "By cargo ship.": "Dễ gây nhầm nhưng sai bản chất: Từ để hỏi When luôn hỏi về mốc thời gian."
+          "Yes, I confirmed it this morning.": "Đúng — trả lời đúng câu hỏi Yes/No bằng từ đồng nghĩa tự nhiên (confirmed).",
+          "That book is on the top shelf.": "Bẫy lặp từ/từ đa nghĩa: 'book' ở câu hỏi là động từ (đặt chỗ), không phải quyển sách."
         }
       }
     },
@@ -48,20 +48,20 @@
       "id": "unit-16-listening-part-2_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Bạn nghe câu hỏi: \"Where should I leave the signed contract?\" — Đáp án nào hợp lý?",
+      "prompt": "Bạn nghe câu hỏi: \"Where should I leave the signed contract?\" — Đáp án nào đúng trọng tâm?",
       "options": [
-        "Before five o'clock.",
-        "On the receptionist's desk."
+        "On the receptionist's desk.",
+        "Before five o'clock."
       ],
       "correctAnswer": "On the receptionist's desk.",
       "explanation": {
-        "translation": "Tôi nên để hợp đồng đã ký ở đâu? — Trên bàn lễ tân.",
-        "keySignal": "Where hỏi về nơi chốn / vị trí.",
-        "rule": "Loại ngay đáp án trả lời về thời gian hoặc có Yes/No với câu hỏi Wh-.",
-        "whyCorrect": "Chọn \"On the receptionist's desk.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "translation": "Tôi nên để bản hợp đồng đã ký ở đâu? — Trên bàn lễ tân.",
+        "keySignal": "Từ để hỏi 'Where' ở đầu câu hỏi về nơi chốn/vị trí.",
+        "rule": "Câu hỏi 'Where' đòi hỏi thông tin vị trí hoặc địa điểm; loại ngay đáp án trả lời về thời gian (dành cho 'When').",
+        "whyCorrect": "Chọn \"On the receptionist's desk.\" vì chỉ đúng vị trí đặt hợp đồng.",
         "distractorBreakdown": {
-          "On the receptionist's desk.": "Đúng trọng tâm ngữ cảnh nghe.",
-          "Before five o'clock.": "Dễ gây nhầm nhưng sai bản chất: Where hỏi về nơi chốn / vị trí."
+          "On the receptionist's desk.": "Đúng — trả lời trực tiếp địa điểm cho câu hỏi 'Where'.",
+          "Before five o'clock.": "Sai trọng tâm — đây là mốc thời gian cho câu hỏi 'When', không phải nơi chốn."
         }
       }
     },
@@ -69,20 +69,20 @@
       "id": "unit-16-listening-part-2_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Bạn nghe câu hỏi: \"Who organized the client workshop?\" — Câu trả lời nào phù hợp?",
+      "prompt": "Bạn nghe câu hỏi: \"Why was the morning meeting postponed?\" — Câu trả lời nào phù hợp nhất?",
       "options": [
-        "Ms. Lin from Marketing.",
+        "The manager's flight was delayed.",
         "In Conference Room B."
       ],
-      "correctAnswer": "Ms. Lin from Marketing.",
+      "correctAnswer": "The manager's flight was delayed.",
       "explanation": {
-        "translation": "Ai đã tổ chức hội thảo khách hàng? — Cô Lin bên phòng Marketing.",
-        "keySignal": "Who hỏi về người, bộ phận hoặc chức danh.",
-        "rule": "Ngoài tên riêng, TOEIC Part 2 hay trả lời bằng tên phòng ban hoặc chức vụ.",
-        "whyCorrect": "Chọn \"Ms. Lin from Marketing.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "translation": "Tại sao cuộc họp buổi sáng bị hoãn? — Chuyến bay của quản lý bị trễ.",
+        "keySignal": "Từ để hỏi 'Why' hỏi về nguyên nhân/lý do, nhưng đáp án không nhất thiết phải bắt đầu bằng 'Because'.",
+        "rule": "Với câu hỏi 'Why', đáp án đúng trong Part 2 thường nêu trực tiếp nguyên nhân một cách gián tiếp (không có 'Because').",
+        "whyCorrect": "Chọn \"The manager's flight was delayed.\" vì giải thích hợp lý nguyên nhân hoãn cuộc họp.",
         "distractorBreakdown": {
-          "Ms. Lin from Marketing.": "Đúng trọng tâm ngữ cảnh nghe.",
-          "In Conference Room B.": "Dễ gây nhầm nhưng sai bản chất: Who hỏi về người, bộ phận hoặc chức danh."
+          "The manager's flight was delayed.": "Đúng — câu trả lời gián tiếp nêu rõ lý do cuộc họp bị hoãn.",
+          "In Conference Room B.": "Sai trọng tâm — chỉ địa điểm (cho câu hỏi 'Where'), không nêu lý do."
         }
       }
     },
@@ -90,20 +90,20 @@
       "id": "unit-16-listening-part-2_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Bạn nghe câu hỏi Yes/No: \"Did you receive the updated invoice?\" — Đáp án tự nhiên là?",
+      "prompt": "Bạn nghe câu hỏi: \"Should we ship the order by air or by sea?\" — Đáp án nào tự nhiên?",
       "options": [
-        "At the main entrance.",
-        "Yes, it arrived this morning."
+        "Neither—let's use ground freight.",
+        "Yes, we should."
       ],
-      "correctAnswer": "Yes, it arrived this morning.",
+      "correctAnswer": "Neither—let's use ground freight.",
       "explanation": {
-        "translation": "Bạn đã nhận hóa đơn mới chưa? — Rồi, sáng nay tới nơi.",
-        "keySignal": "Câu hỏi Did you... là câu hỏi Yes/No xác nhận thông tin.",
-        "rule": "Tránh chọn câu lặp lại từ giống trong câu hỏi nhưng lạc nghĩa.",
-        "whyCorrect": "Chọn \"Yes, it arrived this morning.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "translation": "Chúng ta nên gửi đơn hàng bằng đường hàng không hay đường biển? — Không cái nào cả, hãy dùng vận tải đường bộ.",
+        "keySignal": "Câu hỏi có 'or' (lựa chọn A hay B) không được trả lời bằng Yes hoặc No.",
+        "rule": "Với câu hỏi lựa chọn 'A or B', loại ngay đáp án bắt đầu bằng 'Yes/No'; đáp án đúng có thể chọn A, chọn B, chọn cả hai hoặc từ chối cả hai ('Neither...').",
+        "whyCorrect": "Chọn \"Neither—let's use ground freight.\" vì phản hồi đúng bản chất câu hỏi lựa chọn và đề xuất phương án thay thế.",
         "distractorBreakdown": {
-          "Yes, it arrived this morning.": "Đúng trọng tâm ngữ cảnh nghe.",
-          "At the main entrance.": "Dễ gây nhầm nhưng sai bản chất: Câu hỏi Did you... là câu hỏi Yes/No xác nhận thông tin."
+          "Neither—let's use ground freight.": "Đúng — câu trả lời lựa chọn tự nhiên, bác bỏ cả hai phương án và đưa gợi ý khác.",
+          "Yes, we should.": "Sai — câu hỏi lựa chọn có 'or' tuyệt đối không trả lời bằng Yes/No."
         }
       }
     },
@@ -111,20 +111,20 @@
       "id": "unit-16-listening-part-2_w05_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Bạn nghe câu hỏi lựa chọn: \"Would you prefer tea or coffee?\" — Đáp án nào đúng?",
+      "prompt": "Bạn nghe câu hỏi đuôi: \"The budget report is due today, isn't it?\" — Câu trả lời nào chính xác?",
       "options": [
-        "Coffee, please.",
-        "Yes, I would."
+        "Yes, by five o'clock.",
+        "At the main office."
       ],
-      "correctAnswer": "Coffee, please.",
+      "correctAnswer": "Yes, by five o'clock.",
       "explanation": {
-        "translation": "Bạn thích trà hay cà phê? — Cho tôi cà phê.",
-        "keySignal": "Câu hỏi có \"or\" (lựa chọn) không trả lời Yes/No.",
-        "rule": "Hễ nghe \"A or B\", loại ngay đáp án mở đầu bằng Yes/No.",
-        "whyCorrect": "Chọn \"Coffee, please.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "translation": "Báo cáo ngân sách đến hạn hôm nay phải không? — Đúng rồi, trước năm giờ.",
+        "keySignal": "Cấu trúc câu hỏi đuôi '..., isn't it?' dùng để xác nhận thông tin giống câu hỏi Yes/No.",
+        "rule": "Câu hỏi đuôi (Tag question) xác nhận sự thật và thời hạn, nên thường đáp lại bằng Yes/No kèm chi tiết xác nhận hoặc đính chính.",
+        "whyCorrect": "Chọn \"Yes, by five o'clock.\" vì xác nhận đúng hạn nộp báo cáo.",
         "distractorBreakdown": {
-          "Coffee, please.": "Đúng trọng tâm ngữ cảnh nghe.",
-          "Yes, I would.": "Dễ gây nhầm nhưng sai bản chất: Câu hỏi có \"or\" (lựa chọn) không trả lời Yes/No."
+          "Yes, by five o'clock.": "Đúng — xác nhận câu hỏi đuôi và bổ sung mốc thời gian cụ thể.",
+          "At the main office.": "Sai trọng tâm — chỉ địa điểm, không xác nhận hay đính chính hạn nộp."
         }
       }
     },
@@ -811,10 +811,11 @@
       "tip": "Nghe rõ từ để hỏi đầu câu (When → thời gian, How → cách thức).",
       "exerciseIds": [
         "unit-16-listening-part-2_w01_01",
+        "ex_01",
         "ex_18",
-        "ex_09",
-        "ex_08",
-        "ex_01"
+        "ex_25",
+        "ex_27",
+        "ex_14"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/6bb89234dc4d.mp3"
     },
@@ -827,10 +828,11 @@
       "tip": "Loại ngay đáp án trả lời về thời gian hoặc có Yes/No với câu hỏi Wh-.",
       "exerciseIds": [
         "unit-16-listening-part-2_w02_01",
-        "ex_17",
-        "ex_12",
-        "ex_26",
-        "ex_13"
+        "ex_02",
+        "ex_03",
+        "ex_08",
+        "ex_15",
+        "ex_16"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/cd483541eab6.mp3"
     },
@@ -843,9 +845,11 @@
       "tip": "Ngoài tên riêng, TOEIC Part 2 hay trả lời bằng tên phòng ban hoặc chức vụ.",
       "exerciseIds": [
         "unit-16-listening-part-2_w03_01",
-        "ex_02",
-        "ex_03",
-        "ex_04"
+        "ex_13",
+        "ex_06",
+        "ex_24",
+        "ex_26",
+        "ex_28"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/1bbb2961980a.mp3"
     },
@@ -858,9 +862,11 @@
       "tip": "Tránh chọn câu lặp lại từ giống trong câu hỏi nhưng lạc nghĩa.",
       "exerciseIds": [
         "unit-16-listening-part-2_w04_01",
-        "ex_05",
-        "ex_06",
-        "ex_07"
+        "ex_07",
+        "ex_09",
+        "ex_10",
+        "ex_19",
+        "ex_23"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/c2cece83d9ad.mp3"
     },
@@ -873,9 +879,11 @@
       "tip": "Hễ nghe \"A or B\", loại ngay đáp án mở đầu bằng Yes/No.",
       "exerciseIds": [
         "unit-16-listening-part-2_w05_01",
-        "ex_10",
+        "ex_04",
+        "ex_05",
         "ex_11",
-        "ex_14"
+        "ex_17",
+        "ex_21"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/98b2c4d899c5.mp3"
     }

@@ -42,20 +42,20 @@
       "id": "unit-21-parallel-structure_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Chuỗi Động từ Song hành):<br/>______ team will review drafts, revise budgets, and submit reports.",
+      "prompt": "Khởi động: The sales team will draft the proposal, review the budget, and ______ the final schedule.",
       "options": [
-        "The",
-        "a"
+        "finalize",
+        "finalizing"
       ],
-      "correctAnswer": "The",
+      "correctAnswer": "finalize",
       "explanation": {
-        "translation": "Các hành động ngang hàng cùng chịu sự chi phối của 1 trợ động từ ( will ) hoặc to chung đầu chuỗi.",
-        "keySignal": "Áp dụng quy tắc: Chuỗi Động từ Song hành",
-        "rule": "Các động từ dùng chung 1 trợ động từ ( will / must / can / has ) hoặc dấu hiệu to đầu chuỗi phải giữ nguyên hình thái gốc ( V_bare hoặc V3/ed ), được phép tỉnh lược to ở vế sau nhưng tuyệt đối không đổi sang V-ing .",
-        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: The team will review drafts, revise budgets, and submit reports.",
+        "translation": "Đội bán hàng sẽ soạn thảo đề xuất, rà soát ngân sách và chốt lịch trình cuối cùng.",
+        "keySignal": "Chuỗi 3 động từ dùng chung trợ động từ will: will draft..., review..., and ______.",
+        "rule": "Các động từ dùng chung trợ động từ will nối bằng and phải cùng ở dạng nguyên mẫu không to (will V1, V2, and V3).",
+        "whyCorrect": "finalize là động từ nguyên mẫu không to, song song với draft và review sau will.",
         "distractorBreakdown": {
-          "The": "Đúng cấu trúc \"Chuỗi Động từ Song hành\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "finalize": "Đúng: finalize là động từ nguyên mẫu không to, song song với draft và review sau will.",
+          "finalizing": "Sai dạng động từ: finalizing (V-ing) phá vỡ cấu trúc song song với hai động từ nguyên mẫu draft và review."
         }
       }
     },
@@ -63,20 +63,20 @@
       "id": "unit-21-parallel-structure_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Chuỗi Danh động từ Song hành</b>: Với dấu hiệu <i>Chuỗi 3 V-ing chỉ cách thức sau giới từ by : by installing..., upgrading..., and ...</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The company lowered energy costs by upgrading machinery and ______ shift schedules.",
       "options": [
-        "convert",
-        "converting"
+        "adjusting",
+        "adjust"
       ],
-      "correctAnswer": "converting",
+      "correctAnswer": "adjusting",
       "explanation": {
-        "translation": "GreenGrid Energy đã giảm khí thải nhà máy bằng cách lắp đặt tấm pin mặt trời, nâng cấp hệ thống HVAC và chuyển đổi đội xe giao hàng sang xe điện.",
-        "keySignal": "Chuỗi 3 V-ing chỉ cách thức sau giới từ by : by installing..., upgrading..., and ...",
-        "rule": "Khi liệt kê chuỗi hành động đứng sau giới từ chỉ phương thức by , mọi thành phần nối bằng and phải giữ dạng V-ing .",
-        "whyCorrect": "converting là danh động từ ( V-ing ), hoàn thiện chuỗi hành động song hành installing , upgrading , converting sau giới từ by .",
+        "translation": "Công ty đã giảm chi phí năng lượng bằng cách nâng cấp máy móc và điều chỉnh lịch ca làm việc.",
+        "keySignal": "Giới từ by đi với chuỗi danh động từ: by upgrading ... and ______.",
+        "rule": "Sau giới từ (by, for, of, on...), mọi hành động nối bằng and phải cùng giữ dạng danh động từ V-ing.",
+        "whyCorrect": "adjusting (V-ing) song song trực tiếp với upgrading sau giới từ by.",
         "distractorBreakdown": {
-          "converting": "converting là danh động từ ( V-ing ), hoàn thiện chuỗi hành động song hành installing , upgrading , converting sau giới từ by .",
-          "convert": "Không khớp với dấu hiệu \"Chuỗi 3 V-ing chỉ cách thức sau giới từ by : by installing..., upgrading..., and ...\"."
+          "adjusting": "Đúng: adjusting (V-ing) song song trực tiếp với upgrading sau giới từ by.",
+          "adjust": "Sai dạng động từ: adjust là nguyên mẫu không to, không song song với upgrading sau giới từ by."
         }
       }
     },
@@ -84,20 +84,20 @@
       "id": "unit-21-parallel-structure_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Cấu trúc song song – Cơ bản</b>: Với dấu hiệu <i>Chuỗi danh từ nối bằng and sau giới từ regarding : workplace safety, data privacy, and ...</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The new policy applies neither to temporary interns ______ to visiting consultants.",
       "options": [
-        "confidentiality",
-        "confidential"
+        "nor",
+        "or"
       ],
-      "correctAnswer": "confidentiality",
+      "correctAnswer": "nor",
       "explanation": {
-        "translation": "Sổ tay nhân viên sửa đổi nêu rõ các chính sách về an toàn nơi làm việc, bảo mật dữ liệu và tính bảo mật thông tin.",
-        "keySignal": "Chuỗi danh từ nối bằng and sau giới từ regarding : workplace safety, data privacy, and ...",
-        "rule": "Liên từ đẳng lập and nối các thành phần cùng từ loại; hai vế trước là cụm danh từ nên chỗ trống bắt buộc là danh từ.",
-        "whyCorrect": "confidentiality là danh từ ('tính bảo mật'), hoàn toàn song song về từ loại với hai cụm danh từ workplace safety và data privacy .",
+        "translation": "Chính sách mới không áp dụng cho thực tập sinh tạm thời cũng không áp dụng cho chuyên gia tư vấn đến thăm.",
+        "keySignal": "Liên từ tương quan phủ định mở đầu bằng neither.",
+        "rule": "Cặp liên từ tương quan bắt buộc đi đúng bộ: both ... and, either ... or, neither ... nor, not only ... but also.",
+        "whyCorrect": "nor đi cặp cố định với neither để nối hai cụm giới từ ngang hàng.",
         "distractorBreakdown": {
-          "confidentiality": "confidentiality là danh từ ('tính bảo mật'), hoàn toàn song song về từ loại với hai cụm danh từ workplace safety và data privacy .",
-          "confidential": "Không khớp với dấu hiệu \"Chuỗi danh từ nối bằng and sau giới từ regarding : workplace safety, data privacy, and ...\"."
+          "nor": "Đúng: nor đi cặp cố định với neither để nối hai cụm giới từ ngang hàng.",
+          "or": "Sai liên từ cặp: or đi với either, không dùng cặp với neither."
         }
       }
     },
@@ -105,20 +105,20 @@
       "id": "unit-21-parallel-structure_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Cấu trúc song song – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Cụm focused on optimizing ... and ... user authentication .</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Updating the inventory software is faster than ______ every box manually.",
       "options": [
-        "simplify",
-        "simplifying"
+        "counting",
+        "count"
       ],
-      "correctAnswer": "simplifying",
+      "correctAnswer": "counting",
       "explanation": {
-        "translation": "Trước khi ra mắt ứng dụng ngân hàng di động, bộ phận kỹ thuật đã tập trung vào việc tối ưu hóa tốc độ tải và đơn giản hóa quy trình xác thực người dùng.",
-        "keySignal": "Cụm focused on optimizing ... and ... user authentication .",
-        "rule": "Sau giới từ ( on ), các hành động nối với nhau bằng and bắt buộc cùng chia ở dạng danh động từ V-ing .",
-        "whyCorrect": "simplifying là danh động từ ( V-ing ) đi kèm tân ngữ user authentication , song hành chuẩn xác với optimizing load speed sau giới từ on .",
+        "translation": "Cập nhật phần mềm tồn kho nhanh hơn việc kiểm đếm từng thùng hàng bằng tay.",
+        "keySignal": "Cấu trúc so sánh hơn giữa hai hành động: Updating ... is faster than ______.",
+        "rule": "Trong câu so sánh với than, hai hành động đối chiếu ở hai vế bắt buộc giữ cùng hình thái (V-ing với V-ing).",
+        "whyCorrect": "counting (V-ing) song song hoàn toàn với danh động từ Updating ở đầu câu.",
         "distractorBreakdown": {
-          "simplifying": "simplifying là danh động từ ( V-ing ) đi kèm tân ngữ user authentication , song hành chuẩn xác với optimizing load speed sau giới từ on .",
-          "simplify": "Không khớp với dấu hiệu \"Cụm focused on optimizing ... and ... user authentication .\"."
+          "counting": "Đúng: counting (V-ing) song song hoàn toàn với danh động từ Updating ở đầu câu.",
+          "count": "Sai dạng động từ: count nguyên mẫu không song song với Updating (V-ing) ở vế so sánh trước."
         }
       }
     },
@@ -613,10 +613,10 @@
       "tip": "Các động từ dùng chung 1 trợ động từ ( will / must / can / has ) hoặc dấu hiệu to đầu chuỗi phải giữ nguyên hình thái gốc ( V_bare hoặc V3/ed ), được phép tỉnh lược to ở vế sau…",
       "exerciseIds": [
         "unit-21-parallel-structure_w01_01",
+        "ex_04",
+        "ex_06",
         "ex_07",
-        "ex_20",
-        "ex_03",
-        "ex_06"
+        "ex_20"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/351d2c269533.mp3"
     },
@@ -629,9 +629,9 @@
       "tip": "Khi liệt kê chuỗi hành động đứng sau giới từ chỉ phương thức by , mọi thành phần nối bằng and phải giữ dạng V-ing .",
       "exerciseIds": [
         "unit-21-parallel-structure_w02_01",
+        "ex_05",
         "ex_12",
         "ex_13",
-        "ex_17",
         "ex_18"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/47d013079c2e.mp3"
@@ -639,30 +639,32 @@
     {
       "id": "unit-21-parallel-structure-ml-03",
       "title": "Liên từ cặp đối xứng (both / either / neither)",
-      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Cấu trúc song song.",
+      "summary": "Các cặp liên từ tương quan both...and, either...or, neither...nor, not only...but also yêu cầu hai thành phần đứng sau mỗi vế phải cùng từ loại, cấu trúc và giới từ đi kèm.",
       "example": "Sổ tay nhân viên sửa đổi nêu rõ các chính sách về an toàn nơi làm việc, bảo mật dữ liệu và tính bảo mật thông tin.",
       "exampleBreakdown": "Sổ tay nhân viên sửa đổi nêu rõ các chính sách về an toàn nơi làm việc, bảo mật dữ liệu và tính bảo mật thông tin. · Dấu hiệu: Chuỗi danh từ nối bằng and sau giới từ regarding : workplace safety, data privacy, and ...",
       "tip": "Liên từ đẳng lập and nối các thành phần cùng từ loại; hai vế trước là cụm danh từ nên chỗ trống bắt buộc là danh từ.",
       "exerciseIds": [
         "unit-21-parallel-structure_w03_01",
-        "ex_01",
-        "ex_02",
-        "ex_04"
+        "ex_08",
+        "ex_09",
+        "ex_10",
+        "ex_15",
+        "ex_19"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/f0b3e028689f.mp3"
     },
     {
       "id": "unit-21-parallel-structure-ml-04",
       "title": "Cấu trúc song song trong câu so sánh",
-      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Cấu trúc song song.",
+      "summary": "Trong câu so sánh với than, hai hành động hoặc đối tượng được đối chiếu phải tương đương nhau về hình thái (V-ing với V-ing; that of cho danh từ số ít và those of cho danh từ số nhiều).",
       "example": "Trước khi ra mắt ứng dụng ngân hàng di động, bộ phận kỹ thuật đã tập trung vào việc tối ưu hóa tốc độ tải và đơn giản hóa quy trình xác thực người dùng.",
       "exampleBreakdown": "Trước khi ra mắt ứng dụng ngân hàng di động, bộ phận kỹ thuật đã tập trung vào việc tối ưu hóa tốc độ tải và đơn giản hóa quy trình xác thực người dùng. · Dấu hiệu: Cụm focused on optimizing ... and ... user authentication .",
       "tip": "Sau giới từ ( on ), các hành động nối với nhau bằng and bắt buộc cùng chia ở dạng danh động từ V-ing .",
       "exerciseIds": [
         "unit-21-parallel-structure_w04_01",
-        "ex_05",
-        "ex_08",
-        "ex_09"
+        "ex_14",
+        "ex_16",
+        "ex_17"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/32191ffe2784.mp3"
     }

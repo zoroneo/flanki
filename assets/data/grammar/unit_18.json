@@ -42,20 +42,20 @@
       "id": "unit-18-articles_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (A / An (Mạo từ bất định)):<br/>Please attach ______ receipt to your monthly expense report.",
+      "prompt": "Khởi động: Please attach ______ copy of your receipt to the travel expense report.",
       "options": [
         "a",
         "an"
       ],
       "correctAnswer": "a",
       "explanation": {
-        "translation": "Vui lòng đính kèm một hóa đơn vào báo cáo chi phí hàng tháng (bất kỳ hóa đơn hợp lệ nào, không chỉ đích danh một tờ cụ thể).",
-        "keySignal": "Áp dụng quy tắc: A / An (Mạo từ bất định)",
-        "rule": "Chỉ đi với danh từ đếm được số ít; dùng khi nhắc lần đầu, chỉ một đơn vị bất kỳ hoặc nghề nghiệp/chức danh chung, người nghe chưa xác định được cá thể nào cụ thể.",
-        "whyCorrect": "Đáp án đúng là \"a\" theo mẫu câu: Please attach a receipt to your monthly expense report.",
+        "translation": "Vui lòng đính kèm một bản sao biên lai vào báo cáo chi phí công tác.",
+        "keySignal": "Danh từ đếm được số ít 'copy' bắt đầu bằng âm phụ âm /k/.",
+        "rule": "Mạo từ bất định 'a' đứng trước danh từ đếm được số ít bắt đầu bằng âm phụ âm; 'an' đứng trước âm nguyên âm.",
+        "whyCorrect": "Chọn 'a' vì 'copy' nhắc lần đầu, là danh từ đếm được số ít và bắt đầu bằng âm phụ âm /k/.",
         "distractorBreakdown": {
-          "a": "Đúng cấu trúc \"A / An (Mạo từ bất định)\".",
-          "an": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "a": "Đúng — dùng 'a' trước âm phụ âm /k/ của 'copy'.",
+          "an": "Sai — 'an' chỉ dùng trước âm nguyên âm."
         }
       }
     },
@@ -63,20 +63,20 @@
       "id": "unit-18-articles_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (The (Mạo từ xác định)):<br/>Please attach ______ receipt from yesterday&#x27;s client dinner.",
+      "prompt": "Khởi động: Please send me ______ invoice from yesterday's client dinner.",
       "options": [
         "a",
         "the"
       ],
       "correctAnswer": "the",
       "explanation": {
-        "translation": "Vui lòng đính kèm tờ hóa đơn của bữa tối tiếp khách hôm qua (đối tượng cụ thể đã được xác định rõ qua cụm giới từ phía sau).",
-        "keySignal": "Áp dụng quy tắc: The (Mạo từ xác định)",
-        "rule": "Đi được với mọi loại danh từ (số ít, số nhiều, không đếm được); dùng khi đối tượng đã được xác định qua ngữ cảnh, nhắc lại lần hai, cụm bổ nghĩa phía sau hoặc mang tính duy nhất.",
-        "whyCorrect": "Đáp án đúng là \"the\" theo mẫu câu: Please attach the receipt from yesterday's client dinner.",
+        "translation": "Vui lòng gửi cho tôi hóa đơn từ bữa tối với khách hàng hôm qua.",
+        "keySignal": "Danh từ 'invoice' đã được xác định cụ thể bởi cụm 'from yesterday's client dinner'.",
+        "rule": "Dùng mạo từ xác định 'the' khi người nghe biết rõ đối tượng nào đang được nhắc tới nhờ cụm bổ nghĩa phía sau.",
+        "whyCorrect": "Chọn 'the' vì đây là hóa đơn cụ thể của bữa tối hôm qua, không phải một hóa đơn bất kỳ.",
         "distractorBreakdown": {
-          "the": "Đúng cấu trúc \"The (Mạo từ xác định)\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "the": "Đúng — 'the' dùng cho danh từ đã xác định cụ thể qua ngữ cảnh/cụm giới từ theo sau.",
+          "a": "Sai — 'a' dùng cho đối tượng bất kỳ chưa xác định."
         }
       }
     },
@@ -84,20 +84,20 @@
       "id": "unit-18-articles_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Mạo từ – Cơ bản</b>: Với dấu hiệu <i>Danh từ chỉ đơn vị thời gian hour đứng ngay trước later than scheduled .</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: All project updates should be sent by ______ before noon.",
       "options": [
-        "an",
-        "a"
+        "email",
+        "an email"
       ],
-      "correctAnswer": "an",
+      "correctAnswer": "email",
       "explanation": {
-        "translation": "Do công trình thi công cao tốc dày đặc gần cảng, chuyến hàng vận tải đã đến muộn hơn một giờ so với lịch trình.",
-        "keySignal": "Danh từ chỉ đơn vị thời gian hour đứng ngay trước later than scheduled .",
-        "rule": "Các từ có âm h câm ở đầu ( hour, honor, honest, heir ) bắt đầu bằng âm nguyên âm nên luôn đi kèm an .",
-        "whyCorrect": "\"hour\" có chữ \"h\" câm, phát âm là /ˈaʊər/, và trong cụm chỉ mức chênh lệch thời gian \"an hour later\", đáp án đúng là an .",
+        "translation": "Mọi cập nhật dự án nên được gửi qua email trước buổi trưa.",
+        "keySignal": "Giới từ chỉ phương thức liên lạc 'by' đứng ngay trước chỗ trống.",
+        "rule": "Sau 'by' khi chỉ phương tiện hoặc kênh liên lạc nói chung (by email, by phone, by train, by air), không dùng mạo từ.",
+        "whyCorrect": "Chọn 'email' vì cụm cố định 'by email' áp dụng quy tắc không dùng mạo từ.",
         "distractorBreakdown": {
-          "an": "\"hour\" có chữ \"h\" câm, phát âm là /ˈaʊər/, và trong cụm chỉ mức chênh lệch thời gian \"an hour later\", đáp án đúng là an .",
-          "a": "Không khớp với dấu hiệu \"Danh từ chỉ đơn vị thời gian hour đứng ngay trước later than scheduled .\"."
+          "email": "Đúng — cụm cố định chỉ kênh liên lạc 'by email' không có mạo từ.",
+          "an email": "Sai — không chèn mạo từ 'an' vào giữa 'by' và danh từ chỉ phương thức."
         }
       }
     },
@@ -105,20 +105,20 @@
       "id": "unit-18-articles_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Mạo từ – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Giới từ chỉ phương thức liên lạc by đứng ngay trước chỗ trống.</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: The firm hired ______ to redesign its corporate website.",
       "options": [
-        "an email",
-        "email"
+        "a skilled designer",
+        "skilled designer"
       ],
-      "correctAnswer": "email",
+      "correctAnswer": "a skilled designer",
       "explanation": {
-        "translation": "Mọi thay đổi về lịch trình phải được xác nhận bằng văn bản qua email ít nhất 48 giờ trước giờ khởi hành.",
-        "keySignal": "Giới từ chỉ phương thức liên lạc by đứng ngay trước chỗ trống.",
-        "rule": "Sau giới từ by khi chỉ phương thức giao thông hoặc kênh truyền tin nói chung ( by email, by phone, by train, by air ), áp dụng Zero Article (không dùng mạo từ).",
-        "whyCorrect": "Cụm chuẩn xác trong giao tiếp công sở chỉ phương thức liên lạc là \"by email\" (không mạo từ), nên chọn email .",
+        "translation": "Công ty đã thuê một nhà thiết kế lành nghề để thiết kế lại trang web doanh nghiệp.",
+        "keySignal": "Danh từ đếm được số ít 'designer' bắt buộc phải có mạo từ đứng trước cụm tính từ bổ nghĩa.",
+        "rule": "Một danh từ đếm được số ít không bao giờ đứng trơ trọi; ngay cả khi có tính từ đứng trước (skilled), vẫn phải khóa mạo từ (a/an/the).",
+        "whyCorrect": "Chọn 'a skilled designer' vì 'designer' là danh từ đếm được số ít nên cần mạo từ 'a'.",
         "distractorBreakdown": {
-          "email": "Cụm chuẩn xác trong giao tiếp công sở chỉ phương thức liên lạc là \"by email\" (không mạo từ), nên chọn email .",
-          "an email": "Không khớp với dấu hiệu \"Giới từ chỉ phương thức liên lạc by đứng ngay trước chỗ trống.\"."
+          "a skilled designer": "Đúng — khóa mạo từ 'a' trước danh từ đếm được số ít có tính từ bổ nghĩa.",
+          "skilled designer": "Sai — danh từ đếm được số ít không thể đứng thiếu mạo từ."
         }
       }
     },
@@ -601,6 +601,31 @@
           "Japaneses": "Sai hình thái từ: Từ \"Japanese\" không thêm đuôi \"-s\" dù chỉ ngôn ngữ hay người Nhật."
         }
       }
+    },
+    {
+      "id": "unit-18-articles_extra_01",
+      "type": "choice",
+      "difficulty": "toeic",
+      "prompt": "The board of directors will appoint <u>_______</u> to oversee the company's new European division.",
+      "options": [
+        "an experienced director",
+        "experienced director",
+        "a experienced director",
+        "an experienced directors"
+      ],
+      "correctAnswer": "an experienced director",
+      "explanation": {
+        "translation": "Hội đồng quản trị sẽ bổ nhiệm một giám đốc giàu kinh nghiệm để phụ trách bộ phận mới tại châu Âu.",
+        "keySignal": "Danh từ đếm được số ít 'director' đứng sau tính từ bắt đầu bằng âm nguyên âm 'experienced' (/ɪkˈspɪriənst/).",
+        "rule": "Danh từ đếm được số ít bắt buộc phải có mạo từ đứng trước; chọn 'a' hay 'an' dựa vào âm đầu của từ đứng ngay sát sau mạo từ (experienced → âm /ɪ/ → dùng 'an').",
+        "whyCorrect": "Chọn 'an experienced director' vì vừa đáp ứng quy tắc khóa mạo từ cho danh từ đếm được số ít, vừa đúng âm nguyên âm của 'experienced'.",
+        "distractorBreakdown": {
+          "an experienced director": "Đúng — có mạo từ 'an' khớp âm nguyên âm /ɪ/ và danh từ số ít 'director'.",
+          "experienced director": "Sai — thiếu mạo từ trước danh từ đếm được số ít.",
+          "a experienced director": "Sai — 'experienced' bắt đầu bằng âm nguyên âm nên phải dùng 'an', không phải 'a'.",
+          "an experienced directors": "Sai — mạo từ 'an' không bao giờ đi với danh từ số nhiều 'directors'."
+        }
+      }
     }
   ],
   "microLessons": [
@@ -614,9 +639,10 @@
       "exerciseIds": [
         "unit-18-articles_w01_01",
         "ex_01",
-        "ex_15",
-        "ex_19",
-        "ex_02"
+        "ex_02",
+        "ex_03",
+        "ex_04",
+        "ex_10"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/e5c6272d7783.mp3"
     },
@@ -629,10 +655,11 @@
       "tip": "Đi được với mọi loại danh từ (số ít, số nhiều, không đếm được); dùng khi đối tượng đã được xác định qua ngữ cảnh, nhắc lại lần hai, cụm bổ nghĩa phía sau hoặc mang tính duy nhất.",
       "exerciseIds": [
         "unit-18-articles_w02_01",
-        "ex_13",
+        "ex_05",
+        "ex_07",
         "ex_08",
-        "ex_03",
-        "ex_05"
+        "ex_12",
+        "ex_18"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/64676f552c6e.mp3"
     },
@@ -645,9 +672,11 @@
       "tip": "Các từ có âm h câm ở đầu ( hour, honor, honest, heir ) bắt đầu bằng âm nguyên âm nên luôn đi kèm an .",
       "exerciseIds": [
         "unit-18-articles_w03_01",
-        "ex_04",
         "ex_06",
-        "ex_07"
+        "ex_09",
+        "ex_11",
+        "ex_14",
+        "ex_20"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/eff7e8d38a25.mp3"
     },
@@ -660,9 +689,9 @@
       "tip": "Sau giới từ by khi chỉ phương thức giao thông hoặc kênh truyền tin nói chung ( by email, by phone, by train, by air ), áp dụng Zero Article (không dùng mạo từ).",
       "exerciseIds": [
         "unit-18-articles_w04_01",
-        "ex_09",
-        "ex_10",
-        "ex_11"
+        "ex_13",
+        "ex_19",
+        "unit-18-articles_extra_01"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/250a0ecf5139.mp3"
     }

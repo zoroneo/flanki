@@ -42,20 +42,20 @@
       "id": "unit-17-modal-verbs-and-perfect_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Modal + V-bare (Hiện tại / Tương lai)</b>: Với dấu hiệu <i>Động từ khuyết thiếu must đứng ngay trước chỗ trống và cụm tân ngữ their revised budget proposals…</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Every manager must ______ the updated safety protocol before Friday.",
       "options": [
-        "submit",
-        "to submit"
+        "review",
+        "to review"
       ],
-      "correctAnswer": "submit",
+      "correctAnswer": "review",
       "explanation": {
-        "translation": "Tất cả trưởng bộ phận phải nộp các đề xuất ngân sách đã chỉnh sửa cho ủy ban tài chính trước 5:00 chiều thứ Sáu.",
-        "keySignal": "Động từ khuyết thiếu must đứng ngay trước chỗ trống và cụm tân ngữ their revised budget proposals…",
-        "rule": "Quy tắc hình thái bất biến (Zero-Inflection): S + modal verb + V-bare + O .",
-        "whyCorrect": "Chỗ trống đứng ngay sau động từ khuyết thiếu must và phía sau có tân ngữ trực tiếp nên cần động từ nguyên mẫu không to ở thể chủ động: submit .",
+        "translation": "Mọi quản lý phải xem xét quy trình an toàn cập nhật trước thứ Sáu.",
+        "keySignal": "Động từ khuyết thiếu 'must' đứng ngay trước chỗ trống.",
+        "rule": "Sau động từ khuyết thiếu (must, should, can, will, may...) luôn dùng động từ nguyên mẫu không 'to' (V-bare).",
+        "whyCorrect": "Chọn 'review' vì động từ theo sau 'must' luôn giữ nguyên mẫu không 'to'.",
         "distractorBreakdown": {
-          "submit": "Chỗ trống đứng ngay sau động từ khuyết thiếu must và phía sau có tân ngữ trực tiếp nên cần động từ nguyên mẫu không to ở thể chủ động: submit .",
-          "to submit": "Không khớp với dấu hiệu \"Động từ khuyết thiếu must đứng ngay trước chỗ trống và cụm tân ngữ their revised budget proposals…\"."
+          "review": "Đúng — dạng nguyên mẫu không 'to' bắt buộc sau động từ khuyết thiếu 'must'.",
+          "to review": "Sai — không bao giờ dùng 'to V' trực tiếp sau 'must'."
         }
       }
     },
@@ -63,20 +63,20 @@
       "id": "unit-17-modal-verbs-and-perfect_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Modal + have + V3/ed (Quá khứ)):<br/>&#x27;______ intern must have forgotten to attach the invoice.&#x27;",
+      "prompt": "Khởi động: The shipment never arrived; the courier must have ______ the package to the wrong warehouse.",
       "options": [
-        "a",
-        "The"
+        "delivered",
+        "deliver"
       ],
-      "correctAnswer": "The",
+      "correctAnswer": "delivered",
       "explanation": {
-        "translation": "Suy đoán chắc chắn việc đã xảy ra rồi trong quá khứ dựa trên dấu vết hiện có.",
-        "keySignal": "Áp dụng quy tắc: Modal + have + V3/ed (Quá khứ)",
-        "rule": "Suy đoán logic dựa trên bằng chứng hoặc đánh giá, nuối tiếc hành động đã diễn ra (hoặc bị bỏ lỡ) trong quá khứ.",
-        "whyCorrect": "Đáp án đúng là \"The\" theo mẫu câu: 'The intern must have forgotten to attach the invoice.'",
+        "translation": "Lô hàng chưa bao giờ tới; đơn vị giao hàng hẳn đã giao nhầm kiện hàng đến kho khác.",
+        "keySignal": "Cụm suy đoán quá khứ 'must have' đứng ngay trước chỗ trống.",
+        "rule": "Cấu trúc suy đoán quá khứ (Modal + have + V3/ed) bắt buộc dùng quá khứ phân từ (V3/ed) sau 'have'.",
+        "whyCorrect": "Chọn 'delivered' vì đi đúng công thức 'must have + V3/ed' để suy đoán chắc chắn việc đã xảy ra trong quá khứ.",
         "distractorBreakdown": {
-          "The": "Đúng cấu trúc \"Modal + have + V3/ed (Quá khứ)\".",
-          "a": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "delivered": "Đúng — quá khứ phân từ (V3/ed) hoàn thành cấu trúc suy đoán quá khứ 'must have + V3/ed'.",
+          "deliver": "Sai — sau 'must have' không dùng động từ nguyên mẫu."
         }
       }
     },
@@ -84,20 +84,20 @@
       "id": "unit-17-modal-verbs-and-perfect_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Động từ khuyết thiếu &amp; Suy đoán quá khứ – Cơ bản</b>: Với dấu hiệu <i>Tình huống khẩn cấp The shipping deadline is in two hours và lời cảnh báo hậu quả to avoid port…</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Employees ______ share their login passwords with anyone outside the IT department.",
       "options": [
-        "had better",
-        "would rather to"
+        "must not",
+        "do not have to"
       ],
-      "correctAnswer": "had better",
+      "correctAnswer": "must not",
       "explanation": {
-        "translation": "Hạn chót giao hàng chỉ còn hai tiếng nữa, vì vậy đội ngũ kho bãi nên hoàn tất ngay giấy tờ hải quan để tránh bị chậm trễ tại cảng.",
-        "keySignal": "Tình huống khẩn cấp The shipping deadline is in two hours và lời cảnh báo hậu quả to avoid port…",
-        "rule": "Lời khuyên khẩn thiết kèm cảnh báo hậu quả: S + had better + V-bare (nên làm ngay kẻo gặp rắc rối).",
-        "whyCorrect": "Cụm bán khuyết thiếu had better đi với động từ nguyên mẫu không to ('finalize') để đưa ra khuyến nghị khẩn cấp nhằm tránh hậu quả xấu ('port delays').",
+        "translation": "Nhân viên không được chia sẻ mật khẩu đăng nhập với bất kỳ ai ngoài phòng công nghệ thông tin.",
+        "keySignal": "Ngữ cảnh bảo mật nội bộ ('share their login passwords with anyone outside the IT department') thể hiện sự cấm đoán.",
+        "rule": "Phân biệt rõ: 'must not' = cấm đoán tuyệt đối; 'do not have to' = không bắt buộc (được miễn).",
+        "whyCorrect": "Chọn 'must not' vì chia sẻ mật khẩu ra ngoài là hành vi bị nghiêm cấm theo quy định bảo mật.",
         "distractorBreakdown": {
-          "had better": "Cụm bán khuyết thiếu had better đi với động từ nguyên mẫu không to ('finalize') để đưa ra khuyến nghị khẩn cấp nhằm tránh hậu quả xấu ('port delays').",
-          "would rather to": "Không khớp với dấu hiệu \"Tình huống khẩn cấp The shipping deadline is in two hours và lời cảnh báo hậu quả to avoid port…\"."
+          "must not": "Đúng — diễn tả sự cấm đoán nghiêm ngặt trong nội quy an ninh.",
+          "do not have to": "Sai nghĩa — mang nghĩa 'không bắt buộc phải chia sẻ' (nghe như vẫn được phép chia sẻ nếu muốn)."
         }
       }
     },
@@ -105,20 +105,20 @@
       "id": "unit-17-modal-verbs-and-perfect_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Động từ khuyết thiếu &amp; Suy đoán quá khứ – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Liên từ nhượng bộ với sự cố cụ thể trong quá khứ Although the main power grid failed during the…</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Mr. Lee was in Tokyo all day yesterday, so he ______ signed the contract in Seoul.",
       "options": [
-        "could",
-        "were able to"
+        "couldn't have",
+        "should have"
       ],
-      "correctAnswer": "were able to",
+      "correctAnswer": "couldn't have",
       "explanation": {
-        "translation": "Mặc dù lưới điện chính bị sập trong buổi ra mắt sản phẩm, các kỹ thuật viên tại hiện trường vẫn xoay xở khôi phục được máy phát điện dự phòng trong vòng mười phút.",
-        "keySignal": "Liên từ nhượng bộ với sự cố cụ thể trong quá khứ Although the main power grid failed during the…",
-        "rule": "Nỗ lực thành công trong tình huống cụ thể ở quá khứ: Dùng was/were able to + V-bare (tương đương managed to + V ), không dùng could ở thể khẳng định.",
-        "whyCorrect": "Đây là một sự cố có thật trong quá khứ và nhóm kỹ thuật viên (số nhiều: 'technicians') đã nỗ lực khắc phục thành công trong một lần cụ thể, nên bắt buộc dùng were able to .",
+        "translation": "Ông Lee đã ở Tokyo cả ngày hôm qua, nên ông ấy không thể nào đã ký hợp đồng ở Seoul.",
+        "keySignal": "Bằng chứng ngoại phạm ('was in Tokyo all day yesterday') đối lập với hành động ('signed the contract in Seoul').",
+        "rule": "Dùng 'can't / couldn't have + V3/ed' để suy đoán một việc chắc chắn không thể xảy ra trong quá khứ.",
+        "whyCorrect": "Chọn \"couldn't have\" vì ông Lee đang ở Tokyo nên việc ký hợp đồng ở Seoul là bất khả thi.",
         "distractorBreakdown": {
-          "were able to": "Đây là một sự cố có thật trong quá khứ và nhóm kỹ thuật viên (số nhiều: 'technicians') đã nỗ lực khắc phục thành công trong một lần cụ thể, nên bắt buộc dùng were able to .",
-          "could": "Không khớp với dấu hiệu \"Liên từ nhượng bộ với sự cố cụ thể trong quá khứ Although the main power grid failed during the…\"."
+          "couldn't have": "Đúng — diễn tả suy đoán phủ định chắc chắn (bất khả thi) dựa trên bằng chứng quá khứ.",
+          "should have": "Sai nghĩa — 'should have signed' mang nghĩa 'đáng lẽ nên ký', mâu thuẫn với ngữ cảnh ngoại phạm."
         }
       }
     },
@@ -614,8 +614,8 @@
       "exerciseIds": [
         "unit-17-modal-verbs-and-perfect_w01_01",
         "ex_01",
+        "ex_02",
         "ex_06",
-        "ex_04",
         "ex_13"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/6a6cd684aa09.mp3"
@@ -629,10 +629,11 @@
       "tip": "Suy đoán logic dựa trên bằng chứng hoặc đánh giá, nuối tiếc hành động đã diễn ra (hoặc bị bỏ lỡ) trong quá khứ.",
       "exerciseIds": [
         "unit-17-modal-verbs-and-perfect_w02_01",
-        "ex_16",
         "ex_08",
         "ex_10",
-        "ex_14"
+        "ex_12",
+        "ex_14",
+        "ex_16"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/6b75df460927.mp3"
     },
@@ -645,9 +646,11 @@
       "tip": "Lời khuyên khẩn thiết kèm cảnh báo hậu quả: S + had better + V-bare (nên làm ngay kẻo gặp rắc rối).",
       "exerciseIds": [
         "unit-17-modal-verbs-and-perfect_w03_01",
+        "ex_03",
+        "ex_04",
         "ex_05",
-        "ex_02",
-        "ex_03"
+        "ex_07",
+        "ex_15"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/4f8249678b0d.mp3"
     },
@@ -660,9 +663,11 @@
       "tip": "Nỗ lực thành công trong tình huống cụ thể ở quá khứ: Dùng was/were able to + V-bare (tương đương managed to + V ), không dùng could ở thể khẳng định.",
       "exerciseIds": [
         "unit-17-modal-verbs-and-perfect_w04_01",
-        "ex_07",
         "ex_09",
-        "ex_11"
+        "ex_11",
+        "ex_17",
+        "ex_18",
+        "ex_19"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/e9bbf4a4fb21.mp3"
     }

@@ -42,20 +42,20 @@
       "id": "unit-25-participles-phrasal-collocations_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Hiện tại phân từ):<br/>The demanding client / ______ the invoice, Ms. Hoa spotted an error.",
+      "prompt": "Khởi động: ______ the quarterly figures carefully, Ms. Tran found two duplicate invoices.",
       "options": [
-        "Reviewing",
-        "to review"
+        "Checking",
+        "Checked"
       ],
-      "correctAnswer": "Reviewing",
+      "correctAnswer": "Checking",
       "explanation": {
-        "translation": "Khách hàng khó tính (tự gây áp lực) / Khi tự mình rà soát hóa đơn, cô Hoa phát hiện ra lỗi.",
-        "keySignal": "Áp dụng quy tắc: Hiện tại phân từ",
-        "rule": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) TỰ THỰC HIỆN hành động hoặc TẠO RA tính chất/cảm xúc cho đối tượng khác.",
-        "whyCorrect": "Đáp án đúng là \"Reviewing\" theo mẫu câu: The demanding client / Reviewing the invoice, Ms. Hoa spotted an error.",
+        "translation": "Khi kiểm tra kỹ số liệu quý, cô Trần phát hiện hai hóa đơn bị trùng lặp.",
+        "keySignal": "Mệnh đề phân từ đầu câu trước dấu phẩy, chủ ngữ chính là Ms. Tran (người trực tiếp thực hiện hành động).",
+        "rule": "Rút gọn mệnh đề trạng ngữ chủ động: khi chủ ngữ mệnh đề chính tự thực hiện hành động đầu câu, dùng hiện tại phân từ V-ing.",
+        "whyCorrect": "Checking (V-ing) thể hiện chủ ngữ Ms. Tran chủ động kiểm tra số liệu.",
         "distractorBreakdown": {
-          "Reviewing": "Đúng cấu trúc \"Hiện tại phân từ\".",
-          "to review": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "Checking": "Đúng: Checking (V-ing) thể hiện chủ ngữ Ms. Tran chủ động kiểm tra số liệu.",
+          "Checked": "Sai thể phân từ: Checked (V3/ed) mang nghĩa bị động, không hợp vì Ms. Tran tự thực hiện hành động."
         }
       }
     },
@@ -63,20 +63,20 @@
       "id": "unit-25-participles-phrasal-collocations_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Ví dụ khởi động (Quá khứ phân từ):<br/>The satisfied client / Reviewed by the auditor, the invoice ______ approved.",
+      "prompt": "Khởi động: Please review the ______ agenda before joining tomorrow's kickoff meeting.",
       "options": [
-        "were",
-        "was"
+        "updated",
+        "updating"
       ],
-      "correctAnswer": "was",
+      "correctAnswer": "updated",
       "explanation": {
-        "translation": "Khách hàng hài lòng (cảm thấy thỏa mãn) / Sau khi được kiểm toán viên rà soát, hóa đơn đã được duyệt.",
-        "keySignal": "Áp dụng quy tắc: Quá khứ phân từ",
-        "rule": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) BỊ TÁC ĐỘNG hoặc TIẾP NHẬN trạng thái/cảm xúc từ bên ngoài.",
-        "whyCorrect": "Đáp án đúng là \"was\" theo mẫu câu: The satisfied client / Reviewed by the auditor, the invoice was approved.",
+        "translation": "Vui lòng xem qua chương trình nghị sự đã được cập nhật trước khi tham gia cuộc họp khởi động ngày mai.",
+        "keySignal": "Chỗ trống đứng giữa mạo từ the và danh từ chỉ vật agenda.",
+        "rule": "Khi danh từ là đối tượng chịu tác động (chương trình được cập nhật), dùng quá khứ phân từ V3/ed làm tính từ đứng trước danh từ.",
+        "whyCorrect": "updated (V3/ed) bổ nghĩa bị động cho danh từ agenda.",
         "distractorBreakdown": {
-          "was": "Đúng cấu trúc \"Quá khứ phân từ\".",
-          "were": "Sai cấu trúc/dạng từ trong ngữ cảnh câu mẫu này."
+          "updated": "Đúng: updated (V3/ed) bổ nghĩa bị động cho danh từ agenda.",
+          "updating": "Sai thể phân từ: updating (V-ing) mang nghĩa chủ động, không phù hợp vì agenda không tự cập nhật."
         }
       }
     },
@@ -84,20 +84,20 @@
       "id": "unit-25-participles-phrasal-collocations_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Phân từ, Cụm động từ &amp; Collocations TOEIC – Cơ bản</b>: Với dấu hiệu <i>Cụm danh từ Applications (các hồ sơ ứng tuyển) đứng đầu câu và câu đã có vị ngữ chính là will not…</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Once you receive the draft contract, please ______ and return it by Monday.",
       "options": [
-        "submitted",
-        "submitting"
+        "look it over",
+        "look over it"
       ],
-      "correctAnswer": "submitted",
+      "correctAnswer": "look it over",
       "explanation": {
-        "translation": "Các hồ sơ ứng tuyển được nộp sau hạn chót ngày thứ Sáu sẽ không được hội đồng nhân sự xem xét.",
-        "keySignal": "Cụm danh từ Applications (các hồ sơ ứng tuyển) đứng đầu câu và câu đã có vị ngữ chính là will not…",
-        "rule": "Quy tắc rút gọn mệnh đề quan hệ dạng bị động: Thay vì viết đầy đủ Applications which are submitted... , ta lược bỏ đại từ quan hệ và động từ to-be, chỉ giữ lại quá khứ phân từ V3/V-ed ngay sau danh từ.",
-        "whyCorrect": "submitted rút gọn cho mệnh đề quan hệ bị động that are submitted , diễn đạt chính xác việc hồ sơ được ứng viên nộp sau hạn.",
+        "translation": "Khi nhận được bản thảo hợp đồng, vui lòng xem qua nó và gửi lại trước thứ Hai.",
+        "keySignal": "Cụm động từ tách rời look over đi với đại từ tân ngữ it.",
+        "rule": "Với cụm động từ tách rời (fill out, look over, turn off...), nếu tân ngữ là đại từ (it/them), bắt buộc đặt đại từ ở giữa động từ và tiểu từ.",
+        "whyCorrect": "look it over đặt đại từ it đúng vị trí giữa động từ look và tiểu từ over.",
         "distractorBreakdown": {
-          "submitted": "submitted rút gọn cho mệnh đề quan hệ bị động that are submitted , diễn đạt chính xác việc hồ sơ được ứng viên nộp sau hạn.",
-          "submitting": "Không khớp với dấu hiệu \"Cụm danh từ Applications (các hồ sơ ứng tuyển) đứng đầu câu và câu đã có vị ngữ chính là will not…\"."
+          "look it over": "Đúng: look it over đặt đại từ it đúng vị trí giữa động từ look và tiểu từ over.",
+          "look over it": "Sai vị trí đại từ: look over it đặt đại từ it sau tiểu từ over, vi phạm quy tắc cụm động từ tách rời."
         }
       }
     },
@@ -105,20 +105,20 @@
       "id": "unit-25-participles-phrasal-collocations_w04_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Nhận diện nhanh chủ điểm <b>Phân từ, Cụm động từ &amp; Collocations TOEIC – Nhận diện dấu hiệu</b>: Với dấu hiệu <i>Tân ngữ theo sau là electricity consumption (mức tiêu thụ điện) và mục đích giảm chi phí vận hành.</i>, dạng từ/đáp án nào đúng?",
+      "prompt": "Khởi động: Employees should ______ note of the updated evacuation routes posted near the elevators.",
       "options": [
-        "cut down",
-        "cut down on"
+        "take",
+        "do"
       ],
-      "correctAnswer": "cut down on",
+      "correctAnswer": "take",
       "explanation": {
-        "translation": "Bằng cách lắp đặt hệ thống đèn cảm biến chuyển động tại tất cả nhà kho, công ty đã cắt giảm được 20% lượng điện tiêu thụ.",
-        "keySignal": "Tân ngữ theo sau là electricity consumption (mức tiêu thụ điện) và mục đích giảm chi phí vận hành.",
-        "rule": "Quy tắc cụm động từ 3 thành phần: cut down on + Danh từ mang nghĩa \"cắt giảm mức tiêu thụ / chi phí\". Cụm này không tách rời và bắt buộc đủ 3 thành phần.",
-        "whyCorrect": "cut down on diễn đạt chính xác hành động cắt giảm lượng tiêu thụ điện năng và giữ đủ 3 thành phần bắt buộc.",
+        "translation": "Nhân viên nên lưu ý các lộ trình sơ tán cập nhật được dán gần thang máy.",
+        "keySignal": "Danh từ theo sau chỗ trống là cụm note of.",
+        "rule": "Collocation cố định TOEIC: take note of (lưu ý/ghi chú), make a decision (ra quyết định), meet a deadline (kịp hạn), reach a compromise (đạt thỏa hiệp).",
+        "whyCorrect": "take đi cố định trong cụm take note of mang nghĩa chú ý/ghi nhận.",
         "distractorBreakdown": {
-          "cut down on": "cut down on diễn đạt chính xác hành động cắt giảm lượng tiêu thụ điện năng và giữ đủ 3 thành phần bắt buộc.",
-          "cut down": "Không khớp với dấu hiệu \"Tân ngữ theo sau là electricity consumption (mức tiêu thụ điện) và mục đích giảm chi phí vận hành.\"."
+          "take": "Đúng: take đi cố định trong cụm take note of mang nghĩa chú ý/ghi nhận.",
+          "do": "Sai collocation: do không đi với note of trong tiếng Anh thương mại."
         }
       }
     },
@@ -614,9 +614,7 @@
       "exerciseIds": [
         "unit-25-participles-phrasal-collocations_w01_01",
         "ex_04",
-        "ex_06",
-        "ex_09",
-        "ex_13"
+        "ex_06"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/96af9f12c8b7.mp3"
     },
@@ -629,40 +627,45 @@
       "tip": "Danh từ được bổ nghĩa (hoặc chủ ngữ chính) BỊ TÁC ĐỘNG hoặc TIẾP NHẬN trạng thái/cảm xúc từ bên ngoài.",
       "exerciseIds": [
         "unit-25-participles-phrasal-collocations_w02_01",
+        "ex_01",
         "ex_02",
+        "ex_03",
         "ex_05",
-        "ex_07",
-        "ex_01"
+        "ex_07"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/63870ef3b397.mp3"
     },
     {
       "id": "unit-25-participles-phrasal-collocations-ml-03",
       "title": "Cụm động từ & vị trí tân ngữ đại từ",
-      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Phân từ, Cụm động từ & Collocations TOEIC.",
+      "summary": "Nhận diện nghĩa và cấu trúc của cụm động từ TOEIC: cụm tách rời kẹp đại từ ở giữa (fill it out), cụm 2 thành phần (carry out, account for) và cụm 3 thành phần (cut down on, come up with).",
       "example": "Các hồ sơ ứng tuyển được nộp sau hạn chót ngày thứ Sáu sẽ không được hội đồng nhân sự xem xét.",
       "exampleBreakdown": "Các hồ sơ ứng tuyển được nộp sau hạn chót ngày thứ Sáu sẽ không được hội đồng nhân sự xem xét. · Dấu hiệu: Cụm danh từ Applications (các hồ sơ ứng tuyển) đứng đầu câu và câu đã có vị ngữ chính là will not be…",
       "tip": "Quy tắc rút gọn mệnh đề quan hệ dạng bị động: Thay vì viết đầy đủ Applications which are submitted... , ta lược bỏ đại từ quan hệ và động từ to-be, chỉ giữ lại quá khứ phân từ…",
       "exerciseIds": [
         "unit-25-participles-phrasal-collocations_w03_01",
-        "ex_03",
         "ex_08",
-        "ex_10"
+        "ex_09",
+        "ex_10",
+        "ex_11",
+        "ex_14"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/37182b951c0e.mp3"
     },
     {
       "id": "unit-25-participles-phrasal-collocations-ml-04",
       "title": "Cụm cố định (Collocations) trọng tâm TOEIC",
-      "summary": "Luyện nhận diện nhanh và tránh bẫy thường gặp trong chủ điểm Phân từ, Cụm động từ & Collocations TOEIC.",
+      "summary": "Ghi nhớ các cụm cố định tần suất cao trong TOEIC: look forward to + V-ing, meet a deadline, make a decision, reach a compromise, comply with.",
       "example": "Bằng cách lắp đặt hệ thống đèn cảm biến chuyển động tại tất cả nhà kho, công ty đã cắt giảm được 20% lượng điện tiêu thụ.",
       "exampleBreakdown": "Bằng cách lắp đặt hệ thống đèn cảm biến chuyển động tại tất cả nhà kho, công ty đã cắt giảm được 20% lượng điện tiêu thụ. · Dấu hiệu: Tân ngữ theo sau là electricity consumption (mức tiêu thụ điện) và mục đích giảm chi phí vận hành.",
       "tip": "Quy tắc cụm động từ 3 thành phần: cut down on + Danh từ mang nghĩa \"cắt giảm mức tiêu thụ / chi phí\". Cụm này không tách rời và bắt buộc đủ 3 thành phần.",
       "exerciseIds": [
         "unit-25-participles-phrasal-collocations_w04_01",
-        "ex_11",
         "ex_12",
-        "ex_14"
+        "ex_15",
+        "ex_16",
+        "ex_18",
+        "ex_19"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/7e343a8abff8.mp3"
     }

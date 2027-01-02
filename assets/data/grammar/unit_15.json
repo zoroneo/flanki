@@ -27,20 +27,20 @@
       "id": "unit-15-listening-part-1_w01_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Tranh có một người phụ nữ đang mặc sẵn áo khoác (trạng thái tĩnh). Câu nào mô tả đúng?",
+      "prompt": "Tranh có hai công nhân đang trực tiếp bốc các thùng hàng lên xe tải. Câu nào mô tả đúng hành động đang diễn ra?",
       "options": [
-        "She is wearing a jacket.",
-        "She is putting on a jacket."
+        "They are loading boxes onto a truck.",
+        "Some boxes are stacked beside a truck."
       ],
-      "correctAnswer": "She is wearing a jacket.",
+      "correctAnswer": "They are loading boxes onto a truck.",
       "explanation": {
-        "translation": "Cô ấy đang mặc một chiếc áo khoác.",
-        "keySignal": "wearing = trạng thái đang có trên người; putting on = đang xỏ vào.",
-        "rule": "Tranh tĩnh thường dùng wear/hold/stand (trạng thái) thay vì put on/pick up (hành động tức thời).",
-        "whyCorrect": "Chọn \"She is wearing a jacket.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "translation": "Họ đang bốc các thùng hàng lên xe tải.",
+        "keySignal": "hai công nhân đang trực tiếp bốc thùng hàng -> chủ động hiện tại tiếp diễn (are loading)",
+        "rule": "Câu mô tả hành động đang xảy ra phải thấy người trực tiếp thực hiện hành động trong tranh.",
+        "whyCorrect": "Đáp án mô tả đúng hành động chủ động đang diễn ra của hai công nhân là 'They are loading boxes onto a truck.'.",
         "distractorBreakdown": {
-          "She is wearing a jacket.": "Đúng trọng tâm ngữ cảnh nghe.",
-          "She is putting on a jacket.": "Dễ gây nhầm nhưng sai bản chất: wearing = trạng thái đang có trên người; putting on = đang xỏ vào."
+          "They are loading boxes onto a truck.": "Đúng: miêu tả trực tiếp hành động người đang thực hiện.",
+          "Some boxes are stacked beside a truck.": "Sai: miêu tả trạng thái tĩnh của đồ vật thay vì hành động đang diễn ra của hai công nhân."
         }
       }
     },
@@ -48,20 +48,20 @@
       "id": "unit-15-listening-part-1_w02_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Tranh chụp phòng họp trống không có người. Câu nào có thể đúng?",
+      "prompt": "Tranh chụp phòng họp trống không có người, các ghế đã được xếp gọn quanh bàn. Câu nào mô tả đúng trạng thái?",
       "options": [
         "Some chairs are being moved around a table.",
         "Some chairs are arranged around a table."
       ],
       "correctAnswer": "Some chairs are arranged around a table.",
       "explanation": {
-        "translation": "Một vài chiếc ghế được xếp quanh bàn.",
-        "keySignal": "are being + V3 chỉ dùng khi có người đang thực hiện hành động.",
-        "rule": "Tranh không có người thì loại ngay các câu bị động tiếp diễn (is/are being + V3).",
-        "whyCorrect": "Chọn \"Some chairs are arranged around a table.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "translation": "Một số chiếc ghế được sắp xếp quanh bàn.",
+        "keySignal": "phòng họp trống không có người -> loại bị động tiếp diễn (are being moved)",
+        "rule": "Tranh không có người thì chọn cấu trúc mô tả trạng thái/kết quả (are + V3/ed), loại ngay bị động tiếp diễn (is/are being + V3/ed).",
+        "whyCorrect": "'are arranged' tả đúng trạng thái tĩnh của những chiếc ghế đã xếp sẵn quanh bàn.",
         "distractorBreakdown": {
-          "Some chairs are arranged around a table.": "Đúng trọng tâm ngữ cảnh nghe.",
-          "Some chairs are being moved around a table.": "Dễ gây nhầm nhưng sai bản chất: are being + V3 chỉ dùng khi có người đang thực hiện hành động."
+          "Some chairs are being moved around a table.": "Sai: 'are being moved' đòi hỏi phải có người đang di chuyển ghế trong tranh.",
+          "Some chairs are arranged around a table.": "Đúng: mô tả đúng kết quả/trạng thái tĩnh khi không có người tác động."
         }
       }
     },
@@ -69,20 +69,20 @@
       "id": "unit-15-listening-part-1_w03_01",
       "type": "choice",
       "difficulty": "recognition",
-      "prompt": "Tranh có người đàn ông đang nhìn vào màn hình máy tính. Câu nào sát nhất?",
+      "prompt": "Tranh chụp quầy bếp có vài ổ bánh mì đặt ngay trên mặt bàn. Câu nào mô tả đúng vị trí đồ vật?",
       "options": [
-        "A man is looking at a monitor.",
-        "A man is repairing a printer."
+        "There is some bread on a counter.",
+        "Some bread is placed inside a sink."
       ],
-      "correctAnswer": "A man is looking at a monitor.",
+      "correctAnswer": "There is some bread on a counter.",
       "explanation": {
-        "translation": "Một người đàn ông đang nhìn vào màn hình.",
-        "keySignal": "Nhận diện đúng động từ hành động chính và đúng đồ vật trong tranh.",
-        "rule": "Cẩn thận bẫy nhắc đúng danh từ nhưng sai động từ.",
-        "whyCorrect": "Chọn \"A man is looking at a monitor.\" vì khớp đúng bản chất câu hỏi/mô tả.",
+        "translation": "Có một ít bánh mì ở trên quầy.",
+        "keySignal": "trên mặt bàn/quầy -> giới từ 'on a counter'",
+        "rule": "Với tranh có đồ vật rõ ràng, kiểm tra kỹ giới từ chỉ vị trí (on, near, in, beside) và đúng danh từ trong tranh.",
+        "whyCorrect": "'on a counter' khớp chính xác vị trí bánh mì nằm trên mặt quầy bếp.",
         "distractorBreakdown": {
-          "A man is looking at a monitor.": "Đúng trọng tâm ngữ cảnh nghe.",
-          "A man is repairing a printer.": "Dễ gây nhầm nhưng sai bản chất: Nhận diện đúng động từ hành động chính và đúng đồ vật trong tranh."
+          "There is some bread on a counter.": "Đúng: miêu tả đúng vật thể và giới từ vị trí 'on'.",
+          "Some bread is placed inside a sink.": "Sai: sai giới từ vị trí và sai danh từ ('inside a sink' = bên trong bồn rửa)."
         }
       }
     },
@@ -421,10 +421,11 @@
       "tip": "Tranh tĩnh thường dùng wear/hold/stand (trạng thái) thay vì put on/pick up (hành động tức thời).",
       "exerciseIds": [
         "unit-15-listening-part-1_w01_01",
-        "ex_11",
-        "ex_09",
-        "ex_10",
-        "ex_01"
+        "ex_01",
+        "ex_04",
+        "ex_05",
+        "ex_06",
+        "ex_11"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/318c7b718452.mp3"
     },
@@ -438,8 +439,8 @@
       "exerciseIds": [
         "unit-15-listening-part-1_w02_01",
         "ex_08",
-        "ex_04",
-        "ex_07"
+        "ex_09",
+        "ex_10"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/de13feb147d0.mp3"
     },
@@ -454,7 +455,8 @@
         "unit-15-listening-part-1_w03_01",
         "ex_02",
         "ex_03",
-        "ex_05"
+        "ex_07",
+        "ex_12"
       ],
       "exampleAudioUrl": "toeic/grammar/examples/44bc501e8b6f.mp3"
     }

@@ -219,6 +219,15 @@ def audit_unit(unit: dict[str, Any]) -> dict[str, Any]:
     cog_score = max(0.0, cog_score - length_penalty)
 
     # 2. Beginner Clarity (0-20)
+    html_entity_prompt_count = 0
+    _entity_re = re.compile(r"&#x27;|&amp;|&quot;", re.I)
+    for e in exercises:
+        if _entity_re.search(str(e.get("prompt") or "")):
+            html_entity_prompt_count += 1
+    if html_entity_prompt_count > 0:
+        findings.append(f"HTML entity double-escapes in prompts: {html_entity_prompt_count}")
+    entity_penalty = min(6.0, html_entity_prompt_count * 1.5)
+
     acronym_hits: list[str] = []
     for path, text in _collect_text_blobs_for_clarity(unit):
         for h in find_acronyms(text):
@@ -251,11 +260,13 @@ def audit_unit(unit: dict[str, Any]) -> dict[str, Any]:
                 findings.append(f"microLessons[{idx}] missing example/exampleBreakdown/tip")
         ml_clarity = 8.0 * (complete_guides / len(micro_lessons))
     title_penalty = min(6.0, dup_title_count * 2.0) + min(6.0, raw_title_count * 2.0)
-    clarity_score = max(0.0, (12.0 - acronym_penalty - title_penalty) + ml_clarity)
+    clarity_score = max(0.0, (12.0 - acronym_penalty - title_penalty - entity_penalty) + ml_clarity)
 
     # 3. Scaffolding & Progression (0-20)
     dup_warmup_count = 0
     bare_letter_warmup_count = 0
+    conceptual_template_warmup_count = 0
+    warmup_answer_leak_count = 0
     if not micro_lessons:
         scaf_score = 4.0
         findings.append("no microLessons for 2-tier warmup -> TOEIC progression")
@@ -291,7 +302,22 @@ def audit_unit(unit: dict[str, Any]) -> dict[str, Any]:
                 elif c == 2:
                     if seen_toeic:
                         in_order = False
-                    norm_w = _normalize_prompt(str(e.get("prompt") or ""))
+                    raw_p = str(e.get("prompt") or "")
+                    if "nhận diện nhanh chủ điểm" in raw_p.lower():
+                        conceptual_template_warmup_count += 1
+                        findings.append(
+                            f"microLessons[{idx}] warmup {e.get('id')} uses banned conceptual template"
+                        )
+                    ca = str(e.get("correctAnswer") or "").strip()
+                    if len(ca) >= 3:
+                        prompt_no_tags = _strip_html(raw_p)
+                        leak_re = re.compile(rf"(?<![A-Za-z0-9_]){re.escape(ca)}(?![A-Za-z0-9_])", re.I)
+                        if leak_re.search(prompt_no_tags):
+                            warmup_answer_leak_count += 1
+                            findings.append(
+                                f"microLessons[{idx}] warmup {e.get('id')} leaks answer '{ca}' in prompt"
+                            )
+                    norm_w = _normalize_prompt(raw_p)
                     if norm_w and len(norm_w) >= 12 and norm_w in orig_prompts:
                         dup_warmup_count += 1
                         findings.append(f"microLessons[{idx}] warmup {e.get('id')} duplicates original prompt")
@@ -304,7 +330,12 @@ def audit_unit(unit: dict[str, Any]) -> dict[str, Any]:
             else:
                 findings.append(f"microLessons[{idx}] warmup appears after TOEIC item")
         n_ml = len(micro_lessons)
-        scaf_penalty = min(8.0, dup_warmup_count * 2.0) + min(8.0, bare_letter_warmup_count * 3.0)
+        scaf_penalty = (
+            min(8.0, dup_warmup_count * 2.0)
+            + min(8.0, bare_letter_warmup_count * 3.0)
+            + min(8.0, conceptual_template_warmup_count * 2.0)
+            + min(8.0, warmup_answer_leak_count * 2.0)
+        )
         scaf_score = max(
             0.0,
             8.0 * (warmup_ok / n_ml) + 7.0 * (toeic_ok / n_ml) + 5.0 * (order_ok / n_ml) - scaf_penalty,
@@ -360,6 +391,9 @@ def audit_unit(unit: dict[str, Any]) -> dict[str, Any]:
         "raw_title_count": raw_title_count,
         "duplicate_warmup_count": dup_warmup_count,
         "bare_letter_warmup_count": bare_letter_warmup_count,
+        "html_entity_prompt_count": html_entity_prompt_count,
+        "conceptual_template_warmup_count": conceptual_template_warmup_count,
+        "warmup_answer_leak_count": warmup_answer_leak_count,
         "core_concept_len": core_concept_len,
         "long_formulas": long_formulas,
         "long_extra_guides": long_extra_guides,
@@ -393,6 +427,9 @@ def audit_directory(grammar_dir: Path = DEFAULT_GRAMMAR_DIR) -> dict[str, Any]:
         "total_raw_titles": sum(u["raw_title_count"] for u in units),
         "total_duplicate_warmups": sum(u["duplicate_warmup_count"] for u in units),
         "total_bare_letter_warmups": sum(u["bare_letter_warmup_count"] for u in units),
+        "total_html_entity_prompts": sum(u["html_entity_prompt_count"] for u in units),
+        "total_conceptual_template_warmups": sum(u["conceptual_template_warmup_count"] for u in units),
+        "total_warmup_answer_leaks": sum(u["warmup_answer_leak_count"] for u in units),
         "total_bloated_core": sum(
             1 for u in units if u["core_concept_len"] > MAX_CORE_CONCEPT_CHARS
         ),
@@ -422,6 +459,8 @@ def main() -> int:
         f"Exercises: {report['total_exercises']} | Acronym: {report['total_acronym_hits']} | "
         f"DupTitles: {report['total_duplicate_titles']} | RawTitles: {report['total_raw_titles']} | "
         f"DupWarmups: {report['total_duplicate_warmups']} | BareLetter: {report['total_bare_letter_warmups']} | "
+        f"Entities: {report['total_html_entity_prompts']} | TemplateW: {report['total_conceptual_template_warmups']} | "
+        f"Leaks: {report['total_warmup_answer_leaks']} | "
         f"BloatedCore: {report['total_bloated_core']} | LongFormulas: {report['total_long_formulas']} | "
         f"LongGuides: {report['total_long_extra_guides']}"
     )
